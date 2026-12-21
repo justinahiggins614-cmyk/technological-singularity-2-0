@@ -279,6 +279,27 @@ function mockFetch(calls, opts) {
   r = Brain.createBrain().reply('what is 15 percent of 240');
   ok('round2: percent word math', r.kind==='math' && /= 36/.test(r.text), r.text);
 
+  r = Brain.createBrain().reply('circle radius 5 area');
+  ok('stress: circle r5 uses user numbers', /78\.54/.test(r.text) && !/339/.test(r.text), r.text.slice(0,160));
+  r = Brain.createBrain().reply('square root of 144');
+  ok('stress: sqrt', /= 12/.test(r.text), r.text);
+  r = Brain.createBrain().reply('solve x+7=15');
+  ok('stress: algebra', /= 8\. Check/.test(r.text), r.text);
+  r = Brain.createBrain().reply('hypotenuse of 3 and 4');
+  ok('stress: hypotenuse', /= 5/.test(r.text), r.text);
+  r = Brain.createBrain().reply('volume of a cube side 3');
+  ok('stress: volume', /= 27/.test(r.text), r.text);
+  r = Brain.createBrain().reply('average of 4 8 15 16');
+  ok('stress: average', /10\.75/.test(r.text), r.text);
+  r = Brain.createBrain().reply('prime numbers under 20');
+  ok('stress: primes', /2, 3, 5, 7, 11, 13, 17, 19/.test(r.text), r.text);
+  r = Brain.createBrain().reply('what is pi times 10');
+  ok('stress: pi times', /31\.4159/.test(r.text), r.text);
+  { const bb=Brain.createBrain(); bb.reply('what is machine learning'); r=bb.reply('2+2');
+    ok('stress: pending offer no pollution', r.text.trim()==='2+2 = 4.', r.text); }
+  r = Brain.createBrain().reply('make ' + 'x'.repeat(20000));
+  ok('stress: input capped', r.text.length < 6000, String(r.text.length));
+  ok('stress: visuals step cards + diagram + grid', read('visuals.css').includes('.step-card') && read('app.js').includes('geo-diagram') && read('app.js').includes('result-grid'));
   console.log(`\nTOTAL: ${pass} passed, ${fail} failed, ${pass + fail} checks`);
   if (fails.length) { console.log('FAILURES:\n' + fails.join('\n')); process.exit(1); }
 })().catch(e => { console.error('HARNESS ERROR', e); process.exit(1); });

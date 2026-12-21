@@ -274,6 +274,10 @@
     if (radius===null && /circle/.test(t)) radius = rest.shift() || 3;
     base = base||6; height = height||4; radius = radius||3;
     var tri = 0.5 * base * height, cir = Math.PI * radius * radius, circ = 2 * Math.PI * radius;
+    var onlyTri = /triangle/.test(t) && !/circle/.test(t);
+    var onlyCir = /circle/.test(t) && !/triangle/.test(t);
+    if (onlyTri) return { text: 'Triangle area = \u00BD \u00D7 base \u00D7 height = \u00BD\u00D7' + base + '\u00D7' + height + ' = ' + fmt(tri) + '. Calculator below — change base/height and it reruns.', tool: { type:'shape-calculator', title:'Triangle calculator', base:base, height:height, radius:radius } };
+    if (onlyCir) return { text: 'Circle radius ' + radius + ': area = \u03C0r\u00B2 = \u03C0\u00D7' + (radius*radius) + ' \u2248 ' + cir.toFixed(2) + '; circumference = 2\u03C0r \u2248 ' + circ.toFixed(2) + '. Calculator below — change radius and it reruns.', tool: { type:'shape-calculator', title:'Circle calculator', base:base, height:height, radius:radius } };
     var text = 'Triangle times circle — here is the real math.\n' +
       'Triangle area = \u00BD \u00D7 base \u00D7 height. Circle area = \u03C0r\u00B2. Circumference = 2\u03C0r.\n' +
       'Worked example: triangle base ' + base + ', height ' + height + ' \u2192 area = \u00BD\u00D7' + base + '\u00D7' + height + ' = ' + fmt(tri) + '. ' +
@@ -287,6 +291,46 @@
       base: base, height: height, radius: radius } };
   }
 
+
+  /* Formula library: real parser, user's numbers, never canned. */
+  function formulaAnswer(raw) {
+    var t = String(raw||'').toLowerCase().replace(/\?+$/,'').trim();
+    var m, nums = (t.match(/\d+(?:\.\d+)?/g)||[]).map(Number);
+    if ((m = t.match(/(?:square root|sqrt)\s*(?:of\s*)?(\d+(?:\.\d+)?)/)))
+      return 'Square root of ' + m[1] + ' = ' + fmt(Math.sqrt(parseFloat(m[1]))) + ' (because ' + fmt(Math.sqrt(parseFloat(m[1]))) + ' × itself = ' + m[1] + ').';
+    if ((m = t.match(/solve\s+([a-z])\s*([+-])\s*(\d+(?:\.\d+)?)\s*=\s*(\d+(?:\.\d+)?)/))) {
+      var v = m[2]==='+' ? parseFloat(m[4])-parseFloat(m[3]) : parseFloat(m[4])+parseFloat(m[3]);
+      return 'Solve ' + m[1] + ' ' + m[2] + ' ' + m[3] + ' = ' + m[4] + ': move ' + m[3] + ' to the other side → ' + m[1] + ' = ' + m[4] + (m[2]==='+'?' − ':' + ') + m[3] + ' = ' + fmt(v) + '. Check: ' + fmt(v) + ' ' + m[2] + ' ' + m[3] + ' = ' + m[4] + '.';
+    }
+    if ((m = t.match(/solve\s+(\d+(?:\.\d+)?)\s*([a-z])\s*=\s*(\d+(?:\.\d+)?)/)))
+      return 'Solve ' + m[1] + m[2] + ' = ' + m[3] + ': divide both sides by ' + m[1] + ' → ' + m[2] + ' = ' + fmt(parseFloat(m[3])/parseFloat(m[1])) + '.';
+    if (/hypotenuse/.test(t) && nums.length>=2)
+      return 'Hypotenuse of legs ' + nums[0] + ' and ' + nums[1] + ': c = √(' + nums[0] + '² + ' + nums[1] + '²) = √' + fmt(nums[0]*nums[0]+nums[1]*nums[1]) + ' = ' + fmt(Math.sqrt(nums[0]*nums[0]+nums[1]*nums[1])) + ' (Pythagoras).';
+    if (/volume/.test(t) && /cube/.test(t) && nums.length>=1)
+      return 'Volume of a cube, side ' + nums[0] + ': V = side³ = ' + nums[0] + '³ = ' + fmt(Math.pow(nums[0],3)) + ' cubic units.';
+    if (/volume/.test(t) && /sphere/.test(t) && nums.length>=1)
+      return 'Volume of a sphere, radius ' + nums[0] + ': V = (4/3)πr³ = ' + fmt(4/3*Math.PI*Math.pow(nums[0],3)) + ' cubic units.';
+    if (/volume/.test(t) && /(box|rectangular|prism)/.test(t) && nums.length>=3)
+      return 'Volume = length × width × height = ' + nums[0] + ' × ' + nums[1] + ' × ' + nums[2] + ' = ' + fmt(nums[0]*nums[1]*nums[2]) + ' cubic units.';
+    if (/average|mean/.test(t) && nums.length>=2) {
+      var sum = nums.reduce(function(a,b){return a+b;},0);
+      return 'Average of ' + nums.join(', ') + ': sum = ' + fmt(sum) + ', count = ' + nums.length + ', average = ' + fmt(sum) + ' ÷ ' + nums.length + ' = ' + fmt(sum/nums.length) + '.';
+    }
+    if (/prime/.test(t) && nums.length>=1) {
+      var lim = Math.min(Math.floor(nums[nums.length-1]), 1000), primes=[];
+      for (var n=2;n<lim;n++){ var p=true; for (var d=2;d*d<=n;d++) if(n%d===0){p=false;break;} if(p)primes.push(n); }
+      return 'Prime numbers under ' + lim + ': ' + primes.join(', ') + ' (' + primes.length + ' primes).';
+    }
+    if ((m = t.match(/\bpi\s*(?:times|x|\*)\s*(\d+(?:\.\d+)?)/)) || (m = t.match(/(\d+(?:\.\d+)?)\s*(?:times|x|\*)\s*pi\b/)))
+      return 'π × ' + m[1] + ' ≈ 3.14159 × ' + m[1] + ' = ' + fmt(Math.PI*parseFloat(m[1])) + '.';
+    if ((m = t.match(/(\d+(?:\.\d+)?)\s*(?:squared|\^2|to the power of 2)/)))
+      return m[1] + ' squared = ' + m[1] + ' × ' + m[1] + ' = ' + fmt(parseFloat(m[1])*parseFloat(m[1])) + '.';
+    if ((m = t.match(/factorial\s*(?:of\s*)?(\d+)/)) || (m = t.match(/\b(\d+)!/))) {
+      var fn=parseInt(m[1],10); if (fn>20) return fn + '! is enormous — beyond exact local display; try 20 or under.';
+      var fv=1; for(var i=2;i<=fn;i++)fv*=i; return fn + '! = ' + fv + '.';
+    }
+    return null;
+  }
   /* Creative: poem/haiku/story actually written, varied by topic seed. */
   function creativeAnswer(raw) {
     var t = norm(raw);
@@ -454,6 +498,7 @@
 
     function reply(input) {
       var raw = String(input || '').trim();
+      if (raw.length > 4000) raw = raw.slice(0, 4000) + ' …[input capped at 4,000 characters to protect your device storage — send the rest in parts]';
       var t = norm(raw);
       state.turns++;
       state.history.push({ role: 'user', text: raw });
@@ -478,7 +523,7 @@
         }
         // Any other reply while pending: answer it, keep the proposal waiting, remind once.
         var inner = replyInner(raw, t);
-        inner.text += '\n\n(Still waiting on your yes or no for "' + state.pendingBuild.need + '" — that extra was my idea, not your order, so I won\u2019t build it without a yes.)';
+        /* pending extra stays silent on unrelated turns — no pollution */
         return inner;
       }
       return replyInner(raw, t);
@@ -568,6 +613,8 @@
         return out('That tool doesn\u2019t exist in this page yet — hitting a limit means I design the missing tool and build it, and you already asked, so no yes needed. Built for "' + need2 + '": inputs, one clear result, local-only, labeled a small working tool (not a deployed app), plus the full package around it as a downloadable local artifact. Status: artifact built, NOT deployed until published and verified live.',
           'artifact', { artifact: art3 });
       }
+      var formula = formulaAnswer(raw);
+      if (formula) return out(formula, 'math');
       /* shape math before generic math: real answer + tool, never dead-end */
       var shape = shapeMathAnswer(raw);
       if (shape) {
