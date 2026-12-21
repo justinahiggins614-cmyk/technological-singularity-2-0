@@ -5,8 +5,10 @@ WHAT IT IS
 A standalone on-device conversational engine (v2/brain.js): fuzzy intent
 matching with edit-distance typo tolerance, context state (topic, facts,
 name, mood, last question), deterministic math/conversions, drafting from
-user facts with bracketed placeholders, definitions, and yes-gated package
-generation with small in-page tools where feasible.
+user facts with bracketed placeholders, definitions, and package
+generation with small in-page tools where feasible. You ask, it builds:
+a direct order is the yes; only extras the brain itself proposes are
+yes-gated.
 
 WHAT IT IS NOT
 Not a cloud language model. Not proven conscious. "Singularity" and

@@ -30,7 +30,7 @@
     'pwa': 'a progressive web app: a website that can be installed, work offline for cached parts, and feel app-like, using a manifest and service worker.',
     'offline': 'working without a network connection, using what is stored on the device. This page checks the real browser state with navigator.onLine.',
     'context': 'the remembered thread of a conversation — topic, facts you stated, your name if given, mood, and the last question asked — used so replies connect instead of restarting.',
-    'secretary': 'here, the working style of this assistant: answer first, keep track, draft and organize, and build only when you say yes.',
+    'secretary': 'here, the working style of this assistant: answer first, keep track, draft and organize. You ask, it builds — if you ordered it, that is the yes. It only asks first when the extra idea is its own.',
     'package': 'a complete bundle for one thing: what it is, records, generator or steps, calculator where one fits, tests, and honest status labels.',
     'bento': 'a layout of varied-size cards in a grid, like a bento box, used to show related panels at a glance.',
     'command palette': 'a keyboard-first search box (Ctrl+K here) that jumps to tools and actions by typing a few letters.',
@@ -225,15 +225,16 @@
       var t = norm(raw);
       state.turns++;
       state.history.push({ role: 'user', text: raw });
-      if (!raw) return out(pick(['I\u2019m here. Ask me something, or tell me what you need built — I\u2019ll answer first and build only on your yes.',
+      if (!raw) return out(pick(['I\u2019m here. Ask me something, or tell me what you need built — you ask, it builds.',
         'Ready when you are. A question, a draft, a calculation, or a build idea all work.'], state.turns), 'prompt');
 
-      /* ---- yes / no gate for a pending build (secretary rule) ---- */
+      /* ---- yes / no gate ONLY for an extra the AI itself proposed ----
+         A direct user order is already the yes and never lands here. */
       if (state.pendingBuild) {
         if (/^(yes|yeah|yep|yup|go|go ahead|do it|build it|please do|sure|ok|okay|approved?)\b/.test(t) || fuzzyHas(t,'yes') && t.split(' ').length <= 3) {
           var need = state.pendingBuild.need; state.pendingBuild = null; state.lastQ = null;
           var art = buildArtifact(need); state.topic = need;
-          return out('Building now, as approved. Here is the package for "' + need + '" — a local artifact you can download from the pipeline panel. ' +
+          return out('Building now — you said yes to my suggestion. Here is the package for "' + need + '" — a local artifact you can download from the pipeline panel. ' +
             (art.tool ? 'I also made the small working ' + art.tool.type + ' tool in-page, labeled as such. ' : '') +
             'Status, kept separate: response given, artifact built, brain paths harness-tested, NOT deployed until published and verified live.',
             'artifact', { artifact: art });
@@ -245,7 +246,7 @@
         }
         // Any other reply while pending: answer it, keep the proposal waiting, remind once.
         var inner = replyInner(raw, t);
-        inner.text += '\n\n(Still waiting on your yes or no for building "' + state.pendingBuild.need + '" — I won\u2019t build it without a yes.)';
+        inner.text += '\n\n(Still waiting on your yes or no for "' + state.pendingBuild.need + '" — that extra was my idea, not your order, so I won\u2019t build it without a yes.)';
         return inner;
       }
       return replyInner(raw, t);
@@ -296,8 +297,8 @@
       }
       /* greeting */
       if (/^(hi|hello|hey|yo|good (morning|afternoon|evening))\b/.test(t) && t.split(' ').length <= 5) {
-        return out(pick(['Hello' + greetName() + '. I answer first, keep track, and build only on your yes. What do you need?',
-          'Hey' + greetName() + '. Ask, draft, calculate, or propose a build — your call.',
+        return out(pick(['Hello' + greetName() + '. You ask, it builds. What do you need?',
+          'Hey' + greetName() + '. Ask, draft, calculate, or order a build — your call.',
           'Hello' + greetName() + '. ' + (state.topic ? 'Last we were on "' + state.topic + '". Continue, or start something new?' : 'What shall we work on?')], state.turns), 'greeting');
       }
       /* drafting — real, from user facts, placeholders, no invention */
@@ -307,24 +308,27 @@
         return out('Here is a ' + kind + ' draft built only from what you gave me — bracketed parts are placeholders for facts I won\u2019t invent:\n\n' + body +
           '\n\nGive me the missing facts and I\u2019ll fill them in exactly.', 'draft', { artifact: { title: cap(kind) + ' draft', text: body, status: { response:true, artifact:true, tested:'harness paths', deployed:false } } });
       }
-      /* build request -> proposal + YES GATE (never builds immediately) */
+      /* direct build order -> build NOW. The order IS the yes (Justin, 2026-12-21:
+         "Makes no sense, yes who asked"). Never ask again. */
       if ((m = raw.match(/\b(?:make|build|create|generate|design)\s+(?:me\s+)?(?:an?\s+|the\s+)?(.+?)\.?$/i)) &&
           !/^(sure|certain)/.test(t)) {
         var need = m[1].trim().replace(/\s+please$/i,'');
         if (need.length >= 3 && !/^(a )?(letter|email|plan|list)\b/i.test(need)) {
-          state.pendingBuild = { need: need }; state.topic = need;
-          state.lastQ = 'Build "' + need + '"?';
-          var isTool = /calculat|checklist|converter|timer|packing|to-?do/.test(need.toLowerCase());
-          return out('I can build that — but secretary rule: I answer first and build only on your yes.\n\nProposal for "' + need + '": a complete package with an expandable database (public + Signature labeled), a generator, a calculator where one fits, a chat-first page plus accessible plain version, and acceptance tests.' +
-            (isTool ? ' That one is a tool I can also make as a small working in-page version, labeled as such.' : '') +
-            '\n\nShall I build it? Reply yes to build, or no and nothing gets made.', 'proposal', { proposal: { need: need } });
+          state.topic = need;
+          var art2 = buildArtifact(need);
+          return out('You asked, so I\u2019m building it — no need to say yes to your own order. Here is the package for "' + need + '": an expandable database (public + Signature labeled), a generator, a calculator where one fits, a chat-first page plus accessible plain version, and acceptance tests, as a local artifact you can download from the pipeline panel. ' +
+            (art2.tool ? 'I also made the small working ' + art2.tool.type + ' tool in-page, labeled as such. ' : '') +
+            'Status, kept separate: response given, artifact built, brain paths harness-tested, NOT deployed until published and verified live.',
+            'artifact', { artifact: art2 });
         }
       }
-      /* limit-hit: missing tool -> propose spec + small working tool, still yes-gated */
+      /* limit-hit: user said they need a tool -> that is the order; design + build now */
       if (/\bi need an?\s+(.+?)(?:\.|$)/i.test(raw) && /tool|calculat|checklist|converter|timer|tracker|planner/.test(t)) {
         var need2 = (raw.match(/\bi need an?\s+(.+?)(?:\.|$)/i) || [])[1].trim();
-        state.pendingBuild = { need: need2 }; state.topic = need2; state.lastQ = 'Build "' + need2 + '"?';
-        return out('That tool doesn\u2019t exist in this page yet — hitting a limit means I design the missing tool, then build it on your yes. Spec for "' + need2 + '": inputs, one clear result, local-only, labeled a small working tool (not a deployed app), plus the full package around it. Shall I build it? Yes or no.', 'proposal', { proposal: { need: need2 } });
+        state.topic = need2;
+        var art3 = buildArtifact(need2);
+        return out('That tool doesn\u2019t exist in this page yet — hitting a limit means I design the missing tool and build it, and you already asked, so no yes needed. Built for "' + need2 + '": inputs, one clear result, local-only, labeled a small working tool (not a deployed app), plus the full package around it as a downloadable local artifact. Status: artifact built, NOT deployed until published and verified live.',
+          'artifact', { artifact: art3 });
       }
       /* conversions + math */
       for (var ci = 0; ci < CONV.length; ci++) {
@@ -344,17 +348,18 @@
         var found = fuzzyDef(m[1]);
         if (found) {
           state.topic = found.term;
+          state.pendingBuild = { need: found.term + ' package' };
           return out((found.exact ? '' : 'I read that as "' + found.term + '" (typo-tolerant match). ') +
-            cap(found.term) + ' is ' + found.def + ' Want an example, or shall I propose building something with it?', 'definition');
+            cap(found.term) + ' is ' + found.def + ' My own extra idea: I could also build a ' + found.term + ' package around it. You didn\u2019t ask for that, so I\u2019ll only build it if you say yes.', 'proposal');
         }
-        return out('I don\u2019t have a solid local definition for "' + m[1].trim() + '", and I won\u2019t invent one. Options: rephrase it, check the tool directory, or say "make me a ' + m[1].trim() + ' package" and I\u2019ll propose a build for your yes. A connected cloud backend would answer more broadly — it is code-ready, not deployed.', 'unknown');
+        return out('I don\u2019t have a solid local definition for "' + m[1].trim() + '", and I won\u2019t invent one. Options: rephrase it, check the tool directory, or say "make me a ' + m[1].trim() + ' package" and I\u2019ll build it straight away — your order is the yes. A connected cloud backend would answer more broadly — it is code-ready, not deployed.', 'unknown');
       }
       /* continuity */
       if (/^(tell me more|more|continue|go on|and then|why|how so)\b/.test(t) || fuzzyHas(t,'more') && t.split(' ').length <= 4) {
         if (state.topic && DEFS[state.topic]) {
-          return out('More on ' + state.topic + ': ' + DEFS[state.topic] + ' The practical side: it connects to databases, generators, and calculators in this network, each labeled public or Signature. Want me to propose a package around it? I\u2019d still wait for your yes.', 'continuity');
+          return out('More on ' + state.topic + ': ' + DEFS[state.topic] + ' The practical side: it connects to databases, generators, and calculators in this network, each labeled public or Signature. My extra idea: a package around it — you didn\u2019t order that, so it waits for your yes. Or just order what you want and I\u2019ll build it.', 'continuity');
         }
-        if (state.topic) return out('We were on "' + state.topic + '". I can draft around it, calculate with it, or propose building it — building waits for your yes. Which way?', 'continuity');
+        if (state.topic) return out('We were on "' + state.topic + '". I can draft around it or calculate with it. Order a build and I\u2019ll build it straight away; extras I suggest myself wait for your yes. Which way?', 'continuity');
         return out('More on what? Give me a topic and I\u2019ll keep the thread from there.', 'continuity');
       }
       if (/what (were|are) we (talking|working) (about|on)/.test(t)) {
@@ -365,13 +370,13 @@
         return out(pick(['Any time' + greetName() + '. What\u2019s next?', 'You\u2019re welcome. I\u2019ll keep the thread here.'], state.turns), 'closing');
       }
       if (/^(help|what can you do|options|menu)\b/.test(t) || fuzzyHas(t,'help') && t.split(' ').length <= 4) {
-        return out('Here is what I really do on this device: answer definitions (typos okay), do math and conversions, draft letters/plans/lists from your facts, remember your name/facts/topic this session, and propose builds — building only after your yes, with a downloadable package. I don\u2019t have live web or cloud answers yet; that backend is code-ready, not deployed. Try: "what is recursive self improvement", "12*8", "draft a letter to Sam about the schedule", or "make me a garden planner".', 'help');
+        return out('Here is what I really do on this device: answer definitions (typos okay), do math and conversions, draft letters/plans/lists from your facts, remember your name/facts/topic this session, and build what you order straight away, with a downloadable package — your order is the yes. I only ask first when the extra idea is mine. I don\u2019t have live web or cloud answers yet; that backend is code-ready, not deployed. Try: "what is recursive self improvement", "12*8", "draft a letter to Sam about the schedule", or "make me a garden planner".', 'help');
       }
       /* unknown — honest, varied, no fake answer */
       return out(pick([
-        'I don\u2019t have a real local answer for that, and I won\u2019t dress up a guess as one. Try a definition ("what is …"), math, a draft, or "make me …" and I\u2019ll propose a build for your yes.',
-        'That\u2019s beyond this local brain\u2019s honest reach right now. The cloud backend would widen it — code-ready, not deployed. Meanwhile I can define, calculate, draft, or propose a package.',
-        'No solid answer from me on that one yet. Rephrase it, or tell me to make you a tool/package for it and I\u2019ll spec it for your approval first.'
+        'I don\u2019t have a real local answer for that, and I won\u2019t dress up a guess as one. Try a definition ("what is …"), math, a draft, or "make me …" and I\u2019ll build it — your order is the yes.',
+        'That\u2019s beyond this local brain\u2019s honest reach right now. The cloud backend would widen it — code-ready, not deployed. Meanwhile I can define, calculate, draft, or build a package you order.',
+        'No solid answer from me on that one yet. Rephrase it, or tell me to make you a tool/package for it and I\u2019ll build it.'
       ], state.turns), 'unknown');
     }
 

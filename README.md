@@ -1,6 +1,6 @@
 # The Technological Singularity 2.0
 
-Chat-first secretary AI operating interface. Answers first, builds only on your yes.
+Chat-first secretary AI operating interface. You ask. It builds. A direct order is the yes; it only asks first for extras it suggests itself.
 Local brain on this device now; cloud backend code-ready, not deployed.
 Singularity / self-aware are design labels, not established fact.
 

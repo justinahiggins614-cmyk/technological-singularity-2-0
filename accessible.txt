@@ -4,8 +4,9 @@ By Anonymous of Peace. Free forever. No JavaScript, no login needed.
 WHAT THIS IS
 A chat-first secretary AI operating interface. It answers first, keeps track
 of the conversation, drafts letters/plans/lists from your facts, does math
-and conversions, defines terms (typos okay), and builds packages only after
-you say yes.
+and conversions, defines terms (typos okay), and builds what you order.
+You ask. It builds. If you said make it, that is the yes — it does not ask
+again. It only asks first when the extra idea is its own, not your order.
 
 HONEST LABELS
 - "Singularity" and "self-aware" are design labels, not established fact.
@@ -37,5 +38,5 @@ LINKS (plain text)
 Main 2.0 page: index.html (same folder)
 This text: accessible.txt
 Design preview: design-preview.html
-Live URL after owner approval and copy-in:
+Live URL:
 https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/

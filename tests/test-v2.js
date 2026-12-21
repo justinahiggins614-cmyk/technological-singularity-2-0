@@ -21,27 +21,39 @@ ok('typo single-word definition', /database/i.test(r.text), r.text);
 r = b.reply('what is technological singularity');
 ok('definition + honest hypothesis label', /hypothes/i.test(r.text) && /not.*established/i.test(r.text), r.text);
 
-/* ---------- secretary yes gate (verifier FAIL fixed) ---------- */
+/* ---------- order IS the yes (Justin 2026-12-21: "yes who asked") ---------- */
 b = Brain.createBrain();
 r = b.reply('make me a garden planner');
-ok('make-me-X proposes, does NOT build', r.kind === 'proposal' && !r.artifact && /yes/i.test(r.text), r.kind + ' ' + r.text);
-ok('pending build recorded', b.state().pendingBuild === 'garden planner');
-r = b.reply('yes');
-ok('builds only after yes', r.kind === 'artifact' && !!r.artifact && /garden planner/i.test(r.artifact.text), r.text);
+ok('direct make order builds immediately, no yes question', r.kind === 'artifact' && !!r.artifact && /garden planner/i.test(r.artifact.text) && !/shall i build|reply yes/i.test(r.text), r.kind + ' ' + r.text);
+ok('direct order leaves nothing pending', b.state().pendingBuild === null);
 ok('artifact status: deployed false', r.artifact.status.deployed === false && r.artifact.status.artifact === true);
 b = Brain.createBrain();
-b.reply('generate a recipe organizer');
-r = b.reply('no');
-ok('no-build on no', r.kind === 'cancelled' && !r.artifact && b.state().pendingBuild === null, r.text);
+r = b.reply('build a recipe organizer');
+ok('direct build order builds immediately', r.kind === 'artifact' && !!r.artifact, r.kind + ' ' + r.text);
 b = Brain.createBrain();
-b.reply('make me a packing checklist');
-r = b.reply('yes');
-ok('limit/tool build includes working checklist tool', !!(r.artifact && r.artifact.tool && r.artifact.tool.type === 'checklist'), JSON.stringify(r.artifact && r.artifact.tool));
+r = b.reply('make me a packing checklist');
+ok('direct tool order includes working checklist tool', !!(r.artifact && r.artifact.tool && r.artifact.tool.type === 'checklist'), JSON.stringify(r.artifact && r.artifact.tool));
 b = Brain.createBrain();
 r = b.reply('I need a tip calculator');
-ok('limit-hit proposes missing tool, gated', r.kind === 'proposal' && /spec/i.test(r.text), r.text);
+ok('direct need builds missing tool immediately', r.kind === 'artifact' && !!(r.artifact && r.artifact.tool && r.artifact.tool.type === 'calculator'), r.kind + ' ' + r.text);
+
+/* ---------- yes gate ONLY for AI-proposed extras ---------- */
+b = Brain.createBrain();
+r = b.reply('what is a database');
+ok('AI-proposed extra asks first, does not build', r.kind === 'proposal' && !r.artifact && /my own extra idea/i.test(r.text) && /say yes/i.test(r.text), r.kind + ' ' + r.text);
+ok('AI-proposed extra pending recorded', b.state().pendingBuild === 'database package');
 r = b.reply('yes');
-ok('calculator tool built after yes', !!(r.artifact && r.artifact.tool && r.artifact.tool.type === 'calculator'));
+ok('AI-proposed extra builds after yes', r.kind === 'artifact' && !!r.artifact && /database package/i.test(r.artifact.text), r.text);
+b = Brain.createBrain();
+b.reply('what is entropy');
+r = b.reply('no');
+ok('AI-proposed extra cancelled on no', r.kind === 'cancelled' && !r.artifact && b.state().pendingBuild === null, r.text);
+b = Brain.createBrain();
+b.reply('what is entropy');
+r = b.reply('make me a garden planner');
+ok('direct order overrides pending AI extra, builds now', r.kind === 'artifact' && !!r.artifact && /garden planner/i.test(r.artifact.text), r.kind + ' ' + r.text);
+ok('no build-on-yes wording in page/accessible', !/build on yes|builds only when you say yes|builds only after your yes/i.test(read('index.html') + read('accessible.html') + read('accessible.txt')));
+ok('tagline present: You ask. It builds.', /You ask\. It builds\./.test(read('index.html') + read('accessible.txt')));
 
 /* ---------- drafting, math, conversions ---------- */
 b = Brain.createBrain();

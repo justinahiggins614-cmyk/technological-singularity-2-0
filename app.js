@@ -165,10 +165,10 @@
   }
   renderDb('');
   $('dbSearch').addEventListener('input', function () { renderDb($('dbSearch').value); });
-  /* generator demo — proposal into chat, yes gate there */
+  /* generator — user order into chat, builds immediately (order is the yes) */
   $('genProposeBtn').addEventListener('click', function () {
     var need = $('genNeed').value.trim(); if (!need) return;
-    $('genOut').textContent = 'Proposal sent to chat. Approve with Yes there — nothing builds before that.';
+    $('genOut').textContent = 'Order sent to chat — building now, no second yes needed.';
     document.getElementById('chat').scrollIntoView();
     send('make me a ' + need);
   });
@@ -186,12 +186,12 @@
 
   /* tool directory */
   var TOOLS = [
-    ['Secretary chat','Answer first, build only on yes','#chat','AI'],
+    ['Secretary chat','You ask. It builds.','#chat','AI'],
     ['Definitions','Typo-tolerant local definitions','#workspaces','Research'],
     ['Drafting','Letters, plans, lists from your facts','#chat','File'],
     ['Calculator','Math, percents, conversions','#workspaces','Math'],
     ['Checklist tool','Small working in-page tool','#workspaces','App'],
-    ['Generator','Proposal → yes → package artifact','#workspaces','Generator'],
+    ['Generator','Order → package artifact, built straight away','#workspaces','Generator'],
     ['Database browser','Public vs Signature records, labeled','#workspaces','Database'],
     ['Command palette','Ctrl/⌘+K jump to anything','#top','Interface'],
     ['Execution console','See every local action logged','#status','Status'],
