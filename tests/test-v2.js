@@ -267,7 +267,7 @@ function mockFetch(calls, opts) {
   const rel2 = Brain.matchDatabases({ databases: [['semiconductors','Semiconductors Database','chips',50,'z']] }, ['semiconductor']);
   ok('match: long keyword prefix still matches plural', rel2.total === 1);
   r = await Brain.createBrain().replyAsync('how do I bake sourdough bread', { fetchFn: mockFetch([], { offline: true }) });
-  ok('how-question: real work flow, steps shown, honest offline', /How I got there/.test(r.text) && /Checked files/.test(r.text) && /could not look online/.test(r.text), r.text.slice(0,300));
+  ok('how-question: sourdough recipe steps first, no database dump (17:12 cluster)', /step by step/.test(r.text) && /starter/i.test(r.text) && !/databases match/.test(r.text), r.text.slice(0,300));
   ok('ai-readable: llms.txt + api.json exist', read('llms.txt').includes('technological-singularity-2-0') && JSON.parse(read('api.json')).name.includes('Singularity'));
 
   // Round 2 regressions (independent check 2026-12-21)
@@ -373,6 +373,39 @@ function mockFetch(calls, opts) {
   ok('stress1612: day after Wednesday Thursday', /Thursday/.test(r.text), r.text);
   r = Brain.createBrain().reply('write code to sort a list in Python');
   ok('stress1612: python sort snippet, not list draft', /nums\.sort\(\)/.test(r.text) && !/LIST/.test(r.text), r.text);
+  /* 17:12 stress: direct-answer-before-db-dump cluster, exact prompts */
+  const noDump = txt => !/databases match|Let me work that instead of bouncing|Child Care/.test(txt);
+  const off = { fetchFn: () => Promise.reject(new Error('offline')) };
+  r = await Brain.createBrain().replyAsync('how do I make sourdough bread at home', off);
+  ok('direct1712: sourdough recipe steps first', /^Here is a simple sourdough loaf, step by step/.test(r.text) && /starter/i.test(r.text) && /500g bread flour/.test(r.text) && noDump(r.text), r.text.slice(0,200));
+  r = await Brain.createBrain().replyAsync('what do cats eat', off);
+  ok('direct1712: cats eat meat/taurine direct', /obligate carnivores/.test(r.text) && /taurine/.test(r.text) && noDump(r.text), r.text.slice(0,200));
+  r = await Brain.createBrain().replyAsync('I have 3 boxes of 24 apples and give away 17, how many left', off);
+  ok('direct1712: word-math 3x24-17=55 worked', /3 \u00D7 24 = 72/.test(r.text) && /72 \u2212 17 = 55/.test(r.text) && noDump(r.text), r.text);
+  r = await Brain.createBrain().replyAsync('write JavaScript to add two numbers', off);
+  ok('direct1712: JS add snippet', /function add\(a, b\)/.test(r.text) && /return a \+ b/.test(r.text) && noDump(r.text), r.text);
+  r = await Brain.createBrain().replyAsync('write Python to reverse a string', off);
+  ok('direct1712: Python reverse snippet', /def reverse_string\(s\)/.test(r.text) && /s\[::-1\]/.test(r.text) && noDump(r.text), r.text);
+  r = await Brain.createBrain().replyAsync('convert 100 degrees Fahrenheit to Celsius', off);
+  ok('direct1712: convert 100 degrees Fahrenheit = 37.7778 C', /37\.7778 degrees Celsius/.test(r.text) && noDump(r.text), r.text);
+  r = await Brain.createBrain().replyAsync('blorp zing wizzle', off);
+  ok('direct1712: gibberish honest clarify', /didn.t parse/.test(r.text) && /won.t pretend/.test(r.text) && noDump(r.text), r.text);
+  r = await Brain.createBrain().replyAsync('what is the capitel of France', off);
+  ok('direct1712: capitel typo -> Paris', /capital of France is Paris/.test(r.text) && noDump(r.text), r.text);
+  r = await Brain.createBrain().replyAsync('explain photosyntesis simply', off);
+  ok('direct1712: photosyntesis typo simple answer', /^Photosynthesis, simply/.test(r.text) && /sunlight/.test(r.text) && /oxygen/.test(r.text) && noDump(r.text), r.text.slice(0,200));
+  r = await Brain.createBrain().replyAsync('explain gravity to a child', off);
+  ok('direct1712: gravity to a child, no Child Care dump', /^Gravity, explained simply/.test(r.text) && /pulling force/.test(r.text) && noDump(r.text), r.text.slice(0,200));
+  r = await Brain.createBrain().replyAsync('what is a tip calculator', off);
+  ok('direct1712: tip calculator definition, not build dump', /^A tip calculator is/.test(r.text) && /tip = bill/.test(r.text) && r.kind !== 'artifact' && noDump(r.text), r.text.slice(0,200));
+  r = await Brain.createBrain().replyAsync('build me a tip calculator', off);
+  ok('direct1712: build tip calculator usable formula/example + tool', /Formula: tip = bill/.test(r.text) && /\$60\.00/.test(r.text) && !!r.artifact && r.artifact.tool.type === 'calculator' && noDump(r.text), r.text.slice(0,200));
+  r = await Brain.createBrain().replyAsync('how do I make a monthly budget', off);
+  ok('direct1712: budget steps first', /make a monthly budget, step by step/.test(r.text) && /take-home income/.test(r.text) && noDump(r.text), r.text.slice(0,200));
+  r = await Brain.createBrain().replyAsync('how do I start a vegetable garden', off);
+  ok('direct1712: vegetable garden steps first', /start a vegetable garden, step by step/.test(r.text) && /6\u20138 hours of direct sun/.test(r.text) && noDump(r.text), r.text.slice(0,200));
+  r = await Brain.createBrain().replyAsync('what is consciousness', off);
+  ok('direct1712: consciousness definition first, honest label', /^Consciousness is the state of being aware/.test(r.text) && /not proven conscious/.test(r.text) && noDump(r.text), r.text.slice(0,200));
   console.log(`\nTOTAL: ${pass} passed, ${fail} failed, ${pass + fail} checks`);
   if (fails.length) { console.log('FAILURES:\n' + fails.join('\n')); process.exit(1); }
 })().catch(e => { console.error('HARNESS ERROR', e); process.exit(1); });

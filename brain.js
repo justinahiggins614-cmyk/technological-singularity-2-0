@@ -123,8 +123,8 @@
     [/([\d.]+)\s*(miles?|mi)\s*(?:to|in)\s*(km|kilometers?)\b/, function(v){return [v*1.60934,'km'];}],
     [/([\d.]+)\s*(kg|kilograms?)\s*(?:to|in)\s*(lb|lbs|pounds?)\b/, function(v){return [v*2.20462,'lb'];}],
     [/([\d.]+)\s*(lb|lbs|pounds?)\s*(?:to|in)\s*(kg|kilograms?)\b/, function(v){return [v*0.453592,'kg'];}],
-    [/([\d.]+)\s*(c|celsius)\s*(?:to|in)\s*(f|fahrenheit)\b/, function(v){return [v*9/5+32,'°F'];}],
-    [/([\d.]+)\s*(f|fahrenheit)\s*(?:to|in)\s*(c|celsius)\b/, function(v){return [(v-32)*5/9,'°C'];}],
+    [/([\d.]+)\s*(?:degrees?\s*)?(c|celsius)\s*(?:to|in)\s*(?:degrees?\s*)?(f|fahrenheit)\b/, function(v){return [v*9/5+32,'°F'];}],
+    [/([\d.]+)\s*(?:degrees?\s*)?(f|fahrenheit)\s*(?:to|in)\s*(?:degrees?\s*)?(c|celsius)\b/, function(v){return [(v-32)*5/9,'°C'];}],
     [/([\d.]+)\s*(meters?|m)\s*(?:to|in)\s*(feet|ft)\b/, function(v){return [v*3.28084,'feet'];}],
     [/([\d.]+)\s*(feet|ft)\s*(?:to|in)\s*(meters?|m)\b/, function(v){return [v*0.3048,'meters'];}],
     [/([\d.]+)\s*(liters?|l)\s*(?:to|in)\s*(gallons?|gal)\b/, function(v){return [v*0.264172,'gallons'];}],
@@ -504,13 +504,121 @@
     'united states':'Washington, D.C.','usa':'Washington, D.C.','america':'Washington, D.C.'
   };
   function capitalAnswer(raw) {
-    var t = norm(raw);
+    var t = norm(raw).replace(/\b(capitel|capitol|captial|capitla)\b/g, 'capital');
     var m = t.match(/capital(?: city)? of (?:the )?([a-z ]+?)(?:\?|$)/) ||
             t.match(/what is ([a-z ]+?)(?: s| is)? capital\b/);
     if (!m) return null;
     var country = m[1].trim();
     if (!CAPITALS[country]) return null; /* unknown: async lookup, never a guess */
     return 'The capital of ' + country.replace(/\b\w/g, function (c) { return c.toUpperCase(); }) + ' is ' + CAPITALS[country] + '.';
+  }
+
+  /* Direct-answer gate (hourly 2026-12-21 17:12 stress cluster):
+     everyday how-to / what-is questions get the real answer FIRST,
+     never a database-match dump or engage template. Database matches
+     may follow briefly elsewhere; here the answer stands on its own. */
+  var COMMON_WORDS = {};
+  ('the of and a an to in is you that it he was for on are as with his they i at be this have from or one had by word but not what all were we when your can said there use each which she do how their if will up other about out many then them these so some her would make like him into time has look two more write go see number no way could people my than first water been call who oil its now find long down day did get come made may part over new sound take only little work know place year live me back give most very after thing our just name good sentence man think say great where help through much before line right too mean old any same tell boy follow came want show also around form three small set put end does another well large must big even such because turn here why ask went men read need land different home us move try kind hand picture again change off play spell air away animal house point page letter mother answer found study still learn should world high every near add food between own below country plant last school father keep tree never start city earth eye light thought head under story saw left few while along might close something seem next hard open example begin life always those both paper together got group often run cat dog bread garden budget money gravity child children kid kids science plant plants sun earth moon star stars space black hole holes quantum physics chemistry biology history music art book books story computer code program data network system human body health food cook cooking recipe home house school work job family love time day night morning water fire wind rain snow ocean river mountain animal animals bird fish tree flower color colors red blue green happy sad good bad big small fast slow hot cold new old young triangle triangles circle circles square rectangle times plus minus divided multiply area perimeter radius diameter volume angle angles math number numbers percent total sum difference product equation algebra geometry calculus').split(' ')
+    .forEach(function (w) { COMMON_WORDS[w] = 1; });
+  Object.keys(DEFS).forEach(function (k) { words(k).forEach(function (w) { COMMON_WORDS[w] = 1; }); });
+
+  function directAnswer(raw) {
+    var t = norm(raw), m;
+    /* word math: groups/boxes of N, some removed */
+    if ((m = t.match(/(\d+(?:\.\d+)?)\s+(?:boxes|box|bags|bag|packs|pack|groups|group|crates|crate|shelves|shelf|rows|row)\s+of\s+(\d+(?:\.\d+)?)\b[^.]*?\b(?:give away|gave away|lose|lost|remove|removed|eat|ate|use|used|sell|sold|take away|took away|minus)\s+(\d+(?:\.\d+)?)/))) {
+      var total = parseFloat(m[1]) * parseFloat(m[2]), left = total - parseFloat(m[3]);
+      return 'Worked out: ' + m[1] + ' × ' + m[2] + ' = ' + fmt(total) + ' to start. ' +
+        fmt(total) + ' − ' + m[3] + ' = ' + fmt(left) + '. So ' + fmt(left) + ' are left.';
+    }
+    /* temperature with "degrees" spelled out */
+    if ((m = t.match(/(-?[\d.]+)\s*(?:degrees?\s*)?(fahrenheit|f)\b[^.]*?\b(?:to|in)\s+(?:degrees?\s*)?(celsius|c)\b/)))
+      return m[1] + ' degrees Fahrenheit = (' + m[1] + ' − 32) × 5/9 = ' + fmt((parseFloat(m[1]) - 32) * 5 / 9) + ' degrees Celsius.';
+    if ((m = t.match(/(-?[\d.]+)\s*(?:degrees?\s*)?(celsius|c)\b[^.]*?\b(?:to|in)\s+(?:degrees?\s*)?(fahrenheit|f)\b/)))
+      return m[1] + ' degrees Celsius = ' + m[1] + ' × 9/5 + 32 = ' + fmt(parseFloat(m[1]) * 9 / 5 + 32) + ' degrees Fahrenheit.';
+    /* code snippets: "write JavaScript to add...", "write Python to reverse..." */
+    if (/\b(javascript|js|python|code|function)\b/.test(t) && /\b(add|reverse|sort)\b/.test(t) &&
+        /\b(write|show|give|create|make|code|function|how)\b/.test(t)) {
+      var py = /\bpython\b/.test(t);
+      if (/\bsort\b/.test(t)) return py ?
+        'Here is Python to sort a list:\n\nnums = [5, 2, 9, 1]\nnums.sort()          # in place, ascending\nprint(nums)          # [1, 2, 5, 9]' :
+        'Here is JavaScript to sort a list:\n\nconst nums = [5, 2, 9, 1];\nnums.sort((a, b) => a - b);  // numeric ascending (default sort is text!)\nconsole.log(nums);           // [1, 2, 5, 9]';
+      if (/\breverse\b/.test(t)) return py ?
+        'Here is Python to reverse a string:\n\ndef reverse_string(s):\n    return s[::-1]\n\nprint(reverse_string("hello"))   # olleh' :
+        'Here is JavaScript to reverse a string:\n\nconst reverseString = s => [...s].reverse().join("");\nconsole.log(reverseString("hello"));  // olleh';
+      return py ?
+        'Here is a Python add function:\n\ndef add(a, b):\n    return a + b\n\nprint(add(2, 3))   # 5' :
+        'Here is JavaScript to add two numbers:\n\nfunction add(a, b) {\n  return a + b;\n}\n\nconsole.log(add(2, 3));  // 5';
+    }
+    /* sourdough recipe, steps first */
+    if (/\bsourdough\b/.test(t) && /\b(make|bake|recipe|how|start)\b/.test(t)) {
+      return 'Here is a simple sourdough loaf, step by step:\n' +
+        '1. Starter: you need an active sourdough starter (flour + water, fed daily until it doubles in 4–8 hours). No starter yet? Mix 50g flour + 50g water, feed it the same each day for about a week.\n' +
+        '2. Mix: 500g bread flour, 350g water, 100g active starter, 10g salt. Stir to a shaggy dough, rest 30 minutes.\n' +
+        '3. Knead/fold: stretch and fold the dough every 30 minutes, 3–4 times, until smooth and elastic.\n' +
+        '4. Bulk rise: cover and let it rise at room temperature 4–6 hours, until roughly 50–75% bigger and jiggly.\n' +
+        '5. Shape: turn onto a floured surface, shape into a round loaf, place seam-up in a floured bowl or basket.\n' +
+        '6. Cold proof: cover and refrigerate 8–16 hours (overnight is easiest).\n' +
+        '7. Bake: heat a Dutch oven at 475°F (245°C) for 30 minutes. Turn the loaf in, score the top, bake covered 20 minutes, then uncovered 20–25 minutes until deep golden.\n' +
+        '8. Cool at least 1 hour before slicing, or the crumb turns gummy.\n' +
+        'Tell me your starter situation or flour type and I will adjust the amounts.';
+    }
+    /* what cats eat */
+    if (/\bwhat\b[^.]*\bcats?\b[^.]*\b(eat|feed)\b/.test(t) || /\bfeed\b[^.]*\bcat\b/.test(t)) {
+      return 'Cats are obligate carnivores — they must eat meat. A healthy cat diet is mostly animal protein and fat: good-quality wet or dry cat food made for cats (it has taurine, an amino acid cats cannot make enough of themselves), plus fresh water always available. ' +
+        'Small amounts of cooked plain chicken or fish are fine as a treat. Avoid: chocolate, onions, garlic, grapes/raisins, alcohol, xylitol (birch sugar), cooked bones, and dog food as a staple (it lacks taurine). Milk upsets many adult cats. ' +
+        'Kittens, seniors, and cats with kidney or weight issues need vet-guided food — tell me the cat\u2019s age and I will narrow it down.';
+    }
+    /* photosynthesis, typo-tolerant, simple */
+    if (fuzzyHas(t, 'photosynthesis')) {
+      return 'Photosynthesis, simply: it is how green plants make their own food. A plant takes in sunlight, water from the soil, and carbon dioxide from the air, and turns them into sugar for energy — releasing oxygen as a leftover, which is the oxygen we breathe. ' +
+        'In short: sunlight + water + carbon dioxide → sugar + oxygen. The green pigment chlorophyll in the leaves is what catches the sunlight.';
+    }
+    /* gravity explained simply / to a child — never a Child Care dump */
+    if (/\bgravity\b/.test(t) && /\b(child|kid|simple|simply|explain|what|why|how)\b/.test(t)) {
+      return 'Gravity, explained simply: gravity is an invisible pulling force. Earth is so big that it pulls everything toward its center — that pull is why your feet stay on the ground, why a dropped ball falls down instead of floating away, and why the Moon keeps circling Earth instead of flying off. ' +
+        'Bigger things pull harder: the Sun\u2019s gravity holds all the planets in their orbits. On the Moon, which is smaller, gravity is weaker, so astronauts bounce. ' +
+        'Try it: drop a ball and a feather side by side indoors — the ball lands first only because air slows the feather; gravity pulls on both.';
+    }
+    /* consciousness definition first */
+    if (/\b(what is|define|meaning of|explain)\b[^.]*\bconsciousness\b/.test(t)) {
+      return 'Consciousness is the state of being aware — having subjective experience: seeing colors, feeling pain or joy, thinking, and knowing that you are experiencing these things. It is what being awake and aware feels like from the inside, as opposed to dreamless sleep or a rock, which (as far as we know) experiences nothing. ' +
+        'Honest label: how brain activity becomes experience is still an open scientific question, and whether any AI is conscious is unproven — I am not proven conscious.';
+    }
+    /* tip calculator: definition question vs build order */
+    if (/\bwhat is\b[^.]*\btip calculator\b/.test(t)) {
+      return 'A tip calculator is a small tool that works out how much to tip: you enter the bill amount and a tip percentage (15%, 18%, 20% are common), and it gives the tip and the total. ' +
+        'The math is tip = bill × percentage, total = bill + tip. Example: a $50 bill at 20% → tip = 50 × 0.20 = $10, total = $60. ' +
+        'Want one built? Say "build me a tip calculator" and I will make it — that order is the yes.';
+    }
+    /* monthly budget steps first */
+    if (/\bbudget\b/.test(t) && /\b(make|start|monthly|how|create|plan)\b/.test(t) && (/^how\b/.test(t) || !/^(make|build|create|generate|design)\b/.test(t))) {
+      return 'Here is how to make a monthly budget, step by step:\n' +
+        '1. Add up your monthly take-home income (after tax) — every source.\n' +
+        '2. List fixed bills: rent/mortgage, utilities, insurance, subscriptions, minimum debt payments.\n' +
+        '3. Estimate flexible spending from last month: groceries, gas, eating out, fun.\n' +
+        '4. Give every dollar a job: income − bills − flexible − savings should equal zero. A common starting split is 50% needs / 30% wants / 20% savings and extra debt payoff — adjust to your real numbers.\n' +
+        '5. Track weekly, not just monthly: check actual spending against the plan every week and move money between categories before a category runs dry.\n' +
+        '6. Automate savings on payday, even a small amount, so it happens before spending.\n' +
+        'Give me your income and main bills and I will run your actual numbers.';
+    }
+    /* vegetable garden steps first */
+    if (/\bvegetable garden\b/.test(t) || (/\bgarden\b/.test(t) && /\bstart|begin|grow\b/.test(t) && /\bvegetable|veggie|food\b/.test(t))) {
+      return 'Here is how to start a vegetable garden, step by step:\n' +
+        '1. Pick the spot: the sunniest place you have — most vegetables need 6–8 hours of direct sun — near a water source.\n' +
+        '2. Start small: one raised bed about 4×8 feet, or a few large pots, beats a huge plot you cannot keep up with.\n' +
+        '3. Soil: fill with loose, rich soil mixed with compost; vegetables are hungry. Avoid walking on the bed so the soil stays loose.\n' +
+        '4. Choose easy first crops for your season: lettuce, radishes, beans, zucchini, and tomatoes (after last frost) are forgiving. Check your local last-frost date before planting tender crops outside.\n' +
+        '5. Plant by the seed packet: spacing and depth matter more than anything fancy. Water well right after planting.\n' +
+        '6. Water deeply 2–3 times a week (more in heat), mulch around plants to hold moisture and block weeds, and check every few days for pests.\n' +
+        '7. Harvest often — picking beans, zucchini, and lettuce encourages the plant to make more.\n' +
+        'Tell me your city or zone and what you like to eat, and I will pick exact crops and dates.';
+    }
+    /* gibberish: several words, none of them known English — clarify honestly */
+    var ws = words(t);
+    if (ws.length >= 3 && !/\d/.test(t) && ws.every(function (w) { return !COMMON_WORDS[w]; })) {
+      return 'Honest answer: that didn\u2019t parse for me \u2014 I don\u2019t recognize those words, so I won\u2019t pretend I understood or invent a meaning. If that was a typo, a name, or another language, tell me a little more — or try a plain question like "what is entropy", a calculation like 15% of 240, or an order like "make me a garden planner", and I will work it for real.';
+    }
+    return null;
   }
 
   function createBrain(saved) {
@@ -660,6 +768,22 @@
 
     function replyInner(raw, t) {
       var m;
+      /* direct-answer cluster first: answer before any database dump */
+      var direct = directAnswer(raw);
+      if (direct) { state.topic = raw.slice(0, 60); return out(direct, 'answer'); }
+      if (/\b(build|make|create|generate|design)\b[^.]*\btip calculator\b/.test(t) || /\bi need an? tip calculator\b/.test(t)) {
+        state.topic = 'tip calculator';
+        var tipArt = buildArtifact('tip calculator');
+        var tipText = 'Built — here is a usable tip calculator right in this answer:\n' +
+          'Formula: tip = bill \u00D7 (tip percent \u00F7 100); total = bill + tip; per person = total \u00F7 people.\n' +
+          'Example: bill $50, tip 20%, split by 2 \u2192 tip = 50 \u00D7 0.20 = $10.00; total = $60.00; per person = $30.00.\n' +
+          'Quick table on a $50 bill: 15% = $7.50 tip ($57.50 total) \u00B7 18% = $9.00 ($59.00) \u00B7 20% = $10.00 ($60.00) \u00B7 25% = $12.50 ($62.50).\n' +
+          'Give me a bill amount, a percent, and how many people, and I will run your exact numbers. ' +
+          'I also made the small working calculator tool in-page and the package around it as a local artifact (download in the pipeline panel). ' +
+          'Status, kept separate: response given, artifact built, brain paths harness-tested, NOT deployed until published and verified live.';
+        tipArt.text += '\n\n' + tipText;
+        return out(tipText, 'artifact', { artifact: tipArt });
+      }
       /* identity / honesty */
       if (fuzzyHas(t,'backend') || /cloud|model|are you (an? )?(ai|llm|conscious|alive|self aware|sentient)/.test(t) || fuzzyHas(t,'conscious')) {
         return out('Honest answer: right now I am the local Singularity 2.0 brain running on this device — fuzzy intent matching, context memory, deterministic tools, and drafting from your facts. I am not a cloud language model and not proven conscious; "singularity" and "self-aware" are design labels, not established fact. The cloud backend is code-ready but NOT deployed: it needs the owner\u2019s Cloudflare deploy with the provider key stored as an encrypted server-side secret. No key ever goes in this page, and I will not fake a cloud answer.', 'honest');
@@ -1001,7 +1125,8 @@
         /* On-device answers first: capital/joke/translate/summarize/
            compound interest never become a database-match dump. */
         var mathExpr0 = t.replace(/^(what is|whats|calculate|compute|solve|how much is)\s+/,'').replace(/\?+$/,'').trim();
-        if (capitalAnswer(raw) || jokeAnswer(t) || translateAnswer(raw) || summarizeAnswer(raw) ||
+        if (directAnswer(raw) || /\b(build|make|create|generate|design)\b[^.]*\btip calculator\b/.test(t) ||
+            capitalAnswer(raw) || jokeAnswer(t) || translateAnswer(raw) || summarizeAnswer(raw) ||
             (/compound/.test(t) && /interest/.test(t)) || formulaAnswer(raw) || wordMathAnswer(raw) ||
             (/^[\d\s+\-*/().%x^]+$/.test(mathExpr0) && /\d/.test(mathExpr0) && /[+\-*/x^%]/.test(mathExpr0)) ||
             /\d\s*%\s*of\s*\d/.test(t) || /divid\w*\s+by\s+zero/.test(t) ||
@@ -1048,7 +1173,7 @@
   var api = { createBrain: createBrain, DEFS: DEFS, lev: lev, fuzzyHas: fuzzyHas, fuzzyDef: fuzzyDef,
               version: '2.0.1', PRIVACY_LINE: PRIVACY_LINE, URLS: URLS,
               SEMICONDUCTOR_SUBSTITUTES: SEMICONDUCTOR_SUBSTITUTES, SUBJECT_PROFILE: SUBJECT_PROFILE, subjectRouteNote: subjectRouteNote, shapeMathAnswer: shapeMathAnswer, keywordsOf: keywordsOf,
-              matchDatabases: matchDatabases, _resetIndexCache: function () { indexCache = null; }, author: 'Anonymous of Peace', definitions: Object.keys(DEFS) };
+              matchDatabases: matchDatabases, directAnswer: directAnswer, _resetIndexCache: function () { indexCache = null; }, author: 'Anonymous of Peace', definitions: Object.keys(DEFS) };
   if (typeof module !== 'undefined' && module.exports) module.exports = api;
   global.SingularityBrain = api;
 })(typeof window !== 'undefined' ? window : globalThis);
