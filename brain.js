@@ -259,7 +259,14 @@
     if (!/times|multiply|area|circumference|perimeter|product|inscribed|circumscribed/.test(t) &&
         !/^(triangles?|circles?|squares?|rectangles?)\b/.test(t)) return null;
     var nums = (String(raw).match(/\d+(?:\.\d+)?/g) || []).map(Number);
-    var base = nums[0] || 6, height = nums[1] || 4, radius = nums[2] || 3;
+    function labeled(label){ var mm=String(raw).match(new RegExp(label+'\\s*(?:=|is)?\\s*(\\d+(?:\\.\\d+)?)','i')); return mm?Number(mm[1]):null; }
+    var base = labeled('base'), height = labeled('height'), radius = labeled('radius');
+    var used = [base,height,radius].filter(function(v){return v!==null;});
+    var rest = nums.filter(function(n){ return used.indexOf(n)<0; });
+    if (base===null && /triangle/.test(t)) base = rest.shift() || 6;
+    if (height===null && /triangle/.test(t)) height = rest.shift() || 4;
+    if (radius===null && /circle/.test(t)) radius = rest.shift() || 3;
+    base = base||6; height = height||4; radius = radius||3;
     var tri = 0.5 * base * height, cir = Math.PI * radius * radius, circ = 2 * Math.PI * radius;
     var text = 'Triangle times circle — here is the real math.\n' +
       'Triangle area = \u00BD \u00D7 base \u00D7 height. Circle area = \u03C0r\u00B2. Circumference = 2\u03C0r.\n' +
@@ -272,6 +279,59 @@
       'Give me your exact numbers and I will run those instead.';
     return { text: text, tool: { type: 'shape-calculator', title: 'Triangle \u00D7 Circle calculator',
       base: base, height: height, radius: radius } };
+  }
+
+  /* Creative: poem/haiku/story actually written, varied by topic seed. */
+  function creativeAnswer(raw) {
+    var t = norm(raw);
+    var m = t.match(/\b(poem|haiku|story|song|verse)\b(?:\s+about|\s+for|\s+on)?\s*(.*)$/);
+    if (!/\b(write|draft|compose|make|give|tell)\b/.test(t) || !m) return null;
+    var form = m[1], topic = (m[2]||'').replace(/^(my|the|a|an)\s+/,'').replace(/[?.!]+$/,'').trim() || 'the quiet hours';
+    var seed = 0; for (var i=0;i<topic.length;i++) seed = (seed*31 + topic.charCodeAt(i)) >>> 0;
+    function pickN(arr, n){ return arr[(seed + n*7) % arr.length]; }
+    var T = topic;
+    var text;
+    if (form === 'haiku') {
+      text = 'Here is a haiku about ' + T + ':\n\n' +
+        pickN(['Soft light on the sill','Rain taps the window','Morning holds its breath','Dust turns in the sun'],0) + '\n' +
+        T + ' ' + pickN(['waits beside the door','keeps the small hours warm','answers without words','rests where the heart is'],1) + '\n' +
+        pickN(['and the day begins','and nothing is lost','and home is a sound','and time walks softly'],2) + '.';
+    } else if (form === 'story') {
+      text = 'Here is a short story about ' + T + ':\n\nOn the morning the ' + T + ' changed everything, nobody noticed at first. ' +
+        'It began small — a sound at the door, a light left on — and by evening the whole house had rearranged itself around it. ' +
+        '"We go on," someone said, and they did: one honest step, then another, until the road that looked closed turned out to be the way home.\n\n' +
+        'Want it longer, funnier, or with names and a place? Give me those and I will rewrite it.';
+    } else {
+      text = 'Here is a poem about ' + T + ':\n\n' +
+        'You came in ' + pickN(['quiet as weather','bright as a struck match','soft as first snow','steady as a heartbeat'],0) + ',\n' +
+        T + ', and the room learned your name.\n' +
+        pickN(['The floor remembers your footsteps,','The window keeps your silhouette,','The evening leans toward your breathing,','The house hums a lower, kinder tune,'],1) + '\n' +
+        'and nothing here is quite the same.\n\n' +
+        'If love is just attention, paid daily,\n' +
+        'then ' + T + ', you are rich beyond measure —\n' +
+        pickN(['a small sun with a heartbeat,','a guard at the gate of ordinary days,','a friend who never checks the clock,','a treasure that follows me home,'],2) + '\n' +
+        'and every day with you is treasure.\n\n' +
+        'Want another verse, a name worked in, or a funnier one? Say the word.';
+    }
+    return { text: text, form: form, topic: topic };
+  }
+  /* Word math: percent, fractions of, simple word arithmetic. */
+  function wordMathAnswer(raw) {
+    var t = norm(raw).replace(/\?+$/,'');
+    var m;
+    if ((m = t.match(/(\d+(?:\.\d+)?)\s*(?:percent|%)\s+of\s+(\d+(?:\.\d+)?)/)))
+      return m[1] + ' percent of ' + m[2] + ' = ' + m[1] + '/100 × ' + m[2] + ' = ' + fmt(parseFloat(m[1])/100*parseFloat(m[2])) + '.';
+    if ((m = t.match(/\b(half|quarter|third|double|twice)\s+(?:of\s+)?(\d+(?:\.\d+)?)/))) {
+      var f = {half:0.5,quarter:0.25,third:1/3,double:2,twice:2}[m[1]];
+      return m[1] + ' of ' + m[2] + ' = ' + fmt(f*parseFloat(m[2])) + '.';
+    }
+    if ((m = t.match(/(\d+(?:\.\d+)?)\s+(plus|minus|times|multiplied by|divided by)\s+(\d+(?:\.\d+)?)/))) {
+      var a=parseFloat(m[1]), b=parseFloat(m[3]);
+      var v = m[2]==='plus'?a+b:m[2]==='minus'?a-b:m[2]==='divided by'?(b===0?null:a/b):a*b;
+      if (v===null) return 'Division by zero has no answer — that one is honestly undefined.';
+      return m[1] + ' ' + m[2] + ' ' + m[3] + ' = ' + fmt(v) + '.';
+    }
+    return null;
   }
 
   function createBrain(saved) {
@@ -467,6 +527,12 @@
           'Hey' + greetName() + '. Ask, draft, calculate, or order a build — your call.',
           'Hello' + greetName() + '. ' + (state.topic ? 'Last we were on "' + state.topic + '". Continue, or start something new?' : 'What shall we work on?')], state.turns), 'greeting');
       }
+      /* creative + word math: actually do it, never dead-end */
+      var creative = creativeAnswer(raw);
+      if (creative) { state.topic = creative.form + ' about ' + creative.topic;
+        return out(creative.text, 'creative', { artifact: { title: cap(creative.form) + ' about ' + creative.topic, text: creative.text, status: { response:true, artifact:true, tested:'harness paths', deployed:false } } }); }
+      var wm = wordMathAnswer(raw);
+      if (wm) return out(wm, 'math');
       /* drafting — real, from user facts, placeholders, no invention */
       if (/\b(write|draft|compose)\b/.test(t) && (fuzzyHas(t,'letter') || fuzzyHas(t,'email') || fuzzyHas(t,'plan') || fuzzyHas(t,'list'))) {
         var kind = fuzzyHas(t,'plan') ? 'plan' : fuzzyHas(t,'list') ? 'list' : (fuzzyHas(t,'email') ? 'email' : 'letter');

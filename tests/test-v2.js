@@ -256,6 +256,18 @@ function mockFetch(calls, opts) {
   ok('app: shape calculator mounted', app.includes('shape-calculator'));
   ok('ai-readable: llms.txt + api.json exist', read('llms.txt').includes('technological-singularity-2-0') && JSON.parse(read('api.json')).name.includes('Singularity'));
 
+  // Round 2 regressions (independent check 2026-12-21)
+  r = Brain.createBrain().reply('area of triangle base 6 height 4');
+  ok('round2: triangle area word problem', r.kind==='math' && /= 12/.test(r.text), r.text.slice(0,200));
+  r = Brain.createBrain().reply('area of circle radius 7');
+  ok('round2: circle radius parsed as radius', /radius 7/.test(r.text) && /153\.94/.test(r.text), r.text.slice(0,200));
+  r = Brain.createBrain().reply('write me a poem about my dog');
+  ok('round2: poem actually written', r.kind==='creative' && /poem about dog/.test(r.text) && !/beyond.*reach|honest reach/.test(r.text), r.text.slice(0,200));
+  r = Brain.createBrain().reply('draft a haiku about rain');
+  ok('round2: haiku actually written', r.kind==='creative' && /haiku about rain/.test(r.text), r.text.slice(0,200));
+  r = Brain.createBrain().reply('what is 15 percent of 240');
+  ok('round2: percent word math', r.kind==='math' && /= 36/.test(r.text), r.text);
+
   console.log(`\nTOTAL: ${pass} passed, ${fail} failed, ${pass + fail} checks`);
   if (fails.length) { console.log('FAILURES:\n' + fails.join('\n')); process.exit(1); }
 })().catch(e => { console.error('HARNESS ERROR', e); process.exit(1); });
