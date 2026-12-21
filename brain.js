@@ -65,7 +65,7 @@
     }
     return d[m][n];
   }
-  function norm(s) { return String(s||'').toLowerCase().replace(/[^a-z0-9\s+\-*/().%]/g,' ').replace(/\s+/g,' ').trim(); }
+  function norm(s) { return String(s||'').toLowerCase().replace(/\u00d7/g,'*').replace(/\u00f7/g,'/').replace(/\u2212/g,'-').replace(/[^a-z0-9\s+\-*/().%]/g,' ').replace(/\s+/g,' ').trim(); }
   function words(s) { return norm(s).split(' ').filter(Boolean); }
   /* Fuzzy keyword check: true if any word in text is within edit distance
      (1 for short words, 2 for long) of target, or text contains target. */
@@ -321,6 +321,25 @@
     var m, nums = (t.match(/\d+(?:\.\d+)?/g)||[]).map(Number);
     if ((m = t.match(/(?:square root|sqrt)\s*(?:of\s*)?(\d+(?:\.\d+)?)/)))
       return 'Square root of ' + m[1] + ' = ' + fmt(Math.sqrt(parseFloat(m[1]))) + ' (because ' + fmt(Math.sqrt(parseFloat(m[1]))) + ' × itself = ' + m[1] + ').';
+    /* Typo-tolerant square root: "sqaure root of 81", "srt of 81". */
+    if ((m = t.match(/([a-z]+)\s+root\s+(?:of\s+)?(\d+(?:\.\d+)?)/)) && lev(m[1], 'square') <= 2)
+      return 'Square root of ' + m[2] + ' = ' + fmt(Math.sqrt(parseFloat(m[2]))) + ' (because ' + fmt(Math.sqrt(parseFloat(m[2]))) + ' \u00D7 itself = ' + m[2] + '). I read "' + m[1] + ' root" as square root.';
+    if ((m = t.match(/\b([a-z]{3,5})\s+(?:of\s+)(\d+(?:\.\d+)?)/)) && lev(m[1], 'sqrt') <= 1)
+      return 'Square root of ' + m[2] + ' = ' + fmt(Math.sqrt(parseFloat(m[2]))) + '. I read "' + m[1] + '" as sqrt.';
+    /* Compound interest with the user's own numbers: A = P(1 + r/n)^(nt). */
+    if (/compound/.test(t) && /interest/.test(t)) {
+      var rateM = t.match(/(\d+(?:\.\d+)?)\s*(?:%|percent)/);
+      var yearsM = t.match(/(\d+(?:\.\d+)?)\s*(?:years?|yrs?)\b/);
+      var freq = /monthly/.test(t) ? 12 : /quarterly/.test(t) ? 4 : /daily/.test(t) ? 365 : /semi-?annually|twice a year/.test(t) ? 2 : 1;
+      var freqWord = freq === 12 ? 'monthly' : freq === 4 ? 'quarterly' : freq === 365 ? 'daily' : freq === 2 ? 'semi-annually' : 'annually';
+      var restNums = nums.filter(function (n) { return (!rateM || n !== parseFloat(rateM[1])) && (!yearsM || n !== parseFloat(yearsM[1])); });
+      if (rateM && yearsM && restNums.length) {
+        var P = restNums[0], rate = parseFloat(rateM[1]) / 100, yrs = parseFloat(yearsM[1]);
+        var A = P * Math.pow(1 + rate / freq, freq * yrs);
+        return 'Compound interest: A = P(1 + r/n)^(nt) with P = ' + fmt(P) + ', r = ' + rateM[1] + '% a year, n = ' + freq + ' (' + freqWord + '), t = ' + fmt(yrs) + ' years. A = ' + fmt(P) + '(1 + ' + rate + '/' + freq + ')^(' + freq + '\u00D7' + fmt(yrs) + ') = ' + A.toFixed(2) + '. So the interest earned is ' + (A - P).toFixed(2) + ' on top of your ' + fmt(P) + '.';
+      }
+      return 'Compound interest formula: A = P(1 + r/n)^(nt) \u2014 P is the starting amount, r the yearly rate as a decimal, n how often it compounds each year, t the years. Give me your numbers like "compound interest on 1000 at 5% for 3 years" and I will run them exactly.';
+    }
     if ((m = t.match(/solve\s+([a-z])\s*([+-])\s*(\d+(?:\.\d+)?)\s*=\s*(\d+(?:\.\d+)?)/))) {
       var v = m[2]==='+' ? parseFloat(m[4])-parseFloat(m[3]) : parseFloat(m[4])+parseFloat(m[3]);
       return 'Solve ' + m[1] + ' ' + m[2] + ' ' + m[3] + ' = ' + m[4] + ': move ' + m[3] + ' to the other side → ' + m[1] + ' = ' + m[4] + (m[2]==='+'?' − ':' + ') + m[3] + ' = ' + fmt(v) + '. Check: ' + fmt(v) + ' ' + m[2] + ' ' + m[3] + ' = ' + m[4] + '.';
@@ -405,6 +424,93 @@
       return m[1] + ' ' + m[2] + ' ' + m[3] + ' = ' + fmt(v) + '.';
     }
     return null;
+  }
+
+
+  /* Everyday routes that must never fall into engage boilerplate:
+     joke, phrasebook translation, extractive summary, capitals. */
+  var JOKES = [
+    'Why did the scarecrow win an award? Because he was outstanding in his field.',
+    'Why do scientists not trust atoms? Because they make up everything.',
+    'What do you call a fish without eyes? A fsh.',
+    'I would tell you a UDP joke, but you might not get it \u2014 and I would never know.',
+    'Why did the math book look so sad? Because it had too many problems.'
+  ];
+  function jokeAnswer(t) {
+    if (!/\bjokes?\b/.test(t) || !/\b(tell|give|say|make|another|funny)\b/.test(t)) return null;
+    return true;
+  }
+  var PHRASEBOOK = {
+    'hello': { spanish: 'hola', french: 'bonjour', german: 'Hallo' },
+    'hi': { spanish: 'hola', french: 'salut', german: 'Hallo' },
+    'thank you': { spanish: 'gracias', french: 'merci', german: 'danke' },
+    'thanks': { spanish: 'gracias', french: 'merci', german: 'danke' },
+    'goodbye': { spanish: 'adi\u00F3s', french: 'au revoir', german: 'auf Wiedersehen' },
+    'bye': { spanish: 'adi\u00F3s', french: 'au revoir', german: 'tsch\u00FCss' },
+    'please': { spanish: 'por favor', french: "s'il vous pla\u00EEt", german: 'bitte' },
+    'yes': { spanish: 's\u00ED', french: 'oui', german: 'ja' },
+    'no': { spanish: 'no', french: 'non', german: 'nein' },
+    'good morning': { spanish: 'buenos d\u00EDas', french: 'bonjour', german: 'guten Morgen' },
+    'good night': { spanish: 'buenas noches', french: 'bonne nuit', german: 'gute Nacht' },
+    'how are you': { spanish: '\u00BFc\u00F3mo est\u00E1s?', french: 'comment allez-vous ?', german: 'wie geht es dir?' },
+    'excuse me': { spanish: 'perd\u00F3n', french: 'excusez-moi', german: 'Entschuldigung' },
+    'i love you': { spanish: 'te quiero', french: "je t'aime", german: 'ich liebe dich' },
+    'where is the bathroom': { spanish: '\u00BFd\u00F3nde est\u00E1 el ba\u00F1o?', french: 'o\u00F9 sont les toilettes ?', german: 'wo ist die Toilette?' }
+  };
+  function translateAnswer(raw) {
+    var t = norm(raw);
+    var m = t.match(/how do you say (.+?) in (spanish|french|german)\b/) ||
+            t.match(/translate (.+?) (?:in)?to (spanish|french|german)\b/) ||
+            t.match(/(.+?) in (spanish|french|german)\b/);
+    if (!m && !/\btranslate\b/.test(t)) return null;
+    if (!m) return 'I can translate a small phrasebook on this device \u2014 hello, thank you, goodbye, please, yes, no, good morning, good night, how are you, excuse me \u2014 into Spanish, French, or German. Try "translate hello to Spanish". Honest limit: full translation needs the cloud backend, which is code-ready, not deployed; I will not fake it.';
+    var phrase = m[1].replace(/^(the word|the phrase)\s+/, '').replace(/[?.!]+$/, '').trim();
+    var lang = m[2], entry = PHRASEBOOK[phrase];
+    if (entry) return '"' + phrase + '" in ' + cap(lang) + ' is "' + entry[lang] + '".';
+    return 'Honest limit: my on-device phrasebook does not have "' + phrase + '" \u2014 it covers hello, thank you, goodbye, please, yes, no, good morning, good night, how are you, and a few more, in Spanish, French, and German. Full translation needs the cloud backend (code-ready, not deployed), so I will not invent a translation.';
+  }
+  function summarizeAnswer(raw) {
+    var m = String(raw || '').match(/^\s*(?:please\s+)?summar(?:ize|ise|y)(?:\s+this)?\s*[:\-]?\s*([\s\S]*)$/i);
+    if (!m) return null;
+    var text = (m[1] || '').trim();
+    if (text.length < 25) return 'Paste the text right after "summarize:" and I will condense it here on your device \u2014 extractive summary, your own sentences, nothing sent anywhere.';
+    var sentences = text.replace(/\s+/g, ' ').match(/[^.!?]+[.!?]+["')\]]*|[^.!?]+$/g) || [text];
+    sentences = sentences.map(function (x) { return x.trim(); }).filter(Boolean);
+    if (sentences.length <= 3) return 'Summary (your text, condensed): ' + sentences.join(' ');
+    var stop = { the:1, a:1, an:1, and:1, or:1, of:1, to:1, in:1, is:1, was:1, were:1, it:1, that:1, this:1, with:1, for:1, on:1, as:1, are:1, be:1, by:1, at:1, from:1, had:1, has:1, have:1, not:1, but:1, they:1, he:1, she:1, we:1, you:1, i:1 };
+    var freq = {};
+    words(text).forEach(function (w) { if (!stop[w] && w.length > 2) freq[w] = (freq[w] || 0) + 1; });
+    var scored = sentences.map(function (sent, i) {
+      var sc = 0; words(sent).forEach(function (w) { sc += freq[w] || 0; });
+      return { sent: sent, i: i, sc: sc / Math.max(1, words(sent).length) };
+    });
+    var keep = Math.min(3, Math.ceil(sentences.length / 3));
+    var chosen = scored.slice().sort(function (a, b) { return b.sc - a.sc; }).slice(0, keep)
+      .sort(function (a, b) { return a.i - b.i; });
+    return 'Summary of your ' + sentences.length + ' sentences, extractive \u2014 the key sentences in your own words:\n' +
+      chosen.map(function (c) { return '- ' + c.sent; }).join('\n');
+  }
+  var CAPITALS = {
+    'france':'Paris','germany':'Berlin','italy':'Rome','spain':'Madrid','portugal':'Lisbon',
+    'united kingdom':'London','uk':'London','england':'London','scotland':'Edinburgh','wales':'Cardiff',
+    'ireland':'Dublin','netherlands':'Amsterdam','belgium':'Brussels','switzerland':'Bern (de facto)',
+    'austria':'Vienna','poland':'Warsaw','greece':'Athens','turkey':'Ankara','russia':'Moscow',
+    'ukraine':'Kyiv','sweden':'Stockholm','norway':'Oslo','denmark':'Copenhagen','finland':'Helsinki',
+    'iceland':'Reykjavik','canada':'Ottawa','mexico':'Mexico City','brazil':'Brasilia',
+    'argentina':'Buenos Aires','chile':'Santiago','peru':'Lima','colombia':'Bogota',
+    'china':'Beijing','japan':'Tokyo','india':'New Delhi','pakistan':'Islamabad',
+    'australia':'Canberra','new zealand':'Wellington','egypt':'Cairo','nigeria':'Abuja',
+    'kenya':'Nairobi','south africa':'Pretoria (administrative capital)',
+    'united states':'Washington, D.C.','usa':'Washington, D.C.','america':'Washington, D.C.'
+  };
+  function capitalAnswer(raw) {
+    var t = norm(raw);
+    var m = t.match(/capital(?: city)? of (?:the )?([a-z ]+?)(?:\?|$)/) ||
+            t.match(/what is ([a-z ]+?)(?: s| is)? capital\b/);
+    if (!m) return null;
+    var country = m[1].trim();
+    if (!CAPITALS[country]) return null; /* unknown: async lookup, never a guess */
+    return 'The capital of ' + country.replace(/\b\w/g, function (c) { return c.toUpperCase(); }) + ' is ' + CAPITALS[country] + '.';
   }
 
   function createBrain(saved) {
@@ -610,6 +716,51 @@
           'Hey' + greetName() + '. Ask, draft, calculate, or order a build — your call.',
           'Hello' + greetName() + '. ' + (state.topic ? 'Last we were on "' + state.topic + '". Continue, or start something new?' : 'What shall we work on?')], state.turns), 'greeting');
       }
+      /* everyday routes before anything generic: joke / translate /
+         summarize / capital / bye / yes / gibberish / emoji */
+      if (jokeAnswer(t)) return out(pick(JOKES, state.turns), 'joke');
+      var translated = translateAnswer(raw);
+      if (translated) return out(translated, 'translate');
+      var summary = summarizeAnswer(raw);
+      if (summary) return out(summary, 'summary');
+      var capital = capitalAnswer(raw);
+      if (capital) return out(capital, 'answer');
+      if (/^(bye|goodbye|see you|good night|gtg|later)\b/.test(t) && t.split(' ').length <= 5)
+        return out(pick(['Bye' + greetName() + ' \u2014 I\u2019ll keep the thread' + (state.topic ? ' on "' + state.topic + '"' : '') + ' right here for when you come back.',
+          'See you' + greetName() + '. Anything you asked stays on this device.'], state.turns), 'closing');
+      if (/^(yes|yeah|yep|sure|ok|okay)$/.test(t))
+        return out('Yes to what, exactly? Nothing is on offer from me right now \u2014 give me the thing itself (a question, a calculation, a build order) and I\u2019ll do it straight away.', 'clarify');
+      if (/^(no|nope|nah|not really)$/.test(t))
+        return out(state.topic ? 'Alright, not that route. We can leave "' + state.topic + '" there, or take it a different way \u2014 your call.' : 'Alright. What would you rather do instead?', 'clarify');
+      if (!/[a-z0-9]/i.test(raw))
+        return out('Right back at you. Ask me something, give me numbers, or order a build \u2014 you ask, it builds.', 'greeting');
+      if (/^(asdf|qwerty|zxcv|asdfgh|qwertz|blah+|hmm+|uh+|um+)[a-z ]*$/.test(t) ||
+          (t.split(' ').length >= 2 && t.split(' ').every(function (w) { return w.length >= 3 && !/[aeiou]/.test(w); })))
+        return out('That one didn\u2019t parse for me \u2014 no harm. Try a question like "what is entropy", a calculation like 15% of 240, or an order like "make me a garden planner", and I\u2019ll work it for real.', 'clarify');
+      /* curated knowledge + everyday facts: answer first, never engage */
+      if (/semiconductor/.test(t) && /substitut|alternative|replac|instead|without/.test(t) && !/^(make|build|create|generate|design)\b/.test(t)) {
+        var semi = ['Short honest answer: there is no drop-in substitute for a modern semiconductor chip. Partial substitutes, each with its real limit:'];
+        SEMICONDUCTOR_SUBSTITUTES.forEach(function (o, i) { semi.push((i+1) + '. ' + o[0] + ' — replaces: ' + o[1] + '. Honest limit: ' + o[2] + '.'); });
+        return out(semi.join('\n'), 'answer');
+      }
+      if (/divid\w*\s+by\s+zero|\/\s*0\b/.test(t))
+        return out('Division by zero is undefined — there is no number that multiplied by 0 gives back your starting number, so I won\u2019t invent one. Give me a non-zero divisor and I\u2019ll run it exactly.', 'math');
+      if ((m = t.match(/day (?:comes )?(after|before) (monday|tuesday|wednesday|thursday|friday|saturday|sunday)/))) {
+        var days = ['monday','tuesday','wednesday','thursday','friday','saturday','sunday'];
+        var di = (days.indexOf(m[2]) + (m[1] === 'after' ? 1 : 6)) % 7;
+        return out('The day ' + m[1] + ' ' + cap(m[2]) + ' is ' + cap(days[di]) + '.', 'answer');
+      }
+      if (/\b(list|name|give)\b.*\b(three|3)\b.*\bcolou?rs?\b/.test(t))
+        return out('Three colors: red, blue, and green — the primary colors of light; mix red and green light and you get yellow.', 'answer');
+      if (/\bcode\b|\bfunction\b/.test(t) && /\b(sort|reverse|add)\b/.test(t)) {
+        var py = /python/.test(t);
+        if (/sort/.test(t)) return out(py ? 'Here is Python to sort a list:\n\nnums = [5, 2, 9, 1]\nnums.sort()          # in place, ascending\nprint(nums)          # [1, 2, 5, 9]\n# sorted(nums, reverse=True) gives a new list, descending.' :
+          'Here is JavaScript to sort a list:\n\nconst nums = [5, 2, 9, 1];\nnums.sort((a, b) => a - b);  // numeric ascending (default sort is text!)\nconsole.log(nums);           // [1, 2, 5, 9]', 'answer');
+        if (/reverse/.test(t)) return out(py ? 'Here is Python to reverse a string:\n\ns = "hello"\nprint(s[::-1])   # olleh' :
+          'Here is JavaScript to reverse a string:\n\nconst s = "hello";\nconsole.log([...s].reverse().join(""));  // olleh', 'answer');
+        return out(py ? 'Here is a Python add function:\n\ndef add(a, b):\n    return a + b\n\nprint(add(2, 3))   # 5' :
+          'Here is a JavaScript add function:\n\nconst add = (a, b) => a + b;\nconsole.log(add(2, 3));  // 5', 'answer');
+      }
       /* creative + word math: actually do it, never dead-end */
       var creative = creativeAnswer(raw);
       if (creative) { state.topic = creative.form + ' about ' + creative.topic;
@@ -683,7 +834,7 @@
         return out(m[1] + '% of ' + m[2] + ' = ' + fmt(parseFloat(m[1]) / 100 * parseFloat(m[2])) + '.', 'math');
       }
       /* definition — fuzzy, typo-tolerant */
-      if ((m = t.match(/(?:what is|whats|define|meaning of|explain|tell me about)\s+(?:an?\s+|the\s+)?(.+?)\??$/))) {
+      if ((m = t.match(/(?:what is|whats|wat is|wht is|what iz|define|meaning of|explain|tell me about)\s+(?:an?\s+|the\s+)?(.+?)\??$/))) {
         var found = fuzzyDef(m[1]);
         if (found) {
           state.topic = found.term;
@@ -790,7 +941,7 @@
       });
       // 5 delivered
       return chain.then(function () {
-        step('delivered', 'Delivered', makeArtifact ? 'answer below + downloadable package containing the pulled data' : 'answer below');
+        step('delivered', 'Delivered', makeArtifact ? 'answer above + downloadable package containing the pulled data' : 'answer above');
         var text = pulled.answer + subjectRouteNote(need) + '\n\nHow I got there:\n' +
           steps.map(function (st) { return '✓ ' + st.label + ' — ' + st.detail; }).join('\n') +
           '\n\n' + PRIVACY_LINE;
@@ -824,7 +975,7 @@
         } else if (pulled.matches) {
           lines.push('Already in the network: nothing matched [' + kws.join(', ') + '] in the public index — an honest none. That gap is what the package below starts filling.');
         } else {
-          lines.push('Network check: the database index could not be pulled this time, so I claim no matches rather than inventing them.');
+          lines.push('Honest on-device fallback: I could not pull the network index or look online this time, so I claim no matches and no online answer rather than inventing them. What I can still do right here, offline: define terms I know (typos okay), calculate, draft from your facts, or build a local package \u2014 order it and I start. Reconnect and ask again for the pulled-data version.');
         }
       }
       if (pulled.wiki) {
@@ -847,6 +998,18 @@
         return workOrder(need0, opts, true);
       }
       if (!state.pendingBuild) {
+        /* On-device answers first: capital/joke/translate/summarize/
+           compound interest never become a database-match dump. */
+        var mathExpr0 = t.replace(/^(what is|whats|calculate|compute|solve|how much is)\s+/,'').replace(/\?+$/,'').trim();
+        if (capitalAnswer(raw) || jokeAnswer(t) || translateAnswer(raw) || summarizeAnswer(raw) ||
+            (/compound/.test(t) && /interest/.test(t)) || formulaAnswer(raw) || wordMathAnswer(raw) ||
+            (/^[\d\s+\-*/().%x^]+$/.test(mathExpr0) && /\d/.test(mathExpr0) && /[+\-*/x^%]/.test(mathExpr0)) ||
+            /\d\s*%\s*of\s*\d/.test(t) || /divid\w*\s+by\s+zero/.test(t) ||
+            (/semiconductor/.test(t) && /substitut|alternative|replac|instead|without/.test(t) && !/^(make|build|create|generate|design)\b/.test(t)) ||
+            /day (?:comes )?(after|before) (monday|tuesday|wednesday|thursday|friday|saturday|sunday)/.test(t) ||
+            (/\bcode\b|\bfunction\b/.test(t) && /\b(sort|reverse|add)\b/.test(t))) {
+          return Promise.resolve(reply(input));
+        }
         if ((m = raw.match(/\b(?:make|build|create|generate|design)\s+(?:me\s+)?(?:an?\s+|the\s+)?(.+?)\.?$/i)) && !/^(sure|certain)/.test(t)) {
           var need = m[1].trim().replace(/\s+please$/i, '');
           if (need.length >= 3 && !/^(a )?(letter|email|plan|list)\b/i.test(need)) {
@@ -859,7 +1022,7 @@
           state.turns++; state.history.push({ role: 'user', text: raw });
           return workOrder(need2, opts, true);
         }
-        if ((m = t.match(/(?:what is|whats|define|meaning of|explain|tell me about)\s+(?:an?\s+|the\s+)?(.+?)\??$/)) && !fuzzyDef(m[1])) {
+        if ((m = t.match(/(?:what is|whats|wat is|wht is|what iz|define|meaning of|explain|tell me about)\s+(?:an?\s+|the\s+)?(.+?)\??$/)) && !fuzzyDef(m[1])) {
           state.turns++; state.history.push({ role: 'user', text: raw });
           return workOrder(m[1].trim(), opts, false);
         }

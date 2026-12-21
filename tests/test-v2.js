@@ -150,7 +150,10 @@ function walk(dir) {
   return fs.readdirSync(dir, { withFileTypes: true }).flatMap(e =>
     e.isDirectory() ? walk(path.join(dir, e.name)) : [path.join(dir, e.name)]);
 }
-const allFiles = walk(PKG).filter(f => /\.(html|js|css|json|txt|py|svg|webmanifest)$/.test(f));
+/* Root package only: ecosystem/ + container/ are separate ordered compartments
+   that route-link every member (incl. the legal specialist) by design. */
+const allFiles = walk(PKG).filter(f => /\.(html|js|css|json|txt|py|svg|webmanifest)$/.test(f)
+  && !f.includes(path.sep + 'ecosystem' + path.sep) && !f.includes(path.sep + 'container' + path.sep));
 const blob = allFiles.map(f => fs.readFileSync(f, 'utf8')).join('\n');
 const SEP = 'E' + 'LF'; // built dynamically so this harness itself stays clean
 /* Ecosystem routing (Justin 2026-12-21): linking to the legal specialist is
@@ -320,6 +323,56 @@ function mockFetch(calls, opts) {
   ok('cluster: sky blue Rayleigh, not continuity', /Rayleigh scattering/.test(r.text) && !/More on what/.test(r.text), r.text.slice(0,200));
   r = Brain.createBrain().reply('Triangles times circle');
   ok('cluster: Justin triangles prompt still passes', /Triangle times circle/.test(r.text) && /339\.3/.test(r.text), r.text.slice(0,200));
+
+  // Builder #2 hourly 2026-12-21 15:12: engage-boilerplate kill list
+  const noEngage = txt => !/Let me work that instead of bouncing/.test(txt);
+  r = Brain.createBrain().reply('tell me a joke');
+  ok('kill: joke is an actual joke', noEngage(r.text) && /\?/.test(r.text) && r.text.length < 200, r.text);
+  r = Brain.createBrain().reply('translate hello to Spanish');
+  ok('kill: hello to Spanish is hola', /hola/.test(r.text) && noEngage(r.text), r.text);
+  r = Brain.createBrain().reply('translate thank you to French');
+  ok('kill: thank you to French is merci', /merci/.test(r.text), r.text);
+  r = Brain.createBrain().reply('translate goodbye to German');
+  ok('kill: goodbye to German', /Wiedersehen/.test(r.text), r.text);
+  r = Brain.createBrain().reply('translate banana to Spanish');
+  ok('kill: unknown phrase honest limit, no fake translation', /Honest limit/.test(r.text) && noEngage(r.text), r.text);
+  r = Brain.createBrain().reply('summarize: The cat sat on the mat all morning. The dog ran around the yard chasing birds. Birds flew south for the winter in a long line. The cat slept through all of it.');
+  ok('kill: summarize extractive from supplied text', /Summary/.test(r.text) && /cat/i.test(r.text) && noEngage(r.text), r.text);
+  r = Brain.createBrain().reply('compound interest on 1000 at 5% for 3 years');
+  ok('kill: compound interest user numbers 1157.63', /1157\.63/.test(r.text) && /A = P\(1 \+ r\/n\)/.test(r.text), r.text);
+  r = Brain.createBrain().reply('sqaure root of 81');
+  ok('kill: typo sqaure root = 9', /= 9/.test(r.text) && noEngage(r.text), r.text);
+  r = Brain.createBrain().reply('wat is entropie');
+  ok('kill: typo wat entropie = entropy definition', /entropy/i.test(r.text) && /disorder/.test(r.text), r.text);
+  r = Brain.createBrain().reply('bye');
+  ok('kill: bye friendly one-liner', noEngage(r.text) && /See you|Bye/.test(r.text) && r.text.length < 160, r.text);
+  r = Brain.createBrain().reply('yes');
+  ok('kill: bare yes friendly, no boilerplate', noEngage(r.text) && /Yes to what/.test(r.text), r.text);
+  r = Brain.createBrain().reply('asdf qwerty zxcv');
+  ok('kill: gibberish friendly, no boilerplate', noEngage(r.text) && /didn.t parse/.test(r.text), r.text);
+  r = Brain.createBrain().reply('\u{1F600}\u{1F600}\u{1F600}');
+  ok('kill: emoji friendly, no boilerplate', noEngage(r.text) && /Right back at you/.test(r.text), r.text);
+  r = Brain.createBrain().reply('what is the capital of France');
+  ok('kill: capital of France is Paris direct', /Paris/.test(r.text) && !/databases match/.test(r.text), r.text);
+  r = await Brain.createBrain().replyAsync('what is the capital of France', { fetchFn: () => Promise.reject(new Error('offline')) });
+  ok('kill: async capital Paris, no match dump', /Paris/.test(r.text) && !/databases match/.test(r.text), r.text.slice(0,200));
+  r = await Brain.createBrain().replyAsync('what is the capital of Atlantis', { fetchFn: () => Promise.reject(new Error('offline')) });
+  ok('kill: offline async honest fallback, never answer-below-empty', /Honest on-device fallback/.test(r.text) && !/answer below/.test(r.text), r.text.slice(0,300));
+  /* 16:12 stress regressions: what-is math + semiconductor question route */
+  r = await Brain.createBrain().replyAsync('what is 47 * 19', { fetchFn: () => Promise.reject(new Error('offline')) });
+  ok('stress1612: async what-is math calculates 893', /893/.test(r.text) && !/databases match/.test(r.text), r.text);
+  r = await Brain.createBrain().replyAsync('what is 15% of 240', { fetchFn: () => Promise.reject(new Error('offline')) });
+  ok('stress1612: async percent calculates 36', /= 36/.test(r.text), r.text);
+  r = await Brain.createBrain().replyAsync('what can substitute for semiconductors', { fetchFn: () => Promise.reject(new Error('offline')) });
+  ok('stress1612: semiconductor question answers, no engage', /no drop-in substitute/.test(r.text) && /Vacuum tubes/.test(r.text) && noEngage(r.text), r.text.slice(0,200));
+  r = Brain.createBrain().reply('3\u00d724-17');
+  ok('stress1612: unicode times math 55', /= 55/.test(r.text), r.text);
+  r = Brain.createBrain().reply('what is 5 divided by zero');
+  ok('stress1612: divide by zero honest undefined', /undefined/.test(r.text) && noEngage(r.text), r.text);
+  r = Brain.createBrain().reply('what day comes after Wednesday');
+  ok('stress1612: day after Wednesday Thursday', /Thursday/.test(r.text), r.text);
+  r = Brain.createBrain().reply('write code to sort a list in Python');
+  ok('stress1612: python sort snippet, not list draft', /nums\.sort\(\)/.test(r.text) && !/LIST/.test(r.text), r.text);
   console.log(`\nTOTAL: ${pass} passed, ${fail} failed, ${pass + fail} checks`);
   if (fails.length) { console.log('FAILURES:\n' + fails.join('\n')); process.exit(1); }
 })().catch(e => { console.error('HARNESS ERROR', e); process.exit(1); });
