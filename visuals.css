@@ -1,0 +1,13 @@
+/* Round 2 visual layer: modern/futuristic, help user grasp. Navy/blue/gold. */
+.step-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:10px;margin:10px 0}
+.step-card{border:1px solid rgba(96,165,250,.45);border-radius:14px;padding:12px;background:linear-gradient(160deg,rgba(30,58,138,.55),rgba(2,6,23,.65));box-shadow:0 6px 24px rgba(0,0,0,.35)}
+.step-card b{display:block;color:#fbbf24;font-size:.82rem;letter-spacing:.06em;text-transform:uppercase;margin-bottom:6px}
+.step-card span{font-size:.95rem;line-height:1.45}
+.result-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(130px,1fr));gap:10px;margin:10px 0}
+.result-cell{border:1px solid rgba(251,191,36,.4);border-radius:14px;padding:12px;text-align:center;background:rgba(15,23,42,.7)}
+.result-cell .num{display:block;font-size:1.5rem;font-weight:800;color:#93c5fd}
+.result-cell .lab{font-size:.8rem;opacity:.85;text-transform:uppercase;letter-spacing:.05em}
+.geo-diagram{display:block;margin:8px auto;max-width:320px;width:100%;height:auto}
+button,.btn{min-height:48px}
+input,textarea,select{font-size:16px}
+@media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}

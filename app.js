@@ -68,11 +68,20 @@
       });
       var sbtn = document.createElement('button'); sbtn.className = 'btn primary'; sbtn.type = 'button'; sbtn.textContent = 'Calculate';
       var sout = document.createElement('p'); sout.className = 'mono';
+      var diagram = document.createElement('div');
+      diagram.innerHTML = '<svg class="geo-diagram" viewBox="0 0 320 170" role="img" aria-label="Triangle inscribed in a circle diagram">' +
+        '<circle cx="160" cy="85" r="72" fill="none" stroke="#60a5fa" stroke-width="3"/>' +
+        '<polygon points="160,13 222,121 98,121" fill="rgba(251,191,36,.18)" stroke="#fbbf24" stroke-width="3"/>' +
+        '<line x1="160" y1="13" x2="160" y2="121" stroke="#93c5fd" stroke-dasharray="5 5"/>' +
+        '<text x="160" y="165" fill="#e2e8f0" font-size="13" text-anchor="middle">base · height (dashed) · radius to circle</text></svg>';
+      card.appendChild(diagram);
       function runShape() {
         var bb = parseFloat(inputs[0].value) || 0, hh = parseFloat(inputs[1].value) || 0, rr = parseFloat(inputs[2].value) || 0;
         var tri = 0.5 * bb * hh, cir = Math.PI * rr * rr;
-        sout.textContent = 'Triangle area ' + tri.toFixed(2) + ' · Circle area ' + cir.toFixed(2) +
-          ' · Circumference ' + (2 * Math.PI * rr).toFixed(2) + ' · Product ' + (tri * cir).toFixed(1);
+        sout.innerHTML = '<div class="result-grid">' +
+          [['Triangle area', tri.toFixed(2)], ['Circle area', cir.toFixed(2)],
+           ['Circumference', (2 * Math.PI * rr).toFixed(2)], ['Product', (tri * cir).toFixed(1)]]
+          .map(function (c) { return '<div class="result-cell"><span class="num">' + c[1] + '</span><span class="lab">' + c[0] + '</span></div>'; }).join('') + '</div>';
       }
       sbtn.addEventListener('click', function () { runShape(); log('tool shape-calculator'); });
       card.appendChild(sbtn); card.appendChild(sout); runShape();
@@ -119,8 +128,13 @@
     var working = addMsg('bot', 'Working on it — checking files, pulling data, looking online…', true);
     var stepLines = [];
     brain.replyAsync(v, { onStep: function (st) {
-      stepLines.push('✓ ' + st.label + ' — ' + st.detail);
-      working.textContent = 'Working…\n' + stepLines.join('\n');
+      stepLines.push(st);
+      working.innerHTML = '<div class="step-grid">' + stepLines.map(function (x) {
+        var d = document.createElement('div'); d.className = 'step-card';
+        var b = document.createElement('b'); b.textContent = '✓ ' + x.label;
+        var sp = document.createElement('span'); sp.textContent = x.detail;
+        d.appendChild(b); d.appendChild(sp); return d.outerHTML;
+      }).join('') + '</div>';
       $('chatLog').scrollTop = $('chatLog').scrollHeight;
       log('step: ' + st.label);
     } }).then(function (res) {
