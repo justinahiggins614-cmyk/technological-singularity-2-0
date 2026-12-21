@@ -10,3 +10,9 @@ Accessible: https://justinahiggins614-cmyk.github.io/technological-singularity-2
 Sections: Universal Generators, Apps, Tools, Labs, Websites, Databases, AI Models, Calculators.
 ELF 2.0 is the featured legal-only compartment. Classic sites untouched.
 Catalog referenced: 88,336 databases / 92,247 websites / 15,215,211 records; per-database pages shard-pending, not labeled serving.
+
+Sections (live/package): Universal Generators 2/11, Apps 9/0, Tools 2/8, Labs 3/3, Websites 7/0, Databases 5/68, AI Databases 0/4, AI Models 7/0, Calculators 5/10, Patents / Specs 3/1.
+Patents/Specs are compartments too: patent catalog, spec catalog, JAH-N Wiki Leaks — live in the ecosystem hub. AI Databases section holds AI database compartments, labeled live or deploying.
+
+Master index (every compartment, current): https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/container/master-index.json
+Master brain: container page Ask box / brain.js — search, pull, route, answer with data + plain link.

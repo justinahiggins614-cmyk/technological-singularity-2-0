@@ -18,7 +18,7 @@ function render(list){
  document.getElementById("showing").textContent="Showing "+list.length+" of "+entries.length+" compartments"+(cat==="All"?"":" in "+cat)+".";
 }
 function chips(){
- var cats=["All","Universal Generators","Apps","Tools","Labs","Websites","Databases","AI Models","Calculators"];
+ var cats=["All","Universal Generators","Apps","Tools","Labs","Websites","Databases","AI Databases","AI Models","Calculators","Patents / Specs"];
  document.getElementById("chips").innerHTML=cats.map(function(c){
   return '<button type="button" class="chip" data-cat="'+esc(c)+'" aria-pressed="'+(c===cat)+'">'+esc(c)+"</button>";}).join("");
  Array.prototype.forEach.call(document.querySelectorAll(".chip"),function(b){

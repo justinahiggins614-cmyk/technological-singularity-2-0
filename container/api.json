@@ -14,19 +14,33 @@
   "package_held": 105,
   "package": 105,
   "sections": {
-   "Websites": 7,
-   "Calculators": 15,
-   "Databases": 81,
-   "AI Models": 7,
-   "Apps": 9,
    "Universal Generators": 13,
+   "Apps": 9,
+   "Tools": 10,
    "Labs": 6,
-   "Tools": 10
+   "Websites": 7,
+   "Databases": 73,
+   "AI Databases": 4,
+   "AI Models": 7,
+   "Calculators": 15,
+   "Patents / Specs": 4
   },
   "catalog_databases_referenced": 88336,
   "catalog_websites_referenced": 92247,
   "catalog_records_referenced": 15215211,
-  "db_pages_serving": "shard-pending (sampled 0/40 serving 2026-12-21)"
+  "db_pages_serving": "shard-pending (sampled 0/40 serving 2026-12-21)",
+  "sections_live": {
+   "Universal Generators": 2,
+   "Apps": 9,
+   "Tools": 2,
+   "Labs": 3,
+   "Websites": 7,
+   "Databases": 5,
+   "AI Databases": 0,
+   "AI Models": 7,
+   "Calculators": 5,
+   "Patents / Specs": 3
+  }
  },
  "registry": "registry/index.json",
  "schema": "registry.schema.json",
@@ -38,13 +52,17 @@
  "master_singularity_classic": "https://justinahiggins614-cmyk.github.io/technological-singularity/",
  "ecosystem_hub": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/ecosystem/",
  "sections": [
-  "Websites",
-  "Calculators",
-  "Databases",
-  "AI Models",
-  "Apps",
   "Universal Generators",
+  "Apps",
   "Tools",
-  "Labs"
- ]
+  "Labs",
+  "Websites",
+  "Databases",
+  "AI Databases",
+  "AI Models",
+  "Calculators",
+  "Patents / Specs"
+ ],
+ "master_index": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/container/master-index.json",
+ "master_brain": "container brain.js: knows every compartment, search/pull/route, answers with data + link"
 }

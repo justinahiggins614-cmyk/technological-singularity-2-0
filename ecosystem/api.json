@@ -29,9 +29,13 @@
   "Labs",
   "Websites",
   "Databases",
+  "AI Databases",
   "AI Models",
-  "Calculators"
+  "Calculators",
+  "Patents / Specs"
  ],
  "search": "Container front door searches by name or task: https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/container/",
- "classics": "Classic sites untouched; 2.0 compartments sit alongside."
+ "classics": "Classic sites untouched; 2.0 compartments sit alongside.",
+ "master_index": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/container/master-index.json",
+ "master_brain": "container brain.js: knows every compartment, search/pull/route, answers with data + link"
 }

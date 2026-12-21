@@ -602,7 +602,7 @@
    "compartment": "cmp-eco-jah-n-wiki-leaks",
    "classic_untouched": true,
    "price": "Free to use",
-   "section": "Databases"
+   "section": "Patents / Specs"
   },
   {
    "id": "batch1-jah-n-wiki-leaks",
@@ -651,7 +651,7 @@
    "compartment": "cmp-batch1-jah-n-wiki-leaks",
    "classic_untouched": true,
    "price": "Free to use",
-   "section": "Databases"
+   "section": "Patents / Specs"
   },
   {
    "id": "eco-signature-llama",
@@ -774,7 +774,7 @@
    "compartment": "cmp-eco-cyber-patent-catalog",
    "classic_untouched": true,
    "price": "Free to use",
-   "section": "Databases"
+   "section": "Patents / Specs"
   },
   {
    "id": "eco-signature-one-archive",
@@ -824,7 +824,7 @@
    "compartment": "cmp-eco-signature-one-archive",
    "classic_untouched": true,
    "price": "Free to use",
-   "section": "Databases"
+   "section": "Patents / Specs"
   },
   {
    "id": "eco-jah-computer-systems",
@@ -2506,7 +2506,7 @@
    "compartment": "cmp-wave1-e2-landmark-masai-mara-landmark",
    "classic_untouched": true,
    "price": "Free to use",
-   "section": "Databases"
+   "section": "AI Databases"
   },
   {
    "id": "wave1-e2-photo-newborn-photography-tech",
@@ -3113,7 +3113,7 @@
    "compartment": "cmp-wave1-signature-schema-chameleon",
    "classic_untouched": true,
    "price": "Free to use",
-   "section": "Databases"
+   "section": "AI Databases"
   },
   {
    "id": "wave1-universal-api-gateway-integration-signature",
@@ -5544,7 +5544,7 @@
    "compartment": "cmp-wave1-self-model-ai",
    "classic_untouched": true,
    "price": "Free to use",
-   "section": "Databases"
+   "section": "AI Databases"
   },
   {
    "id": "wave1-ai-build-three-dimensional-reconstruction-tool-signature",
@@ -6637,7 +6637,7 @@
    "compartment": "cmp-wave1-universal-ai-registry-signature",
    "classic_untouched": true,
    "price": "Free to use",
-   "section": "Databases"
+   "section": "AI Databases"
   },
   {
    "id": "wave1-universal-calculator-intelligence",
