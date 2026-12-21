@@ -56,14 +56,14 @@
       "name": "Singularity 2.0 secretary brain",
       "kind": "AI model",
       "edition": "Signature",
-      "summary": "Local conversational engine: fuzzy intent, context state, yes-gated builds, drafting, math."
+      "summary": "Local conversational engine: fuzzy intent, context state, builds on your order, drafting, math."
     },
     {
       "id": "SIG-002",
-      "name": "Yes-gate build rule",
+      "name": "Order is the yes build rule",
       "kind": "governance",
       "edition": "Signature",
-      "summary": "Answer first; build only on explicit yes; no means nothing is made."
+      "summary": "You ask, it builds: a direct order is the yes, never re-asked. It asks first only for extras it suggests itself; no means that extra is not made."
     },
     {
       "id": "SIG-003",

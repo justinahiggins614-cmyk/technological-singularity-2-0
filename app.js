@@ -313,6 +313,6 @@
   }
 
   renderHistory(); updateStateChip();
-  addMsg('bot', 'Hello, explorer. I\u2019m the Singularity 2.0 secretary — local brain on this device, honest about its limits. Ask me anything I can really answer, draft with me, or propose a build and I\u2019ll wait for your yes.');
+  addMsg('bot', 'Hello, explorer. I\u2019m the Singularity 2.0 secretary — local brain on this device, honest about its limits. Ask me anything I can really answer, draft with me, or tell me to build something and I\u2019ll build it right away — your order is the yes.');
   log('brain ready: ' + window.SingularityBrain.definitions.length + ' definitions, typo-tolerant');
 })();

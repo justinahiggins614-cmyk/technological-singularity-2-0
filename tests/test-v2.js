@@ -54,6 +54,8 @@ r = b.reply('make me a garden planner');
 ok('direct order overrides pending AI extra, builds now', r.kind === 'artifact' && !!r.artifact && /garden planner/i.test(r.artifact.text), r.kind + ' ' + r.text);
 ok('no build-on-yes wording in page/accessible', !/build on yes|builds only when you say yes|builds only after your yes/i.test(read('index.html') + read('accessible.html') + read('accessible.txt')));
 ok('tagline present: You ask. It builds.', /You ask\. It builds\./.test(read('index.html') + read('accessible.txt')));
+ok('no stale ask-before-building / not-yet-deployed / gated-builds wording', !/it will ask before building|Not yet for 2\.0|gated builds|yes-gated|wait for your yes/i.test(read('index.html') + read('app.js') + read('records.json') + read('model-card.txt') + read('accessible.html') + read('accessible.txt')));
+ok('deployed stage says 2.0 site live', /This 2\.0 site: published \+ verified live/.test(read('index.html')));
 
 /* ---------- drafting, math, conversions ---------- */
 b = Brain.createBrain();
