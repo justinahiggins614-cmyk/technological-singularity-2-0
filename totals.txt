@@ -1,5 +1,5 @@
 SINGULARITY 2.0 PACKAGE TOTALS
-By Anonymous of Peace. Free forever.
+By Anonymous of Peace. Free to use.
 State: live separate site since 2026-12-21. You ask. It builds.
 Records in records.json: 6 public + 6 Signature = 12
 Network snapshot (verified 2026-12-21): databases 88,336 main / 88,336 live;

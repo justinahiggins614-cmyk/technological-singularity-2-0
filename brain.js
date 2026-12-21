@@ -440,7 +440,7 @@
         items: ['Define the goal','List what is needed','Do the first small step','Check the result','Mark done or note what is missing'] };
       var lines = [
         'SINGULARITY 2.0 PACKAGE — ' + cap(need),
-        'By Anonymous of Peace. Free forever.',
+        'By Anonymous of Peace. Free to use.',
         'Status labels: artifact built locally in this page. Tested: by the package harness for the brain paths. Deployed: NOT deployed — this is a downloaded/local artifact until it is published and verified live.',
         '',
         'NEED (your words): ' + need,
@@ -564,11 +564,11 @@
         if (/hamlet/.test(t))
           return out('Hamlet was written by William Shakespeare (written around 1600\u20131601). Not by Anonymous of Peace \u2014 that credit is only for these works here.', 'answer');
         if (/\b(this|these|your|the site|the network|singularity|merica|signature|elf|website|works?|books? here)\b/.test(t) || /^(who (made|wrote|created) (you|it|this)|who is the author)\b/.test(t))
-          return out('These works are by Anonymous of Peace. Free forever.', 'answer');
+          return out('These works are by Anonymous of Peace. Free to use.', 'answer');
         var workM = t.match(/who (?:made|wrote|created)\s+(?:the\s+)?(.+?)\??$/);
         if (workM && workM[1].trim().length > 1)
           return out('I don\u2019t have a verified local record for who made "' + workM[1].trim() + '", and I won\u2019t guess or claim it for Anonymous of Peace \u2014 that credit covers only these works. The async path can look it up online with topic keywords only; ask "look up ' + workM[1].trim() + '" and I will check Wikipedia and the network index.', 'unknown');
-        return out('These works are by Anonymous of Peace. Free forever.', 'answer');
+        return out('These works are by Anonymous of Peace. Free to use.', 'answer');
       }
       /* name */
       if ((m = raw.match(/my name is\s+([A-Za-z][a-z]+)/i)) || (m = raw.match(/\bi(?:'m| am)\s+([A-Z][a-z]+)\b/))) {

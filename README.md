@@ -4,7 +4,7 @@ Chat-first secretary AI operating interface. You ask. It builds. A direct order 
 Local brain on this device now; cloud backend code-ready, not deployed.
 Singularity / self-aware are design labels, not established fact.
 
-By Anonymous of Peace. Free forever.
+By Anonymous of Peace. Free to use.
 
 Live: https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/
 Accessible plain version: accessible.html / accessible.txt

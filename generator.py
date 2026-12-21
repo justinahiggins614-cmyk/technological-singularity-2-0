@@ -3,7 +3,7 @@
 Usage: python3 generator.py "garden planner"  -> prints a package spec.
 You ask, it builds: running this is the order, so it builds the artifact
 straight away (--yes still accepted, never required).
-By Anonymous of Peace. Free forever."""
+By Anonymous of Peace. Free to use."""
 import sys, json
 
 def package(need):

@@ -1,5 +1,5 @@
 MODEL CARD — Singularity 2.0 Local Brain
-By Anonymous of Peace. Free forever.
+By Anonymous of Peace. Free to use.
 
 WHAT IT IS
 A standalone on-device conversational engine (v2/brain.js): fuzzy intent

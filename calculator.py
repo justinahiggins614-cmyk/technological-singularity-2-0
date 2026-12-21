@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """Singularity 2.0 calculator (complete-set extra): safe math, percent, conversions.
 Usage: python3 calculator.py "12*8" | "15% of 80" | "5 km to miles"
-By Anonymous of Peace. Free forever."""
+By Anonymous of Peace. Free to use."""
 import sys, re, ast, operator
 
 OPS = {ast.Add: operator.add, ast.Sub: operator.sub, ast.Mult: operator.mul,
