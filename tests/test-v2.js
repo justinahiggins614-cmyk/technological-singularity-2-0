@@ -300,6 +300,26 @@ function mockFetch(calls, opts) {
   r = Brain.createBrain().reply('make ' + 'x'.repeat(20000));
   ok('stress: input capped', r.text.length < 6000, String(r.text.length));
   ok('stress: visuals step cards + diagram + grid', read('visuals.css').includes('.step-card') && read('app.js').includes('geo-diagram') && read('app.js').includes('result-grid'));
+
+  // Wrong-answer cluster 2026-12-21 ~15:04 (builder regressions)
+  r = Brain.createBrain().reply('perimeter of a rectangle 4 by 7');
+  ok('cluster: rectangle perimeter 22, no triangle-circle', /= 22\./.test(r.text) && /2 \u00D7 \(4 \+ 7\)/.test(r.text) && !/Triangle times circle/.test(r.text), r.text.slice(0,200));
+  r = Brain.createBrain().reply('circumference of a circle diameter 10');
+  ok('cluster: diameter parsed, circumference 31.42', /diameter 10/.test(r.text) && /radius = diameter/.test(r.text) && /31\.42/.test(r.text) && !/62\.83/.test(r.text), r.text.slice(0,200));
+  r = Brain.createBrain().reply('who wrote Hamlet');
+  ok('cluster: Hamlet is Shakespeare, not Anonymous of Peace', /Shakespeare/.test(r.text) && !/^These works are by Anonymous/.test(r.text), r.text);
+  r = Brain.createBrain().reply('who wrote this site');
+  ok('cluster: site authorship still Anonymous of Peace', /Anonymous of Peace/.test(r.text), r.text);
+  r = Brain.createBrain().reply('what is pi');
+  ok('cluster: pi defined, not api', /3\.14159/.test(r.text) && !/application programming interface/.test(r.text), r.text.slice(0,200));
+  r = Brain.createBrain().reply('what is an api');
+  ok('cluster: api still defined', /application programming interface/.test(r.text), r.text.slice(0,200));
+  r = Brain.createBrain().reply('999999999 * 999999999');
+  ok('cluster: BigInt exact product', /999999998000000001/.test(r.text), r.text);
+  r = Brain.createBrain().reply('why is the sky blue');
+  ok('cluster: sky blue Rayleigh, not continuity', /Rayleigh scattering/.test(r.text) && !/More on what/.test(r.text), r.text.slice(0,200));
+  r = Brain.createBrain().reply('Triangles times circle');
+  ok('cluster: Justin triangles prompt still passes', /Triangle times circle/.test(r.text) && /339\.3/.test(r.text), r.text.slice(0,200));
   console.log(`\nTOTAL: ${pass} passed, ${fail} failed, ${pass + fail} checks`);
   if (fails.length) { console.log('FAILURES:\n' + fails.join('\n')); process.exit(1); }
 })().catch(e => { console.error('HARNESS ERROR', e); process.exit(1); });

@@ -29,6 +29,7 @@
     'quantum computing': 'computing that uses quantum states such as superposition and entanglement. Real machines exist but are limited and specialized today.',
     'robotics': 'the design and use of machines that sense, decide, and act in the physical world.',
     'automation': 'using systems to perform tasks with reduced human effort, ideally with checks so errors are caught.',
+    'pi': 'the mathematical constant \u03C0 \u2248 3.14159\u2026, the ratio of a circle\u2019s circumference to its diameter. It is irrational, so its decimal digits never end or repeat.',
     'api': 'an application programming interface: a defined way for software systems to request and exchange data or actions.',
     'encryption': 'transforming information so only holders of the right key can read it. Keys belong server-side in encrypted storage, never in public page code.',
     'cloud backend': 'server-side code that runs away from the phone, for example a worker that holds an encrypted provider key and answers chat requests. In this package it is code-ready, not deployed.',
@@ -73,6 +74,7 @@
     if (t.indexOf(tg) !== -1) return true;
     var tw = words(t), gw = words(tg);
     if (gw.length !== 1) return false;
+    if (tg.length <= 3) return tw.indexOf(tg) !== -1;
     var tol = tg.length >= 7 ? 2 : 1;
     for (var i = 0; i < tw.length; i++) {
       if (Math.abs(tw[i].length - tg.length) <= tol && lev(tw[i], tg) <= tol) return true;
@@ -82,6 +84,8 @@
   function fuzzyDef(term) {
     var q = norm(term).replace(/^(the|a|an)\s+/,'');
     if (DEFS[q]) return { term: q, def: DEFS[q], exact: true };
+    /* Short words: exact only. "pi" must never fuzzy-match "api". */
+    if (q.length <= 3) return null;
     var best = null, bestScore = 1e9;
     Object.keys(DEFS).forEach(function (k) {
       var score = lev(q, k);
@@ -267,7 +271,9 @@
     var nums = (String(raw).match(/\d+(?:\.\d+)?/g) || []).map(Number);
     function labeled(label){ var mm=String(raw).match(new RegExp(label+'\\s*(?:=|is)?\\s*(\\d+(?:\\.\\d+)?)','i')); return mm?Number(mm[1]):null; }
     var base = labeled('base'), height = labeled('height'), radius = labeled('radius');
-    var used = [base,height,radius].filter(function(v){return v!==null;});
+    var diameter = labeled('diameter');
+    if (diameter !== null && radius === null) radius = diameter / 2;
+    var used = [base,height,radius,diameter].filter(function(v){return v!==null;});
     var rest = nums.filter(function(n){ return used.indexOf(n)<0; });
     if (base===null && /triangle/.test(t)) base = rest.shift() || 6;
     if (height===null && /triangle/.test(t)) height = rest.shift() || 4;
@@ -276,8 +282,25 @@
     var tri = 0.5 * base * height, cir = Math.PI * radius * radius, circ = 2 * Math.PI * radius;
     var onlyTri = /triangle/.test(t) && !/circle/.test(t);
     var onlyCir = /circle/.test(t) && !/triangle/.test(t);
+    /* Only the shape actually asked: rectangle/square never fall into
+       the Triangle-times-circle answer. */
+    if (/rectangle/.test(t) && !/triangle|circle/.test(t)) {
+      var sides = nums.slice(0, 2);
+      if (sides.length < 2) return { text: 'Rectangle perimeter = 2 \u00D7 (length + width); area = length \u00D7 width. Give me both sides, like "perimeter of a rectangle 4 by 7", and I will run your numbers.', tool: { type:'shape-calculator', title:'Rectangle calculator', base:base, height:height, radius:radius } };
+      var rl = sides[0], rw = sides[1];
+      if (/perimeter/.test(t) && !/area/.test(t))
+        return { text: 'Rectangle perimeter = 2 \u00D7 (length + width) = 2 \u00D7 (' + rl + ' + ' + rw + ') = 2 \u00D7 ' + fmt(rl+rw) + ' = ' + fmt(2*(rl+rw)) + '.', tool: { type:'shape-calculator', title:'Rectangle calculator', base:rl, height:rw, radius:radius } };
+      return { text: 'Rectangle ' + rl + ' by ' + rw + ': area = length \u00D7 width = ' + rl + ' \u00D7 ' + rw + ' = ' + fmt(rl*rw) + '; perimeter = 2 \u00D7 (' + rl + ' + ' + rw + ') = ' + fmt(2*(rl+rw)) + '.', tool: { type:'shape-calculator', title:'Rectangle calculator', base:rl, height:rw, radius:radius } };
+    }
+    if (/square/.test(t) && !/triangle|circle|rectangle|root/.test(t)) {
+      var side = nums[0];
+      if (side === undefined) return { text: 'Square perimeter = 4 \u00D7 side; area = side\u00B2. Give me the side, like "perimeter of a square side 5", and I will run it.', tool: { type:'shape-calculator', title:'Square calculator', base:base, height:height, radius:radius } };
+      if (/perimeter/.test(t) && !/area/.test(t))
+        return { text: 'Square perimeter = 4 \u00D7 side = 4 \u00D7 ' + side + ' = ' + fmt(4*side) + '.', tool: { type:'shape-calculator', title:'Square calculator', base:side, height:side, radius:radius } };
+      return { text: 'Square side ' + side + ': area = side\u00B2 = ' + fmt(side*side) + '; perimeter = 4 \u00D7 ' + side + ' = ' + fmt(4*side) + '.', tool: { type:'shape-calculator', title:'Square calculator', base:side, height:side, radius:radius } };
+    }
     if (onlyTri) return { text: 'Triangle area = \u00BD \u00D7 base \u00D7 height = \u00BD\u00D7' + base + '\u00D7' + height + ' = ' + fmt(tri) + '. Calculator below — change base/height and it reruns.', tool: { type:'shape-calculator', title:'Triangle calculator', base:base, height:height, radius:radius } };
-    if (onlyCir) return { text: 'Circle radius ' + radius + ': area = \u03C0r\u00B2 = \u03C0\u00D7' + (radius*radius) + ' \u2248 ' + cir.toFixed(2) + '; circumference = 2\u03C0r \u2248 ' + circ.toFixed(2) + '. Calculator below — change radius and it reruns.', tool: { type:'shape-calculator', title:'Circle calculator', base:base, height:height, radius:radius } };
+    if (onlyCir) return { text: (diameter !== null ? 'Circle diameter ' + diameter + ' \u2192 radius = diameter \u00F7 2 = ' + fmt(radius) + '. ' : 'Circle radius ' + radius + ': ') + 'area = \u03C0r\u00B2 = \u03C0\u00D7' + (radius*radius) + ' \u2248 ' + cir.toFixed(2) + '; circumference = 2\u03C0r' + (diameter !== null ? ' = \u03C0 \u00D7 diameter = \u03C0 \u00D7 ' + diameter : '') + ' \u2248 ' + circ.toFixed(2) + '. Calculator below — change radius and it reruns.', tool: { type:'shape-calculator', title:'Circle calculator', base:base, height:height, radius:radius } };
     var text = 'Triangle times circle — here is the real math.\n' +
       'Triangle area = \u00BD \u00D7 base \u00D7 height. Circle area = \u03C0r\u00B2. Circumference = 2\u03C0r.\n' +
       'Worked example: triangle base ' + base + ', height ' + height + ' \u2192 area = \u00BD\u00D7' + base + '\u00D7' + height + ' = ' + fmt(tri) + '. ' +
@@ -536,6 +559,15 @@
         return out('Honest answer: right now I am the local Singularity 2.0 brain running on this device — fuzzy intent matching, context memory, deterministic tools, and drafting from your facts. I am not a cloud language model and not proven conscious; "singularity" and "self-aware" are design labels, not established fact. The cloud backend is code-ready but NOT deployed: it needs the owner\u2019s Cloudflare deploy with the provider key stored as an encrypted server-side secret. No key ever goes in this page, and I will not fake a cloud answer.', 'honest');
       }
       if (/who (made|wrote|created)|author/.test(t)) {
+        /* Authorship boilerplate ONLY for these works/site/network.
+           Other works get a real answer or an honest lookup route. */
+        if (/hamlet/.test(t))
+          return out('Hamlet was written by William Shakespeare (written around 1600\u20131601). Not by Anonymous of Peace \u2014 that credit is only for these works here.', 'answer');
+        if (/\b(this|these|your|the site|the network|singularity|merica|signature|elf|website|works?|books? here)\b/.test(t) || /^(who (made|wrote|created) (you|it|this)|who is the author)\b/.test(t))
+          return out('These works are by Anonymous of Peace. Free forever.', 'answer');
+        var workM = t.match(/who (?:made|wrote|created)\s+(?:the\s+)?(.+?)\??$/);
+        if (workM && workM[1].trim().length > 1)
+          return out('I don\u2019t have a verified local record for who made "' + workM[1].trim() + '", and I won\u2019t guess or claim it for Anonymous of Peace \u2014 that credit covers only these works. The async path can look it up online with topic keywords only; ask "look up ' + workM[1].trim() + '" and I will check Wikipedia and the network index.', 'unknown');
         return out('These works are by Anonymous of Peace. Free forever.', 'answer');
       }
       /* name */
@@ -618,8 +650,8 @@
       /* shape math before generic math: real answer + tool, never dead-end */
       var shape = shapeMathAnswer(raw);
       if (shape) {
-        state.topic = 'triangle circle math';
-        var shapeArt = buildArtifact('triangle circle calculator');
+        state.topic = 'shape math';
+        var shapeArt = buildArtifact((shape.tool && shape.tool.title ? shape.tool.title.toLowerCase() : 'shape calculator'));
         shapeArt.tool = shape.tool;
         shapeArt.text += '\n\n' + shape.text;
         return out(shape.text, 'math', { artifact: shapeArt });
@@ -630,6 +662,19 @@
         if (cm) { var res = CONV[ci][1](parseFloat(cm[1])); return out(cm[1] + ' ' + cm[2] + ' = ' + fmt(res[0]) + ' ' + res[1] + '.', 'math'); }
       }
       var mathExpr = t.replace(/^(what is|calculate|compute|solve|how much is)\s+/,'').replace(/\?+$/,'').trim();
+      /* Exact integer arithmetic via BigInt: float64 silently rounds
+         999999999 * 999999999; integers must stay exact. */
+      var bigM = mathExpr.replace(/\s+/g,'').match(/^(-?\d+)([+\-*\/])(-?\d+)$/);
+      if (bigM && typeof BigInt !== 'undefined' && (bigM[1].replace('-','').length + bigM[3].replace('-','').length > 15)) {
+        try {
+          var ba = BigInt(bigM[1]), bb = BigInt(bigM[3]), bv = null;
+          if (bigM[2] === '+') bv = ba + bb;
+          else if (bigM[2] === '-') bv = ba - bb;
+          else if (bigM[2] === '*') bv = ba * bb;
+          else if (bb !== 0n && ba % bb === 0n) bv = ba / bb;
+          if (bv !== null) return out(mathExpr.replace(/\s+/g,'') + ' = ' + bv.toString() + ' (exact integer arithmetic).', 'math');
+        } catch (e) { /* fall through to float path */ }
+      }
       if (/^[\d\s+\-*/().%x^]+$/.test(mathExpr) && /\d/.test(mathExpr) && /[+\-*/x^%]/.test(mathExpr)) {
         var mv = safeMath(mathExpr);
         if (mv !== null) return out(mathExpr.replace(/\s+/g,'') + ' = ' + fmt(mv) + '.', 'math');
@@ -648,8 +693,14 @@
         }
         return out('I don\u2019t have a solid local definition for "' + m[1].trim() + '", and I won\u2019t invent one. Here is what I will do: check the network files and look online (async path), or say "make me a ' + m[1].trim() + ' package" and I\u2019ll build it straight away — your order is the yes. A connected cloud backend would answer more broadly — it is code-ready, not deployed.', 'unknown');
       }
-      /* continuity */
-      if (/^(tell me more|more|continue|go on|and then|why|how so)\b/.test(t) || fuzzyHas(t,'more') && t.split(' ').length <= 4) {
+      /* known why-questions: brief real answer, never continuity */
+      if (/why is the sky blue/.test(t)) {
+        state.topic = 'why the sky is blue';
+        return out('The sky is blue because of Rayleigh scattering: air molecules scatter short blue wavelengths of sunlight much more strongly than longer red ones, so blue light reaches your eyes from all over the sky. At sunset the light travels through more air, the blue is scattered away, and reds/oranges remain.', 'answer');
+      }
+      /* continuity: bare "why"/"how so" only — a why-question with content
+         is a real question, not a follow-up fragment. */
+      if (/^(tell me more|more|continue|go on|and then)\b/.test(t) || /^(why|how so)\??$/.test(t) || fuzzyHas(t,'more') && t.split(' ').length <= 4) {
         if (state.topic && DEFS[state.topic]) {
           return out('More on ' + state.topic + ': ' + DEFS[state.topic] + ' The practical side: it connects to databases, generators, and calculators in this network, each labeled public or Signature. My extra idea: a package around it — you didn\u2019t order that, so it waits for your yes. Or just order what you want and I\u2019ll build it.', 'continuity');
         }
@@ -812,7 +863,8 @@
           state.turns++; state.history.push({ role: 'user', text: raw });
           return workOrder(m[1].trim(), opts, false);
         }
-        if (/^(how|why|when|where|who|can|should|is|are|do|does)\b/.test(t) && !shapeMathAnswer(raw) && keywordsOf(raw).length) {
+        if (/^(how|why|when|where|who|can|should|is|are|do|does)\b/.test(t) && !shapeMathAnswer(raw) && keywordsOf(raw).length &&
+            !/why is the sky blue/.test(t) && !(/who (made|wrote|created)/.test(t) && /hamlet/.test(t))) {
           state.turns++; state.history.push({ role: 'user', text: raw });
           return workOrder(raw.replace(/\?+$/, ''), opts, false);
         }
