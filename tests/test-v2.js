@@ -254,6 +254,17 @@ function mockFetch(calls, opts) {
   ok('profile: subject profile exported', !!Brain.SUBJECT_PROFILE && /subject focused|general builder/.test(Brain.SUBJECT_PROFILE.subject + Brain.SUBJECT_PROFILE.brain));
   ok('profile: legal routes to ELF', /signature-case-advocate\/v2/.test(Brain.subjectRouteNote('my landlord wants to evict me')));
   ok('app: shape calculator mounted', app.includes('shape-calculator'));
+  // Hourly 2026-12-21: matching relevance + how-questions actually look up
+  ok('keywords: generic database/question words dropped', JSON.stringify(Brain.keywordsOf('database of cats')) === JSON.stringify(['cat']) && !Brain.keywordsOf('how do I bake sourdough bread').includes('how'));
+  const rel = Brain.matchDatabases({ databases: [
+    ['specs','Signature Spec Catalog Database','patents',908995,'x'],
+    ['cats','Cat Breeds Database','cats and kittens',120,'y'],
+    ['semiconductors','Semiconductor Database','chips',50,'z']] }, ['cat']);
+  ok('match: cat does not match catalog', rel.total === 1 && rel.top[0].slug === 'cats', JSON.stringify(rel));
+  const rel2 = Brain.matchDatabases({ databases: [['semiconductors','Semiconductors Database','chips',50,'z']] }, ['semiconductor']);
+  ok('match: long keyword prefix still matches plural', rel2.total === 1);
+  r = await Brain.createBrain().replyAsync('how do I bake sourdough bread', { fetchFn: mockFetch([], { offline: true }) });
+  ok('how-question: real work flow, steps shown, honest offline', /How I got there/.test(r.text) && /Checked files/.test(r.text) && /could not look online/.test(r.text), r.text.slice(0,300));
   ok('ai-readable: llms.txt + api.json exist', read('llms.txt').includes('technological-singularity-2-0') && JSON.parse(read('api.json')).name.includes('Singularity'));
 
   // Round 2 regressions (independent check 2026-12-21)

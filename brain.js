@@ -149,7 +149,7 @@
     ['Spintronics', 'Memory and possibly logic using electron spin (MRAM is real and shipping)', 'Mostly a memory technology today; spin logic is research-stage, not a CPU replacement'],
     ['Fluidic logic', 'Logic gates using flowing liquid/gas — works where electronics cannot (radiation, extreme heat, explosive atmospheres)', 'Extremely slow and bulky; only for special environments, never general computing']
   ];
-  var STOP = {a:1,an:1,the:1,me:1,please:1,package:1,substitute:1,substitutes:1,alternative:1,alternatives:1,replacement:1,for:1,of:1,to:1,my:1};
+  var STOP = {a:1,an:1,the:1,me:1,please:1,package:1,substitute:1,substitutes:1,alternative:1,alternatives:1,replacement:1,for:1,of:1,to:1,my:1,database:1,databse:1,website:1,site:1,app:1,how:1,do:1,does:1,did:1,can:1,could:1,should:1,what:1,when:1,where:1,why:1,who:1,which:1,is:1,are:1,was:1,were:1,i:1,you:1,it:1,and:1,or:1,in:1,on:1,with:1,about:1};
   function keywordsOf(need) {
     return words(need).map(function (w) { return w.replace(/s$/, ''); })
       .filter(function (w) { return w.length >= 3 && !STOP[w]; });
@@ -182,12 +182,18 @@
     var scored = [];
     for (var i = 0; i < dbs.length; i++) {
       var e = dbs[i]; // [slug, name, tagline, record_count, ai_name]
-      var slugName = String(e[0] + ' ' + e[1]).toLowerCase();
-      var tag = String(e[2] || '').toLowerCase();
+      var slugWords = String(e[0] + ' ' + e[1]).toLowerCase().split(/[^a-z0-9]+/).filter(Boolean);
+      var tagWords = String(e[2] || '').toLowerCase().split(/[^a-z0-9]+/).filter(Boolean);
+      function wordHit(list, k) {
+        return list.some(function (w) {
+          var stem = w.replace(/s$/, '');
+          return stem === k || w === k || (k.length >= 5 && w.indexOf(k) === 0);
+        });
+      }
       var score = 0, hits = 0;
       kws.forEach(function (k) {
-        if (slugName.indexOf(k) !== -1) { score += 3; hits++; }
-        else if (tag.indexOf(k) !== -1) { score += 1; hits++; }
+        if (wordHit(slugWords, k)) { score += 3; hits++; }
+        else if (wordHit(tagWords, k)) { score += 1; hits++; }
       });
       if (hits) scored.push({ slug: e[0], name: e[1], records: e[3], score: score, hits: hits });
     }
@@ -687,7 +693,7 @@
       // 5 delivered
       return chain.then(function () {
         step('delivered', 'Delivered', makeArtifact ? 'answer below + downloadable package containing the pulled data' : 'answer below');
-        var text = pulled.answer + '\n\nHow I got there:\n' +
+        var text = pulled.answer + subjectRouteNote(need) + '\n\nHow I got there:\n' +
           steps.map(function (st) { return '✓ ' + st.label + ' — ' + st.detail; }).join('\n') +
           '\n\n' + PRIVACY_LINE;
         state.topic = need;
@@ -758,6 +764,10 @@
         if ((m = t.match(/(?:what is|whats|define|meaning of|explain|tell me about)\s+(?:an?\s+|the\s+)?(.+?)\??$/)) && !fuzzyDef(m[1])) {
           state.turns++; state.history.push({ role: 'user', text: raw });
           return workOrder(m[1].trim(), opts, false);
+        }
+        if (/^(how|why|when|where|who|can|should|is|are|do|does)\b/.test(t) && !shapeMathAnswer(raw) && keywordsOf(raw).length) {
+          state.turns++; state.history.push({ role: 'user', text: raw });
+          return workOrder(raw.replace(/\?+$/, ''), opts, false);
         }
       }
       return Promise.resolve(reply(input));
