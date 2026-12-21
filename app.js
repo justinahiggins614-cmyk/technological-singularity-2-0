@@ -1,6 +1,10 @@
 /* Singularity 2.0 app wiring — chat, workspaces, pipeline, directory,
    command palette, orbit canvas, online/offline, local history.
-   All local. No network calls. By Anonymous of Peace. */
+   Privacy: questions/answers stay on this device (localStorage in this
+   browser only), never sent to a server, no analytics/tracking, other
+   users cannot see them. ONLY outbound: public lookup with topic
+   keywords only (database index, api counts, ecosystem registry,
+   Wikipedia). By Anonymous of Peace. */
 (function () {
   'use strict';
   var $ = function (id) { return document.getElementById(id); };
@@ -27,13 +31,14 @@
       ul.appendChild(li);
     });
   }
-  function addMsg(role, text) {
+  function addMsg(role, text, skipHistory) {
     var d = document.createElement('div');
     d.className = 'msg ' + (role === 'user' ? 'user' : 'bot');
     d.textContent = text;
     $('chatLog').appendChild(d);
     $('chatLog').scrollTop = $('chatLog').scrollHeight;
-    var h = loadHistory(); h.push({ role: role, text: text }); saveHistory(h);
+    if (!skipHistory) { var h = loadHistory(); h.push({ role: role, text: text }); saveHistory(h); }
+    return d;
   }
   function updateStateChip() {
     var s = brain.state();
@@ -67,8 +72,12 @@
     mount.appendChild(card);
     log('mounted in-page tool: ' + tool.type);
   }
-  function handleReply(res) {
-    addMsg('bot', res.text);
+  function handleReply(res, replaceEl) {
+    if (replaceEl) {
+      replaceEl.textContent = res.text;
+      var h = loadHistory(); h.push({ role: 'bot', text: res.text }); saveHistory(h);
+      $('chatLog').scrollTop = $('chatLog').scrollHeight;
+    } else addMsg('bot', res.text);
     stage('stageResponse', true);
     $('gateRow').style.display = res.kind === 'proposal' ? 'flex' : 'none';
     if (res.artifact) {
@@ -86,7 +95,24 @@
   function send(text) {
     var v = String(text || '').trim(); if (!v) return;
     addMsg('user', v);
-    handleReply(brain.reply(v));
+    // Working message: steps appear live (checked files -> pulled data ->
+    // looked online -> reorganized -> delivered), then it is replaced by
+    // the final answer. Nothing here leaves the device except public
+    // keyword lookups.
+    var working = addMsg('bot', 'Working on it — checking files, pulling data, looking online…', true);
+    var stepLines = [];
+    brain.replyAsync(v, { onStep: function (st) {
+      stepLines.push('✓ ' + st.label + ' — ' + st.detail);
+      working.textContent = 'Working…\n' + stepLines.join('\n');
+      $('chatLog').scrollTop = $('chatLog').scrollHeight;
+      log('step: ' + st.label);
+    } }).then(function (res) {
+      handleReply(res, stepLines.length ? working : null);
+      if (!stepLines.length && working.parentNode) working.parentNode.removeChild(working);
+    }).catch(function (e) {
+      working.textContent = 'Something failed while working (' + e.message + '). Nothing was faked — try again, or rephrase.';
+      log('reply error: ' + e.message);
+    });
   }
 
   $('chatForm').addEventListener('submit', function (e) {
@@ -104,16 +130,46 @@
   });
   $('themeBtn').addEventListener('click', function () { log('theme: ' + window.SingularityTheme.toggle()); });
 
+  function showArtifactText(text) {
+    var pre = $('artifactText');
+    if (pre) { pre.textContent = text; pre.style.display = 'block'; }
+  }
   function download(name, text) {
-    var a = document.createElement('a');
-    a.href = URL.createObjectURL(new Blob([text], { type: 'text/plain' }));
-    a.download = name; a.click(); setTimeout(function () { URL.revokeObjectURL(a.href); }, 500);
+    try {
+      var a = document.createElement('a');
+      a.href = URL.createObjectURL(new Blob([text], { type: 'text/plain' }));
+      a.download = name;
+      document.body.appendChild(a); a.click(); a.remove();
+      setTimeout(function () { URL.revokeObjectURL(a.href); }, 500);
+      return true;
+    } catch (e) {
+      // In-app browsers often block blob downloads: show the full text
+      // on the page with copy, so the package is never trapped.
+      showArtifactText(text);
+      log('download blocked by this browser — full text shown below, use Copy');
+      return false;
+    }
   }
   $('downloadArtifactBtn').addEventListener('click', function () {
-    if (lastArtifact) { download('singularity-2-0-artifact.txt', lastArtifact.text); log('artifact downloaded'); }
+    if (lastArtifact) {
+      showArtifactText(lastArtifact.text);
+      if (download('singularity-2-0-artifact.txt', lastArtifact.text)) log('artifact downloaded');
+    }
   });
   $('copyArtifactBtn').addEventListener('click', function () {
-    if (lastArtifact && navigator.clipboard) navigator.clipboard.writeText(lastArtifact.text).then(function () { log('artifact copied'); });
+    if (!lastArtifact) return;
+    showArtifactText(lastArtifact.text);
+    function fallbackCopy() {
+      var ta = document.createElement('textarea');
+      ta.value = lastArtifact.text; document.body.appendChild(ta);
+      ta.select();
+      try { document.execCommand('copy'); log('artifact copied (fallback)'); }
+      catch (e) { log('copy blocked — select the text shown below manually'); }
+      ta.remove();
+    }
+    if (navigator.clipboard && navigator.clipboard.writeText) {
+      navigator.clipboard.writeText(lastArtifact.text).then(function () { log('artifact copied'); }, fallbackCopy);
+    } else fallbackCopy();
   });
 
   /* tabs */
@@ -133,7 +189,10 @@
   /* research */
   $('researchBtn').addEventListener('click', function () {
     var q = $('researchInput').value.trim(); if (!q) return;
-    $('researchOut').textContent = brain.ask('what is ' + q);
+    $('researchOut').textContent = 'Checking files, pulling data, looking online (topic keywords only)…';
+    brain.replyAsync('what is ' + q, { onStep: function (st) {
+      $('researchOut').textContent += '\n✓ ' + st.label + ' — ' + st.detail;
+    } }).then(function (res) { $('researchOut').textContent = res.text; });
     log('research lookup: ' + q);
   });
   /* file */
@@ -313,6 +372,6 @@
   }
 
   renderHistory(); updateStateChip();
-  addMsg('bot', 'Hello, explorer. I\u2019m the Singularity 2.0 secretary — local brain on this device, honest about its limits. Ask me anything I can really answer, draft with me, or tell me to build something and I\u2019ll build it right away — your order is the yes.');
+  addMsg('bot', 'Hello, explorer. I\u2019m the Singularity 2.0 secretary — local brain on this device, honest about its limits. Ask me anything I can really answer, draft with me, or tell me to build something and I\u2019ll check the files, pull the data, look online, reorganize it, and deliver — your order is the yes. ' + window.SingularityBrain.PRIVACY_LINE);
   log('brain ready: ' + window.SingularityBrain.definitions.length + ' definitions, typo-tolerant');
 })();

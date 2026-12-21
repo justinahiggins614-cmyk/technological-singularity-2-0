@@ -98,6 +98,7 @@
         <button class="btn goldbtn pulse" id="yesBtn" type="button">Yes — build it</button>
         <button class="btn" id="noBtn" type="button">No — don’t build</button>
       </div>
+      <p class="muted" id="privacyLine">Privacy: your questions and answers stay on this device (localStorage in this browser only) — never sent to a server, no analytics or tracking, and other users cannot see them. The only thing that ever leaves this device is a public lookup using topic keywords only (no identity, no full question) to check the public database index and Wikipedia.</p>
       <div id="toolMount" style="margin-top:14px"></div>
     </div>
   </section>
@@ -115,6 +116,7 @@
       <button class="btn" id="downloadArtifactBtn" type="button" disabled>Download last artifact (.txt)</button>
       <button class="btn" id="copyArtifactBtn" type="button" disabled>Copy last artifact</button>
     </p>
+    <pre id="artifactText" class="console" style="display:none;white-space:pre-wrap" aria-label="Last artifact full text"></pre>
     <h3>Execution console</h3>
     <div class="console" id="consoleLog" aria-live="polite">Singularity 2.0 console ready. Local brain loaded; cloud backend not deployed.</div>
   </section>
@@ -122,7 +124,7 @@
   <section id="workspaces" class="reveal">
     <p class="eyebrow">Workspaces</p>
     <h2>Research · File · Database · Generator · App</h2>
-    <p class="muted">Every tab is a working local demo — no login, nothing leaves this device.</p>
+    <p class="muted">Every tab works on this device — no login. Build orders check public files online with topic keywords only; your questions never leave this device.</p>
     <div class="tabs" role="tablist" aria-label="Workspaces">
       <button class="tab" role="tab" id="tab-research" aria-selected="true" data-panel="panel-research" type="button">Research</button>
       <button class="tab" role="tab" id="tab-file" aria-selected="false" data-panel="panel-file" type="button">File</button>
@@ -200,7 +202,7 @@
   <section id="history" class="reveal">
     <p class="eyebrow">Session</p>
     <h2>Local session history</h2>
-    <p class="muted">Stored only in this browser (<span class="mono">singularity-v2-history</span>). Clear it any time above.</p>
+    <p class="muted">Stored only in this browser (<span class="mono">singularity-v2-history</span>), never sent to a server, and other users cannot see it. Clear it any time above.</p>
     <ul id="historyList" class="muted"></ul>
   </section>
 

@@ -162,5 +162,86 @@ ok('privacy: no baked keys/tokens', !/(sk-[A-Za-z0-9]{10,}|api[_-]?key\s*[:=]\s*
 ok('records public+Signature', (() => { const rj = JSON.parse(fs.readFileSync(path.join(PKG,'records.json'),'utf8'));
   return rj.public.length >= 5 && rj.signature.length >= 5; })());
 
-console.log(`\nTOTAL: ${pass} passed, ${fail} failed, ${pass + fail} checks`);
-if (fails.length) { console.log('FAILURES:\n' + fails.join('\n')); process.exit(1); }
+
+/* ---------- async work flow: checked -> pulled -> online -> reorganized -> delivered ---------- */
+const FIXTURE_INDEX = { total_databases: 88336, total_records: 15215211, databases: [
+  ['darpa-semiconductor','The DARPA Semiconductor Database','Semiconductor programs',24,'AI'],
+  ['semiconductor-materials','Semiconductor Materials Database','Materials',40,'AI'],
+  ['garden-planner','Garden Planner Database','Plan a garden',12,'AI'],
+  ['recipe-organizer','Recipe Organizer Database','Organize recipes',9,'AI'],
+  ['unrelated-thing','Unrelated Thing Database','Nothing alike',3,'AI'] ] };
+function mockFetch(calls, opts) {
+  opts = opts || {};
+  return function (url) {
+    calls.push(url);
+    if (opts.offline) return Promise.reject(new Error('network down'));
+    const json = body => Promise.resolve({ ok: true, status: 200, json: () => Promise.resolve(body) });
+    if (url.includes('search-db-index')) return json(FIXTURE_INDEX);
+    if (url.endsWith('api.json')) return json({ database_count: 88336, generated: '2026-12-20' });
+    if (url.includes('ecosystem.json')) return Promise.resolve({ ok: false, status: 404, json: () => Promise.resolve({}) });
+    if (url.includes('wikipedia.org/api/rest_v1/page/summary/')) {
+      const title = decodeURIComponent(url.split('/summary/')[1]).replace(/_/g, ' ');
+      if (/zorblax/i.test(title)) return Promise.resolve({ ok: false, status: 404, json: () => Promise.resolve({}) });
+      return json({ title, extract: title + ' fixture extract from Wikipedia.',
+        content_urls: { desktop: { page: 'https://en.wikipedia.org/wiki/' + title.replace(/ /g, '_') } } });
+    }
+    if (url.includes('opensearch')) return json(['q', [], [], []]);
+    return Promise.reject(new Error('unexpected url ' + url));
+  };
+}
+(async function () {
+  // Regression: Justin's exact order
+  Brain._resetIndexCache();
+  let calls = [], steps = [];
+  b = Brain.createBrain();
+  r = await b.replyAsync('Make Semiconductors substitute', { fetchFn: mockFetch(calls), onStep: st => steps.push(st.id) });
+  ok('regression: steps in order checked->pulled->online->reorganized->delivered',
+     steps.join(',') === 'checked-files,pulled-data,looked-online,reorganized,delivered', steps.join(','));
+  ok('regression: real substitute answer, all 7 options', ['Vacuum tubes','relays','Photonic','Graphene','Organic electronics','Spintronics','Fluidic']
+     .every(x => r.text.includes(x)), r.text.slice(0, 300));
+  ok('regression: honest no drop-in limit', /no drop-in substitute/i.test(r.text));
+  ok('regression: pulled matching databases with counts', /DARPA Semiconductor Database/.test(r.text) && /24 records/.test(r.text), r.text.slice(-600));
+  ok('regression: ecosystem 404 reported honestly', /ecosystem registry not live yet/.test(r.text));
+  ok('regression: wiki cited with URL+extract', /en\.wikipedia\.org\/wiki\/Semiconductor/.test(r.text) && /fixture extract/.test(r.text));
+  ok('regression: artifact contains pulled data, not empty shell',
+     /PULLED DATA/.test(r.artifact.text) && /Semiconductor Materials Database/.test(r.artifact.text) &&
+     /LOOKED ONLINE/.test(r.artifact.text) && /Vacuum tubes/.test(r.artifact.text));
+  ok('regression: privacy line in answer', /stay on this device/.test(r.text) && /other users cannot see/.test(r.text));
+  ok('privacy: outbound URLs carry keywords only, never full question',
+     calls.every(u => !/Make|substitute/i.test(decodeURIComponent(u))) && calls.some(u => u.includes('Semiconductor')), calls.join(' | '));
+
+  // Two other topics
+  Brain._resetIndexCache(); calls = []; steps = [];
+  r = await Brain.createBrain().replyAsync('make me a garden planner', { fetchFn: mockFetch(calls), onStep: st => steps.push(st.id) });
+  ok('topic2 garden planner: pulled match + wiki', /Garden Planner Database/.test(r.text) && /Wikipedia/.test(r.text) && steps.length === 5, r.text.slice(0, 300));
+  Brain._resetIndexCache();
+  r = await Brain.createBrain().replyAsync('build a recipe organizer', { fetchFn: mockFetch([]) });
+  ok('topic3 recipe organizer: pulled match in artifact', /Recipe Organizer Database/.test(r.artifact.text), r.text.slice(0, 200));
+
+  // Unknown definition goes online too
+  Brain._resetIndexCache();
+  r = await Brain.createBrain().replyAsync('what is a semiconductor', { fetchFn: mockFetch([]) });
+  ok('unknown definition: checked/pulled/online answer', /Wikipedia/.test(r.text) && /Checked files/.test(r.text), r.text.slice(0, 300));
+
+  // Offline honesty: no faked matches/sources, curated answer still real
+  Brain._resetIndexCache();
+  r = await Brain.createBrain().replyAsync('Make Semiconductors substitute', { fetchFn: mockFetch([], { offline: true }) });
+  ok('offline: says could not look online/pull', /could not look online/.test(r.text) && /too slow or unreachable|no matches pulled/.test(r.text), r.text.slice(-700));
+  ok('offline: no faked wiki/matches', !/fixture extract/.test(r.text) && !/DARPA Semiconductor Database — 24/.test(r.text));
+  ok('offline: curated answer still delivered', /Vacuum tubes/.test(r.text) && !!r.artifact);
+
+  // Button wiring + download fallback + privacy grep
+  ok('app: send uses replyAsync with live steps', app.includes('replyAsync') && app.includes('onStep') && app.includes('Working'));
+  ok('app: working message replaced by final answer', app.includes('handleReply(res, stepLines.length ? working : null)'));
+  ok('app: download blob + in-app fallback text/copy', app.includes('createObjectURL') && app.includes('showArtifactText') && app.includes("execCommand('copy')"));
+  ok('ui id present: artifactText', html.includes('id="artifactText"'));
+  ok('ui id present: privacyLine', html.includes('id="privacyLine"') && /other users cannot see/.test(html));
+  const codeBlob = read('brain.js') + read('app.js') + html;
+  ok('privacy grep: no analytics/trackers', !/google-analytics|gtag\(|mixpanel|segment\.io|hotjar|facebook\.net|analytics\.js/i.test(codeBlob));
+  ok('privacy grep: no shared/server state endpoints', !/firebase|supabase|socket\.io|sendBeacon|XMLHttpRequest/i.test(codeBlob));
+  ok('privacy: history localStorage only', app.includes('localStorage') && /never sent to a server/.test(codeBlob));
+  ok('privacy line exported', /topic keywords only/.test(Brain.PRIVACY_LINE));
+
+  console.log(`\nTOTAL: ${pass} passed, ${fail} failed, ${pass + fail} checks`);
+  if (fails.length) { console.log('FAILURES:\n' + fails.join('\n')); process.exit(1); }
+})().catch(e => { console.error('HARNESS ERROR', e); process.exit(1); });

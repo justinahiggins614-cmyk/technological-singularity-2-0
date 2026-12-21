@@ -1,4 +1,9 @@
-/* Singularity 2.0 conversational brain — standalone, on-device, offline.
+/* Singularity 2.0 conversational brain — on-device, with public lookups.
+   Privacy: questions/answers stay on this device (localStorage in this
+   browser only), never sent to a server, no analytics/tracking, other
+   users cannot see them. ONLY outbound traffic is public lookup with
+   topic keywords only (no identity, no full question): the public
+   database index, api counts, ecosystem registry, Wikipedia summary.
    Honest nature: a local conversational engine (fuzzy intent matching,
    context state, deterministic tools, drafting from user facts).
    It is NOT a cloud language model and never claims to be.
@@ -122,6 +127,100 @@
     [/([\d.]+)\s*(gallons?|gal)\s*(?:to|in)\s*(liters?|l)\b/, function(v){return [v*3.78541,'liters'];}]
   ];
 
+
+  var PRIVACY_LINE = 'Privacy: your questions and answers stay on this device (localStorage in this browser only) — never sent to a server, no analytics or tracking, and other users cannot see them. The only thing that ever leaves this device is a public lookup using topic keywords only (no identity, no full question) to check the public database index and Wikipedia.';
+  var URLS = {
+    searchIndex: 'https://justinahiggins614-cmyk.github.io/jah-databases/api/v1/search-db-index.json',
+    apiCounts: 'https://justinahiggins614-cmyk.github.io/jah-databases/api.json',
+    ecosystem: 'https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/ecosystem/ecosystem.json',
+    databasesHome: 'https://justinahiggins614-cmyk.github.io/jah-databases/',
+    wikiSummary: 'https://en.wikipedia.org/api/rest_v1/page/summary/',
+    wikiSearch: 'https://en.wikipedia.org/w/api.php?action=opensearch&limit=1&namespace=0&format=json&origin=*&search='
+  };
+  /* Curated real knowledge: semiconductor substitutes. Each entry:
+     [name, what it can replace, honest limit]. No drop-in replacement
+     exists for a modern chip; these replace parts of the job. */
+  var SEMICONDUCTOR_SUBSTITUTES = [
+    ['Vacuum tubes (valves)', 'Amplification and switching — the original pre-transistor technology, still used in some audio and high-power RF gear', 'Bulky, hot, power-hungry, fragile, and far too slow/large for dense logic; a tube computer fills a room for a pocket calculator\u2019s job'],
+    ['Electromechanical relays', 'Switching and simple logic (relay computers really worked, e.g. early telephone exchanges)', 'Mechanical wear, millisecond switching (millions of times slower than transistors), huge size and power per logic gate'],
+    ['Photonic / optical computing', 'Moving and processing signals as light instead of electrons — interconnects already; optical logic in research', 'No mature general-purpose optical CPU; converting light\u2194electricity at the edges eats the gains, and optical memory/logic are immature'],
+    ['Graphene and other 2D materials', 'Transistor channels and interconnects with very high electron mobility; a successor material more than a non-semiconductor substitute', 'Graphene has no natural bandgap, so it does not switch off cleanly; manufacturing at chip scale is unsolved'],
+    ['Organic electronics', 'Flexible displays, sensors, cheap large-area circuits printed like ink', 'Slow, short-lived, and low-density compared with silicon; fine for a sensor tag, not a processor'],
+    ['Spintronics', 'Memory and possibly logic using electron spin (MRAM is real and shipping)', 'Mostly a memory technology today; spin logic is research-stage, not a CPU replacement'],
+    ['Fluidic logic', 'Logic gates using flowing liquid/gas — works where electronics cannot (radiation, extreme heat, explosive atmospheres)', 'Extremely slow and bulky; only for special environments, never general computing']
+  ];
+  var STOP = {a:1,an:1,the:1,me:1,please:1,package:1,substitute:1,substitutes:1,alternative:1,alternatives:1,replacement:1,for:1,of:1,to:1,my:1};
+  function keywordsOf(need) {
+    return words(need).map(function (w) { return w.replace(/s$/, ''); })
+      .filter(function (w) { return w.length >= 3 && !STOP[w]; });
+  }
+  function fetchWithTimeout(fetchFn, url, ms) {
+    return new Promise(function (resolve, reject) {
+      var done = false;
+      var timer = setTimeout(function () { if (!done) { done = true; reject(new Error('timed out after ' + Math.round(ms/1000) + 's')); } }, ms);
+      var p;
+      try { p = fetchFn(url); } catch (e) { clearTimeout(timer); reject(e); return; }
+      Promise.resolve(p).then(function (r) { if (!done) { done = true; clearTimeout(timer); resolve(r); } },
+        function (e) { if (!done) { done = true; clearTimeout(timer); reject(e); } });
+    });
+  }
+  function getJson(fetchFn, url, ms) {
+    return fetchWithTimeout(fetchFn, url, ms).then(function (res) {
+      if (!res || res.ok === false) throw new Error('HTTP ' + (res ? res.status : 'no response'));
+      return res.json();
+    });
+  }
+  var indexCache = null; // in-memory only, this page load; never stored/sent
+  function loadIndex(fetchFn, ms) {
+    if (!indexCache) {
+      indexCache = getJson(fetchFn, URLS.searchIndex, ms).catch(function (e) { indexCache = null; throw e; });
+    }
+    return indexCache;
+  }
+  function matchDatabases(index, kws) {
+    var dbs = (index && index.databases) || [];
+    var scored = [];
+    for (var i = 0; i < dbs.length; i++) {
+      var e = dbs[i]; // [slug, name, tagline, record_count, ai_name]
+      var slugName = String(e[0] + ' ' + e[1]).toLowerCase();
+      var tag = String(e[2] || '').toLowerCase();
+      var score = 0, hits = 0;
+      kws.forEach(function (k) {
+        if (slugName.indexOf(k) !== -1) { score += 3; hits++; }
+        else if (tag.indexOf(k) !== -1) { score += 1; hits++; }
+      });
+      if (hits) scored.push({ slug: e[0], name: e[1], records: e[3], score: score, hits: hits });
+    }
+    scored.sort(function (a, b) { return b.hits - a.hits || b.score - a.score || b.records - a.records; });
+    return { total: scored.length, top: scored.slice(0, 6),
+             exact: scored.some(function (x) { return x.hits === kws.length && kws.length > 0; }) };
+  }
+  function wikiLookup(fetchFn, kws, ms) {
+    // Topic keywords ONLY leave the device — never the full question.
+    var title = kws.map(cap).join('_');
+    return getJson(fetchFn, URLS.wikiSummary + encodeURIComponent(title), ms)
+      .then(function (j) {
+        if (!j || !j.extract) throw new Error('no summary');
+        return { title: j.title, extract: j.extract,
+                 url: (j.content_urls && j.content_urls.desktop && j.content_urls.desktop.page) ||
+                      'https://en.wikipedia.org/wiki/' + title };
+      })
+      .catch(function () {
+        return getJson(fetchFn, URLS.wikiSearch + encodeURIComponent(kws.join(' ')), ms)
+          .then(function (j) {
+            var t = j && j[1] && j[1][0];
+            if (!t) throw new Error('no Wikipedia match');
+            return getJson(fetchFn, URLS.wikiSummary + encodeURIComponent(t.replace(/ /g, '_')), ms)
+              .then(function (s2) {
+                if (!s2 || !s2.extract) throw new Error('no summary');
+                return { title: s2.title, extract: s2.extract,
+                         url: (s2.content_urls && s2.content_urls.desktop && s2.content_urls.desktop.page) ||
+                              'https://en.wikipedia.org/wiki/' + t.replace(/ /g, '_') };
+              });
+          });
+      });
+  }
+
   function createBrain(saved) {
     var state = saved && typeof saved === 'object' ? saved : {};
     state.turns = state.turns || 0;
@@ -147,7 +246,7 @@
     }
     function greetName() { return state.name ? ', ' + state.name : ''; }
 
-    function buildArtifact(need) {
+    function buildArtifact(need, pulled) {
       var lower = need.toLowerCase();
       var tool = null;
       if (/calculat|tip|percent|converter|conversion/.test(lower)) tool = { type: 'calculator', title: cap(need) };
@@ -178,6 +277,20 @@
         '- No invented facts: placeholders stay placeholders until real data is supplied.'
       ];
       if (tool) lines.push('', 'WORKING TOOL INCLUDED (in-page): ' + tool.type + ' — "' + tool.title + '". It runs locally in this page; labeled a small working tool, not a deployed app.');
+      if (pulled) {
+        lines.push('', 'ANSWER (reorganized from pulled data)', pulled.answer);
+        lines.push('', 'PULLED DATA — steps actually run');
+        pulled.steps.forEach(function (st) { lines.push('- ' + st.label + ': ' + st.detail); });
+        if (pulled.matches && pulled.matches.top.length) {
+          lines.push('', 'MATCHING DATABASES IN THE NETWORK (' + pulled.matches.total + ' matched; top shown)');
+          pulled.matches.top.forEach(function (d) {
+            lines.push('- ' + d.name + ' — ' + d.records + ' records — slug: ' + d.slug +
+              ' — index: ' + URLS.searchIndex + ' — network home: ' + URLS.databasesHome);
+          });
+        }
+        if (pulled.wiki) lines.push('', 'LOOKED ONLINE — Wikipedia: "' + pulled.wiki.title + '" ' + pulled.wiki.url, pulled.wiki.extract);
+        lines.push('', PRIVACY_LINE);
+      }
       return { title: cap(need), need: need, text: lines.join('\n'), tool: tool,
                status: { response: true, artifact: true, tested: 'harness paths', deployed: false } };
     }
@@ -370,7 +483,7 @@
         return out(pick(['Any time' + greetName() + '. What\u2019s next?', 'You\u2019re welcome. I\u2019ll keep the thread here.'], state.turns), 'closing');
       }
       if (/^(help|what can you do|options|menu)\b/.test(t) || fuzzyHas(t,'help') && t.split(' ').length <= 4) {
-        return out('Here is what I really do on this device: answer definitions (typos okay), do math and conversions, draft letters/plans/lists from your facts, remember your name/facts/topic this session, and build what you order straight away, with a downloadable package — your order is the yes. I only ask first when the extra idea is mine. I don\u2019t have live web or cloud answers yet; that backend is code-ready, not deployed. Try: "what is recursive self improvement", "12*8", "draft a letter to Sam about the schedule", or "make me a garden planner".', 'help');
+        return out('Here is what I really do on this device: answer definitions (typos okay), do math and conversions, draft letters/plans/lists from your facts, remember your name/facts/topic this session, and build what you order straight away, with a downloadable package — your order is the yes. I only ask first when the extra idea is mine. For build orders and unknown definitions I check the public database index and Wikipedia with topic keywords only, and show each step. No cloud model yet; that backend is code-ready, not deployed. Try: "what is recursive self improvement", "12*8", "draft a letter to Sam about the schedule", or "make me a garden planner".', 'help');
       }
       /* unknown — honest, varied, no fake answer */
       return out(pick([
@@ -380,8 +493,147 @@
       ], state.turns), 'unknown');
     }
 
+
+    /* ---- async work flow: checked files -> pulled data -> looked
+       online -> reorganized -> delivered. Real fetches, honest failure. */
+    function workOrder(need, opts, makeArtifact) {
+      opts = opts || {};
+      var fetchFn = opts.fetchFn || (typeof fetch !== 'undefined' ? fetch : null);
+      var onStep = opts.onStep || function () {};
+      var steps = [];
+      function step(id, label, detail) {
+        var st = { id: id, label: label, detail: detail };
+        steps.push(st); onStep(st); return st;
+      }
+      var kws = keywordsOf(need);
+      var pulled = { steps: steps, matches: null, wiki: null, counts: null, answer: '' };
+      var chain = Promise.resolve();
+      // 1 checked files: api counts + ecosystem registry
+      chain = chain.then(function () {
+        if (!fetchFn) { step('checked-files', 'Checked files', 'could not check — no network fetch available on this device/browser; used on-device knowledge only'); return; }
+        return Promise.all([
+          getJson(fetchFn, URLS.apiCounts, opts.timeoutMs || 12000).then(function (j) {
+            pulled.counts = j;
+            return 'network counts file read: ' + j.database_count + ' databases (generated ' + (j.generated || 'unknown date') + ')';
+          }).catch(function (e) { return 'counts file unreachable (' + e.message + ')'; }),
+          getJson(fetchFn, URLS.ecosystem, opts.timeoutMs || 12000).then(function (j) {
+            var n = Array.isArray(j) ? j.length : (j.members ? j.members.length : Object.keys(j).length);
+            return 'ecosystem registry read: ' + n + ' entries';
+          }).catch(function (e) { return 'ecosystem registry not live yet (' + e.message + ') — reported honestly, not faked'; })
+        ]).then(function (parts) { step('checked-files', 'Checked files', parts.join('; ')); });
+      });
+      // 2 pulled data: search index matches
+      chain = chain.then(function () {
+        if (!fetchFn) { step('pulled-data', 'Pulled data', 'could not pull — offline/no fetch; no database matches claimed'); return; }
+        return loadIndex(fetchFn, opts.indexTimeoutMs || 12000).then(function (idx) {
+          pulled.matches = matchDatabases(idx, kws);
+          step('pulled-data', 'Pulled data', 'searched the public index of ' + (idx.total_databases || '?') +
+            ' databases for keywords [' + kws.join(', ') + ']: ' + pulled.matches.total + ' matched' +
+            (pulled.matches.top.length ? '; top: ' + pulled.matches.top.slice(0,3).map(function (d) { return d.name + ' (' + d.records + ' records)'; }).join('; ') : ''));
+        }).catch(function (e) {
+          step('pulled-data', 'Pulled data', 'index too slow or unreachable (' + e.message + ') — honest result: no matches pulled this time, nothing invented');
+        });
+      });
+      // 3 looked online: Wikipedia, keywords only
+      chain = chain.then(function () {
+        if (!fetchFn || !kws.length) { step('looked-online', 'Looked online', 'could not look online — offline/no fetch; used on-device knowledge instead'); return; }
+        return wikiLookup(fetchFn, kws, opts.timeoutMs || 12000).then(function (w) {
+          pulled.wiki = w;
+          step('looked-online', 'Looked online', 'Wikipedia "' + w.title + '" — ' + w.url);
+        }).catch(function (e) {
+          step('looked-online', 'Looked online', 'could not look online (' + e.message + ') — used on-device knowledge and whatever data was pulled; no online source faked');
+        });
+      });
+      // 4 reorganized: real answer first
+      chain = chain.then(function () {
+        pulled.answer = composeAnswer(need, kws, pulled);
+        step('reorganized', 'Reorganized', 'answer built from ' +
+          [pulled.matches ? pulled.matches.total + ' database matches' : 'no pulled matches',
+           pulled.wiki ? 'Wikipedia extract' : 'no online extract',
+           /semiconductor/.test(need.toLowerCase()) ? 'curated substitute knowledge' : 'network gap analysis'].join(', '));
+      });
+      // 5 delivered
+      return chain.then(function () {
+        step('delivered', 'Delivered', makeArtifact ? 'answer below + downloadable package containing the pulled data' : 'answer below');
+        var text = pulled.answer + '\n\nHow I got there:\n' +
+          steps.map(function (st) { return '✓ ' + st.label + ' — ' + st.detail; }).join('\n') +
+          '\n\n' + PRIVACY_LINE;
+        state.topic = need;
+        if (makeArtifact) {
+          var art = buildArtifact(need, pulled);
+          text += '\n\nPackage delivered: download it from the pipeline panel — it contains this answer, the matching databases, and the citation, not an empty shell. Status, kept separate: response given, artifact built, NOT deployed until published and verified live.';
+          return out(text, 'artifact', { artifact: art, steps: steps, pulled: pulled });
+        }
+        return out(text, 'answer', { steps: steps, pulled: pulled });
+      });
+    }
+    function composeAnswer(need, kws, pulled) {
+      var lines = [];
+      if (/semiconductor/.test(need.toLowerCase()) && /substitut|alternative|replac|instead|without/.test(need.toLowerCase())) {
+        lines.push('Short honest answer: there is no drop-in substitute for a modern semiconductor chip. Nothing else packs billions of fast, cheap switches into a fingernail. What exists are partial substitutes — each replaces one part of the job, with a real limit:');
+        SEMICONDUCTOR_SUBSTITUTES.forEach(function (o, i) {
+          lines.push((i+1) + '. ' + o[0] + ' — replaces: ' + o[1] + '. Honest limit: ' + o[2] + '.');
+        });
+        lines.push('Practical read: for switching/amplifying at small scale, tubes or relays genuinely work; for memory, spintronics (MRAM) is real; photonics, graphene/2D and organics are promising pieces, not chip replacements today. Anyone promising a full substitute is overselling.');
+      } else {
+        lines.push('Here is what I found and built for "' + need + '", reorganized:');
+        if (pulled.matches && pulled.matches.total) {
+          lines.push('Already in the network: ' + pulled.matches.total + ' databases match [' + kws.join(', ') + ']. Closest:');
+          pulled.matches.top.forEach(function (d) {
+            lines.push('- ' + d.name + ' — ' + d.records + ' records (slug: ' + d.slug + ')');
+          });
+          lines.push(pulled.matches.exact
+            ? 'At least one database covers all your keywords, so the gap is organization, not existence — the package below pulls the closest together.'
+            : 'None covers all your keywords together — that is the gap, and the package below is built to fill it, seeded with the closest matches above.');
+        } else if (pulled.matches) {
+          lines.push('Already in the network: nothing matched [' + kws.join(', ') + '] in the public index — an honest none. That gap is what the package below starts filling.');
+        } else {
+          lines.push('Network check: the database index could not be pulled this time, so I claim no matches rather than inventing them.');
+        }
+      }
+      if (pulled.wiki) {
+        lines.push('', 'From Wikipedia ("' + pulled.wiki.title + '", ' + pulled.wiki.url + '): ' + pulled.wiki.extract);
+      }
+      if (pulled.matches && pulled.matches.top.length && /semiconductor/.test(need.toLowerCase())) {
+        lines.push('', 'In this network, ' + pulled.matches.total + ' databases match [' + kws.join(', ') + ']. Closest:');
+        pulled.matches.top.forEach(function (d) {
+          lines.push('- ' + d.name + ' — ' + d.records + ' records (slug: ' + d.slug + ')');
+        });
+      }
+      return lines.join('\n');
+    }
+    function replyAsync(input, opts) {
+      var raw = String(input || '').trim(), t = norm(raw), m;
+      // pending AI-extra yes -> async build; other pending cases stay sync
+      if (state.pendingBuild && /^(yes|yeah|yep|yup|go|go ahead|do it|build it|please do|sure|ok|okay|approved?)\b/.test(t)) {
+        var need0 = state.pendingBuild.need; state.pendingBuild = null; state.lastQ = null;
+        state.turns++; state.history.push({ role: 'user', text: raw });
+        return workOrder(need0, opts, true);
+      }
+      if (!state.pendingBuild) {
+        if ((m = raw.match(/\b(?:make|build|create|generate|design)\s+(?:me\s+)?(?:an?\s+|the\s+)?(.+?)\.?$/i)) && !/^(sure|certain)/.test(t)) {
+          var need = m[1].trim().replace(/\s+please$/i, '');
+          if (need.length >= 3 && !/^(a )?(letter|email|plan|list)\b/i.test(need)) {
+            state.turns++; state.history.push({ role: 'user', text: raw });
+            return workOrder(need, opts, true);
+          }
+        }
+        if (/\bi need an?\s+(.+?)(?:\.|$)/i.test(raw) && /tool|calculat|checklist|converter|timer|tracker|planner/.test(t)) {
+          var need2 = (raw.match(/\bi need an?\s+(.+?)(?:\.|$)/i) || [])[1].trim();
+          state.turns++; state.history.push({ role: 'user', text: raw });
+          return workOrder(need2, opts, true);
+        }
+        if ((m = t.match(/(?:what is|whats|define|meaning of|explain|tell me about)\s+(?:an?\s+|the\s+)?(.+?)\??$/)) && !fuzzyDef(m[1])) {
+          state.turns++; state.history.push({ role: 'user', text: raw });
+          return workOrder(m[1].trim(), opts, false);
+        }
+      }
+      return Promise.resolve(reply(input));
+    }
+
     return {
       reply: reply,
+      replyAsync: replyAsync,
       ask: function (s) { return reply(s).text; },
       state: snapshot,
       definitions: Object.keys(DEFS),
@@ -390,7 +642,9 @@
   }
 
   var api = { createBrain: createBrain, DEFS: DEFS, lev: lev, fuzzyHas: fuzzyHas, fuzzyDef: fuzzyDef,
-              version: '2.0.0', author: 'Anonymous of Peace', definitions: Object.keys(DEFS) };
+              version: '2.0.1', PRIVACY_LINE: PRIVACY_LINE, URLS: URLS,
+              SEMICONDUCTOR_SUBSTITUTES: SEMICONDUCTOR_SUBSTITUTES, keywordsOf: keywordsOf,
+              matchDatabases: matchDatabases, _resetIndexCache: function () { indexCache = null; }, author: 'Anonymous of Peace', definitions: Object.keys(DEFS) };
   if (typeof module !== 'undefined' && module.exports) module.exports = api;
   global.SingularityBrain = api;
 })(typeof window !== 'undefined' ? window : globalThis);
