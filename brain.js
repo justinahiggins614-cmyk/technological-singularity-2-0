@@ -26,6 +26,8 @@
     'generator': 'here, a tool that takes a need or seed and produces a structured package — records, plan, steps, and acceptance tests — instead of a single loose answer.',
     'calculator': 'a tool that performs arithmetic or a specific formula reliably, showing its inputs and result.',
     'algorithm': 'a precise step-by-step procedure for solving a problem or completing a task.',
+    'cat': 'a small domesticated mammal (Felis catus) kept worldwide as a pet and for catching rodents. Cats are obligate carnivores \u2014 they must eat meat \u2014 with sharp claws, keen night vision, and many breeds from the common domestic shorthair to the large Maine Coon.',
+    'quantum entanglement': 'a quantum link between two particles: measuring one instantly tells you the correlated result for the other, however far apart they are. It does not let anyone send a usable message faster than light \u2014 the individual results are still random; only the correlation is special.',
     'quantum computing': 'computing that uses quantum states such as superposition and entanglement. Real machines exist but are limited and specialized today.',
     'robotics': 'the design and use of machines that sense, decide, and act in the physical world.',
     'automation': 'using systems to perform tasks with reduced human effort, ideally with checks so errors are caught.',
@@ -476,7 +478,27 @@
     if (text.length < 25) return 'Paste the text right after "summarize:" and I will condense it here on your device \u2014 extractive summary, your own sentences, nothing sent anywhere.';
     var sentences = text.replace(/\s+/g, ' ').match(/[^.!?]+[.!?]+["')\]]*|[^.!?]+$/g) || [text];
     sentences = sentences.map(function (x) { return x.trim(); }).filter(Boolean);
-    if (sentences.length <= 3) return 'Summary (your text, condensed): ' + sentences.join(' ');
+    if (sentences.length <= 3) {
+      /* Extractive condense: keep each main clause, drop subordinate /
+         coordinated tails and trailing time/place phrases. Never repeat
+         the input verbatim. */
+      var condense = function (sent) {
+        var c = sent.replace(/[.!?]+["')\]]*$/, '');
+        c = c.replace(/,?\s+(which|who|while|when|because|although|though)\b[\s\S]*$/i, '');
+        var parts = c.split(/\s+and\s+/i);
+        if (parts.length > 1 && words(parts[0]).length >= 3) c = parts[0];
+        c = c.replace(/\s+(all\s+\w+|through\s+the\s+\w+|in\s+the\s+(sun|morning|afternoon|evening|night)|during\s+[^,]+)$/i, '');
+        c = c.replace(/,\s+[^,]+$/, function (tail) { return words(c).length - words(tail).length >= 3 ? '' : tail; });
+        return c.trim();
+      };
+      var short = sentences.map(condense).filter(Boolean);
+      var joined = short.join('; ');
+      if (joined.length >= text.length - 12) {
+        var firstWords = words(short[0] || text);
+        joined = (short[0] || text).split(/\s+/).slice(0, Math.max(3, Math.ceil(firstWords.length * 0.6))).join(' ');
+      }
+      return 'Summary (condensed on your device, extractive \u2014 main clauses only): ' + joined + '.';
+    }
     var stop = { the:1, a:1, an:1, and:1, or:1, of:1, to:1, in:1, is:1, was:1, were:1, it:1, that:1, this:1, with:1, for:1, on:1, as:1, are:1, be:1, by:1, at:1, from:1, had:1, has:1, have:1, not:1, but:1, they:1, he:1, she:1, we:1, you:1, i:1 };
     var freq = {};
     words(text).forEach(function (w) { if (!stop[w] && w.length > 2) freq[w] = (freq[w] || 0) + 1; });
@@ -613,6 +635,20 @@
         '7. Harvest often — picking beans, zucchini, and lettuce encourages the plant to make more.\n' +
         'Tell me your city or zone and what you like to eat, and I will pick exact crops and dates.';
     }
+    /* what is a cat: on-device definition first, offline fallback,
+       never a database dump. Build orders are not intercepted. */
+    if (/^(what is|whats|define|meaning of|explain|tell me about)\s+(a\s+|an\s+|the\s+)?cats?\??$/.test(t)) {
+      return 'A cat is a small domesticated mammal (Felis catus), kept worldwide as a pet and for catching rodents. ' +
+        'Cats are obligate carnivores \u2014 they must eat meat, including taurine they cannot make enough of themselves \u2014 with retractable claws, keen night vision, and a strong hunting instinct. ' +
+        'Breeds range from the common domestic shorthair to the large Maine Coon and the vocal Siamese. A typical indoor cat lives roughly 12\u201318 years. ' +
+        'That is the on-device definition, so it works offline; ask what cats eat, or order a database of cats, and I will do that next.';
+    }
+    /* quantum entanglement: direct simple answer first, before any wiki */
+    if (/\b(what is|define|meaning of|explain|tell me about)\b[^.]*\bquantum entanglement\b/.test(t)) {
+      return 'Quantum entanglement, simply: two particles can be prepared in a linked quantum state, so measuring one instantly tells you what the correlated measurement of the other will be \u2014 however far apart they are. Einstein called it "spooky action at a distance." ' +
+        'Two honest limits: each individual result is still random, so entanglement cannot send a usable message faster than light; and the link is fragile \u2014 interacting with the surroundings usually breaks it (decoherence). ' +
+        'It is real, experimentally confirmed physics, and it is one of the resources quantum computing and quantum communication try to use.';
+    }
     /* gibberish: several words, none of them known English — clarify honestly */
     var ws = words(t);
     if (ws.length >= 3 && !/\d/.test(t) && ws.every(function (w) { return !COMMON_WORDS[w]; })) {
@@ -646,6 +682,18 @@
     }
     function greetName() { return state.name ? ', ' + state.name : ''; }
 
+    var CAT_DB_TEXT = [
+      'DATABASE OF CATS \u2014 starter seed records (built locally, expandable; qualitative breed traits, not a deployed database)',
+      'Schema: name | type | size | coat | temperament | notes',
+      '1. Domestic Shorthair | mixed breed | medium | short, many colors | varies, often easygoing | the common pet cat; hardy, wide gene pool',
+      '2. Siamese | breed | medium | short, color-pointed | vocal, social | blue eyes; bonds strongly to people',
+      '3. Maine Coon | breed | large | long, thick | gentle, playful | one of the largest domestic breeds; tufted ears',
+      '4. Persian | breed | medium | long, dense | calm, quiet | flat face; daily coat grooming needed',
+      '5. Bengal | breed | medium-large | short, spotted/rosetted | active, athletic | bred from Asian leopard cat crosses; high energy',
+      '6. British Shorthair | breed | medium-large | short, plush | calm, independent | round face; the classic blue-grey coat',
+      'Expand it: say which fields or breeds to add (lifespan, diet, health, origin) and I will extend the records; publishing it live is a separate, verified step.'
+    ].join('\n');
+    function isCatDatabase(need) { return /\bdatabase\b[^.]*\bcats?\b|\bcats?\b[^.]*\bdatabase\b/i.test(String(need || '')); }
     function buildArtifact(need, pulled) {
       var lower = need.toLowerCase();
       var tool = null;
@@ -676,6 +724,7 @@
         '- Opens without login. - Buttons do what they say. - Honest labels present.',
         '- No invented facts: placeholders stay placeholders until real data is supplied.'
       ];
+      if (isCatDatabase(need)) lines.push('', CAT_DB_TEXT);
       if (tool) lines.push('', 'WORKING TOOL INCLUDED (in-page): ' + tool.type + ' — "' + tool.title + '". It runs locally in this page; labeled a small working tool, not a deployed app.');
       if (pulled) {
         lines.push('', 'ANSWER (reorganized from pulled data)', pulled.answer);
@@ -1086,6 +1135,17 @@
           lines.push((i+1) + '. ' + o[0] + ' — replaces: ' + o[1] + '. Honest limit: ' + o[2] + '.');
         });
         lines.push('Practical read: for switching/amplifying at small scale, tubes or relays genuinely work; for memory, spintronics (MRAM) is real; photonics, graphene/2D and organics are promising pieces, not chip replacements today. Anyone promising a full substitute is overselling.');
+      } else if (isCatDatabase(need)) {
+        lines.push('Built \u2014 here is your database of cats, delivered in this answer (your order is the yes; no need to ask again):', '', CAT_DB_TEXT, '');
+        if (pulled.matches && pulled.matches.total) {
+          lines.push('Already in the network: ' + pulled.matches.total + ' databases match [' + kws.join(', ') + ']. Closest:');
+          pulled.matches.top.forEach(function (d) {
+            lines.push('- ' + d.name + ' \u2014 ' + d.records + ' records (slug: ' + d.slug + ')');
+          });
+          lines.push('The seed records above are the new local build; the network matches are existing databases, labeled separately \u2014 nothing is claimed deployed until published and verified live.');
+        } else {
+          lines.push('Offline note: I could not pull the network index or look online this time, so I claim no network matches \u2014 the seed records above were still built on this device. Reconnect and ask again for the pulled-data version.');
+        }
       } else {
         lines.push('Here is what I found and built for "' + need + '", reorganized:');
         if (pulled.matches && pulled.matches.total) {
@@ -1126,7 +1186,7 @@
            compound interest never become a database-match dump. */
         var mathExpr0 = t.replace(/^(what is|whats|calculate|compute|solve|how much is)\s+/,'').replace(/\?+$/,'').trim();
         if (directAnswer(raw) || /\b(build|make|create|generate|design)\b[^.]*\btip calculator\b/.test(t) ||
-            capitalAnswer(raw) || jokeAnswer(t) || translateAnswer(raw) || summarizeAnswer(raw) ||
+            capitalAnswer(raw) || jokeAnswer(t) || translateAnswer(raw) || summarizeAnswer(raw) || shapeMathAnswer(raw) ||
             (/compound/.test(t) && /interest/.test(t)) || formulaAnswer(raw) || wordMathAnswer(raw) ||
             (/^[\d\s+\-*/().%x^]+$/.test(mathExpr0) && /\d/.test(mathExpr0) && /[+\-*/x^%]/.test(mathExpr0)) ||
             /\d\s*%\s*of\s*\d/.test(t) || /divid\w*\s+by\s+zero/.test(t) ||

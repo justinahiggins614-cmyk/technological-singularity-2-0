@@ -128,7 +128,7 @@ ok('favicon infinity svg linked', html.includes('favicon.svg') && read('favicon.
 
 /* ---------- stats snapshot + honest labels + authorship ---------- */
 ['88,336','92,247','15,215,211'].forEach(n => ok('stat snapshot: ' + n, html.includes(n)));
-ok('snapshot labeled with date', /Verified snapshot, 2026-12-20/.test(html));
+ok('snapshot labeled with date', /Verified snapshot, 2026-12-21/.test(html) && /match in this snapshot/.test(html) && !/counts differ/.test(html));
 ok('authorship Anonymous of Peace in page', (html.match(/Anonymous of Peace/g) || []).length >= 4);
 ok('meta author', html.includes('name="author" content="Anonymous of Peace"'));
 ok('OG tags', html.includes('og:title') && html.includes('og:description'));
@@ -406,6 +406,20 @@ function mockFetch(calls, opts) {
   ok('direct1712: vegetable garden steps first', /start a vegetable garden, step by step/.test(r.text) && /6\u20138 hours of direct sun/.test(r.text) && noDump(r.text), r.text.slice(0,200));
   r = await Brain.createBrain().replyAsync('what is consciousness', off);
   ok('direct1712: consciousness definition first, honest label', /^Consciousness is the state of being aware/.test(r.text) && /not proven conscious/.test(r.text) && noDump(r.text), r.text.slice(0,200));
+  /* 18:12 stress: cat / triangles-times-circle / summarize-condense /
+     quantum / build-cats-db, exact prompts, offline */
+  r = await Brain.createBrain().replyAsync('what is a cat', off);
+  ok('direct1812: what is a cat definition first offline, no dump', /^A cat is a small domesticated mammal \(Felis catus\)/.test(r.text) && /obligate carnivores/.test(r.text) && noDump(r.text), r.text.slice(0,200));
+  r = await Brain.createBrain().replyAsync('what is triangles times circle', off);
+  ok('direct1812: triangles times circle worked math + clarify + tool', /Triangle area =/.test(r.text) && /12 \u00D7 28\.27 \u2248 339\.3/.test(r.text) && /Give me your exact numbers/.test(r.text) && !!r.artifact && r.artifact.tool.type === 'shape-calculator' && noDump(r.text), r.text.slice(0,200));
+  r = await Brain.createBrain().replyAsync('summarize this: The cat sat on the mat all afternoon. It watched birds through the window and slept in the sun.', off);
+  ok('direct1812: summarize condenses, not verbatim', /Summary \(condensed/.test(r.text) && /The cat sat on the mat; It watched birds\./.test(r.text) && !/all afternoon/.test(r.text) && !/slept in the sun/.test(r.text), r.text);
+  r = await Brain.createBrain().replyAsync('what is quantum entanglement', off);
+  ok('direct1812: quantum entanglement simple first, no dump/wiki-first', /^Quantum entanglement, simply:/.test(r.text) && /faster than light/.test(r.text) && noDump(r.text) && !/From Wikipedia/.test(r.text), r.text.slice(0,200));
+  r = await Brain.createBrain().replyAsync('build a database of cats', off);
+  ok('direct1812: build database of cats delivers records + artifact direct', /^Built \u2014 here is your database of cats/.test(r.text) && /DATABASE OF CATS/.test(r.text) && /Maine Coon/.test(r.text) && !!r.artifact && /DATABASE OF CATS/.test(r.artifact.text) && !/databases match/.test(r.text.slice(0,400)), r.text.slice(0,300));
+  const accTxt = fs.readFileSync(path.join(V2, 'accessible.txt'), 'utf8');
+  ok('checker1812: accessible.txt consistent snapshot + full plain URLs', /verified 2026-12-21/.test(accTxt) && /88,336 \(main and live-shell match/.test(accTxt) && accTxt.includes('https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/accessible.txt') && !/Main 2\.0 page: index\.html/.test(accTxt), accTxt.slice(0,300));
   console.log(`\nTOTAL: ${pass} passed, ${fail} failed, ${pass + fail} checks`);
   if (fails.length) { console.log('FAILURES:\n' + fails.join('\n')); process.exit(1); }
 })().catch(e => { console.error('HARNESS ERROR', e); process.exit(1); });

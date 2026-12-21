@@ -20,8 +20,8 @@ HONEST LABELS
 - No "solve anything" claim: it does real local work and says so plainly
   where it cannot.
 
-NETWORK SNAPSHOT (verified 2026-12-20; counts move as it grows)
-Databases: 88,336 (live, verified 2026-12-21)
+NETWORK SNAPSHOT (verified 2026-12-21; counts move as it grows)
+Databases: 88,336 (main and live-shell match in this snapshot)
 Websites: 92,247 (main)
 Records: 15,215,211 (main)
 
@@ -34,9 +34,20 @@ DEFINITIONS (sample)
 - Database: organized records that can be searched and retrieved reliably.
 - Generator: a tool that turns a need into a structured package.
 
-LINKS (plain text)
-Main 2.0 page: index.html (same folder)
-This text: accessible.txt
-Design preview: design-preview.html
-Live URL:
+LINKS (full plain-text URLs)
+Main 2.0 page:
 https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/
+Accessible plain page:
+https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/accessible.html
+This text:
+https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/accessible.txt
+Design preview:
+https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/design-preview.html
+Ecosystem hub:
+https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/ecosystem/
+Container:
+https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/container/
+AI-readable index:
+https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/llms.txt
+API description:
+https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/api.json
