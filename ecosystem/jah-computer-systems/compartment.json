@@ -1,0 +1,22 @@
+{
+ "compartment": "cmp-jah-computer-systems",
+ "slug": "jah-computer-systems",
+ "subject": "The Signature PC System Depository",
+ "isolation": "Own compartment: own subject brain, own on-device memory namespace, no cross-compartment memory. Classic untouched; this 2.0 home is separate.",
+ "hub_contract": {
+  "front_door": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/ecosystem/",
+  "role": "Hub routes orders here; this compartment answers/builds only its subject.",
+  "direct_order": "builds right away, no extra yes; ask first only for AI-suggested extras"
+ },
+ "complete_set": {
+  "website": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/ecosystem/jah-computer-systems/",
+  "accessible": "accessible.txt",
+  "ai": "subject brain in index.html (System builder)",
+  "database_pair": [
+   "database.json",
+   "database-signature.json"
+  ],
+  "generator": "generator.py",
+  "spec_draft": "spec-draft.txt (draft, not filed)"
+ }
+}

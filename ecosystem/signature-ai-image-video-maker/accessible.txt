@@ -1,11 +1,14 @@
-Signature AI Pixel 2.0 — Singularity 2.0 Ecosystem
-By Anonymous of Peace. Free to use.
+Signature AI Pixel 2.0 — accessible plain version
 
-What it is: AI image and video maker — goods and ads with image and video creatives.
-You ask. It builds. Direct order builds right away.
-Classic site (live, untouched): https://justinahiggins614-cmyk.github.io/signature-ai-image-video-maker/
-2.0 page: https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/ecosystem/signature-ai-image-video-maker/
+AI image and video maker — goods and ads with image and video creatives.
+
+Free to use. You ask. It builds.
+Tool: Pixel maker. Try: aspect ratio 1920 by 1080; make an image prompt for a lighthouse; video length for an ad.
+Sections: Images, Video, Ads, Prompts, Aspect ratios, Creatives.
+Privacy: chat and drafts stay on this device unless you share them.
+Cloud AI has a daily limit that refreshes tomorrow; the on-device brain keeps working meanwhile.
+Classic site (untouched): https://justinahiggins614-cmyk.github.io/signature-ai-image-video-maker/
 Ecosystem hub: https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/ecosystem/
-Singularity 2.0: https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/
-Tool: Pixel maker
-Try asking: make me an image prompt; build a video ad card; make a goods listing
+This 2.0 home: https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/ecosystem/signature-ai-image-video-maker/
+Complete set files: api.json, llms.txt, accessible.txt, compartment.json, database.json, database-signature.json, generator.py, spec-draft.txt (draft, not filed).
+By Anonymous of Peace.

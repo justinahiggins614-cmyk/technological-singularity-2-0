@@ -1,0 +1,13 @@
+# The Signature Game Store 2.0
+
+> The game store — games cataloged and playable, free to use.
+
+- Slug: signature-game-store
+- Number: 28
+- Tool: Game explorer
+- Classic (untouched): https://justinahiggins614-cmyk.github.io/signature-game-store/
+- This 2.0 home: https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/ecosystem/signature-game-store/
+- Hub: https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/ecosystem/
+- Files: index.html, accessible.txt, api.json, llms.txt, compartment.json, database.json, database-signature.json, generator.py, spec-draft.txt
+- Labels: generated starter records; spec draft not filed; on-device subject brain; cloud AI daily limit refreshes tomorrow.
+- Free to use. By Anonymous of Peace.

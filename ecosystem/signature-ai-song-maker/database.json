@@ -1,0 +1,248 @@
+{
+ "name": "Signature Music Studio Database",
+ "slug": "signature-ai-song-maker",
+ "kind": "main database",
+ "label": "generated starter records, expandable via generator.py",
+ "records": [
+  {
+   "id": "signature-ai-song-maker-0101",
+   "section": "Songs",
+   "title": "Signature Music Studio \u2014 Songs record 1",
+   "summary": "Songs entry for Signature Music Studio: Music studio \u2014 songs, beats, and a growing music library.",
+   "tool": "Song maker",
+   "status": "generated starter record",
+   "source": "Signature-generated in this compartment (honest label: not harvested real-world data)",
+   "by": "Anonymous of Peace"
+  },
+  {
+   "id": "signature-ai-song-maker-0102",
+   "section": "Songs",
+   "title": "Signature Music Studio \u2014 Songs record 2",
+   "summary": "Songs entry for Signature Music Studio: Music studio \u2014 songs, beats, and a growing music library.",
+   "tool": "Song maker",
+   "status": "generated starter record",
+   "source": "Signature-generated in this compartment (honest label: not harvested real-world data)",
+   "by": "Anonymous of Peace"
+  },
+  {
+   "id": "signature-ai-song-maker-0103",
+   "section": "Songs",
+   "title": "Signature Music Studio \u2014 Songs record 3",
+   "summary": "Songs entry for Signature Music Studio: Music studio \u2014 songs, beats, and a growing music library.",
+   "tool": "Song maker",
+   "status": "generated starter record",
+   "source": "Signature-generated in this compartment (honest label: not harvested real-world data)",
+   "by": "Anonymous of Peace"
+  },
+  {
+   "id": "signature-ai-song-maker-0104",
+   "section": "Songs",
+   "title": "Signature Music Studio \u2014 Songs record 4",
+   "summary": "Songs entry for Signature Music Studio: Music studio \u2014 songs, beats, and a growing music library.",
+   "tool": "Song maker",
+   "status": "generated starter record",
+   "source": "Signature-generated in this compartment (honest label: not harvested real-world data)",
+   "by": "Anonymous of Peace"
+  },
+  {
+   "id": "signature-ai-song-maker-0201",
+   "section": "Beats",
+   "title": "Signature Music Studio \u2014 Beats record 1",
+   "summary": "Beats entry for Signature Music Studio: Music studio \u2014 songs, beats, and a growing music library.",
+   "tool": "Song maker",
+   "status": "generated starter record",
+   "source": "Signature-generated in this compartment (honest label: not harvested real-world data)",
+   "by": "Anonymous of Peace"
+  },
+  {
+   "id": "signature-ai-song-maker-0202",
+   "section": "Beats",
+   "title": "Signature Music Studio \u2014 Beats record 2",
+   "summary": "Beats entry for Signature Music Studio: Music studio \u2014 songs, beats, and a growing music library.",
+   "tool": "Song maker",
+   "status": "generated starter record",
+   "source": "Signature-generated in this compartment (honest label: not harvested real-world data)",
+   "by": "Anonymous of Peace"
+  },
+  {
+   "id": "signature-ai-song-maker-0203",
+   "section": "Beats",
+   "title": "Signature Music Studio \u2014 Beats record 3",
+   "summary": "Beats entry for Signature Music Studio: Music studio \u2014 songs, beats, and a growing music library.",
+   "tool": "Song maker",
+   "status": "generated starter record",
+   "source": "Signature-generated in this compartment (honest label: not harvested real-world data)",
+   "by": "Anonymous of Peace"
+  },
+  {
+   "id": "signature-ai-song-maker-0204",
+   "section": "Beats",
+   "title": "Signature Music Studio \u2014 Beats record 4",
+   "summary": "Beats entry for Signature Music Studio: Music studio \u2014 songs, beats, and a growing music library.",
+   "tool": "Song maker",
+   "status": "generated starter record",
+   "source": "Signature-generated in this compartment (honest label: not harvested real-world data)",
+   "by": "Anonymous of Peace"
+  },
+  {
+   "id": "signature-ai-song-maker-0301",
+   "section": "Chords",
+   "title": "Signature Music Studio \u2014 Chords record 1",
+   "summary": "Chords entry for Signature Music Studio: Music studio \u2014 songs, beats, and a growing music library.",
+   "tool": "Song maker",
+   "status": "generated starter record",
+   "source": "Signature-generated in this compartment (honest label: not harvested real-world data)",
+   "by": "Anonymous of Peace"
+  },
+  {
+   "id": "signature-ai-song-maker-0302",
+   "section": "Chords",
+   "title": "Signature Music Studio \u2014 Chords record 2",
+   "summary": "Chords entry for Signature Music Studio: Music studio \u2014 songs, beats, and a growing music library.",
+   "tool": "Song maker",
+   "status": "generated starter record",
+   "source": "Signature-generated in this compartment (honest label: not harvested real-world data)",
+   "by": "Anonymous of Peace"
+  },
+  {
+   "id": "signature-ai-song-maker-0303",
+   "section": "Chords",
+   "title": "Signature Music Studio \u2014 Chords record 3",
+   "summary": "Chords entry for Signature Music Studio: Music studio \u2014 songs, beats, and a growing music library.",
+   "tool": "Song maker",
+   "status": "generated starter record",
+   "source": "Signature-generated in this compartment (honest label: not harvested real-world data)",
+   "by": "Anonymous of Peace"
+  },
+  {
+   "id": "signature-ai-song-maker-0304",
+   "section": "Chords",
+   "title": "Signature Music Studio \u2014 Chords record 4",
+   "summary": "Chords entry for Signature Music Studio: Music studio \u2014 songs, beats, and a growing music library.",
+   "tool": "Song maker",
+   "status": "generated starter record",
+   "source": "Signature-generated in this compartment (honest label: not harvested real-world data)",
+   "by": "Anonymous of Peace"
+  },
+  {
+   "id": "signature-ai-song-maker-0401",
+   "section": "Lyrics",
+   "title": "Signature Music Studio \u2014 Lyrics record 1",
+   "summary": "Lyrics entry for Signature Music Studio: Music studio \u2014 songs, beats, and a growing music library.",
+   "tool": "Song maker",
+   "status": "generated starter record",
+   "source": "Signature-generated in this compartment (honest label: not harvested real-world data)",
+   "by": "Anonymous of Peace"
+  },
+  {
+   "id": "signature-ai-song-maker-0402",
+   "section": "Lyrics",
+   "title": "Signature Music Studio \u2014 Lyrics record 2",
+   "summary": "Lyrics entry for Signature Music Studio: Music studio \u2014 songs, beats, and a growing music library.",
+   "tool": "Song maker",
+   "status": "generated starter record",
+   "source": "Signature-generated in this compartment (honest label: not harvested real-world data)",
+   "by": "Anonymous of Peace"
+  },
+  {
+   "id": "signature-ai-song-maker-0403",
+   "section": "Lyrics",
+   "title": "Signature Music Studio \u2014 Lyrics record 3",
+   "summary": "Lyrics entry for Signature Music Studio: Music studio \u2014 songs, beats, and a growing music library.",
+   "tool": "Song maker",
+   "status": "generated starter record",
+   "source": "Signature-generated in this compartment (honest label: not harvested real-world data)",
+   "by": "Anonymous of Peace"
+  },
+  {
+   "id": "signature-ai-song-maker-0404",
+   "section": "Lyrics",
+   "title": "Signature Music Studio \u2014 Lyrics record 4",
+   "summary": "Lyrics entry for Signature Music Studio: Music studio \u2014 songs, beats, and a growing music library.",
+   "tool": "Song maker",
+   "status": "generated starter record",
+   "source": "Signature-generated in this compartment (honest label: not harvested real-world data)",
+   "by": "Anonymous of Peace"
+  },
+  {
+   "id": "signature-ai-song-maker-0501",
+   "section": "Library",
+   "title": "Signature Music Studio \u2014 Library record 1",
+   "summary": "Library entry for Signature Music Studio: Music studio \u2014 songs, beats, and a growing music library.",
+   "tool": "Song maker",
+   "status": "generated starter record",
+   "source": "Signature-generated in this compartment (honest label: not harvested real-world data)",
+   "by": "Anonymous of Peace"
+  },
+  {
+   "id": "signature-ai-song-maker-0502",
+   "section": "Library",
+   "title": "Signature Music Studio \u2014 Library record 2",
+   "summary": "Library entry for Signature Music Studio: Music studio \u2014 songs, beats, and a growing music library.",
+   "tool": "Song maker",
+   "status": "generated starter record",
+   "source": "Signature-generated in this compartment (honest label: not harvested real-world data)",
+   "by": "Anonymous of Peace"
+  },
+  {
+   "id": "signature-ai-song-maker-0503",
+   "section": "Library",
+   "title": "Signature Music Studio \u2014 Library record 3",
+   "summary": "Library entry for Signature Music Studio: Music studio \u2014 songs, beats, and a growing music library.",
+   "tool": "Song maker",
+   "status": "generated starter record",
+   "source": "Signature-generated in this compartment (honest label: not harvested real-world data)",
+   "by": "Anonymous of Peace"
+  },
+  {
+   "id": "signature-ai-song-maker-0504",
+   "section": "Library",
+   "title": "Signature Music Studio \u2014 Library record 4",
+   "summary": "Library entry for Signature Music Studio: Music studio \u2014 songs, beats, and a growing music library.",
+   "tool": "Song maker",
+   "status": "generated starter record",
+   "source": "Signature-generated in this compartment (honest label: not harvested real-world data)",
+   "by": "Anonymous of Peace"
+  },
+  {
+   "id": "signature-ai-song-maker-0601",
+   "section": "Generators",
+   "title": "Signature Music Studio \u2014 Generators record 1",
+   "summary": "Generators entry for Signature Music Studio: Music studio \u2014 songs, beats, and a growing music library.",
+   "tool": "Song maker",
+   "status": "generated starter record",
+   "source": "Signature-generated in this compartment (honest label: not harvested real-world data)",
+   "by": "Anonymous of Peace"
+  },
+  {
+   "id": "signature-ai-song-maker-0602",
+   "section": "Generators",
+   "title": "Signature Music Studio \u2014 Generators record 2",
+   "summary": "Generators entry for Signature Music Studio: Music studio \u2014 songs, beats, and a growing music library.",
+   "tool": "Song maker",
+   "status": "generated starter record",
+   "source": "Signature-generated in this compartment (honest label: not harvested real-world data)",
+   "by": "Anonymous of Peace"
+  },
+  {
+   "id": "signature-ai-song-maker-0603",
+   "section": "Generators",
+   "title": "Signature Music Studio \u2014 Generators record 3",
+   "summary": "Generators entry for Signature Music Studio: Music studio \u2014 songs, beats, and a growing music library.",
+   "tool": "Song maker",
+   "status": "generated starter record",
+   "source": "Signature-generated in this compartment (honest label: not harvested real-world data)",
+   "by": "Anonymous of Peace"
+  },
+  {
+   "id": "signature-ai-song-maker-0604",
+   "section": "Generators",
+   "title": "Signature Music Studio \u2014 Generators record 4",
+   "summary": "Generators entry for Signature Music Studio: Music studio \u2014 songs, beats, and a growing music library.",
+   "tool": "Song maker",
+   "status": "generated starter record",
+   "source": "Signature-generated in this compartment (honest label: not harvested real-world data)",
+   "by": "Anonymous of Peace"
+  }
+ ]
+}

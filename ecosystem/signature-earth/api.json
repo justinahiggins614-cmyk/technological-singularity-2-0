@@ -1,0 +1,42 @@
+{
+ "name": "Signature Earth 2.0",
+ "slug": "signature-earth",
+ "number": 26,
+ "thing": "Signature Earth \u2014 the planet, mapped and cataloged.",
+ "tool": "Earth explorer",
+ "classic": "https://justinahiggins614-cmyk.github.io/signature-earth/",
+ "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/ecosystem/signature-earth/",
+ "ecosystem_hub": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/ecosystem/",
+ "singularity_2_0": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/",
+ "accessible": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/ecosystem/signature-earth/accessible.txt",
+ "llms": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/ecosystem/signature-earth/llms.txt",
+ "author": "Anonymous of Peace",
+ "price": "Free to use",
+ "examples": [
+  "how big is earth",
+  "distance around earth",
+  "what is latitude"
+ ],
+ "sections": [
+  "Planet",
+  "Maps",
+  "Places",
+  "Climate",
+  "Catalog",
+  "Generators"
+ ],
+ "complete_set": {
+  "website": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/ecosystem/signature-earth/",
+  "accessible": "accessible.txt",
+  "ai": "subject brain in index.html (Earth explorer)",
+  "database_pair": [
+   "database.json",
+   "database-signature.json"
+  ],
+  "generator": "generator.py",
+  "spec_draft": "spec-draft.txt (draft, not filed)"
+ },
+ "privacy": "On-device first; chat/drafts stay in this browser compartment unless shared.",
+ "cloud_ai": "Daily limit, refreshes tomorrow; on-device brain keeps working meanwhile.",
+ "labels": "Generated starter records labeled as generated; spec is a draft, not filed; classic untouched."
+}

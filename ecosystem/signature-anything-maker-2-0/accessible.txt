@@ -1,0 +1,14 @@
+Signature Anything Maker 2.0 2.0 — accessible plain version
+
+The standalone website builder and website standard — design system, templates, 3,440 build skills, router pulls what a build needs.
+
+Free to use. You ask. It builds.
+Tool: Website builder. Try: make a website for a plumber; which skill for a checkout page; open the live maker.
+Sections: Design system, Templates, Build skills, Router, Kit, Skills Store.
+Privacy: chat and drafts stay on this device unless you share them.
+Cloud AI has a daily limit that refreshes tomorrow; the on-device brain keeps working meanwhile.
+Classic site (untouched): https://justinahiggins614-cmyk.github.io/signature-anything-maker-2-0/
+Ecosystem hub: https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/ecosystem/
+This 2.0 home: https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/ecosystem/signature-anything-maker-2-0/
+Complete set files: api.json, llms.txt, accessible.txt, compartment.json, database.json, database-signature.json, generator.py, spec-draft.txt (draft, not filed).
+By Anonymous of Peace.

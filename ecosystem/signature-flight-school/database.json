@@ -1,0 +1,248 @@
+{
+ "name": "The Signature Flight School Database",
+ "slug": "signature-flight-school",
+ "kind": "main database",
+ "label": "generated starter records, expandable via generator.py",
+ "records": [
+  {
+   "id": "signature-flight-school-0101",
+   "section": "Lessons",
+   "title": "The Signature Flight School \u2014 Lessons record 1",
+   "summary": "Lessons entry for The Signature Flight School: Flight school \u2014 learn to fly, lessons and simulators.",
+   "tool": "Flight lessons",
+   "status": "generated starter record",
+   "source": "Signature-generated in this compartment (honest label: not harvested real-world data)",
+   "by": "Anonymous of Peace"
+  },
+  {
+   "id": "signature-flight-school-0102",
+   "section": "Lessons",
+   "title": "The Signature Flight School \u2014 Lessons record 2",
+   "summary": "Lessons entry for The Signature Flight School: Flight school \u2014 learn to fly, lessons and simulators.",
+   "tool": "Flight lessons",
+   "status": "generated starter record",
+   "source": "Signature-generated in this compartment (honest label: not harvested real-world data)",
+   "by": "Anonymous of Peace"
+  },
+  {
+   "id": "signature-flight-school-0103",
+   "section": "Lessons",
+   "title": "The Signature Flight School \u2014 Lessons record 3",
+   "summary": "Lessons entry for The Signature Flight School: Flight school \u2014 learn to fly, lessons and simulators.",
+   "tool": "Flight lessons",
+   "status": "generated starter record",
+   "source": "Signature-generated in this compartment (honest label: not harvested real-world data)",
+   "by": "Anonymous of Peace"
+  },
+  {
+   "id": "signature-flight-school-0104",
+   "section": "Lessons",
+   "title": "The Signature Flight School \u2014 Lessons record 4",
+   "summary": "Lessons entry for The Signature Flight School: Flight school \u2014 learn to fly, lessons and simulators.",
+   "tool": "Flight lessons",
+   "status": "generated starter record",
+   "source": "Signature-generated in this compartment (honest label: not harvested real-world data)",
+   "by": "Anonymous of Peace"
+  },
+  {
+   "id": "signature-flight-school-0201",
+   "section": "Simulator",
+   "title": "The Signature Flight School \u2014 Simulator record 1",
+   "summary": "Simulator entry for The Signature Flight School: Flight school \u2014 learn to fly, lessons and simulators.",
+   "tool": "Flight lessons",
+   "status": "generated starter record",
+   "source": "Signature-generated in this compartment (honest label: not harvested real-world data)",
+   "by": "Anonymous of Peace"
+  },
+  {
+   "id": "signature-flight-school-0202",
+   "section": "Simulator",
+   "title": "The Signature Flight School \u2014 Simulator record 2",
+   "summary": "Simulator entry for The Signature Flight School: Flight school \u2014 learn to fly, lessons and simulators.",
+   "tool": "Flight lessons",
+   "status": "generated starter record",
+   "source": "Signature-generated in this compartment (honest label: not harvested real-world data)",
+   "by": "Anonymous of Peace"
+  },
+  {
+   "id": "signature-flight-school-0203",
+   "section": "Simulator",
+   "title": "The Signature Flight School \u2014 Simulator record 3",
+   "summary": "Simulator entry for The Signature Flight School: Flight school \u2014 learn to fly, lessons and simulators.",
+   "tool": "Flight lessons",
+   "status": "generated starter record",
+   "source": "Signature-generated in this compartment (honest label: not harvested real-world data)",
+   "by": "Anonymous of Peace"
+  },
+  {
+   "id": "signature-flight-school-0204",
+   "section": "Simulator",
+   "title": "The Signature Flight School \u2014 Simulator record 4",
+   "summary": "Simulator entry for The Signature Flight School: Flight school \u2014 learn to fly, lessons and simulators.",
+   "tool": "Flight lessons",
+   "status": "generated starter record",
+   "source": "Signature-generated in this compartment (honest label: not harvested real-world data)",
+   "by": "Anonymous of Peace"
+  },
+  {
+   "id": "signature-flight-school-0301",
+   "section": "Navigation",
+   "title": "The Signature Flight School \u2014 Navigation record 1",
+   "summary": "Navigation entry for The Signature Flight School: Flight school \u2014 learn to fly, lessons and simulators.",
+   "tool": "Flight lessons",
+   "status": "generated starter record",
+   "source": "Signature-generated in this compartment (honest label: not harvested real-world data)",
+   "by": "Anonymous of Peace"
+  },
+  {
+   "id": "signature-flight-school-0302",
+   "section": "Navigation",
+   "title": "The Signature Flight School \u2014 Navigation record 2",
+   "summary": "Navigation entry for The Signature Flight School: Flight school \u2014 learn to fly, lessons and simulators.",
+   "tool": "Flight lessons",
+   "status": "generated starter record",
+   "source": "Signature-generated in this compartment (honest label: not harvested real-world data)",
+   "by": "Anonymous of Peace"
+  },
+  {
+   "id": "signature-flight-school-0303",
+   "section": "Navigation",
+   "title": "The Signature Flight School \u2014 Navigation record 3",
+   "summary": "Navigation entry for The Signature Flight School: Flight school \u2014 learn to fly, lessons and simulators.",
+   "tool": "Flight lessons",
+   "status": "generated starter record",
+   "source": "Signature-generated in this compartment (honest label: not harvested real-world data)",
+   "by": "Anonymous of Peace"
+  },
+  {
+   "id": "signature-flight-school-0304",
+   "section": "Navigation",
+   "title": "The Signature Flight School \u2014 Navigation record 4",
+   "summary": "Navigation entry for The Signature Flight School: Flight school \u2014 learn to fly, lessons and simulators.",
+   "tool": "Flight lessons",
+   "status": "generated starter record",
+   "source": "Signature-generated in this compartment (honest label: not harvested real-world data)",
+   "by": "Anonymous of Peace"
+  },
+  {
+   "id": "signature-flight-school-0401",
+   "section": "Weather",
+   "title": "The Signature Flight School \u2014 Weather record 1",
+   "summary": "Weather entry for The Signature Flight School: Flight school \u2014 learn to fly, lessons and simulators.",
+   "tool": "Flight lessons",
+   "status": "generated starter record",
+   "source": "Signature-generated in this compartment (honest label: not harvested real-world data)",
+   "by": "Anonymous of Peace"
+  },
+  {
+   "id": "signature-flight-school-0402",
+   "section": "Weather",
+   "title": "The Signature Flight School \u2014 Weather record 2",
+   "summary": "Weather entry for The Signature Flight School: Flight school \u2014 learn to fly, lessons and simulators.",
+   "tool": "Flight lessons",
+   "status": "generated starter record",
+   "source": "Signature-generated in this compartment (honest label: not harvested real-world data)",
+   "by": "Anonymous of Peace"
+  },
+  {
+   "id": "signature-flight-school-0403",
+   "section": "Weather",
+   "title": "The Signature Flight School \u2014 Weather record 3",
+   "summary": "Weather entry for The Signature Flight School: Flight school \u2014 learn to fly, lessons and simulators.",
+   "tool": "Flight lessons",
+   "status": "generated starter record",
+   "source": "Signature-generated in this compartment (honest label: not harvested real-world data)",
+   "by": "Anonymous of Peace"
+  },
+  {
+   "id": "signature-flight-school-0404",
+   "section": "Weather",
+   "title": "The Signature Flight School \u2014 Weather record 4",
+   "summary": "Weather entry for The Signature Flight School: Flight school \u2014 learn to fly, lessons and simulators.",
+   "tool": "Flight lessons",
+   "status": "generated starter record",
+   "source": "Signature-generated in this compartment (honest label: not harvested real-world data)",
+   "by": "Anonymous of Peace"
+  },
+  {
+   "id": "signature-flight-school-0501",
+   "section": "Checklists",
+   "title": "The Signature Flight School \u2014 Checklists record 1",
+   "summary": "Checklists entry for The Signature Flight School: Flight school \u2014 learn to fly, lessons and simulators.",
+   "tool": "Flight lessons",
+   "status": "generated starter record",
+   "source": "Signature-generated in this compartment (honest label: not harvested real-world data)",
+   "by": "Anonymous of Peace"
+  },
+  {
+   "id": "signature-flight-school-0502",
+   "section": "Checklists",
+   "title": "The Signature Flight School \u2014 Checklists record 2",
+   "summary": "Checklists entry for The Signature Flight School: Flight school \u2014 learn to fly, lessons and simulators.",
+   "tool": "Flight lessons",
+   "status": "generated starter record",
+   "source": "Signature-generated in this compartment (honest label: not harvested real-world data)",
+   "by": "Anonymous of Peace"
+  },
+  {
+   "id": "signature-flight-school-0503",
+   "section": "Checklists",
+   "title": "The Signature Flight School \u2014 Checklists record 3",
+   "summary": "Checklists entry for The Signature Flight School: Flight school \u2014 learn to fly, lessons and simulators.",
+   "tool": "Flight lessons",
+   "status": "generated starter record",
+   "source": "Signature-generated in this compartment (honest label: not harvested real-world data)",
+   "by": "Anonymous of Peace"
+  },
+  {
+   "id": "signature-flight-school-0504",
+   "section": "Checklists",
+   "title": "The Signature Flight School \u2014 Checklists record 4",
+   "summary": "Checklists entry for The Signature Flight School: Flight school \u2014 learn to fly, lessons and simulators.",
+   "tool": "Flight lessons",
+   "status": "generated starter record",
+   "source": "Signature-generated in this compartment (honest label: not harvested real-world data)",
+   "by": "Anonymous of Peace"
+  },
+  {
+   "id": "signature-flight-school-0601",
+   "section": "Ground school",
+   "title": "The Signature Flight School \u2014 Ground school record 1",
+   "summary": "Ground school entry for The Signature Flight School: Flight school \u2014 learn to fly, lessons and simulators.",
+   "tool": "Flight lessons",
+   "status": "generated starter record",
+   "source": "Signature-generated in this compartment (honest label: not harvested real-world data)",
+   "by": "Anonymous of Peace"
+  },
+  {
+   "id": "signature-flight-school-0602",
+   "section": "Ground school",
+   "title": "The Signature Flight School \u2014 Ground school record 2",
+   "summary": "Ground school entry for The Signature Flight School: Flight school \u2014 learn to fly, lessons and simulators.",
+   "tool": "Flight lessons",
+   "status": "generated starter record",
+   "source": "Signature-generated in this compartment (honest label: not harvested real-world data)",
+   "by": "Anonymous of Peace"
+  },
+  {
+   "id": "signature-flight-school-0603",
+   "section": "Ground school",
+   "title": "The Signature Flight School \u2014 Ground school record 3",
+   "summary": "Ground school entry for The Signature Flight School: Flight school \u2014 learn to fly, lessons and simulators.",
+   "tool": "Flight lessons",
+   "status": "generated starter record",
+   "source": "Signature-generated in this compartment (honest label: not harvested real-world data)",
+   "by": "Anonymous of Peace"
+  },
+  {
+   "id": "signature-flight-school-0604",
+   "section": "Ground school",
+   "title": "The Signature Flight School \u2014 Ground school record 4",
+   "summary": "Ground school entry for The Signature Flight School: Flight school \u2014 learn to fly, lessons and simulators.",
+   "tool": "Flight lessons",
+   "status": "generated starter record",
+   "source": "Signature-generated in this compartment (honest label: not harvested real-world data)",
+   "by": "Anonymous of Peace"
+  }
+ ]
+}

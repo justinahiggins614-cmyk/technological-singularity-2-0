@@ -1,0 +1,42 @@
+{
+ "name": "The Signature PC System Depository 2.0",
+ "slug": "jah-computer-systems",
+ "number": 10,
+ "thing": "Computer systems depository \u2014 machines, builds, and system records.",
+ "tool": "System builder",
+ "classic": "https://justinahiggins614-cmyk.github.io/jah-computer-systems/",
+ "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/ecosystem/jah-computer-systems/",
+ "ecosystem_hub": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/ecosystem/",
+ "singularity_2_0": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/",
+ "accessible": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/ecosystem/jah-computer-systems/accessible.txt",
+ "llms": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/ecosystem/jah-computer-systems/llms.txt",
+ "author": "Anonymous of Peace",
+ "price": "Free to use",
+ "examples": [
+  "build a pc for video editing",
+  "how much ram do I need",
+  "estimate storage for 10000 photos"
+ ],
+ "sections": [
+  "Machines",
+  "Builds",
+  "Parts",
+  "Records",
+  "Upgrades",
+  "Generators"
+ ],
+ "complete_set": {
+  "website": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/ecosystem/jah-computer-systems/",
+  "accessible": "accessible.txt",
+  "ai": "subject brain in index.html (System builder)",
+  "database_pair": [
+   "database.json",
+   "database-signature.json"
+  ],
+  "generator": "generator.py",
+  "spec_draft": "spec-draft.txt (draft, not filed)"
+ },
+ "privacy": "On-device first; chat/drafts stay in this browser compartment unless shared.",
+ "cloud_ai": "Daily limit, refreshes tomorrow; on-device brain keeps working meanwhile.",
+ "labels": "Generated starter records labeled as generated; spec is a draft, not filed; classic untouched."
+}

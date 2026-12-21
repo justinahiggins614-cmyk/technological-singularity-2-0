@@ -1,11 +1,14 @@
-The Signature Experiment Solver 2.0 — Singularity 2.0 Ecosystem
-By Anonymous of Peace. Free to use.
+The Signature Experiment Solver 2.0 — accessible plain version
 
-What it is: Solve experiments — design, simulate, and solve scientific experiments.
-You ask. It builds. Direct order builds right away.
-Classic site (live, untouched): https://justinahiggins614-cmyk.github.io/signature-experiment-solver/
-2.0 page: https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/ecosystem/signature-experiment-solver/
+Solve experiments — design, simulate, and solve scientific experiments.
+
+Free to use. You ask. It builds.
+Tool: Experiment solver. Try: design an experiment on plant light; sample size for 5 percent margin; variables in a pendulum test.
+Sections: Design, Variables, Simulation, Data, Solve, Safety.
+Privacy: chat and drafts stay on this device unless you share them.
+Cloud AI has a daily limit that refreshes tomorrow; the on-device brain keeps working meanwhile.
+Classic site (untouched): https://justinahiggins614-cmyk.github.io/signature-experiment-solver/
 Ecosystem hub: https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/ecosystem/
-Singularity 2.0: https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/
-Tool: Experiment solver
-Try asking: make me an experiment plan; solve this setup; build a results card
+This 2.0 home: https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/ecosystem/signature-experiment-solver/
+Complete set files: api.json, llms.txt, accessible.txt, compartment.json, database.json, database-signature.json, generator.py, spec-draft.txt (draft, not filed).
+By Anonymous of Peace.

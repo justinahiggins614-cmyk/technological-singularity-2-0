@@ -1,11 +1,14 @@
-The Signature AI to Robot Matcher 2.0 — Singularity 2.0 Ecosystem
-By Anonymous of Peace. Free to use.
+The Signature AI to Robot Matcher 2.0 — accessible plain version
 
-What it is: Match an AI to a robot body — the right brain for the right machine.
-You ask. It builds. Direct order builds right away.
-Classic site (live, untouched): https://justinahiggins614-cmyk.github.io/signature-ai-robot-matcher/
-2.0 page: https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/ecosystem/signature-ai-robot-matcher/
+Match an AI to a robot body — the right brain for the right machine.
+
+Free to use. You ask. It builds.
+Tool: Robot matcher. Try: match a robot for warehouse lifting; what sensors for navigation; match brain to body.
+Sections: Matching, Bodies, Brains, Sensors, Tasks, Safety.
+Privacy: chat and drafts stay on this device unless you share them.
+Cloud AI has a daily limit that refreshes tomorrow; the on-device brain keeps working meanwhile.
+Classic site (untouched): https://justinahiggins614-cmyk.github.io/signature-ai-robot-matcher/
 Ecosystem hub: https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/ecosystem/
-Singularity 2.0: https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/
-Tool: Robot matcher
-Try asking: make me a robot match; match vision AI to an arm; build a matcher card
+This 2.0 home: https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/ecosystem/signature-ai-robot-matcher/
+Complete set files: api.json, llms.txt, accessible.txt, compartment.json, database.json, database-signature.json, generator.py, spec-draft.txt (draft, not filed).
+By Anonymous of Peace.

@@ -1,0 +1,42 @@
+{
+ "name": "JAH-N Wiki Leaks 2.0",
+ "slug": "jah-n-wiki-leaks",
+ "number": 5,
+ "thing": "Classified-dossier style partner site \u2014 the patent-making governance leaking its own files, ID-coded and stamped.",
+ "tool": "Dossier builder",
+ "classic": "https://justinahiggins614-cmyk.github.io/jah-n-wiki-leaks/",
+ "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/ecosystem/jah-n-wiki-leaks/",
+ "ecosystem_hub": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/ecosystem/",
+ "singularity_2_0": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/",
+ "accessible": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/ecosystem/jah-n-wiki-leaks/accessible.txt",
+ "llms": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/ecosystem/jah-n-wiki-leaks/llms.txt",
+ "author": "Anonymous of Peace",
+ "price": "Free to use",
+ "examples": [
+  "make a dossier about a water filter",
+  "explain the ID coding",
+  "what is JAH-SPEC"
+ ],
+ "sections": [
+  "Dossiers",
+  "JAH-SPEC IDs",
+  "Stamps",
+  "Hashes",
+  "File index",
+  "Governance"
+ ],
+ "complete_set": {
+  "website": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/ecosystem/jah-n-wiki-leaks/",
+  "accessible": "accessible.txt",
+  "ai": "subject brain in index.html (Dossier builder)",
+  "database_pair": [
+   "database.json",
+   "database-signature.json"
+  ],
+  "generator": "generator.py",
+  "spec_draft": "spec-draft.txt (draft, not filed)"
+ },
+ "privacy": "On-device first; chat/drafts stay in this browser compartment unless shared.",
+ "cloud_ai": "Daily limit, refreshes tomorrow; on-device brain keeps working meanwhile.",
+ "labels": "Generated starter records labeled as generated; spec is a draft, not filed; classic untouched."
+}

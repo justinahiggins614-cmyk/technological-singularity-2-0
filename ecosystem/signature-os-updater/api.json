@@ -1,0 +1,42 @@
+{
+ "name": "The Signature OS Updater 2.0",
+ "slug": "signature-os-updater",
+ "number": 31,
+ "thing": "OS updater \u2014 upgrade packs for operating systems.",
+ "tool": "Upgrade planner",
+ "classic": "https://justinahiggins614-cmyk.github.io/signature-os-updater/",
+ "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/ecosystem/signature-os-updater/",
+ "ecosystem_hub": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/ecosystem/",
+ "singularity_2_0": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/",
+ "accessible": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/ecosystem/signature-os-updater/accessible.txt",
+ "llms": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/ecosystem/signature-os-updater/llms.txt",
+ "author": "Anonymous of Peace",
+ "price": "Free to use",
+ "examples": [
+  "plan an os upgrade",
+  "how much free space for an upgrade",
+  "rollback plan"
+ ],
+ "sections": [
+  "Upgrade packs",
+  "Planning",
+  "Backup",
+  "Compatibility",
+  "Steps",
+  "Rollback"
+ ],
+ "complete_set": {
+  "website": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/ecosystem/signature-os-updater/",
+  "accessible": "accessible.txt",
+  "ai": "subject brain in index.html (Upgrade planner)",
+  "database_pair": [
+   "database.json",
+   "database-signature.json"
+  ],
+  "generator": "generator.py",
+  "spec_draft": "spec-draft.txt (draft, not filed)"
+ },
+ "privacy": "On-device first; chat/drafts stay in this browser compartment unless shared.",
+ "cloud_ai": "Daily limit, refreshes tomorrow; on-device brain keeps working meanwhile.",
+ "labels": "Generated starter records labeled as generated; spec is a draft, not filed; classic untouched."
+}

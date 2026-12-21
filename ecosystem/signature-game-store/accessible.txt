@@ -1,11 +1,14 @@
-The Signature Game Store 2.0 — Singularity 2.0 Ecosystem
-By Anonymous of Peace. Free to use.
+The Signature Game Store 2.0 — accessible plain version
 
-What it is: The game store — games cataloged and playable, free to use.
-You ask. It builds. Direct order builds right away.
-Classic site (live, untouched): https://justinahiggins614-cmyk.github.io/signature-game-store/
-2.0 page: https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/ecosystem/signature-game-store/
+The game store — games cataloged and playable, free to use.
+
+Free to use. You ask. It builds.
+Tool: Game explorer. Try: make a game idea about space; dice roll; score for level complete.
+Sections: Catalog, Playable, Genres, Scores, Generators, Showcase.
+Privacy: chat and drafts stay on this device unless you share them.
+Cloud AI has a daily limit that refreshes tomorrow; the on-device brain keeps working meanwhile.
+Classic site (untouched): https://justinahiggins614-cmyk.github.io/signature-game-store/
 Ecosystem hub: https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/ecosystem/
-Singularity 2.0: https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/
-Tool: Game explorer
-Try asking: make me a game card; browse by genre; build a game index
+This 2.0 home: https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/ecosystem/signature-game-store/
+Complete set files: api.json, llms.txt, accessible.txt, compartment.json, database.json, database-signature.json, generator.py, spec-draft.txt (draft, not filed).
+By Anonymous of Peace.

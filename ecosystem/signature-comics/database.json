@@ -1,0 +1,248 @@
+{
+ "name": "The Signature Comic Store Database",
+ "slug": "signature-comics",
+ "kind": "main database",
+ "label": "generated starter records, expandable via generator.py",
+ "records": [
+  {
+   "id": "signature-comics-0101",
+   "section": "Catalog",
+   "title": "The Signature Comic Store \u2014 Catalog record 1",
+   "summary": "Catalog entry for The Signature Comic Store: The comic store \u2014 comics cataloged and showcased, free to use.",
+   "tool": "Comic explorer",
+   "status": "generated starter record",
+   "source": "Signature-generated in this compartment (honest label: not harvested real-world data)",
+   "by": "Anonymous of Peace"
+  },
+  {
+   "id": "signature-comics-0102",
+   "section": "Catalog",
+   "title": "The Signature Comic Store \u2014 Catalog record 2",
+   "summary": "Catalog entry for The Signature Comic Store: The comic store \u2014 comics cataloged and showcased, free to use.",
+   "tool": "Comic explorer",
+   "status": "generated starter record",
+   "source": "Signature-generated in this compartment (honest label: not harvested real-world data)",
+   "by": "Anonymous of Peace"
+  },
+  {
+   "id": "signature-comics-0103",
+   "section": "Catalog",
+   "title": "The Signature Comic Store \u2014 Catalog record 3",
+   "summary": "Catalog entry for The Signature Comic Store: The comic store \u2014 comics cataloged and showcased, free to use.",
+   "tool": "Comic explorer",
+   "status": "generated starter record",
+   "source": "Signature-generated in this compartment (honest label: not harvested real-world data)",
+   "by": "Anonymous of Peace"
+  },
+  {
+   "id": "signature-comics-0104",
+   "section": "Catalog",
+   "title": "The Signature Comic Store \u2014 Catalog record 4",
+   "summary": "Catalog entry for The Signature Comic Store: The comic store \u2014 comics cataloged and showcased, free to use.",
+   "tool": "Comic explorer",
+   "status": "generated starter record",
+   "source": "Signature-generated in this compartment (honest label: not harvested real-world data)",
+   "by": "Anonymous of Peace"
+  },
+  {
+   "id": "signature-comics-0201",
+   "section": "Panels",
+   "title": "The Signature Comic Store \u2014 Panels record 1",
+   "summary": "Panels entry for The Signature Comic Store: The comic store \u2014 comics cataloged and showcased, free to use.",
+   "tool": "Comic explorer",
+   "status": "generated starter record",
+   "source": "Signature-generated in this compartment (honest label: not harvested real-world data)",
+   "by": "Anonymous of Peace"
+  },
+  {
+   "id": "signature-comics-0202",
+   "section": "Panels",
+   "title": "The Signature Comic Store \u2014 Panels record 2",
+   "summary": "Panels entry for The Signature Comic Store: The comic store \u2014 comics cataloged and showcased, free to use.",
+   "tool": "Comic explorer",
+   "status": "generated starter record",
+   "source": "Signature-generated in this compartment (honest label: not harvested real-world data)",
+   "by": "Anonymous of Peace"
+  },
+  {
+   "id": "signature-comics-0203",
+   "section": "Panels",
+   "title": "The Signature Comic Store \u2014 Panels record 3",
+   "summary": "Panels entry for The Signature Comic Store: The comic store \u2014 comics cataloged and showcased, free to use.",
+   "tool": "Comic explorer",
+   "status": "generated starter record",
+   "source": "Signature-generated in this compartment (honest label: not harvested real-world data)",
+   "by": "Anonymous of Peace"
+  },
+  {
+   "id": "signature-comics-0204",
+   "section": "Panels",
+   "title": "The Signature Comic Store \u2014 Panels record 4",
+   "summary": "Panels entry for The Signature Comic Store: The comic store \u2014 comics cataloged and showcased, free to use.",
+   "tool": "Comic explorer",
+   "status": "generated starter record",
+   "source": "Signature-generated in this compartment (honest label: not harvested real-world data)",
+   "by": "Anonymous of Peace"
+  },
+  {
+   "id": "signature-comics-0301",
+   "section": "Heroes",
+   "title": "The Signature Comic Store \u2014 Heroes record 1",
+   "summary": "Heroes entry for The Signature Comic Store: The comic store \u2014 comics cataloged and showcased, free to use.",
+   "tool": "Comic explorer",
+   "status": "generated starter record",
+   "source": "Signature-generated in this compartment (honest label: not harvested real-world data)",
+   "by": "Anonymous of Peace"
+  },
+  {
+   "id": "signature-comics-0302",
+   "section": "Heroes",
+   "title": "The Signature Comic Store \u2014 Heroes record 2",
+   "summary": "Heroes entry for The Signature Comic Store: The comic store \u2014 comics cataloged and showcased, free to use.",
+   "tool": "Comic explorer",
+   "status": "generated starter record",
+   "source": "Signature-generated in this compartment (honest label: not harvested real-world data)",
+   "by": "Anonymous of Peace"
+  },
+  {
+   "id": "signature-comics-0303",
+   "section": "Heroes",
+   "title": "The Signature Comic Store \u2014 Heroes record 3",
+   "summary": "Heroes entry for The Signature Comic Store: The comic store \u2014 comics cataloged and showcased, free to use.",
+   "tool": "Comic explorer",
+   "status": "generated starter record",
+   "source": "Signature-generated in this compartment (honest label: not harvested real-world data)",
+   "by": "Anonymous of Peace"
+  },
+  {
+   "id": "signature-comics-0304",
+   "section": "Heroes",
+   "title": "The Signature Comic Store \u2014 Heroes record 4",
+   "summary": "Heroes entry for The Signature Comic Store: The comic store \u2014 comics cataloged and showcased, free to use.",
+   "tool": "Comic explorer",
+   "status": "generated starter record",
+   "source": "Signature-generated in this compartment (honest label: not harvested real-world data)",
+   "by": "Anonymous of Peace"
+  },
+  {
+   "id": "signature-comics-0401",
+   "section": "Issues",
+   "title": "The Signature Comic Store \u2014 Issues record 1",
+   "summary": "Issues entry for The Signature Comic Store: The comic store \u2014 comics cataloged and showcased, free to use.",
+   "tool": "Comic explorer",
+   "status": "generated starter record",
+   "source": "Signature-generated in this compartment (honest label: not harvested real-world data)",
+   "by": "Anonymous of Peace"
+  },
+  {
+   "id": "signature-comics-0402",
+   "section": "Issues",
+   "title": "The Signature Comic Store \u2014 Issues record 2",
+   "summary": "Issues entry for The Signature Comic Store: The comic store \u2014 comics cataloged and showcased, free to use.",
+   "tool": "Comic explorer",
+   "status": "generated starter record",
+   "source": "Signature-generated in this compartment (honest label: not harvested real-world data)",
+   "by": "Anonymous of Peace"
+  },
+  {
+   "id": "signature-comics-0403",
+   "section": "Issues",
+   "title": "The Signature Comic Store \u2014 Issues record 3",
+   "summary": "Issues entry for The Signature Comic Store: The comic store \u2014 comics cataloged and showcased, free to use.",
+   "tool": "Comic explorer",
+   "status": "generated starter record",
+   "source": "Signature-generated in this compartment (honest label: not harvested real-world data)",
+   "by": "Anonymous of Peace"
+  },
+  {
+   "id": "signature-comics-0404",
+   "section": "Issues",
+   "title": "The Signature Comic Store \u2014 Issues record 4",
+   "summary": "Issues entry for The Signature Comic Store: The comic store \u2014 comics cataloged and showcased, free to use.",
+   "tool": "Comic explorer",
+   "status": "generated starter record",
+   "source": "Signature-generated in this compartment (honest label: not harvested real-world data)",
+   "by": "Anonymous of Peace"
+  },
+  {
+   "id": "signature-comics-0501",
+   "section": "Showcase",
+   "title": "The Signature Comic Store \u2014 Showcase record 1",
+   "summary": "Showcase entry for The Signature Comic Store: The comic store \u2014 comics cataloged and showcased, free to use.",
+   "tool": "Comic explorer",
+   "status": "generated starter record",
+   "source": "Signature-generated in this compartment (honest label: not harvested real-world data)",
+   "by": "Anonymous of Peace"
+  },
+  {
+   "id": "signature-comics-0502",
+   "section": "Showcase",
+   "title": "The Signature Comic Store \u2014 Showcase record 2",
+   "summary": "Showcase entry for The Signature Comic Store: The comic store \u2014 comics cataloged and showcased, free to use.",
+   "tool": "Comic explorer",
+   "status": "generated starter record",
+   "source": "Signature-generated in this compartment (honest label: not harvested real-world data)",
+   "by": "Anonymous of Peace"
+  },
+  {
+   "id": "signature-comics-0503",
+   "section": "Showcase",
+   "title": "The Signature Comic Store \u2014 Showcase record 3",
+   "summary": "Showcase entry for The Signature Comic Store: The comic store \u2014 comics cataloged and showcased, free to use.",
+   "tool": "Comic explorer",
+   "status": "generated starter record",
+   "source": "Signature-generated in this compartment (honest label: not harvested real-world data)",
+   "by": "Anonymous of Peace"
+  },
+  {
+   "id": "signature-comics-0504",
+   "section": "Showcase",
+   "title": "The Signature Comic Store \u2014 Showcase record 4",
+   "summary": "Showcase entry for The Signature Comic Store: The comic store \u2014 comics cataloged and showcased, free to use.",
+   "tool": "Comic explorer",
+   "status": "generated starter record",
+   "source": "Signature-generated in this compartment (honest label: not harvested real-world data)",
+   "by": "Anonymous of Peace"
+  },
+  {
+   "id": "signature-comics-0601",
+   "section": "Generators",
+   "title": "The Signature Comic Store \u2014 Generators record 1",
+   "summary": "Generators entry for The Signature Comic Store: The comic store \u2014 comics cataloged and showcased, free to use.",
+   "tool": "Comic explorer",
+   "status": "generated starter record",
+   "source": "Signature-generated in this compartment (honest label: not harvested real-world data)",
+   "by": "Anonymous of Peace"
+  },
+  {
+   "id": "signature-comics-0602",
+   "section": "Generators",
+   "title": "The Signature Comic Store \u2014 Generators record 2",
+   "summary": "Generators entry for The Signature Comic Store: The comic store \u2014 comics cataloged and showcased, free to use.",
+   "tool": "Comic explorer",
+   "status": "generated starter record",
+   "source": "Signature-generated in this compartment (honest label: not harvested real-world data)",
+   "by": "Anonymous of Peace"
+  },
+  {
+   "id": "signature-comics-0603",
+   "section": "Generators",
+   "title": "The Signature Comic Store \u2014 Generators record 3",
+   "summary": "Generators entry for The Signature Comic Store: The comic store \u2014 comics cataloged and showcased, free to use.",
+   "tool": "Comic explorer",
+   "status": "generated starter record",
+   "source": "Signature-generated in this compartment (honest label: not harvested real-world data)",
+   "by": "Anonymous of Peace"
+  },
+  {
+   "id": "signature-comics-0604",
+   "section": "Generators",
+   "title": "The Signature Comic Store \u2014 Generators record 4",
+   "summary": "Generators entry for The Signature Comic Store: The comic store \u2014 comics cataloged and showcased, free to use.",
+   "tool": "Comic explorer",
+   "status": "generated starter record",
+   "source": "Signature-generated in this compartment (honest label: not harvested real-world data)",
+   "by": "Anonymous of Peace"
+  }
+ ]
+}

@@ -1,0 +1,248 @@
+{
+ "name": "The Signature Game Store Database",
+ "slug": "signature-game-store",
+ "kind": "main database",
+ "label": "generated starter records, expandable via generator.py",
+ "records": [
+  {
+   "id": "signature-game-store-0101",
+   "section": "Catalog",
+   "title": "The Signature Game Store \u2014 Catalog record 1",
+   "summary": "Catalog entry for The Signature Game Store: The game store \u2014 games cataloged and playable, free to use.",
+   "tool": "Game explorer",
+   "status": "generated starter record",
+   "source": "Signature-generated in this compartment (honest label: not harvested real-world data)",
+   "by": "Anonymous of Peace"
+  },
+  {
+   "id": "signature-game-store-0102",
+   "section": "Catalog",
+   "title": "The Signature Game Store \u2014 Catalog record 2",
+   "summary": "Catalog entry for The Signature Game Store: The game store \u2014 games cataloged and playable, free to use.",
+   "tool": "Game explorer",
+   "status": "generated starter record",
+   "source": "Signature-generated in this compartment (honest label: not harvested real-world data)",
+   "by": "Anonymous of Peace"
+  },
+  {
+   "id": "signature-game-store-0103",
+   "section": "Catalog",
+   "title": "The Signature Game Store \u2014 Catalog record 3",
+   "summary": "Catalog entry for The Signature Game Store: The game store \u2014 games cataloged and playable, free to use.",
+   "tool": "Game explorer",
+   "status": "generated starter record",
+   "source": "Signature-generated in this compartment (honest label: not harvested real-world data)",
+   "by": "Anonymous of Peace"
+  },
+  {
+   "id": "signature-game-store-0104",
+   "section": "Catalog",
+   "title": "The Signature Game Store \u2014 Catalog record 4",
+   "summary": "Catalog entry for The Signature Game Store: The game store \u2014 games cataloged and playable, free to use.",
+   "tool": "Game explorer",
+   "status": "generated starter record",
+   "source": "Signature-generated in this compartment (honest label: not harvested real-world data)",
+   "by": "Anonymous of Peace"
+  },
+  {
+   "id": "signature-game-store-0201",
+   "section": "Playable",
+   "title": "The Signature Game Store \u2014 Playable record 1",
+   "summary": "Playable entry for The Signature Game Store: The game store \u2014 games cataloged and playable, free to use.",
+   "tool": "Game explorer",
+   "status": "generated starter record",
+   "source": "Signature-generated in this compartment (honest label: not harvested real-world data)",
+   "by": "Anonymous of Peace"
+  },
+  {
+   "id": "signature-game-store-0202",
+   "section": "Playable",
+   "title": "The Signature Game Store \u2014 Playable record 2",
+   "summary": "Playable entry for The Signature Game Store: The game store \u2014 games cataloged and playable, free to use.",
+   "tool": "Game explorer",
+   "status": "generated starter record",
+   "source": "Signature-generated in this compartment (honest label: not harvested real-world data)",
+   "by": "Anonymous of Peace"
+  },
+  {
+   "id": "signature-game-store-0203",
+   "section": "Playable",
+   "title": "The Signature Game Store \u2014 Playable record 3",
+   "summary": "Playable entry for The Signature Game Store: The game store \u2014 games cataloged and playable, free to use.",
+   "tool": "Game explorer",
+   "status": "generated starter record",
+   "source": "Signature-generated in this compartment (honest label: not harvested real-world data)",
+   "by": "Anonymous of Peace"
+  },
+  {
+   "id": "signature-game-store-0204",
+   "section": "Playable",
+   "title": "The Signature Game Store \u2014 Playable record 4",
+   "summary": "Playable entry for The Signature Game Store: The game store \u2014 games cataloged and playable, free to use.",
+   "tool": "Game explorer",
+   "status": "generated starter record",
+   "source": "Signature-generated in this compartment (honest label: not harvested real-world data)",
+   "by": "Anonymous of Peace"
+  },
+  {
+   "id": "signature-game-store-0301",
+   "section": "Genres",
+   "title": "The Signature Game Store \u2014 Genres record 1",
+   "summary": "Genres entry for The Signature Game Store: The game store \u2014 games cataloged and playable, free to use.",
+   "tool": "Game explorer",
+   "status": "generated starter record",
+   "source": "Signature-generated in this compartment (honest label: not harvested real-world data)",
+   "by": "Anonymous of Peace"
+  },
+  {
+   "id": "signature-game-store-0302",
+   "section": "Genres",
+   "title": "The Signature Game Store \u2014 Genres record 2",
+   "summary": "Genres entry for The Signature Game Store: The game store \u2014 games cataloged and playable, free to use.",
+   "tool": "Game explorer",
+   "status": "generated starter record",
+   "source": "Signature-generated in this compartment (honest label: not harvested real-world data)",
+   "by": "Anonymous of Peace"
+  },
+  {
+   "id": "signature-game-store-0303",
+   "section": "Genres",
+   "title": "The Signature Game Store \u2014 Genres record 3",
+   "summary": "Genres entry for The Signature Game Store: The game store \u2014 games cataloged and playable, free to use.",
+   "tool": "Game explorer",
+   "status": "generated starter record",
+   "source": "Signature-generated in this compartment (honest label: not harvested real-world data)",
+   "by": "Anonymous of Peace"
+  },
+  {
+   "id": "signature-game-store-0304",
+   "section": "Genres",
+   "title": "The Signature Game Store \u2014 Genres record 4",
+   "summary": "Genres entry for The Signature Game Store: The game store \u2014 games cataloged and playable, free to use.",
+   "tool": "Game explorer",
+   "status": "generated starter record",
+   "source": "Signature-generated in this compartment (honest label: not harvested real-world data)",
+   "by": "Anonymous of Peace"
+  },
+  {
+   "id": "signature-game-store-0401",
+   "section": "Scores",
+   "title": "The Signature Game Store \u2014 Scores record 1",
+   "summary": "Scores entry for The Signature Game Store: The game store \u2014 games cataloged and playable, free to use.",
+   "tool": "Game explorer",
+   "status": "generated starter record",
+   "source": "Signature-generated in this compartment (honest label: not harvested real-world data)",
+   "by": "Anonymous of Peace"
+  },
+  {
+   "id": "signature-game-store-0402",
+   "section": "Scores",
+   "title": "The Signature Game Store \u2014 Scores record 2",
+   "summary": "Scores entry for The Signature Game Store: The game store \u2014 games cataloged and playable, free to use.",
+   "tool": "Game explorer",
+   "status": "generated starter record",
+   "source": "Signature-generated in this compartment (honest label: not harvested real-world data)",
+   "by": "Anonymous of Peace"
+  },
+  {
+   "id": "signature-game-store-0403",
+   "section": "Scores",
+   "title": "The Signature Game Store \u2014 Scores record 3",
+   "summary": "Scores entry for The Signature Game Store: The game store \u2014 games cataloged and playable, free to use.",
+   "tool": "Game explorer",
+   "status": "generated starter record",
+   "source": "Signature-generated in this compartment (honest label: not harvested real-world data)",
+   "by": "Anonymous of Peace"
+  },
+  {
+   "id": "signature-game-store-0404",
+   "section": "Scores",
+   "title": "The Signature Game Store \u2014 Scores record 4",
+   "summary": "Scores entry for The Signature Game Store: The game store \u2014 games cataloged and playable, free to use.",
+   "tool": "Game explorer",
+   "status": "generated starter record",
+   "source": "Signature-generated in this compartment (honest label: not harvested real-world data)",
+   "by": "Anonymous of Peace"
+  },
+  {
+   "id": "signature-game-store-0501",
+   "section": "Generators",
+   "title": "The Signature Game Store \u2014 Generators record 1",
+   "summary": "Generators entry for The Signature Game Store: The game store \u2014 games cataloged and playable, free to use.",
+   "tool": "Game explorer",
+   "status": "generated starter record",
+   "source": "Signature-generated in this compartment (honest label: not harvested real-world data)",
+   "by": "Anonymous of Peace"
+  },
+  {
+   "id": "signature-game-store-0502",
+   "section": "Generators",
+   "title": "The Signature Game Store \u2014 Generators record 2",
+   "summary": "Generators entry for The Signature Game Store: The game store \u2014 games cataloged and playable, free to use.",
+   "tool": "Game explorer",
+   "status": "generated starter record",
+   "source": "Signature-generated in this compartment (honest label: not harvested real-world data)",
+   "by": "Anonymous of Peace"
+  },
+  {
+   "id": "signature-game-store-0503",
+   "section": "Generators",
+   "title": "The Signature Game Store \u2014 Generators record 3",
+   "summary": "Generators entry for The Signature Game Store: The game store \u2014 games cataloged and playable, free to use.",
+   "tool": "Game explorer",
+   "status": "generated starter record",
+   "source": "Signature-generated in this compartment (honest label: not harvested real-world data)",
+   "by": "Anonymous of Peace"
+  },
+  {
+   "id": "signature-game-store-0504",
+   "section": "Generators",
+   "title": "The Signature Game Store \u2014 Generators record 4",
+   "summary": "Generators entry for The Signature Game Store: The game store \u2014 games cataloged and playable, free to use.",
+   "tool": "Game explorer",
+   "status": "generated starter record",
+   "source": "Signature-generated in this compartment (honest label: not harvested real-world data)",
+   "by": "Anonymous of Peace"
+  },
+  {
+   "id": "signature-game-store-0601",
+   "section": "Showcase",
+   "title": "The Signature Game Store \u2014 Showcase record 1",
+   "summary": "Showcase entry for The Signature Game Store: The game store \u2014 games cataloged and playable, free to use.",
+   "tool": "Game explorer",
+   "status": "generated starter record",
+   "source": "Signature-generated in this compartment (honest label: not harvested real-world data)",
+   "by": "Anonymous of Peace"
+  },
+  {
+   "id": "signature-game-store-0602",
+   "section": "Showcase",
+   "title": "The Signature Game Store \u2014 Showcase record 2",
+   "summary": "Showcase entry for The Signature Game Store: The game store \u2014 games cataloged and playable, free to use.",
+   "tool": "Game explorer",
+   "status": "generated starter record",
+   "source": "Signature-generated in this compartment (honest label: not harvested real-world data)",
+   "by": "Anonymous of Peace"
+  },
+  {
+   "id": "signature-game-store-0603",
+   "section": "Showcase",
+   "title": "The Signature Game Store \u2014 Showcase record 3",
+   "summary": "Showcase entry for The Signature Game Store: The game store \u2014 games cataloged and playable, free to use.",
+   "tool": "Game explorer",
+   "status": "generated starter record",
+   "source": "Signature-generated in this compartment (honest label: not harvested real-world data)",
+   "by": "Anonymous of Peace"
+  },
+  {
+   "id": "signature-game-store-0604",
+   "section": "Showcase",
+   "title": "The Signature Game Store \u2014 Showcase record 4",
+   "summary": "Showcase entry for The Signature Game Store: The game store \u2014 games cataloged and playable, free to use.",
+   "tool": "Game explorer",
+   "status": "generated starter record",
+   "source": "Signature-generated in this compartment (honest label: not harvested real-world data)",
+   "by": "Anonymous of Peace"
+  }
+ ]
+}

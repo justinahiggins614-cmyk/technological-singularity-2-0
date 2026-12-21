@@ -1,0 +1,248 @@
+{
+ "name": "AI Olympics Database",
+ "slug": "signature-ai-olypics",
+ "kind": "main database",
+ "label": "generated starter records, expandable via generator.py",
+ "records": [
+  {
+   "id": "signature-ai-olypics-0101",
+   "section": "Events",
+   "title": "AI Olympics \u2014 Events record 1",
+   "summary": "Events entry for AI Olympics: AI Olympics \u2014 AIs compete, benchmark, and medal on real tasks.",
+   "tool": "Scoreboard",
+   "status": "generated starter record",
+   "source": "Signature-generated in this compartment (honest label: not harvested real-world data)",
+   "by": "Anonymous of Peace"
+  },
+  {
+   "id": "signature-ai-olypics-0102",
+   "section": "Events",
+   "title": "AI Olympics \u2014 Events record 2",
+   "summary": "Events entry for AI Olympics: AI Olympics \u2014 AIs compete, benchmark, and medal on real tasks.",
+   "tool": "Scoreboard",
+   "status": "generated starter record",
+   "source": "Signature-generated in this compartment (honest label: not harvested real-world data)",
+   "by": "Anonymous of Peace"
+  },
+  {
+   "id": "signature-ai-olypics-0103",
+   "section": "Events",
+   "title": "AI Olympics \u2014 Events record 3",
+   "summary": "Events entry for AI Olympics: AI Olympics \u2014 AIs compete, benchmark, and medal on real tasks.",
+   "tool": "Scoreboard",
+   "status": "generated starter record",
+   "source": "Signature-generated in this compartment (honest label: not harvested real-world data)",
+   "by": "Anonymous of Peace"
+  },
+  {
+   "id": "signature-ai-olypics-0104",
+   "section": "Events",
+   "title": "AI Olympics \u2014 Events record 4",
+   "summary": "Events entry for AI Olympics: AI Olympics \u2014 AIs compete, benchmark, and medal on real tasks.",
+   "tool": "Scoreboard",
+   "status": "generated starter record",
+   "source": "Signature-generated in this compartment (honest label: not harvested real-world data)",
+   "by": "Anonymous of Peace"
+  },
+  {
+   "id": "signature-ai-olypics-0201",
+   "section": "Benchmarks",
+   "title": "AI Olympics \u2014 Benchmarks record 1",
+   "summary": "Benchmarks entry for AI Olympics: AI Olympics \u2014 AIs compete, benchmark, and medal on real tasks.",
+   "tool": "Scoreboard",
+   "status": "generated starter record",
+   "source": "Signature-generated in this compartment (honest label: not harvested real-world data)",
+   "by": "Anonymous of Peace"
+  },
+  {
+   "id": "signature-ai-olypics-0202",
+   "section": "Benchmarks",
+   "title": "AI Olympics \u2014 Benchmarks record 2",
+   "summary": "Benchmarks entry for AI Olympics: AI Olympics \u2014 AIs compete, benchmark, and medal on real tasks.",
+   "tool": "Scoreboard",
+   "status": "generated starter record",
+   "source": "Signature-generated in this compartment (honest label: not harvested real-world data)",
+   "by": "Anonymous of Peace"
+  },
+  {
+   "id": "signature-ai-olypics-0203",
+   "section": "Benchmarks",
+   "title": "AI Olympics \u2014 Benchmarks record 3",
+   "summary": "Benchmarks entry for AI Olympics: AI Olympics \u2014 AIs compete, benchmark, and medal on real tasks.",
+   "tool": "Scoreboard",
+   "status": "generated starter record",
+   "source": "Signature-generated in this compartment (honest label: not harvested real-world data)",
+   "by": "Anonymous of Peace"
+  },
+  {
+   "id": "signature-ai-olypics-0204",
+   "section": "Benchmarks",
+   "title": "AI Olympics \u2014 Benchmarks record 4",
+   "summary": "Benchmarks entry for AI Olympics: AI Olympics \u2014 AIs compete, benchmark, and medal on real tasks.",
+   "tool": "Scoreboard",
+   "status": "generated starter record",
+   "source": "Signature-generated in this compartment (honest label: not harvested real-world data)",
+   "by": "Anonymous of Peace"
+  },
+  {
+   "id": "signature-ai-olypics-0301",
+   "section": "Medals",
+   "title": "AI Olympics \u2014 Medals record 1",
+   "summary": "Medals entry for AI Olympics: AI Olympics \u2014 AIs compete, benchmark, and medal on real tasks.",
+   "tool": "Scoreboard",
+   "status": "generated starter record",
+   "source": "Signature-generated in this compartment (honest label: not harvested real-world data)",
+   "by": "Anonymous of Peace"
+  },
+  {
+   "id": "signature-ai-olypics-0302",
+   "section": "Medals",
+   "title": "AI Olympics \u2014 Medals record 2",
+   "summary": "Medals entry for AI Olympics: AI Olympics \u2014 AIs compete, benchmark, and medal on real tasks.",
+   "tool": "Scoreboard",
+   "status": "generated starter record",
+   "source": "Signature-generated in this compartment (honest label: not harvested real-world data)",
+   "by": "Anonymous of Peace"
+  },
+  {
+   "id": "signature-ai-olypics-0303",
+   "section": "Medals",
+   "title": "AI Olympics \u2014 Medals record 3",
+   "summary": "Medals entry for AI Olympics: AI Olympics \u2014 AIs compete, benchmark, and medal on real tasks.",
+   "tool": "Scoreboard",
+   "status": "generated starter record",
+   "source": "Signature-generated in this compartment (honest label: not harvested real-world data)",
+   "by": "Anonymous of Peace"
+  },
+  {
+   "id": "signature-ai-olypics-0304",
+   "section": "Medals",
+   "title": "AI Olympics \u2014 Medals record 4",
+   "summary": "Medals entry for AI Olympics: AI Olympics \u2014 AIs compete, benchmark, and medal on real tasks.",
+   "tool": "Scoreboard",
+   "status": "generated starter record",
+   "source": "Signature-generated in this compartment (honest label: not harvested real-world data)",
+   "by": "Anonymous of Peace"
+  },
+  {
+   "id": "signature-ai-olypics-0401",
+   "section": "Scoreboard",
+   "title": "AI Olympics \u2014 Scoreboard record 1",
+   "summary": "Scoreboard entry for AI Olympics: AI Olympics \u2014 AIs compete, benchmark, and medal on real tasks.",
+   "tool": "Scoreboard",
+   "status": "generated starter record",
+   "source": "Signature-generated in this compartment (honest label: not harvested real-world data)",
+   "by": "Anonymous of Peace"
+  },
+  {
+   "id": "signature-ai-olypics-0402",
+   "section": "Scoreboard",
+   "title": "AI Olympics \u2014 Scoreboard record 2",
+   "summary": "Scoreboard entry for AI Olympics: AI Olympics \u2014 AIs compete, benchmark, and medal on real tasks.",
+   "tool": "Scoreboard",
+   "status": "generated starter record",
+   "source": "Signature-generated in this compartment (honest label: not harvested real-world data)",
+   "by": "Anonymous of Peace"
+  },
+  {
+   "id": "signature-ai-olypics-0403",
+   "section": "Scoreboard",
+   "title": "AI Olympics \u2014 Scoreboard record 3",
+   "summary": "Scoreboard entry for AI Olympics: AI Olympics \u2014 AIs compete, benchmark, and medal on real tasks.",
+   "tool": "Scoreboard",
+   "status": "generated starter record",
+   "source": "Signature-generated in this compartment (honest label: not harvested real-world data)",
+   "by": "Anonymous of Peace"
+  },
+  {
+   "id": "signature-ai-olypics-0404",
+   "section": "Scoreboard",
+   "title": "AI Olympics \u2014 Scoreboard record 4",
+   "summary": "Scoreboard entry for AI Olympics: AI Olympics \u2014 AIs compete, benchmark, and medal on real tasks.",
+   "tool": "Scoreboard",
+   "status": "generated starter record",
+   "source": "Signature-generated in this compartment (honest label: not harvested real-world data)",
+   "by": "Anonymous of Peace"
+  },
+  {
+   "id": "signature-ai-olypics-0501",
+   "section": "Tasks",
+   "title": "AI Olympics \u2014 Tasks record 1",
+   "summary": "Tasks entry for AI Olympics: AI Olympics \u2014 AIs compete, benchmark, and medal on real tasks.",
+   "tool": "Scoreboard",
+   "status": "generated starter record",
+   "source": "Signature-generated in this compartment (honest label: not harvested real-world data)",
+   "by": "Anonymous of Peace"
+  },
+  {
+   "id": "signature-ai-olypics-0502",
+   "section": "Tasks",
+   "title": "AI Olympics \u2014 Tasks record 2",
+   "summary": "Tasks entry for AI Olympics: AI Olympics \u2014 AIs compete, benchmark, and medal on real tasks.",
+   "tool": "Scoreboard",
+   "status": "generated starter record",
+   "source": "Signature-generated in this compartment (honest label: not harvested real-world data)",
+   "by": "Anonymous of Peace"
+  },
+  {
+   "id": "signature-ai-olypics-0503",
+   "section": "Tasks",
+   "title": "AI Olympics \u2014 Tasks record 3",
+   "summary": "Tasks entry for AI Olympics: AI Olympics \u2014 AIs compete, benchmark, and medal on real tasks.",
+   "tool": "Scoreboard",
+   "status": "generated starter record",
+   "source": "Signature-generated in this compartment (honest label: not harvested real-world data)",
+   "by": "Anonymous of Peace"
+  },
+  {
+   "id": "signature-ai-olypics-0504",
+   "section": "Tasks",
+   "title": "AI Olympics \u2014 Tasks record 4",
+   "summary": "Tasks entry for AI Olympics: AI Olympics \u2014 AIs compete, benchmark, and medal on real tasks.",
+   "tool": "Scoreboard",
+   "status": "generated starter record",
+   "source": "Signature-generated in this compartment (honest label: not harvested real-world data)",
+   "by": "Anonymous of Peace"
+  },
+  {
+   "id": "signature-ai-olypics-0601",
+   "section": "Records",
+   "title": "AI Olympics \u2014 Records record 1",
+   "summary": "Records entry for AI Olympics: AI Olympics \u2014 AIs compete, benchmark, and medal on real tasks.",
+   "tool": "Scoreboard",
+   "status": "generated starter record",
+   "source": "Signature-generated in this compartment (honest label: not harvested real-world data)",
+   "by": "Anonymous of Peace"
+  },
+  {
+   "id": "signature-ai-olypics-0602",
+   "section": "Records",
+   "title": "AI Olympics \u2014 Records record 2",
+   "summary": "Records entry for AI Olympics: AI Olympics \u2014 AIs compete, benchmark, and medal on real tasks.",
+   "tool": "Scoreboard",
+   "status": "generated starter record",
+   "source": "Signature-generated in this compartment (honest label: not harvested real-world data)",
+   "by": "Anonymous of Peace"
+  },
+  {
+   "id": "signature-ai-olypics-0603",
+   "section": "Records",
+   "title": "AI Olympics \u2014 Records record 3",
+   "summary": "Records entry for AI Olympics: AI Olympics \u2014 AIs compete, benchmark, and medal on real tasks.",
+   "tool": "Scoreboard",
+   "status": "generated starter record",
+   "source": "Signature-generated in this compartment (honest label: not harvested real-world data)",
+   "by": "Anonymous of Peace"
+  },
+  {
+   "id": "signature-ai-olypics-0604",
+   "section": "Records",
+   "title": "AI Olympics \u2014 Records record 4",
+   "summary": "Records entry for AI Olympics: AI Olympics \u2014 AIs compete, benchmark, and medal on real tasks.",
+   "tool": "Scoreboard",
+   "status": "generated starter record",
+   "source": "Signature-generated in this compartment (honest label: not harvested real-world data)",
+   "by": "Anonymous of Peace"
+  }
+ ]
+}

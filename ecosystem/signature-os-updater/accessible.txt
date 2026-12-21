@@ -1,11 +1,14 @@
-The Signature OS Updater 2.0 — Singularity 2.0 Ecosystem
-By Anonymous of Peace. Free to use.
+The Signature OS Updater 2.0 — accessible plain version
 
-What it is: OS updater — upgrade packs for operating systems.
-You ask. It builds. Direct order builds right away.
-Classic site (live, untouched): https://justinahiggins614-cmyk.github.io/signature-os-updater/
-2.0 page: https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/ecosystem/signature-os-updater/
+OS updater — upgrade packs for operating systems.
+
+Free to use. You ask. It builds.
+Tool: Upgrade planner. Try: plan an os upgrade; how much free space for an upgrade; rollback plan.
+Sections: Upgrade packs, Planning, Backup, Compatibility, Steps, Rollback.
+Privacy: chat and drafts stay on this device unless you share them.
+Cloud AI has a daily limit that refreshes tomorrow; the on-device brain keeps working meanwhile.
+Classic site (untouched): https://justinahiggins614-cmyk.github.io/signature-os-updater/
 Ecosystem hub: https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/ecosystem/
-Singularity 2.0: https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/
-Tool: Upgrade planner
-Try asking: make me an upgrade pack card; check versions; build an update plan
+This 2.0 home: https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/ecosystem/signature-os-updater/
+Complete set files: api.json, llms.txt, accessible.txt, compartment.json, database.json, database-signature.json, generator.py, spec-draft.txt (draft, not filed).
+By Anonymous of Peace.

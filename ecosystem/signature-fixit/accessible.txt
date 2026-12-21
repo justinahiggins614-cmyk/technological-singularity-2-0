@@ -1,11 +1,14 @@
-The Signature Mr Fix-It 2.0 — Singularity 2.0 Ecosystem
-By Anonymous of Peace. Free to use.
+The Signature Mr Fix-It 2.0 — accessible plain version
 
-What it is: Mr Fix-It — diagnose and fix everyday things, step by step.
-You ask. It builds. Direct order builds right away.
-Classic site (live, untouched): https://justinahiggins614-cmyk.github.io/signature-fixit/
-2.0 page: https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/ecosystem/signature-fixit/
+Mr Fix-It — diagnose and fix everyday things, step by step.
+
+Free to use. You ask. It builds.
+Tool: Fix-it planner. Try: fix a dripping faucet; door squeaks what do I do; safety before electrical work.
+Sections: Diagnose, Steps, Tools, Safety, Parts, Checklists.
+Privacy: chat and drafts stay on this device unless you share them.
+Cloud AI has a daily limit that refreshes tomorrow; the on-device brain keeps working meanwhile.
+Classic site (untouched): https://justinahiggins614-cmyk.github.io/signature-fixit/
 Ecosystem hub: https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/ecosystem/
-Singularity 2.0: https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/
-Tool: Fix-it planner
-Try asking: make me a fix-it checklist; diagnose a leak; build a repair plan
+This 2.0 home: https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/ecosystem/signature-fixit/
+Complete set files: api.json, llms.txt, accessible.txt, compartment.json, database.json, database-signature.json, generator.py, spec-draft.txt (draft, not filed).
+By Anonymous of Peace.

@@ -1,0 +1,13 @@
+# Signature Anything Maker 2.0 2.0
+
+> The standalone website builder and website standard — design system, templates, 3,440 build skills, router pulls what a build needs.
+
+- Slug: signature-anything-maker-2-0
+- Number: 40
+- Tool: Website builder
+- Classic (untouched): https://justinahiggins614-cmyk.github.io/signature-anything-maker-2-0/
+- This 2.0 home: https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/ecosystem/signature-anything-maker-2-0/
+- Hub: https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/ecosystem/
+- Files: index.html, accessible.txt, api.json, llms.txt, compartment.json, database.json, database-signature.json, generator.py, spec-draft.txt
+- Labels: generated starter records; spec draft not filed; on-device subject brain; cloud AI daily limit refreshes tomorrow.
+- Free to use. By Anonymous of Peace.

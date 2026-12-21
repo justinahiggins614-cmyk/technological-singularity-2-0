@@ -1,0 +1,42 @@
+{
+ "name": "The Signature Cookbook 2.0",
+ "slug": "signature-cookbook",
+ "number": 33,
+ "thing": "The Signature Cookbook \u2014 hundreds of thousands of QA-gated recipes.",
+ "tool": "Recipe maker",
+ "classic": "https://justinahiggins614-cmyk.github.io/signature-cookbook/",
+ "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/ecosystem/signature-cookbook/",
+ "ecosystem_hub": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/ecosystem/",
+ "singularity_2_0": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/",
+ "accessible": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/ecosystem/signature-cookbook/accessible.txt",
+ "llms": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/ecosystem/signature-cookbook/llms.txt",
+ "author": "Anonymous of Peace",
+ "price": "Free to use",
+ "examples": [
+  "scale recipe from 4 to 6 servings",
+  "convert 1 cup to ml",
+  "make a recipe with eggs and spinach"
+ ],
+ "sections": [
+  "Recipes",
+  "Scaling",
+  "Ingredients",
+  "QA gate",
+  "Menus",
+  "Generators"
+ ],
+ "complete_set": {
+  "website": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/ecosystem/signature-cookbook/",
+  "accessible": "accessible.txt",
+  "ai": "subject brain in index.html (Recipe maker)",
+  "database_pair": [
+   "database.json",
+   "database-signature.json"
+  ],
+  "generator": "generator.py",
+  "spec_draft": "spec-draft.txt (draft, not filed)"
+ },
+ "privacy": "On-device first; chat/drafts stay in this browser compartment unless shared.",
+ "cloud_ai": "Daily limit, refreshes tomorrow; on-device brain keeps working meanwhile.",
+ "labels": "Generated starter records labeled as generated; spec is a draft, not filed; classic untouched."
+}

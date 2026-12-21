@@ -1,0 +1,13 @@
+# The Signature App Archive 2.0
+
+> The app archive — over a million generated apps, cataloged and searchable.
+
+- Slug: signature-app-archive
+- Number: 19
+- Tool: App finder
+- Classic (untouched): https://justinahiggins614-cmyk.github.io/signature-app-archive/
+- This 2.0 home: https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/ecosystem/signature-app-archive/
+- Hub: https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/ecosystem/
+- Files: index.html, accessible.txt, api.json, llms.txt, compartment.json, database.json, database-signature.json, generator.py, spec-draft.txt
+- Labels: generated starter records; spec draft not filed; on-device subject brain; cloud AI daily limit refreshes tomorrow.
+- Free to use. By Anonymous of Peace.

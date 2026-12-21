@@ -1,11 +1,14 @@
-The Signature Image Grid and Measure 2.0 — Singularity 2.0 Ecosystem
-By Anonymous of Peace. Free to use.
+The Signature Image Grid and Measure 2.0 — accessible plain version
 
-What it is: Image grid and measure — grid, measure, and scale any image.
-You ask. It builds. Direct order builds right away.
-Classic site (live, untouched): https://justinahiggins614-cmyk.github.io/signature-image-grid-measure/
-2.0 page: https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/ecosystem/signature-image-grid-measure/
+Image grid and measure — grid, measure, and scale any image.
+
+Free to use. You ask. It builds.
+Tool: Grid measurer. Try: grid cells for 1000 by 500 image 10 columns; scale 200 px by 2.5; measure ratio.
+Sections: Grid, Measure, Scale, Ratio, Cells, Exports.
+Privacy: chat and drafts stay on this device unless you share them.
+Cloud AI has a daily limit that refreshes tomorrow; the on-device brain keeps working meanwhile.
+Classic site (untouched): https://justinahiggins614-cmyk.github.io/signature-image-grid-measure/
 Ecosystem hub: https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/ecosystem/
-Singularity 2.0: https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/
-Tool: Grid measurer
-Try asking: make me a measuring grid; scale this image; build a grid card
+This 2.0 home: https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/ecosystem/signature-image-grid-measure/
+Complete set files: api.json, llms.txt, accessible.txt, compartment.json, database.json, database-signature.json, generator.py, spec-draft.txt (draft, not filed).
+By Anonymous of Peace.

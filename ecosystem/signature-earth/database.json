@@ -1,0 +1,248 @@
+{
+ "name": "Signature Earth Database",
+ "slug": "signature-earth",
+ "kind": "main database",
+ "label": "generated starter records, expandable via generator.py",
+ "records": [
+  {
+   "id": "signature-earth-0101",
+   "section": "Planet",
+   "title": "Signature Earth \u2014 Planet record 1",
+   "summary": "Planet entry for Signature Earth: Signature Earth \u2014 the planet, mapped and cataloged.",
+   "tool": "Earth explorer",
+   "status": "generated starter record",
+   "source": "Signature-generated in this compartment (honest label: not harvested real-world data)",
+   "by": "Anonymous of Peace"
+  },
+  {
+   "id": "signature-earth-0102",
+   "section": "Planet",
+   "title": "Signature Earth \u2014 Planet record 2",
+   "summary": "Planet entry for Signature Earth: Signature Earth \u2014 the planet, mapped and cataloged.",
+   "tool": "Earth explorer",
+   "status": "generated starter record",
+   "source": "Signature-generated in this compartment (honest label: not harvested real-world data)",
+   "by": "Anonymous of Peace"
+  },
+  {
+   "id": "signature-earth-0103",
+   "section": "Planet",
+   "title": "Signature Earth \u2014 Planet record 3",
+   "summary": "Planet entry for Signature Earth: Signature Earth \u2014 the planet, mapped and cataloged.",
+   "tool": "Earth explorer",
+   "status": "generated starter record",
+   "source": "Signature-generated in this compartment (honest label: not harvested real-world data)",
+   "by": "Anonymous of Peace"
+  },
+  {
+   "id": "signature-earth-0104",
+   "section": "Planet",
+   "title": "Signature Earth \u2014 Planet record 4",
+   "summary": "Planet entry for Signature Earth: Signature Earth \u2014 the planet, mapped and cataloged.",
+   "tool": "Earth explorer",
+   "status": "generated starter record",
+   "source": "Signature-generated in this compartment (honest label: not harvested real-world data)",
+   "by": "Anonymous of Peace"
+  },
+  {
+   "id": "signature-earth-0201",
+   "section": "Maps",
+   "title": "Signature Earth \u2014 Maps record 1",
+   "summary": "Maps entry for Signature Earth: Signature Earth \u2014 the planet, mapped and cataloged.",
+   "tool": "Earth explorer",
+   "status": "generated starter record",
+   "source": "Signature-generated in this compartment (honest label: not harvested real-world data)",
+   "by": "Anonymous of Peace"
+  },
+  {
+   "id": "signature-earth-0202",
+   "section": "Maps",
+   "title": "Signature Earth \u2014 Maps record 2",
+   "summary": "Maps entry for Signature Earth: Signature Earth \u2014 the planet, mapped and cataloged.",
+   "tool": "Earth explorer",
+   "status": "generated starter record",
+   "source": "Signature-generated in this compartment (honest label: not harvested real-world data)",
+   "by": "Anonymous of Peace"
+  },
+  {
+   "id": "signature-earth-0203",
+   "section": "Maps",
+   "title": "Signature Earth \u2014 Maps record 3",
+   "summary": "Maps entry for Signature Earth: Signature Earth \u2014 the planet, mapped and cataloged.",
+   "tool": "Earth explorer",
+   "status": "generated starter record",
+   "source": "Signature-generated in this compartment (honest label: not harvested real-world data)",
+   "by": "Anonymous of Peace"
+  },
+  {
+   "id": "signature-earth-0204",
+   "section": "Maps",
+   "title": "Signature Earth \u2014 Maps record 4",
+   "summary": "Maps entry for Signature Earth: Signature Earth \u2014 the planet, mapped and cataloged.",
+   "tool": "Earth explorer",
+   "status": "generated starter record",
+   "source": "Signature-generated in this compartment (honest label: not harvested real-world data)",
+   "by": "Anonymous of Peace"
+  },
+  {
+   "id": "signature-earth-0301",
+   "section": "Places",
+   "title": "Signature Earth \u2014 Places record 1",
+   "summary": "Places entry for Signature Earth: Signature Earth \u2014 the planet, mapped and cataloged.",
+   "tool": "Earth explorer",
+   "status": "generated starter record",
+   "source": "Signature-generated in this compartment (honest label: not harvested real-world data)",
+   "by": "Anonymous of Peace"
+  },
+  {
+   "id": "signature-earth-0302",
+   "section": "Places",
+   "title": "Signature Earth \u2014 Places record 2",
+   "summary": "Places entry for Signature Earth: Signature Earth \u2014 the planet, mapped and cataloged.",
+   "tool": "Earth explorer",
+   "status": "generated starter record",
+   "source": "Signature-generated in this compartment (honest label: not harvested real-world data)",
+   "by": "Anonymous of Peace"
+  },
+  {
+   "id": "signature-earth-0303",
+   "section": "Places",
+   "title": "Signature Earth \u2014 Places record 3",
+   "summary": "Places entry for Signature Earth: Signature Earth \u2014 the planet, mapped and cataloged.",
+   "tool": "Earth explorer",
+   "status": "generated starter record",
+   "source": "Signature-generated in this compartment (honest label: not harvested real-world data)",
+   "by": "Anonymous of Peace"
+  },
+  {
+   "id": "signature-earth-0304",
+   "section": "Places",
+   "title": "Signature Earth \u2014 Places record 4",
+   "summary": "Places entry for Signature Earth: Signature Earth \u2014 the planet, mapped and cataloged.",
+   "tool": "Earth explorer",
+   "status": "generated starter record",
+   "source": "Signature-generated in this compartment (honest label: not harvested real-world data)",
+   "by": "Anonymous of Peace"
+  },
+  {
+   "id": "signature-earth-0401",
+   "section": "Climate",
+   "title": "Signature Earth \u2014 Climate record 1",
+   "summary": "Climate entry for Signature Earth: Signature Earth \u2014 the planet, mapped and cataloged.",
+   "tool": "Earth explorer",
+   "status": "generated starter record",
+   "source": "Signature-generated in this compartment (honest label: not harvested real-world data)",
+   "by": "Anonymous of Peace"
+  },
+  {
+   "id": "signature-earth-0402",
+   "section": "Climate",
+   "title": "Signature Earth \u2014 Climate record 2",
+   "summary": "Climate entry for Signature Earth: Signature Earth \u2014 the planet, mapped and cataloged.",
+   "tool": "Earth explorer",
+   "status": "generated starter record",
+   "source": "Signature-generated in this compartment (honest label: not harvested real-world data)",
+   "by": "Anonymous of Peace"
+  },
+  {
+   "id": "signature-earth-0403",
+   "section": "Climate",
+   "title": "Signature Earth \u2014 Climate record 3",
+   "summary": "Climate entry for Signature Earth: Signature Earth \u2014 the planet, mapped and cataloged.",
+   "tool": "Earth explorer",
+   "status": "generated starter record",
+   "source": "Signature-generated in this compartment (honest label: not harvested real-world data)",
+   "by": "Anonymous of Peace"
+  },
+  {
+   "id": "signature-earth-0404",
+   "section": "Climate",
+   "title": "Signature Earth \u2014 Climate record 4",
+   "summary": "Climate entry for Signature Earth: Signature Earth \u2014 the planet, mapped and cataloged.",
+   "tool": "Earth explorer",
+   "status": "generated starter record",
+   "source": "Signature-generated in this compartment (honest label: not harvested real-world data)",
+   "by": "Anonymous of Peace"
+  },
+  {
+   "id": "signature-earth-0501",
+   "section": "Catalog",
+   "title": "Signature Earth \u2014 Catalog record 1",
+   "summary": "Catalog entry for Signature Earth: Signature Earth \u2014 the planet, mapped and cataloged.",
+   "tool": "Earth explorer",
+   "status": "generated starter record",
+   "source": "Signature-generated in this compartment (honest label: not harvested real-world data)",
+   "by": "Anonymous of Peace"
+  },
+  {
+   "id": "signature-earth-0502",
+   "section": "Catalog",
+   "title": "Signature Earth \u2014 Catalog record 2",
+   "summary": "Catalog entry for Signature Earth: Signature Earth \u2014 the planet, mapped and cataloged.",
+   "tool": "Earth explorer",
+   "status": "generated starter record",
+   "source": "Signature-generated in this compartment (honest label: not harvested real-world data)",
+   "by": "Anonymous of Peace"
+  },
+  {
+   "id": "signature-earth-0503",
+   "section": "Catalog",
+   "title": "Signature Earth \u2014 Catalog record 3",
+   "summary": "Catalog entry for Signature Earth: Signature Earth \u2014 the planet, mapped and cataloged.",
+   "tool": "Earth explorer",
+   "status": "generated starter record",
+   "source": "Signature-generated in this compartment (honest label: not harvested real-world data)",
+   "by": "Anonymous of Peace"
+  },
+  {
+   "id": "signature-earth-0504",
+   "section": "Catalog",
+   "title": "Signature Earth \u2014 Catalog record 4",
+   "summary": "Catalog entry for Signature Earth: Signature Earth \u2014 the planet, mapped and cataloged.",
+   "tool": "Earth explorer",
+   "status": "generated starter record",
+   "source": "Signature-generated in this compartment (honest label: not harvested real-world data)",
+   "by": "Anonymous of Peace"
+  },
+  {
+   "id": "signature-earth-0601",
+   "section": "Generators",
+   "title": "Signature Earth \u2014 Generators record 1",
+   "summary": "Generators entry for Signature Earth: Signature Earth \u2014 the planet, mapped and cataloged.",
+   "tool": "Earth explorer",
+   "status": "generated starter record",
+   "source": "Signature-generated in this compartment (honest label: not harvested real-world data)",
+   "by": "Anonymous of Peace"
+  },
+  {
+   "id": "signature-earth-0602",
+   "section": "Generators",
+   "title": "Signature Earth \u2014 Generators record 2",
+   "summary": "Generators entry for Signature Earth: Signature Earth \u2014 the planet, mapped and cataloged.",
+   "tool": "Earth explorer",
+   "status": "generated starter record",
+   "source": "Signature-generated in this compartment (honest label: not harvested real-world data)",
+   "by": "Anonymous of Peace"
+  },
+  {
+   "id": "signature-earth-0603",
+   "section": "Generators",
+   "title": "Signature Earth \u2014 Generators record 3",
+   "summary": "Generators entry for Signature Earth: Signature Earth \u2014 the planet, mapped and cataloged.",
+   "tool": "Earth explorer",
+   "status": "generated starter record",
+   "source": "Signature-generated in this compartment (honest label: not harvested real-world data)",
+   "by": "Anonymous of Peace"
+  },
+  {
+   "id": "signature-earth-0604",
+   "section": "Generators",
+   "title": "Signature Earth \u2014 Generators record 4",
+   "summary": "Generators entry for Signature Earth: Signature Earth \u2014 the planet, mapped and cataloged.",
+   "tool": "Earth explorer",
+   "status": "generated starter record",
+   "source": "Signature-generated in this compartment (honest label: not harvested real-world data)",
+   "by": "Anonymous of Peace"
+  }
+ ]
+}

@@ -1,0 +1,42 @@
+{
+ "name": "The Signature Antivirus 2.0",
+ "slug": "signature-antivirus",
+ "number": 30,
+ "thing": "The Signature Antivirus \u2014 protection catalog and defensive tools.",
+ "tool": "Safety checker",
+ "classic": "https://justinahiggins614-cmyk.github.io/signature-antivirus/",
+ "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/ecosystem/signature-antivirus/",
+ "ecosystem_hub": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/ecosystem/",
+ "singularity_2_0": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/",
+ "accessible": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/ecosystem/signature-antivirus/accessible.txt",
+ "llms": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/ecosystem/signature-antivirus/llms.txt",
+ "author": "Anonymous of Peace",
+ "price": "Free to use",
+ "examples": [
+  "check password strength",
+  "how do I spot a phishing email",
+  "safety checklist"
+ ],
+ "sections": [
+  "Protection catalog",
+  "Defensive tools",
+  "Passwords",
+  "Checklists",
+  "Updates",
+  "Safety"
+ ],
+ "complete_set": {
+  "website": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/ecosystem/signature-antivirus/",
+  "accessible": "accessible.txt",
+  "ai": "subject brain in index.html (Safety checker)",
+  "database_pair": [
+   "database.json",
+   "database-signature.json"
+  ],
+  "generator": "generator.py",
+  "spec_draft": "spec-draft.txt (draft, not filed)"
+ },
+ "privacy": "On-device first; chat/drafts stay in this browser compartment unless shared.",
+ "cloud_ai": "Daily limit, refreshes tomorrow; on-device brain keeps working meanwhile.",
+ "labels": "Generated starter records labeled as generated; spec is a draft, not filed; classic untouched."
+}

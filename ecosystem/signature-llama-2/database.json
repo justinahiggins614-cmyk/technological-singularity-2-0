@@ -1,0 +1,248 @@
+{
+ "name": "Signature Llama 2.0 Database",
+ "slug": "signature-llama-2",
+ "kind": "main database",
+ "label": "generated starter records, expandable via generator.py",
+ "records": [
+  {
+   "id": "signature-llama-2-0101",
+   "section": "2.0 engine",
+   "title": "Signature Llama 2.0 \u2014 2.0 engine record 1",
+   "summary": "2.0 engine entry for Signature Llama 2.0: Signature Llama 2.0 \u2014 the 2.0 chat engine, already its own 2.0 site.",
+   "tool": "Chat engine 2.0",
+   "status": "generated starter record",
+   "source": "Signature-generated in this compartment (honest label: not harvested real-world data)",
+   "by": "Anonymous of Peace"
+  },
+  {
+   "id": "signature-llama-2-0102",
+   "section": "2.0 engine",
+   "title": "Signature Llama 2.0 \u2014 2.0 engine record 2",
+   "summary": "2.0 engine entry for Signature Llama 2.0: Signature Llama 2.0 \u2014 the 2.0 chat engine, already its own 2.0 site.",
+   "tool": "Chat engine 2.0",
+   "status": "generated starter record",
+   "source": "Signature-generated in this compartment (honest label: not harvested real-world data)",
+   "by": "Anonymous of Peace"
+  },
+  {
+   "id": "signature-llama-2-0103",
+   "section": "2.0 engine",
+   "title": "Signature Llama 2.0 \u2014 2.0 engine record 3",
+   "summary": "2.0 engine entry for Signature Llama 2.0: Signature Llama 2.0 \u2014 the 2.0 chat engine, already its own 2.0 site.",
+   "tool": "Chat engine 2.0",
+   "status": "generated starter record",
+   "source": "Signature-generated in this compartment (honest label: not harvested real-world data)",
+   "by": "Anonymous of Peace"
+  },
+  {
+   "id": "signature-llama-2-0104",
+   "section": "2.0 engine",
+   "title": "Signature Llama 2.0 \u2014 2.0 engine record 4",
+   "summary": "2.0 engine entry for Signature Llama 2.0: Signature Llama 2.0 \u2014 the 2.0 chat engine, already its own 2.0 site.",
+   "tool": "Chat engine 2.0",
+   "status": "generated starter record",
+   "source": "Signature-generated in this compartment (honest label: not harvested real-world data)",
+   "by": "Anonymous of Peace"
+  },
+  {
+   "id": "signature-llama-2-0201",
+   "section": "Chat",
+   "title": "Signature Llama 2.0 \u2014 Chat record 1",
+   "summary": "Chat entry for Signature Llama 2.0: Signature Llama 2.0 \u2014 the 2.0 chat engine, already its own 2.0 site.",
+   "tool": "Chat engine 2.0",
+   "status": "generated starter record",
+   "source": "Signature-generated in this compartment (honest label: not harvested real-world data)",
+   "by": "Anonymous of Peace"
+  },
+  {
+   "id": "signature-llama-2-0202",
+   "section": "Chat",
+   "title": "Signature Llama 2.0 \u2014 Chat record 2",
+   "summary": "Chat entry for Signature Llama 2.0: Signature Llama 2.0 \u2014 the 2.0 chat engine, already its own 2.0 site.",
+   "tool": "Chat engine 2.0",
+   "status": "generated starter record",
+   "source": "Signature-generated in this compartment (honest label: not harvested real-world data)",
+   "by": "Anonymous of Peace"
+  },
+  {
+   "id": "signature-llama-2-0203",
+   "section": "Chat",
+   "title": "Signature Llama 2.0 \u2014 Chat record 3",
+   "summary": "Chat entry for Signature Llama 2.0: Signature Llama 2.0 \u2014 the 2.0 chat engine, already its own 2.0 site.",
+   "tool": "Chat engine 2.0",
+   "status": "generated starter record",
+   "source": "Signature-generated in this compartment (honest label: not harvested real-world data)",
+   "by": "Anonymous of Peace"
+  },
+  {
+   "id": "signature-llama-2-0204",
+   "section": "Chat",
+   "title": "Signature Llama 2.0 \u2014 Chat record 4",
+   "summary": "Chat entry for Signature Llama 2.0: Signature Llama 2.0 \u2014 the 2.0 chat engine, already its own 2.0 site.",
+   "tool": "Chat engine 2.0",
+   "status": "generated starter record",
+   "source": "Signature-generated in this compartment (honest label: not harvested real-world data)",
+   "by": "Anonymous of Peace"
+  },
+  {
+   "id": "signature-llama-2-0301",
+   "section": "On-device",
+   "title": "Signature Llama 2.0 \u2014 On-device record 1",
+   "summary": "On-device entry for Signature Llama 2.0: Signature Llama 2.0 \u2014 the 2.0 chat engine, already its own 2.0 site.",
+   "tool": "Chat engine 2.0",
+   "status": "generated starter record",
+   "source": "Signature-generated in this compartment (honest label: not harvested real-world data)",
+   "by": "Anonymous of Peace"
+  },
+  {
+   "id": "signature-llama-2-0302",
+   "section": "On-device",
+   "title": "Signature Llama 2.0 \u2014 On-device record 2",
+   "summary": "On-device entry for Signature Llama 2.0: Signature Llama 2.0 \u2014 the 2.0 chat engine, already its own 2.0 site.",
+   "tool": "Chat engine 2.0",
+   "status": "generated starter record",
+   "source": "Signature-generated in this compartment (honest label: not harvested real-world data)",
+   "by": "Anonymous of Peace"
+  },
+  {
+   "id": "signature-llama-2-0303",
+   "section": "On-device",
+   "title": "Signature Llama 2.0 \u2014 On-device record 3",
+   "summary": "On-device entry for Signature Llama 2.0: Signature Llama 2.0 \u2014 the 2.0 chat engine, already its own 2.0 site.",
+   "tool": "Chat engine 2.0",
+   "status": "generated starter record",
+   "source": "Signature-generated in this compartment (honest label: not harvested real-world data)",
+   "by": "Anonymous of Peace"
+  },
+  {
+   "id": "signature-llama-2-0304",
+   "section": "On-device",
+   "title": "Signature Llama 2.0 \u2014 On-device record 4",
+   "summary": "On-device entry for Signature Llama 2.0: Signature Llama 2.0 \u2014 the 2.0 chat engine, already its own 2.0 site.",
+   "tool": "Chat engine 2.0",
+   "status": "generated starter record",
+   "source": "Signature-generated in this compartment (honest label: not harvested real-world data)",
+   "by": "Anonymous of Peace"
+  },
+  {
+   "id": "signature-llama-2-0401",
+   "section": "Cloud path",
+   "title": "Signature Llama 2.0 \u2014 Cloud path record 1",
+   "summary": "Cloud path entry for Signature Llama 2.0: Signature Llama 2.0 \u2014 the 2.0 chat engine, already its own 2.0 site.",
+   "tool": "Chat engine 2.0",
+   "status": "generated starter record",
+   "source": "Signature-generated in this compartment (honest label: not harvested real-world data)",
+   "by": "Anonymous of Peace"
+  },
+  {
+   "id": "signature-llama-2-0402",
+   "section": "Cloud path",
+   "title": "Signature Llama 2.0 \u2014 Cloud path record 2",
+   "summary": "Cloud path entry for Signature Llama 2.0: Signature Llama 2.0 \u2014 the 2.0 chat engine, already its own 2.0 site.",
+   "tool": "Chat engine 2.0",
+   "status": "generated starter record",
+   "source": "Signature-generated in this compartment (honest label: not harvested real-world data)",
+   "by": "Anonymous of Peace"
+  },
+  {
+   "id": "signature-llama-2-0403",
+   "section": "Cloud path",
+   "title": "Signature Llama 2.0 \u2014 Cloud path record 3",
+   "summary": "Cloud path entry for Signature Llama 2.0: Signature Llama 2.0 \u2014 the 2.0 chat engine, already its own 2.0 site.",
+   "tool": "Chat engine 2.0",
+   "status": "generated starter record",
+   "source": "Signature-generated in this compartment (honest label: not harvested real-world data)",
+   "by": "Anonymous of Peace"
+  },
+  {
+   "id": "signature-llama-2-0404",
+   "section": "Cloud path",
+   "title": "Signature Llama 2.0 \u2014 Cloud path record 4",
+   "summary": "Cloud path entry for Signature Llama 2.0: Signature Llama 2.0 \u2014 the 2.0 chat engine, already its own 2.0 site.",
+   "tool": "Chat engine 2.0",
+   "status": "generated starter record",
+   "source": "Signature-generated in this compartment (honest label: not harvested real-world data)",
+   "by": "Anonymous of Peace"
+  },
+  {
+   "id": "signature-llama-2-0501",
+   "section": "Memory",
+   "title": "Signature Llama 2.0 \u2014 Memory record 1",
+   "summary": "Memory entry for Signature Llama 2.0: Signature Llama 2.0 \u2014 the 2.0 chat engine, already its own 2.0 site.",
+   "tool": "Chat engine 2.0",
+   "status": "generated starter record",
+   "source": "Signature-generated in this compartment (honest label: not harvested real-world data)",
+   "by": "Anonymous of Peace"
+  },
+  {
+   "id": "signature-llama-2-0502",
+   "section": "Memory",
+   "title": "Signature Llama 2.0 \u2014 Memory record 2",
+   "summary": "Memory entry for Signature Llama 2.0: Signature Llama 2.0 \u2014 the 2.0 chat engine, already its own 2.0 site.",
+   "tool": "Chat engine 2.0",
+   "status": "generated starter record",
+   "source": "Signature-generated in this compartment (honest label: not harvested real-world data)",
+   "by": "Anonymous of Peace"
+  },
+  {
+   "id": "signature-llama-2-0503",
+   "section": "Memory",
+   "title": "Signature Llama 2.0 \u2014 Memory record 3",
+   "summary": "Memory entry for Signature Llama 2.0: Signature Llama 2.0 \u2014 the 2.0 chat engine, already its own 2.0 site.",
+   "tool": "Chat engine 2.0",
+   "status": "generated starter record",
+   "source": "Signature-generated in this compartment (honest label: not harvested real-world data)",
+   "by": "Anonymous of Peace"
+  },
+  {
+   "id": "signature-llama-2-0504",
+   "section": "Memory",
+   "title": "Signature Llama 2.0 \u2014 Memory record 4",
+   "summary": "Memory entry for Signature Llama 2.0: Signature Llama 2.0 \u2014 the 2.0 chat engine, already its own 2.0 site.",
+   "tool": "Chat engine 2.0",
+   "status": "generated starter record",
+   "source": "Signature-generated in this compartment (honest label: not harvested real-world data)",
+   "by": "Anonymous of Peace"
+  },
+  {
+   "id": "signature-llama-2-0601",
+   "section": "Routing",
+   "title": "Signature Llama 2.0 \u2014 Routing record 1",
+   "summary": "Routing entry for Signature Llama 2.0: Signature Llama 2.0 \u2014 the 2.0 chat engine, already its own 2.0 site.",
+   "tool": "Chat engine 2.0",
+   "status": "generated starter record",
+   "source": "Signature-generated in this compartment (honest label: not harvested real-world data)",
+   "by": "Anonymous of Peace"
+  },
+  {
+   "id": "signature-llama-2-0602",
+   "section": "Routing",
+   "title": "Signature Llama 2.0 \u2014 Routing record 2",
+   "summary": "Routing entry for Signature Llama 2.0: Signature Llama 2.0 \u2014 the 2.0 chat engine, already its own 2.0 site.",
+   "tool": "Chat engine 2.0",
+   "status": "generated starter record",
+   "source": "Signature-generated in this compartment (honest label: not harvested real-world data)",
+   "by": "Anonymous of Peace"
+  },
+  {
+   "id": "signature-llama-2-0603",
+   "section": "Routing",
+   "title": "Signature Llama 2.0 \u2014 Routing record 3",
+   "summary": "Routing entry for Signature Llama 2.0: Signature Llama 2.0 \u2014 the 2.0 chat engine, already its own 2.0 site.",
+   "tool": "Chat engine 2.0",
+   "status": "generated starter record",
+   "source": "Signature-generated in this compartment (honest label: not harvested real-world data)",
+   "by": "Anonymous of Peace"
+  },
+  {
+   "id": "signature-llama-2-0604",
+   "section": "Routing",
+   "title": "Signature Llama 2.0 \u2014 Routing record 4",
+   "summary": "Routing entry for Signature Llama 2.0: Signature Llama 2.0 \u2014 the 2.0 chat engine, already its own 2.0 site.",
+   "tool": "Chat engine 2.0",
+   "status": "generated starter record",
+   "source": "Signature-generated in this compartment (honest label: not harvested real-world data)",
+   "by": "Anonymous of Peace"
+  }
+ ]
+}

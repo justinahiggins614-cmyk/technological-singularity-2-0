@@ -1,0 +1,13 @@
+# Signature Universal Paradox Immune Calculator 2.0
+
+> The universal calculator — paradox-immune calculation for anything that can be calculated.
+
+- Slug: jah-calculator
+- Number: 2
+- Tool: Universal calculator
+- Classic (untouched): https://justinahiggins614-cmyk.github.io/jah-calculator/
+- This 2.0 home: https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/ecosystem/jah-calculator/
+- Hub: https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/ecosystem/
+- Files: index.html, accessible.txt, api.json, llms.txt, compartment.json, database.json, database-signature.json, generator.py, spec-draft.txt
+- Labels: generated starter records; spec draft not filed; on-device subject brain; cloud AI daily limit refreshes tomorrow.
+- Free to use. By Anonymous of Peace.

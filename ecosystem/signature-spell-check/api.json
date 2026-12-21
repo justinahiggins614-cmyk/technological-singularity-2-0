@@ -1,0 +1,42 @@
+{
+ "name": "The Signature Spell Check 2.0",
+ "slug": "signature-spell-check",
+ "number": 34,
+ "thing": "Spell check \u2014 catch and fix spelling, clean and simple.",
+ "tool": "Spell checker",
+ "classic": "https://justinahiggins614-cmyk.github.io/signature-spell-check/",
+ "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/ecosystem/signature-spell-check/",
+ "ecosystem_hub": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/ecosystem/",
+ "singularity_2_0": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/",
+ "accessible": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/ecosystem/signature-spell-check/accessible.txt",
+ "llms": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/ecosystem/signature-spell-check/llms.txt",
+ "author": "Anonymous of Peace",
+ "price": "Free to use",
+ "examples": [
+  "check: teh recieve adress",
+  "spellcheck this sentence",
+  "how do you check"
+ ],
+ "sections": [
+  "Check",
+  "Fix",
+  "Dictionary",
+  "Suggestions",
+  "Plain text",
+  "Generators"
+ ],
+ "complete_set": {
+  "website": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/ecosystem/signature-spell-check/",
+  "accessible": "accessible.txt",
+  "ai": "subject brain in index.html (Spell checker)",
+  "database_pair": [
+   "database.json",
+   "database-signature.json"
+  ],
+  "generator": "generator.py",
+  "spec_draft": "spec-draft.txt (draft, not filed)"
+ },
+ "privacy": "On-device first; chat/drafts stay in this browser compartment unless shared.",
+ "cloud_ai": "Daily limit, refreshes tomorrow; on-device brain keeps working meanwhile.",
+ "labels": "Generated starter records labeled as generated; spec is a draft, not filed; classic untouched."
+}

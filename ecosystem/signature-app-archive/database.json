@@ -1,0 +1,248 @@
+{
+ "name": "The Signature App Archive Database",
+ "slug": "signature-app-archive",
+ "kind": "main database",
+ "label": "generated starter records, expandable via generator.py",
+ "records": [
+  {
+   "id": "signature-app-archive-0101",
+   "section": "Catalog",
+   "title": "The Signature App Archive \u2014 Catalog record 1",
+   "summary": "Catalog entry for The Signature App Archive: The app archive \u2014 over a million generated apps, cataloged and searchable.",
+   "tool": "App finder",
+   "status": "generated starter record",
+   "source": "Signature-generated in this compartment (honest label: not harvested real-world data)",
+   "by": "Anonymous of Peace"
+  },
+  {
+   "id": "signature-app-archive-0102",
+   "section": "Catalog",
+   "title": "The Signature App Archive \u2014 Catalog record 2",
+   "summary": "Catalog entry for The Signature App Archive: The app archive \u2014 over a million generated apps, cataloged and searchable.",
+   "tool": "App finder",
+   "status": "generated starter record",
+   "source": "Signature-generated in this compartment (honest label: not harvested real-world data)",
+   "by": "Anonymous of Peace"
+  },
+  {
+   "id": "signature-app-archive-0103",
+   "section": "Catalog",
+   "title": "The Signature App Archive \u2014 Catalog record 3",
+   "summary": "Catalog entry for The Signature App Archive: The app archive \u2014 over a million generated apps, cataloged and searchable.",
+   "tool": "App finder",
+   "status": "generated starter record",
+   "source": "Signature-generated in this compartment (honest label: not harvested real-world data)",
+   "by": "Anonymous of Peace"
+  },
+  {
+   "id": "signature-app-archive-0104",
+   "section": "Catalog",
+   "title": "The Signature App Archive \u2014 Catalog record 4",
+   "summary": "Catalog entry for The Signature App Archive: The app archive \u2014 over a million generated apps, cataloged and searchable.",
+   "tool": "App finder",
+   "status": "generated starter record",
+   "source": "Signature-generated in this compartment (honest label: not harvested real-world data)",
+   "by": "Anonymous of Peace"
+  },
+  {
+   "id": "signature-app-archive-0201",
+   "section": "Search",
+   "title": "The Signature App Archive \u2014 Search record 1",
+   "summary": "Search entry for The Signature App Archive: The app archive \u2014 over a million generated apps, cataloged and searchable.",
+   "tool": "App finder",
+   "status": "generated starter record",
+   "source": "Signature-generated in this compartment (honest label: not harvested real-world data)",
+   "by": "Anonymous of Peace"
+  },
+  {
+   "id": "signature-app-archive-0202",
+   "section": "Search",
+   "title": "The Signature App Archive \u2014 Search record 2",
+   "summary": "Search entry for The Signature App Archive: The app archive \u2014 over a million generated apps, cataloged and searchable.",
+   "tool": "App finder",
+   "status": "generated starter record",
+   "source": "Signature-generated in this compartment (honest label: not harvested real-world data)",
+   "by": "Anonymous of Peace"
+  },
+  {
+   "id": "signature-app-archive-0203",
+   "section": "Search",
+   "title": "The Signature App Archive \u2014 Search record 3",
+   "summary": "Search entry for The Signature App Archive: The app archive \u2014 over a million generated apps, cataloged and searchable.",
+   "tool": "App finder",
+   "status": "generated starter record",
+   "source": "Signature-generated in this compartment (honest label: not harvested real-world data)",
+   "by": "Anonymous of Peace"
+  },
+  {
+   "id": "signature-app-archive-0204",
+   "section": "Search",
+   "title": "The Signature App Archive \u2014 Search record 4",
+   "summary": "Search entry for The Signature App Archive: The app archive \u2014 over a million generated apps, cataloged and searchable.",
+   "tool": "App finder",
+   "status": "generated starter record",
+   "source": "Signature-generated in this compartment (honest label: not harvested real-world data)",
+   "by": "Anonymous of Peace"
+  },
+  {
+   "id": "signature-app-archive-0301",
+   "section": "Categories",
+   "title": "The Signature App Archive \u2014 Categories record 1",
+   "summary": "Categories entry for The Signature App Archive: The app archive \u2014 over a million generated apps, cataloged and searchable.",
+   "tool": "App finder",
+   "status": "generated starter record",
+   "source": "Signature-generated in this compartment (honest label: not harvested real-world data)",
+   "by": "Anonymous of Peace"
+  },
+  {
+   "id": "signature-app-archive-0302",
+   "section": "Categories",
+   "title": "The Signature App Archive \u2014 Categories record 2",
+   "summary": "Categories entry for The Signature App Archive: The app archive \u2014 over a million generated apps, cataloged and searchable.",
+   "tool": "App finder",
+   "status": "generated starter record",
+   "source": "Signature-generated in this compartment (honest label: not harvested real-world data)",
+   "by": "Anonymous of Peace"
+  },
+  {
+   "id": "signature-app-archive-0303",
+   "section": "Categories",
+   "title": "The Signature App Archive \u2014 Categories record 3",
+   "summary": "Categories entry for The Signature App Archive: The app archive \u2014 over a million generated apps, cataloged and searchable.",
+   "tool": "App finder",
+   "status": "generated starter record",
+   "source": "Signature-generated in this compartment (honest label: not harvested real-world data)",
+   "by": "Anonymous of Peace"
+  },
+  {
+   "id": "signature-app-archive-0304",
+   "section": "Categories",
+   "title": "The Signature App Archive \u2014 Categories record 4",
+   "summary": "Categories entry for The Signature App Archive: The app archive \u2014 over a million generated apps, cataloged and searchable.",
+   "tool": "App finder",
+   "status": "generated starter record",
+   "source": "Signature-generated in this compartment (honest label: not harvested real-world data)",
+   "by": "Anonymous of Peace"
+  },
+  {
+   "id": "signature-app-archive-0401",
+   "section": "Generated apps",
+   "title": "The Signature App Archive \u2014 Generated apps record 1",
+   "summary": "Generated apps entry for The Signature App Archive: The app archive \u2014 over a million generated apps, cataloged and searchable.",
+   "tool": "App finder",
+   "status": "generated starter record",
+   "source": "Signature-generated in this compartment (honest label: not harvested real-world data)",
+   "by": "Anonymous of Peace"
+  },
+  {
+   "id": "signature-app-archive-0402",
+   "section": "Generated apps",
+   "title": "The Signature App Archive \u2014 Generated apps record 2",
+   "summary": "Generated apps entry for The Signature App Archive: The app archive \u2014 over a million generated apps, cataloged and searchable.",
+   "tool": "App finder",
+   "status": "generated starter record",
+   "source": "Signature-generated in this compartment (honest label: not harvested real-world data)",
+   "by": "Anonymous of Peace"
+  },
+  {
+   "id": "signature-app-archive-0403",
+   "section": "Generated apps",
+   "title": "The Signature App Archive \u2014 Generated apps record 3",
+   "summary": "Generated apps entry for The Signature App Archive: The app archive \u2014 over a million generated apps, cataloged and searchable.",
+   "tool": "App finder",
+   "status": "generated starter record",
+   "source": "Signature-generated in this compartment (honest label: not harvested real-world data)",
+   "by": "Anonymous of Peace"
+  },
+  {
+   "id": "signature-app-archive-0404",
+   "section": "Generated apps",
+   "title": "The Signature App Archive \u2014 Generated apps record 4",
+   "summary": "Generated apps entry for The Signature App Archive: The app archive \u2014 over a million generated apps, cataloged and searchable.",
+   "tool": "App finder",
+   "status": "generated starter record",
+   "source": "Signature-generated in this compartment (honest label: not harvested real-world data)",
+   "by": "Anonymous of Peace"
+  },
+  {
+   "id": "signature-app-archive-0501",
+   "section": "Specs",
+   "title": "The Signature App Archive \u2014 Specs record 1",
+   "summary": "Specs entry for The Signature App Archive: The app archive \u2014 over a million generated apps, cataloged and searchable.",
+   "tool": "App finder",
+   "status": "generated starter record",
+   "source": "Signature-generated in this compartment (honest label: not harvested real-world data)",
+   "by": "Anonymous of Peace"
+  },
+  {
+   "id": "signature-app-archive-0502",
+   "section": "Specs",
+   "title": "The Signature App Archive \u2014 Specs record 2",
+   "summary": "Specs entry for The Signature App Archive: The app archive \u2014 over a million generated apps, cataloged and searchable.",
+   "tool": "App finder",
+   "status": "generated starter record",
+   "source": "Signature-generated in this compartment (honest label: not harvested real-world data)",
+   "by": "Anonymous of Peace"
+  },
+  {
+   "id": "signature-app-archive-0503",
+   "section": "Specs",
+   "title": "The Signature App Archive \u2014 Specs record 3",
+   "summary": "Specs entry for The Signature App Archive: The app archive \u2014 over a million generated apps, cataloged and searchable.",
+   "tool": "App finder",
+   "status": "generated starter record",
+   "source": "Signature-generated in this compartment (honest label: not harvested real-world data)",
+   "by": "Anonymous of Peace"
+  },
+  {
+   "id": "signature-app-archive-0504",
+   "section": "Specs",
+   "title": "The Signature App Archive \u2014 Specs record 4",
+   "summary": "Specs entry for The Signature App Archive: The app archive \u2014 over a million generated apps, cataloged and searchable.",
+   "tool": "App finder",
+   "status": "generated starter record",
+   "source": "Signature-generated in this compartment (honest label: not harvested real-world data)",
+   "by": "Anonymous of Peace"
+  },
+  {
+   "id": "signature-app-archive-0601",
+   "section": "Downloads",
+   "title": "The Signature App Archive \u2014 Downloads record 1",
+   "summary": "Downloads entry for The Signature App Archive: The app archive \u2014 over a million generated apps, cataloged and searchable.",
+   "tool": "App finder",
+   "status": "generated starter record",
+   "source": "Signature-generated in this compartment (honest label: not harvested real-world data)",
+   "by": "Anonymous of Peace"
+  },
+  {
+   "id": "signature-app-archive-0602",
+   "section": "Downloads",
+   "title": "The Signature App Archive \u2014 Downloads record 2",
+   "summary": "Downloads entry for The Signature App Archive: The app archive \u2014 over a million generated apps, cataloged and searchable.",
+   "tool": "App finder",
+   "status": "generated starter record",
+   "source": "Signature-generated in this compartment (honest label: not harvested real-world data)",
+   "by": "Anonymous of Peace"
+  },
+  {
+   "id": "signature-app-archive-0603",
+   "section": "Downloads",
+   "title": "The Signature App Archive \u2014 Downloads record 3",
+   "summary": "Downloads entry for The Signature App Archive: The app archive \u2014 over a million generated apps, cataloged and searchable.",
+   "tool": "App finder",
+   "status": "generated starter record",
+   "source": "Signature-generated in this compartment (honest label: not harvested real-world data)",
+   "by": "Anonymous of Peace"
+  },
+  {
+   "id": "signature-app-archive-0604",
+   "section": "Downloads",
+   "title": "The Signature App Archive \u2014 Downloads record 4",
+   "summary": "Downloads entry for The Signature App Archive: The app archive \u2014 over a million generated apps, cataloged and searchable.",
+   "tool": "App finder",
+   "status": "generated starter record",
+   "source": "Signature-generated in this compartment (honest label: not harvested real-world data)",
+   "by": "Anonymous of Peace"
+  }
+ ]
+}

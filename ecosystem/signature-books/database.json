@@ -1,0 +1,248 @@
+{
+ "name": "The Signature Book Depository Database",
+ "slug": "signature-books",
+ "kind": "main database",
+ "label": "generated starter records, expandable via generator.py",
+ "records": [
+  {
+   "id": "signature-books-0101",
+   "section": "Catalog",
+   "title": "The Signature Book Depository \u2014 Catalog record 1",
+   "summary": "Catalog entry for The Signature Book Depository: The book depository \u2014 books collected, cataloged, and readable.",
+   "tool": "Book finder",
+   "status": "generated starter record",
+   "source": "Signature-generated in this compartment (honest label: not harvested real-world data)",
+   "by": "Anonymous of Peace"
+  },
+  {
+   "id": "signature-books-0102",
+   "section": "Catalog",
+   "title": "The Signature Book Depository \u2014 Catalog record 2",
+   "summary": "Catalog entry for The Signature Book Depository: The book depository \u2014 books collected, cataloged, and readable.",
+   "tool": "Book finder",
+   "status": "generated starter record",
+   "source": "Signature-generated in this compartment (honest label: not harvested real-world data)",
+   "by": "Anonymous of Peace"
+  },
+  {
+   "id": "signature-books-0103",
+   "section": "Catalog",
+   "title": "The Signature Book Depository \u2014 Catalog record 3",
+   "summary": "Catalog entry for The Signature Book Depository: The book depository \u2014 books collected, cataloged, and readable.",
+   "tool": "Book finder",
+   "status": "generated starter record",
+   "source": "Signature-generated in this compartment (honest label: not harvested real-world data)",
+   "by": "Anonymous of Peace"
+  },
+  {
+   "id": "signature-books-0104",
+   "section": "Catalog",
+   "title": "The Signature Book Depository \u2014 Catalog record 4",
+   "summary": "Catalog entry for The Signature Book Depository: The book depository \u2014 books collected, cataloged, and readable.",
+   "tool": "Book finder",
+   "status": "generated starter record",
+   "source": "Signature-generated in this compartment (honest label: not harvested real-world data)",
+   "by": "Anonymous of Peace"
+  },
+  {
+   "id": "signature-books-0201",
+   "section": "Reading",
+   "title": "The Signature Book Depository \u2014 Reading record 1",
+   "summary": "Reading entry for The Signature Book Depository: The book depository \u2014 books collected, cataloged, and readable.",
+   "tool": "Book finder",
+   "status": "generated starter record",
+   "source": "Signature-generated in this compartment (honest label: not harvested real-world data)",
+   "by": "Anonymous of Peace"
+  },
+  {
+   "id": "signature-books-0202",
+   "section": "Reading",
+   "title": "The Signature Book Depository \u2014 Reading record 2",
+   "summary": "Reading entry for The Signature Book Depository: The book depository \u2014 books collected, cataloged, and readable.",
+   "tool": "Book finder",
+   "status": "generated starter record",
+   "source": "Signature-generated in this compartment (honest label: not harvested real-world data)",
+   "by": "Anonymous of Peace"
+  },
+  {
+   "id": "signature-books-0203",
+   "section": "Reading",
+   "title": "The Signature Book Depository \u2014 Reading record 3",
+   "summary": "Reading entry for The Signature Book Depository: The book depository \u2014 books collected, cataloged, and readable.",
+   "tool": "Book finder",
+   "status": "generated starter record",
+   "source": "Signature-generated in this compartment (honest label: not harvested real-world data)",
+   "by": "Anonymous of Peace"
+  },
+  {
+   "id": "signature-books-0204",
+   "section": "Reading",
+   "title": "The Signature Book Depository \u2014 Reading record 4",
+   "summary": "Reading entry for The Signature Book Depository: The book depository \u2014 books collected, cataloged, and readable.",
+   "tool": "Book finder",
+   "status": "generated starter record",
+   "source": "Signature-generated in this compartment (honest label: not harvested real-world data)",
+   "by": "Anonymous of Peace"
+  },
+  {
+   "id": "signature-books-0301",
+   "section": "Authors",
+   "title": "The Signature Book Depository \u2014 Authors record 1",
+   "summary": "Authors entry for The Signature Book Depository: The book depository \u2014 books collected, cataloged, and readable.",
+   "tool": "Book finder",
+   "status": "generated starter record",
+   "source": "Signature-generated in this compartment (honest label: not harvested real-world data)",
+   "by": "Anonymous of Peace"
+  },
+  {
+   "id": "signature-books-0302",
+   "section": "Authors",
+   "title": "The Signature Book Depository \u2014 Authors record 2",
+   "summary": "Authors entry for The Signature Book Depository: The book depository \u2014 books collected, cataloged, and readable.",
+   "tool": "Book finder",
+   "status": "generated starter record",
+   "source": "Signature-generated in this compartment (honest label: not harvested real-world data)",
+   "by": "Anonymous of Peace"
+  },
+  {
+   "id": "signature-books-0303",
+   "section": "Authors",
+   "title": "The Signature Book Depository \u2014 Authors record 3",
+   "summary": "Authors entry for The Signature Book Depository: The book depository \u2014 books collected, cataloged, and readable.",
+   "tool": "Book finder",
+   "status": "generated starter record",
+   "source": "Signature-generated in this compartment (honest label: not harvested real-world data)",
+   "by": "Anonymous of Peace"
+  },
+  {
+   "id": "signature-books-0304",
+   "section": "Authors",
+   "title": "The Signature Book Depository \u2014 Authors record 4",
+   "summary": "Authors entry for The Signature Book Depository: The book depository \u2014 books collected, cataloged, and readable.",
+   "tool": "Book finder",
+   "status": "generated starter record",
+   "source": "Signature-generated in this compartment (honest label: not harvested real-world data)",
+   "by": "Anonymous of Peace"
+  },
+  {
+   "id": "signature-books-0401",
+   "section": "Genres",
+   "title": "The Signature Book Depository \u2014 Genres record 1",
+   "summary": "Genres entry for The Signature Book Depository: The book depository \u2014 books collected, cataloged, and readable.",
+   "tool": "Book finder",
+   "status": "generated starter record",
+   "source": "Signature-generated in this compartment (honest label: not harvested real-world data)",
+   "by": "Anonymous of Peace"
+  },
+  {
+   "id": "signature-books-0402",
+   "section": "Genres",
+   "title": "The Signature Book Depository \u2014 Genres record 2",
+   "summary": "Genres entry for The Signature Book Depository: The book depository \u2014 books collected, cataloged, and readable.",
+   "tool": "Book finder",
+   "status": "generated starter record",
+   "source": "Signature-generated in this compartment (honest label: not harvested real-world data)",
+   "by": "Anonymous of Peace"
+  },
+  {
+   "id": "signature-books-0403",
+   "section": "Genres",
+   "title": "The Signature Book Depository \u2014 Genres record 3",
+   "summary": "Genres entry for The Signature Book Depository: The book depository \u2014 books collected, cataloged, and readable.",
+   "tool": "Book finder",
+   "status": "generated starter record",
+   "source": "Signature-generated in this compartment (honest label: not harvested real-world data)",
+   "by": "Anonymous of Peace"
+  },
+  {
+   "id": "signature-books-0404",
+   "section": "Genres",
+   "title": "The Signature Book Depository \u2014 Genres record 4",
+   "summary": "Genres entry for The Signature Book Depository: The book depository \u2014 books collected, cataloged, and readable.",
+   "tool": "Book finder",
+   "status": "generated starter record",
+   "source": "Signature-generated in this compartment (honest label: not harvested real-world data)",
+   "by": "Anonymous of Peace"
+  },
+  {
+   "id": "signature-books-0501",
+   "section": "Chapters",
+   "title": "The Signature Book Depository \u2014 Chapters record 1",
+   "summary": "Chapters entry for The Signature Book Depository: The book depository \u2014 books collected, cataloged, and readable.",
+   "tool": "Book finder",
+   "status": "generated starter record",
+   "source": "Signature-generated in this compartment (honest label: not harvested real-world data)",
+   "by": "Anonymous of Peace"
+  },
+  {
+   "id": "signature-books-0502",
+   "section": "Chapters",
+   "title": "The Signature Book Depository \u2014 Chapters record 2",
+   "summary": "Chapters entry for The Signature Book Depository: The book depository \u2014 books collected, cataloged, and readable.",
+   "tool": "Book finder",
+   "status": "generated starter record",
+   "source": "Signature-generated in this compartment (honest label: not harvested real-world data)",
+   "by": "Anonymous of Peace"
+  },
+  {
+   "id": "signature-books-0503",
+   "section": "Chapters",
+   "title": "The Signature Book Depository \u2014 Chapters record 3",
+   "summary": "Chapters entry for The Signature Book Depository: The book depository \u2014 books collected, cataloged, and readable.",
+   "tool": "Book finder",
+   "status": "generated starter record",
+   "source": "Signature-generated in this compartment (honest label: not harvested real-world data)",
+   "by": "Anonymous of Peace"
+  },
+  {
+   "id": "signature-books-0504",
+   "section": "Chapters",
+   "title": "The Signature Book Depository \u2014 Chapters record 4",
+   "summary": "Chapters entry for The Signature Book Depository: The book depository \u2014 books collected, cataloged, and readable.",
+   "tool": "Book finder",
+   "status": "generated starter record",
+   "source": "Signature-generated in this compartment (honest label: not harvested real-world data)",
+   "by": "Anonymous of Peace"
+  },
+  {
+   "id": "signature-books-0601",
+   "section": "Generators",
+   "title": "The Signature Book Depository \u2014 Generators record 1",
+   "summary": "Generators entry for The Signature Book Depository: The book depository \u2014 books collected, cataloged, and readable.",
+   "tool": "Book finder",
+   "status": "generated starter record",
+   "source": "Signature-generated in this compartment (honest label: not harvested real-world data)",
+   "by": "Anonymous of Peace"
+  },
+  {
+   "id": "signature-books-0602",
+   "section": "Generators",
+   "title": "The Signature Book Depository \u2014 Generators record 2",
+   "summary": "Generators entry for The Signature Book Depository: The book depository \u2014 books collected, cataloged, and readable.",
+   "tool": "Book finder",
+   "status": "generated starter record",
+   "source": "Signature-generated in this compartment (honest label: not harvested real-world data)",
+   "by": "Anonymous of Peace"
+  },
+  {
+   "id": "signature-books-0603",
+   "section": "Generators",
+   "title": "The Signature Book Depository \u2014 Generators record 3",
+   "summary": "Generators entry for The Signature Book Depository: The book depository \u2014 books collected, cataloged, and readable.",
+   "tool": "Book finder",
+   "status": "generated starter record",
+   "source": "Signature-generated in this compartment (honest label: not harvested real-world data)",
+   "by": "Anonymous of Peace"
+  },
+  {
+   "id": "signature-books-0604",
+   "section": "Generators",
+   "title": "The Signature Book Depository \u2014 Generators record 4",
+   "summary": "Generators entry for The Signature Book Depository: The book depository \u2014 books collected, cataloged, and readable.",
+   "tool": "Book finder",
+   "status": "generated starter record",
+   "source": "Signature-generated in this compartment (honest label: not harvested real-world data)",
+   "by": "Anonymous of Peace"
+  }
+ ]
+}

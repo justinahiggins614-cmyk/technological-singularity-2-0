@@ -1,0 +1,13 @@
+# The Signature PC System Depository 2.0
+
+> Computer systems depository — machines, builds, and system records.
+
+- Slug: jah-computer-systems
+- Number: 10
+- Tool: System builder
+- Classic (untouched): https://justinahiggins614-cmyk.github.io/jah-computer-systems/
+- This 2.0 home: https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/ecosystem/jah-computer-systems/
+- Hub: https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/ecosystem/
+- Files: index.html, accessible.txt, api.json, llms.txt, compartment.json, database.json, database-signature.json, generator.py, spec-draft.txt
+- Labels: generated starter records; spec draft not filed; on-device subject brain; cloud AI daily limit refreshes tomorrow.
+- Free to use. By Anonymous of Peace.

@@ -1,0 +1,13 @@
+# The Signature Computer Chip Maker and Archive 2.0
+
+> Chip maker and archive — real public chips stored as reference, Signature chips generated.
+
+- Slug: signature-chip-maker
+- Number: 18
+- Tool: Chip explorer
+- Classic (untouched): https://justinahiggins614-cmyk.github.io/signature-chip-maker/
+- This 2.0 home: https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/ecosystem/signature-chip-maker/
+- Hub: https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/ecosystem/
+- Files: index.html, accessible.txt, api.json, llms.txt, compartment.json, database.json, database-signature.json, generator.py, spec-draft.txt
+- Labels: generated starter records; spec draft not filed; on-device subject brain; cloud AI daily limit refreshes tomorrow.
+- Free to use. By Anonymous of Peace.

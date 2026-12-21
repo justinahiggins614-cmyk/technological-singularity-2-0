@@ -1,0 +1,42 @@
+{
+ "name": "The Signature Book Depository 2.0",
+ "slug": "signature-books",
+ "number": 11,
+ "thing": "The book depository \u2014 books collected, cataloged, and readable.",
+ "tool": "Book finder",
+ "classic": "https://justinahiggins614-cmyk.github.io/signature-books/",
+ "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/ecosystem/signature-books/",
+ "ecosystem_hub": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/ecosystem/",
+ "singularity_2_0": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/",
+ "accessible": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/ecosystem/signature-books/accessible.txt",
+ "llms": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/ecosystem/signature-books/llms.txt",
+ "author": "Anonymous of Peace",
+ "price": "Free to use",
+ "examples": [
+  "how long to read 300 pages",
+  "outline a book about the sea",
+  "find a book genre for me"
+ ],
+ "sections": [
+  "Catalog",
+  "Reading",
+  "Authors",
+  "Genres",
+  "Chapters",
+  "Generators"
+ ],
+ "complete_set": {
+  "website": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/ecosystem/signature-books/",
+  "accessible": "accessible.txt",
+  "ai": "subject brain in index.html (Book finder)",
+  "database_pair": [
+   "database.json",
+   "database-signature.json"
+  ],
+  "generator": "generator.py",
+  "spec_draft": "spec-draft.txt (draft, not filed)"
+ },
+ "privacy": "On-device first; chat/drafts stay in this browser compartment unless shared.",
+ "cloud_ai": "Daily limit, refreshes tomorrow; on-device brain keeps working meanwhile.",
+ "labels": "Generated starter records labeled as generated; spec is a draft, not filed; classic untouched."
+}

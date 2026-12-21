@@ -1,0 +1,42 @@
+{
+ "name": "Signature Llama 2.0 2.0",
+ "slug": "signature-llama-2",
+ "number": 38,
+ "thing": "Signature Llama 2.0 \u2014 the 2.0 chat engine, already its own 2.0 site.",
+ "tool": "Chat engine 2.0",
+ "classic": "https://justinahiggins614-cmyk.github.io/signature-llama-2/",
+ "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/ecosystem/signature-llama-2/",
+ "ecosystem_hub": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/ecosystem/",
+ "singularity_2_0": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/",
+ "accessible": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/ecosystem/signature-llama-2/accessible.txt",
+ "llms": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/ecosystem/signature-llama-2/llms.txt",
+ "author": "Anonymous of Peace",
+ "price": "Free to use",
+ "examples": [
+  "how are you different from llama 1",
+  "tokens in hello world",
+  "open the live site"
+ ],
+ "sections": [
+  "2.0 engine",
+  "Chat",
+  "On-device",
+  "Cloud path",
+  "Memory",
+  "Routing"
+ ],
+ "complete_set": {
+  "website": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/ecosystem/signature-llama-2/",
+  "accessible": "accessible.txt",
+  "ai": "subject brain in index.html (Chat engine 2.0)",
+  "database_pair": [
+   "database.json",
+   "database-signature.json"
+  ],
+  "generator": "generator.py",
+  "spec_draft": "spec-draft.txt (draft, not filed)"
+ },
+ "privacy": "On-device first; chat/drafts stay in this browser compartment unless shared.",
+ "cloud_ai": "Daily limit, refreshes tomorrow; on-device brain keeps working meanwhile.",
+ "labels": "Generated starter records labeled as generated; spec is a draft, not filed; classic untouched."
+}

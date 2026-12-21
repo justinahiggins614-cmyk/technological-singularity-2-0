@@ -1,0 +1,42 @@
+{
+ "name": "The Signature AI Phone Book 2.0",
+ "slug": "jah-ai-models",
+ "number": 7,
+ "thing": "The canonical AI identity source \u2014 every AI in the network, listed and reachable.",
+ "tool": "AI directory",
+ "classic": "https://justinahiggins614-cmyk.github.io/jah-ai-models/",
+ "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/ecosystem/jah-ai-models/",
+ "ecosystem_hub": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/ecosystem/",
+ "singularity_2_0": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/",
+ "accessible": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/ecosystem/jah-ai-models/accessible.txt",
+ "llms": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/ecosystem/jah-ai-models/llms.txt",
+ "author": "Anonymous of Peace",
+ "price": "Free to use",
+ "examples": [
+  "which AI for legal help",
+  "which AI solves equations",
+  "route: make a song"
+ ],
+ "sections": [
+  "Directory",
+  "Routing",
+  "Identity",
+  "Subjects",
+  "Compartments",
+  "Catalog"
+ ],
+ "complete_set": {
+  "website": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/ecosystem/jah-ai-models/",
+  "accessible": "accessible.txt",
+  "ai": "subject brain in index.html (AI directory)",
+  "database_pair": [
+   "database.json",
+   "database-signature.json"
+  ],
+  "generator": "generator.py",
+  "spec_draft": "spec-draft.txt (draft, not filed)"
+ },
+ "privacy": "On-device first; chat/drafts stay in this browser compartment unless shared.",
+ "cloud_ai": "Daily limit, refreshes tomorrow; on-device brain keeps working meanwhile.",
+ "labels": "Generated starter records labeled as generated; spec is a draft, not filed; classic untouched."
+}

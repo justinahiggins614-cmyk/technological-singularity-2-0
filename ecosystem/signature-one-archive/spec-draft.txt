@@ -1,0 +1,41 @@
+SPEC DRAFT — Signature Spec Catalog Pending Patents 2.0 Compartment
+ID: JAH-SPEC-766219
+Status: Draft — not filed. This is not a granted patent and no filing is claimed.
+By: Anonymous of Peace
+
+1. Title
+Signature Spec Catalog Pending Patents 2.0 — separate compartment in the Singularity 2.0 ecosystem.
+
+2. Field
+Original JAH-SPEC draft specs, draft ready to file — his original version of each harvested patent.
+
+3. Background
+The classic website stays live and untouched. This 2.0 compartment is a
+separate, customized home with its own subject brain, database pair,
+generator, and accessible plain version, reached through one front door.
+
+4. Summary
+A subject-focused on-device brain (Spec builder) answers and builds on direct
+order. A database pair (main + Signature edition) holds expandable records.
+A generator grows new records deterministically from a seed. api.json,
+llms.txt and an accessible plain version make every part readable by
+people and by any public AI.
+
+5. Detailed description
+Sections: JAH-SPEC drafts, Signature line, Lineage, Claims, Drawings, Ready to file.
+Working examples: make a spec for a solar kettle; what does draft ready to file mean; explain the signature line.
+Privacy: chat and drafts stay on the device in the compartment memory
+space unless the user shares or publishes them.
+Cloud AI, where connected, has a daily limit that refreshes tomorrow;
+the on-device brain keeps working meanwhile.
+Free to use.
+
+6. Claims (draft)
+1. A compartmentalized 2.0 home with isolated subject brain and memory.
+2. The home of claim 1 with a main + Signature-edition database pair.
+3. The home of claim 1 with a deterministic record generator.
+4. The home of claim 1 with api/llms/accessible machine-readable files.
+
+7. Abstract
+Signature Spec Catalog Pending Patents 2.0 complete set: website, accessible version, subject AI,
+database pair, generator, and this spec draft. Draft — not filed.

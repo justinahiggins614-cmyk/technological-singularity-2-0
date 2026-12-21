@@ -1,0 +1,248 @@
+{
+ "name": "The Signature Cookbook Database",
+ "slug": "signature-cookbook",
+ "kind": "main database",
+ "label": "generated starter records, expandable via generator.py",
+ "records": [
+  {
+   "id": "signature-cookbook-0101",
+   "section": "Recipes",
+   "title": "The Signature Cookbook \u2014 Recipes record 1",
+   "summary": "Recipes entry for The Signature Cookbook: The Signature Cookbook \u2014 hundreds of thousands of QA-gated recipes.",
+   "tool": "Recipe maker",
+   "status": "generated starter record",
+   "source": "Signature-generated in this compartment (honest label: not harvested real-world data)",
+   "by": "Anonymous of Peace"
+  },
+  {
+   "id": "signature-cookbook-0102",
+   "section": "Recipes",
+   "title": "The Signature Cookbook \u2014 Recipes record 2",
+   "summary": "Recipes entry for The Signature Cookbook: The Signature Cookbook \u2014 hundreds of thousands of QA-gated recipes.",
+   "tool": "Recipe maker",
+   "status": "generated starter record",
+   "source": "Signature-generated in this compartment (honest label: not harvested real-world data)",
+   "by": "Anonymous of Peace"
+  },
+  {
+   "id": "signature-cookbook-0103",
+   "section": "Recipes",
+   "title": "The Signature Cookbook \u2014 Recipes record 3",
+   "summary": "Recipes entry for The Signature Cookbook: The Signature Cookbook \u2014 hundreds of thousands of QA-gated recipes.",
+   "tool": "Recipe maker",
+   "status": "generated starter record",
+   "source": "Signature-generated in this compartment (honest label: not harvested real-world data)",
+   "by": "Anonymous of Peace"
+  },
+  {
+   "id": "signature-cookbook-0104",
+   "section": "Recipes",
+   "title": "The Signature Cookbook \u2014 Recipes record 4",
+   "summary": "Recipes entry for The Signature Cookbook: The Signature Cookbook \u2014 hundreds of thousands of QA-gated recipes.",
+   "tool": "Recipe maker",
+   "status": "generated starter record",
+   "source": "Signature-generated in this compartment (honest label: not harvested real-world data)",
+   "by": "Anonymous of Peace"
+  },
+  {
+   "id": "signature-cookbook-0201",
+   "section": "Scaling",
+   "title": "The Signature Cookbook \u2014 Scaling record 1",
+   "summary": "Scaling entry for The Signature Cookbook: The Signature Cookbook \u2014 hundreds of thousands of QA-gated recipes.",
+   "tool": "Recipe maker",
+   "status": "generated starter record",
+   "source": "Signature-generated in this compartment (honest label: not harvested real-world data)",
+   "by": "Anonymous of Peace"
+  },
+  {
+   "id": "signature-cookbook-0202",
+   "section": "Scaling",
+   "title": "The Signature Cookbook \u2014 Scaling record 2",
+   "summary": "Scaling entry for The Signature Cookbook: The Signature Cookbook \u2014 hundreds of thousands of QA-gated recipes.",
+   "tool": "Recipe maker",
+   "status": "generated starter record",
+   "source": "Signature-generated in this compartment (honest label: not harvested real-world data)",
+   "by": "Anonymous of Peace"
+  },
+  {
+   "id": "signature-cookbook-0203",
+   "section": "Scaling",
+   "title": "The Signature Cookbook \u2014 Scaling record 3",
+   "summary": "Scaling entry for The Signature Cookbook: The Signature Cookbook \u2014 hundreds of thousands of QA-gated recipes.",
+   "tool": "Recipe maker",
+   "status": "generated starter record",
+   "source": "Signature-generated in this compartment (honest label: not harvested real-world data)",
+   "by": "Anonymous of Peace"
+  },
+  {
+   "id": "signature-cookbook-0204",
+   "section": "Scaling",
+   "title": "The Signature Cookbook \u2014 Scaling record 4",
+   "summary": "Scaling entry for The Signature Cookbook: The Signature Cookbook \u2014 hundreds of thousands of QA-gated recipes.",
+   "tool": "Recipe maker",
+   "status": "generated starter record",
+   "source": "Signature-generated in this compartment (honest label: not harvested real-world data)",
+   "by": "Anonymous of Peace"
+  },
+  {
+   "id": "signature-cookbook-0301",
+   "section": "Ingredients",
+   "title": "The Signature Cookbook \u2014 Ingredients record 1",
+   "summary": "Ingredients entry for The Signature Cookbook: The Signature Cookbook \u2014 hundreds of thousands of QA-gated recipes.",
+   "tool": "Recipe maker",
+   "status": "generated starter record",
+   "source": "Signature-generated in this compartment (honest label: not harvested real-world data)",
+   "by": "Anonymous of Peace"
+  },
+  {
+   "id": "signature-cookbook-0302",
+   "section": "Ingredients",
+   "title": "The Signature Cookbook \u2014 Ingredients record 2",
+   "summary": "Ingredients entry for The Signature Cookbook: The Signature Cookbook \u2014 hundreds of thousands of QA-gated recipes.",
+   "tool": "Recipe maker",
+   "status": "generated starter record",
+   "source": "Signature-generated in this compartment (honest label: not harvested real-world data)",
+   "by": "Anonymous of Peace"
+  },
+  {
+   "id": "signature-cookbook-0303",
+   "section": "Ingredients",
+   "title": "The Signature Cookbook \u2014 Ingredients record 3",
+   "summary": "Ingredients entry for The Signature Cookbook: The Signature Cookbook \u2014 hundreds of thousands of QA-gated recipes.",
+   "tool": "Recipe maker",
+   "status": "generated starter record",
+   "source": "Signature-generated in this compartment (honest label: not harvested real-world data)",
+   "by": "Anonymous of Peace"
+  },
+  {
+   "id": "signature-cookbook-0304",
+   "section": "Ingredients",
+   "title": "The Signature Cookbook \u2014 Ingredients record 4",
+   "summary": "Ingredients entry for The Signature Cookbook: The Signature Cookbook \u2014 hundreds of thousands of QA-gated recipes.",
+   "tool": "Recipe maker",
+   "status": "generated starter record",
+   "source": "Signature-generated in this compartment (honest label: not harvested real-world data)",
+   "by": "Anonymous of Peace"
+  },
+  {
+   "id": "signature-cookbook-0401",
+   "section": "QA gate",
+   "title": "The Signature Cookbook \u2014 QA gate record 1",
+   "summary": "QA gate entry for The Signature Cookbook: The Signature Cookbook \u2014 hundreds of thousands of QA-gated recipes.",
+   "tool": "Recipe maker",
+   "status": "generated starter record",
+   "source": "Signature-generated in this compartment (honest label: not harvested real-world data)",
+   "by": "Anonymous of Peace"
+  },
+  {
+   "id": "signature-cookbook-0402",
+   "section": "QA gate",
+   "title": "The Signature Cookbook \u2014 QA gate record 2",
+   "summary": "QA gate entry for The Signature Cookbook: The Signature Cookbook \u2014 hundreds of thousands of QA-gated recipes.",
+   "tool": "Recipe maker",
+   "status": "generated starter record",
+   "source": "Signature-generated in this compartment (honest label: not harvested real-world data)",
+   "by": "Anonymous of Peace"
+  },
+  {
+   "id": "signature-cookbook-0403",
+   "section": "QA gate",
+   "title": "The Signature Cookbook \u2014 QA gate record 3",
+   "summary": "QA gate entry for The Signature Cookbook: The Signature Cookbook \u2014 hundreds of thousands of QA-gated recipes.",
+   "tool": "Recipe maker",
+   "status": "generated starter record",
+   "source": "Signature-generated in this compartment (honest label: not harvested real-world data)",
+   "by": "Anonymous of Peace"
+  },
+  {
+   "id": "signature-cookbook-0404",
+   "section": "QA gate",
+   "title": "The Signature Cookbook \u2014 QA gate record 4",
+   "summary": "QA gate entry for The Signature Cookbook: The Signature Cookbook \u2014 hundreds of thousands of QA-gated recipes.",
+   "tool": "Recipe maker",
+   "status": "generated starter record",
+   "source": "Signature-generated in this compartment (honest label: not harvested real-world data)",
+   "by": "Anonymous of Peace"
+  },
+  {
+   "id": "signature-cookbook-0501",
+   "section": "Menus",
+   "title": "The Signature Cookbook \u2014 Menus record 1",
+   "summary": "Menus entry for The Signature Cookbook: The Signature Cookbook \u2014 hundreds of thousands of QA-gated recipes.",
+   "tool": "Recipe maker",
+   "status": "generated starter record",
+   "source": "Signature-generated in this compartment (honest label: not harvested real-world data)",
+   "by": "Anonymous of Peace"
+  },
+  {
+   "id": "signature-cookbook-0502",
+   "section": "Menus",
+   "title": "The Signature Cookbook \u2014 Menus record 2",
+   "summary": "Menus entry for The Signature Cookbook: The Signature Cookbook \u2014 hundreds of thousands of QA-gated recipes.",
+   "tool": "Recipe maker",
+   "status": "generated starter record",
+   "source": "Signature-generated in this compartment (honest label: not harvested real-world data)",
+   "by": "Anonymous of Peace"
+  },
+  {
+   "id": "signature-cookbook-0503",
+   "section": "Menus",
+   "title": "The Signature Cookbook \u2014 Menus record 3",
+   "summary": "Menus entry for The Signature Cookbook: The Signature Cookbook \u2014 hundreds of thousands of QA-gated recipes.",
+   "tool": "Recipe maker",
+   "status": "generated starter record",
+   "source": "Signature-generated in this compartment (honest label: not harvested real-world data)",
+   "by": "Anonymous of Peace"
+  },
+  {
+   "id": "signature-cookbook-0504",
+   "section": "Menus",
+   "title": "The Signature Cookbook \u2014 Menus record 4",
+   "summary": "Menus entry for The Signature Cookbook: The Signature Cookbook \u2014 hundreds of thousands of QA-gated recipes.",
+   "tool": "Recipe maker",
+   "status": "generated starter record",
+   "source": "Signature-generated in this compartment (honest label: not harvested real-world data)",
+   "by": "Anonymous of Peace"
+  },
+  {
+   "id": "signature-cookbook-0601",
+   "section": "Generators",
+   "title": "The Signature Cookbook \u2014 Generators record 1",
+   "summary": "Generators entry for The Signature Cookbook: The Signature Cookbook \u2014 hundreds of thousands of QA-gated recipes.",
+   "tool": "Recipe maker",
+   "status": "generated starter record",
+   "source": "Signature-generated in this compartment (honest label: not harvested real-world data)",
+   "by": "Anonymous of Peace"
+  },
+  {
+   "id": "signature-cookbook-0602",
+   "section": "Generators",
+   "title": "The Signature Cookbook \u2014 Generators record 2",
+   "summary": "Generators entry for The Signature Cookbook: The Signature Cookbook \u2014 hundreds of thousands of QA-gated recipes.",
+   "tool": "Recipe maker",
+   "status": "generated starter record",
+   "source": "Signature-generated in this compartment (honest label: not harvested real-world data)",
+   "by": "Anonymous of Peace"
+  },
+  {
+   "id": "signature-cookbook-0603",
+   "section": "Generators",
+   "title": "The Signature Cookbook \u2014 Generators record 3",
+   "summary": "Generators entry for The Signature Cookbook: The Signature Cookbook \u2014 hundreds of thousands of QA-gated recipes.",
+   "tool": "Recipe maker",
+   "status": "generated starter record",
+   "source": "Signature-generated in this compartment (honest label: not harvested real-world data)",
+   "by": "Anonymous of Peace"
+  },
+  {
+   "id": "signature-cookbook-0604",
+   "section": "Generators",
+   "title": "The Signature Cookbook \u2014 Generators record 4",
+   "summary": "Generators entry for The Signature Cookbook: The Signature Cookbook \u2014 hundreds of thousands of QA-gated recipes.",
+   "tool": "Recipe maker",
+   "status": "generated starter record",
+   "source": "Signature-generated in this compartment (honest label: not harvested real-world data)",
+   "by": "Anonymous of Peace"
+  }
+ ]
+}

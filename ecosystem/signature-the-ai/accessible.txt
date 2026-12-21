@@ -1,0 +1,14 @@
+The Signature AI 2.0 — accessible plain version
+
+The Signature AI — Project 2 flagship, The Signature AI 2.0.
+
+Free to use. You ask. It builds.
+Tool: Flagship AI. Try: what can you do; open the live site; build me a plan.
+Sections: Flagship, Chat, Builds, Compartments, Hub, Plain version.
+Privacy: chat and drafts stay on this device unless you share them.
+Cloud AI has a daily limit that refreshes tomorrow; the on-device brain keeps working meanwhile.
+Classic site (untouched): https://justinahiggins614-cmyk.github.io/signature-the-ai/
+Ecosystem hub: https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/ecosystem/
+This 2.0 home: https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/ecosystem/signature-the-ai/
+Complete set files: api.json, llms.txt, accessible.txt, compartment.json, database.json, database-signature.json, generator.py, spec-draft.txt (draft, not filed).
+By Anonymous of Peace.

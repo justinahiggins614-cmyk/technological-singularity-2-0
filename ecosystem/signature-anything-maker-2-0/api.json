@@ -1,0 +1,42 @@
+{
+ "name": "Signature Anything Maker 2.0 2.0",
+ "slug": "signature-anything-maker-2-0",
+ "number": 40,
+ "thing": "The standalone website builder and website standard \u2014 design system, templates, 3,440 build skills, router pulls what a build needs.",
+ "tool": "Website builder",
+ "classic": "https://justinahiggins614-cmyk.github.io/signature-anything-maker-2-0/",
+ "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/ecosystem/signature-anything-maker-2-0/",
+ "ecosystem_hub": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/ecosystem/",
+ "singularity_2_0": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/",
+ "accessible": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/ecosystem/signature-anything-maker-2-0/accessible.txt",
+ "llms": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/ecosystem/signature-anything-maker-2-0/llms.txt",
+ "author": "Anonymous of Peace",
+ "price": "Free to use",
+ "examples": [
+  "make a website for a plumber",
+  "which skill for a checkout page",
+  "open the live maker"
+ ],
+ "sections": [
+  "Design system",
+  "Templates",
+  "Build skills",
+  "Router",
+  "Kit",
+  "Skills Store"
+ ],
+ "complete_set": {
+  "website": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/ecosystem/signature-anything-maker-2-0/",
+  "accessible": "accessible.txt",
+  "ai": "subject brain in index.html (Website builder)",
+  "database_pair": [
+   "database.json",
+   "database-signature.json"
+  ],
+  "generator": "generator.py",
+  "spec_draft": "spec-draft.txt (draft, not filed)"
+ },
+ "privacy": "On-device first; chat/drafts stay in this browser compartment unless shared.",
+ "cloud_ai": "Daily limit, refreshes tomorrow; on-device brain keeps working meanwhile.",
+ "labels": "Generated starter records labeled as generated; spec is a draft, not filed; classic untouched."
+}

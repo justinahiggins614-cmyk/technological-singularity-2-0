@@ -1,0 +1,13 @@
+# The Signature Book Depository 2.0
+
+> The book depository — books collected, cataloged, and readable.
+
+- Slug: signature-books
+- Number: 11
+- Tool: Book finder
+- Classic (untouched): https://justinahiggins614-cmyk.github.io/signature-books/
+- This 2.0 home: https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/ecosystem/signature-books/
+- Hub: https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/ecosystem/
+- Files: index.html, accessible.txt, api.json, llms.txt, compartment.json, database.json, database-signature.json, generator.py, spec-draft.txt
+- Labels: generated starter records; spec draft not filed; on-device subject brain; cloud AI daily limit refreshes tomorrow.
+- Free to use. By Anonymous of Peace.

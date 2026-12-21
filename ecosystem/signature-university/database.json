@@ -1,0 +1,248 @@
+{
+ "name": "The Signature University Database",
+ "slug": "signature-university",
+ "kind": "main database",
+ "label": "generated starter records, expandable via generator.py",
+ "records": [
+  {
+   "id": "signature-university-0101",
+   "section": "Courses",
+   "title": "The Signature University \u2014 Courses record 1",
+   "summary": "Courses entry for The Signature University: The Signature University \u2014 courses and learning across every subject in the network.",
+   "tool": "Course builder",
+   "status": "generated starter record",
+   "source": "Signature-generated in this compartment (honest label: not harvested real-world data)",
+   "by": "Anonymous of Peace"
+  },
+  {
+   "id": "signature-university-0102",
+   "section": "Courses",
+   "title": "The Signature University \u2014 Courses record 2",
+   "summary": "Courses entry for The Signature University: The Signature University \u2014 courses and learning across every subject in the network.",
+   "tool": "Course builder",
+   "status": "generated starter record",
+   "source": "Signature-generated in this compartment (honest label: not harvested real-world data)",
+   "by": "Anonymous of Peace"
+  },
+  {
+   "id": "signature-university-0103",
+   "section": "Courses",
+   "title": "The Signature University \u2014 Courses record 3",
+   "summary": "Courses entry for The Signature University: The Signature University \u2014 courses and learning across every subject in the network.",
+   "tool": "Course builder",
+   "status": "generated starter record",
+   "source": "Signature-generated in this compartment (honest label: not harvested real-world data)",
+   "by": "Anonymous of Peace"
+  },
+  {
+   "id": "signature-university-0104",
+   "section": "Courses",
+   "title": "The Signature University \u2014 Courses record 4",
+   "summary": "Courses entry for The Signature University: The Signature University \u2014 courses and learning across every subject in the network.",
+   "tool": "Course builder",
+   "status": "generated starter record",
+   "source": "Signature-generated in this compartment (honest label: not harvested real-world data)",
+   "by": "Anonymous of Peace"
+  },
+  {
+   "id": "signature-university-0201",
+   "section": "Lessons",
+   "title": "The Signature University \u2014 Lessons record 1",
+   "summary": "Lessons entry for The Signature University: The Signature University \u2014 courses and learning across every subject in the network.",
+   "tool": "Course builder",
+   "status": "generated starter record",
+   "source": "Signature-generated in this compartment (honest label: not harvested real-world data)",
+   "by": "Anonymous of Peace"
+  },
+  {
+   "id": "signature-university-0202",
+   "section": "Lessons",
+   "title": "The Signature University \u2014 Lessons record 2",
+   "summary": "Lessons entry for The Signature University: The Signature University \u2014 courses and learning across every subject in the network.",
+   "tool": "Course builder",
+   "status": "generated starter record",
+   "source": "Signature-generated in this compartment (honest label: not harvested real-world data)",
+   "by": "Anonymous of Peace"
+  },
+  {
+   "id": "signature-university-0203",
+   "section": "Lessons",
+   "title": "The Signature University \u2014 Lessons record 3",
+   "summary": "Lessons entry for The Signature University: The Signature University \u2014 courses and learning across every subject in the network.",
+   "tool": "Course builder",
+   "status": "generated starter record",
+   "source": "Signature-generated in this compartment (honest label: not harvested real-world data)",
+   "by": "Anonymous of Peace"
+  },
+  {
+   "id": "signature-university-0204",
+   "section": "Lessons",
+   "title": "The Signature University \u2014 Lessons record 4",
+   "summary": "Lessons entry for The Signature University: The Signature University \u2014 courses and learning across every subject in the network.",
+   "tool": "Course builder",
+   "status": "generated starter record",
+   "source": "Signature-generated in this compartment (honest label: not harvested real-world data)",
+   "by": "Anonymous of Peace"
+  },
+  {
+   "id": "signature-university-0301",
+   "section": "Subjects",
+   "title": "The Signature University \u2014 Subjects record 1",
+   "summary": "Subjects entry for The Signature University: The Signature University \u2014 courses and learning across every subject in the network.",
+   "tool": "Course builder",
+   "status": "generated starter record",
+   "source": "Signature-generated in this compartment (honest label: not harvested real-world data)",
+   "by": "Anonymous of Peace"
+  },
+  {
+   "id": "signature-university-0302",
+   "section": "Subjects",
+   "title": "The Signature University \u2014 Subjects record 2",
+   "summary": "Subjects entry for The Signature University: The Signature University \u2014 courses and learning across every subject in the network.",
+   "tool": "Course builder",
+   "status": "generated starter record",
+   "source": "Signature-generated in this compartment (honest label: not harvested real-world data)",
+   "by": "Anonymous of Peace"
+  },
+  {
+   "id": "signature-university-0303",
+   "section": "Subjects",
+   "title": "The Signature University \u2014 Subjects record 3",
+   "summary": "Subjects entry for The Signature University: The Signature University \u2014 courses and learning across every subject in the network.",
+   "tool": "Course builder",
+   "status": "generated starter record",
+   "source": "Signature-generated in this compartment (honest label: not harvested real-world data)",
+   "by": "Anonymous of Peace"
+  },
+  {
+   "id": "signature-university-0304",
+   "section": "Subjects",
+   "title": "The Signature University \u2014 Subjects record 4",
+   "summary": "Subjects entry for The Signature University: The Signature University \u2014 courses and learning across every subject in the network.",
+   "tool": "Course builder",
+   "status": "generated starter record",
+   "source": "Signature-generated in this compartment (honest label: not harvested real-world data)",
+   "by": "Anonymous of Peace"
+  },
+  {
+   "id": "signature-university-0401",
+   "section": "Plans",
+   "title": "The Signature University \u2014 Plans record 1",
+   "summary": "Plans entry for The Signature University: The Signature University \u2014 courses and learning across every subject in the network.",
+   "tool": "Course builder",
+   "status": "generated starter record",
+   "source": "Signature-generated in this compartment (honest label: not harvested real-world data)",
+   "by": "Anonymous of Peace"
+  },
+  {
+   "id": "signature-university-0402",
+   "section": "Plans",
+   "title": "The Signature University \u2014 Plans record 2",
+   "summary": "Plans entry for The Signature University: The Signature University \u2014 courses and learning across every subject in the network.",
+   "tool": "Course builder",
+   "status": "generated starter record",
+   "source": "Signature-generated in this compartment (honest label: not harvested real-world data)",
+   "by": "Anonymous of Peace"
+  },
+  {
+   "id": "signature-university-0403",
+   "section": "Plans",
+   "title": "The Signature University \u2014 Plans record 3",
+   "summary": "Plans entry for The Signature University: The Signature University \u2014 courses and learning across every subject in the network.",
+   "tool": "Course builder",
+   "status": "generated starter record",
+   "source": "Signature-generated in this compartment (honest label: not harvested real-world data)",
+   "by": "Anonymous of Peace"
+  },
+  {
+   "id": "signature-university-0404",
+   "section": "Plans",
+   "title": "The Signature University \u2014 Plans record 4",
+   "summary": "Plans entry for The Signature University: The Signature University \u2014 courses and learning across every subject in the network.",
+   "tool": "Course builder",
+   "status": "generated starter record",
+   "source": "Signature-generated in this compartment (honest label: not harvested real-world data)",
+   "by": "Anonymous of Peace"
+  },
+  {
+   "id": "signature-university-0501",
+   "section": "Quizzes",
+   "title": "The Signature University \u2014 Quizzes record 1",
+   "summary": "Quizzes entry for The Signature University: The Signature University \u2014 courses and learning across every subject in the network.",
+   "tool": "Course builder",
+   "status": "generated starter record",
+   "source": "Signature-generated in this compartment (honest label: not harvested real-world data)",
+   "by": "Anonymous of Peace"
+  },
+  {
+   "id": "signature-university-0502",
+   "section": "Quizzes",
+   "title": "The Signature University \u2014 Quizzes record 2",
+   "summary": "Quizzes entry for The Signature University: The Signature University \u2014 courses and learning across every subject in the network.",
+   "tool": "Course builder",
+   "status": "generated starter record",
+   "source": "Signature-generated in this compartment (honest label: not harvested real-world data)",
+   "by": "Anonymous of Peace"
+  },
+  {
+   "id": "signature-university-0503",
+   "section": "Quizzes",
+   "title": "The Signature University \u2014 Quizzes record 3",
+   "summary": "Quizzes entry for The Signature University: The Signature University \u2014 courses and learning across every subject in the network.",
+   "tool": "Course builder",
+   "status": "generated starter record",
+   "source": "Signature-generated in this compartment (honest label: not harvested real-world data)",
+   "by": "Anonymous of Peace"
+  },
+  {
+   "id": "signature-university-0504",
+   "section": "Quizzes",
+   "title": "The Signature University \u2014 Quizzes record 4",
+   "summary": "Quizzes entry for The Signature University: The Signature University \u2014 courses and learning across every subject in the network.",
+   "tool": "Course builder",
+   "status": "generated starter record",
+   "source": "Signature-generated in this compartment (honest label: not harvested real-world data)",
+   "by": "Anonymous of Peace"
+  },
+  {
+   "id": "signature-university-0601",
+   "section": "Certificates of study",
+   "title": "The Signature University \u2014 Certificates of study record 1",
+   "summary": "Certificates of study entry for The Signature University: The Signature University \u2014 courses and learning across every subject in the network.",
+   "tool": "Course builder",
+   "status": "generated starter record",
+   "source": "Signature-generated in this compartment (honest label: not harvested real-world data)",
+   "by": "Anonymous of Peace"
+  },
+  {
+   "id": "signature-university-0602",
+   "section": "Certificates of study",
+   "title": "The Signature University \u2014 Certificates of study record 2",
+   "summary": "Certificates of study entry for The Signature University: The Signature University \u2014 courses and learning across every subject in the network.",
+   "tool": "Course builder",
+   "status": "generated starter record",
+   "source": "Signature-generated in this compartment (honest label: not harvested real-world data)",
+   "by": "Anonymous of Peace"
+  },
+  {
+   "id": "signature-university-0603",
+   "section": "Certificates of study",
+   "title": "The Signature University \u2014 Certificates of study record 3",
+   "summary": "Certificates of study entry for The Signature University: The Signature University \u2014 courses and learning across every subject in the network.",
+   "tool": "Course builder",
+   "status": "generated starter record",
+   "source": "Signature-generated in this compartment (honest label: not harvested real-world data)",
+   "by": "Anonymous of Peace"
+  },
+  {
+   "id": "signature-university-0604",
+   "section": "Certificates of study",
+   "title": "The Signature University \u2014 Certificates of study record 4",
+   "summary": "Certificates of study entry for The Signature University: The Signature University \u2014 courses and learning across every subject in the network.",
+   "tool": "Course builder",
+   "status": "generated starter record",
+   "source": "Signature-generated in this compartment (honest label: not harvested real-world data)",
+   "by": "Anonymous of Peace"
+  }
+ ]
+}

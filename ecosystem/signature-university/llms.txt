@@ -1,0 +1,13 @@
+# The Signature University 2.0
+
+> The Signature University — courses and learning across every subject in the network.
+
+- Slug: signature-university
+- Number: 25
+- Tool: Course builder
+- Classic (untouched): https://justinahiggins614-cmyk.github.io/signature-university/
+- This 2.0 home: https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/ecosystem/signature-university/
+- Hub: https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/ecosystem/
+- Files: index.html, accessible.txt, api.json, llms.txt, compartment.json, database.json, database-signature.json, generator.py, spec-draft.txt
+- Labels: generated starter records; spec draft not filed; on-device subject brain; cloud AI daily limit refreshes tomorrow.
+- Free to use. By Anonymous of Peace.

@@ -1,0 +1,13 @@
+# Signature Math 2.0
+
+> Mathematics, equations, and the Signature math seed — solve, explore, and generate math.
+
+- Slug: signature-math
+- Number: 1
+- Tool: Equation solver
+- Classic (untouched): https://justinahiggins614-cmyk.github.io/signature-math/
+- This 2.0 home: https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/ecosystem/signature-math/
+- Hub: https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/ecosystem/
+- Files: index.html, accessible.txt, api.json, llms.txt, compartment.json, database.json, database-signature.json, generator.py, spec-draft.txt
+- Labels: generated starter records; spec draft not filed; on-device subject brain; cloud AI daily limit refreshes tomorrow.
+- Free to use. By Anonymous of Peace.

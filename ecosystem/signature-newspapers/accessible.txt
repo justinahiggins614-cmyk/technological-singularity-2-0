@@ -1,11 +1,14 @@
-The Signature Global Newspaper Archive 2.0 — Singularity 2.0 Ecosystem
-By Anonymous of Peace. Free to use.
+The Signature Global Newspaper Archive 2.0 — accessible plain version
 
-What it is: Real news only — provable system news and public world records, archived by edition.
-You ask. It builds. Direct order builds right away.
-Classic site (live, untouched): https://justinahiggins614-cmyk.github.io/signature-newspapers/
-2.0 page: https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/ecosystem/signature-newspapers/
+Real news only — provable system news and public world records, archived by edition.
+
+Free to use. You ask. It builds.
+Tool: Edition archive. Try: make a headline about the ecosystem; what counts as real news here; find an edition.
+Sections: Editions, System news, World records, Archive, Dates, Plain version.
+Privacy: chat and drafts stay on this device unless you share them.
+Cloud AI has a daily limit that refreshes tomorrow; the on-device brain keeps working meanwhile.
+Classic site (untouched): https://justinahiggins614-cmyk.github.io/signature-newspapers/
 Ecosystem hub: https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/ecosystem/
-Singularity 2.0: https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/
-Tool: Edition archive
-Try asking: make me a front page; show latest edition; build an edition index
+This 2.0 home: https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/ecosystem/signature-newspapers/
+Complete set files: api.json, llms.txt, accessible.txt, compartment.json, database.json, database-signature.json, generator.py, spec-draft.txt (draft, not filed).
+By Anonymous of Peace.

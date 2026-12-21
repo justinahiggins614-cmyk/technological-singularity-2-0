@@ -1,0 +1,42 @@
+{
+ "name": "Signature Law Library 2.0",
+ "slug": "signature-law-library",
+ "number": 41,
+ "thing": "All state and federal laws indexed from official sources, plus the 484-type Violation Catalog.",
+ "tool": "Law library",
+ "classic": "https://justinahiggins614-cmyk.github.io/signature-law-library/",
+ "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/ecosystem/signature-law-library/",
+ "ecosystem_hub": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/ecosystem/",
+ "singularity_2_0": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/",
+ "accessible": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/ecosystem/signature-law-library/accessible.txt",
+ "llms": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/ecosystem/signature-law-library/llms.txt",
+ "author": "Anonymous of Peace",
+ "price": "Free to use",
+ "examples": [
+  "look up a law about trespass",
+  "what is the violation catalog",
+  "open the live library"
+ ],
+ "sections": [
+  "Official sources",
+  "State laws",
+  "Federal laws",
+  "Violation Catalog",
+  "Index",
+  "Plain version"
+ ],
+ "complete_set": {
+  "website": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/ecosystem/signature-law-library/",
+  "accessible": "accessible.txt",
+  "ai": "subject brain in index.html (Law library)",
+  "database_pair": [
+   "database.json",
+   "database-signature.json"
+  ],
+  "generator": "generator.py",
+  "spec_draft": "spec-draft.txt (draft, not filed)"
+ },
+ "privacy": "On-device first; chat/drafts stay in this browser compartment unless shared.",
+ "cloud_ai": "Daily limit, refreshes tomorrow; on-device brain keeps working meanwhile.",
+ "labels": "Generated starter records labeled as generated; spec is a draft, not filed; classic untouched."
+}

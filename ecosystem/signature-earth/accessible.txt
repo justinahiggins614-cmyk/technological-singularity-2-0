@@ -1,11 +1,14 @@
-Signature Earth 2.0 — Singularity 2.0 Ecosystem
-By Anonymous of Peace. Free to use.
+Signature Earth 2.0 — accessible plain version
 
-What it is: Signature Earth — the planet, mapped and cataloged.
-You ask. It builds. Direct order builds right away.
-Classic site (live, untouched): https://justinahiggins614-cmyk.github.io/signature-earth/
-2.0 page: https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/ecosystem/signature-earth/
+Signature Earth — the planet, mapped and cataloged.
+
+Free to use. You ask. It builds.
+Tool: Earth explorer. Try: how big is earth; distance around earth; what is latitude.
+Sections: Planet, Maps, Places, Climate, Catalog, Generators.
+Privacy: chat and drafts stay on this device unless you share them.
+Cloud AI has a daily limit that refreshes tomorrow; the on-device brain keeps working meanwhile.
+Classic site (untouched): https://justinahiggins614-cmyk.github.io/signature-earth/
 Ecosystem hub: https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/ecosystem/
-Singularity 2.0: https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/
-Tool: Earth explorer
-Try asking: make me an earth fact card; explore a region; build a place index
+This 2.0 home: https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/ecosystem/signature-earth/
+Complete set files: api.json, llms.txt, accessible.txt, compartment.json, database.json, database-signature.json, generator.py, spec-draft.txt (draft, not filed).
+By Anonymous of Peace.

@@ -1,0 +1,248 @@
+{
+ "name": "Signature Space Mapping Database",
+ "slug": "signature-space-mapping",
+ "kind": "main database",
+ "label": "generated starter records, expandable via generator.py",
+ "records": [
+  {
+   "id": "signature-space-mapping-0101",
+   "section": "Stars",
+   "title": "Signature Space Mapping \u2014 Stars record 1",
+   "summary": "Stars entry for Signature Space Mapping: Space mapping \u2014 map the stars, planets, and everything between.",
+   "tool": "Space mapper",
+   "status": "generated starter record",
+   "source": "Signature-generated in this compartment (honest label: not harvested real-world data)",
+   "by": "Anonymous of Peace"
+  },
+  {
+   "id": "signature-space-mapping-0102",
+   "section": "Stars",
+   "title": "Signature Space Mapping \u2014 Stars record 2",
+   "summary": "Stars entry for Signature Space Mapping: Space mapping \u2014 map the stars, planets, and everything between.",
+   "tool": "Space mapper",
+   "status": "generated starter record",
+   "source": "Signature-generated in this compartment (honest label: not harvested real-world data)",
+   "by": "Anonymous of Peace"
+  },
+  {
+   "id": "signature-space-mapping-0103",
+   "section": "Stars",
+   "title": "Signature Space Mapping \u2014 Stars record 3",
+   "summary": "Stars entry for Signature Space Mapping: Space mapping \u2014 map the stars, planets, and everything between.",
+   "tool": "Space mapper",
+   "status": "generated starter record",
+   "source": "Signature-generated in this compartment (honest label: not harvested real-world data)",
+   "by": "Anonymous of Peace"
+  },
+  {
+   "id": "signature-space-mapping-0104",
+   "section": "Stars",
+   "title": "Signature Space Mapping \u2014 Stars record 4",
+   "summary": "Stars entry for Signature Space Mapping: Space mapping \u2014 map the stars, planets, and everything between.",
+   "tool": "Space mapper",
+   "status": "generated starter record",
+   "source": "Signature-generated in this compartment (honest label: not harvested real-world data)",
+   "by": "Anonymous of Peace"
+  },
+  {
+   "id": "signature-space-mapping-0201",
+   "section": "Planets",
+   "title": "Signature Space Mapping \u2014 Planets record 1",
+   "summary": "Planets entry for Signature Space Mapping: Space mapping \u2014 map the stars, planets, and everything between.",
+   "tool": "Space mapper",
+   "status": "generated starter record",
+   "source": "Signature-generated in this compartment (honest label: not harvested real-world data)",
+   "by": "Anonymous of Peace"
+  },
+  {
+   "id": "signature-space-mapping-0202",
+   "section": "Planets",
+   "title": "Signature Space Mapping \u2014 Planets record 2",
+   "summary": "Planets entry for Signature Space Mapping: Space mapping \u2014 map the stars, planets, and everything between.",
+   "tool": "Space mapper",
+   "status": "generated starter record",
+   "source": "Signature-generated in this compartment (honest label: not harvested real-world data)",
+   "by": "Anonymous of Peace"
+  },
+  {
+   "id": "signature-space-mapping-0203",
+   "section": "Planets",
+   "title": "Signature Space Mapping \u2014 Planets record 3",
+   "summary": "Planets entry for Signature Space Mapping: Space mapping \u2014 map the stars, planets, and everything between.",
+   "tool": "Space mapper",
+   "status": "generated starter record",
+   "source": "Signature-generated in this compartment (honest label: not harvested real-world data)",
+   "by": "Anonymous of Peace"
+  },
+  {
+   "id": "signature-space-mapping-0204",
+   "section": "Planets",
+   "title": "Signature Space Mapping \u2014 Planets record 4",
+   "summary": "Planets entry for Signature Space Mapping: Space mapping \u2014 map the stars, planets, and everything between.",
+   "tool": "Space mapper",
+   "status": "generated starter record",
+   "source": "Signature-generated in this compartment (honest label: not harvested real-world data)",
+   "by": "Anonymous of Peace"
+  },
+  {
+   "id": "signature-space-mapping-0301",
+   "section": "Distances",
+   "title": "Signature Space Mapping \u2014 Distances record 1",
+   "summary": "Distances entry for Signature Space Mapping: Space mapping \u2014 map the stars, planets, and everything between.",
+   "tool": "Space mapper",
+   "status": "generated starter record",
+   "source": "Signature-generated in this compartment (honest label: not harvested real-world data)",
+   "by": "Anonymous of Peace"
+  },
+  {
+   "id": "signature-space-mapping-0302",
+   "section": "Distances",
+   "title": "Signature Space Mapping \u2014 Distances record 2",
+   "summary": "Distances entry for Signature Space Mapping: Space mapping \u2014 map the stars, planets, and everything between.",
+   "tool": "Space mapper",
+   "status": "generated starter record",
+   "source": "Signature-generated in this compartment (honest label: not harvested real-world data)",
+   "by": "Anonymous of Peace"
+  },
+  {
+   "id": "signature-space-mapping-0303",
+   "section": "Distances",
+   "title": "Signature Space Mapping \u2014 Distances record 3",
+   "summary": "Distances entry for Signature Space Mapping: Space mapping \u2014 map the stars, planets, and everything between.",
+   "tool": "Space mapper",
+   "status": "generated starter record",
+   "source": "Signature-generated in this compartment (honest label: not harvested real-world data)",
+   "by": "Anonymous of Peace"
+  },
+  {
+   "id": "signature-space-mapping-0304",
+   "section": "Distances",
+   "title": "Signature Space Mapping \u2014 Distances record 4",
+   "summary": "Distances entry for Signature Space Mapping: Space mapping \u2014 map the stars, planets, and everything between.",
+   "tool": "Space mapper",
+   "status": "generated starter record",
+   "source": "Signature-generated in this compartment (honest label: not harvested real-world data)",
+   "by": "Anonymous of Peace"
+  },
+  {
+   "id": "signature-space-mapping-0401",
+   "section": "Maps",
+   "title": "Signature Space Mapping \u2014 Maps record 1",
+   "summary": "Maps entry for Signature Space Mapping: Space mapping \u2014 map the stars, planets, and everything between.",
+   "tool": "Space mapper",
+   "status": "generated starter record",
+   "source": "Signature-generated in this compartment (honest label: not harvested real-world data)",
+   "by": "Anonymous of Peace"
+  },
+  {
+   "id": "signature-space-mapping-0402",
+   "section": "Maps",
+   "title": "Signature Space Mapping \u2014 Maps record 2",
+   "summary": "Maps entry for Signature Space Mapping: Space mapping \u2014 map the stars, planets, and everything between.",
+   "tool": "Space mapper",
+   "status": "generated starter record",
+   "source": "Signature-generated in this compartment (honest label: not harvested real-world data)",
+   "by": "Anonymous of Peace"
+  },
+  {
+   "id": "signature-space-mapping-0403",
+   "section": "Maps",
+   "title": "Signature Space Mapping \u2014 Maps record 3",
+   "summary": "Maps entry for Signature Space Mapping: Space mapping \u2014 map the stars, planets, and everything between.",
+   "tool": "Space mapper",
+   "status": "generated starter record",
+   "source": "Signature-generated in this compartment (honest label: not harvested real-world data)",
+   "by": "Anonymous of Peace"
+  },
+  {
+   "id": "signature-space-mapping-0404",
+   "section": "Maps",
+   "title": "Signature Space Mapping \u2014 Maps record 4",
+   "summary": "Maps entry for Signature Space Mapping: Space mapping \u2014 map the stars, planets, and everything between.",
+   "tool": "Space mapper",
+   "status": "generated starter record",
+   "source": "Signature-generated in this compartment (honest label: not harvested real-world data)",
+   "by": "Anonymous of Peace"
+  },
+  {
+   "id": "signature-space-mapping-0501",
+   "section": "Catalog",
+   "title": "Signature Space Mapping \u2014 Catalog record 1",
+   "summary": "Catalog entry for Signature Space Mapping: Space mapping \u2014 map the stars, planets, and everything between.",
+   "tool": "Space mapper",
+   "status": "generated starter record",
+   "source": "Signature-generated in this compartment (honest label: not harvested real-world data)",
+   "by": "Anonymous of Peace"
+  },
+  {
+   "id": "signature-space-mapping-0502",
+   "section": "Catalog",
+   "title": "Signature Space Mapping \u2014 Catalog record 2",
+   "summary": "Catalog entry for Signature Space Mapping: Space mapping \u2014 map the stars, planets, and everything between.",
+   "tool": "Space mapper",
+   "status": "generated starter record",
+   "source": "Signature-generated in this compartment (honest label: not harvested real-world data)",
+   "by": "Anonymous of Peace"
+  },
+  {
+   "id": "signature-space-mapping-0503",
+   "section": "Catalog",
+   "title": "Signature Space Mapping \u2014 Catalog record 3",
+   "summary": "Catalog entry for Signature Space Mapping: Space mapping \u2014 map the stars, planets, and everything between.",
+   "tool": "Space mapper",
+   "status": "generated starter record",
+   "source": "Signature-generated in this compartment (honest label: not harvested real-world data)",
+   "by": "Anonymous of Peace"
+  },
+  {
+   "id": "signature-space-mapping-0504",
+   "section": "Catalog",
+   "title": "Signature Space Mapping \u2014 Catalog record 4",
+   "summary": "Catalog entry for Signature Space Mapping: Space mapping \u2014 map the stars, planets, and everything between.",
+   "tool": "Space mapper",
+   "status": "generated starter record",
+   "source": "Signature-generated in this compartment (honest label: not harvested real-world data)",
+   "by": "Anonymous of Peace"
+  },
+  {
+   "id": "signature-space-mapping-0601",
+   "section": "Generators",
+   "title": "Signature Space Mapping \u2014 Generators record 1",
+   "summary": "Generators entry for Signature Space Mapping: Space mapping \u2014 map the stars, planets, and everything between.",
+   "tool": "Space mapper",
+   "status": "generated starter record",
+   "source": "Signature-generated in this compartment (honest label: not harvested real-world data)",
+   "by": "Anonymous of Peace"
+  },
+  {
+   "id": "signature-space-mapping-0602",
+   "section": "Generators",
+   "title": "Signature Space Mapping \u2014 Generators record 2",
+   "summary": "Generators entry for Signature Space Mapping: Space mapping \u2014 map the stars, planets, and everything between.",
+   "tool": "Space mapper",
+   "status": "generated starter record",
+   "source": "Signature-generated in this compartment (honest label: not harvested real-world data)",
+   "by": "Anonymous of Peace"
+  },
+  {
+   "id": "signature-space-mapping-0603",
+   "section": "Generators",
+   "title": "Signature Space Mapping \u2014 Generators record 3",
+   "summary": "Generators entry for Signature Space Mapping: Space mapping \u2014 map the stars, planets, and everything between.",
+   "tool": "Space mapper",
+   "status": "generated starter record",
+   "source": "Signature-generated in this compartment (honest label: not harvested real-world data)",
+   "by": "Anonymous of Peace"
+  },
+  {
+   "id": "signature-space-mapping-0604",
+   "section": "Generators",
+   "title": "Signature Space Mapping \u2014 Generators record 4",
+   "summary": "Generators entry for Signature Space Mapping: Space mapping \u2014 map the stars, planets, and everything between.",
+   "tool": "Space mapper",
+   "status": "generated starter record",
+   "source": "Signature-generated in this compartment (honest label: not harvested real-world data)",
+   "by": "Anonymous of Peace"
+  }
+ ]
+}

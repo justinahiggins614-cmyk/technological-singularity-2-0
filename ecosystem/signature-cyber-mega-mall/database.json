@@ -1,0 +1,248 @@
+{
+ "name": "The Signature Cyber Mega-Mall Database",
+ "slug": "signature-cyber-mega-mall",
+ "kind": "main database",
+ "label": "generated starter records, expandable via generator.py",
+ "records": [
+  {
+   "id": "signature-cyber-mega-mall-0101",
+   "section": "Mall map",
+   "title": "The Signature Cyber Mega-Mall \u2014 Mall map record 1",
+   "summary": "Mall map entry for The Signature Cyber Mega-Mall: The cyber mega-mall \u2014 an 80s/90s mall experience, every store mapped, you are here.",
+   "tool": "Mall map",
+   "status": "generated starter record",
+   "source": "Signature-generated in this compartment (honest label: not harvested real-world data)",
+   "by": "Anonymous of Peace"
+  },
+  {
+   "id": "signature-cyber-mega-mall-0102",
+   "section": "Mall map",
+   "title": "The Signature Cyber Mega-Mall \u2014 Mall map record 2",
+   "summary": "Mall map entry for The Signature Cyber Mega-Mall: The cyber mega-mall \u2014 an 80s/90s mall experience, every store mapped, you are here.",
+   "tool": "Mall map",
+   "status": "generated starter record",
+   "source": "Signature-generated in this compartment (honest label: not harvested real-world data)",
+   "by": "Anonymous of Peace"
+  },
+  {
+   "id": "signature-cyber-mega-mall-0103",
+   "section": "Mall map",
+   "title": "The Signature Cyber Mega-Mall \u2014 Mall map record 3",
+   "summary": "Mall map entry for The Signature Cyber Mega-Mall: The cyber mega-mall \u2014 an 80s/90s mall experience, every store mapped, you are here.",
+   "tool": "Mall map",
+   "status": "generated starter record",
+   "source": "Signature-generated in this compartment (honest label: not harvested real-world data)",
+   "by": "Anonymous of Peace"
+  },
+  {
+   "id": "signature-cyber-mega-mall-0104",
+   "section": "Mall map",
+   "title": "The Signature Cyber Mega-Mall \u2014 Mall map record 4",
+   "summary": "Mall map entry for The Signature Cyber Mega-Mall: The cyber mega-mall \u2014 an 80s/90s mall experience, every store mapped, you are here.",
+   "tool": "Mall map",
+   "status": "generated starter record",
+   "source": "Signature-generated in this compartment (honest label: not harvested real-world data)",
+   "by": "Anonymous of Peace"
+  },
+  {
+   "id": "signature-cyber-mega-mall-0201",
+   "section": "Stores",
+   "title": "The Signature Cyber Mega-Mall \u2014 Stores record 1",
+   "summary": "Stores entry for The Signature Cyber Mega-Mall: The cyber mega-mall \u2014 an 80s/90s mall experience, every store mapped, you are here.",
+   "tool": "Mall map",
+   "status": "generated starter record",
+   "source": "Signature-generated in this compartment (honest label: not harvested real-world data)",
+   "by": "Anonymous of Peace"
+  },
+  {
+   "id": "signature-cyber-mega-mall-0202",
+   "section": "Stores",
+   "title": "The Signature Cyber Mega-Mall \u2014 Stores record 2",
+   "summary": "Stores entry for The Signature Cyber Mega-Mall: The cyber mega-mall \u2014 an 80s/90s mall experience, every store mapped, you are here.",
+   "tool": "Mall map",
+   "status": "generated starter record",
+   "source": "Signature-generated in this compartment (honest label: not harvested real-world data)",
+   "by": "Anonymous of Peace"
+  },
+  {
+   "id": "signature-cyber-mega-mall-0203",
+   "section": "Stores",
+   "title": "The Signature Cyber Mega-Mall \u2014 Stores record 3",
+   "summary": "Stores entry for The Signature Cyber Mega-Mall: The cyber mega-mall \u2014 an 80s/90s mall experience, every store mapped, you are here.",
+   "tool": "Mall map",
+   "status": "generated starter record",
+   "source": "Signature-generated in this compartment (honest label: not harvested real-world data)",
+   "by": "Anonymous of Peace"
+  },
+  {
+   "id": "signature-cyber-mega-mall-0204",
+   "section": "Stores",
+   "title": "The Signature Cyber Mega-Mall \u2014 Stores record 4",
+   "summary": "Stores entry for The Signature Cyber Mega-Mall: The cyber mega-mall \u2014 an 80s/90s mall experience, every store mapped, you are here.",
+   "tool": "Mall map",
+   "status": "generated starter record",
+   "source": "Signature-generated in this compartment (honest label: not harvested real-world data)",
+   "by": "Anonymous of Peace"
+  },
+  {
+   "id": "signature-cyber-mega-mall-0301",
+   "section": "You are here",
+   "title": "The Signature Cyber Mega-Mall \u2014 You are here record 1",
+   "summary": "You are here entry for The Signature Cyber Mega-Mall: The cyber mega-mall \u2014 an 80s/90s mall experience, every store mapped, you are here.",
+   "tool": "Mall map",
+   "status": "generated starter record",
+   "source": "Signature-generated in this compartment (honest label: not harvested real-world data)",
+   "by": "Anonymous of Peace"
+  },
+  {
+   "id": "signature-cyber-mega-mall-0302",
+   "section": "You are here",
+   "title": "The Signature Cyber Mega-Mall \u2014 You are here record 2",
+   "summary": "You are here entry for The Signature Cyber Mega-Mall: The cyber mega-mall \u2014 an 80s/90s mall experience, every store mapped, you are here.",
+   "tool": "Mall map",
+   "status": "generated starter record",
+   "source": "Signature-generated in this compartment (honest label: not harvested real-world data)",
+   "by": "Anonymous of Peace"
+  },
+  {
+   "id": "signature-cyber-mega-mall-0303",
+   "section": "You are here",
+   "title": "The Signature Cyber Mega-Mall \u2014 You are here record 3",
+   "summary": "You are here entry for The Signature Cyber Mega-Mall: The cyber mega-mall \u2014 an 80s/90s mall experience, every store mapped, you are here.",
+   "tool": "Mall map",
+   "status": "generated starter record",
+   "source": "Signature-generated in this compartment (honest label: not harvested real-world data)",
+   "by": "Anonymous of Peace"
+  },
+  {
+   "id": "signature-cyber-mega-mall-0304",
+   "section": "You are here",
+   "title": "The Signature Cyber Mega-Mall \u2014 You are here record 4",
+   "summary": "You are here entry for The Signature Cyber Mega-Mall: The cyber mega-mall \u2014 an 80s/90s mall experience, every store mapped, you are here.",
+   "tool": "Mall map",
+   "status": "generated starter record",
+   "source": "Signature-generated in this compartment (honest label: not harvested real-world data)",
+   "by": "Anonymous of Peace"
+  },
+  {
+   "id": "signature-cyber-mega-mall-0401",
+   "section": "Food court",
+   "title": "The Signature Cyber Mega-Mall \u2014 Food court record 1",
+   "summary": "Food court entry for The Signature Cyber Mega-Mall: The cyber mega-mall \u2014 an 80s/90s mall experience, every store mapped, you are here.",
+   "tool": "Mall map",
+   "status": "generated starter record",
+   "source": "Signature-generated in this compartment (honest label: not harvested real-world data)",
+   "by": "Anonymous of Peace"
+  },
+  {
+   "id": "signature-cyber-mega-mall-0402",
+   "section": "Food court",
+   "title": "The Signature Cyber Mega-Mall \u2014 Food court record 2",
+   "summary": "Food court entry for The Signature Cyber Mega-Mall: The cyber mega-mall \u2014 an 80s/90s mall experience, every store mapped, you are here.",
+   "tool": "Mall map",
+   "status": "generated starter record",
+   "source": "Signature-generated in this compartment (honest label: not harvested real-world data)",
+   "by": "Anonymous of Peace"
+  },
+  {
+   "id": "signature-cyber-mega-mall-0403",
+   "section": "Food court",
+   "title": "The Signature Cyber Mega-Mall \u2014 Food court record 3",
+   "summary": "Food court entry for The Signature Cyber Mega-Mall: The cyber mega-mall \u2014 an 80s/90s mall experience, every store mapped, you are here.",
+   "tool": "Mall map",
+   "status": "generated starter record",
+   "source": "Signature-generated in this compartment (honest label: not harvested real-world data)",
+   "by": "Anonymous of Peace"
+  },
+  {
+   "id": "signature-cyber-mega-mall-0404",
+   "section": "Food court",
+   "title": "The Signature Cyber Mega-Mall \u2014 Food court record 4",
+   "summary": "Food court entry for The Signature Cyber Mega-Mall: The cyber mega-mall \u2014 an 80s/90s mall experience, every store mapped, you are here.",
+   "tool": "Mall map",
+   "status": "generated starter record",
+   "source": "Signature-generated in this compartment (honest label: not harvested real-world data)",
+   "by": "Anonymous of Peace"
+  },
+  {
+   "id": "signature-cyber-mega-mall-0501",
+   "section": "Arcades",
+   "title": "The Signature Cyber Mega-Mall \u2014 Arcades record 1",
+   "summary": "Arcades entry for The Signature Cyber Mega-Mall: The cyber mega-mall \u2014 an 80s/90s mall experience, every store mapped, you are here.",
+   "tool": "Mall map",
+   "status": "generated starter record",
+   "source": "Signature-generated in this compartment (honest label: not harvested real-world data)",
+   "by": "Anonymous of Peace"
+  },
+  {
+   "id": "signature-cyber-mega-mall-0502",
+   "section": "Arcades",
+   "title": "The Signature Cyber Mega-Mall \u2014 Arcades record 2",
+   "summary": "Arcades entry for The Signature Cyber Mega-Mall: The cyber mega-mall \u2014 an 80s/90s mall experience, every store mapped, you are here.",
+   "tool": "Mall map",
+   "status": "generated starter record",
+   "source": "Signature-generated in this compartment (honest label: not harvested real-world data)",
+   "by": "Anonymous of Peace"
+  },
+  {
+   "id": "signature-cyber-mega-mall-0503",
+   "section": "Arcades",
+   "title": "The Signature Cyber Mega-Mall \u2014 Arcades record 3",
+   "summary": "Arcades entry for The Signature Cyber Mega-Mall: The cyber mega-mall \u2014 an 80s/90s mall experience, every store mapped, you are here.",
+   "tool": "Mall map",
+   "status": "generated starter record",
+   "source": "Signature-generated in this compartment (honest label: not harvested real-world data)",
+   "by": "Anonymous of Peace"
+  },
+  {
+   "id": "signature-cyber-mega-mall-0504",
+   "section": "Arcades",
+   "title": "The Signature Cyber Mega-Mall \u2014 Arcades record 4",
+   "summary": "Arcades entry for The Signature Cyber Mega-Mall: The cyber mega-mall \u2014 an 80s/90s mall experience, every store mapped, you are here.",
+   "tool": "Mall map",
+   "status": "generated starter record",
+   "source": "Signature-generated in this compartment (honest label: not harvested real-world data)",
+   "by": "Anonymous of Peace"
+  },
+  {
+   "id": "signature-cyber-mega-mall-0601",
+   "section": "Directory",
+   "title": "The Signature Cyber Mega-Mall \u2014 Directory record 1",
+   "summary": "Directory entry for The Signature Cyber Mega-Mall: The cyber mega-mall \u2014 an 80s/90s mall experience, every store mapped, you are here.",
+   "tool": "Mall map",
+   "status": "generated starter record",
+   "source": "Signature-generated in this compartment (honest label: not harvested real-world data)",
+   "by": "Anonymous of Peace"
+  },
+  {
+   "id": "signature-cyber-mega-mall-0602",
+   "section": "Directory",
+   "title": "The Signature Cyber Mega-Mall \u2014 Directory record 2",
+   "summary": "Directory entry for The Signature Cyber Mega-Mall: The cyber mega-mall \u2014 an 80s/90s mall experience, every store mapped, you are here.",
+   "tool": "Mall map",
+   "status": "generated starter record",
+   "source": "Signature-generated in this compartment (honest label: not harvested real-world data)",
+   "by": "Anonymous of Peace"
+  },
+  {
+   "id": "signature-cyber-mega-mall-0603",
+   "section": "Directory",
+   "title": "The Signature Cyber Mega-Mall \u2014 Directory record 3",
+   "summary": "Directory entry for The Signature Cyber Mega-Mall: The cyber mega-mall \u2014 an 80s/90s mall experience, every store mapped, you are here.",
+   "tool": "Mall map",
+   "status": "generated starter record",
+   "source": "Signature-generated in this compartment (honest label: not harvested real-world data)",
+   "by": "Anonymous of Peace"
+  },
+  {
+   "id": "signature-cyber-mega-mall-0604",
+   "section": "Directory",
+   "title": "The Signature Cyber Mega-Mall \u2014 Directory record 4",
+   "summary": "Directory entry for The Signature Cyber Mega-Mall: The cyber mega-mall \u2014 an 80s/90s mall experience, every store mapped, you are here.",
+   "tool": "Mall map",
+   "status": "generated starter record",
+   "source": "Signature-generated in this compartment (honest label: not harvested real-world data)",
+   "by": "Anonymous of Peace"
+  }
+ ]
+}

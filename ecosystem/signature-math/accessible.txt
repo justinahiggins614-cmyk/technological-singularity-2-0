@@ -1,11 +1,14 @@
-Signature Math 2.0 — Singularity 2.0 Ecosystem
-By Anonymous of Peace. Free to use.
+Signature Math 2.0 — accessible plain version
 
-What it is: Mathematics, equations, and the Signature math seed — solve, explore, and generate math.
-You ask. It builds. Direct order builds right away.
-Classic site (live, untouched): https://justinahiggins614-cmyk.github.io/signature-math/
-2.0 page: https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/ecosystem/signature-math/
+Mathematics, equations, and the Signature math seed — solve, explore, and generate math.
+
+Free to use. You ask. It builds.
+Tool: Equation solver. Try: solve x^2-5x+6=0; make a fractions practice set; what is 17*24.
+Sections: Algebra, Geometry, Calculus, Number, Data, Seed.
+Privacy: chat and drafts stay on this device unless you share them.
+Cloud AI has a daily limit that refreshes tomorrow; the on-device brain keeps working meanwhile.
+Classic site (untouched): https://justinahiggins614-cmyk.github.io/signature-math/
 Ecosystem hub: https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/ecosystem/
-Singularity 2.0: https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/
-Tool: Equation solver
-Try asking: make me a quadratic solver; explain the math seed; build a fractions practice set
+This 2.0 home: https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/ecosystem/signature-math/
+Complete set files: api.json, llms.txt, accessible.txt, compartment.json, database.json, database-signature.json, generator.py, spec-draft.txt (draft, not filed).
+By Anonymous of Peace.

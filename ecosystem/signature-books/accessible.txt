@@ -1,11 +1,14 @@
-The Signature Book Depository 2.0 — Singularity 2.0 Ecosystem
-By Anonymous of Peace. Free to use.
+The Signature Book Depository 2.0 — accessible plain version
 
-What it is: The book depository — books collected, cataloged, and readable.
-You ask. It builds. Direct order builds right away.
-Classic site (live, untouched): https://justinahiggins614-cmyk.github.io/signature-books/
-2.0 page: https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/ecosystem/signature-books/
+The book depository — books collected, cataloged, and readable.
+
+Free to use. You ask. It builds.
+Tool: Book finder. Try: how long to read 300 pages; outline a book about the sea; find a book genre for me.
+Sections: Catalog, Reading, Authors, Genres, Chapters, Generators.
+Privacy: chat and drafts stay on this device unless you share them.
+Cloud AI has a daily limit that refreshes tomorrow; the on-device brain keeps working meanwhile.
+Classic site (untouched): https://justinahiggins614-cmyk.github.io/signature-books/
 Ecosystem hub: https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/ecosystem/
-Singularity 2.0: https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/
-Tool: Book finder
-Try asking: make me a reading list; find a book by topic; build a book index
+This 2.0 home: https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/ecosystem/signature-books/
+Complete set files: api.json, llms.txt, accessible.txt, compartment.json, database.json, database-signature.json, generator.py, spec-draft.txt (draft, not filed).
+By Anonymous of Peace.

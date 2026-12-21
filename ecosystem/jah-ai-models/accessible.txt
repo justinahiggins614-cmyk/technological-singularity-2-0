@@ -1,11 +1,14 @@
-The Signature AI Phone Book 2.0 — Singularity 2.0 Ecosystem
-By Anonymous of Peace. Free to use.
+The Signature AI Phone Book 2.0 — accessible plain version
 
-What it is: The canonical AI identity source — every AI in the network, listed and reachable.
-You ask. It builds. Direct order builds right away.
-Classic site (live, untouched): https://justinahiggins614-cmyk.github.io/jah-ai-models/
-2.0 page: https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/ecosystem/jah-ai-models/
+The canonical AI identity source — every AI in the network, listed and reachable.
+
+Free to use. You ask. It builds.
+Tool: AI directory. Try: which AI for legal help; which AI solves equations; route: make a song.
+Sections: Directory, Routing, Identity, Subjects, Compartments, Catalog.
+Privacy: chat and drafts stay on this device unless you share them.
+Cloud AI has a daily limit that refreshes tomorrow; the on-device brain keeps working meanwhile.
+Classic site (untouched): https://justinahiggins614-cmyk.github.io/jah-ai-models/
 Ecosystem hub: https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/ecosystem/
-Singularity 2.0: https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/
-Tool: AI directory
-Try asking: make me an AI directory card; find an AI for math; build a model index
+This 2.0 home: https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/ecosystem/jah-ai-models/
+Complete set files: api.json, llms.txt, accessible.txt, compartment.json, database.json, database-signature.json, generator.py, spec-draft.txt (draft, not filed).
+By Anonymous of Peace.

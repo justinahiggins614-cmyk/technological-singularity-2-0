@@ -1,11 +1,14 @@
-The Signature Spell Check 2.0 — Singularity 2.0 Ecosystem
-By Anonymous of Peace. Free to use.
+The Signature Spell Check 2.0 — accessible plain version
 
-What it is: Spell check — catch and fix spelling, clean and simple.
-You ask. It builds. Direct order builds right away.
-Classic site (live, untouched): https://justinahiggins614-cmyk.github.io/signature-spell-check/
-2.0 page: https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/ecosystem/signature-spell-check/
+Spell check — catch and fix spelling, clean and simple.
+
+Free to use. You ask. It builds.
+Tool: Spell checker. Try: check: teh recieve adress; spellcheck this sentence; how do you check.
+Sections: Check, Fix, Dictionary, Suggestions, Plain text, Generators.
+Privacy: chat and drafts stay on this device unless you share them.
+Cloud AI has a daily limit that refreshes tomorrow; the on-device brain keeps working meanwhile.
+Classic site (untouched): https://justinahiggins614-cmyk.github.io/signature-spell-check/
 Ecosystem hub: https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/ecosystem/
-Singularity 2.0: https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/
-Tool: Spell checker
-Try asking: make me a spelling quiz; check this text; build a word list
+This 2.0 home: https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/ecosystem/signature-spell-check/
+Complete set files: api.json, llms.txt, accessible.txt, compartment.json, database.json, database-signature.json, generator.py, spec-draft.txt (draft, not filed).
+By Anonymous of Peace.

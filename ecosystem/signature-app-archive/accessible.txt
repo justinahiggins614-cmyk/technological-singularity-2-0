@@ -1,11 +1,14 @@
-The Signature App Archive 2.0 — Singularity 2.0 Ecosystem
-By Anonymous of Peace. Free to use.
+The Signature App Archive 2.0 — accessible plain version
 
-What it is: The app archive — over a million generated apps, cataloged and searchable.
-You ask. It builds. Direct order builds right away.
-Classic site (live, untouched): https://justinahiggins614-cmyk.github.io/signature-app-archive/
-2.0 page: https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/ecosystem/signature-app-archive/
+The app archive — over a million generated apps, cataloged and searchable.
+
+Free to use. You ask. It builds.
+Tool: App finder. Try: find an app for notes; make an app spec for a timer; how many apps.
+Sections: Catalog, Search, Categories, Generated apps, Specs, Downloads.
+Privacy: chat and drafts stay on this device unless you share them.
+Cloud AI has a daily limit that refreshes tomorrow; the on-device brain keeps working meanwhile.
+Classic site (untouched): https://justinahiggins614-cmyk.github.io/signature-app-archive/
 Ecosystem hub: https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/ecosystem/
-Singularity 2.0: https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/
-Tool: App finder
-Try asking: make me an app card; find an app by category; build an app index
+This 2.0 home: https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/ecosystem/signature-app-archive/
+Complete set files: api.json, llms.txt, accessible.txt, compartment.json, database.json, database-signature.json, generator.py, spec-draft.txt (draft, not filed).
+By Anonymous of Peace.

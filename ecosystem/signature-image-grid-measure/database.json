@@ -1,0 +1,248 @@
+{
+ "name": "The Signature Image Grid and Measure Database",
+ "slug": "signature-image-grid-measure",
+ "kind": "main database",
+ "label": "generated starter records, expandable via generator.py",
+ "records": [
+  {
+   "id": "signature-image-grid-measure-0101",
+   "section": "Grid",
+   "title": "The Signature Image Grid and Measure \u2014 Grid record 1",
+   "summary": "Grid entry for The Signature Image Grid and Measure: Image grid and measure \u2014 grid, measure, and scale any image.",
+   "tool": "Grid measurer",
+   "status": "generated starter record",
+   "source": "Signature-generated in this compartment (honest label: not harvested real-world data)",
+   "by": "Anonymous of Peace"
+  },
+  {
+   "id": "signature-image-grid-measure-0102",
+   "section": "Grid",
+   "title": "The Signature Image Grid and Measure \u2014 Grid record 2",
+   "summary": "Grid entry for The Signature Image Grid and Measure: Image grid and measure \u2014 grid, measure, and scale any image.",
+   "tool": "Grid measurer",
+   "status": "generated starter record",
+   "source": "Signature-generated in this compartment (honest label: not harvested real-world data)",
+   "by": "Anonymous of Peace"
+  },
+  {
+   "id": "signature-image-grid-measure-0103",
+   "section": "Grid",
+   "title": "The Signature Image Grid and Measure \u2014 Grid record 3",
+   "summary": "Grid entry for The Signature Image Grid and Measure: Image grid and measure \u2014 grid, measure, and scale any image.",
+   "tool": "Grid measurer",
+   "status": "generated starter record",
+   "source": "Signature-generated in this compartment (honest label: not harvested real-world data)",
+   "by": "Anonymous of Peace"
+  },
+  {
+   "id": "signature-image-grid-measure-0104",
+   "section": "Grid",
+   "title": "The Signature Image Grid and Measure \u2014 Grid record 4",
+   "summary": "Grid entry for The Signature Image Grid and Measure: Image grid and measure \u2014 grid, measure, and scale any image.",
+   "tool": "Grid measurer",
+   "status": "generated starter record",
+   "source": "Signature-generated in this compartment (honest label: not harvested real-world data)",
+   "by": "Anonymous of Peace"
+  },
+  {
+   "id": "signature-image-grid-measure-0201",
+   "section": "Measure",
+   "title": "The Signature Image Grid and Measure \u2014 Measure record 1",
+   "summary": "Measure entry for The Signature Image Grid and Measure: Image grid and measure \u2014 grid, measure, and scale any image.",
+   "tool": "Grid measurer",
+   "status": "generated starter record",
+   "source": "Signature-generated in this compartment (honest label: not harvested real-world data)",
+   "by": "Anonymous of Peace"
+  },
+  {
+   "id": "signature-image-grid-measure-0202",
+   "section": "Measure",
+   "title": "The Signature Image Grid and Measure \u2014 Measure record 2",
+   "summary": "Measure entry for The Signature Image Grid and Measure: Image grid and measure \u2014 grid, measure, and scale any image.",
+   "tool": "Grid measurer",
+   "status": "generated starter record",
+   "source": "Signature-generated in this compartment (honest label: not harvested real-world data)",
+   "by": "Anonymous of Peace"
+  },
+  {
+   "id": "signature-image-grid-measure-0203",
+   "section": "Measure",
+   "title": "The Signature Image Grid and Measure \u2014 Measure record 3",
+   "summary": "Measure entry for The Signature Image Grid and Measure: Image grid and measure \u2014 grid, measure, and scale any image.",
+   "tool": "Grid measurer",
+   "status": "generated starter record",
+   "source": "Signature-generated in this compartment (honest label: not harvested real-world data)",
+   "by": "Anonymous of Peace"
+  },
+  {
+   "id": "signature-image-grid-measure-0204",
+   "section": "Measure",
+   "title": "The Signature Image Grid and Measure \u2014 Measure record 4",
+   "summary": "Measure entry for The Signature Image Grid and Measure: Image grid and measure \u2014 grid, measure, and scale any image.",
+   "tool": "Grid measurer",
+   "status": "generated starter record",
+   "source": "Signature-generated in this compartment (honest label: not harvested real-world data)",
+   "by": "Anonymous of Peace"
+  },
+  {
+   "id": "signature-image-grid-measure-0301",
+   "section": "Scale",
+   "title": "The Signature Image Grid and Measure \u2014 Scale record 1",
+   "summary": "Scale entry for The Signature Image Grid and Measure: Image grid and measure \u2014 grid, measure, and scale any image.",
+   "tool": "Grid measurer",
+   "status": "generated starter record",
+   "source": "Signature-generated in this compartment (honest label: not harvested real-world data)",
+   "by": "Anonymous of Peace"
+  },
+  {
+   "id": "signature-image-grid-measure-0302",
+   "section": "Scale",
+   "title": "The Signature Image Grid and Measure \u2014 Scale record 2",
+   "summary": "Scale entry for The Signature Image Grid and Measure: Image grid and measure \u2014 grid, measure, and scale any image.",
+   "tool": "Grid measurer",
+   "status": "generated starter record",
+   "source": "Signature-generated in this compartment (honest label: not harvested real-world data)",
+   "by": "Anonymous of Peace"
+  },
+  {
+   "id": "signature-image-grid-measure-0303",
+   "section": "Scale",
+   "title": "The Signature Image Grid and Measure \u2014 Scale record 3",
+   "summary": "Scale entry for The Signature Image Grid and Measure: Image grid and measure \u2014 grid, measure, and scale any image.",
+   "tool": "Grid measurer",
+   "status": "generated starter record",
+   "source": "Signature-generated in this compartment (honest label: not harvested real-world data)",
+   "by": "Anonymous of Peace"
+  },
+  {
+   "id": "signature-image-grid-measure-0304",
+   "section": "Scale",
+   "title": "The Signature Image Grid and Measure \u2014 Scale record 4",
+   "summary": "Scale entry for The Signature Image Grid and Measure: Image grid and measure \u2014 grid, measure, and scale any image.",
+   "tool": "Grid measurer",
+   "status": "generated starter record",
+   "source": "Signature-generated in this compartment (honest label: not harvested real-world data)",
+   "by": "Anonymous of Peace"
+  },
+  {
+   "id": "signature-image-grid-measure-0401",
+   "section": "Ratio",
+   "title": "The Signature Image Grid and Measure \u2014 Ratio record 1",
+   "summary": "Ratio entry for The Signature Image Grid and Measure: Image grid and measure \u2014 grid, measure, and scale any image.",
+   "tool": "Grid measurer",
+   "status": "generated starter record",
+   "source": "Signature-generated in this compartment (honest label: not harvested real-world data)",
+   "by": "Anonymous of Peace"
+  },
+  {
+   "id": "signature-image-grid-measure-0402",
+   "section": "Ratio",
+   "title": "The Signature Image Grid and Measure \u2014 Ratio record 2",
+   "summary": "Ratio entry for The Signature Image Grid and Measure: Image grid and measure \u2014 grid, measure, and scale any image.",
+   "tool": "Grid measurer",
+   "status": "generated starter record",
+   "source": "Signature-generated in this compartment (honest label: not harvested real-world data)",
+   "by": "Anonymous of Peace"
+  },
+  {
+   "id": "signature-image-grid-measure-0403",
+   "section": "Ratio",
+   "title": "The Signature Image Grid and Measure \u2014 Ratio record 3",
+   "summary": "Ratio entry for The Signature Image Grid and Measure: Image grid and measure \u2014 grid, measure, and scale any image.",
+   "tool": "Grid measurer",
+   "status": "generated starter record",
+   "source": "Signature-generated in this compartment (honest label: not harvested real-world data)",
+   "by": "Anonymous of Peace"
+  },
+  {
+   "id": "signature-image-grid-measure-0404",
+   "section": "Ratio",
+   "title": "The Signature Image Grid and Measure \u2014 Ratio record 4",
+   "summary": "Ratio entry for The Signature Image Grid and Measure: Image grid and measure \u2014 grid, measure, and scale any image.",
+   "tool": "Grid measurer",
+   "status": "generated starter record",
+   "source": "Signature-generated in this compartment (honest label: not harvested real-world data)",
+   "by": "Anonymous of Peace"
+  },
+  {
+   "id": "signature-image-grid-measure-0501",
+   "section": "Cells",
+   "title": "The Signature Image Grid and Measure \u2014 Cells record 1",
+   "summary": "Cells entry for The Signature Image Grid and Measure: Image grid and measure \u2014 grid, measure, and scale any image.",
+   "tool": "Grid measurer",
+   "status": "generated starter record",
+   "source": "Signature-generated in this compartment (honest label: not harvested real-world data)",
+   "by": "Anonymous of Peace"
+  },
+  {
+   "id": "signature-image-grid-measure-0502",
+   "section": "Cells",
+   "title": "The Signature Image Grid and Measure \u2014 Cells record 2",
+   "summary": "Cells entry for The Signature Image Grid and Measure: Image grid and measure \u2014 grid, measure, and scale any image.",
+   "tool": "Grid measurer",
+   "status": "generated starter record",
+   "source": "Signature-generated in this compartment (honest label: not harvested real-world data)",
+   "by": "Anonymous of Peace"
+  },
+  {
+   "id": "signature-image-grid-measure-0503",
+   "section": "Cells",
+   "title": "The Signature Image Grid and Measure \u2014 Cells record 3",
+   "summary": "Cells entry for The Signature Image Grid and Measure: Image grid and measure \u2014 grid, measure, and scale any image.",
+   "tool": "Grid measurer",
+   "status": "generated starter record",
+   "source": "Signature-generated in this compartment (honest label: not harvested real-world data)",
+   "by": "Anonymous of Peace"
+  },
+  {
+   "id": "signature-image-grid-measure-0504",
+   "section": "Cells",
+   "title": "The Signature Image Grid and Measure \u2014 Cells record 4",
+   "summary": "Cells entry for The Signature Image Grid and Measure: Image grid and measure \u2014 grid, measure, and scale any image.",
+   "tool": "Grid measurer",
+   "status": "generated starter record",
+   "source": "Signature-generated in this compartment (honest label: not harvested real-world data)",
+   "by": "Anonymous of Peace"
+  },
+  {
+   "id": "signature-image-grid-measure-0601",
+   "section": "Exports",
+   "title": "The Signature Image Grid and Measure \u2014 Exports record 1",
+   "summary": "Exports entry for The Signature Image Grid and Measure: Image grid and measure \u2014 grid, measure, and scale any image.",
+   "tool": "Grid measurer",
+   "status": "generated starter record",
+   "source": "Signature-generated in this compartment (honest label: not harvested real-world data)",
+   "by": "Anonymous of Peace"
+  },
+  {
+   "id": "signature-image-grid-measure-0602",
+   "section": "Exports",
+   "title": "The Signature Image Grid and Measure \u2014 Exports record 2",
+   "summary": "Exports entry for The Signature Image Grid and Measure: Image grid and measure \u2014 grid, measure, and scale any image.",
+   "tool": "Grid measurer",
+   "status": "generated starter record",
+   "source": "Signature-generated in this compartment (honest label: not harvested real-world data)",
+   "by": "Anonymous of Peace"
+  },
+  {
+   "id": "signature-image-grid-measure-0603",
+   "section": "Exports",
+   "title": "The Signature Image Grid and Measure \u2014 Exports record 3",
+   "summary": "Exports entry for The Signature Image Grid and Measure: Image grid and measure \u2014 grid, measure, and scale any image.",
+   "tool": "Grid measurer",
+   "status": "generated starter record",
+   "source": "Signature-generated in this compartment (honest label: not harvested real-world data)",
+   "by": "Anonymous of Peace"
+  },
+  {
+   "id": "signature-image-grid-measure-0604",
+   "section": "Exports",
+   "title": "The Signature Image Grid and Measure \u2014 Exports record 4",
+   "summary": "Exports entry for The Signature Image Grid and Measure: Image grid and measure \u2014 grid, measure, and scale any image.",
+   "tool": "Grid measurer",
+   "status": "generated starter record",
+   "source": "Signature-generated in this compartment (honest label: not harvested real-world data)",
+   "by": "Anonymous of Peace"
+  }
+ ]
+}

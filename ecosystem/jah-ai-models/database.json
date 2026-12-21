@@ -1,0 +1,248 @@
+{
+ "name": "The Signature AI Phone Book Database",
+ "slug": "jah-ai-models",
+ "kind": "main database",
+ "label": "generated starter records, expandable via generator.py",
+ "records": [
+  {
+   "id": "jah-ai-models-0101",
+   "section": "Directory",
+   "title": "The Signature AI Phone Book \u2014 Directory record 1",
+   "summary": "Directory entry for The Signature AI Phone Book: The canonical AI identity source \u2014 every AI in the network, listed and reachable.",
+   "tool": "AI directory",
+   "status": "generated starter record",
+   "source": "Signature-generated in this compartment (honest label: not harvested real-world data)",
+   "by": "Anonymous of Peace"
+  },
+  {
+   "id": "jah-ai-models-0102",
+   "section": "Directory",
+   "title": "The Signature AI Phone Book \u2014 Directory record 2",
+   "summary": "Directory entry for The Signature AI Phone Book: The canonical AI identity source \u2014 every AI in the network, listed and reachable.",
+   "tool": "AI directory",
+   "status": "generated starter record",
+   "source": "Signature-generated in this compartment (honest label: not harvested real-world data)",
+   "by": "Anonymous of Peace"
+  },
+  {
+   "id": "jah-ai-models-0103",
+   "section": "Directory",
+   "title": "The Signature AI Phone Book \u2014 Directory record 3",
+   "summary": "Directory entry for The Signature AI Phone Book: The canonical AI identity source \u2014 every AI in the network, listed and reachable.",
+   "tool": "AI directory",
+   "status": "generated starter record",
+   "source": "Signature-generated in this compartment (honest label: not harvested real-world data)",
+   "by": "Anonymous of Peace"
+  },
+  {
+   "id": "jah-ai-models-0104",
+   "section": "Directory",
+   "title": "The Signature AI Phone Book \u2014 Directory record 4",
+   "summary": "Directory entry for The Signature AI Phone Book: The canonical AI identity source \u2014 every AI in the network, listed and reachable.",
+   "tool": "AI directory",
+   "status": "generated starter record",
+   "source": "Signature-generated in this compartment (honest label: not harvested real-world data)",
+   "by": "Anonymous of Peace"
+  },
+  {
+   "id": "jah-ai-models-0201",
+   "section": "Routing",
+   "title": "The Signature AI Phone Book \u2014 Routing record 1",
+   "summary": "Routing entry for The Signature AI Phone Book: The canonical AI identity source \u2014 every AI in the network, listed and reachable.",
+   "tool": "AI directory",
+   "status": "generated starter record",
+   "source": "Signature-generated in this compartment (honest label: not harvested real-world data)",
+   "by": "Anonymous of Peace"
+  },
+  {
+   "id": "jah-ai-models-0202",
+   "section": "Routing",
+   "title": "The Signature AI Phone Book \u2014 Routing record 2",
+   "summary": "Routing entry for The Signature AI Phone Book: The canonical AI identity source \u2014 every AI in the network, listed and reachable.",
+   "tool": "AI directory",
+   "status": "generated starter record",
+   "source": "Signature-generated in this compartment (honest label: not harvested real-world data)",
+   "by": "Anonymous of Peace"
+  },
+  {
+   "id": "jah-ai-models-0203",
+   "section": "Routing",
+   "title": "The Signature AI Phone Book \u2014 Routing record 3",
+   "summary": "Routing entry for The Signature AI Phone Book: The canonical AI identity source \u2014 every AI in the network, listed and reachable.",
+   "tool": "AI directory",
+   "status": "generated starter record",
+   "source": "Signature-generated in this compartment (honest label: not harvested real-world data)",
+   "by": "Anonymous of Peace"
+  },
+  {
+   "id": "jah-ai-models-0204",
+   "section": "Routing",
+   "title": "The Signature AI Phone Book \u2014 Routing record 4",
+   "summary": "Routing entry for The Signature AI Phone Book: The canonical AI identity source \u2014 every AI in the network, listed and reachable.",
+   "tool": "AI directory",
+   "status": "generated starter record",
+   "source": "Signature-generated in this compartment (honest label: not harvested real-world data)",
+   "by": "Anonymous of Peace"
+  },
+  {
+   "id": "jah-ai-models-0301",
+   "section": "Identity",
+   "title": "The Signature AI Phone Book \u2014 Identity record 1",
+   "summary": "Identity entry for The Signature AI Phone Book: The canonical AI identity source \u2014 every AI in the network, listed and reachable.",
+   "tool": "AI directory",
+   "status": "generated starter record",
+   "source": "Signature-generated in this compartment (honest label: not harvested real-world data)",
+   "by": "Anonymous of Peace"
+  },
+  {
+   "id": "jah-ai-models-0302",
+   "section": "Identity",
+   "title": "The Signature AI Phone Book \u2014 Identity record 2",
+   "summary": "Identity entry for The Signature AI Phone Book: The canonical AI identity source \u2014 every AI in the network, listed and reachable.",
+   "tool": "AI directory",
+   "status": "generated starter record",
+   "source": "Signature-generated in this compartment (honest label: not harvested real-world data)",
+   "by": "Anonymous of Peace"
+  },
+  {
+   "id": "jah-ai-models-0303",
+   "section": "Identity",
+   "title": "The Signature AI Phone Book \u2014 Identity record 3",
+   "summary": "Identity entry for The Signature AI Phone Book: The canonical AI identity source \u2014 every AI in the network, listed and reachable.",
+   "tool": "AI directory",
+   "status": "generated starter record",
+   "source": "Signature-generated in this compartment (honest label: not harvested real-world data)",
+   "by": "Anonymous of Peace"
+  },
+  {
+   "id": "jah-ai-models-0304",
+   "section": "Identity",
+   "title": "The Signature AI Phone Book \u2014 Identity record 4",
+   "summary": "Identity entry for The Signature AI Phone Book: The canonical AI identity source \u2014 every AI in the network, listed and reachable.",
+   "tool": "AI directory",
+   "status": "generated starter record",
+   "source": "Signature-generated in this compartment (honest label: not harvested real-world data)",
+   "by": "Anonymous of Peace"
+  },
+  {
+   "id": "jah-ai-models-0401",
+   "section": "Subjects",
+   "title": "The Signature AI Phone Book \u2014 Subjects record 1",
+   "summary": "Subjects entry for The Signature AI Phone Book: The canonical AI identity source \u2014 every AI in the network, listed and reachable.",
+   "tool": "AI directory",
+   "status": "generated starter record",
+   "source": "Signature-generated in this compartment (honest label: not harvested real-world data)",
+   "by": "Anonymous of Peace"
+  },
+  {
+   "id": "jah-ai-models-0402",
+   "section": "Subjects",
+   "title": "The Signature AI Phone Book \u2014 Subjects record 2",
+   "summary": "Subjects entry for The Signature AI Phone Book: The canonical AI identity source \u2014 every AI in the network, listed and reachable.",
+   "tool": "AI directory",
+   "status": "generated starter record",
+   "source": "Signature-generated in this compartment (honest label: not harvested real-world data)",
+   "by": "Anonymous of Peace"
+  },
+  {
+   "id": "jah-ai-models-0403",
+   "section": "Subjects",
+   "title": "The Signature AI Phone Book \u2014 Subjects record 3",
+   "summary": "Subjects entry for The Signature AI Phone Book: The canonical AI identity source \u2014 every AI in the network, listed and reachable.",
+   "tool": "AI directory",
+   "status": "generated starter record",
+   "source": "Signature-generated in this compartment (honest label: not harvested real-world data)",
+   "by": "Anonymous of Peace"
+  },
+  {
+   "id": "jah-ai-models-0404",
+   "section": "Subjects",
+   "title": "The Signature AI Phone Book \u2014 Subjects record 4",
+   "summary": "Subjects entry for The Signature AI Phone Book: The canonical AI identity source \u2014 every AI in the network, listed and reachable.",
+   "tool": "AI directory",
+   "status": "generated starter record",
+   "source": "Signature-generated in this compartment (honest label: not harvested real-world data)",
+   "by": "Anonymous of Peace"
+  },
+  {
+   "id": "jah-ai-models-0501",
+   "section": "Compartments",
+   "title": "The Signature AI Phone Book \u2014 Compartments record 1",
+   "summary": "Compartments entry for The Signature AI Phone Book: The canonical AI identity source \u2014 every AI in the network, listed and reachable.",
+   "tool": "AI directory",
+   "status": "generated starter record",
+   "source": "Signature-generated in this compartment (honest label: not harvested real-world data)",
+   "by": "Anonymous of Peace"
+  },
+  {
+   "id": "jah-ai-models-0502",
+   "section": "Compartments",
+   "title": "The Signature AI Phone Book \u2014 Compartments record 2",
+   "summary": "Compartments entry for The Signature AI Phone Book: The canonical AI identity source \u2014 every AI in the network, listed and reachable.",
+   "tool": "AI directory",
+   "status": "generated starter record",
+   "source": "Signature-generated in this compartment (honest label: not harvested real-world data)",
+   "by": "Anonymous of Peace"
+  },
+  {
+   "id": "jah-ai-models-0503",
+   "section": "Compartments",
+   "title": "The Signature AI Phone Book \u2014 Compartments record 3",
+   "summary": "Compartments entry for The Signature AI Phone Book: The canonical AI identity source \u2014 every AI in the network, listed and reachable.",
+   "tool": "AI directory",
+   "status": "generated starter record",
+   "source": "Signature-generated in this compartment (honest label: not harvested real-world data)",
+   "by": "Anonymous of Peace"
+  },
+  {
+   "id": "jah-ai-models-0504",
+   "section": "Compartments",
+   "title": "The Signature AI Phone Book \u2014 Compartments record 4",
+   "summary": "Compartments entry for The Signature AI Phone Book: The canonical AI identity source \u2014 every AI in the network, listed and reachable.",
+   "tool": "AI directory",
+   "status": "generated starter record",
+   "source": "Signature-generated in this compartment (honest label: not harvested real-world data)",
+   "by": "Anonymous of Peace"
+  },
+  {
+   "id": "jah-ai-models-0601",
+   "section": "Catalog",
+   "title": "The Signature AI Phone Book \u2014 Catalog record 1",
+   "summary": "Catalog entry for The Signature AI Phone Book: The canonical AI identity source \u2014 every AI in the network, listed and reachable.",
+   "tool": "AI directory",
+   "status": "generated starter record",
+   "source": "Signature-generated in this compartment (honest label: not harvested real-world data)",
+   "by": "Anonymous of Peace"
+  },
+  {
+   "id": "jah-ai-models-0602",
+   "section": "Catalog",
+   "title": "The Signature AI Phone Book \u2014 Catalog record 2",
+   "summary": "Catalog entry for The Signature AI Phone Book: The canonical AI identity source \u2014 every AI in the network, listed and reachable.",
+   "tool": "AI directory",
+   "status": "generated starter record",
+   "source": "Signature-generated in this compartment (honest label: not harvested real-world data)",
+   "by": "Anonymous of Peace"
+  },
+  {
+   "id": "jah-ai-models-0603",
+   "section": "Catalog",
+   "title": "The Signature AI Phone Book \u2014 Catalog record 3",
+   "summary": "Catalog entry for The Signature AI Phone Book: The canonical AI identity source \u2014 every AI in the network, listed and reachable.",
+   "tool": "AI directory",
+   "status": "generated starter record",
+   "source": "Signature-generated in this compartment (honest label: not harvested real-world data)",
+   "by": "Anonymous of Peace"
+  },
+  {
+   "id": "jah-ai-models-0604",
+   "section": "Catalog",
+   "title": "The Signature AI Phone Book \u2014 Catalog record 4",
+   "summary": "Catalog entry for The Signature AI Phone Book: The canonical AI identity source \u2014 every AI in the network, listed and reachable.",
+   "tool": "AI directory",
+   "status": "generated starter record",
+   "source": "Signature-generated in this compartment (honest label: not harvested real-world data)",
+   "by": "Anonymous of Peace"
+  }
+ ]
+}

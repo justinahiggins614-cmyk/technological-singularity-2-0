@@ -1,0 +1,14 @@
+Signature Law Library 2.0 — accessible plain version
+
+All state and federal laws indexed from official sources, plus the 484-type Violation Catalog.
+
+Free to use. You ask. It builds.
+Tool: Law library. Try: look up a law about trespass; what is the violation catalog; open the live library.
+Sections: Official sources, State laws, Federal laws, Violation Catalog, Index, Plain version.
+Privacy: chat and drafts stay on this device unless you share them.
+Cloud AI has a daily limit that refreshes tomorrow; the on-device brain keeps working meanwhile.
+Classic site (untouched): https://justinahiggins614-cmyk.github.io/signature-law-library/
+Ecosystem hub: https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/ecosystem/
+This 2.0 home: https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/ecosystem/signature-law-library/
+Complete set files: api.json, llms.txt, accessible.txt, compartment.json, database.json, database-signature.json, generator.py, spec-draft.txt (draft, not filed).
+By Anonymous of Peace.

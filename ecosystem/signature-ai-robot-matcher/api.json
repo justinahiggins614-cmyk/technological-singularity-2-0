@@ -1,0 +1,42 @@
+{
+ "name": "The Signature AI to Robot Matcher 2.0",
+ "slug": "signature-ai-robot-matcher",
+ "number": 20,
+ "thing": "Match an AI to a robot body \u2014 the right brain for the right machine.",
+ "tool": "Robot matcher",
+ "classic": "https://justinahiggins614-cmyk.github.io/signature-ai-robot-matcher/",
+ "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/ecosystem/signature-ai-robot-matcher/",
+ "ecosystem_hub": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/ecosystem/",
+ "singularity_2_0": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/",
+ "accessible": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/ecosystem/signature-ai-robot-matcher/accessible.txt",
+ "llms": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/ecosystem/signature-ai-robot-matcher/llms.txt",
+ "author": "Anonymous of Peace",
+ "price": "Free to use",
+ "examples": [
+  "match a robot for warehouse lifting",
+  "what sensors for navigation",
+  "match brain to body"
+ ],
+ "sections": [
+  "Matching",
+  "Bodies",
+  "Brains",
+  "Sensors",
+  "Tasks",
+  "Safety"
+ ],
+ "complete_set": {
+  "website": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/ecosystem/signature-ai-robot-matcher/",
+  "accessible": "accessible.txt",
+  "ai": "subject brain in index.html (Robot matcher)",
+  "database_pair": [
+   "database.json",
+   "database-signature.json"
+  ],
+  "generator": "generator.py",
+  "spec_draft": "spec-draft.txt (draft, not filed)"
+ },
+ "privacy": "On-device first; chat/drafts stay in this browser compartment unless shared.",
+ "cloud_ai": "Daily limit, refreshes tomorrow; on-device brain keeps working meanwhile.",
+ "labels": "Generated starter records labeled as generated; spec is a draft, not filed; classic untouched."
+}

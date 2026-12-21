@@ -1,0 +1,42 @@
+{
+ "name": "Signature Math 2.0",
+ "slug": "signature-math",
+ "number": 1,
+ "thing": "Mathematics, equations, and the Signature math seed \u2014 solve, explore, and generate math.",
+ "tool": "Equation solver",
+ "classic": "https://justinahiggins614-cmyk.github.io/signature-math/",
+ "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/ecosystem/signature-math/",
+ "ecosystem_hub": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/ecosystem/",
+ "singularity_2_0": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/",
+ "accessible": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/ecosystem/signature-math/accessible.txt",
+ "llms": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/ecosystem/signature-math/llms.txt",
+ "author": "Anonymous of Peace",
+ "price": "Free to use",
+ "examples": [
+  "solve x^2-5x+6=0",
+  "make a fractions practice set",
+  "what is 17*24"
+ ],
+ "sections": [
+  "Algebra",
+  "Geometry",
+  "Calculus",
+  "Number",
+  "Data",
+  "Seed"
+ ],
+ "complete_set": {
+  "website": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/ecosystem/signature-math/",
+  "accessible": "accessible.txt",
+  "ai": "subject brain in index.html (Equation solver)",
+  "database_pair": [
+   "database.json",
+   "database-signature.json"
+  ],
+  "generator": "generator.py",
+  "spec_draft": "spec-draft.txt (draft, not filed)"
+ },
+ "privacy": "On-device first; chat/drafts stay in this browser compartment unless shared.",
+ "cloud_ai": "Daily limit, refreshes tomorrow; on-device brain keeps working meanwhile.",
+ "labels": "Generated starter records labeled as generated; spec is a draft, not filed; classic untouched."
+}

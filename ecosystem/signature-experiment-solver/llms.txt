@@ -1,0 +1,13 @@
+# The Signature Experiment Solver 2.0
+
+> Solve experiments — design, simulate, and solve scientific experiments.
+
+- Slug: signature-experiment-solver
+- Number: 21
+- Tool: Experiment solver
+- Classic (untouched): https://justinahiggins614-cmyk.github.io/signature-experiment-solver/
+- This 2.0 home: https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/ecosystem/signature-experiment-solver/
+- Hub: https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/ecosystem/
+- Files: index.html, accessible.txt, api.json, llms.txt, compartment.json, database.json, database-signature.json, generator.py, spec-draft.txt
+- Labels: generated starter records; spec draft not filed; on-device subject brain; cloud AI daily limit refreshes tomorrow.
+- Free to use. By Anonymous of Peace.

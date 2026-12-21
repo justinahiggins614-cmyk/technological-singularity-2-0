@@ -1,0 +1,248 @@
+{
+ "name": "The Signature 3D Print Mega Mall Database",
+ "slug": "signature-3d-print",
+ "kind": "main database",
+ "label": "generated starter records, expandable via generator.py",
+ "records": [
+  {
+   "id": "signature-3d-print-0101",
+   "section": "Catalog",
+   "title": "The Signature 3D Print Mega Mall \u2014 Catalog record 1",
+   "summary": "Catalog entry for The Signature 3D Print Mega Mall: 3D print mega mall \u2014 printable things, cataloged and customizable.",
+   "tool": "Print explorer",
+   "status": "generated starter record",
+   "source": "Signature-generated in this compartment (honest label: not harvested real-world data)",
+   "by": "Anonymous of Peace"
+  },
+  {
+   "id": "signature-3d-print-0102",
+   "section": "Catalog",
+   "title": "The Signature 3D Print Mega Mall \u2014 Catalog record 2",
+   "summary": "Catalog entry for The Signature 3D Print Mega Mall: 3D print mega mall \u2014 printable things, cataloged and customizable.",
+   "tool": "Print explorer",
+   "status": "generated starter record",
+   "source": "Signature-generated in this compartment (honest label: not harvested real-world data)",
+   "by": "Anonymous of Peace"
+  },
+  {
+   "id": "signature-3d-print-0103",
+   "section": "Catalog",
+   "title": "The Signature 3D Print Mega Mall \u2014 Catalog record 3",
+   "summary": "Catalog entry for The Signature 3D Print Mega Mall: 3D print mega mall \u2014 printable things, cataloged and customizable.",
+   "tool": "Print explorer",
+   "status": "generated starter record",
+   "source": "Signature-generated in this compartment (honest label: not harvested real-world data)",
+   "by": "Anonymous of Peace"
+  },
+  {
+   "id": "signature-3d-print-0104",
+   "section": "Catalog",
+   "title": "The Signature 3D Print Mega Mall \u2014 Catalog record 4",
+   "summary": "Catalog entry for The Signature 3D Print Mega Mall: 3D print mega mall \u2014 printable things, cataloged and customizable.",
+   "tool": "Print explorer",
+   "status": "generated starter record",
+   "source": "Signature-generated in this compartment (honest label: not harvested real-world data)",
+   "by": "Anonymous of Peace"
+  },
+  {
+   "id": "signature-3d-print-0201",
+   "section": "Customizable",
+   "title": "The Signature 3D Print Mega Mall \u2014 Customizable record 1",
+   "summary": "Customizable entry for The Signature 3D Print Mega Mall: 3D print mega mall \u2014 printable things, cataloged and customizable.",
+   "tool": "Print explorer",
+   "status": "generated starter record",
+   "source": "Signature-generated in this compartment (honest label: not harvested real-world data)",
+   "by": "Anonymous of Peace"
+  },
+  {
+   "id": "signature-3d-print-0202",
+   "section": "Customizable",
+   "title": "The Signature 3D Print Mega Mall \u2014 Customizable record 2",
+   "summary": "Customizable entry for The Signature 3D Print Mega Mall: 3D print mega mall \u2014 printable things, cataloged and customizable.",
+   "tool": "Print explorer",
+   "status": "generated starter record",
+   "source": "Signature-generated in this compartment (honest label: not harvested real-world data)",
+   "by": "Anonymous of Peace"
+  },
+  {
+   "id": "signature-3d-print-0203",
+   "section": "Customizable",
+   "title": "The Signature 3D Print Mega Mall \u2014 Customizable record 3",
+   "summary": "Customizable entry for The Signature 3D Print Mega Mall: 3D print mega mall \u2014 printable things, cataloged and customizable.",
+   "tool": "Print explorer",
+   "status": "generated starter record",
+   "source": "Signature-generated in this compartment (honest label: not harvested real-world data)",
+   "by": "Anonymous of Peace"
+  },
+  {
+   "id": "signature-3d-print-0204",
+   "section": "Customizable",
+   "title": "The Signature 3D Print Mega Mall \u2014 Customizable record 4",
+   "summary": "Customizable entry for The Signature 3D Print Mega Mall: 3D print mega mall \u2014 printable things, cataloged and customizable.",
+   "tool": "Print explorer",
+   "status": "generated starter record",
+   "source": "Signature-generated in this compartment (honest label: not harvested real-world data)",
+   "by": "Anonymous of Peace"
+  },
+  {
+   "id": "signature-3d-print-0301",
+   "section": "Filament",
+   "title": "The Signature 3D Print Mega Mall \u2014 Filament record 1",
+   "summary": "Filament entry for The Signature 3D Print Mega Mall: 3D print mega mall \u2014 printable things, cataloged and customizable.",
+   "tool": "Print explorer",
+   "status": "generated starter record",
+   "source": "Signature-generated in this compartment (honest label: not harvested real-world data)",
+   "by": "Anonymous of Peace"
+  },
+  {
+   "id": "signature-3d-print-0302",
+   "section": "Filament",
+   "title": "The Signature 3D Print Mega Mall \u2014 Filament record 2",
+   "summary": "Filament entry for The Signature 3D Print Mega Mall: 3D print mega mall \u2014 printable things, cataloged and customizable.",
+   "tool": "Print explorer",
+   "status": "generated starter record",
+   "source": "Signature-generated in this compartment (honest label: not harvested real-world data)",
+   "by": "Anonymous of Peace"
+  },
+  {
+   "id": "signature-3d-print-0303",
+   "section": "Filament",
+   "title": "The Signature 3D Print Mega Mall \u2014 Filament record 3",
+   "summary": "Filament entry for The Signature 3D Print Mega Mall: 3D print mega mall \u2014 printable things, cataloged and customizable.",
+   "tool": "Print explorer",
+   "status": "generated starter record",
+   "source": "Signature-generated in this compartment (honest label: not harvested real-world data)",
+   "by": "Anonymous of Peace"
+  },
+  {
+   "id": "signature-3d-print-0304",
+   "section": "Filament",
+   "title": "The Signature 3D Print Mega Mall \u2014 Filament record 4",
+   "summary": "Filament entry for The Signature 3D Print Mega Mall: 3D print mega mall \u2014 printable things, cataloged and customizable.",
+   "tool": "Print explorer",
+   "status": "generated starter record",
+   "source": "Signature-generated in this compartment (honest label: not harvested real-world data)",
+   "by": "Anonymous of Peace"
+  },
+  {
+   "id": "signature-3d-print-0401",
+   "section": "Print time",
+   "title": "The Signature 3D Print Mega Mall \u2014 Print time record 1",
+   "summary": "Print time entry for The Signature 3D Print Mega Mall: 3D print mega mall \u2014 printable things, cataloged and customizable.",
+   "tool": "Print explorer",
+   "status": "generated starter record",
+   "source": "Signature-generated in this compartment (honest label: not harvested real-world data)",
+   "by": "Anonymous of Peace"
+  },
+  {
+   "id": "signature-3d-print-0402",
+   "section": "Print time",
+   "title": "The Signature 3D Print Mega Mall \u2014 Print time record 2",
+   "summary": "Print time entry for The Signature 3D Print Mega Mall: 3D print mega mall \u2014 printable things, cataloged and customizable.",
+   "tool": "Print explorer",
+   "status": "generated starter record",
+   "source": "Signature-generated in this compartment (honest label: not harvested real-world data)",
+   "by": "Anonymous of Peace"
+  },
+  {
+   "id": "signature-3d-print-0403",
+   "section": "Print time",
+   "title": "The Signature 3D Print Mega Mall \u2014 Print time record 3",
+   "summary": "Print time entry for The Signature 3D Print Mega Mall: 3D print mega mall \u2014 printable things, cataloged and customizable.",
+   "tool": "Print explorer",
+   "status": "generated starter record",
+   "source": "Signature-generated in this compartment (honest label: not harvested real-world data)",
+   "by": "Anonymous of Peace"
+  },
+  {
+   "id": "signature-3d-print-0404",
+   "section": "Print time",
+   "title": "The Signature 3D Print Mega Mall \u2014 Print time record 4",
+   "summary": "Print time entry for The Signature 3D Print Mega Mall: 3D print mega mall \u2014 printable things, cataloged and customizable.",
+   "tool": "Print explorer",
+   "status": "generated starter record",
+   "source": "Signature-generated in this compartment (honest label: not harvested real-world data)",
+   "by": "Anonymous of Peace"
+  },
+  {
+   "id": "signature-3d-print-0501",
+   "section": "Models",
+   "title": "The Signature 3D Print Mega Mall \u2014 Models record 1",
+   "summary": "Models entry for The Signature 3D Print Mega Mall: 3D print mega mall \u2014 printable things, cataloged and customizable.",
+   "tool": "Print explorer",
+   "status": "generated starter record",
+   "source": "Signature-generated in this compartment (honest label: not harvested real-world data)",
+   "by": "Anonymous of Peace"
+  },
+  {
+   "id": "signature-3d-print-0502",
+   "section": "Models",
+   "title": "The Signature 3D Print Mega Mall \u2014 Models record 2",
+   "summary": "Models entry for The Signature 3D Print Mega Mall: 3D print mega mall \u2014 printable things, cataloged and customizable.",
+   "tool": "Print explorer",
+   "status": "generated starter record",
+   "source": "Signature-generated in this compartment (honest label: not harvested real-world data)",
+   "by": "Anonymous of Peace"
+  },
+  {
+   "id": "signature-3d-print-0503",
+   "section": "Models",
+   "title": "The Signature 3D Print Mega Mall \u2014 Models record 3",
+   "summary": "Models entry for The Signature 3D Print Mega Mall: 3D print mega mall \u2014 printable things, cataloged and customizable.",
+   "tool": "Print explorer",
+   "status": "generated starter record",
+   "source": "Signature-generated in this compartment (honest label: not harvested real-world data)",
+   "by": "Anonymous of Peace"
+  },
+  {
+   "id": "signature-3d-print-0504",
+   "section": "Models",
+   "title": "The Signature 3D Print Mega Mall \u2014 Models record 4",
+   "summary": "Models entry for The Signature 3D Print Mega Mall: 3D print mega mall \u2014 printable things, cataloged and customizable.",
+   "tool": "Print explorer",
+   "status": "generated starter record",
+   "source": "Signature-generated in this compartment (honest label: not harvested real-world data)",
+   "by": "Anonymous of Peace"
+  },
+  {
+   "id": "signature-3d-print-0601",
+   "section": "Generators",
+   "title": "The Signature 3D Print Mega Mall \u2014 Generators record 1",
+   "summary": "Generators entry for The Signature 3D Print Mega Mall: 3D print mega mall \u2014 printable things, cataloged and customizable.",
+   "tool": "Print explorer",
+   "status": "generated starter record",
+   "source": "Signature-generated in this compartment (honest label: not harvested real-world data)",
+   "by": "Anonymous of Peace"
+  },
+  {
+   "id": "signature-3d-print-0602",
+   "section": "Generators",
+   "title": "The Signature 3D Print Mega Mall \u2014 Generators record 2",
+   "summary": "Generators entry for The Signature 3D Print Mega Mall: 3D print mega mall \u2014 printable things, cataloged and customizable.",
+   "tool": "Print explorer",
+   "status": "generated starter record",
+   "source": "Signature-generated in this compartment (honest label: not harvested real-world data)",
+   "by": "Anonymous of Peace"
+  },
+  {
+   "id": "signature-3d-print-0603",
+   "section": "Generators",
+   "title": "The Signature 3D Print Mega Mall \u2014 Generators record 3",
+   "summary": "Generators entry for The Signature 3D Print Mega Mall: 3D print mega mall \u2014 printable things, cataloged and customizable.",
+   "tool": "Print explorer",
+   "status": "generated starter record",
+   "source": "Signature-generated in this compartment (honest label: not harvested real-world data)",
+   "by": "Anonymous of Peace"
+  },
+  {
+   "id": "signature-3d-print-0604",
+   "section": "Generators",
+   "title": "The Signature 3D Print Mega Mall \u2014 Generators record 4",
+   "summary": "Generators entry for The Signature 3D Print Mega Mall: 3D print mega mall \u2014 printable things, cataloged and customizable.",
+   "tool": "Print explorer",
+   "status": "generated starter record",
+   "source": "Signature-generated in this compartment (honest label: not harvested real-world data)",
+   "by": "Anonymous of Peace"
+  }
+ ]
+}

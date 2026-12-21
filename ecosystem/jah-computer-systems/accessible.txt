@@ -1,11 +1,14 @@
-The Signature PC System Depository 2.0 — Singularity 2.0 Ecosystem
-By Anonymous of Peace. Free to use.
+The Signature PC System Depository 2.0 — accessible plain version
 
-What it is: Computer systems depository — machines, builds, and system records.
-You ask. It builds. Direct order builds right away.
-Classic site (live, untouched): https://justinahiggins614-cmyk.github.io/jah-computer-systems/
-2.0 page: https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/ecosystem/jah-computer-systems/
+Computer systems depository — machines, builds, and system records.
+
+Free to use. You ask. It builds.
+Tool: System builder. Try: build a pc for video editing; how much ram do I need; estimate storage for 10000 photos.
+Sections: Machines, Builds, Parts, Records, Upgrades, Generators.
+Privacy: chat and drafts stay on this device unless you share them.
+Cloud AI has a daily limit that refreshes tomorrow; the on-device brain keeps working meanwhile.
+Classic site (untouched): https://justinahiggins614-cmyk.github.io/jah-computer-systems/
 Ecosystem hub: https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/ecosystem/
-Singularity 2.0: https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/
-Tool: System builder
-Try asking: make me a PC build list; compare two systems; build a parts index
+This 2.0 home: https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/ecosystem/jah-computer-systems/
+Complete set files: api.json, llms.txt, accessible.txt, compartment.json, database.json, database-signature.json, generator.py, spec-draft.txt (draft, not filed).
+By Anonymous of Peace.

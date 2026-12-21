@@ -1,11 +1,14 @@
-The Signature Boundless Generator Archive 2.0 — Singularity 2.0 Ecosystem
-By Anonymous of Peace. Free to use.
+The Signature Boundless Generator Archive 2.0 — accessible plain version
 
-What it is: The boundless generator archive — over a million generated outputs and counting.
-You ask. It builds. Direct order builds right away.
-Classic site (live, untouched): https://justinahiggins614-cmyk.github.io/signature-boundless-generators/
-2.0 page: https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/ecosystem/signature-boundless-generators/
+The boundless generator archive — over a million generated outputs and counting.
+
+Free to use. You ask. It builds.
+Tool: Generator archive. Try: generate 5 ideas for a garden; how many outputs are archived; explain seeds.
+Sections: Archive, Outputs, Seeds, Generators, Counts, Downloads.
+Privacy: chat and drafts stay on this device unless you share them.
+Cloud AI has a daily limit that refreshes tomorrow; the on-device brain keeps working meanwhile.
+Classic site (untouched): https://justinahiggins614-cmyk.github.io/signature-boundless-generators/
 Ecosystem hub: https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/ecosystem/
-Singularity 2.0: https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/
-Tool: Generator archive
-Try asking: make me a generator; show output count; build a generator index
+This 2.0 home: https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/ecosystem/signature-boundless-generators/
+Complete set files: api.json, llms.txt, accessible.txt, compartment.json, database.json, database-signature.json, generator.py, spec-draft.txt (draft, not filed).
+By Anonymous of Peace.

@@ -1,0 +1,248 @@
+{
+ "name": "The Signature AI Database",
+ "slug": "signature-the-ai",
+ "kind": "main database",
+ "label": "generated starter records, expandable via generator.py",
+ "records": [
+  {
+   "id": "signature-the-ai-0101",
+   "section": "Flagship",
+   "title": "The Signature AI \u2014 Flagship record 1",
+   "summary": "Flagship entry for The Signature AI: The Signature AI \u2014 Project 2 flagship, The Signature AI 2.0.",
+   "tool": "Flagship AI",
+   "status": "generated starter record",
+   "source": "Signature-generated in this compartment (honest label: not harvested real-world data)",
+   "by": "Anonymous of Peace"
+  },
+  {
+   "id": "signature-the-ai-0102",
+   "section": "Flagship",
+   "title": "The Signature AI \u2014 Flagship record 2",
+   "summary": "Flagship entry for The Signature AI: The Signature AI \u2014 Project 2 flagship, The Signature AI 2.0.",
+   "tool": "Flagship AI",
+   "status": "generated starter record",
+   "source": "Signature-generated in this compartment (honest label: not harvested real-world data)",
+   "by": "Anonymous of Peace"
+  },
+  {
+   "id": "signature-the-ai-0103",
+   "section": "Flagship",
+   "title": "The Signature AI \u2014 Flagship record 3",
+   "summary": "Flagship entry for The Signature AI: The Signature AI \u2014 Project 2 flagship, The Signature AI 2.0.",
+   "tool": "Flagship AI",
+   "status": "generated starter record",
+   "source": "Signature-generated in this compartment (honest label: not harvested real-world data)",
+   "by": "Anonymous of Peace"
+  },
+  {
+   "id": "signature-the-ai-0104",
+   "section": "Flagship",
+   "title": "The Signature AI \u2014 Flagship record 4",
+   "summary": "Flagship entry for The Signature AI: The Signature AI \u2014 Project 2 flagship, The Signature AI 2.0.",
+   "tool": "Flagship AI",
+   "status": "generated starter record",
+   "source": "Signature-generated in this compartment (honest label: not harvested real-world data)",
+   "by": "Anonymous of Peace"
+  },
+  {
+   "id": "signature-the-ai-0201",
+   "section": "Chat",
+   "title": "The Signature AI \u2014 Chat record 1",
+   "summary": "Chat entry for The Signature AI: The Signature AI \u2014 Project 2 flagship, The Signature AI 2.0.",
+   "tool": "Flagship AI",
+   "status": "generated starter record",
+   "source": "Signature-generated in this compartment (honest label: not harvested real-world data)",
+   "by": "Anonymous of Peace"
+  },
+  {
+   "id": "signature-the-ai-0202",
+   "section": "Chat",
+   "title": "The Signature AI \u2014 Chat record 2",
+   "summary": "Chat entry for The Signature AI: The Signature AI \u2014 Project 2 flagship, The Signature AI 2.0.",
+   "tool": "Flagship AI",
+   "status": "generated starter record",
+   "source": "Signature-generated in this compartment (honest label: not harvested real-world data)",
+   "by": "Anonymous of Peace"
+  },
+  {
+   "id": "signature-the-ai-0203",
+   "section": "Chat",
+   "title": "The Signature AI \u2014 Chat record 3",
+   "summary": "Chat entry for The Signature AI: The Signature AI \u2014 Project 2 flagship, The Signature AI 2.0.",
+   "tool": "Flagship AI",
+   "status": "generated starter record",
+   "source": "Signature-generated in this compartment (honest label: not harvested real-world data)",
+   "by": "Anonymous of Peace"
+  },
+  {
+   "id": "signature-the-ai-0204",
+   "section": "Chat",
+   "title": "The Signature AI \u2014 Chat record 4",
+   "summary": "Chat entry for The Signature AI: The Signature AI \u2014 Project 2 flagship, The Signature AI 2.0.",
+   "tool": "Flagship AI",
+   "status": "generated starter record",
+   "source": "Signature-generated in this compartment (honest label: not harvested real-world data)",
+   "by": "Anonymous of Peace"
+  },
+  {
+   "id": "signature-the-ai-0301",
+   "section": "Builds",
+   "title": "The Signature AI \u2014 Builds record 1",
+   "summary": "Builds entry for The Signature AI: The Signature AI \u2014 Project 2 flagship, The Signature AI 2.0.",
+   "tool": "Flagship AI",
+   "status": "generated starter record",
+   "source": "Signature-generated in this compartment (honest label: not harvested real-world data)",
+   "by": "Anonymous of Peace"
+  },
+  {
+   "id": "signature-the-ai-0302",
+   "section": "Builds",
+   "title": "The Signature AI \u2014 Builds record 2",
+   "summary": "Builds entry for The Signature AI: The Signature AI \u2014 Project 2 flagship, The Signature AI 2.0.",
+   "tool": "Flagship AI",
+   "status": "generated starter record",
+   "source": "Signature-generated in this compartment (honest label: not harvested real-world data)",
+   "by": "Anonymous of Peace"
+  },
+  {
+   "id": "signature-the-ai-0303",
+   "section": "Builds",
+   "title": "The Signature AI \u2014 Builds record 3",
+   "summary": "Builds entry for The Signature AI: The Signature AI \u2014 Project 2 flagship, The Signature AI 2.0.",
+   "tool": "Flagship AI",
+   "status": "generated starter record",
+   "source": "Signature-generated in this compartment (honest label: not harvested real-world data)",
+   "by": "Anonymous of Peace"
+  },
+  {
+   "id": "signature-the-ai-0304",
+   "section": "Builds",
+   "title": "The Signature AI \u2014 Builds record 4",
+   "summary": "Builds entry for The Signature AI: The Signature AI \u2014 Project 2 flagship, The Signature AI 2.0.",
+   "tool": "Flagship AI",
+   "status": "generated starter record",
+   "source": "Signature-generated in this compartment (honest label: not harvested real-world data)",
+   "by": "Anonymous of Peace"
+  },
+  {
+   "id": "signature-the-ai-0401",
+   "section": "Compartments",
+   "title": "The Signature AI \u2014 Compartments record 1",
+   "summary": "Compartments entry for The Signature AI: The Signature AI \u2014 Project 2 flagship, The Signature AI 2.0.",
+   "tool": "Flagship AI",
+   "status": "generated starter record",
+   "source": "Signature-generated in this compartment (honest label: not harvested real-world data)",
+   "by": "Anonymous of Peace"
+  },
+  {
+   "id": "signature-the-ai-0402",
+   "section": "Compartments",
+   "title": "The Signature AI \u2014 Compartments record 2",
+   "summary": "Compartments entry for The Signature AI: The Signature AI \u2014 Project 2 flagship, The Signature AI 2.0.",
+   "tool": "Flagship AI",
+   "status": "generated starter record",
+   "source": "Signature-generated in this compartment (honest label: not harvested real-world data)",
+   "by": "Anonymous of Peace"
+  },
+  {
+   "id": "signature-the-ai-0403",
+   "section": "Compartments",
+   "title": "The Signature AI \u2014 Compartments record 3",
+   "summary": "Compartments entry for The Signature AI: The Signature AI \u2014 Project 2 flagship, The Signature AI 2.0.",
+   "tool": "Flagship AI",
+   "status": "generated starter record",
+   "source": "Signature-generated in this compartment (honest label: not harvested real-world data)",
+   "by": "Anonymous of Peace"
+  },
+  {
+   "id": "signature-the-ai-0404",
+   "section": "Compartments",
+   "title": "The Signature AI \u2014 Compartments record 4",
+   "summary": "Compartments entry for The Signature AI: The Signature AI \u2014 Project 2 flagship, The Signature AI 2.0.",
+   "tool": "Flagship AI",
+   "status": "generated starter record",
+   "source": "Signature-generated in this compartment (honest label: not harvested real-world data)",
+   "by": "Anonymous of Peace"
+  },
+  {
+   "id": "signature-the-ai-0501",
+   "section": "Hub",
+   "title": "The Signature AI \u2014 Hub record 1",
+   "summary": "Hub entry for The Signature AI: The Signature AI \u2014 Project 2 flagship, The Signature AI 2.0.",
+   "tool": "Flagship AI",
+   "status": "generated starter record",
+   "source": "Signature-generated in this compartment (honest label: not harvested real-world data)",
+   "by": "Anonymous of Peace"
+  },
+  {
+   "id": "signature-the-ai-0502",
+   "section": "Hub",
+   "title": "The Signature AI \u2014 Hub record 2",
+   "summary": "Hub entry for The Signature AI: The Signature AI \u2014 Project 2 flagship, The Signature AI 2.0.",
+   "tool": "Flagship AI",
+   "status": "generated starter record",
+   "source": "Signature-generated in this compartment (honest label: not harvested real-world data)",
+   "by": "Anonymous of Peace"
+  },
+  {
+   "id": "signature-the-ai-0503",
+   "section": "Hub",
+   "title": "The Signature AI \u2014 Hub record 3",
+   "summary": "Hub entry for The Signature AI: The Signature AI \u2014 Project 2 flagship, The Signature AI 2.0.",
+   "tool": "Flagship AI",
+   "status": "generated starter record",
+   "source": "Signature-generated in this compartment (honest label: not harvested real-world data)",
+   "by": "Anonymous of Peace"
+  },
+  {
+   "id": "signature-the-ai-0504",
+   "section": "Hub",
+   "title": "The Signature AI \u2014 Hub record 4",
+   "summary": "Hub entry for The Signature AI: The Signature AI \u2014 Project 2 flagship, The Signature AI 2.0.",
+   "tool": "Flagship AI",
+   "status": "generated starter record",
+   "source": "Signature-generated in this compartment (honest label: not harvested real-world data)",
+   "by": "Anonymous of Peace"
+  },
+  {
+   "id": "signature-the-ai-0601",
+   "section": "Plain version",
+   "title": "The Signature AI \u2014 Plain version record 1",
+   "summary": "Plain version entry for The Signature AI: The Signature AI \u2014 Project 2 flagship, The Signature AI 2.0.",
+   "tool": "Flagship AI",
+   "status": "generated starter record",
+   "source": "Signature-generated in this compartment (honest label: not harvested real-world data)",
+   "by": "Anonymous of Peace"
+  },
+  {
+   "id": "signature-the-ai-0602",
+   "section": "Plain version",
+   "title": "The Signature AI \u2014 Plain version record 2",
+   "summary": "Plain version entry for The Signature AI: The Signature AI \u2014 Project 2 flagship, The Signature AI 2.0.",
+   "tool": "Flagship AI",
+   "status": "generated starter record",
+   "source": "Signature-generated in this compartment (honest label: not harvested real-world data)",
+   "by": "Anonymous of Peace"
+  },
+  {
+   "id": "signature-the-ai-0603",
+   "section": "Plain version",
+   "title": "The Signature AI \u2014 Plain version record 3",
+   "summary": "Plain version entry for The Signature AI: The Signature AI \u2014 Project 2 flagship, The Signature AI 2.0.",
+   "tool": "Flagship AI",
+   "status": "generated starter record",
+   "source": "Signature-generated in this compartment (honest label: not harvested real-world data)",
+   "by": "Anonymous of Peace"
+  },
+  {
+   "id": "signature-the-ai-0604",
+   "section": "Plain version",
+   "title": "The Signature AI \u2014 Plain version record 4",
+   "summary": "Plain version entry for The Signature AI: The Signature AI \u2014 Project 2 flagship, The Signature AI 2.0.",
+   "tool": "Flagship AI",
+   "status": "generated starter record",
+   "source": "Signature-generated in this compartment (honest label: not harvested real-world data)",
+   "by": "Anonymous of Peace"
+  }
+ ]
+}

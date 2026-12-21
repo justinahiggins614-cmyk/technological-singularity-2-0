@@ -1,11 +1,14 @@
-JAH Wiki 2.0 — Singularity 2.0 Ecosystem
-By Anonymous of Peace. Free to use.
+JAH Wiki 2.0 — accessible plain version
 
-What it is: The encyclopedia over all network data — every topic, organized and readable.
-You ask. It builds. Direct order builds right away.
-Classic site (live, untouched): https://justinahiggins614-cmyk.github.io/jah-wiki/
-2.0 page: https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/ecosystem/jah-wiki/
+The encyclopedia over all network data — every topic, organized and readable.
+
+Free to use. You ask. It builds.
+Tool: Article builder. Try: outline an article about ecosystems; what topics are here; make an article about rivers.
+Sections: Articles, Topics, Contents, Index, Sources, Plain version.
+Privacy: chat and drafts stay on this device unless you share them.
+Cloud AI has a daily limit that refreshes tomorrow; the on-device brain keeps working meanwhile.
+Classic site (untouched): https://justinahiggins614-cmyk.github.io/jah-wiki/
 Ecosystem hub: https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/ecosystem/
-Singularity 2.0: https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/
-Tool: Article builder
-Try asking: make me an article outline; what is in the wiki; build a topic index
+This 2.0 home: https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/ecosystem/jah-wiki/
+Complete set files: api.json, llms.txt, accessible.txt, compartment.json, database.json, database-signature.json, generator.py, spec-draft.txt (draft, not filed).
+By Anonymous of Peace.

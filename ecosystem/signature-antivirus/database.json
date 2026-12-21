@@ -1,0 +1,248 @@
+{
+ "name": "The Signature Antivirus Database",
+ "slug": "signature-antivirus",
+ "kind": "main database",
+ "label": "generated starter records, expandable via generator.py",
+ "records": [
+  {
+   "id": "signature-antivirus-0101",
+   "section": "Protection catalog",
+   "title": "The Signature Antivirus \u2014 Protection catalog record 1",
+   "summary": "Protection catalog entry for The Signature Antivirus: The Signature Antivirus \u2014 protection catalog and defensive tools.",
+   "tool": "Safety checker",
+   "status": "generated starter record",
+   "source": "Signature-generated in this compartment (honest label: not harvested real-world data)",
+   "by": "Anonymous of Peace"
+  },
+  {
+   "id": "signature-antivirus-0102",
+   "section": "Protection catalog",
+   "title": "The Signature Antivirus \u2014 Protection catalog record 2",
+   "summary": "Protection catalog entry for The Signature Antivirus: The Signature Antivirus \u2014 protection catalog and defensive tools.",
+   "tool": "Safety checker",
+   "status": "generated starter record",
+   "source": "Signature-generated in this compartment (honest label: not harvested real-world data)",
+   "by": "Anonymous of Peace"
+  },
+  {
+   "id": "signature-antivirus-0103",
+   "section": "Protection catalog",
+   "title": "The Signature Antivirus \u2014 Protection catalog record 3",
+   "summary": "Protection catalog entry for The Signature Antivirus: The Signature Antivirus \u2014 protection catalog and defensive tools.",
+   "tool": "Safety checker",
+   "status": "generated starter record",
+   "source": "Signature-generated in this compartment (honest label: not harvested real-world data)",
+   "by": "Anonymous of Peace"
+  },
+  {
+   "id": "signature-antivirus-0104",
+   "section": "Protection catalog",
+   "title": "The Signature Antivirus \u2014 Protection catalog record 4",
+   "summary": "Protection catalog entry for The Signature Antivirus: The Signature Antivirus \u2014 protection catalog and defensive tools.",
+   "tool": "Safety checker",
+   "status": "generated starter record",
+   "source": "Signature-generated in this compartment (honest label: not harvested real-world data)",
+   "by": "Anonymous of Peace"
+  },
+  {
+   "id": "signature-antivirus-0201",
+   "section": "Defensive tools",
+   "title": "The Signature Antivirus \u2014 Defensive tools record 1",
+   "summary": "Defensive tools entry for The Signature Antivirus: The Signature Antivirus \u2014 protection catalog and defensive tools.",
+   "tool": "Safety checker",
+   "status": "generated starter record",
+   "source": "Signature-generated in this compartment (honest label: not harvested real-world data)",
+   "by": "Anonymous of Peace"
+  },
+  {
+   "id": "signature-antivirus-0202",
+   "section": "Defensive tools",
+   "title": "The Signature Antivirus \u2014 Defensive tools record 2",
+   "summary": "Defensive tools entry for The Signature Antivirus: The Signature Antivirus \u2014 protection catalog and defensive tools.",
+   "tool": "Safety checker",
+   "status": "generated starter record",
+   "source": "Signature-generated in this compartment (honest label: not harvested real-world data)",
+   "by": "Anonymous of Peace"
+  },
+  {
+   "id": "signature-antivirus-0203",
+   "section": "Defensive tools",
+   "title": "The Signature Antivirus \u2014 Defensive tools record 3",
+   "summary": "Defensive tools entry for The Signature Antivirus: The Signature Antivirus \u2014 protection catalog and defensive tools.",
+   "tool": "Safety checker",
+   "status": "generated starter record",
+   "source": "Signature-generated in this compartment (honest label: not harvested real-world data)",
+   "by": "Anonymous of Peace"
+  },
+  {
+   "id": "signature-antivirus-0204",
+   "section": "Defensive tools",
+   "title": "The Signature Antivirus \u2014 Defensive tools record 4",
+   "summary": "Defensive tools entry for The Signature Antivirus: The Signature Antivirus \u2014 protection catalog and defensive tools.",
+   "tool": "Safety checker",
+   "status": "generated starter record",
+   "source": "Signature-generated in this compartment (honest label: not harvested real-world data)",
+   "by": "Anonymous of Peace"
+  },
+  {
+   "id": "signature-antivirus-0301",
+   "section": "Passwords",
+   "title": "The Signature Antivirus \u2014 Passwords record 1",
+   "summary": "Passwords entry for The Signature Antivirus: The Signature Antivirus \u2014 protection catalog and defensive tools.",
+   "tool": "Safety checker",
+   "status": "generated starter record",
+   "source": "Signature-generated in this compartment (honest label: not harvested real-world data)",
+   "by": "Anonymous of Peace"
+  },
+  {
+   "id": "signature-antivirus-0302",
+   "section": "Passwords",
+   "title": "The Signature Antivirus \u2014 Passwords record 2",
+   "summary": "Passwords entry for The Signature Antivirus: The Signature Antivirus \u2014 protection catalog and defensive tools.",
+   "tool": "Safety checker",
+   "status": "generated starter record",
+   "source": "Signature-generated in this compartment (honest label: not harvested real-world data)",
+   "by": "Anonymous of Peace"
+  },
+  {
+   "id": "signature-antivirus-0303",
+   "section": "Passwords",
+   "title": "The Signature Antivirus \u2014 Passwords record 3",
+   "summary": "Passwords entry for The Signature Antivirus: The Signature Antivirus \u2014 protection catalog and defensive tools.",
+   "tool": "Safety checker",
+   "status": "generated starter record",
+   "source": "Signature-generated in this compartment (honest label: not harvested real-world data)",
+   "by": "Anonymous of Peace"
+  },
+  {
+   "id": "signature-antivirus-0304",
+   "section": "Passwords",
+   "title": "The Signature Antivirus \u2014 Passwords record 4",
+   "summary": "Passwords entry for The Signature Antivirus: The Signature Antivirus \u2014 protection catalog and defensive tools.",
+   "tool": "Safety checker",
+   "status": "generated starter record",
+   "source": "Signature-generated in this compartment (honest label: not harvested real-world data)",
+   "by": "Anonymous of Peace"
+  },
+  {
+   "id": "signature-antivirus-0401",
+   "section": "Checklists",
+   "title": "The Signature Antivirus \u2014 Checklists record 1",
+   "summary": "Checklists entry for The Signature Antivirus: The Signature Antivirus \u2014 protection catalog and defensive tools.",
+   "tool": "Safety checker",
+   "status": "generated starter record",
+   "source": "Signature-generated in this compartment (honest label: not harvested real-world data)",
+   "by": "Anonymous of Peace"
+  },
+  {
+   "id": "signature-antivirus-0402",
+   "section": "Checklists",
+   "title": "The Signature Antivirus \u2014 Checklists record 2",
+   "summary": "Checklists entry for The Signature Antivirus: The Signature Antivirus \u2014 protection catalog and defensive tools.",
+   "tool": "Safety checker",
+   "status": "generated starter record",
+   "source": "Signature-generated in this compartment (honest label: not harvested real-world data)",
+   "by": "Anonymous of Peace"
+  },
+  {
+   "id": "signature-antivirus-0403",
+   "section": "Checklists",
+   "title": "The Signature Antivirus \u2014 Checklists record 3",
+   "summary": "Checklists entry for The Signature Antivirus: The Signature Antivirus \u2014 protection catalog and defensive tools.",
+   "tool": "Safety checker",
+   "status": "generated starter record",
+   "source": "Signature-generated in this compartment (honest label: not harvested real-world data)",
+   "by": "Anonymous of Peace"
+  },
+  {
+   "id": "signature-antivirus-0404",
+   "section": "Checklists",
+   "title": "The Signature Antivirus \u2014 Checklists record 4",
+   "summary": "Checklists entry for The Signature Antivirus: The Signature Antivirus \u2014 protection catalog and defensive tools.",
+   "tool": "Safety checker",
+   "status": "generated starter record",
+   "source": "Signature-generated in this compartment (honest label: not harvested real-world data)",
+   "by": "Anonymous of Peace"
+  },
+  {
+   "id": "signature-antivirus-0501",
+   "section": "Updates",
+   "title": "The Signature Antivirus \u2014 Updates record 1",
+   "summary": "Updates entry for The Signature Antivirus: The Signature Antivirus \u2014 protection catalog and defensive tools.",
+   "tool": "Safety checker",
+   "status": "generated starter record",
+   "source": "Signature-generated in this compartment (honest label: not harvested real-world data)",
+   "by": "Anonymous of Peace"
+  },
+  {
+   "id": "signature-antivirus-0502",
+   "section": "Updates",
+   "title": "The Signature Antivirus \u2014 Updates record 2",
+   "summary": "Updates entry for The Signature Antivirus: The Signature Antivirus \u2014 protection catalog and defensive tools.",
+   "tool": "Safety checker",
+   "status": "generated starter record",
+   "source": "Signature-generated in this compartment (honest label: not harvested real-world data)",
+   "by": "Anonymous of Peace"
+  },
+  {
+   "id": "signature-antivirus-0503",
+   "section": "Updates",
+   "title": "The Signature Antivirus \u2014 Updates record 3",
+   "summary": "Updates entry for The Signature Antivirus: The Signature Antivirus \u2014 protection catalog and defensive tools.",
+   "tool": "Safety checker",
+   "status": "generated starter record",
+   "source": "Signature-generated in this compartment (honest label: not harvested real-world data)",
+   "by": "Anonymous of Peace"
+  },
+  {
+   "id": "signature-antivirus-0504",
+   "section": "Updates",
+   "title": "The Signature Antivirus \u2014 Updates record 4",
+   "summary": "Updates entry for The Signature Antivirus: The Signature Antivirus \u2014 protection catalog and defensive tools.",
+   "tool": "Safety checker",
+   "status": "generated starter record",
+   "source": "Signature-generated in this compartment (honest label: not harvested real-world data)",
+   "by": "Anonymous of Peace"
+  },
+  {
+   "id": "signature-antivirus-0601",
+   "section": "Safety",
+   "title": "The Signature Antivirus \u2014 Safety record 1",
+   "summary": "Safety entry for The Signature Antivirus: The Signature Antivirus \u2014 protection catalog and defensive tools.",
+   "tool": "Safety checker",
+   "status": "generated starter record",
+   "source": "Signature-generated in this compartment (honest label: not harvested real-world data)",
+   "by": "Anonymous of Peace"
+  },
+  {
+   "id": "signature-antivirus-0602",
+   "section": "Safety",
+   "title": "The Signature Antivirus \u2014 Safety record 2",
+   "summary": "Safety entry for The Signature Antivirus: The Signature Antivirus \u2014 protection catalog and defensive tools.",
+   "tool": "Safety checker",
+   "status": "generated starter record",
+   "source": "Signature-generated in this compartment (honest label: not harvested real-world data)",
+   "by": "Anonymous of Peace"
+  },
+  {
+   "id": "signature-antivirus-0603",
+   "section": "Safety",
+   "title": "The Signature Antivirus \u2014 Safety record 3",
+   "summary": "Safety entry for The Signature Antivirus: The Signature Antivirus \u2014 protection catalog and defensive tools.",
+   "tool": "Safety checker",
+   "status": "generated starter record",
+   "source": "Signature-generated in this compartment (honest label: not harvested real-world data)",
+   "by": "Anonymous of Peace"
+  },
+  {
+   "id": "signature-antivirus-0604",
+   "section": "Safety",
+   "title": "The Signature Antivirus \u2014 Safety record 4",
+   "summary": "Safety entry for The Signature Antivirus: The Signature Antivirus \u2014 protection catalog and defensive tools.",
+   "tool": "Safety checker",
+   "status": "generated starter record",
+   "source": "Signature-generated in this compartment (honest label: not harvested real-world data)",
+   "by": "Anonymous of Peace"
+  }
+ ]
+}
