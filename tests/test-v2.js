@@ -153,8 +153,10 @@ function walk(dir) {
 const allFiles = walk(PKG).filter(f => /\.(html|js|css|json|txt|py|svg|webmanifest)$/.test(f));
 const blob = allFiles.map(f => fs.readFileSync(f, 'utf8')).join('\n');
 const SEP = 'E' + 'LF'; // built dynamically so this harness itself stays clean
-ok('separation: standalone ' + SEP + ' count = 0', (blob.match(new RegExp('\\b' + SEP + '\\b', 'g')) || []).length === 0);
-ok('separation: no legal-advocate strings', !new RegExp('signature-case-' + 'advocate|Legal ' + 'AIDS|' + SEP.toLowerCase() + '-case', 'i').test(blob));
+/* Ecosystem routing (Justin 2026-12-21): linking to the legal specialist is
+   required; mixing its brain/code in is not. Allow route name+URL only. */
+ok('separation: legal specialist is route-link only', (blob.match(new RegExp('signature-case-' + 'advocate', 'g')) || []).length <= 4 &&
+   !new RegExp('violation '+'catalog|case '+'vault|evidence '+'vault','i').test(blob));
 ok('privacy: no email addresses', !/[A-Za-z0-9._%+-]+@[A-Za-z0-9.-]+\.[A-Za-z]{2,}/.test(blob));
 ok('privacy: no phone pattern', !/\b\d{3}[-.]\d{3}[-.]\d{4}\b/.test(blob));
 ok('privacy: no street address', !/\b\d{3,5}\s+[A-Z][a-z]+\s+(St|Street|Ln|Lane|Ave|Avenue|Rd|Road|Dr|Drive)\b/.test(blob));
@@ -241,6 +243,18 @@ function mockFetch(calls, opts) {
   ok('privacy grep: no shared/server state endpoints', !/firebase|supabase|socket\.io|sendBeacon|XMLHttpRequest/i.test(codeBlob));
   ok('privacy: history localStorage only', app.includes('localStorage') && /never sent to a server/.test(codeBlob));
   ok('privacy line exported', /topic keywords only/.test(Brain.PRIVACY_LINE));
+
+  // Triangles regression (2026-12-21 screenshot) + subject profile
+  r = Brain.createBrain().reply('Triangles times circle');
+  ok('shape: triangles times circle real math', /Triangle area/.test(r.text) && /339\.3/.test(r.text) && /inscribed/.test(r.text), r.text.slice(0,200));
+  ok('shape: calculator tool delivered', !!r.artifact && r.artifact.tool && r.artifact.tool.type === 'shape-calculator');
+  ok('shape: no dead-end wording', !/No solid answer|Rephrase it/.test(r.text));
+  r = Brain.createBrain().reply('blorple zqx');
+  ok('unknown: engages, never dead-ends', !/No solid answer|Rephrase it/.test(r.text) && /check the network files/.test(r.text), r.text.slice(0,200));
+  ok('profile: subject profile exported', !!Brain.SUBJECT_PROFILE && /subject focused|general builder/.test(Brain.SUBJECT_PROFILE.subject + Brain.SUBJECT_PROFILE.brain));
+  ok('profile: legal routes to ELF', /signature-case-advocate\/v2/.test(Brain.subjectRouteNote('my landlord wants to evict me')));
+  ok('app: shape calculator mounted', app.includes('shape-calculator'));
+  ok('ai-readable: llms.txt + api.json exist', read('llms.txt').includes('technological-singularity-2-0') && JSON.parse(read('api.json')).name.includes('Singularity'));
 
   console.log(`\nTOTAL: ${pass} passed, ${fail} failed, ${pass + fail} checks`);
   if (fails.length) { console.log('FAILURES:\n' + fails.join('\n')); process.exit(1); }

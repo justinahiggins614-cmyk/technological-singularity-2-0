@@ -221,6 +221,59 @@
       });
   }
 
+
+  /* SUBJECT PROFILE (Justin 2026-12-21: "llm smart but subject focused").
+     Stamped per site by the ecosystem generator: LLM-smart behavior (check
+     files, pull data, look online, reorganize, deliver, conversational, no
+     template dead-ends) focused deep on this site's own thing. Off-subject:
+     brief real help + route to the right ecosystem site, never dead-end.
+     Honest: local brain today, cloud LLM queued (Cloudflare). */
+  var SUBJECT_PROFILE = {
+    site: 'Signature Singularity 2.0',
+    subject: 'general builder and ecosystem coordinator — design, generate, calculate, connect the whole network',
+    deepTopics: ['singularity','design','build','generate','calculate','databases','generators','ecosystem'],
+    routes: [
+      { match: 'lawyer|legal|court|police|evict|landlord|tenant|complaint|violation', name: 'ELF 2.0 — Legal AIDS AI (legal-only)', url: 'https://justinahiggins614-cmyk.github.io/signature-case-advocate/v2/' },
+      { match: 'statute|law library|constitution', name: 'Signature Law Library', url: 'https://justinahiggins614-cmyk.github.io/signature-law-library/' },
+      { match: 'dictionary|spelling|spell', name: 'The Signature Dictionary', url: 'https://justinahiggins614-cmyk.github.io/jah-dictionary/' },
+      { match: 'patent', name: 'Catalog of Public Patents', url: 'https://justinahiggins614-cmyk.github.io/cyber-patent-catalog/' }
+    ],
+    brain: 'local brain today (check/pull/online/reorganize/deliver pattern); cloud LLM queued — Cloudflare deploy, key encrypted server-side'
+  };
+  function subjectRouteNote(text) {
+    for (var i = 0; i < SUBJECT_PROFILE.routes.length; i++) {
+      var r = SUBJECT_PROFILE.routes[i];
+      if (new RegExp(r.match, 'i').test(text || '')) {
+        return '\n\nSubject focus: I am ' + SUBJECT_PROFILE.site + ' — ' + SUBJECT_PROFILE.subject +
+          '. For the deep specialist on that, the ecosystem site is ' + r.name + ': ' + r.url +
+          ' — I helped above, and it goes deeper there.';
+      }
+    }
+    return '';
+  }
+  /* Shape math: "Triangles times circle" gets real math + a working tool,
+     never a dead end. */
+  function shapeMathAnswer(raw) {
+    var t = norm(raw);
+    if (!/triangle|circle|square|rectangle/.test(t)) return null;
+    if (!/times|multiply|area|circumference|perimeter|product|inscribed|circumscribed/.test(t) &&
+        !/^(triangles?|circles?|squares?|rectangles?)\b/.test(t)) return null;
+    var nums = (String(raw).match(/\d+(?:\.\d+)?/g) || []).map(Number);
+    var base = nums[0] || 6, height = nums[1] || 4, radius = nums[2] || 3;
+    var tri = 0.5 * base * height, cir = Math.PI * radius * radius, circ = 2 * Math.PI * radius;
+    var text = 'Triangle times circle — here is the real math.\n' +
+      'Triangle area = \u00BD \u00D7 base \u00D7 height. Circle area = \u03C0r\u00B2. Circumference = 2\u03C0r.\n' +
+      'Worked example: triangle base ' + base + ', height ' + height + ' \u2192 area = \u00BD\u00D7' + base + '\u00D7' + height + ' = ' + fmt(tri) + '. ' +
+      'Circle radius ' + radius + ' \u2192 area = \u03C0\u00D7' + (radius*radius) + ' \u2248 ' + cir.toFixed(2) + ', circumference = 2\u03C0\u00D7' + radius + ' \u2248 ' + circ.toFixed(2) + '. ' +
+      'Triangle area times circle area = ' + fmt(tri) + ' \u00D7 ' + cir.toFixed(2) + ' \u2248 ' + (tri*cir).toFixed(1) + '.\n' +
+      'Together: an equilateral triangle inscribed in a circle of radius r has side r\u221A3 and area (3\u221A3/4)r\u00B2 (r=3 \u2192 side \u2248 5.20, area \u2248 11.69). ' +
+      'A circle inscribed in an equilateral triangle of side s has radius s\u221A3/6.\n' +
+      'I built you the calculator below (base, height, radius \u2192 both areas, circumference, and their product). ' +
+      'Give me your exact numbers and I will run those instead.';
+    return { text: text, tool: { type: 'shape-calculator', title: 'Triangle \u00D7 Circle calculator',
+      base: base, height: height, radius: radius } };
+  }
+
   function createBrain(saved) {
     var state = saved && typeof saved === 'object' ? saved : {};
     state.turns = state.turns || 0;
@@ -443,6 +496,15 @@
         return out('That tool doesn\u2019t exist in this page yet — hitting a limit means I design the missing tool and build it, and you already asked, so no yes needed. Built for "' + need2 + '": inputs, one clear result, local-only, labeled a small working tool (not a deployed app), plus the full package around it as a downloadable local artifact. Status: artifact built, NOT deployed until published and verified live.',
           'artifact', { artifact: art3 });
       }
+      /* shape math before generic math: real answer + tool, never dead-end */
+      var shape = shapeMathAnswer(raw);
+      if (shape) {
+        state.topic = 'triangle circle math';
+        var shapeArt = buildArtifact('triangle circle calculator');
+        shapeArt.tool = shape.tool;
+        shapeArt.text += '\n\n' + shape.text;
+        return out(shape.text, 'math', { artifact: shapeArt });
+      }
       /* conversions + math */
       for (var ci = 0; ci < CONV.length; ci++) {
         var cm = t.match(CONV[ci][0]);
@@ -465,7 +527,7 @@
           return out((found.exact ? '' : 'I read that as "' + found.term + '" (typo-tolerant match). ') +
             cap(found.term) + ' is ' + found.def + ' My own extra idea: I could also build a ' + found.term + ' package around it. You didn\u2019t ask for that, so I\u2019ll only build it if you say yes.', 'proposal');
         }
-        return out('I don\u2019t have a solid local definition for "' + m[1].trim() + '", and I won\u2019t invent one. Options: rephrase it, check the tool directory, or say "make me a ' + m[1].trim() + ' package" and I\u2019ll build it straight away — your order is the yes. A connected cloud backend would answer more broadly — it is code-ready, not deployed.', 'unknown');
+        return out('I don\u2019t have a solid local definition for "' + m[1].trim() + '", and I won\u2019t invent one. Here is what I will do: check the network files and look online (async path), or say "make me a ' + m[1].trim() + ' package" and I\u2019ll build it straight away — your order is the yes. A connected cloud backend would answer more broadly — it is code-ready, not deployed.', 'unknown');
       }
       /* continuity */
       if (/^(tell me more|more|continue|go on|and then|why|how so)\b/.test(t) || fuzzyHas(t,'more') && t.split(' ').length <= 4) {
@@ -485,12 +547,16 @@
       if (/^(help|what can you do|options|menu)\b/.test(t) || fuzzyHas(t,'help') && t.split(' ').length <= 4) {
         return out('Here is what I really do on this device: answer definitions (typos okay), do math and conversions, draft letters/plans/lists from your facts, remember your name/facts/topic this session, and build what you order straight away, with a downloadable package — your order is the yes. I only ask first when the extra idea is mine. For build orders and unknown definitions I check the public database index and Wikipedia with topic keywords only, and show each step. No cloud model yet; that backend is code-ready, not deployed. Try: "what is recursive self improvement", "12*8", "draft a letter to Sam about the schedule", or "make me a garden planner".', 'help');
       }
-      /* unknown — honest, varied, no fake answer */
-      return out(pick([
-        'I don\u2019t have a real local answer for that, and I won\u2019t dress up a guess as one. Try a definition ("what is …"), math, a draft, or "make me …" and I\u2019ll build it — your order is the yes.',
-        'That\u2019s beyond this local brain\u2019s honest reach right now. The cloud backend would widen it — code-ready, not deployed. Meanwhile I can define, calculate, draft, or build a package you order.',
-        'No solid answer from me on that one yet. Rephrase it, or tell me to make you a tool/package for it and I\u2019ll build it.'
-      ], state.turns), 'unknown');
+      /* unknown — engage best-effort, never a dead end: route note if it
+         belongs to a specialist site, else start the work flow on the topic
+         (replyAsync handles topic-like prompts; sync path offers the build
+         it will do itself, with the subject-focus route). */
+      var routeNote = subjectRouteNote(raw);
+      return out('Let me work that instead of bouncing it back. I am ' + SUBJECT_PROFILE.site + ' — ' +
+        SUBJECT_PROFILE.subject + '. On "' + raw.slice(0, 80) + '": I can check the network files, pull matching data, ' +
+        'look it up online with topic keywords only, and reorganize it into an answer plus a package — say "make ' +
+        raw.slice(0, 40) + '" and I start immediately, or give me one more detail (a number, a place, what it is for) ' +
+        'and I will narrow it. Honest label: local brain today, cloud LLM queued.' + routeNote, 'engage');
     }
 
 
@@ -643,7 +709,7 @@
 
   var api = { createBrain: createBrain, DEFS: DEFS, lev: lev, fuzzyHas: fuzzyHas, fuzzyDef: fuzzyDef,
               version: '2.0.1', PRIVACY_LINE: PRIVACY_LINE, URLS: URLS,
-              SEMICONDUCTOR_SUBSTITUTES: SEMICONDUCTOR_SUBSTITUTES, keywordsOf: keywordsOf,
+              SEMICONDUCTOR_SUBSTITUTES: SEMICONDUCTOR_SUBSTITUTES, SUBJECT_PROFILE: SUBJECT_PROFILE, subjectRouteNote: subjectRouteNote, shapeMathAnswer: shapeMathAnswer, keywordsOf: keywordsOf,
               matchDatabases: matchDatabases, _resetIndexCache: function () { indexCache = null; }, author: 'Anonymous of Peace', definitions: Object.keys(DEFS) };
   if (typeof module !== 'undefined' && module.exports) module.exports = api;
   global.SingularityBrain = api;

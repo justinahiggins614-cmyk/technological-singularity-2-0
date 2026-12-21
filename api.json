@@ -1,0 +1,16 @@
+{
+  "name": "Signature Singularity 2.0",
+  "author": "Anonymous of Peace",
+  "free": true,
+  "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/",
+  "accessible": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/accessible.html",
+  "plain_text": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/accessible.txt",
+  "llms": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/llms.txt",
+  "subject_profile": {
+    "subject": "general builder and ecosystem coordinator",
+    "rule": "LLM-smart but subject focused; off-subject brief help + route to ecosystem specialist, never dead-end",
+    "brain": "local today; cloud LLM queued Cloudflare"
+  },
+  "privacy": "questions on device only; public keyword lookups only; no analytics",
+  "ecosystem": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/ecosystem/ (built, push pending)"
+}

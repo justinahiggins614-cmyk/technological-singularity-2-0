@@ -59,6 +59,23 @@
       var outp = document.createElement('p'); outp.className = 'mono';
       btn.addEventListener('click', function () { outp.textContent = brain.ask(inp.value); log('tool calculator: ' + inp.value); });
       card.appendChild(inp); card.appendChild(btn); card.appendChild(outp);
+    } else if (tool.type === 'shape-calculator') {
+      var fields = [['Base', tool.base || 6], ['Height', tool.height || 4], ['Radius', tool.radius || 3]];
+      var inputs = fields.map(function (f) {
+        var lab = document.createElement('label'); lab.textContent = f[0] + ' ';
+        var inp = document.createElement('input'); inp.type = 'number'; inp.value = f[1]; inp.style.width = '5em';
+        lab.appendChild(inp); card.appendChild(lab); return inp;
+      });
+      var sbtn = document.createElement('button'); sbtn.className = 'btn primary'; sbtn.type = 'button'; sbtn.textContent = 'Calculate';
+      var sout = document.createElement('p'); sout.className = 'mono';
+      function runShape() {
+        var bb = parseFloat(inputs[0].value) || 0, hh = parseFloat(inputs[1].value) || 0, rr = parseFloat(inputs[2].value) || 0;
+        var tri = 0.5 * bb * hh, cir = Math.PI * rr * rr;
+        sout.textContent = 'Triangle area ' + tri.toFixed(2) + ' · Circle area ' + cir.toFixed(2) +
+          ' · Circumference ' + (2 * Math.PI * rr).toFixed(2) + ' · Product ' + (tri * cir).toFixed(1);
+      }
+      sbtn.addEventListener('click', function () { runShape(); log('tool shape-calculator'); });
+      card.appendChild(sbtn); card.appendChild(sout); runShape();
     } else if (tool.type === 'checklist') {
       var ul = document.createElement('ul');
       (tool.items || []).forEach(function (item) {
