@@ -1,0 +1,41 @@
+THE TECHNOLOGICAL SINGULARITY 2.0 — ACCESSIBLE PLAIN VERSION
+By Anonymous of Peace. Free forever. No JavaScript, no login needed.
+
+WHAT THIS IS
+A chat-first secretary AI operating interface. It answers first, keeps track
+of the conversation, drafts letters/plans/lists from your facts, does math
+and conversions, defines terms (typos okay), and builds packages only after
+you say yes.
+
+HONEST LABELS
+- "Singularity" and "self-aware" are design labels, not established fact.
+  The technological singularity is a hypothesis, not a proven event.
+- Right now the brain is local, on your device. It is not a cloud language
+  model and does not claim to be conscious.
+- The cloud backend is code-ready, NOT deployed. When connected, the
+  provider key stays as an encrypted server-side secret, never in the page.
+- Response, artifact, tested, and deployed are separate states. Built does
+  not mean deployed until published and verified live.
+- No "solve anything" claim: it does real local work and says so plainly
+  where it cannot.
+
+NETWORK SNAPSHOT (verified 2026-12-20; counts move as it grows)
+Databases: 88,336 (live, verified 2026-12-21)
+Websites: 92,247 (main)
+Records: 15,215,211 (main)
+
+DEFINITIONS (sample)
+- Technological singularity: a hypothesized future point where technological
+  change becomes so rapid it transforms civilization unpredictably.
+- Recursive self-improvement: a system improves itself, the improved system
+  improves itself again, gains can compound. Runaway outcome is unproven.
+- AGI: hypothetical general intelligence; not yet established.
+- Database: organized records that can be searched and retrieved reliably.
+- Generator: a tool that turns a need into a structured package.
+
+LINKS (plain text)
+Main 2.0 page: index.html (same folder)
+This text: accessible.txt
+Design preview: design-preview.html
+Live URL after owner approval and copy-in:
+https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/

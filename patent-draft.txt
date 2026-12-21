@@ -1,0 +1,30 @@
+PATENT DRAFT — READY TO FILE (owner review before filing)
+Title: Secretary-Gated Self-Expanding Package System with Honest Pipeline States
+Author of works: Anonymous of Peace. Free forever for users.
+
+ABSTRACT
+A conversational system that answers first and builds only on explicit
+user approval, where each approved build produces a complete set —
+expandable database (public and original editions labeled separately),
+generator, calculator where a formula fits, website plus accessible plain
+version, and acceptance tests — while pipeline states (response, artifact,
+tested, deployed) are tracked and displayed as separate, non-implying
+stages, and capability limits trigger specification and construction of
+the missing tool, labeled as such.
+
+CLAIMS (draft)
+1. A method comprising: receiving a build request in conversation;
+   responding with a proposal without building; building a complete-set
+   package only upon explicit affirmative approval; and cancelling with
+   no artifact upon refusal.
+2. The method of claim 1, wherein pipeline states response, artifact,
+   tested, and deployed are separately recorded and displayed.
+3. The method of claim 1, wherein a missing capability triggers a tool
+   specification and a small working in-page tool, labeled as such.
+4. The method of claim 1, wherein intent matching is typo-tolerant via
+   edit distance and context state tracks topic, facts, name, and mood.
+5. The method of claim 1, wherein drafting uses only user-supplied facts
+   and bracketed placeholders, inventing no facts.
+
+NOTE: Draft for owner/attorney review. No claim is made that any patent
+has been granted or any court has ruled.

@@ -1,0 +1,152 @@
+/* Singularity 2.0 acceptance harness. Run: node v2/tests/test-v2.js
+   Brain samples, UI ids/buttons/links, separation, privacy, honest labels. */
+'use strict';
+const fs = require('fs'), path = require('path');
+const V2 = path.join(__dirname, '..'), PKG = V2;
+const Brain = require(path.join(V2, 'brain.js'));
+let pass = 0, fail = 0; const fails = [];
+function ok(name, cond, extra) {
+  if (cond) { pass++; } else { fail++; fails.push(name + (extra ? ' :: ' + extra : '')); }
+  console.log((cond ? 'PASS ' : 'FAIL ') + name + (extra && !cond ? ' :: ' + extra : ''));
+}
+const read = f => fs.readFileSync(path.join(V2, f), 'utf8');
+const exists = f => fs.existsSync(path.join(V2, f));
+
+/* ---------- brain: typo definition (verifier FAIL fixed) ---------- */
+let b = Brain.createBrain();
+let r = b.reply('what is recursve self improvment');
+ok('typo definition understood', /recursive self improvement/i.test(r.text) && /improves itself/i.test(r.text), r.text);
+r = b.reply('what is a databse');
+ok('typo single-word definition', /database/i.test(r.text), r.text);
+r = b.reply('what is technological singularity');
+ok('definition + honest hypothesis label', /hypothes/i.test(r.text) && /not.*established/i.test(r.text), r.text);
+
+/* ---------- secretary yes gate (verifier FAIL fixed) ---------- */
+b = Brain.createBrain();
+r = b.reply('make me a garden planner');
+ok('make-me-X proposes, does NOT build', r.kind === 'proposal' && !r.artifact && /yes/i.test(r.text), r.kind + ' ' + r.text);
+ok('pending build recorded', b.state().pendingBuild === 'garden planner');
+r = b.reply('yes');
+ok('builds only after yes', r.kind === 'artifact' && !!r.artifact && /garden planner/i.test(r.artifact.text), r.text);
+ok('artifact status: deployed false', r.artifact.status.deployed === false && r.artifact.status.artifact === true);
+b = Brain.createBrain();
+b.reply('generate a recipe organizer');
+r = b.reply('no');
+ok('no-build on no', r.kind === 'cancelled' && !r.artifact && b.state().pendingBuild === null, r.text);
+b = Brain.createBrain();
+b.reply('make me a packing checklist');
+r = b.reply('yes');
+ok('limit/tool build includes working checklist tool', !!(r.artifact && r.artifact.tool && r.artifact.tool.type === 'checklist'), JSON.stringify(r.artifact && r.artifact.tool));
+b = Brain.createBrain();
+r = b.reply('I need a tip calculator');
+ok('limit-hit proposes missing tool, gated', r.kind === 'proposal' && /spec/i.test(r.text), r.text);
+r = b.reply('yes');
+ok('calculator tool built after yes', !!(r.artifact && r.artifact.tool && r.artifact.tool.type === 'calculator'));
+
+/* ---------- drafting, math, conversions ---------- */
+b = Brain.createBrain();
+b.reply('my name is Justin');
+r = b.reply('draft a letter to Sam about the schedule');
+ok('letter draft uses given facts', /Dear Sam/.test(r.text) && /schedule/.test(r.text) && /Justin/.test(r.text), r.text);
+ok('draft placeholders, no invention', /\[Your main point/.test(r.text));
+r = b.reply('write a plan for the garden');
+ok('plan draft', /PLAN/.test(r.text) && /garden/i.test(r.text), r.text);
+r = b.reply('12*8');
+ok('math 12*8=96', /= 96/.test(r.text), r.text);
+r = b.reply('convert 5 km to miles');
+ok('conversion 5km', /3\.1069 miles/.test(r.text), r.text);
+r = b.reply('what is 15% of 80');
+ok('percent math', /= 12/.test(r.text), r.text);
+
+/* ---------- continuity / context ---------- */
+b = Brain.createBrain();
+b.reply('my name is Alex');
+ok('name recall', /Alex/.test(b.reply('what is my name').text));
+b.reply('my favorite color is blue');
+ok('fact recall', /blue/.test(b.reply('what is my favorite color').text));
+b.reply('what is recursive self improvement');
+r = b.reply('tell me more');
+ok('topic continuity', /recursive self improvement/i.test(r.text), r.text);
+r = b.reply('what were we talking about');
+ok('topic recall', /recursive self improvement/i.test(r.text), r.text);
+r = b.reply('I feel stressed');
+ok('mood tracked + empathy', b.state().mood === 'stressed' && r.kind === 'empathy', r.text);
+
+/* ---------- unknown / honesty / varied ---------- */
+b = Brain.createBrain();
+r = b.reply('what is the zorblaxian flux quotient');
+ok('unknown honest, no invention', r.kind === 'unknown' && /won.t invent|don.t have/i.test(r.text), r.text);
+r = b.reply('are you conscious and what is your backend');
+ok('backend honest: local, cloud not deployed', /local/i.test(r.text) && /NOT deployed/.test(r.text) && /not.*conscious|not proven conscious/i.test(r.text), r.text);
+ok('no solve-anything overclaim in brain replies', !/solve anything/i.test(r.text));
+const greetings = new Set();
+for (let i = 0; i < 6; i++) { const bb = Brain.createBrain(); for (let j=0;j<i;j++) bb.reply('12*8'); greetings.add(bb.reply('hello').text); }
+ok('varied replies, not single canned', greetings.size >= 2, [...greetings].join(' | '));
+ok('definitions count >= 30', Brain.definitions.length >= 30, String(Brain.definitions.length));
+ok('author is Anonymous of Peace', Brain.author === 'Anonymous of Peace');
+
+/* ---------- files present ---------- */
+['index.html','brain.js','app.js','design-tokens.css','design-system.css','components.css',
+ 'animations.css','responsive.css','accessibility.css','theme.js','navigation.js','site-config.json',
+ 'design-preview.html','accessible.html','accessible.txt','manifest.webmanifest','sw.js','favicon.svg']
+ .forEach(f => ok('v2 file exists: ' + f, exists(f)));
+['records.json','generator.py','calculator.py','model-card.txt','patent-draft.txt','ledger.json','totals.txt','README.md']
+ .forEach(f => ok('package extra exists: ' + f, fs.existsSync(path.join(PKG, f))));
+
+/* ---------- UI ids / buttons / links ---------- */
+const html = read('index.html'), app = read('app.js');
+['chatLog','chatInput','sendBtn','yesBtn','noBtn','gateRow','modelSelect','netDot','netLabel','paletteBtn',
+ 'themeBtn','orbitCanvas','statsBar','pipeline','stageResponse','stageArtifact','stageTested','stageDeployed',
+ 'consoleLog','downloadArtifactBtn','copyArtifactBtn','tab-research','tab-file','tab-database','tab-generator',
+ 'tab-app','researchBtn','fileDownloadBtn','dbSearch','dbBody','genProposeBtn','calcBtn','checkAddBtn',
+ 'toolSearch','toolGrid','historyList','clearHistoryBtn','palette','paletteInput','brainStateChip','toolMount']
+ .forEach(id => ok('UI id present: ' + id, html.includes('id="' + id + '"')));
+ok('chat form wired', app.includes("getElementById") && app.includes('chatForm'));
+ok('yes/no buttons wired', app.includes('yesBtn') && app.includes('noBtn'));
+ok('real navigator.onLine + events', app.includes('navigator.onLine') && app.includes("'online'") && app.includes("'offline'"));
+ok('command palette Ctrl+K', app.includes('ctrlKey') && app.includes('palette'));
+ok('session history local key', app.includes('singularity-v2-history'));
+ok('service worker registered v2 scope', app.includes("register('sw.js')"));
+ok('accessible linked', html.includes('accessible.html') && html.includes('accessible.txt'));
+ok('design preview linked', html.includes('design-preview.html'));
+ok('manifest linked', html.includes('manifest.webmanifest'));
+ok('favicon infinity svg linked', html.includes('favicon.svg') && read('favicon.svg').includes('<svg'));
+
+/* ---------- stats snapshot + honest labels + authorship ---------- */
+['88,336','92,247','15,215,211'].forEach(n => ok('stat snapshot: ' + n, html.includes(n)));
+ok('snapshot labeled with date', /Verified snapshot, 2026-12-20/.test(html));
+ok('authorship Anonymous of Peace in page', (html.match(/Anonymous of Peace/g) || []).length >= 4);
+ok('meta author', html.includes('name="author" content="Anonymous of Peace"'));
+ok('OG tags', html.includes('og:title') && html.includes('og:description'));
+ok('JSON-LD author', html.includes('application/ld+json') && html.includes('"Anonymous of Peace"'));
+ok('honest design label', /design labels?, not established fact/.test(html));
+ok('cloud not deployed labeled', /not deployed/i.test(html) && /code-ready/i.test(html));
+ok('encrypted key server-side labeled', /encrypted key/i.test(html));
+ok('no solve-anything overclaim in page copy', !/solve anything/i.test(html.replace(/No “solve anything” overclaim/, '')));
+ok('pipeline stages distinct', /Response ≠ artifact ≠ tested ≠ deployed/.test(html));
+ok('model select: cloud disabled', /value="cloud" disabled/.test(html));
+const man = JSON.parse(read('manifest.webmanifest'));
+ok('PWA manifest scope v2-relative', man.scope === './' && man.start_url === './index.html' && man.display === 'standalone');
+ok('SW cache scoped name', read('sw.js').includes('singularity-v2'));
+const cfg = JSON.parse(read('site-config.json'));
+ok('site-config stats match snapshot', cfg.statsSnapshot.databasesMain === 88336 && cfg.statsSnapshot.websitesMain === 92247);
+
+/* ---------- separation + privacy (whole package) ---------- */
+function walk(dir) {
+  return fs.readdirSync(dir, { withFileTypes: true }).flatMap(e =>
+    e.isDirectory() ? walk(path.join(dir, e.name)) : [path.join(dir, e.name)]);
+}
+const allFiles = walk(PKG).filter(f => /\.(html|js|css|json|txt|py|svg|webmanifest)$/.test(f));
+const blob = allFiles.map(f => fs.readFileSync(f, 'utf8')).join('\n');
+const SEP = 'E' + 'LF'; // built dynamically so this harness itself stays clean
+ok('separation: standalone ' + SEP + ' count = 0', (blob.match(new RegExp('\\b' + SEP + '\\b', 'g')) || []).length === 0);
+ok('separation: no legal-advocate strings', !new RegExp('signature-case-' + 'advocate|Legal ' + 'AIDS|' + SEP.toLowerCase() + '-case', 'i').test(blob));
+ok('privacy: no email addresses', !/[A-Za-z0-9._%+-]+@[A-Za-z0-9.-]+\.[A-Za-z]{2,}/.test(blob));
+ok('privacy: no phone pattern', !/\b\d{3}[-.]\d{3}[-.]\d{4}\b/.test(blob));
+ok('privacy: no street address', !/\b\d{3,5}\s+[A-Z][a-z]+\s+(St|Street|Ln|Lane|Ave|Avenue|Rd|Road|Dr|Drive)\b/.test(blob));
+ok('privacy: no baked keys/tokens', !/(sk-[A-Za-z0-9]{10,}|api[_-]?key\s*[:=]\s*['"][^'"]+|Bearer\s+[A-Za-z0-9._-]{10,})/i.test(blob));
+ok('records public+Signature', (() => { const rj = JSON.parse(fs.readFileSync(path.join(PKG,'records.json'),'utf8'));
+  return rj.public.length >= 5 && rj.signature.length >= 5; })());
+
+console.log(`\nTOTAL: ${pass} passed, ${fail} failed, ${pass + fail} checks`);
+if (fails.length) { console.log('FAILURES:\n' + fails.join('\n')); process.exit(1); }

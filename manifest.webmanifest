@@ -1,0 +1,18 @@
+{
+  "name": "The Technological Singularity 2.0",
+  "short_name": "Singularity 2.0",
+  "description": "Chat-first secretary AI OS by Anonymous of Peace. Local brain now; cloud backend code-ready, not deployed.",
+  "start_url": "./index.html",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#04081a",
+  "theme_color": "#07102b",
+  "icons": [
+    {
+      "src": "favicon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any"
+    }
+  ]
+}

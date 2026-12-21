@@ -1,0 +1,18 @@
+{
+  "package": "singularity-2-0-package",
+  "author": "Anonymous of Peace",
+  "date": "2026-12-20",
+  "state": "package-only, ready to copy; repository not touched (execution-risk blocked, approval separate)",
+  "statsSnapshot": {
+    "databasesMain": 88336,
+    "databasesLiveShell": 88154,
+    "websitesMain": 92247,
+    "recordsMain": 15215211,
+    "label": "Verified snapshot 2026-12-20, main vs live shell distinguished"
+  },
+  "records": {
+    "public": 6,
+    "signature": 6
+  },
+  "liveUrlAfterApproval": "https://justinahiggins614-cmyk.github.io/technological-singularity/v2/"
+}

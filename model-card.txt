@@ -1,0 +1,28 @@
+MODEL CARD — Singularity 2.0 Local Brain
+By Anonymous of Peace. Free forever.
+
+WHAT IT IS
+A standalone on-device conversational engine (v2/brain.js): fuzzy intent
+matching with edit-distance typo tolerance, context state (topic, facts,
+name, mood, last question), deterministic math/conversions, drafting from
+user facts with bracketed placeholders, definitions, and yes-gated package
+generation with small in-page tools where feasible.
+
+WHAT IT IS NOT
+Not a cloud language model. Not proven conscious. "Singularity" and
+"self-aware" are design labels, not established fact. No "solve anything"
+claim. Unknowns get an honest don't-know, never a fabricated answer.
+
+CLOUD PATH
+Backend code-ready, NOT deployed. Deployment needs the owner's Cloudflare
+deploy with the provider key as an encrypted server-side secret. No key in
+any page. Users never enter or see a key.
+
+DATA / PRIVACY
+Session history and theme live only in the browser's local storage under
+singularity-v2-* keys. No network calls in the local brain. No personal
+data shipped in this package (privacy grep in tests).
+
+LIMITS
+Definition set is finite (see brain.js); drafting fills only facts given;
+builds produce local artifacts, deployed only after publish + live verify.

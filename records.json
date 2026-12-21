@@ -1,0 +1,97 @@
+{
+  "package": "Singularity 2.0",
+  "author": "Anonymous of Peace",
+  "freeForever": true,
+  "honestLabels": [
+    "Singularity/self-aware = design label, not established fact",
+    "Cloud backend code-ready, not deployed"
+  ],
+  "public": [
+    {
+      "id": "PUB-001",
+      "name": "Technological singularity",
+      "kind": "hypothesis",
+      "edition": "public",
+      "summary": "Hypothesized point of runaway technological change; not established fact."
+    },
+    {
+      "id": "PUB-002",
+      "name": "Recursive self-improvement",
+      "kind": "concept",
+      "edition": "public",
+      "summary": "System improves itself repeatedly; gains may compound, outcome unproven."
+    },
+    {
+      "id": "PUB-003",
+      "name": "AGI",
+      "kind": "concept",
+      "edition": "public",
+      "summary": "Hypothetical general intelligence; not yet established."
+    },
+    {
+      "id": "PUB-004",
+      "name": "Neural network",
+      "kind": "concept",
+      "edition": "public",
+      "summary": "Connected weighted units trained on data."
+    },
+    {
+      "id": "PUB-005",
+      "name": "Progressive web app",
+      "kind": "technology",
+      "edition": "public",
+      "summary": "Installable website with manifest and service worker."
+    },
+    {
+      "id": "PUB-006",
+      "name": "Edit distance",
+      "kind": "algorithm",
+      "edition": "public",
+      "summary": "Minimum edits between two strings; basis of typo tolerance."
+    }
+  ],
+  "signature": [
+    {
+      "id": "SIG-001",
+      "name": "Singularity 2.0 secretary brain",
+      "kind": "AI model",
+      "edition": "Signature",
+      "summary": "Local conversational engine: fuzzy intent, context state, yes-gated builds, drafting, math."
+    },
+    {
+      "id": "SIG-002",
+      "name": "Yes-gate build rule",
+      "kind": "governance",
+      "edition": "Signature",
+      "summary": "Answer first; build only on explicit yes; no means nothing is made."
+    },
+    {
+      "id": "SIG-003",
+      "name": "Pipeline honesty stages",
+      "kind": "governance",
+      "edition": "Signature",
+      "summary": "Response, artifact, tested, deployed kept separate and labeled."
+    },
+    {
+      "id": "SIG-004",
+      "name": "Orbit bento interface",
+      "kind": "design",
+      "edition": "Signature",
+      "summary": "Navy/blue/gold orbit hero with bento workspaces, original artwork in canvas."
+    },
+    {
+      "id": "SIG-005",
+      "name": "Limit-hit tool builder",
+      "kind": "capability",
+      "edition": "Signature",
+      "summary": "Missing tool gets a spec plus a small working in-page tool, labeled, after yes."
+    },
+    {
+      "id": "SIG-006",
+      "name": "Complete-set package",
+      "kind": "package",
+      "edition": "Signature",
+      "summary": "Database records, generator, calculator, site, accessible version, tests, ledger."
+    }
+  ]
+}

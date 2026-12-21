@@ -1,0 +1,7 @@
+/* Singularity 2.0 tokens — navy/blue/gold, original. By Anonymous of Peace. */
+:root{--font:-apple-system,BlinkMacSystemFont,"Segoe UI",Inter,Roboto,Arial,sans-serif;--mono:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;
+--bg:#04081a;--bg2:#07102b;--card:#0a1430;--surface:rgba(120,170,255,.07);--surface2:rgba(120,170,255,.13);
+--text:#f2f6ff;--muted:#a9bce0;--blue:#2f8cff;--cyan:#35d6ff;--gold:#ffc93c;--gold2:#ff9d2e;--green:#2ee6a8;--red:#ff6b7a;
+--border:rgba(110,165,255,.28);--r:18px;--r-lg:26px;--pill:999px;--shadow:0 24px 60px rgba(0,10,50,.55);--glow:0 0 24px rgba(47,140,255,.45)}
+html[data-theme="light"]{--bg:#eef3ff;--bg2:#dfeaff;--card:#ffffff;--surface:rgba(20,70,180,.06);--surface2:rgba(20,70,180,.12);
+--text:#0a1736;--muted:#40557f;--border:rgba(20,70,180,.28);--shadow:0 18px 44px rgba(30,60,140,.18)}

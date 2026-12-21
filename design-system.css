@@ -1,0 +1,7 @@
+@import url("design-tokens.css");
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;font-family:var(--font);color:var(--text);
+background:radial-gradient(1100px 600px at 85% -10%,rgba(47,140,255,.30),transparent 60%),radial-gradient(800px 500px at -10% 30%,rgba(255,201,60,.10),transparent 55%),linear-gradient(180deg,var(--bg),var(--bg2) 55%,var(--bg));min-height:100vh}
+a{color:var(--cyan)}h1,h2,h3{line-height:1.08;margin:0 0 .4em}.wrap{max-width:1240px;margin:0 auto;padding:0 20px}
+.gold{background:linear-gradient(92deg,var(--gold),var(--gold2));-webkit-background-clip:text;background-clip:text;color:transparent}
+.muted{color:var(--muted)}.small{font-size:.86rem}.mono{font-family:var(--mono)}
+section{padding:44px 0}.eyebrow{letter-spacing:.22em;text-transform:uppercase;font-size:.72rem;color:var(--gold);font-weight:700}

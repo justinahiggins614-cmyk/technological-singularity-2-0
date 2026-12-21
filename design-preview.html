@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Singularity 2.0 — Design Preview</title><meta name="author" content="Anonymous of Peace">
+<link rel="icon" href="favicon.svg"><link rel="stylesheet" href="design-system.css">
+<link rel="stylesheet" href="components.css"><link rel="stylesheet" href="animations.css">
+<link rel="stylesheet" href="responsive.css"><link rel="stylesheet" href="accessibility.css"></head>
+<body><main class="wrap"><section>
+<p class="eyebrow">Design system</p><h1>Singularity <span class="gold">2.0</span> preview</h1>
+<p class="muted">Navy / blue / gold, glass bento cards, orbit visual, pill buttons. By Anonymous of Peace.
+Files: design-tokens.css · design-system.css · components.css · animations.css · responsive.css ·
+accessibility.css · theme.js · navigation.js · site-config.json.</p>
+<p><button class="btn primary" id="dpPrimary" type="button">Primary</button>
+<button class="btn goldbtn" id="dpGold" type="button">Gold</button>
+<button class="btn" id="dpTheme" type="button">Toggle theme</button>
+<a class="btn" href="index.html">Back to Singularity 2.0</a></p>
+<div class="bento">
+<div class="card wide"><h3>Wide bento card</h3><p class="muted">Glass surface, gold hover edge, soft shadow.</p>
+<span class="chip"><span class="dot"></span> Online</span> <span class="chip">Snapshot labeled</span></div>
+<div class="card"><h3>Card</h3><p class="muted">Hierarchy: eyebrow, title, muted body, one action.</p></div>
+<div class="card"><h3>Stats</h3><div class="n" style="font-size:1.7rem;font-weight:850">88,336</div>
+<p class="muted">Databases (main, snapshot 2026-12-20)</p></div>
+</div>
+<h2 style="margin-top:28px">Type &amp; color</h2>
+<p>System font stack, no external assets. Tokens: --bg navy, --blue, --cyan, --gold, --green, --red.
+Reduced-motion respected; focus ring gold; mobile-first, no horizontal scroll.</p>
+</section></main>
+<script src="theme.js"></script>
+<script>document.getElementById('dpTheme').addEventListener('click',function(){window.SingularityTheme.toggle();});
+document.getElementById('dpPrimary').addEventListener('click',function(){location.href='index.html#chat';});
+document.getElementById('dpGold').addEventListener('click',function(){location.href='index.html#workspaces';});</script>
+</body></html>

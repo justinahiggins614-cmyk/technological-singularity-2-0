@@ -1,0 +1,391 @@
+/* Singularity 2.0 conversational brain — standalone, on-device, offline.
+   Honest nature: a local conversational engine (fuzzy intent matching,
+   context state, deterministic tools, drafting from user facts).
+   It is NOT a cloud language model and never claims to be.
+   Singularity / self-aware wording is a design label, not established fact.
+   Works in browser (window.SingularityBrain) and Node (module.exports). */
+(function (global) {
+  'use strict';
+
+  var DEFS = {
+    'technological singularity': 'a hypothesized future point where technological change becomes so rapid and deep that it transforms civilization in ways hard to predict. It is a hypothesis and design label here, not an established or proven event.',
+    'singularity': 'in technology, a hypothesized point of runaway change; in physics, a point where quantities become infinite, such as at the center of a black hole. The technology meaning is a hypothesis, not established fact.',
+    'recursive self improvement': 'a system improves itself, the improved system improves itself again, and the gains can compound. Whether that leads to runaway intelligence is unproven.',
+    'artificial intelligence': 'software that performs tasks associated with human intelligence, such as language, vision, planning, or prediction. Modern AI is powerful pattern machinery, not proven conscious.',
+    'agi': 'artificial general intelligence: a hypothetical system able to learn and perform most intellectual tasks a human can. It is not yet established that any system has reached it.',
+    'superintelligence': 'a hypothetical intelligence far beyond human level across nearly all domains. It is a theoretical/design concept, not an established fact.',
+    'machine learning': 'methods where a system improves at a task by finding patterns in data instead of following only hand-written rules.',
+    'neural network': 'a computing model of connected units ("neurons") with adjustable weights, trained on data to recognize patterns.',
+    'large language model': 'a model trained on very large amounts of text to predict and generate language. It can sound fluent while still being wrong, so check important facts.',
+    'database': 'an organized collection of records that can be searched, filtered, updated, and retrieved reliably.',
+    'generator': 'here, a tool that takes a need or seed and produces a structured package — records, plan, steps, and acceptance tests — instead of a single loose answer.',
+    'calculator': 'a tool that performs arithmetic or a specific formula reliably, showing its inputs and result.',
+    'algorithm': 'a precise step-by-step procedure for solving a problem or completing a task.',
+    'quantum computing': 'computing that uses quantum states such as superposition and entanglement. Real machines exist but are limited and specialized today.',
+    'robotics': 'the design and use of machines that sense, decide, and act in the physical world.',
+    'automation': 'using systems to perform tasks with reduced human effort, ideally with checks so errors are caught.',
+    'api': 'an application programming interface: a defined way for software systems to request and exchange data or actions.',
+    'encryption': 'transforming information so only holders of the right key can read it. Keys belong server-side in encrypted storage, never in public page code.',
+    'cloud backend': 'server-side code that runs away from the phone, for example a worker that holds an encrypted provider key and answers chat requests. In this package it is code-ready, not deployed.',
+    'pwa': 'a progressive web app: a website that can be installed, work offline for cached parts, and feel app-like, using a manifest and service worker.',
+    'offline': 'working without a network connection, using what is stored on the device. This page checks the real browser state with navigator.onLine.',
+    'context': 'the remembered thread of a conversation — topic, facts you stated, your name if given, mood, and the last question asked — used so replies connect instead of restarting.',
+    'secretary': 'here, the working style of this assistant: answer first, keep track, draft and organize, and build only when you say yes.',
+    'package': 'a complete bundle for one thing: what it is, records, generator or steps, calculator where one fits, tests, and honest status labels.',
+    'bento': 'a layout of varied-size cards in a grid, like a bento box, used to show related panels at a glance.',
+    'command palette': 'a keyboard-first search box (Ctrl+K here) that jumps to tools and actions by typing a few letters.',
+    'pipeline': 'the stages work passes through. Here they are kept separate: response given, artifact built, tested, and deployed — one never implies the next.',
+    'artifact': 'a concrete thing produced — a file, package, draft, or tool — as opposed to just a chat response.',
+    'deployment': 'publishing something so others can reach it live. Built and tested do not mean deployed until that step actually happens and is verified.',
+    'verification': 'checking a claim by executing tests or inspecting evidence, rather than trusting that it was intended to work.',
+    'entropy': 'a measure of disorder or uncertainty; in information theory, how much surprise or information a message carries.',
+    'infinity': 'the concept of unboundedness — no largest number, no final step. The infinity mark is this network\u2019s symbol for expandable systems.',
+    'orbit': 'a curved path around a center, held by gravity or design; here, the visual metaphor for tools circling one core.',
+    'ecosystem': 'a connected set of parts that feed each other — databases, generators, calculators, sites, and AIs in this network.',
+    'signature': 'here, the original edition of a thing made for this network, labeled as such and kept distinct from public-source records.',
+    'public record': 'information from openly available sources, stored with its source label so it is never confused with a Signature original.',
+    'fuzzy matching': 'matching text approximately, allowing for typos, by measuring how many edits separate two words. This brain uses edit distance so a misspelled question can still be understood.',
+    'edit distance': 'the smallest number of insertions, deletions, or substitutions needed to turn one word into another. Small distance usually means a typo.',
+    'token': 'in AI, a chunk of text a model reads or writes; in security, a credential value — which must never be baked into public pages.',
+    'manifest': 'a file that lists or describes something: for a PWA it names the app and icons; for this network it counts databases and websites.'
+  };
+
+  function lev(a, b) {
+    var m = a.length, n = b.length, d = [], i, j;
+    for (i = 0; i <= m; i++) { d[i] = [i]; }
+    for (j = 0; j <= n; j++) { d[0][j] = j; }
+    for (i = 1; i <= m; i++) for (j = 1; j <= n; j++) {
+      d[i][j] = Math.min(d[i-1][j]+1, d[i][j-1]+1, d[i-1][j-1] + (a[i-1] === b[j-1] ? 0 : 1));
+    }
+    return d[m][n];
+  }
+  function norm(s) { return String(s||'').toLowerCase().replace(/[^a-z0-9\s+\-*/().%]/g,' ').replace(/\s+/g,' ').trim(); }
+  function words(s) { return norm(s).split(' ').filter(Boolean); }
+  /* Fuzzy keyword check: true if any word in text is within edit distance
+     (1 for short words, 2 for long) of target, or text contains target. */
+  function fuzzyHas(text, target) {
+    var t = norm(text), tg = norm(target);
+    if (t.indexOf(tg) !== -1) return true;
+    var tw = words(t), gw = words(tg);
+    if (gw.length !== 1) return false;
+    var tol = tg.length >= 7 ? 2 : 1;
+    for (var i = 0; i < tw.length; i++) {
+      if (Math.abs(tw[i].length - tg.length) <= tol && lev(tw[i], tg) <= tol) return true;
+    }
+    return false;
+  }
+  function fuzzyDef(term) {
+    var q = norm(term).replace(/^(the|a|an)\s+/,'');
+    if (DEFS[q]) return { term: q, def: DEFS[q], exact: true };
+    var best = null, bestScore = 1e9;
+    Object.keys(DEFS).forEach(function (k) {
+      var score = lev(q, k);
+      // also compare word-by-word for multiword terms with one typo
+      var qw = words(q), kw = words(k);
+      if (qw.length === kw.length) {
+        var s2 = 0; for (var i=0;i<qw.length;i++) s2 += lev(qw[i], kw[i]);
+        score = Math.min(score, s2);
+      }
+      if (score < bestScore) { bestScore = score; best = k; }
+    });
+    var tol = Math.max(2, Math.floor(q.length / 4));
+    if (best && bestScore <= tol) return { term: best, def: DEFS[best], exact: false, distance: bestScore };
+    return null;
+  }
+  function pick(arr, seed) { return arr[Math.abs(seed) % arr.length]; }
+  function cap(s) { return s ? s.charAt(0).toUpperCase() + s.slice(1) : s; }
+  function fmt(n) {
+    if (!isFinite(n)) return String(n);
+    var r = Math.round(n * 10000) / 10000;
+    return String(r);
+  }
+
+  function safeMath(expr) {
+    var e = expr.replace(/x/gi,'*').replace(/\^/g,'**').replace(/,/g,'');
+    if (!/^[\d\s+\-*/().%*]+$/.test(e) || !/\d/.test(e) || !/[+\-*/%]/.test(e)) return null;
+    try {
+      var v = Function('"use strict"; return (' + e + ')')();
+      if (typeof v !== 'number' || !isFinite(v)) return null;
+      return v;
+    } catch (err) { return null; }
+  }
+  var CONV = [
+    [/([\d.]+)\s*(km|kilometers?)\s*(?:to|in)\s*(miles?|mi)\b/, function(v){return [v*0.621371,'miles'];}],
+    [/([\d.]+)\s*(miles?|mi)\s*(?:to|in)\s*(km|kilometers?)\b/, function(v){return [v*1.60934,'km'];}],
+    [/([\d.]+)\s*(kg|kilograms?)\s*(?:to|in)\s*(lb|lbs|pounds?)\b/, function(v){return [v*2.20462,'lb'];}],
+    [/([\d.]+)\s*(lb|lbs|pounds?)\s*(?:to|in)\s*(kg|kilograms?)\b/, function(v){return [v*0.453592,'kg'];}],
+    [/([\d.]+)\s*(c|celsius)\s*(?:to|in)\s*(f|fahrenheit)\b/, function(v){return [v*9/5+32,'°F'];}],
+    [/([\d.]+)\s*(f|fahrenheit)\s*(?:to|in)\s*(c|celsius)\b/, function(v){return [(v-32)*5/9,'°C'];}],
+    [/([\d.]+)\s*(meters?|m)\s*(?:to|in)\s*(feet|ft)\b/, function(v){return [v*3.28084,'feet'];}],
+    [/([\d.]+)\s*(feet|ft)\s*(?:to|in)\s*(meters?|m)\b/, function(v){return [v*0.3048,'meters'];}],
+    [/([\d.]+)\s*(liters?|l)\s*(?:to|in)\s*(gallons?|gal)\b/, function(v){return [v*0.264172,'gallons'];}],
+    [/([\d.]+)\s*(gallons?|gal)\s*(?:to|in)\s*(liters?|l)\b/, function(v){return [v*3.78541,'liters'];}]
+  ];
+
+  function createBrain(saved) {
+    var state = saved && typeof saved === 'object' ? saved : {};
+    state.turns = state.turns || 0;
+    state.topic = state.topic || null;
+    state.facts = state.facts || {};
+    state.name = state.name || null;
+    state.mood = state.mood || null;
+    state.lastQ = state.lastQ || null;
+    state.pendingBuild = state.pendingBuild || null;
+    state.history = state.history || [];
+
+    function out(text, kind, extra) {
+      var r = { text: text, kind: kind || 'answer', state: snapshot() };
+      if (extra) for (var k in extra) r[k] = extra[k];
+      state.history.push({ role: 'assistant', text: text, kind: r.kind });
+      if (state.history.length > 60) state.history = state.history.slice(-60);
+      return r;
+    }
+    function snapshot() {
+      return { turns: state.turns, topic: state.topic, name: state.name, mood: state.mood,
+               facts: JSON.parse(JSON.stringify(state.facts)), lastQ: state.lastQ,
+               pendingBuild: state.pendingBuild ? state.pendingBuild.need : null };
+    }
+    function greetName() { return state.name ? ', ' + state.name : ''; }
+
+    function buildArtifact(need) {
+      var lower = need.toLowerCase();
+      var tool = null;
+      if (/calculat|tip|percent|converter|conversion/.test(lower)) tool = { type: 'calculator', title: cap(need) };
+      else if (/checklist|packing|to-?do|task list/.test(lower)) tool = { type: 'checklist', title: cap(need),
+        items: ['Define the goal','List what is needed','Do the first small step','Check the result','Mark done or note what is missing'] };
+      var lines = [
+        'SINGULARITY 2.0 PACKAGE — ' + cap(need),
+        'By Anonymous of Peace. Free forever.',
+        'Status labels: artifact built locally in this page. Tested: by the package harness for the brain paths. Deployed: NOT deployed — this is a downloaded/local artifact until it is published and verified live.',
+        '',
+        'NEED (your words): ' + need,
+        '',
+        'OUTCOME TEST: A person can open this, understand what it does in one minute, use it for "' + need + '", and tell whether it worked.',
+        '',
+        'COMPONENTS',
+        '1. Database (expandable): records for ' + need + ', public-source and Signature editions labeled separately.',
+        '2. Generator: takes a need/seed and produces a structured package like this one.',
+        '3. Calculator: included where a formula fits; otherwise marked not applicable with reason.',
+        '4. Website/app surface: chat-first page plus accessible plain version (no JavaScript, no login).',
+        '5. AI: local brain now; cloud backend code-ready, not deployed, key server-side encrypted when connected.',
+        '',
+        'BUILD STEPS',
+        '1. Confirm scope and outcome test. 2. Seed records. 3. Wire generator. 4. Add calculator/tool if it fits.',
+        '5. Run acceptance tests. 6. Publish only on owner approval, then verify live before calling it deployed.',
+        '',
+        'ACCEPTANCE',
+        '- Opens without login. - Buttons do what they say. - Honest labels present.',
+        '- No invented facts: placeholders stay placeholders until real data is supplied.'
+      ];
+      if (tool) lines.push('', 'WORKING TOOL INCLUDED (in-page): ' + tool.type + ' — "' + tool.title + '". It runs locally in this page; labeled a small working tool, not a deployed app.');
+      return { title: cap(need), need: need, text: lines.join('\n'), tool: tool,
+               status: { response: true, artifact: true, tested: 'harness paths', deployed: false } };
+    }
+
+    function draft(kind, raw, t) {
+      // Pull only facts the user actually gave; everything else is a bracketed placeholder.
+      var to = (raw.match(/\bto\s+([A-Z][a-z]+(?:\s+[A-Z][a-z]+)?)/) || [])[1];
+      var about = (raw.match(/\babout\s+(.+?)(?:\.|$)/i) || [])[1];
+      var items = null;
+      var listMatch = raw.match(/(?:list|items?)\s*(?:of|:)?\s+(.+)/i);
+      if (kind === 'list' && listMatch) items = listMatch[1].split(/,| and /).map(function(s){return s.trim();}).filter(Boolean);
+      var body;
+      if (kind === 'letter' || kind === 'email') {
+        body = [
+          'Dear ' + (to || '[Recipient name]') + ',',
+          '',
+          about ? 'I am writing about ' + about.trim() + '.' : 'I am writing about [topic — tell me and I will fill this in].',
+          '[Your main point, in your words — I will not invent facts for you.]',
+          '[What you are asking for, and by when, if there is a deadline.]',
+          '',
+          'Thank you for your time.',
+          '',
+          'Sincerely,',
+          state.name || '[Your name]'
+        ].join('\n');
+      } else if (kind === 'plan') {
+        var goal = about || (raw.match(/plan\s+(?:for\s+)?(.+?)(?:\.|$)/i) || [])[1] || '[goal]';
+        body = ['PLAN — ' + cap(String(goal).trim()), '',
+          'Goal: ' + String(goal).trim(),
+          'Step 1: [First small step you can do today]',
+          'Step 2: [Next step, after step 1 is checked]',
+          'Step 3: [Step that proves it is working]',
+          'Check: How will you know it worked? [your test]',
+          'If blocked: [what you will try instead]'].join('\n');
+      } else {
+        body = ['LIST' + (about ? ' — ' + cap(about.trim()) : ''), ''].concat(
+          (items && items.length ? items : ['[item 1 — tell me the items and I will list them exactly]','[item 2]','[item 3]'])
+          .map(function (s, i) { return (i+1) + '. ' + cap(s); })).join('\n');
+      }
+      return body;
+    }
+
+    function reply(input) {
+      var raw = String(input || '').trim();
+      var t = norm(raw);
+      state.turns++;
+      state.history.push({ role: 'user', text: raw });
+      if (!raw) return out(pick(['I\u2019m here. Ask me something, or tell me what you need built — I\u2019ll answer first and build only on your yes.',
+        'Ready when you are. A question, a draft, a calculation, or a build idea all work.'], state.turns), 'prompt');
+
+      /* ---- yes / no gate for a pending build (secretary rule) ---- */
+      if (state.pendingBuild) {
+        if (/^(yes|yeah|yep|yup|go|go ahead|do it|build it|please do|sure|ok|okay|approved?)\b/.test(t) || fuzzyHas(t,'yes') && t.split(' ').length <= 3) {
+          var need = state.pendingBuild.need; state.pendingBuild = null; state.lastQ = null;
+          var art = buildArtifact(need); state.topic = need;
+          return out('Building now, as approved. Here is the package for "' + need + '" — a local artifact you can download from the pipeline panel. ' +
+            (art.tool ? 'I also made the small working ' + art.tool.type + ' tool in-page, labeled as such. ' : '') +
+            'Status, kept separate: response given, artifact built, brain paths harness-tested, NOT deployed until published and verified live.',
+            'artifact', { artifact: art });
+        }
+        if (/^(no|nope|nah|stop|cancel|not now|dont|do not)\b/.test(t)) {
+          var cancelled = state.pendingBuild.need; state.pendingBuild = null; state.lastQ = null;
+          return out(pick(['Understood — I will not build "' + cancelled + '". Nothing was made. Tell me what you would rather do.',
+            'Cancelled. "' + cancelled + '" stays unbuilt until you say yes to it. What next?'], state.turns), 'cancelled');
+        }
+        // Any other reply while pending: answer it, keep the proposal waiting, remind once.
+        var inner = replyInner(raw, t);
+        inner.text += '\n\n(Still waiting on your yes or no for building "' + state.pendingBuild.need + '" — I won\u2019t build it without a yes.)';
+        return inner;
+      }
+      return replyInner(raw, t);
+    }
+
+    function replyInner(raw, t) {
+      var m;
+      /* identity / honesty */
+      if (fuzzyHas(t,'backend') || /cloud|model|are you (an? )?(ai|llm|conscious|alive|self aware|sentient)/.test(t) || fuzzyHas(t,'conscious')) {
+        return out('Honest answer: right now I am the local Singularity 2.0 brain running on this device — fuzzy intent matching, context memory, deterministic tools, and drafting from your facts. I am not a cloud language model and not proven conscious; "singularity" and "self-aware" are design labels, not established fact. The cloud backend is code-ready but NOT deployed: it needs the owner\u2019s Cloudflare deploy with the provider key stored as an encrypted server-side secret. No key ever goes in this page, and I will not fake a cloud answer.', 'honest');
+      }
+      if (/who (made|wrote|created)|author/.test(t)) {
+        return out('These works are by Anonymous of Peace. Free forever.', 'answer');
+      }
+      /* name */
+      if ((m = raw.match(/my name is\s+([A-Za-z][a-z]+)/i)) || (m = raw.match(/\bi(?:'m| am)\s+([A-Z][a-z]+)\b/))) {
+        state.name = cap(m[1].toLowerCase());
+        return out(pick(['Good to meet you, ' + state.name + '. I\u2019ll remember that for this session.',
+          'Noted, ' + state.name + '. What shall we work on?'], state.turns), 'memory');
+      }
+      if (/what('s| is) my name|do you know my name/.test(t)) {
+        return out(state.name ? 'You told me your name is ' + state.name + '.' :
+          'You haven\u2019t told me yet. Say "my name is …" and I\u2019ll keep it for this session.', 'memory');
+      }
+      /* facts */
+      if ((m = raw.match(/my favou?rite (\w+) is\s+(.+?)\.?$/i))) {
+        state.facts['favorite ' + m[1].toLowerCase()] = m[2].trim();
+        return out('Remembered: your favorite ' + m[1].toLowerCase() + ' is ' + m[2].trim() + '.', 'memory');
+      }
+      if ((m = t.match(/what is my favou?rite (\w+)/))) {
+        var v = state.facts['favorite ' + m[1]];
+        return out(v ? 'Your favorite ' + m[1] + ' is ' + v + ' — you told me earlier.' :
+          'You haven\u2019t told me your favorite ' + m[1] + ' yet.', 'memory');
+      }
+      if ((m = raw.match(/remember (?:that\s+)?(.+?)\.?$/i))) {
+        state.facts['note ' + Object.keys(state.facts).length] = m[1].trim();
+        return out('Kept: "' + m[1].trim() + '". I\u2019ll hold it in this session\u2019s memory.', 'memory');
+      }
+      /* mood */
+      if (/\b(i feel|i am|im|feeling)\s+(sad|down|tired|stressed|angry|happy|great|good|bad|sick|overwhelmed)\b/.test(t) || fuzzyHas(t,'stressed') && /\bi\b/.test(t)) {
+        var mood = (t.match(/(sad|down|tired|stressed|angry|happy|great|good|bad|sick|overwhelmed)/) || [])[1];
+        state.mood = mood;
+        var warm = { sad:'I\u2019m sorry it\u2019s a heavy day', down:'Sorry you\u2019re feeling down', tired:'Rest counts as work too',
+          stressed:'Let\u2019s make the pile smaller, one piece at a time', angry:'That sounds frustrating — let\u2019s get it in order',
+          happy:'Glad to hear it', great:'Love that energy', good:'Good — let\u2019s use it', bad:'Sorry it\u2019s rough right now',
+          sick:'Take care of yourself first', overwhelmed:'One thing at a time; I\u2019ll keep the list' };
+        return out((warm[mood] || 'Noted') + greetName() + '. Want me to organize something, draft something, or just answer a question?', 'empathy');
+      }
+      /* greeting */
+      if (/^(hi|hello|hey|yo|good (morning|afternoon|evening))\b/.test(t) && t.split(' ').length <= 5) {
+        return out(pick(['Hello' + greetName() + '. I answer first, keep track, and build only on your yes. What do you need?',
+          'Hey' + greetName() + '. Ask, draft, calculate, or propose a build — your call.',
+          'Hello' + greetName() + '. ' + (state.topic ? 'Last we were on "' + state.topic + '". Continue, or start something new?' : 'What shall we work on?')], state.turns), 'greeting');
+      }
+      /* drafting — real, from user facts, placeholders, no invention */
+      if (/\b(write|draft|compose)\b/.test(t) && (fuzzyHas(t,'letter') || fuzzyHas(t,'email') || fuzzyHas(t,'plan') || fuzzyHas(t,'list'))) {
+        var kind = fuzzyHas(t,'plan') ? 'plan' : fuzzyHas(t,'list') ? 'list' : (fuzzyHas(t,'email') ? 'email' : 'letter');
+        var body = draft(kind, raw, t); state.topic = kind + ' draft';
+        return out('Here is a ' + kind + ' draft built only from what you gave me — bracketed parts are placeholders for facts I won\u2019t invent:\n\n' + body +
+          '\n\nGive me the missing facts and I\u2019ll fill them in exactly.', 'draft', { artifact: { title: cap(kind) + ' draft', text: body, status: { response:true, artifact:true, tested:'harness paths', deployed:false } } });
+      }
+      /* build request -> proposal + YES GATE (never builds immediately) */
+      if ((m = raw.match(/\b(?:make|build|create|generate|design)\s+(?:me\s+)?(?:an?\s+|the\s+)?(.+?)\.?$/i)) &&
+          !/^(sure|certain)/.test(t)) {
+        var need = m[1].trim().replace(/\s+please$/i,'');
+        if (need.length >= 3 && !/^(a )?(letter|email|plan|list)\b/i.test(need)) {
+          state.pendingBuild = { need: need }; state.topic = need;
+          state.lastQ = 'Build "' + need + '"?';
+          var isTool = /calculat|checklist|converter|timer|packing|to-?do/.test(need.toLowerCase());
+          return out('I can build that — but secretary rule: I answer first and build only on your yes.\n\nProposal for "' + need + '": a complete package with an expandable database (public + Signature labeled), a generator, a calculator where one fits, a chat-first page plus accessible plain version, and acceptance tests.' +
+            (isTool ? ' That one is a tool I can also make as a small working in-page version, labeled as such.' : '') +
+            '\n\nShall I build it? Reply yes to build, or no and nothing gets made.', 'proposal', { proposal: { need: need } });
+        }
+      }
+      /* limit-hit: missing tool -> propose spec + small working tool, still yes-gated */
+      if (/\bi need an?\s+(.+?)(?:\.|$)/i.test(raw) && /tool|calculat|checklist|converter|timer|tracker|planner/.test(t)) {
+        var need2 = (raw.match(/\bi need an?\s+(.+?)(?:\.|$)/i) || [])[1].trim();
+        state.pendingBuild = { need: need2 }; state.topic = need2; state.lastQ = 'Build "' + need2 + '"?';
+        return out('That tool doesn\u2019t exist in this page yet — hitting a limit means I design the missing tool, then build it on your yes. Spec for "' + need2 + '": inputs, one clear result, local-only, labeled a small working tool (not a deployed app), plus the full package around it. Shall I build it? Yes or no.', 'proposal', { proposal: { need: need2 } });
+      }
+      /* conversions + math */
+      for (var ci = 0; ci < CONV.length; ci++) {
+        var cm = t.match(CONV[ci][0]);
+        if (cm) { var res = CONV[ci][1](parseFloat(cm[1])); return out(cm[1] + ' ' + cm[2] + ' = ' + fmt(res[0]) + ' ' + res[1] + '.', 'math'); }
+      }
+      var mathExpr = t.replace(/^(what is|calculate|compute|solve|how much is)\s+/,'').replace(/\?+$/,'').trim();
+      if (/^[\d\s+\-*/().%x^]+$/.test(mathExpr) && /\d/.test(mathExpr) && /[+\-*/x^%]/.test(mathExpr)) {
+        var mv = safeMath(mathExpr);
+        if (mv !== null) return out(mathExpr.replace(/\s+/g,'') + ' = ' + fmt(mv) + '.', 'math');
+      }
+      if ((m = t.match(/(\d+(?:\.\d+)?)\s*%\s*of\s*(\d+(?:\.\d+)?)/))) {
+        return out(m[1] + '% of ' + m[2] + ' = ' + fmt(parseFloat(m[1]) / 100 * parseFloat(m[2])) + '.', 'math');
+      }
+      /* definition — fuzzy, typo-tolerant */
+      if ((m = t.match(/(?:what is|whats|define|meaning of|explain|tell me about)\s+(?:an?\s+|the\s+)?(.+?)\??$/))) {
+        var found = fuzzyDef(m[1]);
+        if (found) {
+          state.topic = found.term;
+          return out((found.exact ? '' : 'I read that as "' + found.term + '" (typo-tolerant match). ') +
+            cap(found.term) + ' is ' + found.def + ' Want an example, or shall I propose building something with it?', 'definition');
+        }
+        return out('I don\u2019t have a solid local definition for "' + m[1].trim() + '", and I won\u2019t invent one. Options: rephrase it, check the tool directory, or say "make me a ' + m[1].trim() + ' package" and I\u2019ll propose a build for your yes. A connected cloud backend would answer more broadly — it is code-ready, not deployed.', 'unknown');
+      }
+      /* continuity */
+      if (/^(tell me more|more|continue|go on|and then|why|how so)\b/.test(t) || fuzzyHas(t,'more') && t.split(' ').length <= 4) {
+        if (state.topic && DEFS[state.topic]) {
+          return out('More on ' + state.topic + ': ' + DEFS[state.topic] + ' The practical side: it connects to databases, generators, and calculators in this network, each labeled public or Signature. Want me to propose a package around it? I\u2019d still wait for your yes.', 'continuity');
+        }
+        if (state.topic) return out('We were on "' + state.topic + '". I can draft around it, calculate with it, or propose building it — building waits for your yes. Which way?', 'continuity');
+        return out('More on what? Give me a topic and I\u2019ll keep the thread from there.', 'continuity');
+      }
+      if (/what (were|are) we (talking|working) (about|on)/.test(t)) {
+        return out(state.topic ? 'We\u2019ve been on "' + state.topic + '"' + (state.name ? ', ' + state.name : '') + '.' :
+          'Nothing pinned yet this session. Name a topic and I\u2019ll track it.', 'continuity');
+      }
+      if (/^(thanks|thank you|thx)\b/.test(t)) {
+        return out(pick(['Any time' + greetName() + '. What\u2019s next?', 'You\u2019re welcome. I\u2019ll keep the thread here.'], state.turns), 'closing');
+      }
+      if (/^(help|what can you do|options|menu)\b/.test(t) || fuzzyHas(t,'help') && t.split(' ').length <= 4) {
+        return out('Here is what I really do on this device: answer definitions (typos okay), do math and conversions, draft letters/plans/lists from your facts, remember your name/facts/topic this session, and propose builds — building only after your yes, with a downloadable package. I don\u2019t have live web or cloud answers yet; that backend is code-ready, not deployed. Try: "what is recursive self improvement", "12*8", "draft a letter to Sam about the schedule", or "make me a garden planner".', 'help');
+      }
+      /* unknown — honest, varied, no fake answer */
+      return out(pick([
+        'I don\u2019t have a real local answer for that, and I won\u2019t dress up a guess as one. Try a definition ("what is …"), math, a draft, or "make me …" and I\u2019ll propose a build for your yes.',
+        'That\u2019s beyond this local brain\u2019s honest reach right now. The cloud backend would widen it — code-ready, not deployed. Meanwhile I can define, calculate, draft, or propose a package.',
+        'No solid answer from me on that one yet. Rephrase it, or tell me to make you a tool/package for it and I\u2019ll spec it for your approval first.'
+      ], state.turns), 'unknown');
+    }
+
+    return {
+      reply: reply,
+      ask: function (s) { return reply(s).text; },
+      state: snapshot,
+      definitions: Object.keys(DEFS),
+      _defs: DEFS
+    };
+  }
+
+  var api = { createBrain: createBrain, DEFS: DEFS, lev: lev, fuzzyHas: fuzzyHas, fuzzyDef: fuzzyDef,
+              version: '2.0.0', author: 'Anonymous of Peace', definitions: Object.keys(DEFS) };
+  if (typeof module !== 'undefined' && module.exports) module.exports = api;
+  global.SingularityBrain = api;
+})(typeof window !== 'undefined' ? window : globalThis);

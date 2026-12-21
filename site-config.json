@@ -1,0 +1,21 @@
+{
+  "name": "The Technological Singularity 2.0",
+  "short": "Singularity 2.0",
+  "author": "Anonymous of Peace",
+  "version": "2.0.0",
+  "liveUrl": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/",
+  "brain": "local on-device (brain.js)",
+  "cloudBackend": "code-ready, NOT deployed; encrypted key server-side when connected",
+  "honestLabels": [
+    "Singularity/self-aware = design label, not established fact",
+    "Built/tested/deployed are separate states"
+  ],
+  "statsSnapshot": {
+    "label": "Verified snapshot, 2026-12-21 (live shell matches main; counts move as the network grows)",
+    "databasesMain": 88336,
+    "databasesLive": 88336,
+    "websitesMain": 92247,
+    "recordsMain": 15215211
+  },
+  "freeForever": true
+}

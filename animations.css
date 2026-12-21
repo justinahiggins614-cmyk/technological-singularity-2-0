@@ -1,0 +1,5 @@
+@keyframes floaty{0%,100%{transform:translateY(0)}50%{transform:translateY(-8px)}}
+@keyframes pulseGlow{0%,100%{box-shadow:0 0 12px rgba(255,201,60,.35)}50%{box-shadow:0 0 30px rgba(255,201,60,.65)}}
+.floaty{animation:floaty 6s ease-in-out infinite}.pulse{animation:pulseGlow 3s ease-in-out infinite}
+.reveal{opacity:0;transform:translateY(14px);transition:opacity .6s,transform .6s}.reveal.in{opacity:1;transform:none}
+@media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important;scroll-behavior:auto!important}.reveal{opacity:1;transform:none}}

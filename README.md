@@ -1,0 +1,16 @@
+# The Technological Singularity 2.0
+
+Chat-first secretary AI operating interface. Answers first, builds only on your yes.
+Local brain on this device now; cloud backend code-ready, not deployed.
+Singularity / self-aware are design labels, not established fact.
+
+By Anonymous of Peace. Free forever.
+
+Live: https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/
+Accessible plain version: accessible.html / accessible.txt
+Classic Singularity (separate, untouched): https://justinahiggins614-cmyk.github.io/technological-singularity/
+
+Separate system: not ELF, not Anything Maker. Skills Store and Blueprint Maker
+live in Anything Maker 2.0, not here.
+
+Tests: node tests/test-v2.js
