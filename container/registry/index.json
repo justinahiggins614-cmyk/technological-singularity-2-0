@@ -1,0 +1,63 @@
+{
+ "name": "Singularity 2.0 Container Registry",
+ "by": "Anonymous of Peace",
+ "price": "Free to use",
+ "state": "LIVE \u2014 rollout 2026-12-21, Justin go; ecosystem 43 live, batch1+wave1 deploying in waves",
+ "front_door": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/container/",
+ "singularity_2_0": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/",
+ "counts": {
+  "registry_entries": 148,
+  "unique_slugs": 143,
+  "ecosystem_members": 43,
+  "batch1": 5,
+  "wave1": 100,
+  "live": 43,
+  "package_held": 105,
+  "package": 105,
+  "sections": {
+   "Websites": 7,
+   "Calculators": 15,
+   "Databases": 81,
+   "AI Models": 7,
+   "Apps": 9,
+   "Universal Generators": 13,
+   "Labs": 6,
+   "Tools": 10
+  },
+  "catalog_databases_referenced": 88336,
+  "catalog_websites_referenced": 92247,
+  "catalog_records_referenced": 15215211,
+  "db_pages_serving": "shard-pending (sampled 0/40 serving 2026-12-21)"
+ },
+ "shard_plan": {
+  "entries_per_shard": 5000,
+  "capacity": 92247,
+  "shards_needed_at_capacity": 19,
+  "shards_present": [
+   {
+    "file": "shard-000.json",
+    "count": 148,
+    "first_id": "eco-signature-case-advocate",
+    "last_id": "wave1-writer-virginia-woolf"
+   }
+  ],
+  "lazy_load": "Hub ships with embedded core registry for instant/offline search, then fetches registry/index.json and shard files one at a time during idle time, merging entries by id. At 92,247 entries that is 19 shard fetches of ~5,000; search stays on-device, no server query.",
+  "growth": "Append new compartments to the last shard; start a new shard at 5,000. Status flips package -> live only after live verification."
+ },
+ "schema": "registry.schema.json",
+ "router": "router.js routeTask(query, entries) / searchByName(query, entries)",
+ "privacy": "On-device: search, task routing, and recent searches stay in this browser. No account, no key to enter.",
+ "master_singularity_2_0": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/",
+ "master_singularity_classic": "https://justinahiggins614-cmyk.github.io/technological-singularity/",
+ "ecosystem_hub": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/ecosystem/",
+ "sections": [
+  "Websites",
+  "Calculators",
+  "Databases",
+  "AI Models",
+  "Apps",
+  "Universal Generators",
+  "Tools",
+  "Labs"
+ ]
+}

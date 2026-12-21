@@ -1,0 +1,12 @@
+Singularity 2.0 Ecosystem — by Anonymous of Peace. Free to use.
+Hub: https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/ecosystem/
+Master container (search by name or task, organized sections): https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/container/
+Master Singularity 2.0: https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/
+Master Singularity classic: https://justinahiggins614-cmyk.github.io/technological-singularity/
+Registry: https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/ecosystem/ecosystem.json
+API: https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/ecosystem/api.json
+Accessible: https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/ecosystem/accessible.txt
+43 members live: 37 customized 2.0 homes here + 6 existing 2.0 linked direct.
+Sections: Universal Generators, Apps, Tools, Labs, Websites, Databases, AI Models, Calculators.
+ELF 2.0 is the featured legal-only compartment. Classic sites untouched.
+Catalog referenced: 88,336 databases / 92,247 websites / 15,215,211 records; per-database pages shard-pending, not labeled serving.

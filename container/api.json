@@ -1,0 +1,50 @@
+{
+ "name": "Singularity 2.0 Container",
+ "by": "Anonymous of Peace",
+ "price": "Free to use",
+ "state": "LIVE \u2014 rollout 2026-12-21, Justin go; ecosystem 43 live, batch1+wave1 deploying in waves",
+ "front_door": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/container/",
+ "counts": {
+  "registry_entries": 148,
+  "unique_slugs": 143,
+  "ecosystem_members": 43,
+  "batch1": 5,
+  "wave1": 100,
+  "live": 43,
+  "package_held": 105,
+  "package": 105,
+  "sections": {
+   "Websites": 7,
+   "Calculators": 15,
+   "Databases": 81,
+   "AI Models": 7,
+   "Apps": 9,
+   "Universal Generators": 13,
+   "Labs": 6,
+   "Tools": 10
+  },
+  "catalog_databases_referenced": 88336,
+  "catalog_websites_referenced": 92247,
+  "catalog_records_referenced": 15215211,
+  "db_pages_serving": "shard-pending (sampled 0/40 serving 2026-12-21)"
+ },
+ "registry": "registry/index.json",
+ "schema": "registry.schema.json",
+ "search": "By name, category, or task \u2014 on-device. Type what you want to do and the router ranks compartments.",
+ "featured": "ELF 2.0 \u2014 Empire (Pre) Law Firm (legal-only compartment)",
+ "classics": "Classic sites untouched; each card carries its classic as a secondary link.",
+ "privacy": "On-device: search, task routing, and recent searches stay in this browser. No account, no key to enter.",
+ "master_singularity_2_0": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/",
+ "master_singularity_classic": "https://justinahiggins614-cmyk.github.io/technological-singularity/",
+ "ecosystem_hub": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/ecosystem/",
+ "sections": [
+  "Websites",
+  "Calculators",
+  "Databases",
+  "AI Models",
+  "Apps",
+  "Universal Generators",
+  "Tools",
+  "Labs"
+ ]
+}

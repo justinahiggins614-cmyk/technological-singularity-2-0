@@ -1,0 +1,133 @@
+Singularity 2.0 Ecosystem — accessible plain version
+By Anonymous of Peace. Free to use. You ask. It builds.
+Hub: https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/ecosystem/
+
+1. Signature Math — Mathematics, equations, and the Signature math seed — solve, explore, and generate math.
+   2.0: https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/ecosystem/signature-math/
+   Classic: https://justinahiggins614-cmyk.github.io/signature-math/
+2. Signature Universal Paradox Immune Calculator — The universal calculator — paradox-immune calculation for anything that can be calculated.
+   2.0: https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/ecosystem/jah-calculator/
+   Classic: https://justinahiggins614-cmyk.github.io/jah-calculator/
+3. The Signature Dictionary — The official Signature Dictionary — words, meanings, pronunciation, and definitions.
+   2.0: https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/ecosystem/jah-dictionary/
+   Classic: https://justinahiggins614-cmyk.github.io/jah-dictionary/
+4. JAH Wiki — The encyclopedia over all network data — every topic, organized and readable.
+   2.0: https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/ecosystem/jah-wiki/
+   Classic: https://justinahiggins614-cmyk.github.io/jah-wiki/
+5. JAH-N Wiki Leaks — Classified-dossier style partner site — the patent-making governance leaking its own files, ID-coded and stamped.
+   2.0: https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/ecosystem/jah-n-wiki-leaks/
+   Classic: https://justinahiggins614-cmyk.github.io/jah-n-wiki-leaks/
+6. Signature Llama: The Fully Cyber Utilizable AI — Signature Llama — the chat engine that runs on every site in the network.
+   2.0: https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/ecosystem/signature-llama/
+   Classic: https://justinahiggins614-cmyk.github.io/signature-llama/
+7. The Signature AI Phone Book — The canonical AI identity source — every AI in the network, listed and reachable.
+   2.0: https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/ecosystem/jah-ai-models/
+   Classic: https://justinahiggins614-cmyk.github.io/jah-ai-models/
+8. Globally Rejustered Patent Catalog — Real harvested public patent records, listed in full, official-looking.
+   2.0: https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/ecosystem/cyber-patent-catalog/
+   Classic: https://justinahiggins614-cmyk.github.io/cyber-patent-catalog/
+9. Signature Spec Catalog Pending Patents — Original JAH-SPEC draft specs, draft ready to file — his original version of each harvested patent.
+   2.0: https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/ecosystem/signature-one-archive/
+   Classic: https://justinahiggins614-cmyk.github.io/signature-one-archive/
+10. The Signature PC System Depository — Computer systems depository — machines, builds, and system records.
+   2.0: https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/ecosystem/jah-computer-systems/
+   Classic: https://justinahiggins614-cmyk.github.io/jah-computer-systems/
+11. The Signature Book Depository — The book depository — books collected, cataloged, and readable.
+   2.0: https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/ecosystem/signature-books/
+   Classic: https://justinahiggins614-cmyk.github.io/signature-books/
+12. The Signature Comic Store — The comic store — comics cataloged and showcased, free to use.
+   2.0: https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/ecosystem/signature-comics/
+   Classic: https://justinahiggins614-cmyk.github.io/signature-comics/
+13. The Signature Global Newspaper Archive — Real news only — provable system news and public world records, archived by edition.
+   2.0: https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/ecosystem/signature-newspapers/
+   Classic: https://justinahiggins614-cmyk.github.io/signature-newspapers/
+14. The Signature AI Mix and Match Generator — Mix and match AI parts — combine engines, tools, and generators into new AIs.
+   2.0: https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/ecosystem/signature-backend/
+   Classic: https://justinahiggins614-cmyk.github.io/signature-backend/
+15. The Signature Boundless Generator Archive — The boundless generator archive — over a million generated outputs and counting.
+   2.0: https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/ecosystem/signature-boundless-generators/
+   Classic: https://justinahiggins614-cmyk.github.io/signature-boundless-generators/
+16. The Signature AI Mix Lab — The AI mix lab — experiment with AI combinations in the lab.
+   2.0: https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/ecosystem/signature-ai-mixlab/
+   Classic: https://justinahiggins614-cmyk.github.io/signature-ai-mixlab/
+17. AI Olympics — AI Olympics — AIs compete, benchmark, and medal on real tasks.
+   2.0: https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/ecosystem/signature-ai-olypics/
+   Classic: https://justinahiggins614-cmyk.github.io/signature-ai-olypics/
+18. The Signature Computer Chip Maker and Archive — Chip maker and archive — real public chips stored as reference, Signature chips generated.
+   2.0: https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/ecosystem/signature-chip-maker/
+   Classic: https://justinahiggins614-cmyk.github.io/signature-chip-maker/
+19. The Signature App Archive — The app archive — over a million generated apps, cataloged and searchable.
+   2.0: https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/ecosystem/signature-app-archive/
+   Classic: https://justinahiggins614-cmyk.github.io/signature-app-archive/
+20. The Signature AI to Robot Matcher — Match an AI to a robot body — the right brain for the right machine.
+   2.0: https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/ecosystem/signature-ai-robot-matcher/
+   Classic: https://justinahiggins614-cmyk.github.io/signature-ai-robot-matcher/
+21. The Signature Experiment Solver — Solve experiments — design, simulate, and solve scientific experiments.
+   2.0: https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/ecosystem/signature-experiment-solver/
+   Classic: https://justinahiggins614-cmyk.github.io/signature-experiment-solver/
+22. Signature AI Pixel — AI image and video maker — goods and ads with image and video creatives.
+   2.0: https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/ecosystem/signature-ai-image-video-maker/
+   Classic: https://justinahiggins614-cmyk.github.io/signature-ai-image-video-maker/
+23. Signature Music Studio — Music studio — songs, beats, and a growing music library.
+   2.0: https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/ecosystem/signature-ai-song-maker/
+   Classic: https://justinahiggins614-cmyk.github.io/signature-ai-song-maker/
+24. The Signature Mr Fix-It — Mr Fix-It — diagnose and fix everyday things, step by step.
+   2.0: https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/ecosystem/signature-fixit/
+   Classic: https://justinahiggins614-cmyk.github.io/signature-fixit/
+25. The Signature University — The Signature University — courses and learning across every subject in the network.
+   2.0: https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/ecosystem/signature-university/
+   Classic: https://justinahiggins614-cmyk.github.io/signature-university/
+26. Signature Earth — Signature Earth — the planet, mapped and cataloged.
+   2.0: https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/ecosystem/signature-earth/
+   Classic: https://justinahiggins614-cmyk.github.io/signature-earth/
+27. The Signature Flight School — Flight school — learn to fly, lessons and simulators.
+   2.0: https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/ecosystem/signature-flight-school/
+   Classic: https://justinahiggins614-cmyk.github.io/signature-flight-school/
+28. The Signature Game Store — The game store — games cataloged and playable, free to use.
+   2.0: https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/ecosystem/signature-game-store/
+   Classic: https://justinahiggins614-cmyk.github.io/signature-game-store/
+29. Signature Website Creator — Website creator — live-view editing, a million website options, lock it in.
+   2.0: https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/ecosystem/signature-website-creator/
+   Classic: https://justinahiggins614-cmyk.github.io/signature-website-creator/
+30. The Signature Antivirus — The Signature Antivirus — protection catalog and defensive tools.
+   2.0: https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/ecosystem/signature-antivirus/
+   Classic: https://justinahiggins614-cmyk.github.io/signature-antivirus/
+31. The Signature OS Updater — OS updater — upgrade packs for operating systems.
+   2.0: https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/ecosystem/signature-os-updater/
+   Classic: https://justinahiggins614-cmyk.github.io/signature-os-updater/
+32. Signature Space Mapping — Space mapping — map the stars, planets, and everything between.
+   2.0: https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/ecosystem/signature-space-mapping/
+   Classic: https://justinahiggins614-cmyk.github.io/signature-space-mapping/
+33. The Signature Cookbook — The Signature Cookbook — hundreds of thousands of QA-gated recipes.
+   2.0: https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/ecosystem/signature-cookbook/
+   Classic: https://justinahiggins614-cmyk.github.io/signature-cookbook/
+34. The Signature Spell Check — Spell check — catch and fix spelling, clean and simple.
+   2.0: https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/ecosystem/signature-spell-check/
+   Classic: https://justinahiggins614-cmyk.github.io/signature-spell-check/
+35. The Signature Image Grid and Measure — Image grid and measure — grid, measure, and scale any image.
+   2.0: https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/ecosystem/signature-image-grid-measure/
+   Classic: https://justinahiggins614-cmyk.github.io/signature-image-grid-measure/
+36. The Signature Cyber Mega-Mall — The cyber mega-mall — an 80s/90s mall experience, every store mapped, you are here.
+   2.0: https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/ecosystem/signature-cyber-mega-mall/
+   Classic: https://justinahiggins614-cmyk.github.io/signature-cyber-mega-mall/
+37. The Signature 3D Print Mega Mall — 3D print mega mall — printable things, cataloged and customizable.
+   2.0: https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/ecosystem/signature-3d-print/
+   Classic: https://justinahiggins614-cmyk.github.io/signature-3d-print/
+38. Signature Llama 2.0 — Signature Llama 2.0 — the 2.0 chat engine, already its own 2.0 site.
+   2.0: https://justinahiggins614-cmyk.github.io/signature-llama-2/
+   Classic: https://justinahiggins614-cmyk.github.io/signature-llama-2/
+39. The Signature AI — The Signature AI — Project 2 flagship, The Signature AI 2.0.
+   2.0: https://justinahiggins614-cmyk.github.io/signature-the-ai/
+   Classic: https://justinahiggins614-cmyk.github.io/signature-the-ai/
+Flagship. Singularity 2.0 — The ecosystem center — chat-first AI secretary. You ask. It builds.
+   2.0: https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/
+   Classic: https://justinahiggins614-cmyk.github.io/technological-singularity/
+Flagship. ELF 2.0 — Empire (Pre) Law Firm — The Legal AIDS AI — legal-only, Recognize / Verify / Document / Communicate / Resolve. Separate system, linked in, never mixed.
+   2.0: https://justinahiggins614-cmyk.github.io/signature-case-advocate/v2/
+   Classic: https://justinahiggins614-cmyk.github.io/signature-case-advocate/
+Flagship. Signature Anything Maker 2.0 — The standalone website builder and Muse's website standard — design system, templates, 3,440 build skills, router pulls what a build needs.
+   2.0: https://justinahiggins614-cmyk.github.io/signature-anything-maker-2-0/
+   Classic: https://justinahiggins614-cmyk.github.io/signature-anything-maker-2-0/
+Flagship. Signature Law Library — All state and federal laws indexed from official sources, plus the 484-type Violation Catalog ELF scans rants against.
+   2.0: https://justinahiggins614-cmyk.github.io/signature-law-library/
+   Classic: https://justinahiggins614-cmyk.github.io/signature-law-library/

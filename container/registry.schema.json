@@ -1,0 +1,122 @@
+{
+ "$schema": "https://json-schema.org/draft/2020-12/schema",
+ "title": "Container compartment entry",
+ "type": "object",
+ "required": [
+  "id",
+  "slug",
+  "name",
+  "category",
+  "thing",
+  "tool",
+  "kind",
+  "source",
+  "status",
+  "status_label",
+  "compartment",
+  "classic_untouched",
+  "price",
+  "keywords",
+  "tasks",
+  "accent",
+  "icon",
+  "featured"
+ ],
+ "properties": {
+  "id": {
+   "type": "string"
+  },
+  "slug": {
+   "type": "string"
+  },
+  "name": {
+   "type": "string"
+  },
+  "category": {
+   "type": "string"
+  },
+  "thing": {
+   "type": "string"
+  },
+  "tool": {
+   "type": "string"
+  },
+  "kind": {
+   "type": "string"
+  },
+  "source": {
+   "type": "string"
+  },
+  "status": {
+   "enum": [
+    "live",
+    "package","package-held",
+    "planned"
+   ]
+  },
+  "status_label": {
+   "type": "string"
+  },
+  "open_url": {
+   "type": {
+    "type": [
+     "string",
+     "null"
+    ]
+   }
+  },
+  "classic_url": {
+   "type": {
+    "type": [
+     "string",
+     "null"
+    ]
+   }
+  },
+  "package_path": {
+   "type": {
+    "type": [
+     "string",
+     "null"
+    ]
+   }
+  },
+  "compartment": {
+   "type": "string"
+  },
+  "classic_untouched": {
+   "const": true
+  },
+  "price": {
+   "const": "Free to use"
+  },
+  "keywords": {
+   "type": {
+    "type": "array",
+    "items": {
+     "type": "string"
+    }
+   }
+  },
+  "tasks": {
+   "type": {
+    "type": "array",
+    "items": {
+     "type": "string"
+    }
+   }
+  },
+  "accent": {
+   "type": "string"
+  },
+  "icon": {
+   "type": "string"
+  },
+  "featured": {
+   "type": {
+    "type": "boolean"
+   }
+  }
+ },
+ "additionalProperties": true
+}

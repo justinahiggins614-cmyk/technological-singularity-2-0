@@ -1,0 +1,37 @@
+{
+ "name": "Singularity 2.0 Ecosystem",
+ "by": "Anonymous of Peace",
+ "price": "Free to use",
+ "state": "live",
+ "hub": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/ecosystem/",
+ "container": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/container/",
+ "master_singularity_2_0": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/",
+ "master_singularity_classic": "https://justinahiggins614-cmyk.github.io/technological-singularity/",
+ "registry": "ecosystem.json",
+ "accessible": "accessible.txt",
+ "counts": {
+  "members": 43,
+  "live": 43,
+  "customized_homes_here": 37,
+  "existing_2_0_linked_direct": 6,
+  "catalog_databases_referenced": 88336,
+  "catalog_websites_referenced": 92247,
+  "catalog_records_referenced": 15215211
+ },
+ "featured": [
+  "ELF 2.0 \u2014 Empire (Pre) Law Firm (legal-only)",
+  "Technological Singularity 2.0"
+ ],
+ "sections": [
+  "Universal Generators",
+  "Apps",
+  "Tools",
+  "Labs",
+  "Websites",
+  "Databases",
+  "AI Models",
+  "Calculators"
+ ],
+ "search": "Container front door searches by name or task: https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/container/",
+ "classics": "Classic sites untouched; 2.0 compartments sit alongside."
+}
