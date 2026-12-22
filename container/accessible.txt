@@ -1,6 +1,6 @@
 Singularity 2.0 Container — one front door, every 2.0 compartment inside.
 By Anonymous of Peace. Free to use.
-State: LIVE — rollout 2026-12-21. 45 live (37 customized ecosystem homes + 6 existing 2.0 sites linked direct), 105 built package deploying in rollout waves (not live yet at their own URLs).
+State: LIVE — rollout 2026-12-21. 45 live (37 customized ecosystem homes + 6 existing 2.0 sites linked direct + Signature Generator + Signature AI), 105 built package deploying in rollout waves (not live yet at their own URLs).
 
 Counts (verified snapshot 2026-12-21):
 - registry_entries: 150

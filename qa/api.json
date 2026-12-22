@@ -56,5 +56,6 @@
   "maker": 28
  },
  "lookup": "qa/qa-lookup.js (fuzzy, typo-tolerant)",
- "generator": "qa/qa-generator.js (miss -> generate -> validate -> patch -> persist -> export)"
+ "generator": "qa/qa-generator.js (miss -> generate -> validate -> patch -> persist -> export)",
+ "slug_aliases": {"signature-ai-olypics": "Canonical slug (spelling as deployed, do not rename URLs); alias: signature-ai-olympics / AI Olympics"}
 }

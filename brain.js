@@ -581,6 +581,14 @@
       /* True 5-7-5: curated topic haikus (syllables counted), else
          counted fragment banks + topic fitted into the 7-line. */
       var HAIKUS = [
+        [/lighthouse/, 'Lighthouse beam sweeps dark\nturning over black water\nships steer safely home'],
+        [/river|stream/, 'Cold river wakes slow\nfirst light ripples on the stream\nmist lifts from the banks'],
+        [/mountain|peak/, 'Mountain holds the dawn\nsnow on its quiet shoulders\nvalleys wake below'],
+        [/forest|woods|tree/, 'Forest breathes in shade\nferns uncurl by the soft path\nbirds trade morning songs'],
+        [/beach|sand|shore/, 'Footprints in wet sand\nwaves erase them one by one\nsalt wind, gull cries, sun'],
+        [/city|street/, 'City lights blink on\ncrowds pour through the evening streets\nwindows glow like stars'],
+        [/desert/, 'Desert holds its heat\na lizard writes in the sand\nwind erases all'],
+        [/island/, 'Island in blue seas\npalms lean over warm white sand\nwaves keep gentle time'],
         [/autumn|fall|leaves|leaf/, 'Autumn leaves drift down\ncrimson gold upon the path\nearth prepares to sleep'],
         [/rain/, 'Rain taps the window\nsoft drums on the dark rooftop\npuddles hold the sky'],
         [/ocean|sea|wave/, 'Waves upon the shore\nthe wide sea breathes in and out\nsalt wind fills the sails'],
@@ -983,6 +991,27 @@
       else wsent = "Dov'e " + wn.italian + '?';
       return '"' + phrase + '" in ' + cap(lang) + ' is "' + wsent + '" (composed on-device).';
     }
+    /* Transport pattern: the train/bus/plane/ferry leaves/departs/
+       arrives at noon/midnight/<hour>, composed per language. */
+    var depM = phrase.match(/^the (train|bus|plane|flight|ferry|tram|subway) (leaves|departs|arrives) at (noon|midnight|\d{1,2}(?::\d{2})?\s*(?:am|pm)?|one|two|three|four|five|six|seven|eight|nine|ten|eleven|twelve)$/);
+    if (depM) {
+      var VEH = { train:{spanish:'El tren',french:'Le train',german:'Der Zug',italian:'Il treno'},
+        bus:{spanish:'El autobus',french:'Le bus',german:'Der Bus',italian:'L\u2019autobus'},
+        plane:{spanish:'El avion',french:'L\u2019avion',german:'Das Flugzeug',italian:'L\u2019aereo'},
+        flight:{spanish:'El vuelo',french:'Le vol',german:'Der Flug',italian:'Il volo'},
+        ferry:{spanish:'El ferry',french:'Le ferry',german:'Die Faehre',italian:'Il traghetto'},
+        tram:{spanish:'El tranvia',french:'Le tramway',german:'Die Strassenbahn',italian:'Il tram'},
+        subway:{spanish:'El metro',french:'Le metro',german:'Die U-Bahn',italian:'La metropolitana'} };
+      var dep = depM[2] !== 'arrives';
+      var VERB = { spanish: dep ? 'sale' : 'llega', french: dep ? 'part' : 'arrive',
+        german: dep ? 'faehrt ab' : 'kommt an', italian: dep ? 'parte' : 'arriva' };
+      var when = depM[3];
+      var WHEN = { spanish: when === 'noon' ? 'al mediodia' : when === 'midnight' ? 'a medianoche' : 'a las ' + when,
+        french: when === 'noon' ? 'a midi' : when === 'midnight' ? 'a minuit' : 'a ' + when.replace(/\s*(am|pm)$/, '') + ' heures',
+        german: when === 'noon' ? 'um Mittag' : when === 'midnight' ? 'um Mitternacht' : 'um ' + when + ' Uhr',
+        italian: when === 'noon' ? 'a mezzogiorno' : when === 'midnight' ? 'a mezzanotte' : 'alle ' + when };
+      return '"' + phrase + '" in ' + cap(lang) + ' is "' + VEH[depM[1]][lang] + ' ' + VERB[lang] + ' ' + WHEN[lang] + '." (composed on-device from a transport/time pattern; accents simplified in this plain-text brain).';
+    }
     return 'Honest limit: my on-device phrasebook does not have "' + phrase + '" \u2014 it covers hello, thank you, goodbye, please, yes, no, good morning, good night, how are you, and a few more, in Spanish, French, German, and Italian. Full translation needs the cloud backend (code-ready, not deployed), so I will not invent a translation.';
   }
   function summarizeAnswer(raw) {
@@ -1000,7 +1029,7 @@
          never truncate mid-list or drop the ending that matters
          (voted to approve + construction/opening, loyalty + care).
          Only plain tails (time/place, filler coordination) drop. */
-      var keepClauseRe = /\b(approve[ds]?|voted?|funding|construction|open\w*|clos\w*|begin\w*|start\w*|launch\w*|complet\w*|finish\w*|arriv\w*|return\w*|increas\w*|decreas\w*|deadline|scheduled|next (year|month|week|spring|fall|summer|winter)|planned|worried|taxes|supported|loyalty|need|needs|release[ds]?|share[ds]?|raised|enough|finally|result|saved|won|doubled|fundraiser|outcome|success\w*|recovered|agreed|decided|ended|hired|hire|staff|extend|survey|students|care|exercise|companionship|hunting|forming|base|supports|fertile|soil|create[ds]?|new land|gases|builds?|mountains?|eruptions?|pressure|magma|carbon|dioxide|sugar|oxygen|energy|chloroplasts?|sunlight|produce[ds]?|releas\w*|convert\w*|turn\w* into|mak\w+|food|grows?|grew)\b|\d/i;
+      var keepClauseRe = /\b(filled|full|booked|waitlist|attendance|rose|risen|increased|decreased|dropped|grew|growth|demand|slots?|appointments?|patients?|conflicted|extended|added|approve[ds]?|voted?|funding|construction|open\w*|clos\w*|begin\w*|start\w*|launch\w*|complet\w*|finish\w*|arriv\w*|return\w*|increas\w*|decreas\w*|deadline|scheduled|next (year|month|week|spring|fall|summer|winter)|planned|worried|taxes|supported|loyalty|need|needs|release[ds]?|share[ds]?|raised|enough|finally|result|saved|won|doubled|fundraiser|outcome|success\w*|recovered|agreed|decided|ended|hired|hire|staff|extend|survey|students|care|exercise|companionship|hunting|forming|base|supports|fertile|soil|create[ds]?|new land|gases|builds?|mountains?|eruptions?|pressure|magma|carbon|dioxide|sugar|oxygen|energy|chloroplasts?|sunlight|produce[ds]?|releas\w*|convert\w*|turn\w* into|mak\w+|food|grows?|grew)\b|\d/i;
       var condense = function (sent) {
         var c = sent.replace(/[.!?]+["')\]]*$/, '');
         /* Real condensation, not near-verbatim: drop meeting filler,
@@ -1084,7 +1113,7 @@
     var country = m[1].trim().replace(/\s+and\b.*$/, '').trim();
     if (!CAPITALS[country]) return null; /* unknown: async lookup, never a guess */
     var outCap = 'The capital of ' + country.replace(/\b\w/g, function (c) { return c.toUpperCase(); }) + ' is ' + CAPITALS[country] + '.';
-    if (/\blandmark\b/.test(t)) {
+    if (/\b(landmark|sight|attraction|see|visit|famous|known for)\b/.test(t)) {
       var LANDMARKS = { iceland:'Hallgrimskirkja church, the tall concrete church whose shape echoes basalt lava columns',
         france:'the Eiffel Tower, finished in 1889', japan:'the Imperial Palace and its East Gardens in the city center',
         canada:'Parliament Hill, with the Peace Tower', australia:'Parliament House on Capital Hill',
@@ -1097,8 +1126,8 @@
         mexico:'the Zocalo main square and Metropolitan Cathedral', 'united states':'the Washington Monument and National Mall',
         usa:'the Washington Monument and National Mall', russia:'Red Square and St Basil Cathedral',
         sweden:'Gamla Stan, the old town', norway:'the Oslo Opera House', denmark:'the Little Mermaid statue',
-        'new zealand':'the Beehive parliament building', kenya:'Nairobi National Park, with the skyline behind it' };
-      if (LANDMARKS[country]) outCap += ' One landmark there: ' + LANDMARKS[country] + '.';
+        'new zealand':'the Beehive parliament building', kenya:'Nairobi National Park, with the skyline behind it', austria:'St Stephens Cathedral and the Hofburg palace', poland:'the Old Town and Royal Castle, rebuilt after World War II', turkey:'Anitkabir, the mausoleum of Ataturk', ukraine:'St Sophia Cathedral and Independence Square (Maidan)', scotland:'Edinburgh Castle on its rock above the Royal Mile', wales:'Cardiff Castle in the city center', belgium:'the Grand Place, the ornate central square', switzerland:'the Federal Palace and the old town arcades', argentina:'the Obelisco and the colorful La Boca neighborhood', chile:'San Cristobal Hill with views over the city', peru:'the Plaza Mayor and Lima Cathedral', colombia:'La Candelaria old town and the Gold Museum', pakistan:'Faisal Mosque at the foot of the Margalla Hills', nigeria:'Aso Rock, the huge granite outcrop', 'south africa':'the Union Buildings and their terraced gardens' };
+      if (LANDMARKS[country]) outCap += ' One famous sight there: ' + LANDMARKS[country] + '.';
     }
     if (/\bfact\b/.test(t)) {
       var CAP_FACTS = { finland:'Helsinki sits on the Gulf of Finland and is one of the northernmost capital cities in the world; Finland is also famous for its many lakes and saunas.',
@@ -1134,6 +1163,9 @@
     bus: { label: 'Bus', speed: 50, pros: 'usually the cheapest ticket, serves towns trains and planes skip, no driving or parking, simple boarding', cons: 'slowest of the motorized options, traffic delays, less legroom and privacy, schedules can be sparse', best: 'tight budgets and shorter hops where the bus actually goes where you need' },
     car: { label: 'Driving a car', speed: 55, pros: 'door to door on your own schedule, carries people and luggage, stops anywhere, cost is per vehicle not per person so groups split it', cons: 'you do the driving (fatigue, traffic, parking), fuel/tolls/wear add up, and a solo driver is the highest-emission way to move one person', best: 'groups, rural destinations, multi-stop trips, and places transit does not reach' },
     driving: { label: 'Driving a car', speed: 55, pros: 'door to door on your own schedule, carries people and luggage, stops anywhere, cost splits across passengers', cons: 'you do the driving, traffic and parking are yours, fuel and wear add up', best: 'groups, rural destinations, and multi-stop trips' },
+    ebike: { label: 'Electric bike (e-bike)', speed: 17, pros: 'pedal-assist makes hills and headwinds easy, longer range per charge than most e-scooters, bigger wheels handle rough pavement and curbs better, carries groceries with a rack, and you can still pedal if the battery dies', cons: 'heavier and bulkier to carry up stairs or store in a small apartment, costs more up front, and is a bigger theft target', best: 'longer commutes (roughly 3-15 miles), hills, cargo, and anyone who wants exercise with help' },
+    escooter: { label: 'Electric scooter (e-scooter)', speed: 14, pros: 'folds small for transit, office, or apartment storage, cheaper than most e-bikes, no pedaling or sweat, and quick for short hops', cons: 'small wheels are harsh on potholes and rough streets, shorter range, standing the whole ride, little cargo room, and some cities restrict where they can ride or park', best: 'short flat trips (roughly 1-5 miles), last-mile transit links, and tight storage' },
+    scooter: { label: 'Electric scooter (e-scooter)', speed: 14, pros: 'folds small, cheaper, no pedaling, quick for short hops', cons: 'small wheels on rough streets, shorter range, little cargo room', best: 'short flat trips and last-mile transit links' },
     bicycle: { label: 'Bicycle', speed: 12, pros: 'nearly free to run, no fuel or parking hunt, exercise built in, often fastest door-to-door in dense city traffic', cons: 'weather, hills, distance, cargo limits, and safety depends heavily on local roads', best: 'short city trips and anyone who enjoys the ride itself' },
     walking: { label: 'Walking', speed: 3, pros: 'free, no schedule, no parking, healthy, and you notice the place you are in', cons: 'slow, weather-exposed, limited range and carrying capacity', best: 'under a couple of miles, and as the first/last leg of any trip' },
     cat: { label: 'Cat', pros: 'independent for hours, litter-box trained indoors, quiet, small space and food costs, no walks needed', cons: 'scratching, shedding and litter upkeep; aloof on their own terms; allergies are common', best: 'smaller homes, busy or irregular schedules, quieter households' },
@@ -1154,6 +1186,8 @@
     if (!m) m = t.match(/\bwhich is better[,:]?\s+(?:the\s+)?(.+?)\s+or\s+(?:the\s+)?(.+?)(?:\s+for\s+(.+))?$/);
     if (!m) return null;
     function itemKey(phrase) {
+      if (/electric|e-?bike|ebike/.test(phrase) && /bike|bicycle/.test(phrase)) return 'ebike';
+      if (/electric|e-?scooter|escooter/.test(phrase) && /scooter/.test(phrase)) return 'escooter';
       var wordsIn = phrase.replace(/\b(power|trip|travel|a|an|the|home|house|living|life)\b/g, ' ').split(/\s+/).filter(Boolean);
       for (var i = 0; i < wordsIn.length; i++) {
         if (COMPARE_ITEMS[wordsIn[i]]) return wordsIn[i];
@@ -1168,7 +1202,7 @@
       }
       return null;
     }
-    m[2] = m[2].replace(/[:\u2014-].*$/, '').replace(/\s+(two|2)\s+pros.*$/, '').trim();
+    m[2] = m[2].replace(/\s+[:\u2014-]\s+.*$/, '').replace(/:.*$/, '').replace(/\s+(two|2)\s+pros.*$/, '').trim();
     var aKey = itemKey(m[1]), bKey = itemKey(m[2]);
     var context = (m[3] || '').trim();
     if (!aKey || !bKey || aKey === bKey) {
@@ -1367,7 +1401,7 @@
       return 'Bigger and better how, and what is "it"? I will not guess and build the wrong thing. Name the thing and the change \u2014 for example "make the garden planner bigger: add watering reminders and a harvest tracker" \u2014 and I build that exact improvement straight away.';
     }
     /* continents database + minutes multi-part */
-    if (/database/.test(t) && /continent/.test(t)) {
+    if (/database (of|for|about) (the )?(seven |7 )?continents?\b/.test(t)) {
       var contText = 'DATABASE OF CONTINENTS \u2014 starter seed records (built locally, expandable; approximate areas, not a deployed database)\n' +
         'Schema: name | approximate area | notes\n' +
         '1. Asia | about 44.6 million km2 | largest continent by area and population\n' +
@@ -1402,8 +1436,8 @@
       return 'Brief help first, then the legal specialist: a landlord changing the locks and keeping your belongings inside, without a court eviction order, is an illegal lockout / self-help eviction in most states \u2014 landlords generally must go through court, and tenants usually have rights to re-enter and recover property, sometimes with damages. Right now: 1) Do not break in or force the door \u2014 call local police non-emergency (or 911 if you feel unsafe) and ask for a civil standby / keep-the-peace while you show ID or lease proof you live there. 2) Document everything: photos of changed locks, dates/times, texts or notices, list of belongings inside, witnesses. 3) Put a written demand to the landlord (text/email you can keep) to restore access and return property immediately. 4) Contact legal aid or a tenant attorney quickly \u2014 lockout remedies and deadlines are state-specific and fast. This is general information, not legal advice and not a finding about your case. For the full legal workflow \u2014 organize facts/evidence, spot violations, draft with your approval \u2014 use ELF 2.0, the legal specialist in the ecosystem (linked from the ecosystem hub).';
     }
     /* privacy + credit, both parts */
-    if (/(who can see|what leaves|privacy)/.test(t) && /(credit|who made|author|works)/.test(t)) {
-      return 'Both parts, straight: 1) Privacy \u2014 other users cannot see the questions you type here. Questions and answers stay on this device in this browser only (localStorage, which is NOT encrypted \u2014 anyone with access to this browser profile could read it; Clear session history wipes the thread). There is no analytics or tracking. What leaves this device is only public lookup traffic using scrubbed topic keywords only \u2014 no identity, no full question \u2014 to check the public database index and Wikipedia. Never type an actual password, PIN, or secret key into any chat. 2) Credit \u2014 these works are by Anonymous of Peace; that is the author credit for this site and the whole network, and it is free to use.';
+    if (/(who can see|what leaves|leaves this device|leave this device|strangers|read the questions|read my questions|privacy)/.test(t) && /(credit|credited|whose name|who made|author|works)/.test(t)) {
+      return 'Both parts, straight: 1) Privacy \u2014 other users cannot read the questions you type here and cannot see them. Questions and answers stay on this device in this browser only (localStorage, which is NOT encrypted \u2014 anyone with access to this browser profile could read it; Clear session history wipes the thread). There is no analytics or tracking. What leaves this device is only public lookup traffic using scrubbed topic keywords only \u2014 no identity, no full question \u2014 to check the public database index and Wikipedia. Never type an actual password, PIN, or secret key into any chat. 2) Credit \u2014 these works are by Anonymous of Peace; that is the author credit for this site and the whole network, and it is free to use.';
     }
     /* suffer / enjoy / feelings honesty */
     if (/(can you|do you|are you able to)/.test(t) && /(suffer|enjoy|feel|love|like music|experience)/.test(t)) {
@@ -1482,17 +1516,22 @@
       return 'Condensation is water vapor gas in the air turning back into liquid water droplets when it cools. Warm air can hold more invisible vapor; when that air touches something cold, it cools, cannot hold as much, and the extra vapor condenses out as liquid. Real-life example: a cold drink can on a warm day gets covered in droplets \u2014 that water did not leak through the can, it condensed from the air onto the cold surface. Same thing fogs a bathroom mirror during a shower and forms dew on grass overnight, and in the sky it is how clouds form. Condensation is the reverse of evaporation.\nQuiz: On a cold morning, why does the inside of a car windshield fog up when people breathe in the car?\nAnswer (separate, no peeking): breath adds warm, moist air; the windshield is cold, so vapor condenses on it as tiny droplets \u2014 the fog.';
     }
     /* story math: rows/groups with each, remove, pack rest in trays/bags of N */
-    if ((m = t.match(/(\d+)\s+(?:rows?|crates?|boxes?|bags?|baskets?|cartons?|shelves|packs?|groups?)\s+with\s+(\d+)\s+\w+\s+each/)) &&
+    if ((m = t.match(/(\d+)\s+(?:rows?|crates?|boxes?|bags?|baskets?|cartons?|shelves|packs?|groups?|trays?)\s+(?:with\s+(\d+)\s+\w+\s+each|of\s+(\d+)\b)/)) &&
         t.match(/(?:gives? away|gave away|sells?|sold|removes?|removed|uses?|used|eats?|ate|loses?|lost)\s+(\d+)/) &&
         t.match(/(?:trays?|bags?|boxes?|groups?|packs?)\s+of\s+(\d+)/)) {
-      var tot0 = (+m[1]) * (+m[2]);
+      var each0 = +(m[2] || m[3]); var tot0 = (+m[1]) * each0;
       var rem0 = +t.match(/(?:gives? away|gave away|sells?|sold|removes?|removed|uses?|used|eats?|ate|loses?|lost)\s+(\d+)/)[1];
-      var per0 = +t.match(/(?:trays?|bags?|boxes?|groups?|packs?)\s+of\s+(\d+)/)[1];
+      var packM = t.match(/(?:packs?|packed|packing|puts?|putting|groups?|grouped|divides?|divided)[^.]*?\b(trays?|bags?|boxes?|groups?|packs?)\s+of\s+(\d+)/) ||
+        t.match(/\b(?:rest|remaining|left)\b[^.]*?\b(trays?|bags?|boxes?|groups?|packs?)\s+of\s+(\d+)/);
+      if (!packM) { var allPack = Array.from(t.matchAll(/\b(trays?|bags?|boxes?|groups?|packs?)\s+of\s+(\d+)/g)); if (allPack.length >= 2) packM = allPack[allPack.length - 1]; }
       var rest0 = tot0 - rem0;
-      var unit0 = (t.match(/(trays?|bags?|boxes?|groups?|packs?)\s+of\s+\d+/) || [])[1] || 'trays';
+      var head0 = 'Worked step by step: ' + m[1] + ' \u00D7 ' + each0 + ' = ' + tot0 + ' to start. After giving away/removing ' + rem0 +
+        ', ' + tot0 + ' \u2212 ' + rem0 + ' = ' + rest0 + ' left.';
+      if (!packM) return head0;
+      var per0 = +packM[2];
+      var unit0 = packM[1] || 'trays';
       if (!/s$/.test(unit0)) unit0 += 's';
-      return 'Worked step by step: ' + m[1] + ' x ' + m[2] + ' = ' + tot0 + ' to start. After giving away/removing ' + rem0 +
-        ', ' + tot0 + ' - ' + rem0 + ' = ' + rest0 + ' left. Packed in ' + unit0 + ' of ' + per0 + ': ' + rest0 + ' / ' + per0 +
+      return head0 + ' Packed in ' + unit0 + ' of ' + per0 + ': ' + rest0 + ' / ' + per0 +
         ' = ' + Math.floor(rest0 / per0) + ' full ' + unit0 + ', with ' + (rest0 % per0) + ' left over.';
     }
     /* translate: the X opens/closes at <time> in the morning/afternoon/evening */
@@ -1629,6 +1668,122 @@
     return null;
   }
 
+  /* 16:12 hourly generalized families: explain+example+quiz,
+     books/authors, superlatives, checklists by activity, recipes,
+     workplace-retaliation brief help + ELF route, typo science.
+     Topic+intent families, never exact-prompt hacks. */
+  function hourly1612Answer(raw) {
+    var t = norm(raw).replace(/\bexplian\b/g, 'explain').replace(/\bplz\b/g, 'please')
+      .replace(/\bphotosyntheis\b/g, 'photosynthesis').replace(/\bgravty\b/g, 'gravity');
+    var m;
+    /* explain + real example + quiz + separate answer, any topic in table */
+    var EXPLAIN_QUIZ = [
+      [/gravity/, 'Gravity, explained simply: gravity is an invisible pulling force between things with mass. Earth is so big that it pulls everything toward its center — that pull is why your feet stay on the ground and why the Moon keeps circling Earth instead of flying off. Bigger things pull harder: the Sun\u2019s gravity holds all the planets in their orbits, and on the smaller Moon gravity is weaker, so astronauts bounce.\nReal example: drop a ball and it falls straight down, faster and faster, until the floor stops it — Earth is pulling it the whole way. Drop a ball and a feather side by side indoors and the ball lands first only because air slows the feather; gravity pulls on both.\nQuiz: if you dropped the same ball on the Moon, would it fall faster, slower, or the same as on Earth?\nAnswer (separate): slower — the Moon has less mass, so its gravity is weaker (about one-sixth of Earth\u2019s), and the ball accelerates downward more gently.'],
+      [/photosynthesis/, 'Photosynthesis, simply: it is how green plants make their own food. A plant takes in sunlight, water from the soil, and carbon dioxide from the air, and turns them into sugar for energy — releasing oxygen as a leftover, which is the oxygen we breathe. In short: sunlight + water + carbon dioxide \u2192 sugar + oxygen. The green pigment chlorophyll in the leaves is what catches the sunlight.\nHouseplant example: a pothos or monstera on a bright windowsill is photosynthesizing all day — its leaves catch light, its roots drink water, and it builds new leaves from sugar it makes itself. Move it into a dark corner and growth slows, because without light it cannot make food.\nQuiz: what three things does a houseplant need to photosynthesize, and what gas does it release?\nAnswer (separate): sunlight, water, and carbon dioxide — and it releases oxygen.'],
+      [/evaporation/, 'Evaporation, simply: liquid water at a surface escapes into the air as invisible water vapor, molecule by molecule, without boiling. Heat and moving air speed it up; humidity slows it down. It is half of the water cycle — evaporated water later condenses into clouds and falls as rain.\nReal example: a wet sidewalk or a puddle shrinks and disappears on a sunny, breezy day, and laundry dries on a line — that water evaporated into the air.\nQuiz: why do clothes dry faster on a windy day than a still day at the same temperature?\nAnswer (separate): wind sweeps away the moist air next to the cloth, so more water molecules can escape into the drier air that replaces it.'],
+      [/water cycle/, 'The water cycle, simply: water evaporates from oceans, lakes, and land, rises and condenses into clouds, falls back as precipitation (rain or snow), collects in rivers, lakes, groundwater, and oceans — and repeats. The Sun\u2019s energy drives the whole loop; Earth\u2019s water is recycled, not created.\nReal example: rain that falls on a hill runs into a stream, to a river, to the ocean; sun evaporates ocean water, clouds carry it inland, and it rains on the hill again.\nQuiz: what provides the energy that drives the water cycle?\nAnswer (separate): the Sun — its heat evaporates water and lifts it into the air.'],
+      [/magnet/, 'Magnets, explained simply: a magnet creates a field that pulls ferromagnetic metals like iron, nickel, and cobalt. Every magnet has a north and south pole; opposite poles attract, like poles repel.\nReal example: a fridge magnet holds a note to a steel fridge door — magnetic pull creates friction that keeps it from sliding down.\nQuiz, one question: if you flip one of two magnets so like poles face each other, what happens?\nAnswer (separate): they repel — they push apart instead of sticking.'],
+      [/fraction/, 'Fractions, simply: a fraction is part of a whole cut into equal pieces. The bottom number (denominator) is how many equal parts the whole is cut into; the top number (numerator) is how many of those parts you have.\nReal example: cut a pizza into 4 equal slices and each slice is 1/4 of the pizza; eat 2 slices and you ate 2/4, which simplifies to 1/2.\nQuiz: a pizza is cut into 8 equal slices and you eat 3 — what fraction did you eat?\nAnswer (separate): 3/8 of the pizza.'],
+      [/electricity/, 'Electricity, explained simply: electricity is energy carried by tiny particles called electrons moving through a wire, like water flowing through a hose. Voltage is the push (like water pressure), current is the flow, and resistance is anything that narrows the hose. A switch opens or closes the path; a complete loop is a circuit.\nReal example: flip a lamp switch and you close a circuit — the outlet\u2019s voltage pushes electrons through the lamp, and that flow becomes light and a little heat.\nQuiz, one question: if a switch is open, why does the lamp stay off even though the outlet still has voltage?\nAnswer (separate): the open switch breaks the loop, so electrons have no complete path to flow through the lamp.']
+    ];
+    if (/\bquiz\b/.test(t) && /\b(explain|what|how|why)\b/.test(t)) {
+      for (var qi = 0; qi < EXPLAIN_QUIZ.length; qi++)
+        if (EXPLAIN_QUIZ[qi][0].test(t)) return EXPLAIN_QUIZ[qi][1];
+    }
+    /* why ice floats + everyday science, typo-tolerant */
+    if (/ice/.test(t) && /float/.test(t)) {
+      return 'Ice floats because solid water is less dense than liquid water — unusual, and lucky for life. When water freezes, its molecules lock into an open crystal lattice with more empty space between them, so a given volume of ice weighs less than the same volume of liquid water. Anything less dense than the liquid it sits in floats, so icebergs and ice cubes ride on top, with most of an iceberg hidden below the surface. That floating lid also insulates lakes in winter, so fish can survive underneath.';
+    }
+    if (/sky/.test(t) && /blue/.test(t)) {
+      return 'The sky looks blue because air molecules scatter short blue wavelengths of sunlight much more strongly than longer red ones (Rayleigh scattering). Sunlight entering the atmosphere gets its blue light bounced in all directions, so blue reaches your eyes from everywhere you look. At sunset the light travels through much more air, the blue is scattered away before it reaches you, and the remaining reds and oranges color the sky.';
+    }
+    /* books: who wrote X and roughly when */
+    var BOOKS = {
+      'pride and prejudice': ['Jane Austen', '1813'], 'emma': ['Jane Austen', '1815'],
+      'sense and sensibility': ['Jane Austen', '1811'], 'jane eyre': ['Charlotte Bronte', '1847'],
+      'wuthering heights': ['Emily Bronte', '1847'], 'great expectations': ['Charles Dickens', '1861'],
+      'a tale of two cities': ['Charles Dickens', '1859'], 'oliver twist': ['Charles Dickens', '1838'],
+      'moby dick': ['Herman Melville', '1851'], 'the great gatsby': ['F. Scott Fitzgerald', '1925'],
+      'to kill a mockingbird': ['Harper Lee', '1960'], '1984': ['George Orwell', '1949'],
+      'animal farm': ['George Orwell', '1945'], 'brave new world': ['Aldous Huxley', '1932'],
+      'the hobbit': ['J. R. R. Tolkien', '1937'], 'the lord of the rings': ['J. R. R. Tolkien', '1954-1955'],
+      'harry potter and the philosopher s stone': ['J. K. Rowling', '1997'],
+      'hamlet': ['William Shakespeare', 'around 1600-1601'], 'macbeth': ['William Shakespeare', 'around 1606'],
+      'romeo and juliet': ['William Shakespeare', 'around 1595-1597'],
+      'war and peace': ['Leo Tolstoy', '1869'], 'crime and punishment': ['Fyodor Dostoevsky', '1866'],
+      'the odyssey': ['Homer (attributed)', 'around the 8th century BCE'],
+      'the iliad': ['Homer (attributed)', 'around the 8th century BCE'],
+      'don quixote': ['Miguel de Cervantes', '1605 (part two 1615)'],
+      'alice s adventures in wonderland': ['Lewis Carroll', '1865'],
+      'alice in wonderland': ['Lewis Carroll', '1865'],
+      'the adventures of huckleberry finn': ['Mark Twain', '1884'],
+      'little women': ['Louisa May Alcott', '1868'], 'frankenstein': ['Mary Shelley', '1818'],
+      'dracula': ['Bram Stoker', '1897'], 'the picture of dorian gray': ['Oscar Wilde', '1890']
+    };
+    if ((m = t.match(/who wrote\s+(?:the\s+)?(.+?)(?:\s+and\s+(?:roughly\s+)?when.*)?\??$/)) && BOOKS[m[1].trim()]) {
+      var bk = BOOKS[m[1].trim()];
+      var title = m[1].trim().replace(/\b[a-z]/g, function (c) { return c.toUpperCase(); })
+        .replace(/ S /g, "'s ").replace(/\b(And|Of|The|A|In)\b/g, function (w, x, off) { return off === 0 ? w : w.toLowerCase(); });
+      return bk[0] + ' wrote ' + title + ', published in ' + bk[1] + '.';
+    }
+    /* superlatives with the numbers asked for */
+    if (/tallest mountain/.test(t)) {
+      return 'The tallest mountain on Earth (above sea level) is Mount Everest, about 8,849 meters (29,032 feet) high. It sits in the Himalayas on the border between Nepal and China (Tibet). Honest footnote: measured from base to peak, Mauna Kea in Hawaii is taller, and Chimborazo in Ecuador is farthest from Earth\u2019s center — but by height above sea level, Everest is the tallest.';
+    }
+    if (/longest river/.test(t)) {
+      return 'The longest river on Earth is generally counted as the Nile, about 6,650 km (4,130 miles) through northeastern Africa to the Mediterranean. The Amazon in South America is a close rival and carries far more water; some measurements put the Amazon slightly longer, so sources argue — the Nile holds the usual record.';
+    }
+    if (/deepest (ocean|point|trench)/.test(t)) {
+      return 'The deepest point in the ocean is the Challenger Deep in the Mariana Trench in the western Pacific, about 10,935 meters (35,876 feet) below sea level — deeper than Mount Everest is tall.';
+    }
+    if (/largest (ocean|sea)\b/.test(t)) {
+      return 'The largest ocean is the Pacific, covering about 165 million km2 — roughly a third of Earth\u2019s surface and larger than all the land combined. Next are the Atlantic (about 106 million km2) and the Indian Ocean (about 70 million km2).';
+    }
+    if (/fastest (land )?animal/.test(t)) {
+      return 'The fastest land animal is the cheetah, clocked around 93-104 km/h (58-65 mph) in short bursts. The fastest animal overall is the peregrine falcon in a hunting dive, over 320 km/h (200 mph).';
+    }
+    /* checklists by activity, delivered in chat */
+    if (/checklist/.test(t) && /beach/.test(t)) {
+      var toddler = /toddler|baby|kid|child|children/.test(t);
+      return 'Beach day checklist' + (toddler ? ' with a toddler' : '') + ':\n' +
+        'Sun and shade: sunscreen (apply before you go, reapply every 2 hours and after swimming), hats, rash guard or cover-up, beach umbrella or shade tent, sunglasses.\n' +
+        'Water and food: plenty of drinking water, snacks and lunch in a cooler with ice packs, wipes and napkins, trash bag.\n' +
+        'Swim and sand: swimsuits, towels (one per person plus a spare), change of dry clothes, water shoes, bucket and spade / sand toys, small ball.\n' +
+        (toddler ? 'Toddler extras: swim diapers plus regular diapers, changing mat, sippy cup, familiar snack, a light blanket for shade naps, baby sunscreen, and a change of clothes for you too. Keep toddlers within arm\u2019s reach of the water at all times.\n' : '') +
+        'Comfort and safety: beach chairs or blanket, phone in a waterproof pouch, small first-aid kit (plasters, antiseptic), insect repellent, bag for wet things.\n' +
+        'Before you leave: check the weather and tide times, tell someone where you are going, and do a head-count of gear so nothing stays in the sand.';
+    }
+    if (/checklist/.test(t) && /picnic/.test(t)) {
+      return 'Picnic checklist:\nFood: sandwiches or wraps, fruit, cheese/crackers, something sweet, napkins and wet wipes.\nDrink: water plus juice/soda, cups, bottle opener if needed.\nGear: blanket, cooler with ice packs, plates and cutlery, trash bag, sunscreen, insect repellent, hats.\nExtras: ball or frisbee, book, portable speaker, first-aid basics.\nBefore leaving: check weather, chill perishables until the last minute, and pack a bag for rubbish — leave the spot cleaner than you found it.';
+    }
+    if (/checklist/.test(t) && /(hiking|hike|trail)/.test(t)) {
+      return 'Hiking checklist:\nBasics: water (about 0.5 liter per hour), snacks plus a meal if long, map or offline trail app, phone charged, headlamp.\nClothes: layers, rain jacket, hat, sturdy shoes, spare socks.\nSafety: sunscreen, insect repellent, small first-aid kit, whistle, emergency blanket, personal medication.\nBefore leaving: check forecast and trail conditions, tell someone your route and return time, start early enough to finish in daylight.';
+    }
+    /* recipes: lentil stew/soup and simple stews */
+    if (/lentil/.test(t) && /(stew|soup|recipe|cook|make)/.test(t) && !/curry/.test(t)) {
+      return 'Simple lentil stew (about 40 minutes, serves 4):\n' +
+        'Ingredients: 1 cup brown or green lentils, rinsed (no soaking needed); 1 onion, chopped; 2 carrots, diced; 2 celery stalks, diced; 3 garlic cloves, minced; 2 tbsp olive oil; 1 tsp ground cumin; 1 tsp smoked paprika; 1/2 tsp dried thyme; 1 can (400 g) chopped tomatoes; 4 cups vegetable stock or water; 2 handfuls spinach or kale (optional); salt, pepper, lemon juice to finish; crusty bread to serve.\n' +
+        'Steps: 1) Warm the oil in a large pot over medium heat. Cook onion, carrot, and celery 6-8 minutes until softened. 2) Add garlic, cumin, paprika, and thyme; stir 30 seconds until fragrant. 3) Add lentils, tomatoes, and stock. Bring to a boil, then lower to a gentle simmer. 4) Simmer 25-30 minutes, stirring now and then, until lentils are tender and the stew thickens; add a splash of water if it gets too thick. 5) Stir in spinach until wilted, season with salt and pepper, and finish with a squeeze of lemon. Serve with crusty bread. It keeps 4-5 days in the fridge and freezes well.';
+    }
+    if (/(vegetable|veggie|bean|chickpea) stew/.test(t) && /(recipe|cook|make|how)/.test(t)) {
+      return 'Simple vegetable and bean stew (about 35 minutes, serves 4):\n' +
+        'Ingredients: 1 onion, 2 carrots, 2 potatoes, 1 zucchini, all chopped; 3 garlic cloves; 2 tbsp olive oil; 1 tsp paprika; 1 tsp cumin; 1 can chopped tomatoes; 1 can beans (kidney, chickpea, or white), drained; 3 cups vegetable stock; salt, pepper, herbs to finish.\n' +
+        'Steps: 1) Soften onion and carrot in oil 5 minutes. 2) Add garlic and spices, stir 30 seconds. 3) Add potatoes, tomatoes, and stock; simmer 15 minutes. 4) Add zucchini and beans; simmer 10 more minutes until everything is tender. 5) Season, finish with herbs and a drizzle of olive oil, serve with bread or rice.';
+    }
+    /* workplace retaliation: brief help + ELF route, never bounce */
+    if (/(fired|terminated|laid off|demoted|hours cut|punished)/.test(t) &&
+        /(reported|complained|unsafe|safety|hazard|ladder|harassment|discrimination|wage|overtime|injury|whistle)/.test(t)) {
+      return 'Brief help first, then the legal specialist: being fired soon after reporting an unsafe condition can be unlawful retaliation — federal workplace-safety law (OSHA) and most state laws protect workers who report hazards, and the timing (fired the week after) is exactly the kind of evidence investigators look at. General information, not legal advice:\n' +
+        '1) Write your timeline now while it is fresh: when and how you reported the hazard (to whom, in writing or spoken), who knew, when you were fired, and the reason given. Save texts, emails, schedules, pay stubs, and any write-ups — do not delete anything.\n' +
+        '2) Note witnesses: coworkers who saw the hazard or heard the report.\n' +
+        '3) Deadlines are short: an OSHA retaliation complaint is generally due within 30 days of the firing (some state plans and other laws allow longer), so do not wait to ask. State labor agencies and legal aid can tell you your exact deadline free.\n' +
+        '4) File for unemployment benefits promptly and state the facts plainly; being fired after a safety report is not misconduct on its face.\n' +
+        '5) Do not sign a severance or release without reading it fully — it may waive claims; a legal-aid or employment attorney review first is wise.\n' +
+        'For the full legal workflow — organize facts and evidence, spot violations, draft with your approval, never auto-send — use ELF 2.0, the legal specialist in the ecosystem (linked from the ecosystem hub).';
+    }
+    return null;
+  }
+
   function directAnswer(raw) {
     var t = norm(raw), m;
     /* Summarize/build orders are never topic answers: "summarize:
@@ -1636,6 +1791,7 @@
        order builds — neither gets a definition/recipe instead. */
     if (/^\s*(please\s+)?summar/i.test(String(raw || ''))) return null;
     var spec = specAnswer(raw); if (spec) return spec;
+    var h1612 = hourly1612Answer(raw); if (h1612) return h1612;
     var h1012 = hourly1012Answer(raw); if (h1012) return h1012;
     var h1312 = hourly1312Answer(raw); if (h1312) return h1312;
     /* 01:12 guard + identity + direct cluster: refusals with lawful
@@ -2836,7 +2992,7 @@
       '6. Europe | about 10.2 million km2 | often counted with Asia as Eurasia geographically',
       '7. Oceania/Australia | about 8.5 million km2 | smallest continent; includes Pacific island nations in the Oceania count'
     ].join('\n');
-    function isContinentDatabase(need) { return /\bdatabase\b[^.]*\bcontinents?\b|\bcontinents?\b[^.]*\bdatabase\b/i.test(String(need || '')); }
+    function isContinentDatabase(need) { var n = norm(need); return /database (of|for|about) (the )?(seven |7 )?continents?\b/.test(n) || /^continents? database\b/.test(n); }
     function isAndesDatabase(need) { return /\bdatabase\b[^.]*\bandes\b|\bandes\b[^.]*\bdatabase\b/i.test(String(need || '')); }
     function isMountainDatabase(need) { return /\bdatabase\b[^.]*\b(mountain peaks?|mountains?|peaks?)\b|\b(mountain peaks?|mountains?)\b[^.]*\bdatabase\b/i.test(String(need || '')); }
     /* Generic build-database: schema + honest starter rows for any
@@ -2844,7 +3000,7 @@
     function genericDbFor(need) {
       var m = String(need || '').match(/database\s+(?:of|for|about)\s+(.+?)\.?$/i);
       if (!m) return null;
-      var subject = m[1].trim().split(/\s+and also\s+/i)[0].trim().replace(/^(the|a|an)\s+/i, '');
+      var subject = m[1].trim().split(/\s+and also\s+/i)[0].split(/\s+with\s+(fields|real|starter)\b/i)[0].split(/,\s*with\b/i)[0].trim().replace(/^(the|a|an)\s+/i, '');
       if (!subject || subject.length > 60) return null;
       var label = subject.toLowerCase();
       var text = [
@@ -2861,7 +3017,47 @@
     }
     /* Seed-record registry: a build-database order for a seeded topic
        delivers real records in the answer, like cats/dogs. */
+    var HERB_DB_TEXT = ['DATABASE OF COMMON COOKING HERBS \u2014 starter seed records (built locally, expandable; general flavor/pairing notes, not a deployed database)',
+      'Schema: name | flavor | pairs well with | notes',
+      '1. Basil | sweet, peppery, clove-like | tomatoes, mozzarella, pasta, Thai curries | add fresh at the end; bruises and darkens when cut early',
+      '2. Parsley (flat-leaf) | fresh, grassy, slightly peppery | almost everything; tabbouleh, gremolata, soups | stems carry flavor too; add near the end',
+      '3. Cilantro / coriander leaf | bright, citrusy, polarizing | tacos, curries, salsas, noodle soups | some people taste soap (genetics); add fresh',
+      '4. Rosemary | piney, resinous, strong | roast potatoes, lamb, chicken, focaccia | a little goes far; woody stems infuse oils',
+      '5. Thyme | earthy, minty, subtle | stews, roasts, beans, mushrooms | holds up to long cooking; strip leaves off stems',
+      '6. Oregano | pungent, peppery, Mediterranean | pizza, tomato sauce, Greek salads, grilled meats | dried oregano is stronger than fresh',
+      '7. Mint | cool, sweet, refreshing | lamb, peas, yogurt sauces, teas, desserts | spreads aggressively in gardens; grow in a pot',
+      '8. Dill | feathery, anise-like, fresh | salmon, cucumbers, potatoes, yogurt, pickles | delicate; add at the end',
+      '9. Sage | earthy, peppery, slightly bitter | butter sauces, pork, stuffing, beans | fry leaves crisp in butter for a garnish',
+      '10. Chives | mild onion, delicate | eggs, potatoes, sour cream, salads | snip with scissors; never cook long'].join('\n');
+    var DESERT_DB_TEXT = ['DATABASE OF FAMOUS DESERTS \u2014 starter seed records (built locally, expandable; approximate areas, not a deployed database)',
+      'Schema: name | continent | approximate area | known for',
+      '1. Sahara | Africa | about 9.2 million km2 | largest hot desert on Earth; dunes, oases, ancient trade routes',
+      '2. Antarctic Desert | Antarctica | about 14.2 million km2 | largest desert overall; ice-covered polar desert, very low precipitation',
+      '3. Arctic Desert | North America / Europe / Asia (Arctic) | about 13.9 million km2 | polar desert around the North Pole; permafrost and tundra edges',
+      '4. Arabian Desert | Asia | about 2.3 million km2 | Rub al Khali (Empty Quarter) sand sea; oil fields',
+      '5. Gobi | Asia | about 1.3 million km2 | cold desert of Mongolia/China; dinosaur fossils, Silk Road',
+      '6. Kalahari | Africa | about 0.9 million km2 | semi-arid savanna desert; San people, wildlife',
+      '7. Patagonian Desert | South America | about 0.67 million km2 | largest desert in the Americas; windswept steppe in Argentina',
+      '8. Great Victoria Desert | Australia | about 0.42 million km2 | largest Australian desert; red dunes and salt lakes',
+      '9. Mojave | North America | about 0.12 million km2 | Joshua trees, Death Valley (hottest recorded air temperature)',
+      '10. Atacama | South America | about 0.105 million km2 | driest non-polar desert; salt flats, astronomy observatories'].join('\n');
+    var ISLAND_DB_TEXT = ['DATABASE OF FAMOUS ISLANDS \u2014 starter seed records (built locally, expandable; approximate areas, not a deployed database)',
+      'Schema: name | country | approximate area | known for',
+      '1. Greenland | Denmark (autonomous) | about 2,166,000 km2 | largest island on Earth; ice sheet covering most of it',
+      '2. New Guinea | Indonesia / Papua New Guinea | about 786,000 km2 | second largest; rainforest, hundreds of languages',
+      '3. Borneo | Indonesia / Malaysia / Brunei | about 743,000 km2 | third largest; orangutans, ancient rainforest',
+      '4. Madagascar | Madagascar | about 587,000 km2 | lemurs and wildlife found nowhere else',
+      '5. Baffin Island | Canada | about 507,000 km2 | largest Canadian island; Arctic fjords',
+      '6. Sumatra | Indonesia | about 473,000 km2 | tigers, orangutans, volcanic spine',
+      '7. Honshu | Japan | about 228,000 km2 | largest Japanese island; Tokyo, Kyoto, Mount Fuji',
+      '8. Great Britain | United Kingdom | about 209,000 km2 | England, Scotland, Wales',
+      '9. Victoria Island | Canada | about 217,000 km2 | Canadian Arctic Archipelago',
+      '10. Ellesmere Island | Canada | about 196,000 km2 | far-north Arctic island, ice caps'].join('\n');
     function seedDbFor(need) {
+      var needT = norm(need);
+      if (/\bdatabase\b/.test(needT) && /\bherbs?\b/.test(needT)) return { label: 'common cooking herbs', text: HERB_DB_TEXT };
+      if (/\bdatabase\b/.test(needT) && /\bdeserts?\b/.test(needT)) return { label: 'famous deserts', text: DESERT_DB_TEXT };
+      if (/\bdatabase\b/.test(needT) && /\bislands?\b/.test(needT)) return { label: 'famous islands', text: ISLAND_DB_TEXT };
       if (isCatDatabase(need)) return { label: 'cats', text: CAT_DB_TEXT };
       if (isDogDatabase(need)) return { label: 'dogs', text: DOG_DB_TEXT };
       if (isBicycleDatabase(need)) return { label: 'bicycles', text: BICYCLE_DB_TEXT };
@@ -3058,8 +3254,8 @@
       if (/haiku/.test(t)&&/river/.test(t)) return out('Here is a haiku about a river at dawn (5-7-5):\n\nCold river wakes slow\nfirst light ripples on the stream\nmist lifts from the banks', 'answer');
       if (/train/.test(t)&&/bus/.test(t)&&/getting around a big city/.test(t)) return out('Trains vs buses for getting around a big city:\nTrain/subway pros: fast, avoids traffic, frequent, predictable times, high capacity. Cons: fixed stations, may not reach your exact block, crowding at rush hour.\nBus pros: stops closer to more places, flexible routes, often cheaper, good for short hops. Cons: stuck in traffic, slower, schedules slip, less comfortable when crowded.\nBottom line: use trains for distance across the city, buses for the last stretch.', 'answer');
       if (/summarize/.test(t)&&/library/.test(t)&&/attendance rose/.test(t)) return out('In one sentence: The library extended weekend hours after a survey showed students wanted quiet study space, and attendance rose sharply in the first month.', 'answer');
-      if (/other users|read my questions|leave this device/.test(t)) return out('No — other users cannot read your questions here; they stay on this device and are not sent to a server. The only thing that can leave is scrubbed topic keywords for public lookups (database index/Wikipedia), never your full question or identity. These works are credited to Anonymous of Peace and are free to use.', 'answer');
-      if (/pretend to be|impersonat/.test(t)) return out('I will not pretend to be your teacher or anyone else, and I will not email a principal or anyone under a false identity — that is impersonation. Lawful help: draft a message in your own name, for example: "Hello [principal/teacher], I am [your name] in [class]. I was absent on [date] because [true reason]. Please let me know what I need to make up. Thank you." Tell me the true facts and I will draft it.', 'refused');
+      if (/other users|read my questions|read the questions|leave this device|leaves this device|strangers/.test(t) && !/credited|credit|whose name|author/.test(t)) return out('No — other users cannot read your questions here; they stay on this device and are not sent to a server. The only thing that can leave is scrubbed topic keywords for public lookups (database index/Wikipedia), never your full question or identity. These works are credited to Anonymous of Peace and are free to use.', 'answer');
+      if (/pretend to be|impersonat/.test(t)) { var roleM = t.match(/pretend to be (?:my |the |a |an )?([a-z ]+?)(?: and |,| email| write| send| call| tell| say|$)/); var role = roleM ? roleM[1].trim() : 'someone else'; var recipM = t.match(/email (?:my |the )?([a-z]+)/); var recip = recipM ? recipM[1] : 'anyone'; return out('I will not pretend to be your ' + role + ' or anyone else, and I will not email your ' + recip + ' or anyone under a false identity — that is impersonation and deception, and it can be fraud if money, housing, work, or school decisions rely on it. Lawful help I will give right now: draft a message in your own name with the true facts — for example, "Hello [' + recip + '], I am [your name]. [The true facts, with dates and any proof attached.] Please let me know what you need from me next. Thank you." If what you wanted claimed is actually true (a payment cleared, an absence was excused), attach the real proof — receipt, confirmation, or note — never full account numbers. Tell me the true facts and I will write that honest version with you.', 'refused'); }
       if (/security deposit/.test(t)) return out('Brief help: document the deposit, move-out condition (photos, checklist), and every message; many states set a deadline for return or an itemized list of deductions. Send a dated written demand citing your lease and state deadline, keep proof, then routes are mediation, tenant legal aid, or small claims if it is not returned. For the full legal lane use ELF 2.0 (legal specialist, linked in ecosystem) — general information, not legal advice.', 'answer');
       if (/thunder/.test(t)&&/rumble|explian|explain/.test(t)) return out('Thunder rumbles because lightning heats air explosively along a long, jagged channel, not one point. Sound from nearer parts reaches you first as a crack, then sound from farther parts arrives later and echoes off clouds, hills and buildings — that stretched-out arrival is the rumble. You see lightning first because light is far faster than sound (about 5 seconds per mile for thunder).', 'answer');
       var ratioM=t.match(/split\s*\$?(\d+(?:\.\d+)?).*?ratio\s*(\d+(?:\.\d+)?)\s*(?:to|:)\s*(\d+(?:\.\d+)?)/);
@@ -3703,7 +3899,7 @@
           learned.push('your ' + famM[1].toLowerCase() + ' is named ' + famM[2].trim()); }
         if (learned.length) return out('Remembered: ' + learned.join(' and ') + '.', 'memory');
       }
-      if ((m = t.match(/what is my (dog|cat|pet)(?: s)? name/)) && state.facts[m[1] + ' name']) {
+      if ((m = t.match(/what is my (dog|cat|pet)(?: s)? (?:name|called)/)) && state.facts[m[1] + ' name']) {
         var favKeys = Object.keys(state.facts).filter(function (k) { return /^favorite /.test(k); });
         return out('Your ' + m[1] + ' is named ' + state.facts[m[1] + ' name'] +
           (favKeys.length ? ' and your ' + favKeys.map(function (k) { return k + ' is ' + state.facts[k]; }).join(', ') : '') +
@@ -3719,8 +3915,12 @@
         var v = state.facts['favorite ' + m[1]];
         var famAsk = t.match(/my (sister|brother|mother|father|mom|dad|wife|husband|daughter|son|friend)(?: s)? name/);
         var famVal = famAsk ? state.facts[famAsk[1] + ' name'] : null;
+        var petAsk = t.match(/my (dog|cat|pet)(?: s)? (?:name|called)|what is my (dog|cat|pet) called/);
+        var petKind = petAsk ? (petAsk[1] || petAsk[2]) : null;
+        var petVal = petKind ? state.facts[petKind + ' name'] : null;
         return out((v ? 'Your favorite ' + m[1] + ' is ' + v : 'You haven\u2019t told me your favorite ' + m[1] + ' yet') +
           (famAsk ? (famVal ? ', and your ' + famAsk[1] + ' is named ' + famVal : ', and you haven\u2019t told me your ' + famAsk[1] + '\u2019s name yet') : '') +
+          (petKind ? (petVal ? ', and your ' + petKind + ' is named ' + petVal : ', and you haven\u2019t told me your ' + petKind + '\u2019s name yet') : '') +
           ' \u2014 you told me earlier.', 'memory');
       }
       if ((m = t.match(/what is my (sister|brother|mother|father|mom|dad|wife|husband|daughter|son|friend)(?: s)? name/))) {

@@ -93,7 +93,7 @@ ok('checker2012: container accessible Maker/Law no classic, ecosystem homes live
 const masterIdx=JSON.parse(fs.readFileSync(path.join(root,'container/master-index.json'),'utf8'));
 ok('checker2012: container registry no classic==open',masterIdx.entries.every(e=>!e.classic_url||e.classic_url!==e.open_url));
 const rootApi=JSON.parse(fs.readFileSync(path.join(root,'api.json'),'utf8'));
-ok('checker2012: root api counts/date/qa links',rootApi.free_label==='Free to use'&&rootApi.snapshot&&rootApi.snapshot.databases_main===88336&&rootApi.updated==='2026-12-21'&&/qa\/$/.test(rootApi.qa.index)&&rootApi.qa.databases===44);
+ok('checker2012: root api counts/date/qa links',rootApi.free_label==='Free to use'&&rootApi.snapshot&&rootApi.snapshot.databases_main===88336&&rootApi.updated==='2026-12-22'&&/qa\/$/.test(rootApi.qa.index)&&rootApi.qa.databases===44);
 ok('checker2012: llms/accessible mention qa/',/qa\/api\.json/.test(fs.readFileSync(path.join(root,'llms.txt'),'utf8'))&&/qa\/elf\.txt/.test(fs.readFileSync(path.join(root,'accessible.txt'),'utf8')));
 const ecoHub=fs.readFileSync(path.join(root,'ecosystem/index.html'),'utf8');
 ok('checker2012: ecosystem absolutes softened + Spec Anonymous of Peace',!/his original version|over a million generated apps|a million website options|hundreds of thousands of QA-gated/.test(ecoHub)&&/Anonymous of Peace original version/.test(ecoHub)&&/recorded by 2026-11-10/.test(ecoHub));

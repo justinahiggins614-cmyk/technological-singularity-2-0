@@ -14,7 +14,9 @@
  "accessible": "accessible.txt",
  "counts": {
   "members": 43,
-  "live": 45,
+  "live": 43,
+  "registry_live": 45,
+  "registry_note": "43 ecosystem members live; container registry 45 live (43 members + Signature Generator + Signature AI)",
   "customized_homes_here": 37,
   "existing_2_0_linked_direct": 6,
   "catalog_databases_referenced": 88336,
@@ -42,6 +44,6 @@
  "classics": "Classic sites untouched; 2.0 compartments sit alongside.",
  "master_index": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/container/master-index.json",
  "master_brain": "container brain.js: knows every compartment, search/pull/route, answers with data + link",
- "updated": "2026-12-21",
+ "updated": "2026-12-22",
  "snapshot_date": "2026-12-21"
 }
