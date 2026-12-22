@@ -1,6 +1,6 @@
 The Signature Cookbook 2.0 — accessible plain version
 
-The Signature Cookbook — hundreds of thousands of QA-gated recipes.
+The Signature Cookbook — a large QA-gated recipe collection (count in the cookbook catalog).
 
 Free to use. You ask. It builds.
 Tool: Recipe maker. Try: scale recipe from 4 to 6 servings; convert 1 cup to ml; make a recipe with eggs and spinach.

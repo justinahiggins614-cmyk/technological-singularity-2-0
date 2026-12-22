@@ -7,9 +7,9 @@ Registry: https://justinahiggins614-cmyk.github.io/technological-singularity-2-0
 API: https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/ecosystem/api.json
 Accessible: https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/ecosystem/accessible.txt
 43 members live: 37 customized 2.0 homes here + 6 existing 2.0 linked direct.
-Sections: Universal Generators, Apps, Tools, Labs, Websites, Databases, AI Models, Calculators.
+Sections: Universal Generators, Apps, Tools, Labs, Websites, Databases, AI Databases, AI Models, Calculators, Patents / Specs.
 ELF 2.0 is the featured legal-only compartment. Classic sites untouched.
-Catalog referenced: 88,336 databases / 92,247 websites / 15,215,211 records; per-database pages shard-pending, not labeled serving.
+Catalog referenced (verified snapshot 2026-12-21): 88,336 databases / 92,247 websites / 15,215,211 records; per-database pages shard-pending, not labeled serving.
 
 Sections (live/package): Universal Generators 2/11, Apps 9/0, Tools 2/8, Labs 3/3, Websites 7/0, Databases 5/68, AI Databases 0/4, AI Models 7/0, Calculators 5/10, Patents / Specs 3/1.
 Patents/Specs are compartments too: patent catalog, spec catalog, JAH-N Wiki Leaks — live in the ecosystem hub. AI Databases section holds AI database compartments, labeled live or deploying.

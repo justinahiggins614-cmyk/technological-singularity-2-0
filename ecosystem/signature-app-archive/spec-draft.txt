@@ -7,7 +7,7 @@ By: Anonymous of Peace
 The Signature App Archive 2.0 — separate compartment in the Singularity 2.0 ecosystem.
 
 2. Field
-The app archive — over a million generated apps, cataloged and searchable.
+The app archive — generated apps cataloged and searchable (count in the archive catalog).
 
 3. Background
 The classic website stays live and untouched. This 2.0 compartment is a

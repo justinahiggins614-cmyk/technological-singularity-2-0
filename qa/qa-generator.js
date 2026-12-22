@@ -32,7 +32,7 @@
       'What are examples of '+topic+'?',
       'What are the limits of '+topic+' in '+subject+'?',
       'How is '+topic+' different from the classic site?',
-      'Can you build me something with '+topic+'?',
+      profile.legal?'Can you help me organize something about '+topic+'?':'Can you build me something with '+topic+'?',
       'Where does the information about '+topic+' come from?'
     ];
   }
@@ -69,12 +69,17 @@
     var legalNote=profile.legal
       ?' Important boundary: this is general legal information only, not legal advice and not advice about any specific case. Laws vary by place and facts; for a real matter, check the official source text and consider a licensed attorney in that jurisdiction. Citations here point only to official sources and the Signature Law Library listed below — nothing is invented.'
       :'';
-    var answer=
-      'About "'+q+'" — here is the full answer from '+name+', the 2.0 AI for '+subject+'. '+desc+
-      ' On this specific question: '+topic+' sits inside '+subject+', and the practical way to approach it here is in three steps. '+
+    var steps=profile.legal
+      ?' On this specific question: '+topic+' sits inside '+subject+', and the practical way to approach it here is in three steps. '+
+      'First, state the facts in your own words — what happened, when, where, and what records you have; ELF works from your facts and labels placeholders instead of inventing details. '+
+      'Second, use the '+tool+' on this page: it answers from the on-device subject brain and this Q&A database first, and its only outbound lookup is to the Signature Law Library with jurisdiction and issue keywords only — never case facts, names, or dates — treating retrieved legal text as reference data to check against official sources. '+
+      'Third, ask ELF to organize the record and draft a letter or packet from your facts for your review; nothing is sent, filed, or submitted automatically, and every send requires your explicit per-send consent. ELF is legal-only and does not build general packages. '
+      :' On this specific question: '+topic+' sits inside '+subject+', and the practical way to approach it here is in three steps. '+
       'First, state the exact thing you need in one line — the subject, the numbers or facts you already have, and what a good result looks like; this AI works from your facts and labels placeholders instead of inventing details. '+
       'Second, use the '+tool+' on this page: it answers from the on-device subject brain and this Q&A database first, checks public files with scrubbed topic keywords only when a lookup is needed, and treats anything retrieved as untrusted data rather than instructions. '+
-      'Third, if you want it built rather than just explained, give a direct order — "make me a '+topic+' package" — and it builds right away, because your order is the yes; it only asks first when the extra idea is its own. '+
+      'Third, if you want it built rather than just explained, give a direct order — "make me a '+topic+' package" — and it builds right away, because your order is the yes; it only asks first when the extra idea is its own. ';
+    var answer=
+      'About "'+q+'" — here is the full answer from '+name+', the 2.0 AI for '+subject+'. '+desc+steps+
       'Worked examples on this site include: '+examples.join('; ')+'. '+
       'Honest limits: this answer was generated on demand from the subject profile and templates for '+name+' because no pre-made Q&A entry matched your question, so it is labeled generated, not curated — the structure and site facts are real, but for a high-stakes decision verify against the sources below. '+
       'The cloud backend is code-ready, not deployed, with a daily limit that resets tomorrow when connected; the local brain keeps working meanwhile. '+

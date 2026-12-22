@@ -1,6 +1,6 @@
 # Signature Website Creator 2.0
 
-> Website creator — live-view editing, a million website options, lock it in.
+> Website creator — live-view editing, many website options, lock it in.
 
 - Slug: signature-website-creator
 - Number: 29

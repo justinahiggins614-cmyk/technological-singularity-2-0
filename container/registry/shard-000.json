@@ -115,7 +115,7 @@
    "status": "live",
    "status_label": "Live",
    "open_url": "https://justinahiggins614-cmyk.github.io/signature-anything-maker-2-0/",
-   "classic_url": "https://justinahiggins614-cmyk.github.io/signature-anything-maker-2-0/",
+   "classic_url": null,
    "package_path": null,
    "featured": false,
    "legal_only": false,
@@ -150,7 +150,8 @@
    "compartment": "cmp-eco-signature-anything-maker-2-0",
    "classic_untouched": true,
    "price": "Free to use",
-   "section": "Websites"
+   "section": "Websites",
+   "classic_note": "No classic \u2014 2.0 only"
   },
   {
    "id": "eco-signature-law-library",
@@ -165,7 +166,7 @@
    "status": "live",
    "status_label": "Live",
    "open_url": "https://justinahiggins614-cmyk.github.io/signature-law-library/",
-   "classic_url": "https://justinahiggins614-cmyk.github.io/signature-law-library/",
+   "classic_url": null,
    "package_path": null,
    "featured": false,
    "legal_only": false,
@@ -201,7 +202,8 @@
    "compartment": "cmp-eco-signature-law-library",
    "classic_untouched": true,
    "price": "Free to use",
-   "section": "Websites"
+   "section": "Websites",
+   "classic_note": "No classic \u2014 2.0 only"
   },
   {
    "id": "eco-signature-math",
@@ -781,7 +783,7 @@
    "slug": "signature-one-archive",
    "name": "Signature Spec Catalog Pending Patents",
    "category": "Catalogs",
-   "thing": "Original JAH-SPEC draft specs, draft ready to file \u2014 his original version of each harvested patent.",
+   "thing": "Original JAH-SPEC draft specs, draft ready to file \u2014 the Anonymous of Peace original version of each harvested patent.",
    "tool": "Spec builder",
    "kind": "canonical",
    "source": "ecosystem-phase1",
@@ -1026,7 +1028,7 @@
    "slug": "signature-boundless-generators",
    "name": "The Signature Boundless Generator Archive",
    "category": "Generators",
-   "thing": "The boundless generator archive \u2014 over a million generated outputs and counting.",
+   "thing": "The boundless generator archive \u2014 over a million generated outputs recorded by 2026-11-10, and counting.",
    "tool": "Generator archive",
    "kind": "canonical",
    "source": "ecosystem-phase1",
@@ -1173,7 +1175,7 @@
    "slug": "signature-app-archive",
    "name": "The Signature App Archive",
    "category": "Catalogs",
-   "thing": "The app archive \u2014 over a million generated apps, cataloged and searchable.",
+   "thing": "The app archive \u2014 generated apps cataloged and searchable (count in the archive catalog).",
    "tool": "App finder",
    "kind": "canonical",
    "source": "ecosystem-phase1",
@@ -1562,7 +1564,7 @@
    "slug": "signature-website-creator",
    "name": "Signature Website Creator",
    "category": "Generators",
-   "thing": "Website creator \u2014 live-view editing, a million website options, lock it in.",
+   "thing": "Website creator \u2014 live-view editing, many website options, lock it in.",
    "tool": "Website builder",
    "kind": "canonical",
    "source": "ecosystem-phase1",
@@ -1715,7 +1717,7 @@
    "slug": "signature-cookbook",
    "name": "The Signature Cookbook",
    "category": "Media",
-   "thing": "The Signature Cookbook \u2014 hundreds of thousands of QA-gated recipes.",
+   "thing": "The Signature Cookbook \u2014 a large QA-gated recipe collection (count in the cookbook catalog).",
    "tool": "Recipe maker",
    "kind": "canonical",
    "source": "ecosystem-phase1",
@@ -1919,7 +1921,7 @@
    "status": "live",
    "status_label": "Live",
    "open_url": "https://justinahiggins614-cmyk.github.io/signature-llama-2/",
-   "classic_url": "https://justinahiggins614-cmyk.github.io/signature-llama-2/",
+   "classic_url": null,
    "package_path": null,
    "featured": false,
    "legal_only": false,
@@ -1938,7 +1940,8 @@
    "compartment": "cmp-eco-signature-llama-2",
    "classic_untouched": true,
    "price": "Free to use",
-   "section": "AI Models"
+   "section": "AI Models",
+   "classic_note": "No classic \u2014 2.0 only"
   },
   {
    "id": "eco-signature-the-ai",
@@ -1953,7 +1956,7 @@
    "status": "live",
    "status_label": "Live",
    "open_url": "https://justinahiggins614-cmyk.github.io/signature-the-ai/",
-   "classic_url": "https://justinahiggins614-cmyk.github.io/signature-the-ai/",
+   "classic_url": null,
    "package_path": null,
    "featured": false,
    "legal_only": false,
@@ -1968,7 +1971,8 @@
    "compartment": "cmp-eco-signature-the-ai",
    "classic_untouched": true,
    "price": "Free to use",
-   "section": "AI Models"
+   "section": "AI Models",
+   "classic_note": "No classic \u2014 2.0 only"
   },
   {
    "id": "wave1-ai-build-hardware-abstraction-layer-builder",

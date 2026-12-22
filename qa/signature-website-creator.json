@@ -1,7 +1,7 @@
 {
  "ai": "signature-website-creator",
  "name": "Signature Website Creator",
- "subject": "Website creator — live-view editing, a million website options, lock it in",
+ "subject": "Website creator — live-view editing, many website options, lock it in",
  "version": 1,
  "expandable": true,
  "coverage": "Broad likely-question coverage with full long answers, variants, typos, and follow-ups — not literally every question. On a miss, qa/qa-generator.js generates a labeled long answer, validates it, patches it in, persists it, and exports a patch file.",
@@ -10,14 +10,14 @@
   {
    "id": "qa-signature-website-creator-001",
    "ai": "signature-website-creator",
-   "subject": "Website creator — live-view editing, a million website options, lock it in",
+   "subject": "Website creator — live-view editing, many website options, lock it in",
    "question": "What is Signature Website Creator?",
    "variants": [
     "What is Singature Website Creator?",
     "What is Signature Website Creator please?",
     "Explain Signature Website Creator?"
    ],
-   "answer": "Signature Website Creator 2.0 is the subject-focused AI home for Website creator — live-view editing, a million website options, lock it in. Website creator — live-view editing, a million website options, lock it in. It is one compartment of the Singularity 2.0 ecosystem: its own subject brain (Website builder), its own on-device memory namespace, and no cross-compartment memory, so what you tell it here stays here. You ask, it builds — a direct order builds right away with no extra yes question, and it only asks first when the extra idea is its own suggestion. It is free to use, by Anonymous of Peace. Its main areas are Live view, Templates, Pages, Lock in, Options, Publish. Good first tries: make a website plan for a bakery; what pages does a site need; lock it in.",
+   "answer": "Signature Website Creator 2.0 is the subject-focused AI home for Website creator — live-view editing, many website options, lock it in. Website creator — live-view editing, many website options, lock it in. It is one compartment of the Singularity 2.0 ecosystem: its own subject brain (Website builder), its own on-device memory namespace, and no cross-compartment memory, so what you tell it here stays here. You ask, it builds — a direct order builds right away with no extra yes question, and it only asks first when the extra idea is its own suggestion. It is free to use, by Anonymous of Peace. Its main areas are Live view, Templates, Pages, Lock in, Options, Publish. Good first tries: make a website plan for a bakery; what pages does a site need; lock it in.",
    "followups": [
     "What can you do?",
     "Can you build something for me here?",
@@ -50,14 +50,14 @@
   {
    "id": "qa-signature-website-creator-002",
    "ai": "signature-website-creator",
-   "subject": "Website creator — live-view editing, a million website options, lock it in",
+   "subject": "Website creator — live-view editing, many website options, lock it in",
    "question": "How do I use Signature Website Creator?",
    "variants": [
     "How do I use Singature Website Creator?",
     "How do I use Signature Website Creator please?",
     "How can I use Signature Website Creator?"
    ],
-   "answer": "Using Signature Website Creator is simple: type in the chat box on its page. Ask a question about Website creator — live-view editing, a million website options, lock it in and it answers from its on-device subject brain and its Q&A database of full long answers, typo-tolerant, before any generic fallback. Give a direct order like \"make me a …\" and it builds a downloadable package right away — your order is the yes. It only asks first when the extra idea is its own. Chat stays on your device in its own memory space; use Clear memory to wipe it. The cloud backend is code-ready, not deployed, with a daily limit that resets tomorrow when connected; the local brain keeps working meanwhile. Examples that work today: make a website plan for a bakery; what pages does a site need; lock it in.",
+   "answer": "Using Signature Website Creator is simple: type in the chat box on its page. Ask a question about Website creator — live-view editing, many website options, lock it in and it answers from its on-device subject brain and its Q&A database of full long answers, typo-tolerant, before any generic fallback. Give a direct order like \"make me a …\" and it builds a downloadable package right away — your order is the yes. It only asks first when the extra idea is its own. Chat stays on your device in its own memory space; use Clear memory to wipe it. The cloud backend is code-ready, not deployed, with a daily limit that resets tomorrow when connected; the local brain keeps working meanwhile. Examples that work today: make a website plan for a bakery; what pages does a site need; lock it in.",
    "followups": [
     "What can you do?",
     "Can you build something for me here?",
@@ -91,14 +91,14 @@
   {
    "id": "qa-signature-website-creator-003",
    "ai": "signature-website-creator",
-   "subject": "Website creator — live-view editing, a million website options, lock it in",
+   "subject": "Website creator — live-view editing, many website options, lock it in",
    "question": "Can you build something for me here?",
    "variants": [
     "Can you build soemthing for me here?",
     "Can you build something for me here please?",
     "Can you build something for me here?"
    ],
-   "answer": "Yes — building is the point. Tell Signature Website Creator exactly what you want in Website creator — live-view editing, a million website options, lock it in (\"make me a …\", with the subject, the facts or numbers you have, and what a good result looks like) and it builds straight away, no second yes needed. The package is a local artifact you download: requirements, architecture, working subject source, dependencies, install and run instructions, tests, executed test results, and a repair process, in a real ZIP. Tested means the artifact test runner executed purpose tests and they passed, with results and timestamp recorded — never claimed on creation. Deployed stays false until something is published and verified live. If the build is not what you asked, say \"that isn't what I asked\" and it repairs to your correction.",
+   "answer": "Yes — building is the point. Tell Signature Website Creator exactly what you want in Website creator — live-view editing, many website options, lock it in (\"make me a …\", with the subject, the facts or numbers you have, and what a good result looks like) and it builds straight away, no second yes needed. The package is a local artifact you download: requirements, architecture, working subject source, dependencies, install and run instructions, tests, executed test results, and a repair process, in a real ZIP. Tested means the artifact test runner executed purpose tests and they passed, with results and timestamp recorded — never claimed on creation. Deployed stays false until something is published and verified live. If the build is not what you asked, say \"that isn't what I asked\" and it repairs to your correction.",
    "followups": [
     "What can you do?",
     "Can you build something for me here?",
@@ -133,14 +133,14 @@
   {
    "id": "qa-signature-website-creator-004",
    "ai": "signature-website-creator",
-   "subject": "Website creator — live-view editing, a million website options, lock it in",
+   "subject": "Website creator — live-view editing, many website options, lock it in",
    "question": "What are your limits?",
    "variants": [
     "What are your liimts?",
     "What are your limits please?",
     "What are your limits?"
    ],
-   "answer": "Honest limits for Signature Website Creator: today it is a local subject brain on your device — fuzzy intent matching, context memory, deterministic tools, this Q&A database, and an on-miss Q&A generator — not a cloud language model, and no claim of consciousness or self-awareness is made. It covers Website creator — live-view editing, a million website options, lock it in deeply (Live view, Templates, Pages, Lock in, Options, Publish) and routes off-subject work to the right ecosystem compartment instead of faking expertise. Coverage is broad likely-question coverage, not literally every question; on a miss it generates a labeled long answer, validates it, and patches it into this database so the next ask hits pre-made. Signature Math — deterministic, proven by executed tests. It either works or it doesn't. Test it.",
+   "answer": "Honest limits for Signature Website Creator: today it is a local subject brain on your device — fuzzy intent matching, context memory, deterministic tools, this Q&A database, and an on-miss Q&A generator — not a cloud language model, and no claim of consciousness or self-awareness is made. It covers Website creator — live-view editing, many website options, lock it in deeply (Live view, Templates, Pages, Lock in, Options, Publish) and routes off-subject work to the right ecosystem compartment instead of faking expertise. Coverage is broad likely-question coverage, not literally every question; on a miss it generates a labeled long answer, validates it, and patches it into this database so the next ask hits pre-made. Signature Math — deterministic, proven by executed tests. It either works or it doesn't. Test it.",
    "followups": [
     "What can you do?",
     "Can you build something for me here?",
@@ -173,7 +173,7 @@
   {
    "id": "qa-signature-website-creator-005",
    "ai": "signature-website-creator",
-   "subject": "Website creator — live-view editing, a million website options, lock it in",
+   "subject": "Website creator — live-view editing, many website options, lock it in",
    "question": "Is my chat private here?",
    "variants": [
     "Is my chat prviate here?",
@@ -212,14 +212,14 @@
   {
    "id": "qa-signature-website-creator-006",
    "ai": "signature-website-creator",
-   "subject": "Website creator — live-view editing, a million website options, lock it in",
+   "subject": "Website creator — live-view editing, many website options, lock it in",
    "question": "How is 2.0 different from the classic site?",
    "variants": [
     "How is 2.0 different from the classic site?",
     "How is 2.0 different from the classic site please?",
     "How is 2.0 different from the classic site?"
    ],
-   "answer": "Signature Website Creator 2.0 is the redone Level 2 home inside the Singularity 2.0 ecosystem, customized to Website creator — live-view editing, a million website options, lock it in with its own brain (Website builder), database pair, generator, accessible plain version, and spec draft. The classic site stays live and untouched at https://justinahiggins614-cmyk.github.io/signature-website-creator/ — this 2.0 home is separate, and nothing here replaces or edits the classic. The ecosystem hub at https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/ecosystem/ routes orders to the right compartment, and Singularity 2.0 itself is at https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/. Response, artifact, tested, and deployed stay separate labels everywhere: a built package is not called tested until purpose tests execute and pass, and nothing is called deployed without a live check.",
+   "answer": "Signature Website Creator 2.0 is the redone Level 2 home inside the Singularity 2.0 ecosystem, customized to Website creator — live-view editing, many website options, lock it in with its own brain (Website builder), database pair, generator, accessible plain version, and spec draft. The classic site stays live and untouched at https://justinahiggins614-cmyk.github.io/signature-website-creator/ — this 2.0 home is separate, and nothing here replaces or edits the classic. The ecosystem hub at https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/ecosystem/ routes orders to the right compartment, and Singularity 2.0 itself is at https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/. Response, artifact, tested, and deployed stay separate labels everywhere: a built package is not called tested until purpose tests execute and pass, and nothing is called deployed without a live check.",
    "followups": [
     "What can you do?",
     "Can you build something for me here?",
@@ -254,14 +254,14 @@
   {
    "id": "qa-signature-website-creator-007",
    "ai": "signature-website-creator",
-   "subject": "Website creator — live-view editing, a million website options, lock it in",
+   "subject": "Website creator — live-view editing, many website options, lock it in",
    "question": "What databases and files does this compartment have?",
    "variants": [
     "What daatbases and files does this compartment have?",
     "What databases and files does this compartment have please?",
     "What databases and files does this compartment have?"
    ],
-   "answer": "Signature Website Creator carries a complete set: this 2.0 website, an accessible plain version (accessible.txt), a subject AI brain in the page, a database pair (database.json main records and database-signature.json Signature edition, labeled separately and never blended silently), a generator (generator.py) that expands the records, a spec draft (spec-draft.txt — a draft, not filed, not a granted patent), and now this Q&A database of full long answers. Records are starter seed records, expandable toward infinity by the generator; public-source and Signature editions stay labeled. Ask \"make a database of …\" inside Website creator — live-view editing, a million website options, lock it in and it builds a new one as a downloadable, tested package.",
+   "answer": "Signature Website Creator carries a complete set: this 2.0 website, an accessible plain version (accessible.txt), a subject AI brain in the page, a database pair (database.json main records and database-signature.json Signature edition, labeled separately and never blended silently), a generator (generator.py) that expands the records, a spec draft (spec-draft.txt — a draft, not filed, not a granted patent), and now this Q&A database of full long answers. Records are starter seed records, expandable toward infinity by the generator; public-source and Signature editions stay labeled. Ask \"make a database of …\" inside Website creator — live-view editing, many website options, lock it in and it builds a new one as a downloadable, tested package.",
    "followups": [
     "What can you do?",
     "Can you build something for me here?",
@@ -298,7 +298,7 @@
   {
    "id": "qa-signature-website-creator-008",
    "ai": "signature-website-creator",
-   "subject": "Website creator — live-view editing, a million website options, lock it in",
+   "subject": "Website creator — live-view editing, many website options, lock it in",
    "question": "Does it cost anything?",
    "variants": [
     "Does it cost antyhing?",
@@ -337,7 +337,7 @@
   {
    "id": "qa-signature-website-creator-009",
    "ai": "signature-website-creator",
-   "subject": "Website creator — live-view editing, a million website options, lock it in",
+   "subject": "Website creator — live-view editing, many website options, lock it in",
    "question": "What if you get it wrong?",
    "variants": [
     "What if you get it wrnog?",
@@ -377,7 +377,7 @@
   {
    "id": "qa-signature-website-creator-010",
    "ai": "signature-website-creator",
-   "subject": "Website creator — live-view editing, a million website options, lock it in",
+   "subject": "Website creator — live-view editing, many website options, lock it in",
    "question": "Where do your answers come from?",
    "variants": [
     "Where do your anwsers come from?",
@@ -418,14 +418,14 @@
   {
    "id": "qa-signature-website-creator-011",
    "ai": "signature-website-creator",
-   "subject": "Website creator — live-view editing, a million website options, lock it in",
+   "subject": "Website creator — live-view editing, many website options, lock it in",
    "question": "What can you do?",
    "variants": [
     "What can you do?",
     "What can you do please?",
     "What can you do?"
    ],
-   "answer": "Using Signature Website Creator is simple: type in the chat box on its page. Ask a question about Website creator — live-view editing, a million website options, lock it in and it answers from its on-device subject brain and its Q&A database of full long answers, typo-tolerant, before any generic fallback. Give a direct order like \"make me a …\" and it builds a downloadable package right away — your order is the yes. It only asks first when the extra idea is its own. Chat stays on your device in its own memory space; use Clear memory to wipe it. The cloud backend is code-ready, not deployed, with a daily limit that resets tomorrow when connected; the local brain keeps working meanwhile. Examples that work today: make a website plan for a bakery; what pages does a site need; lock it in.",
+   "answer": "Using Signature Website Creator is simple: type in the chat box on its page. Ask a question about Website creator — live-view editing, many website options, lock it in and it answers from its on-device subject brain and its Q&A database of full long answers, typo-tolerant, before any generic fallback. Give a direct order like \"make me a …\" and it builds a downloadable package right away — your order is the yes. It only asks first when the extra idea is its own. Chat stays on your device in its own memory space; use Clear memory to wipe it. The cloud backend is code-ready, not deployed, with a daily limit that resets tomorrow when connected; the local brain keeps working meanwhile. Examples that work today: make a website plan for a bakery; what pages does a site need; lock it in.",
    "followups": [
     "What can you do?",
     "Can you build something for me here?",
@@ -457,14 +457,14 @@
   {
    "id": "qa-signature-website-creator-012",
    "ai": "signature-website-creator",
-   "subject": "Website creator — live-view editing, a million website options, lock it in",
+   "subject": "Website creator — live-view editing, many website options, lock it in",
    "question": "Who made this?",
    "variants": [
     "Who made this?",
     "Who made this please?",
     "Who made this?"
    ],
-   "answer": "These works are by Anonymous of Peace. Free to use. Signature Website Creator 2.0 is one compartment of the Singularity 2.0 ecosystem (https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/ecosystem/), coordinated by the Singularity 2.0 secretary at https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/. Website creator — live-view editing, a million website options, lock it in. Its subject brain is the Website builder, its areas are Live view, Templates, Pages, Lock in, Options, Publish, and direct orders build right away — you ask, it builds.",
+   "answer": "These works are by Anonymous of Peace. Free to use. Signature Website Creator 2.0 is one compartment of the Singularity 2.0 ecosystem (https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/ecosystem/), coordinated by the Singularity 2.0 secretary at https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/. Website creator — live-view editing, many website options, lock it in. Its subject brain is the Website builder, its areas are Live view, Templates, Pages, Lock in, Options, Publish, and direct orders build right away — you ask, it builds.",
    "followups": [
     "What can you do?",
     "Can you build something for me here?",
@@ -496,14 +496,14 @@
   {
    "id": "qa-signature-website-creator-013",
    "ai": "signature-website-creator",
-   "subject": "Website creator — live-view editing, a million website options, lock it in",
+   "subject": "Website creator — live-view editing, many website options, lock it in",
    "question": "Are you a real AI or a cloud model?",
    "variants": [
     "Are you a real AI or a cloud moedl?",
     "Are you a real AI or a cloud model please?",
     "Are you a real AI or a cloud model?"
    ],
-   "answer": "Honest limits for Signature Website Creator: today it is a local subject brain on your device — fuzzy intent matching, context memory, deterministic tools, this Q&A database, and an on-miss Q&A generator — not a cloud language model, and no claim of consciousness or self-awareness is made. It covers Website creator — live-view editing, a million website options, lock it in deeply (Live view, Templates, Pages, Lock in, Options, Publish) and routes off-subject work to the right ecosystem compartment instead of faking expertise. Coverage is broad likely-question coverage, not literally every question; on a miss it generates a labeled long answer, validates it, and patches it into this database so the next ask hits pre-made. Signature Math — deterministic, proven by executed tests. It either works or it doesn't. Test it.",
+   "answer": "Honest limits for Signature Website Creator: today it is a local subject brain on your device — fuzzy intent matching, context memory, deterministic tools, this Q&A database, and an on-miss Q&A generator — not a cloud language model, and no claim of consciousness or self-awareness is made. It covers Website creator — live-view editing, many website options, lock it in deeply (Live view, Templates, Pages, Lock in, Options, Publish) and routes off-subject work to the right ecosystem compartment instead of faking expertise. Coverage is broad likely-question coverage, not literally every question; on a miss it generates a labeled long answer, validates it, and patches it into this database so the next ask hits pre-made. Signature Math — deterministic, proven by executed tests. It either works or it doesn't. Test it.",
    "followups": [
     "What can you do?",
     "Can you build something for me here?",
@@ -537,14 +537,14 @@
   {
    "id": "qa-signature-website-creator-014",
    "ai": "signature-website-creator",
-   "subject": "Website creator — live-view editing, a million website options, lock it in",
+   "subject": "Website creator — live-view editing, many website options, lock it in",
    "question": "How do I clear my memory here?",
    "variants": [
     "How do I clear my meomry here?",
     "How do I clear my memory here please?",
     "How can I clear my memory here?"
    ],
-   "answer": "Use the Clear memory button on the Signature Website Creator page. It wipes this compartment's own localStorage memory space on this device — chat history and thread state for Website creator — live-view editing, a million website options, lock it in only, nothing else, and nothing on any server because nothing was sent there. localStorage is not encrypted, so clearing on a shared device is the right habit. After clearing, the brain starts fresh; this Q&A database and the subject tools are unaffected.",
+   "answer": "Use the Clear memory button on the Signature Website Creator page. It wipes this compartment's own localStorage memory space on this device — chat history and thread state for Website creator — live-view editing, many website options, lock it in only, nothing else, and nothing on any server because nothing was sent there. localStorage is not encrypted, so clearing on a shared device is the right habit. After clearing, the brain starts fresh; this Q&A database and the subject tools are unaffected.",
    "followups": [
     "What can you do?",
     "Can you build something for me here?",
@@ -577,14 +577,14 @@
   {
    "id": "qa-signature-website-creator-015",
    "ai": "signature-website-creator",
-   "subject": "Website creator — live-view editing, a million website options, lock it in",
+   "subject": "Website creator — live-view editing, many website options, lock it in",
    "question": "What should I try first?",
    "variants": [
     "What shuold I try first?",
     "What should I try first please?",
     "What should I try first?"
    ],
-   "answer": "Try these on Signature Website Creator, in order: make a website plan for a bakery; what pages does a site need; lock it in. Then ask \"what is …\" about any term in Live view, Templates, Pages, Lock in, Options, Publish (typos are okay), and finish with a direct build order in Website creator — live-view editing, a million website options, lock it in to see the full loop: understand, research with scrubbed keywords, build a subject package, execute purpose tests, download the ZIP, register the capability for reuse. If an answer misses, the Q&A generator creates a labeled long answer and patches it in, so the next ask hits pre-made.",
+   "answer": "Try these on Signature Website Creator, in order: make a website plan for a bakery; what pages does a site need; lock it in. Then ask \"what is …\" about any term in Live view, Templates, Pages, Lock in, Options, Publish (typos are okay), and finish with a direct build order in Website creator — live-view editing, many website options, lock it in to see the full loop: understand, research with scrubbed keywords, build a subject package, execute purpose tests, download the ZIP, register the capability for reuse. If an answer misses, the Q&A generator creates a labeled long answer and patches it in, so the next ask hits pre-made.",
    "followups": [
     "What can you do?",
     "Can you build something for me here?",
@@ -617,14 +617,14 @@
   {
    "id": "qa-signature-website-creator-016",
    "ai": "signature-website-creator",
-   "subject": "Website creator — live-view editing, a million website options, lock it in",
+   "subject": "Website creator — live-view editing, many website options, lock it in",
    "question": "What does Signature Website Creator cover in Live view?",
    "variants": [
     "What does Singature Website Creator cover in Live view?",
     "What does Signature Website Creator cover in Live view please?",
     "What does Signature Website Creator cover in Live view?"
    ],
-   "answer": "Live view is one of the main areas of Signature Website Creator, the 2.0 AI for Website creator — live-view editing, a million website options, lock it in. Website creator — live-view editing, a million website options, lock it in. In Live view specifically, ask definition questions (typo-tolerant), ask for worked examples, or order a build — a database, generator, calculator where a formula fits, a practice set, or a complete package — and it builds right away with executed purpose tests before any tested claim. Its tool for this is the Website builder. Other areas here are Live view, Templates, Pages, Lock in, Options, Publish, and off-subject work routes to the right ecosystem compartment via the hub at https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/ecosystem/ instead of being faked. Examples: make a website plan for a bakery; what pages does a site need; lock it in.",
+   "answer": "Live view is one of the main areas of Signature Website Creator, the 2.0 AI for Website creator — live-view editing, many website options, lock it in. Website creator — live-view editing, many website options, lock it in. In Live view specifically, ask definition questions (typo-tolerant), ask for worked examples, or order a build — a database, generator, calculator where a formula fits, a practice set, or a complete package — and it builds right away with executed purpose tests before any tested claim. Its tool for this is the Website builder. Other areas here are Live view, Templates, Pages, Lock in, Options, Publish, and off-subject work routes to the right ecosystem compartment via the hub at https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/ecosystem/ instead of being faked. Examples: make a website plan for a bakery; what pages does a site need; lock it in.",
    "followups": [
     "What can you do?",
     "Can you build something for me here?",
@@ -661,14 +661,14 @@
   {
    "id": "qa-signature-website-creator-017",
    "ai": "signature-website-creator",
-   "subject": "Website creator — live-view editing, a million website options, lock it in",
+   "subject": "Website creator — live-view editing, many website options, lock it in",
    "question": "Build me something in Live view",
    "variants": [
     "Build me soemthing in Live view",
     "Build me something in Live view please?",
     "Build me something in Live view"
    ],
-   "answer": "Order it in one line — \"make me a live view …\" naming the exact thing in Website creator — live-view editing, a million website options, lock it in, your facts or numbers, and what success looks like — and Signature Website Creator builds it immediately, your order is the yes. You get a real ZIP package: requirements, architecture, working subject source, dependencies, install, run, tests, executed test results with timestamp, repair process, and version. Tested only after the runner passes purpose tests; deployed false until published and live-verified. The capability registers persistently on this device so it is reusable next session. Start from an example if you like: make a website plan for a bakery; what pages does a site need; lock it in.",
+   "answer": "Order it in one line — \"make me a live view …\" naming the exact thing in Website creator — live-view editing, many website options, lock it in, your facts or numbers, and what success looks like — and Signature Website Creator builds it immediately, your order is the yes. You get a real ZIP package: requirements, architecture, working subject source, dependencies, install, run, tests, executed test results with timestamp, repair process, and version. Tested only after the runner passes purpose tests; deployed false until published and live-verified. The capability registers persistently on this device so it is reusable next session. Start from an example if you like: make a website plan for a bakery; what pages does a site need; lock it in.",
    "followups": [
     "What can you do?",
     "Can you build something for me here?",
@@ -701,14 +701,14 @@
   {
    "id": "qa-signature-website-creator-018",
    "ai": "signature-website-creator",
-   "subject": "Website creator — live-view editing, a million website options, lock it in",
+   "subject": "Website creator — live-view editing, many website options, lock it in",
    "question": "What does Signature Website Creator cover in Templates?",
    "variants": [
     "What does Singature Website Creator cover in Templates?",
     "What does Signature Website Creator cover in Templates please?",
     "What does Signature Website Creator cover in Templates?"
    ],
-   "answer": "Templates is one of the main areas of Signature Website Creator, the 2.0 AI for Website creator — live-view editing, a million website options, lock it in. Website creator — live-view editing, a million website options, lock it in. In Templates specifically, ask definition questions (typo-tolerant), ask for worked examples, or order a build — a database, generator, calculator where a formula fits, a practice set, or a complete package — and it builds right away with executed purpose tests before any tested claim. Its tool for this is the Website builder. Other areas here are Live view, Templates, Pages, Lock in, Options, Publish, and off-subject work routes to the right ecosystem compartment via the hub at https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/ecosystem/ instead of being faked. Examples: make a website plan for a bakery; what pages does a site need; lock it in.",
+   "answer": "Templates is one of the main areas of Signature Website Creator, the 2.0 AI for Website creator — live-view editing, many website options, lock it in. Website creator — live-view editing, many website options, lock it in. In Templates specifically, ask definition questions (typo-tolerant), ask for worked examples, or order a build — a database, generator, calculator where a formula fits, a practice set, or a complete package — and it builds right away with executed purpose tests before any tested claim. Its tool for this is the Website builder. Other areas here are Live view, Templates, Pages, Lock in, Options, Publish, and off-subject work routes to the right ecosystem compartment via the hub at https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/ecosystem/ instead of being faked. Examples: make a website plan for a bakery; what pages does a site need; lock it in.",
    "followups": [
     "What can you do?",
     "Can you build something for me here?",
@@ -744,14 +744,14 @@
   {
    "id": "qa-signature-website-creator-019",
    "ai": "signature-website-creator",
-   "subject": "Website creator — live-view editing, a million website options, lock it in",
+   "subject": "Website creator — live-view editing, many website options, lock it in",
    "question": "Build me something in Templates",
    "variants": [
     "Build me soemthing in Templates",
     "Build me something in Templates please?",
     "Build me something in Templates"
    ],
-   "answer": "Order it in one line — \"make me a templates …\" naming the exact thing in Website creator — live-view editing, a million website options, lock it in, your facts or numbers, and what success looks like — and Signature Website Creator builds it immediately, your order is the yes. You get a real ZIP package: requirements, architecture, working subject source, dependencies, install, run, tests, executed test results with timestamp, repair process, and version. Tested only after the runner passes purpose tests; deployed false until published and live-verified. The capability registers persistently on this device so it is reusable next session. Start from an example if you like: make a website plan for a bakery; what pages does a site need; lock it in.",
+   "answer": "Order it in one line — \"make me a templates …\" naming the exact thing in Website creator — live-view editing, many website options, lock it in, your facts or numbers, and what success looks like — and Signature Website Creator builds it immediately, your order is the yes. You get a real ZIP package: requirements, architecture, working subject source, dependencies, install, run, tests, executed test results with timestamp, repair process, and version. Tested only after the runner passes purpose tests; deployed false until published and live-verified. The capability registers persistently on this device so it is reusable next session. Start from an example if you like: make a website plan for a bakery; what pages does a site need; lock it in.",
    "followups": [
     "What can you do?",
     "Can you build something for me here?",
@@ -783,14 +783,14 @@
   {
    "id": "qa-signature-website-creator-020",
    "ai": "signature-website-creator",
-   "subject": "Website creator — live-view editing, a million website options, lock it in",
+   "subject": "Website creator — live-view editing, many website options, lock it in",
    "question": "What does Signature Website Creator cover in Pages?",
    "variants": [
     "What does Singature Website Creator cover in Pages?",
     "What does Signature Website Creator cover in Pages please?",
     "What does Signature Website Creator cover in Pages?"
    ],
-   "answer": "Pages is one of the main areas of Signature Website Creator, the 2.0 AI for Website creator — live-view editing, a million website options, lock it in. Website creator — live-view editing, a million website options, lock it in. In Pages specifically, ask definition questions (typo-tolerant), ask for worked examples, or order a build — a database, generator, calculator where a formula fits, a practice set, or a complete package — and it builds right away with executed purpose tests before any tested claim. Its tool for this is the Website builder. Other areas here are Live view, Templates, Pages, Lock in, Options, Publish, and off-subject work routes to the right ecosystem compartment via the hub at https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/ecosystem/ instead of being faked. Examples: make a website plan for a bakery; what pages does a site need; lock it in.",
+   "answer": "Pages is one of the main areas of Signature Website Creator, the 2.0 AI for Website creator — live-view editing, many website options, lock it in. Website creator — live-view editing, many website options, lock it in. In Pages specifically, ask definition questions (typo-tolerant), ask for worked examples, or order a build — a database, generator, calculator where a formula fits, a practice set, or a complete package — and it builds right away with executed purpose tests before any tested claim. Its tool for this is the Website builder. Other areas here are Live view, Templates, Pages, Lock in, Options, Publish, and off-subject work routes to the right ecosystem compartment via the hub at https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/ecosystem/ instead of being faked. Examples: make a website plan for a bakery; what pages does a site need; lock it in.",
    "followups": [
     "What can you do?",
     "Can you build something for me here?",
@@ -826,14 +826,14 @@
   {
    "id": "qa-signature-website-creator-021",
    "ai": "signature-website-creator",
-   "subject": "Website creator — live-view editing, a million website options, lock it in",
+   "subject": "Website creator — live-view editing, many website options, lock it in",
    "question": "Build me something in Pages",
    "variants": [
     "Build me soemthing in Pages",
     "Build me something in Pages please?",
     "Build me something in Pages"
    ],
-   "answer": "Order it in one line — \"make me a pages …\" naming the exact thing in Website creator — live-view editing, a million website options, lock it in, your facts or numbers, and what success looks like — and Signature Website Creator builds it immediately, your order is the yes. You get a real ZIP package: requirements, architecture, working subject source, dependencies, install, run, tests, executed test results with timestamp, repair process, and version. Tested only after the runner passes purpose tests; deployed false until published and live-verified. The capability registers persistently on this device so it is reusable next session. Start from an example if you like: make a website plan for a bakery; what pages does a site need; lock it in.",
+   "answer": "Order it in one line — \"make me a pages …\" naming the exact thing in Website creator — live-view editing, many website options, lock it in, your facts or numbers, and what success looks like — and Signature Website Creator builds it immediately, your order is the yes. You get a real ZIP package: requirements, architecture, working subject source, dependencies, install, run, tests, executed test results with timestamp, repair process, and version. Tested only after the runner passes purpose tests; deployed false until published and live-verified. The capability registers persistently on this device so it is reusable next session. Start from an example if you like: make a website plan for a bakery; what pages does a site need; lock it in.",
    "followups": [
     "What can you do?",
     "Can you build something for me here?",
@@ -865,14 +865,14 @@
   {
    "id": "qa-signature-website-creator-022",
    "ai": "signature-website-creator",
-   "subject": "Website creator — live-view editing, a million website options, lock it in",
+   "subject": "Website creator — live-view editing, many website options, lock it in",
    "question": "What does Signature Website Creator cover in Lock in?",
    "variants": [
     "What does Singature Website Creator cover in Lock in?",
     "What does Signature Website Creator cover in Lock in please?",
     "What does Signature Website Creator cover in Lock in?"
    ],
-   "answer": "Lock in is one of the main areas of Signature Website Creator, the 2.0 AI for Website creator — live-view editing, a million website options, lock it in. Website creator — live-view editing, a million website options, lock it in. In Lock in specifically, ask definition questions (typo-tolerant), ask for worked examples, or order a build — a database, generator, calculator where a formula fits, a practice set, or a complete package — and it builds right away with executed purpose tests before any tested claim. Its tool for this is the Website builder. Other areas here are Live view, Templates, Pages, Lock in, Options, Publish, and off-subject work routes to the right ecosystem compartment via the hub at https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/ecosystem/ instead of being faked. Examples: make a website plan for a bakery; what pages does a site need; lock it in.",
+   "answer": "Lock in is one of the main areas of Signature Website Creator, the 2.0 AI for Website creator — live-view editing, many website options, lock it in. Website creator — live-view editing, many website options, lock it in. In Lock in specifically, ask definition questions (typo-tolerant), ask for worked examples, or order a build — a database, generator, calculator where a formula fits, a practice set, or a complete package — and it builds right away with executed purpose tests before any tested claim. Its tool for this is the Website builder. Other areas here are Live view, Templates, Pages, Lock in, Options, Publish, and off-subject work routes to the right ecosystem compartment via the hub at https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/ecosystem/ instead of being faked. Examples: make a website plan for a bakery; what pages does a site need; lock it in.",
    "followups": [
     "What can you do?",
     "Can you build something for me here?",
@@ -908,14 +908,14 @@
   {
    "id": "qa-signature-website-creator-023",
    "ai": "signature-website-creator",
-   "subject": "Website creator — live-view editing, a million website options, lock it in",
+   "subject": "Website creator — live-view editing, many website options, lock it in",
    "question": "Build me something in Lock in",
    "variants": [
     "Build me soemthing in Lock in",
     "Build me something in Lock in please?",
     "Build me something in Lock in"
    ],
-   "answer": "Order it in one line — \"make me a lock in …\" naming the exact thing in Website creator — live-view editing, a million website options, lock it in, your facts or numbers, and what success looks like — and Signature Website Creator builds it immediately, your order is the yes. You get a real ZIP package: requirements, architecture, working subject source, dependencies, install, run, tests, executed test results with timestamp, repair process, and version. Tested only after the runner passes purpose tests; deployed false until published and live-verified. The capability registers persistently on this device so it is reusable next session. Start from an example if you like: make a website plan for a bakery; what pages does a site need; lock it in.",
+   "answer": "Order it in one line — \"make me a lock in …\" naming the exact thing in Website creator — live-view editing, many website options, lock it in, your facts or numbers, and what success looks like — and Signature Website Creator builds it immediately, your order is the yes. You get a real ZIP package: requirements, architecture, working subject source, dependencies, install, run, tests, executed test results with timestamp, repair process, and version. Tested only after the runner passes purpose tests; deployed false until published and live-verified. The capability registers persistently on this device so it is reusable next session. Start from an example if you like: make a website plan for a bakery; what pages does a site need; lock it in.",
    "followups": [
     "What can you do?",
     "Can you build something for me here?",
@@ -947,14 +947,14 @@
   {
    "id": "qa-signature-website-creator-024",
    "ai": "signature-website-creator",
-   "subject": "Website creator — live-view editing, a million website options, lock it in",
+   "subject": "Website creator — live-view editing, many website options, lock it in",
    "question": "What does Signature Website Creator cover in Options?",
    "variants": [
     "What does Singature Website Creator cover in Options?",
     "What does Signature Website Creator cover in Options please?",
     "What does Signature Website Creator cover in Options?"
    ],
-   "answer": "Options is one of the main areas of Signature Website Creator, the 2.0 AI for Website creator — live-view editing, a million website options, lock it in. Website creator — live-view editing, a million website options, lock it in. In Options specifically, ask definition questions (typo-tolerant), ask for worked examples, or order a build — a database, generator, calculator where a formula fits, a practice set, or a complete package — and it builds right away with executed purpose tests before any tested claim. Its tool for this is the Website builder. Other areas here are Live view, Templates, Pages, Lock in, Options, Publish, and off-subject work routes to the right ecosystem compartment via the hub at https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/ecosystem/ instead of being faked. Examples: make a website plan for a bakery; what pages does a site need; lock it in.",
+   "answer": "Options is one of the main areas of Signature Website Creator, the 2.0 AI for Website creator — live-view editing, many website options, lock it in. Website creator — live-view editing, many website options, lock it in. In Options specifically, ask definition questions (typo-tolerant), ask for worked examples, or order a build — a database, generator, calculator where a formula fits, a practice set, or a complete package — and it builds right away with executed purpose tests before any tested claim. Its tool for this is the Website builder. Other areas here are Live view, Templates, Pages, Lock in, Options, Publish, and off-subject work routes to the right ecosystem compartment via the hub at https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/ecosystem/ instead of being faked. Examples: make a website plan for a bakery; what pages does a site need; lock it in.",
    "followups": [
     "What can you do?",
     "Can you build something for me here?",
@@ -990,14 +990,14 @@
   {
    "id": "qa-signature-website-creator-025",
    "ai": "signature-website-creator",
-   "subject": "Website creator — live-view editing, a million website options, lock it in",
+   "subject": "Website creator — live-view editing, many website options, lock it in",
    "question": "Build me something in Options",
    "variants": [
     "Build me soemthing in Options",
     "Build me something in Options please?",
     "Build me something in Options"
    ],
-   "answer": "Order it in one line — \"make me a options …\" naming the exact thing in Website creator — live-view editing, a million website options, lock it in, your facts or numbers, and what success looks like — and Signature Website Creator builds it immediately, your order is the yes. You get a real ZIP package: requirements, architecture, working subject source, dependencies, install, run, tests, executed test results with timestamp, repair process, and version. Tested only after the runner passes purpose tests; deployed false until published and live-verified. The capability registers persistently on this device so it is reusable next session. Start from an example if you like: make a website plan for a bakery; what pages does a site need; lock it in.",
+   "answer": "Order it in one line — \"make me a options …\" naming the exact thing in Website creator — live-view editing, many website options, lock it in, your facts or numbers, and what success looks like — and Signature Website Creator builds it immediately, your order is the yes. You get a real ZIP package: requirements, architecture, working subject source, dependencies, install, run, tests, executed test results with timestamp, repair process, and version. Tested only after the runner passes purpose tests; deployed false until published and live-verified. The capability registers persistently on this device so it is reusable next session. Start from an example if you like: make a website plan for a bakery; what pages does a site need; lock it in.",
    "followups": [
     "What can you do?",
     "Can you build something for me here?",
@@ -1029,14 +1029,14 @@
   {
    "id": "qa-signature-website-creator-026",
    "ai": "signature-website-creator",
-   "subject": "Website creator — live-view editing, a million website options, lock it in",
+   "subject": "Website creator — live-view editing, many website options, lock it in",
    "question": "What does Signature Website Creator cover in Publish?",
    "variants": [
     "What does Singature Website Creator cover in Publish?",
     "What does Signature Website Creator cover in Publish please?",
     "What does Signature Website Creator cover in Publish?"
    ],
-   "answer": "Publish is one of the main areas of Signature Website Creator, the 2.0 AI for Website creator — live-view editing, a million website options, lock it in. Website creator — live-view editing, a million website options, lock it in. In Publish specifically, ask definition questions (typo-tolerant), ask for worked examples, or order a build — a database, generator, calculator where a formula fits, a practice set, or a complete package — and it builds right away with executed purpose tests before any tested claim. Its tool for this is the Website builder. Other areas here are Live view, Templates, Pages, Lock in, Options, Publish, and off-subject work routes to the right ecosystem compartment via the hub at https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/ecosystem/ instead of being faked. Examples: make a website plan for a bakery; what pages does a site need; lock it in.",
+   "answer": "Publish is one of the main areas of Signature Website Creator, the 2.0 AI for Website creator — live-view editing, many website options, lock it in. Website creator — live-view editing, many website options, lock it in. In Publish specifically, ask definition questions (typo-tolerant), ask for worked examples, or order a build — a database, generator, calculator where a formula fits, a practice set, or a complete package — and it builds right away with executed purpose tests before any tested claim. Its tool for this is the Website builder. Other areas here are Live view, Templates, Pages, Lock in, Options, Publish, and off-subject work routes to the right ecosystem compartment via the hub at https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/ecosystem/ instead of being faked. Examples: make a website plan for a bakery; what pages does a site need; lock it in.",
    "followups": [
     "What can you do?",
     "Can you build something for me here?",
@@ -1072,14 +1072,14 @@
   {
    "id": "qa-signature-website-creator-027",
    "ai": "signature-website-creator",
-   "subject": "Website creator — live-view editing, a million website options, lock it in",
+   "subject": "Website creator — live-view editing, many website options, lock it in",
    "question": "Build me something in Publish",
    "variants": [
     "Build me soemthing in Publish",
     "Build me something in Publish please?",
     "Build me something in Publish"
    ],
-   "answer": "Order it in one line — \"make me a publish …\" naming the exact thing in Website creator — live-view editing, a million website options, lock it in, your facts or numbers, and what success looks like — and Signature Website Creator builds it immediately, your order is the yes. You get a real ZIP package: requirements, architecture, working subject source, dependencies, install, run, tests, executed test results with timestamp, repair process, and version. Tested only after the runner passes purpose tests; deployed false until published and live-verified. The capability registers persistently on this device so it is reusable next session. Start from an example if you like: make a website plan for a bakery; what pages does a site need; lock it in.",
+   "answer": "Order it in one line — \"make me a publish …\" naming the exact thing in Website creator — live-view editing, many website options, lock it in, your facts or numbers, and what success looks like — and Signature Website Creator builds it immediately, your order is the yes. You get a real ZIP package: requirements, architecture, working subject source, dependencies, install, run, tests, executed test results with timestamp, repair process, and version. Tested only after the runner passes purpose tests; deployed false until published and live-verified. The capability registers persistently on this device so it is reusable next session. Start from an example if you like: make a website plan for a bakery; what pages does a site need; lock it in.",
    "followups": [
     "What can you do?",
     "Can you build something for me here?",
@@ -1111,14 +1111,14 @@
   {
    "id": "qa-signature-website-creator-028",
    "ai": "signature-website-creator",
-   "subject": "Website creator — live-view editing, a million website options, lock it in",
+   "subject": "Website creator — live-view editing, many website options, lock it in",
    "question": "make a website plan for a bakery",
    "variants": [
     "make a wesbite plan for a bakery",
     "make a website plan for a bakery please?",
     "make a website plan for a bakery"
    ],
-   "answer": "\"make a website plan for a bakery\" is a working example on Signature Website Creator, the 2.0 AI for Website creator — live-view editing, a million website options, lock it in (Website builder). Type it into the chat exactly as written and it runs on this device — no login, free to use. Website creator — live-view editing, a million website options, lock it in. From there, vary the numbers, the subject term, or the build order and it adapts: definitions are typo-tolerant, math shows its work, and direct build orders produce a downloadable ZIP package whose purpose tests execute before any tested claim. Areas covered: Live view, Templates, Pages, Lock in, Options, Publish. If you meant something else, say \"that isn't what I asked\" and it repairs to your correction.",
+   "answer": "\"make a website plan for a bakery\" is a working example on Signature Website Creator, the 2.0 AI for Website creator — live-view editing, many website options, lock it in (Website builder). Type it into the chat exactly as written and it runs on this device — no login, free to use. Website creator — live-view editing, many website options, lock it in. From there, vary the numbers, the subject term, or the build order and it adapts: definitions are typo-tolerant, math shows its work, and direct build orders produce a downloadable ZIP package whose purpose tests execute before any tested claim. Areas covered: Live view, Templates, Pages, Lock in, Options, Publish. If you meant something else, say \"that isn't what I asked\" and it repairs to your correction.",
    "followups": [
     "What can you do?",
     "Can you build something for me here?",
@@ -1152,14 +1152,14 @@
   {
    "id": "qa-signature-website-creator-029",
    "ai": "signature-website-creator",
-   "subject": "Website creator — live-view editing, a million website options, lock it in",
+   "subject": "Website creator — live-view editing, many website options, lock it in",
    "question": "what pages does a site need",
    "variants": [
     "what pages does a site need",
     "what pages does a site need please?",
     "what pages does a site need"
    ],
-   "answer": "\"what pages does a site need\" is a working example on Signature Website Creator, the 2.0 AI for Website creator — live-view editing, a million website options, lock it in (Website builder). Type it into the chat exactly as written and it runs on this device — no login, free to use. Website creator — live-view editing, a million website options, lock it in. From there, vary the numbers, the subject term, or the build order and it adapts: definitions are typo-tolerant, math shows its work, and direct build orders produce a downloadable ZIP package whose purpose tests execute before any tested claim. Areas covered: Live view, Templates, Pages, Lock in, Options, Publish. If you meant something else, say \"that isn't what I asked\" and it repairs to your correction.",
+   "answer": "\"what pages does a site need\" is a working example on Signature Website Creator, the 2.0 AI for Website creator — live-view editing, many website options, lock it in (Website builder). Type it into the chat exactly as written and it runs on this device — no login, free to use. Website creator — live-view editing, many website options, lock it in. From there, vary the numbers, the subject term, or the build order and it adapts: definitions are typo-tolerant, math shows its work, and direct build orders produce a downloadable ZIP package whose purpose tests execute before any tested claim. Areas covered: Live view, Templates, Pages, Lock in, Options, Publish. If you meant something else, say \"that isn't what I asked\" and it repairs to your correction.",
    "followups": [
     "What can you do?",
     "Can you build something for me here?",
@@ -1193,14 +1193,14 @@
   {
    "id": "qa-signature-website-creator-030",
    "ai": "signature-website-creator",
-   "subject": "Website creator — live-view editing, a million website options, lock it in",
+   "subject": "Website creator — live-view editing, many website options, lock it in",
    "question": "lock it in",
    "variants": [
     "lock it in",
     "lock it in please?",
     "lock it in"
    ],
-   "answer": "\"lock it in\" is a working example on Signature Website Creator, the 2.0 AI for Website creator — live-view editing, a million website options, lock it in (Website builder). Type it into the chat exactly as written and it runs on this device — no login, free to use. Website creator — live-view editing, a million website options, lock it in. From there, vary the numbers, the subject term, or the build order and it adapts: definitions are typo-tolerant, math shows its work, and direct build orders produce a downloadable ZIP package whose purpose tests execute before any tested claim. Areas covered: Live view, Templates, Pages, Lock in, Options, Publish. If you meant something else, say \"that isn't what I asked\" and it repairs to your correction.",
+   "answer": "\"lock it in\" is a working example on Signature Website Creator, the 2.0 AI for Website creator — live-view editing, many website options, lock it in (Website builder). Type it into the chat exactly as written and it runs on this device — no login, free to use. Website creator — live-view editing, many website options, lock it in. From there, vary the numbers, the subject term, or the build order and it adapts: definitions are typo-tolerant, math shows its work, and direct build orders produce a downloadable ZIP package whose purpose tests execute before any tested claim. Areas covered: Live view, Templates, Pages, Lock in, Options, Publish. If you meant something else, say \"that isn't what I asked\" and it repairs to your correction.",
    "followups": [
     "What can you do?",
     "Can you build something for me here?",

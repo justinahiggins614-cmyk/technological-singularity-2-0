@@ -1,6 +1,6 @@
 The Signature App Archive 2.0 — accessible plain version
 
-The app archive — over a million generated apps, cataloged and searchable.
+The app archive — generated apps cataloged and searchable (count in the archive catalog).
 
 Free to use. You ask. It builds.
 Tool: App finder. Try: find an app for notes; make an app spec for a timer; how many apps.

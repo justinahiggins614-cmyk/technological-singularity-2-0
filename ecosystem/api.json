@@ -16,7 +16,8 @@
   "existing_2_0_linked_direct": 6,
   "catalog_databases_referenced": 88336,
   "catalog_websites_referenced": 92247,
-  "catalog_records_referenced": 15215211
+  "catalog_records_referenced": 15215211,
+  "snapshot_note": "Catalog counts from verified snapshot 2026-12-21; counts move as it grows."
  },
  "featured": [
   "ELF 2.0 \u2014 Empire (Pre) Law Firm (legal-only)",
@@ -37,5 +38,7 @@
  "search": "Container front door searches by name or task: https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/container/",
  "classics": "Classic sites untouched; 2.0 compartments sit alongside.",
  "master_index": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/container/master-index.json",
- "master_brain": "container brain.js: knows every compartment, search/pull/route, answers with data + link"
+ "master_brain": "container brain.js: knows every compartment, search/pull/route, answers with data + link",
+ "updated": "2026-12-21",
+ "snapshot_date": "2026-12-21"
 }

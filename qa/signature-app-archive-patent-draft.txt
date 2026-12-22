@@ -1,7 +1,7 @@
 The Signature App Archive Q&A DATABASE — SPEC / PATENT DRAFT (draft, not filed, not a granted patent)
 By Anonymous of Peace. Free to use.
 
-Subject: an expandable per-AI question-and-answer database for The app archive — over a million generated apps, cataloged and searchable,
+Subject: an expandable per-AI question-and-answer database for The app archive — generated apps cataloged and searchable (count in the archive catalog),
 with full long answers, question variants including typo forms, follow-up
 questions, sources and provenance on every entry, fuzzy typo-tolerant lookup
 wired into the AI brain before generic fallback, and an on-miss generator that

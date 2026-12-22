@@ -69,5 +69,33 @@ const elfProfile={slug:'elf',name:'ELF 2.0',subject:'legal information',descript
   allowedUrls:['https://justinahiggins614-cmyk.github.io/signature-law-library/']};
 const elfGen=Gen.generateEntry(elfProfile,'How do I organize court paperwork?');
 ok('ELF generated carries general-info disclaimer + validates',/general legal information only/.test(elfGen.answer)&&elfGen.validation.ok,JSON.stringify(elfGen.validation.errors));
+/* checker 20:12 gap1: classic existence, ELF outbound/framing, no duplicated 2.0 names */
+const elfTxtAll=fs.readFileSync(path.join(root,'qa/elf.txt'),'utf8');
+const singTxtAll=fs.readFileSync(path.join(root,'qa/singularity.txt'),'utf8');
+ok('checker2012: ELF Q&A classic exists',!/no classic counterpart/.test(elfTxtAll)&&elfTxtAll.includes('classic site stays live and untouched at https://justinahiggins614-cmyk.github.io/signature-case-'+'advocate/'));
+ok('checker2012: Singularity Q&A classic exists (technological-singularity/)',!/no classic counterpart/.test(singTxtAll)&&singTxtAll.includes('classic site stays live and untouched at https://justinahiggins614-cmyk.github.io/technological-singularity/'));
+ok('checker2012: ELF outbound = Law Library jurisdiction+issue keywords only, no case facts',/only outbound lookup ELF makes is to the Signature Law Library with jurisdiction and issue keywords only/.test(elfTxtAll)&&/never your case facts/.test(elfTxtAll)&&!/Wikipedia/.test(elfTxtAll));
+ok('checker2012: ELF legal framing, no direct-build/database-pair/spec-draft claim',!/direct order builds|database pair|spec draft|builds right away/.test(elfTxtAll)&&/per-send consent/.test(elfTxtAll)&&/legal-only/.test(elfTxtAll));
+ok('checker2012: Singularity direct order builds framing kept',/direct order builds right away/.test(singTxtAll));
+slugs.forEach(slug=>{
+  const txt=fs.readFileSync(path.join(root,'qa',slug+'.txt'),'utf8');
+  ok('checker2012: no duplicated 2.0 name in qa/'+slug+'.txt',!/2\.0 2\.0/.test(txt));
+});
+['signature-anything-maker-2-0','signature-law-library','signature-llama-2','signature-the-ai','maker'].forEach(slug=>{
+  const txt=fs.readFileSync(path.join(root,'qa',slug+'.txt'),'utf8');
+  ok('checker2012: qa/'+slug+' truly no classic, labeled 2.0-only',/no classic counterpart/.test(txt));
+});
+const elfGen2=Gen.generateEntry(elfProfile,'How do I organize court paperwork?');
+ok('checker2012: ELF on-miss generator legal outbound + no build package',/jurisdiction and issue keywords only/.test(elfGen2.answer)&&!/make me a .* package|builds right away/.test(elfGen2.answer)&&/per-send consent/.test(elfGen2.answer));
+/* checker 20:12 gap5/9/10: container registry truth, api/llms/accessible qa links, absolutes */
+const contAcc=fs.readFileSync(path.join(root,'container/accessible.txt'),'utf8');
+ok('checker2012: container accessible Maker/Law no classic, ecosystem homes live',/Signature Anything Maker 2\.0 \[Flagship\] \(Live\)[^\n]*Classic: none — 2\.0 only/.test(contAcc)&&/Signature Law Library \[Flagship\] \(Live\)[^\n]*Classic: none — 2\.0 only/.test(contAcc)&&/Signature Math \[Math & Tools\] \(Live\)/.test(contAcc)&&/Duplicate\/variant note: 148 registry entries cover 143 unique slugs/.test(contAcc));
+const masterIdx=JSON.parse(fs.readFileSync(path.join(root,'container/master-index.json'),'utf8'));
+ok('checker2012: container registry no classic==open',masterIdx.entries.every(e=>!e.classic_url||e.classic_url!==e.open_url));
+const rootApi=JSON.parse(fs.readFileSync(path.join(root,'api.json'),'utf8'));
+ok('checker2012: root api counts/date/qa links',rootApi.free_label==='Free to use'&&rootApi.snapshot&&rootApi.snapshot.databases_main===88336&&rootApi.updated==='2026-12-21'&&/qa\/$/.test(rootApi.qa.index)&&rootApi.qa.databases===44);
+ok('checker2012: llms/accessible mention qa/',/qa\/api\.json/.test(fs.readFileSync(path.join(root,'llms.txt'),'utf8'))&&/qa\/elf\.txt/.test(fs.readFileSync(path.join(root,'accessible.txt'),'utf8')));
+const ecoHub=fs.readFileSync(path.join(root,'ecosystem/index.html'),'utf8');
+ok('checker2012: ecosystem absolutes softened + Spec Anonymous of Peace',!/his original version|over a million generated apps|a million website options|hundreds of thousands of QA-gated/.test(ecoHub)&&/Anonymous of Peace original version/.test(ecoHub)&&/recorded by 2026-11-10/.test(ecoHub));
 console.log('\n'+pass+' pass, '+fail+' fail'+(fails.length?' :: '+fails.join(' | '):''));
 process.exit(fail?1:0);

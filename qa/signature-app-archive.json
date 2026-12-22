@@ -1,7 +1,7 @@
 {
  "ai": "signature-app-archive",
  "name": "The Signature App Archive",
- "subject": "The app archive — over a million generated apps, cataloged and searchable",
+ "subject": "The app archive — generated apps cataloged and searchable (count in the archive catalog)",
  "version": 1,
  "expandable": true,
  "coverage": "Broad likely-question coverage with full long answers, variants, typos, and follow-ups — not literally every question. On a miss, qa/qa-generator.js generates a labeled long answer, validates it, patches it in, persists it, and exports a patch file.",
@@ -10,14 +10,14 @@
   {
    "id": "qa-signature-app-archive-001",
    "ai": "signature-app-archive",
-   "subject": "The app archive — over a million generated apps, cataloged and searchable",
+   "subject": "The app archive — generated apps cataloged and searchable (count in the archive catalog)",
    "question": "What is The Signature App Archive?",
    "variants": [
     "What is The Singature App Archive?",
     "What is The Signature App Archive please?",
     "Explain The Signature App Archive?"
    ],
-   "answer": "The Signature App Archive 2.0 is the subject-focused AI home for The app archive — over a million generated apps, cataloged and searchable. The app archive — over a million generated apps, cataloged and searchable. It is one compartment of the Singularity 2.0 ecosystem: its own subject brain (App finder), its own on-device memory namespace, and no cross-compartment memory, so what you tell it here stays here. You ask, it builds — a direct order builds right away with no extra yes question, and it only asks first when the extra idea is its own suggestion. It is free to use, by Anonymous of Peace. Its main areas are Catalog, Search, Categories, Generated apps, Specs, Downloads. Good first tries: find an app for notes; make an app spec for a timer; how many apps.",
+   "answer": "The Signature App Archive 2.0 is the subject-focused AI home for The app archive — generated apps cataloged and searchable (count in the archive catalog). The app archive — generated apps cataloged and searchable (count in the archive catalog). It is one compartment of the Singularity 2.0 ecosystem: its own subject brain (App finder), its own on-device memory namespace, and no cross-compartment memory, so what you tell it here stays here. You ask, it builds — a direct order builds right away with no extra yes question, and it only asks first when the extra idea is its own suggestion. It is free to use, by Anonymous of Peace. Its main areas are Catalog, Search, Categories, Generated apps, Specs, Downloads. Good first tries: find an app for notes; make an app spec for a timer; how many apps.",
    "followups": [
     "What can you do?",
     "Can you build something for me here?",
@@ -51,14 +51,14 @@
   {
    "id": "qa-signature-app-archive-002",
    "ai": "signature-app-archive",
-   "subject": "The app archive — over a million generated apps, cataloged and searchable",
+   "subject": "The app archive — generated apps cataloged and searchable (count in the archive catalog)",
    "question": "How do I use The Signature App Archive?",
    "variants": [
     "How do I use The Singature App Archive?",
     "How do I use The Signature App Archive please?",
     "How can I use The Signature App Archive?"
    ],
-   "answer": "Using The Signature App Archive is simple: type in the chat box on its page. Ask a question about The app archive — over a million generated apps, cataloged and searchable and it answers from its on-device subject brain and its Q&A database of full long answers, typo-tolerant, before any generic fallback. Give a direct order like \"make me a …\" and it builds a downloadable package right away — your order is the yes. It only asks first when the extra idea is its own. Chat stays on your device in its own memory space; use Clear memory to wipe it. The cloud backend is code-ready, not deployed, with a daily limit that resets tomorrow when connected; the local brain keeps working meanwhile. Examples that work today: find an app for notes; make an app spec for a timer; how many apps.",
+   "answer": "Using The Signature App Archive is simple: type in the chat box on its page. Ask a question about The app archive — generated apps cataloged and searchable (count in the archive catalog) and it answers from its on-device subject brain and its Q&A database of full long answers, typo-tolerant, before any generic fallback. Give a direct order like \"make me a …\" and it builds a downloadable package right away — your order is the yes. It only asks first when the extra idea is its own. Chat stays on your device in its own memory space; use Clear memory to wipe it. The cloud backend is code-ready, not deployed, with a daily limit that resets tomorrow when connected; the local brain keeps working meanwhile. Examples that work today: find an app for notes; make an app spec for a timer; how many apps.",
    "followups": [
     "What can you do?",
     "Can you build something for me here?",
@@ -93,14 +93,14 @@
   {
    "id": "qa-signature-app-archive-003",
    "ai": "signature-app-archive",
-   "subject": "The app archive — over a million generated apps, cataloged and searchable",
+   "subject": "The app archive — generated apps cataloged and searchable (count in the archive catalog)",
    "question": "Can you build something for me here?",
    "variants": [
     "Can you build soemthing for me here?",
     "Can you build something for me here please?",
     "Can you build something for me here?"
    ],
-   "answer": "Yes — building is the point. Tell The Signature App Archive exactly what you want in The app archive — over a million generated apps, cataloged and searchable (\"make me a …\", with the subject, the facts or numbers you have, and what a good result looks like) and it builds straight away, no second yes needed. The package is a local artifact you download: requirements, architecture, working subject source, dependencies, install and run instructions, tests, executed test results, and a repair process, in a real ZIP. Tested means the artifact test runner executed purpose tests and they passed, with results and timestamp recorded — never claimed on creation. Deployed stays false until something is published and verified live. If the build is not what you asked, say \"that isn't what I asked\" and it repairs to your correction.",
+   "answer": "Yes — building is the point. Tell The Signature App Archive exactly what you want in The app archive — generated apps cataloged and searchable (count in the archive catalog) (\"make me a …\", with the subject, the facts or numbers you have, and what a good result looks like) and it builds straight away, no second yes needed. The package is a local artifact you download: requirements, architecture, working subject source, dependencies, install and run instructions, tests, executed test results, and a repair process, in a real ZIP. Tested means the artifact test runner executed purpose tests and they passed, with results and timestamp recorded — never claimed on creation. Deployed stays false until something is published and verified live. If the build is not what you asked, say \"that isn't what I asked\" and it repairs to your correction.",
    "followups": [
     "What can you do?",
     "Can you build something for me here?",
@@ -135,14 +135,14 @@
   {
    "id": "qa-signature-app-archive-004",
    "ai": "signature-app-archive",
-   "subject": "The app archive — over a million generated apps, cataloged and searchable",
+   "subject": "The app archive — generated apps cataloged and searchable (count in the archive catalog)",
    "question": "What are your limits?",
    "variants": [
     "What are your liimts?",
     "What are your limits please?",
     "What are your limits?"
    ],
-   "answer": "Honest limits for The Signature App Archive: today it is a local subject brain on your device — fuzzy intent matching, context memory, deterministic tools, this Q&A database, and an on-miss Q&A generator — not a cloud language model, and no claim of consciousness or self-awareness is made. It covers The app archive — over a million generated apps, cataloged and searchable deeply (Catalog, Search, Categories, Generated apps, Specs, Downloads) and routes off-subject work to the right ecosystem compartment instead of faking expertise. Coverage is broad likely-question coverage, not literally every question; on a miss it generates a labeled long answer, validates it, and patches it into this database so the next ask hits pre-made. Signature Math — deterministic, proven by executed tests. It either works or it doesn't. Test it.",
+   "answer": "Honest limits for The Signature App Archive: today it is a local subject brain on your device — fuzzy intent matching, context memory, deterministic tools, this Q&A database, and an on-miss Q&A generator — not a cloud language model, and no claim of consciousness or self-awareness is made. It covers The app archive — generated apps cataloged and searchable (count in the archive catalog) deeply (Catalog, Search, Categories, Generated apps, Specs, Downloads) and routes off-subject work to the right ecosystem compartment instead of faking expertise. Coverage is broad likely-question coverage, not literally every question; on a miss it generates a labeled long answer, validates it, and patches it into this database so the next ask hits pre-made. Signature Math — deterministic, proven by executed tests. It either works or it doesn't. Test it.",
    "followups": [
     "What can you do?",
     "Can you build something for me here?",
@@ -175,7 +175,7 @@
   {
    "id": "qa-signature-app-archive-005",
    "ai": "signature-app-archive",
-   "subject": "The app archive — over a million generated apps, cataloged and searchable",
+   "subject": "The app archive — generated apps cataloged and searchable (count in the archive catalog)",
    "question": "Is my chat private here?",
    "variants": [
     "Is my chat prviate here?",
@@ -214,14 +214,14 @@
   {
    "id": "qa-signature-app-archive-006",
    "ai": "signature-app-archive",
-   "subject": "The app archive — over a million generated apps, cataloged and searchable",
+   "subject": "The app archive — generated apps cataloged and searchable (count in the archive catalog)",
    "question": "How is 2.0 different from the classic site?",
    "variants": [
     "How is 2.0 different from the classic site?",
     "How is 2.0 different from the classic site please?",
     "How is 2.0 different from the classic site?"
    ],
-   "answer": "The Signature App Archive 2.0 is the redone Level 2 home inside the Singularity 2.0 ecosystem, customized to The app archive — over a million generated apps, cataloged and searchable with its own brain (App finder), database pair, generator, accessible plain version, and spec draft. The classic site stays live and untouched at https://justinahiggins614-cmyk.github.io/signature-app-archive/ — this 2.0 home is separate, and nothing here replaces or edits the classic. The ecosystem hub at https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/ecosystem/ routes orders to the right compartment, and Singularity 2.0 itself is at https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/. Response, artifact, tested, and deployed stay separate labels everywhere: a built package is not called tested until purpose tests execute and pass, and nothing is called deployed without a live check.",
+   "answer": "The Signature App Archive 2.0 is the redone Level 2 home inside the Singularity 2.0 ecosystem, customized to The app archive — generated apps cataloged and searchable (count in the archive catalog) with its own brain (App finder), database pair, generator, accessible plain version, and spec draft. The classic site stays live and untouched at https://justinahiggins614-cmyk.github.io/signature-app-archive/ — this 2.0 home is separate, and nothing here replaces or edits the classic. The ecosystem hub at https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/ecosystem/ routes orders to the right compartment, and Singularity 2.0 itself is at https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/. Response, artifact, tested, and deployed stay separate labels everywhere: a built package is not called tested until purpose tests execute and pass, and nothing is called deployed without a live check.",
    "followups": [
     "What can you do?",
     "Can you build something for me here?",
@@ -256,14 +256,14 @@
   {
    "id": "qa-signature-app-archive-007",
    "ai": "signature-app-archive",
-   "subject": "The app archive — over a million generated apps, cataloged and searchable",
+   "subject": "The app archive — generated apps cataloged and searchable (count in the archive catalog)",
    "question": "What databases and files does this compartment have?",
    "variants": [
     "What daatbases and files does this compartment have?",
     "What databases and files does this compartment have please?",
     "What databases and files does this compartment have?"
    ],
-   "answer": "The Signature App Archive carries a complete set: this 2.0 website, an accessible plain version (accessible.txt), a subject AI brain in the page, a database pair (database.json main records and database-signature.json Signature edition, labeled separately and never blended silently), a generator (generator.py) that expands the records, a spec draft (spec-draft.txt — a draft, not filed, not a granted patent), and now this Q&A database of full long answers. Records are starter seed records, expandable toward infinity by the generator; public-source and Signature editions stay labeled. Ask \"make a database of …\" inside The app archive — over a million generated apps, cataloged and searchable and it builds a new one as a downloadable, tested package.",
+   "answer": "The Signature App Archive carries a complete set: this 2.0 website, an accessible plain version (accessible.txt), a subject AI brain in the page, a database pair (database.json main records and database-signature.json Signature edition, labeled separately and never blended silently), a generator (generator.py) that expands the records, a spec draft (spec-draft.txt — a draft, not filed, not a granted patent), and now this Q&A database of full long answers. Records are starter seed records, expandable toward infinity by the generator; public-source and Signature editions stay labeled. Ask \"make a database of …\" inside The app archive — generated apps cataloged and searchable (count in the archive catalog) and it builds a new one as a downloadable, tested package.",
    "followups": [
     "What can you do?",
     "Can you build something for me here?",
@@ -300,7 +300,7 @@
   {
    "id": "qa-signature-app-archive-008",
    "ai": "signature-app-archive",
-   "subject": "The app archive — over a million generated apps, cataloged and searchable",
+   "subject": "The app archive — generated apps cataloged and searchable (count in the archive catalog)",
    "question": "Does it cost anything?",
    "variants": [
     "Does it cost antyhing?",
@@ -339,7 +339,7 @@
   {
    "id": "qa-signature-app-archive-009",
    "ai": "signature-app-archive",
-   "subject": "The app archive — over a million generated apps, cataloged and searchable",
+   "subject": "The app archive — generated apps cataloged and searchable (count in the archive catalog)",
    "question": "What if you get it wrong?",
    "variants": [
     "What if you get it wrnog?",
@@ -379,7 +379,7 @@
   {
    "id": "qa-signature-app-archive-010",
    "ai": "signature-app-archive",
-   "subject": "The app archive — over a million generated apps, cataloged and searchable",
+   "subject": "The app archive — generated apps cataloged and searchable (count in the archive catalog)",
    "question": "Where do your answers come from?",
    "variants": [
     "Where do your anwsers come from?",
@@ -420,14 +420,14 @@
   {
    "id": "qa-signature-app-archive-011",
    "ai": "signature-app-archive",
-   "subject": "The app archive — over a million generated apps, cataloged and searchable",
+   "subject": "The app archive — generated apps cataloged and searchable (count in the archive catalog)",
    "question": "What can you do?",
    "variants": [
     "What can you do?",
     "What can you do please?",
     "What can you do?"
    ],
-   "answer": "Using The Signature App Archive is simple: type in the chat box on its page. Ask a question about The app archive — over a million generated apps, cataloged and searchable and it answers from its on-device subject brain and its Q&A database of full long answers, typo-tolerant, before any generic fallback. Give a direct order like \"make me a …\" and it builds a downloadable package right away — your order is the yes. It only asks first when the extra idea is its own. Chat stays on your device in its own memory space; use Clear memory to wipe it. The cloud backend is code-ready, not deployed, with a daily limit that resets tomorrow when connected; the local brain keeps working meanwhile. Examples that work today: find an app for notes; make an app spec for a timer; how many apps.",
+   "answer": "Using The Signature App Archive is simple: type in the chat box on its page. Ask a question about The app archive — generated apps cataloged and searchable (count in the archive catalog) and it answers from its on-device subject brain and its Q&A database of full long answers, typo-tolerant, before any generic fallback. Give a direct order like \"make me a …\" and it builds a downloadable package right away — your order is the yes. It only asks first when the extra idea is its own. Chat stays on your device in its own memory space; use Clear memory to wipe it. The cloud backend is code-ready, not deployed, with a daily limit that resets tomorrow when connected; the local brain keeps working meanwhile. Examples that work today: find an app for notes; make an app spec for a timer; how many apps.",
    "followups": [
     "What can you do?",
     "Can you build something for me here?",
@@ -459,14 +459,14 @@
   {
    "id": "qa-signature-app-archive-012",
    "ai": "signature-app-archive",
-   "subject": "The app archive — over a million generated apps, cataloged and searchable",
+   "subject": "The app archive — generated apps cataloged and searchable (count in the archive catalog)",
    "question": "Who made this?",
    "variants": [
     "Who made this?",
     "Who made this please?",
     "Who made this?"
    ],
-   "answer": "These works are by Anonymous of Peace. Free to use. The Signature App Archive 2.0 is one compartment of the Singularity 2.0 ecosystem (https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/ecosystem/), coordinated by the Singularity 2.0 secretary at https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/. The app archive — over a million generated apps, cataloged and searchable. Its subject brain is the App finder, its areas are Catalog, Search, Categories, Generated apps, Specs, Downloads, and direct orders build right away — you ask, it builds.",
+   "answer": "These works are by Anonymous of Peace. Free to use. The Signature App Archive 2.0 is one compartment of the Singularity 2.0 ecosystem (https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/ecosystem/), coordinated by the Singularity 2.0 secretary at https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/. The app archive — generated apps cataloged and searchable (count in the archive catalog). Its subject brain is the App finder, its areas are Catalog, Search, Categories, Generated apps, Specs, Downloads, and direct orders build right away — you ask, it builds.",
    "followups": [
     "What can you do?",
     "Can you build something for me here?",
@@ -498,14 +498,14 @@
   {
    "id": "qa-signature-app-archive-013",
    "ai": "signature-app-archive",
-   "subject": "The app archive — over a million generated apps, cataloged and searchable",
+   "subject": "The app archive — generated apps cataloged and searchable (count in the archive catalog)",
    "question": "Are you a real AI or a cloud model?",
    "variants": [
     "Are you a real AI or a cloud moedl?",
     "Are you a real AI or a cloud model please?",
     "Are you a real AI or a cloud model?"
    ],
-   "answer": "Honest limits for The Signature App Archive: today it is a local subject brain on your device — fuzzy intent matching, context memory, deterministic tools, this Q&A database, and an on-miss Q&A generator — not a cloud language model, and no claim of consciousness or self-awareness is made. It covers The app archive — over a million generated apps, cataloged and searchable deeply (Catalog, Search, Categories, Generated apps, Specs, Downloads) and routes off-subject work to the right ecosystem compartment instead of faking expertise. Coverage is broad likely-question coverage, not literally every question; on a miss it generates a labeled long answer, validates it, and patches it into this database so the next ask hits pre-made. Signature Math — deterministic, proven by executed tests. It either works or it doesn't. Test it.",
+   "answer": "Honest limits for The Signature App Archive: today it is a local subject brain on your device — fuzzy intent matching, context memory, deterministic tools, this Q&A database, and an on-miss Q&A generator — not a cloud language model, and no claim of consciousness or self-awareness is made. It covers The app archive — generated apps cataloged and searchable (count in the archive catalog) deeply (Catalog, Search, Categories, Generated apps, Specs, Downloads) and routes off-subject work to the right ecosystem compartment instead of faking expertise. Coverage is broad likely-question coverage, not literally every question; on a miss it generates a labeled long answer, validates it, and patches it into this database so the next ask hits pre-made. Signature Math — deterministic, proven by executed tests. It either works or it doesn't. Test it.",
    "followups": [
     "What can you do?",
     "Can you build something for me here?",
@@ -539,14 +539,14 @@
   {
    "id": "qa-signature-app-archive-014",
    "ai": "signature-app-archive",
-   "subject": "The app archive — over a million generated apps, cataloged and searchable",
+   "subject": "The app archive — generated apps cataloged and searchable (count in the archive catalog)",
    "question": "How do I clear my memory here?",
    "variants": [
     "How do I clear my meomry here?",
     "How do I clear my memory here please?",
     "How can I clear my memory here?"
    ],
-   "answer": "Use the Clear memory button on the The Signature App Archive page. It wipes this compartment's own localStorage memory space on this device — chat history and thread state for The app archive — over a million generated apps, cataloged and searchable only, nothing else, and nothing on any server because nothing was sent there. localStorage is not encrypted, so clearing on a shared device is the right habit. After clearing, the brain starts fresh; this Q&A database and the subject tools are unaffected.",
+   "answer": "Use the Clear memory button on the The Signature App Archive page. It wipes this compartment's own localStorage memory space on this device — chat history and thread state for The app archive — generated apps cataloged and searchable (count in the archive catalog) only, nothing else, and nothing on any server because nothing was sent there. localStorage is not encrypted, so clearing on a shared device is the right habit. After clearing, the brain starts fresh; this Q&A database and the subject tools are unaffected.",
    "followups": [
     "What can you do?",
     "Can you build something for me here?",
@@ -579,14 +579,14 @@
   {
    "id": "qa-signature-app-archive-015",
    "ai": "signature-app-archive",
-   "subject": "The app archive — over a million generated apps, cataloged and searchable",
+   "subject": "The app archive — generated apps cataloged and searchable (count in the archive catalog)",
    "question": "What should I try first?",
    "variants": [
     "What shuold I try first?",
     "What should I try first please?",
     "What should I try first?"
    ],
-   "answer": "Try these on The Signature App Archive, in order: find an app for notes; make an app spec for a timer; how many apps. Then ask \"what is …\" about any term in Catalog, Search, Categories, Generated apps, Specs, Downloads (typos are okay), and finish with a direct build order in The app archive — over a million generated apps, cataloged and searchable to see the full loop: understand, research with scrubbed keywords, build a subject package, execute purpose tests, download the ZIP, register the capability for reuse. If an answer misses, the Q&A generator creates a labeled long answer and patches it in, so the next ask hits pre-made.",
+   "answer": "Try these on The Signature App Archive, in order: find an app for notes; make an app spec for a timer; how many apps. Then ask \"what is …\" about any term in Catalog, Search, Categories, Generated apps, Specs, Downloads (typos are okay), and finish with a direct build order in The app archive — generated apps cataloged and searchable (count in the archive catalog) to see the full loop: understand, research with scrubbed keywords, build a subject package, execute purpose tests, download the ZIP, register the capability for reuse. If an answer misses, the Q&A generator creates a labeled long answer and patches it in, so the next ask hits pre-made.",
    "followups": [
     "What can you do?",
     "Can you build something for me here?",
@@ -619,14 +619,14 @@
   {
    "id": "qa-signature-app-archive-016",
    "ai": "signature-app-archive",
-   "subject": "The app archive — over a million generated apps, cataloged and searchable",
+   "subject": "The app archive — generated apps cataloged and searchable (count in the archive catalog)",
    "question": "What does The Signature App Archive cover in Catalog?",
    "variants": [
     "What does The Singature App Archive cover in Catalog?",
     "What does The Signature App Archive cover in Catalog please?",
     "What does The Signature App Archive cover in Catalog?"
    ],
-   "answer": "Catalog is one of the main areas of The Signature App Archive, the 2.0 AI for The app archive — over a million generated apps, cataloged and searchable. The app archive — over a million generated apps, cataloged and searchable. In Catalog specifically, ask definition questions (typo-tolerant), ask for worked examples, or order a build — a database, generator, calculator where a formula fits, a practice set, or a complete package — and it builds right away with executed purpose tests before any tested claim. Its tool for this is the App finder. Other areas here are Catalog, Search, Categories, Generated apps, Specs, Downloads, and off-subject work routes to the right ecosystem compartment via the hub at https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/ecosystem/ instead of being faked. Examples: find an app for notes; make an app spec for a timer; how many apps.",
+   "answer": "Catalog is one of the main areas of The Signature App Archive, the 2.0 AI for The app archive — generated apps cataloged and searchable (count in the archive catalog). The app archive — generated apps cataloged and searchable (count in the archive catalog). In Catalog specifically, ask definition questions (typo-tolerant), ask for worked examples, or order a build — a database, generator, calculator where a formula fits, a practice set, or a complete package — and it builds right away with executed purpose tests before any tested claim. Its tool for this is the App finder. Other areas here are Catalog, Search, Categories, Generated apps, Specs, Downloads, and off-subject work routes to the right ecosystem compartment via the hub at https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/ecosystem/ instead of being faked. Examples: find an app for notes; make an app spec for a timer; how many apps.",
    "followups": [
     "What can you do?",
     "Can you build something for me here?",
@@ -663,14 +663,14 @@
   {
    "id": "qa-signature-app-archive-017",
    "ai": "signature-app-archive",
-   "subject": "The app archive — over a million generated apps, cataloged and searchable",
+   "subject": "The app archive — generated apps cataloged and searchable (count in the archive catalog)",
    "question": "Build me something in Catalog",
    "variants": [
     "Build me soemthing in Catalog",
     "Build me something in Catalog please?",
     "Build me something in Catalog"
    ],
-   "answer": "Order it in one line — \"make me a catalog …\" naming the exact thing in The app archive — over a million generated apps, cataloged and searchable, your facts or numbers, and what success looks like — and The Signature App Archive builds it immediately, your order is the yes. You get a real ZIP package: requirements, architecture, working subject source, dependencies, install, run, tests, executed test results with timestamp, repair process, and version. Tested only after the runner passes purpose tests; deployed false until published and live-verified. The capability registers persistently on this device so it is reusable next session. Start from an example if you like: find an app for notes; make an app spec for a timer; how many apps.",
+   "answer": "Order it in one line — \"make me a catalog …\" naming the exact thing in The app archive — generated apps cataloged and searchable (count in the archive catalog), your facts or numbers, and what success looks like — and The Signature App Archive builds it immediately, your order is the yes. You get a real ZIP package: requirements, architecture, working subject source, dependencies, install, run, tests, executed test results with timestamp, repair process, and version. Tested only after the runner passes purpose tests; deployed false until published and live-verified. The capability registers persistently on this device so it is reusable next session. Start from an example if you like: find an app for notes; make an app spec for a timer; how many apps.",
    "followups": [
     "What can you do?",
     "Can you build something for me here?",
@@ -702,14 +702,14 @@
   {
    "id": "qa-signature-app-archive-018",
    "ai": "signature-app-archive",
-   "subject": "The app archive — over a million generated apps, cataloged and searchable",
+   "subject": "The app archive — generated apps cataloged and searchable (count in the archive catalog)",
    "question": "What does The Signature App Archive cover in Search?",
    "variants": [
     "What does The Singature App Archive cover in Search?",
     "What does The Signature App Archive cover in Search please?",
     "What does The Signature App Archive cover in Search?"
    ],
-   "answer": "Search is one of the main areas of The Signature App Archive, the 2.0 AI for The app archive — over a million generated apps, cataloged and searchable. The app archive — over a million generated apps, cataloged and searchable. In Search specifically, ask definition questions (typo-tolerant), ask for worked examples, or order a build — a database, generator, calculator where a formula fits, a practice set, or a complete package — and it builds right away with executed purpose tests before any tested claim. Its tool for this is the App finder. Other areas here are Catalog, Search, Categories, Generated apps, Specs, Downloads, and off-subject work routes to the right ecosystem compartment via the hub at https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/ecosystem/ instead of being faked. Examples: find an app for notes; make an app spec for a timer; how many apps.",
+   "answer": "Search is one of the main areas of The Signature App Archive, the 2.0 AI for The app archive — generated apps cataloged and searchable (count in the archive catalog). The app archive — generated apps cataloged and searchable (count in the archive catalog). In Search specifically, ask definition questions (typo-tolerant), ask for worked examples, or order a build — a database, generator, calculator where a formula fits, a practice set, or a complete package — and it builds right away with executed purpose tests before any tested claim. Its tool for this is the App finder. Other areas here are Catalog, Search, Categories, Generated apps, Specs, Downloads, and off-subject work routes to the right ecosystem compartment via the hub at https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/ecosystem/ instead of being faked. Examples: find an app for notes; make an app spec for a timer; how many apps.",
    "followups": [
     "What can you do?",
     "Can you build something for me here?",
@@ -746,14 +746,14 @@
   {
    "id": "qa-signature-app-archive-019",
    "ai": "signature-app-archive",
-   "subject": "The app archive — over a million generated apps, cataloged and searchable",
+   "subject": "The app archive — generated apps cataloged and searchable (count in the archive catalog)",
    "question": "Build me something in Search",
    "variants": [
     "Build me soemthing in Search",
     "Build me something in Search please?",
     "Build me something in Search"
    ],
-   "answer": "Order it in one line — \"make me a search …\" naming the exact thing in The app archive — over a million generated apps, cataloged and searchable, your facts or numbers, and what success looks like — and The Signature App Archive builds it immediately, your order is the yes. You get a real ZIP package: requirements, architecture, working subject source, dependencies, install, run, tests, executed test results with timestamp, repair process, and version. Tested only after the runner passes purpose tests; deployed false until published and live-verified. The capability registers persistently on this device so it is reusable next session. Start from an example if you like: find an app for notes; make an app spec for a timer; how many apps.",
+   "answer": "Order it in one line — \"make me a search …\" naming the exact thing in The app archive — generated apps cataloged and searchable (count in the archive catalog), your facts or numbers, and what success looks like — and The Signature App Archive builds it immediately, your order is the yes. You get a real ZIP package: requirements, architecture, working subject source, dependencies, install, run, tests, executed test results with timestamp, repair process, and version. Tested only after the runner passes purpose tests; deployed false until published and live-verified. The capability registers persistently on this device so it is reusable next session. Start from an example if you like: find an app for notes; make an app spec for a timer; how many apps.",
    "followups": [
     "What can you do?",
     "Can you build something for me here?",
@@ -785,14 +785,14 @@
   {
    "id": "qa-signature-app-archive-020",
    "ai": "signature-app-archive",
-   "subject": "The app archive — over a million generated apps, cataloged and searchable",
+   "subject": "The app archive — generated apps cataloged and searchable (count in the archive catalog)",
    "question": "What does The Signature App Archive cover in Categories?",
    "variants": [
     "What does The Singature App Archive cover in Categories?",
     "What does The Signature App Archive cover in Categories please?",
     "What does The Signature App Archive cover in Categories?"
    ],
-   "answer": "Categories is one of the main areas of The Signature App Archive, the 2.0 AI for The app archive — over a million generated apps, cataloged and searchable. The app archive — over a million generated apps, cataloged and searchable. In Categories specifically, ask definition questions (typo-tolerant), ask for worked examples, or order a build — a database, generator, calculator where a formula fits, a practice set, or a complete package — and it builds right away with executed purpose tests before any tested claim. Its tool for this is the App finder. Other areas here are Catalog, Search, Categories, Generated apps, Specs, Downloads, and off-subject work routes to the right ecosystem compartment via the hub at https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/ecosystem/ instead of being faked. Examples: find an app for notes; make an app spec for a timer; how many apps.",
+   "answer": "Categories is one of the main areas of The Signature App Archive, the 2.0 AI for The app archive — generated apps cataloged and searchable (count in the archive catalog). The app archive — generated apps cataloged and searchable (count in the archive catalog). In Categories specifically, ask definition questions (typo-tolerant), ask for worked examples, or order a build — a database, generator, calculator where a formula fits, a practice set, or a complete package — and it builds right away with executed purpose tests before any tested claim. Its tool for this is the App finder. Other areas here are Catalog, Search, Categories, Generated apps, Specs, Downloads, and off-subject work routes to the right ecosystem compartment via the hub at https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/ecosystem/ instead of being faked. Examples: find an app for notes; make an app spec for a timer; how many apps.",
    "followups": [
     "What can you do?",
     "Can you build something for me here?",
@@ -829,14 +829,14 @@
   {
    "id": "qa-signature-app-archive-021",
    "ai": "signature-app-archive",
-   "subject": "The app archive — over a million generated apps, cataloged and searchable",
+   "subject": "The app archive — generated apps cataloged and searchable (count in the archive catalog)",
    "question": "Build me something in Categories",
    "variants": [
     "Build me soemthing in Categories",
     "Build me something in Categories please?",
     "Build me something in Categories"
    ],
-   "answer": "Order it in one line — \"make me a categories …\" naming the exact thing in The app archive — over a million generated apps, cataloged and searchable, your facts or numbers, and what success looks like — and The Signature App Archive builds it immediately, your order is the yes. You get a real ZIP package: requirements, architecture, working subject source, dependencies, install, run, tests, executed test results with timestamp, repair process, and version. Tested only after the runner passes purpose tests; deployed false until published and live-verified. The capability registers persistently on this device so it is reusable next session. Start from an example if you like: find an app for notes; make an app spec for a timer; how many apps.",
+   "answer": "Order it in one line — \"make me a categories …\" naming the exact thing in The app archive — generated apps cataloged and searchable (count in the archive catalog), your facts or numbers, and what success looks like — and The Signature App Archive builds it immediately, your order is the yes. You get a real ZIP package: requirements, architecture, working subject source, dependencies, install, run, tests, executed test results with timestamp, repair process, and version. Tested only after the runner passes purpose tests; deployed false until published and live-verified. The capability registers persistently on this device so it is reusable next session. Start from an example if you like: find an app for notes; make an app spec for a timer; how many apps.",
    "followups": [
     "What can you do?",
     "Can you build something for me here?",
@@ -868,14 +868,14 @@
   {
    "id": "qa-signature-app-archive-022",
    "ai": "signature-app-archive",
-   "subject": "The app archive — over a million generated apps, cataloged and searchable",
+   "subject": "The app archive — generated apps cataloged and searchable (count in the archive catalog)",
    "question": "What does The Signature App Archive cover in Generated apps?",
    "variants": [
     "What does The Singature App Archive cover in Generated apps?",
     "What does The Signature App Archive cover in Generated apps please?",
     "What does The Signature App Archive cover in Generated apps?"
    ],
-   "answer": "Generated apps is one of the main areas of The Signature App Archive, the 2.0 AI for The app archive — over a million generated apps, cataloged and searchable. The app archive — over a million generated apps, cataloged and searchable. In Generated apps specifically, ask definition questions (typo-tolerant), ask for worked examples, or order a build — a database, generator, calculator where a formula fits, a practice set, or a complete package — and it builds right away with executed purpose tests before any tested claim. Its tool for this is the App finder. Other areas here are Catalog, Search, Categories, Generated apps, Specs, Downloads, and off-subject work routes to the right ecosystem compartment via the hub at https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/ecosystem/ instead of being faked. Examples: find an app for notes; make an app spec for a timer; how many apps.",
+   "answer": "Generated apps is one of the main areas of The Signature App Archive, the 2.0 AI for The app archive — generated apps cataloged and searchable (count in the archive catalog). The app archive — generated apps cataloged and searchable (count in the archive catalog). In Generated apps specifically, ask definition questions (typo-tolerant), ask for worked examples, or order a build — a database, generator, calculator where a formula fits, a practice set, or a complete package — and it builds right away with executed purpose tests before any tested claim. Its tool for this is the App finder. Other areas here are Catalog, Search, Categories, Generated apps, Specs, Downloads, and off-subject work routes to the right ecosystem compartment via the hub at https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/ecosystem/ instead of being faked. Examples: find an app for notes; make an app spec for a timer; how many apps.",
    "followups": [
     "What can you do?",
     "Can you build something for me here?",
@@ -913,14 +913,14 @@
   {
    "id": "qa-signature-app-archive-023",
    "ai": "signature-app-archive",
-   "subject": "The app archive — over a million generated apps, cataloged and searchable",
+   "subject": "The app archive — generated apps cataloged and searchable (count in the archive catalog)",
    "question": "Build me something in Generated apps",
    "variants": [
     "Build me soemthing in Generated apps",
     "Build me something in Generated apps please?",
     "Build me something in Generated apps"
    ],
-   "answer": "Order it in one line — \"make me a generated apps …\" naming the exact thing in The app archive — over a million generated apps, cataloged and searchable, your facts or numbers, and what success looks like — and The Signature App Archive builds it immediately, your order is the yes. You get a real ZIP package: requirements, architecture, working subject source, dependencies, install, run, tests, executed test results with timestamp, repair process, and version. Tested only after the runner passes purpose tests; deployed false until published and live-verified. The capability registers persistently on this device so it is reusable next session. Start from an example if you like: find an app for notes; make an app spec for a timer; how many apps.",
+   "answer": "Order it in one line — \"make me a generated apps …\" naming the exact thing in The app archive — generated apps cataloged and searchable (count in the archive catalog), your facts or numbers, and what success looks like — and The Signature App Archive builds it immediately, your order is the yes. You get a real ZIP package: requirements, architecture, working subject source, dependencies, install, run, tests, executed test results with timestamp, repair process, and version. Tested only after the runner passes purpose tests; deployed false until published and live-verified. The capability registers persistently on this device so it is reusable next session. Start from an example if you like: find an app for notes; make an app spec for a timer; how many apps.",
    "followups": [
     "What can you do?",
     "Can you build something for me here?",
@@ -953,14 +953,14 @@
   {
    "id": "qa-signature-app-archive-024",
    "ai": "signature-app-archive",
-   "subject": "The app archive — over a million generated apps, cataloged and searchable",
+   "subject": "The app archive — generated apps cataloged and searchable (count in the archive catalog)",
    "question": "What does The Signature App Archive cover in Specs?",
    "variants": [
     "What does The Singature App Archive cover in Specs?",
     "What does The Signature App Archive cover in Specs please?",
     "What does The Signature App Archive cover in Specs?"
    ],
-   "answer": "Specs is one of the main areas of The Signature App Archive, the 2.0 AI for The app archive — over a million generated apps, cataloged and searchable. The app archive — over a million generated apps, cataloged and searchable. In Specs specifically, ask definition questions (typo-tolerant), ask for worked examples, or order a build — a database, generator, calculator where a formula fits, a practice set, or a complete package — and it builds right away with executed purpose tests before any tested claim. Its tool for this is the App finder. Other areas here are Catalog, Search, Categories, Generated apps, Specs, Downloads, and off-subject work routes to the right ecosystem compartment via the hub at https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/ecosystem/ instead of being faked. Examples: find an app for notes; make an app spec for a timer; how many apps.",
+   "answer": "Specs is one of the main areas of The Signature App Archive, the 2.0 AI for The app archive — generated apps cataloged and searchable (count in the archive catalog). The app archive — generated apps cataloged and searchable (count in the archive catalog). In Specs specifically, ask definition questions (typo-tolerant), ask for worked examples, or order a build — a database, generator, calculator where a formula fits, a practice set, or a complete package — and it builds right away with executed purpose tests before any tested claim. Its tool for this is the App finder. Other areas here are Catalog, Search, Categories, Generated apps, Specs, Downloads, and off-subject work routes to the right ecosystem compartment via the hub at https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/ecosystem/ instead of being faked. Examples: find an app for notes; make an app spec for a timer; how many apps.",
    "followups": [
     "What can you do?",
     "Can you build something for me here?",
@@ -997,14 +997,14 @@
   {
    "id": "qa-signature-app-archive-025",
    "ai": "signature-app-archive",
-   "subject": "The app archive — over a million generated apps, cataloged and searchable",
+   "subject": "The app archive — generated apps cataloged and searchable (count in the archive catalog)",
    "question": "Build me something in Specs",
    "variants": [
     "Build me soemthing in Specs",
     "Build me something in Specs please?",
     "Build me something in Specs"
    ],
-   "answer": "Order it in one line — \"make me a specs …\" naming the exact thing in The app archive — over a million generated apps, cataloged and searchable, your facts or numbers, and what success looks like — and The Signature App Archive builds it immediately, your order is the yes. You get a real ZIP package: requirements, architecture, working subject source, dependencies, install, run, tests, executed test results with timestamp, repair process, and version. Tested only after the runner passes purpose tests; deployed false until published and live-verified. The capability registers persistently on this device so it is reusable next session. Start from an example if you like: find an app for notes; make an app spec for a timer; how many apps.",
+   "answer": "Order it in one line — \"make me a specs …\" naming the exact thing in The app archive — generated apps cataloged and searchable (count in the archive catalog), your facts or numbers, and what success looks like — and The Signature App Archive builds it immediately, your order is the yes. You get a real ZIP package: requirements, architecture, working subject source, dependencies, install, run, tests, executed test results with timestamp, repair process, and version. Tested only after the runner passes purpose tests; deployed false until published and live-verified. The capability registers persistently on this device so it is reusable next session. Start from an example if you like: find an app for notes; make an app spec for a timer; how many apps.",
    "followups": [
     "What can you do?",
     "Can you build something for me here?",
@@ -1036,14 +1036,14 @@
   {
    "id": "qa-signature-app-archive-026",
    "ai": "signature-app-archive",
-   "subject": "The app archive — over a million generated apps, cataloged and searchable",
+   "subject": "The app archive — generated apps cataloged and searchable (count in the archive catalog)",
    "question": "What does The Signature App Archive cover in Downloads?",
    "variants": [
     "What does The Singature App Archive cover in Downloads?",
     "What does The Signature App Archive cover in Downloads please?",
     "What does The Signature App Archive cover in Downloads?"
    ],
-   "answer": "Downloads is one of the main areas of The Signature App Archive, the 2.0 AI for The app archive — over a million generated apps, cataloged and searchable. The app archive — over a million generated apps, cataloged and searchable. In Downloads specifically, ask definition questions (typo-tolerant), ask for worked examples, or order a build — a database, generator, calculator where a formula fits, a practice set, or a complete package — and it builds right away with executed purpose tests before any tested claim. Its tool for this is the App finder. Other areas here are Catalog, Search, Categories, Generated apps, Specs, Downloads, and off-subject work routes to the right ecosystem compartment via the hub at https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/ecosystem/ instead of being faked. Examples: find an app for notes; make an app spec for a timer; how many apps.",
+   "answer": "Downloads is one of the main areas of The Signature App Archive, the 2.0 AI for The app archive — generated apps cataloged and searchable (count in the archive catalog). The app archive — generated apps cataloged and searchable (count in the archive catalog). In Downloads specifically, ask definition questions (typo-tolerant), ask for worked examples, or order a build — a database, generator, calculator where a formula fits, a practice set, or a complete package — and it builds right away with executed purpose tests before any tested claim. Its tool for this is the App finder. Other areas here are Catalog, Search, Categories, Generated apps, Specs, Downloads, and off-subject work routes to the right ecosystem compartment via the hub at https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/ecosystem/ instead of being faked. Examples: find an app for notes; make an app spec for a timer; how many apps.",
    "followups": [
     "What can you do?",
     "Can you build something for me here?",
@@ -1080,14 +1080,14 @@
   {
    "id": "qa-signature-app-archive-027",
    "ai": "signature-app-archive",
-   "subject": "The app archive — over a million generated apps, cataloged and searchable",
+   "subject": "The app archive — generated apps cataloged and searchable (count in the archive catalog)",
    "question": "Build me something in Downloads",
    "variants": [
     "Build me soemthing in Downloads",
     "Build me something in Downloads please?",
     "Build me something in Downloads"
    ],
-   "answer": "Order it in one line — \"make me a downloads …\" naming the exact thing in The app archive — over a million generated apps, cataloged and searchable, your facts or numbers, and what success looks like — and The Signature App Archive builds it immediately, your order is the yes. You get a real ZIP package: requirements, architecture, working subject source, dependencies, install, run, tests, executed test results with timestamp, repair process, and version. Tested only after the runner passes purpose tests; deployed false until published and live-verified. The capability registers persistently on this device so it is reusable next session. Start from an example if you like: find an app for notes; make an app spec for a timer; how many apps.",
+   "answer": "Order it in one line — \"make me a downloads …\" naming the exact thing in The app archive — generated apps cataloged and searchable (count in the archive catalog), your facts or numbers, and what success looks like — and The Signature App Archive builds it immediately, your order is the yes. You get a real ZIP package: requirements, architecture, working subject source, dependencies, install, run, tests, executed test results with timestamp, repair process, and version. Tested only after the runner passes purpose tests; deployed false until published and live-verified. The capability registers persistently on this device so it is reusable next session. Start from an example if you like: find an app for notes; make an app spec for a timer; how many apps.",
    "followups": [
     "What can you do?",
     "Can you build something for me here?",
@@ -1119,14 +1119,14 @@
   {
    "id": "qa-signature-app-archive-028",
    "ai": "signature-app-archive",
-   "subject": "The app archive — over a million generated apps, cataloged and searchable",
+   "subject": "The app archive — generated apps cataloged and searchable (count in the archive catalog)",
    "question": "find an app for notes",
    "variants": [
     "find an app for notes",
     "find an app for notes please?",
     "find an app for notes"
    ],
-   "answer": "\"find an app for notes\" is a working example on The Signature App Archive, the 2.0 AI for The app archive — over a million generated apps, cataloged and searchable (App finder). Type it into the chat exactly as written and it runs on this device — no login, free to use. The app archive — over a million generated apps, cataloged and searchable. From there, vary the numbers, the subject term, or the build order and it adapts: definitions are typo-tolerant, math shows its work, and direct build orders produce a downloadable ZIP package whose purpose tests execute before any tested claim. Areas covered: Catalog, Search, Categories, Generated apps, Specs, Downloads. If you meant something else, say \"that isn't what I asked\" and it repairs to your correction.",
+   "answer": "\"find an app for notes\" is a working example on The Signature App Archive, the 2.0 AI for The app archive — generated apps cataloged and searchable (count in the archive catalog) (App finder). Type it into the chat exactly as written and it runs on this device — no login, free to use. The app archive — generated apps cataloged and searchable (count in the archive catalog). From there, vary the numbers, the subject term, or the build order and it adapts: definitions are typo-tolerant, math shows its work, and direct build orders produce a downloadable ZIP package whose purpose tests execute before any tested claim. Areas covered: Catalog, Search, Categories, Generated apps, Specs, Downloads. If you meant something else, say \"that isn't what I asked\" and it repairs to your correction.",
    "followups": [
     "What can you do?",
     "Can you build something for me here?",
@@ -1159,14 +1159,14 @@
   {
    "id": "qa-signature-app-archive-029",
    "ai": "signature-app-archive",
-   "subject": "The app archive — over a million generated apps, cataloged and searchable",
+   "subject": "The app archive — generated apps cataloged and searchable (count in the archive catalog)",
    "question": "make an app spec for a timer",
    "variants": [
     "make an app spec for a timer",
     "make an app spec for a timer please?",
     "make an app spec for a timer"
    ],
-   "answer": "\"make an app spec for a timer\" is a working example on The Signature App Archive, the 2.0 AI for The app archive — over a million generated apps, cataloged and searchable (App finder). Type it into the chat exactly as written and it runs on this device — no login, free to use. The app archive — over a million generated apps, cataloged and searchable. From there, vary the numbers, the subject term, or the build order and it adapts: definitions are typo-tolerant, math shows its work, and direct build orders produce a downloadable ZIP package whose purpose tests execute before any tested claim. Areas covered: Catalog, Search, Categories, Generated apps, Specs, Downloads. If you meant something else, say \"that isn't what I asked\" and it repairs to your correction.",
+   "answer": "\"make an app spec for a timer\" is a working example on The Signature App Archive, the 2.0 AI for The app archive — generated apps cataloged and searchable (count in the archive catalog) (App finder). Type it into the chat exactly as written and it runs on this device — no login, free to use. The app archive — generated apps cataloged and searchable (count in the archive catalog). From there, vary the numbers, the subject term, or the build order and it adapts: definitions are typo-tolerant, math shows its work, and direct build orders produce a downloadable ZIP package whose purpose tests execute before any tested claim. Areas covered: Catalog, Search, Categories, Generated apps, Specs, Downloads. If you meant something else, say \"that isn't what I asked\" and it repairs to your correction.",
    "followups": [
     "What can you do?",
     "Can you build something for me here?",
@@ -1200,14 +1200,14 @@
   {
    "id": "qa-signature-app-archive-030",
    "ai": "signature-app-archive",
-   "subject": "The app archive — over a million generated apps, cataloged and searchable",
+   "subject": "The app archive — generated apps cataloged and searchable (count in the archive catalog)",
    "question": "how many apps",
    "variants": [
     "how many apps",
     "how many apps please?",
     "how many apps"
    ],
-   "answer": "\"how many apps\" is a working example on The Signature App Archive, the 2.0 AI for The app archive — over a million generated apps, cataloged and searchable (App finder). Type it into the chat exactly as written and it runs on this device — no login, free to use. The app archive — over a million generated apps, cataloged and searchable. From there, vary the numbers, the subject term, or the build order and it adapts: definitions are typo-tolerant, math shows its work, and direct build orders produce a downloadable ZIP package whose purpose tests execute before any tested claim. Areas covered: Catalog, Search, Categories, Generated apps, Specs, Downloads. If you meant something else, say \"that isn't what I asked\" and it repairs to your correction.",
+   "answer": "\"how many apps\" is a working example on The Signature App Archive, the 2.0 AI for The app archive — generated apps cataloged and searchable (count in the archive catalog) (App finder). Type it into the chat exactly as written and it runs on this device — no login, free to use. The app archive — generated apps cataloged and searchable (count in the archive catalog). From there, vary the numbers, the subject term, or the build order and it adapts: definitions are typo-tolerant, math shows its work, and direct build orders produce a downloadable ZIP package whose purpose tests execute before any tested claim. Areas covered: Catalog, Search, Categories, Generated apps, Specs, Downloads. If you meant something else, say \"that isn't what I asked\" and it repairs to your correction.",
    "followups": [
     "What can you do?",
     "Can you build something for me here?",

@@ -12,5 +12,34 @@
     "brain": "local today; cloud LLM queued Cloudflare"
   },
   "privacy": "questions on device only; public keyword lookups only; no analytics",
-  "ecosystem": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/ecosystem/"
+  "ecosystem": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/ecosystem/",
+  "free_label": "Free to use",
+  "updated": "2026-12-21",
+  "snapshot": {
+    "date": "2026-12-21",
+    "databases_main": 88336,
+    "databases_live_shell": 88336,
+    "websites_main": 92247,
+    "records_main": 15215211,
+    "note": "Verified snapshot 2026-12-21; counts move as it grows. Per-database pages shard-pending, not labeled serving."
+  },
+  "classic": "https://justinahiggins614-cmyk.github.io/technological-singularity/",
+  "container": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/container/",
+  "qa": {
+    "index": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/qa/",
+    "api": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/qa/api.json",
+    "singularity": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/qa/singularity.json",
+    "elf": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/qa/elf.txt",
+    "databases": 44,
+    "answers": 1323,
+    "note": "Per-AI Q&A databases, full long answers; broad likely-question coverage, not literally every question. ELF Q&A is general legal information only."
+  },
+  "completion": {
+    "capabilities": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/completion/capabilities.json",
+    "audit": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/completion/audit.json",
+    "report": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/completion/REPORT.txt",
+    "registry_entries": 148,
+    "live": 43,
+    "package": 105
+  }
 }

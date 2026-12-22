@@ -1,7 +1,7 @@
 The Signature Boundless Generator Archive Q&A DATABASE — SPEC / PATENT DRAFT (draft, not filed, not a granted patent)
 By Anonymous of Peace. Free to use.
 
-Subject: an expandable per-AI question-and-answer database for The boundless generator archive — over a million generated outputs and counting,
+Subject: an expandable per-AI question-and-answer database for The boundless generator archive — over a million generated outputs recorded by 2026-11-10, and counting,
 with full long answers, question variants including typo forms, follow-up
 questions, sources and provenance on every entry, fuzzy typo-tolerant lookup
 wired into the AI brain before generic fallback, and an on-miss generator that

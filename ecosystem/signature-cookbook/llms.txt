@@ -1,6 +1,6 @@
 # The Signature Cookbook 2.0
 
-> The Signature Cookbook — hundreds of thousands of QA-gated recipes.
+> The Signature Cookbook — a large QA-gated recipe collection (count in the cookbook catalog).
 
 - Slug: signature-cookbook
 - Number: 33

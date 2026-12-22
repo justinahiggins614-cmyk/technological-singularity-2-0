@@ -17,7 +17,7 @@
     "What is Singularity 2.0 please?",
     "Explain Singularity 2.0?"
    ],
-   "answer": "Singularity 2.0 2.0 is the subject-focused AI home for general builder and ecosystem coordinator. Singularity 2.0 is the chat-first secretary at the center of the ecosystem: answers first, tracks the thread, drafts from your facts, calculates, and builds what you order. It is one compartment of the Singularity 2.0 ecosystem: its own subject brain (local rule brain + capability registry dispatcher + artifact test runner), its own on-device memory namespace, and no cross-compartment memory, so what you tell it here stays here. You ask, it builds — a direct order builds right away with no extra yes question, and it only asks first when the extra idea is its own suggestion. It is free to use, by Anonymous of Peace. Its main areas are Chat secretary, Workspaces, Capability registry, Generators, Q&A databases, Ecosystem hub. Good first tries: what is recursive self improvement; 12*8; make me a garden planner; draft a letter to Sam about the schedule.",
+   "answer": "Singularity 2.0 is the subject-focused AI home for general builder and ecosystem coordinator. Singularity 2.0 is the chat-first secretary at the center of the ecosystem: answers first, tracks the thread, drafts from your facts, calculates, and builds what you order. It is one compartment of the Singularity 2.0 ecosystem: its own subject brain (local rule brain + capability registry dispatcher + artifact test runner), its own on-device memory namespace, and no cross-compartment memory, so what you tell it here stays here. You ask, it builds — a direct order builds right away with no extra yes question, and it only asks first when the extra idea is its own suggestion. It is free to use, by Anonymous of Peace. Its main areas are Chat secretary, Workspaces, Capability registry, Generators, Q&A databases, Ecosystem hub. Good first tries: what is recursive self improvement; 12*8; make me a garden planner; draft a letter to Sam about the schedule.",
    "followups": [
     "What can you do?",
     "Can you build something for me here?",
@@ -30,12 +30,16 @@
    ],
    "sources": [
     {
-     "label": "Singularity 2.0 2.0 page",
+     "label": "Singularity 2.0 page",
      "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/"
     },
     {
      "label": "Ecosystem hub",
      "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/ecosystem/"
+    },
+    {
+     "label": "Classic site (untouched)",
+     "url": "https://justinahiggins614-cmyk.github.io/technological-singularity/"
     }
    ],
    "provenance": "Curated core Q&A generated from the Singularity 2.0 compartment profile (subject, tool, sections, examples); subject facts from ecosystem registry",
@@ -65,12 +69,16 @@
    ],
    "sources": [
     {
-     "label": "Singularity 2.0 2.0 page",
+     "label": "Singularity 2.0 page",
      "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/"
     },
     {
      "label": "Ecosystem hub",
      "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/ecosystem/"
+    },
+    {
+     "label": "Classic site (untouched)",
+     "url": "https://justinahiggins614-cmyk.github.io/technological-singularity/"
     }
    ],
    "provenance": "Curated core Q&A generated from the Singularity 2.0 compartment profile (subject, tool, sections, examples); subject facts from ecosystem registry",
@@ -103,12 +111,16 @@
    ],
    "sources": [
     {
-     "label": "Singularity 2.0 2.0 page",
+     "label": "Singularity 2.0 page",
      "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/"
     },
     {
      "label": "Ecosystem hub",
      "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/ecosystem/"
+    },
+    {
+     "label": "Classic site (untouched)",
+     "url": "https://justinahiggins614-cmyk.github.io/technological-singularity/"
     }
    ],
    "provenance": "Curated core Q&A generated from the Singularity 2.0 compartment profile (subject, tool, sections, examples); subject facts from ecosystem registry",
@@ -139,12 +151,16 @@
    ],
    "sources": [
     {
-     "label": "Singularity 2.0 2.0 page",
+     "label": "Singularity 2.0 page",
      "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/"
     },
     {
      "label": "Ecosystem hub",
      "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/ecosystem/"
+    },
+    {
+     "label": "Classic site (untouched)",
+     "url": "https://justinahiggins614-cmyk.github.io/technological-singularity/"
     }
    ],
    "provenance": "Curated core Q&A generated from the Singularity 2.0 compartment profile (subject, tool, sections, examples); subject facts from ecosystem registry",
@@ -170,17 +186,20 @@
    "keywords": [
     "chat",
     "private",
-    "here",
-    "privacy"
+    "here"
    ],
    "sources": [
     {
-     "label": "Singularity 2.0 2.0 page",
+     "label": "Singularity 2.0 page",
      "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/"
     },
     {
      "label": "Ecosystem hub",
      "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/ecosystem/"
+    },
+    {
+     "label": "Classic site (untouched)",
+     "url": "https://justinahiggins614-cmyk.github.io/technological-singularity/"
     }
    ],
    "provenance": "Curated core Q&A generated from the Singularity 2.0 compartment profile (subject, tool, sections, examples); subject facts from ecosystem registry",
@@ -196,7 +215,7 @@
     "How is 2.0 different from the classic site please?",
     "How is 2.0 different from the classic site?"
    ],
-   "answer": "Singularity 2.0 2.0 is the redone Level 2 home inside the Singularity 2.0 ecosystem, customized to general builder and ecosystem coordinator with its own brain (local rule brain + capability registry dispatcher + artifact test runner), database pair, generator, accessible plain version, and spec draft. There is no classic counterpart for this one; it is 2.0-only, labeled as such. The ecosystem hub at https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/ecosystem/ routes orders to the right compartment, and Singularity 2.0 itself is at https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/. Response, artifact, tested, and deployed stay separate labels everywhere: a built package is not called tested until purpose tests execute and pass, and nothing is called deployed without a live check.",
+   "answer": "Singularity 2.0 is the redone Level 2 home inside the Singularity 2.0 ecosystem, customized to general builder and ecosystem coordinator with its own brain (local rule brain + capability registry dispatcher + artifact test runner), database pair, generator, accessible plain version, and spec draft. The classic site stays live and untouched at https://justinahiggins614-cmyk.github.io/technological-singularity/ — this 2.0 home is separate, and nothing here replaces or edits the classic. The ecosystem hub at https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/ecosystem/ routes orders to the right compartment, and Singularity 2.0 itself is at https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/. Response, artifact, tested, and deployed stay separate labels everywhere: a built package is not called tested until purpose tests execute and pass, and nothing is called deployed without a live check.",
    "followups": [
     "What can you do?",
     "Can you build something for me here?",
@@ -213,12 +232,16 @@
    ],
    "sources": [
     {
-     "label": "Singularity 2.0 2.0 page",
+     "label": "Singularity 2.0 page",
      "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/"
     },
     {
      "label": "Ecosystem hub",
      "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/ecosystem/"
+    },
+    {
+     "label": "Classic site (untouched)",
+     "url": "https://justinahiggins614-cmyk.github.io/technological-singularity/"
     }
    ],
    "provenance": "Curated core Q&A generated from the Singularity 2.0 compartment profile (subject, tool, sections, examples); subject facts from ecosystem registry",
@@ -253,12 +276,16 @@
    ],
    "sources": [
     {
-     "label": "Singularity 2.0 2.0 page",
+     "label": "Singularity 2.0 page",
      "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/"
     },
     {
      "label": "Ecosystem hub",
      "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/ecosystem/"
+    },
+    {
+     "label": "Classic site (untouched)",
+     "url": "https://justinahiggins614-cmyk.github.io/technological-singularity/"
     }
    ],
    "provenance": "Curated core Q&A generated from the Singularity 2.0 compartment profile (subject, tool, sections, examples); subject facts from ecosystem registry",
@@ -288,12 +315,16 @@
    ],
    "sources": [
     {
-     "label": "Singularity 2.0 2.0 page",
+     "label": "Singularity 2.0 page",
      "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/"
     },
     {
      "label": "Ecosystem hub",
      "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/ecosystem/"
+    },
+    {
+     "label": "Classic site (untouched)",
+     "url": "https://justinahiggins614-cmyk.github.io/technological-singularity/"
     }
    ],
    "provenance": "Curated core Q&A generated from the Singularity 2.0 compartment profile (subject, tool, sections, examples); subject facts from ecosystem registry",
@@ -324,12 +355,16 @@
    ],
    "sources": [
     {
-     "label": "Singularity 2.0 2.0 page",
+     "label": "Singularity 2.0 page",
      "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/"
     },
     {
      "label": "Ecosystem hub",
      "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/ecosystem/"
+    },
+    {
+     "label": "Classic site (untouched)",
+     "url": "https://justinahiggins614-cmyk.github.io/technological-singularity/"
     }
    ],
    "provenance": "Curated core Q&A generated from the Singularity 2.0 compartment profile (subject, tool, sections, examples); subject facts from ecosystem registry",
@@ -361,12 +396,16 @@
    ],
    "sources": [
     {
-     "label": "Singularity 2.0 2.0 page",
+     "label": "Singularity 2.0 page",
      "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/"
     },
     {
      "label": "Ecosystem hub",
      "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/ecosystem/"
+    },
+    {
+     "label": "Classic site (untouched)",
+     "url": "https://justinahiggins614-cmyk.github.io/technological-singularity/"
     }
    ],
    "provenance": "Curated core Q&A generated from the Singularity 2.0 compartment profile (subject, tool, sections, examples); subject facts from ecosystem registry",
@@ -396,12 +435,16 @@
    ],
    "sources": [
     {
-     "label": "Singularity 2.0 2.0 page",
+     "label": "Singularity 2.0 page",
      "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/"
     },
     {
      "label": "Ecosystem hub",
      "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/ecosystem/"
+    },
+    {
+     "label": "Classic site (untouched)",
+     "url": "https://justinahiggins614-cmyk.github.io/technological-singularity/"
     }
    ],
    "provenance": "Curated core Q&A generated from the Singularity 2.0 compartment profile (subject, tool, sections, examples); subject facts from ecosystem registry",
@@ -417,7 +460,7 @@
     "Who made this please?",
     "Who made this?"
    ],
-   "answer": "These works are by Anonymous of Peace. Free to use. Singularity 2.0 2.0 is one compartment of the Singularity 2.0 ecosystem (https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/ecosystem/), coordinated by the Singularity 2.0 secretary at https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/. Singularity 2.0 is the chat-first secretary at the center of the ecosystem: answers first, tracks the thread, drafts from your facts, calculates, and builds what you order. Its subject brain is the local rule brain + capability registry dispatcher + artifact test runner, its areas are Chat secretary, Workspaces, Capability registry, Generators, Q&A databases, Ecosystem hub, and direct orders build right away — you ask, it builds.",
+   "answer": "These works are by Anonymous of Peace. Free to use. Singularity 2.0 is one compartment of the Singularity 2.0 ecosystem (https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/ecosystem/), coordinated by the Singularity 2.0 secretary at https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/. Singularity 2.0 is the chat-first secretary at the center of the ecosystem: answers first, tracks the thread, drafts from your facts, calculates, and builds what you order. Its subject brain is the local rule brain + capability registry dispatcher + artifact test runner, its areas are Chat secretary, Workspaces, Capability registry, Generators, Q&A databases, Ecosystem hub, and direct orders build right away — you ask, it builds.",
    "followups": [
     "What can you do?",
     "Can you build something for me here?",
@@ -431,12 +474,16 @@
    ],
    "sources": [
     {
-     "label": "Singularity 2.0 2.0 page",
+     "label": "Singularity 2.0 page",
      "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/"
     },
     {
      "label": "Ecosystem hub",
      "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/ecosystem/"
+    },
+    {
+     "label": "Classic site (untouched)",
+     "url": "https://justinahiggins614-cmyk.github.io/technological-singularity/"
     }
    ],
    "provenance": "Curated core Q&A generated from the Singularity 2.0 compartment profile (subject, tool, sections, examples); subject facts from ecosystem registry",
@@ -468,12 +515,16 @@
    ],
    "sources": [
     {
-     "label": "Singularity 2.0 2.0 page",
+     "label": "Singularity 2.0 page",
      "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/"
     },
     {
      "label": "Ecosystem hub",
      "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/ecosystem/"
+    },
+    {
+     "label": "Classic site (untouched)",
+     "url": "https://justinahiggins614-cmyk.github.io/technological-singularity/"
     }
    ],
    "provenance": "Curated core Q&A generated from the Singularity 2.0 compartment profile (subject, tool, sections, examples); subject facts from ecosystem registry",
@@ -504,12 +555,16 @@
    ],
    "sources": [
     {
-     "label": "Singularity 2.0 2.0 page",
+     "label": "Singularity 2.0 page",
      "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/"
     },
     {
      "label": "Ecosystem hub",
      "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/ecosystem/"
+    },
+    {
+     "label": "Classic site (untouched)",
+     "url": "https://justinahiggins614-cmyk.github.io/technological-singularity/"
     }
    ],
    "provenance": "Curated core Q&A generated from the Singularity 2.0 compartment profile (subject, tool, sections, examples); subject facts from ecosystem registry",
@@ -540,12 +595,16 @@
    ],
    "sources": [
     {
-     "label": "Singularity 2.0 2.0 page",
+     "label": "Singularity 2.0 page",
      "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/"
     },
     {
      "label": "Ecosystem hub",
      "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/ecosystem/"
+    },
+    {
+     "label": "Classic site (untouched)",
+     "url": "https://justinahiggins614-cmyk.github.io/technological-singularity/"
     }
    ],
    "provenance": "Curated core Q&A generated from the Singularity 2.0 compartment profile (subject, tool, sections, examples); subject facts from ecosystem registry",
@@ -578,12 +637,16 @@
    ],
    "sources": [
     {
-     "label": "Singularity 2.0 2.0 page",
+     "label": "Singularity 2.0 page",
      "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/"
     },
     {
      "label": "Ecosystem hub",
      "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/ecosystem/"
+    },
+    {
+     "label": "Classic site (untouched)",
+     "url": "https://justinahiggins614-cmyk.github.io/technological-singularity/"
     }
    ],
    "provenance": "Curated core Q&A generated from the Singularity 2.0 compartment profile (subject, tool, sections, examples); subject facts from ecosystem registry",
@@ -614,12 +677,16 @@
    ],
    "sources": [
     {
-     "label": "Singularity 2.0 2.0 page",
+     "label": "Singularity 2.0 page",
      "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/"
     },
     {
      "label": "Ecosystem hub",
      "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/ecosystem/"
+    },
+    {
+     "label": "Classic site (untouched)",
+     "url": "https://justinahiggins614-cmyk.github.io/technological-singularity/"
     }
    ],
    "provenance": "Curated core Q&A generated from the Singularity 2.0 compartment profile (subject, tool, sections, examples); subject facts from ecosystem registry",
@@ -651,12 +718,16 @@
    ],
    "sources": [
     {
-     "label": "Singularity 2.0 2.0 page",
+     "label": "Singularity 2.0 page",
      "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/"
     },
     {
      "label": "Ecosystem hub",
      "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/ecosystem/"
+    },
+    {
+     "label": "Classic site (untouched)",
+     "url": "https://justinahiggins614-cmyk.github.io/technological-singularity/"
     }
    ],
    "provenance": "Curated core Q&A generated from the Singularity 2.0 compartment profile (subject, tool, sections, examples); subject facts from ecosystem registry",
@@ -686,12 +757,16 @@
    ],
    "sources": [
     {
-     "label": "Singularity 2.0 2.0 page",
+     "label": "Singularity 2.0 page",
      "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/"
     },
     {
      "label": "Ecosystem hub",
      "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/ecosystem/"
+    },
+    {
+     "label": "Classic site (untouched)",
+     "url": "https://justinahiggins614-cmyk.github.io/technological-singularity/"
     }
    ],
    "provenance": "Curated core Q&A generated from the Singularity 2.0 compartment profile (subject, tool, sections, examples); subject facts from ecosystem registry",
@@ -724,12 +799,16 @@
    ],
    "sources": [
     {
-     "label": "Singularity 2.0 2.0 page",
+     "label": "Singularity 2.0 page",
      "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/"
     },
     {
      "label": "Ecosystem hub",
      "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/ecosystem/"
+    },
+    {
+     "label": "Classic site (untouched)",
+     "url": "https://justinahiggins614-cmyk.github.io/technological-singularity/"
     }
    ],
    "provenance": "Curated core Q&A generated from the Singularity 2.0 compartment profile (subject, tool, sections, examples); subject facts from ecosystem registry",
@@ -760,12 +839,16 @@
    ],
    "sources": [
     {
-     "label": "Singularity 2.0 2.0 page",
+     "label": "Singularity 2.0 page",
      "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/"
     },
     {
      "label": "Ecosystem hub",
      "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/ecosystem/"
+    },
+    {
+     "label": "Classic site (untouched)",
+     "url": "https://justinahiggins614-cmyk.github.io/technological-singularity/"
     }
    ],
    "provenance": "Curated core Q&A generated from the Singularity 2.0 compartment profile (subject, tool, sections, examples); subject facts from ecosystem registry",
@@ -797,12 +880,16 @@
    ],
    "sources": [
     {
-     "label": "Singularity 2.0 2.0 page",
+     "label": "Singularity 2.0 page",
      "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/"
     },
     {
      "label": "Ecosystem hub",
      "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/ecosystem/"
+    },
+    {
+     "label": "Classic site (untouched)",
+     "url": "https://justinahiggins614-cmyk.github.io/technological-singularity/"
     }
    ],
    "provenance": "Curated core Q&A generated from the Singularity 2.0 compartment profile (subject, tool, sections, examples); subject facts from ecosystem registry",
@@ -832,12 +919,16 @@
    ],
    "sources": [
     {
-     "label": "Singularity 2.0 2.0 page",
+     "label": "Singularity 2.0 page",
      "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/"
     },
     {
      "label": "Ecosystem hub",
      "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/ecosystem/"
+    },
+    {
+     "label": "Classic site (untouched)",
+     "url": "https://justinahiggins614-cmyk.github.io/technological-singularity/"
     }
    ],
    "provenance": "Curated core Q&A generated from the Singularity 2.0 compartment profile (subject, tool, sections, examples); subject facts from ecosystem registry",
@@ -869,12 +960,16 @@
    ],
    "sources": [
     {
-     "label": "Singularity 2.0 2.0 page",
+     "label": "Singularity 2.0 page",
      "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/"
     },
     {
      "label": "Ecosystem hub",
      "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/ecosystem/"
+    },
+    {
+     "label": "Classic site (untouched)",
+     "url": "https://justinahiggins614-cmyk.github.io/technological-singularity/"
     }
    ],
    "provenance": "Curated core Q&A generated from the Singularity 2.0 compartment profile (subject, tool, sections, examples); subject facts from ecosystem registry",
@@ -904,12 +999,16 @@
    ],
    "sources": [
     {
-     "label": "Singularity 2.0 2.0 page",
+     "label": "Singularity 2.0 page",
      "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/"
     },
     {
      "label": "Ecosystem hub",
      "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/ecosystem/"
+    },
+    {
+     "label": "Classic site (untouched)",
+     "url": "https://justinahiggins614-cmyk.github.io/technological-singularity/"
     }
    ],
    "provenance": "Curated core Q&A generated from the Singularity 2.0 compartment profile (subject, tool, sections, examples); subject facts from ecosystem registry",
@@ -942,12 +1041,16 @@
    ],
    "sources": [
     {
-     "label": "Singularity 2.0 2.0 page",
+     "label": "Singularity 2.0 page",
      "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/"
     },
     {
      "label": "Ecosystem hub",
      "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/ecosystem/"
+    },
+    {
+     "label": "Classic site (untouched)",
+     "url": "https://justinahiggins614-cmyk.github.io/technological-singularity/"
     }
    ],
    "provenance": "Curated core Q&A generated from the Singularity 2.0 compartment profile (subject, tool, sections, examples); subject facts from ecosystem registry",
@@ -978,12 +1081,16 @@
    ],
    "sources": [
     {
-     "label": "Singularity 2.0 2.0 page",
+     "label": "Singularity 2.0 page",
      "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/"
     },
     {
      "label": "Ecosystem hub",
      "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/ecosystem/"
+    },
+    {
+     "label": "Classic site (untouched)",
+     "url": "https://justinahiggins614-cmyk.github.io/technological-singularity/"
     }
    ],
    "provenance": "Curated core Q&A generated from the Singularity 2.0 compartment profile (subject, tool, sections, examples); subject facts from ecosystem registry",
@@ -1014,12 +1121,16 @@
    ],
    "sources": [
     {
-     "label": "Singularity 2.0 2.0 page",
+     "label": "Singularity 2.0 page",
      "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/"
     },
     {
      "label": "Ecosystem hub",
      "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/ecosystem/"
+    },
+    {
+     "label": "Classic site (untouched)",
+     "url": "https://justinahiggins614-cmyk.github.io/technological-singularity/"
     }
    ],
    "provenance": "Curated core Q&A generated from the Singularity 2.0 compartment profile (subject, tool, sections, examples); subject facts from ecosystem registry",
@@ -1045,12 +1156,16 @@
    "keywords": [],
    "sources": [
     {
-     "label": "Singularity 2.0 2.0 page",
+     "label": "Singularity 2.0 page",
      "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/"
     },
     {
      "label": "Ecosystem hub",
      "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/ecosystem/"
+    },
+    {
+     "label": "Classic site (untouched)",
+     "url": "https://justinahiggins614-cmyk.github.io/technological-singularity/"
     }
    ],
    "provenance": "Curated core Q&A generated from the Singularity 2.0 compartment profile (subject, tool, sections, examples); subject facts from ecosystem registry",
@@ -1080,12 +1195,16 @@
    ],
    "sources": [
     {
-     "label": "Singularity 2.0 2.0 page",
+     "label": "Singularity 2.0 page",
      "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/"
     },
     {
      "label": "Ecosystem hub",
      "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/ecosystem/"
+    },
+    {
+     "label": "Classic site (untouched)",
+     "url": "https://justinahiggins614-cmyk.github.io/technological-singularity/"
     }
    ],
    "provenance": "Curated core Q&A generated from the Singularity 2.0 compartment profile (subject, tool, sections, examples); subject facts from ecosystem registry",
@@ -1118,12 +1237,16 @@
    ],
    "sources": [
     {
-     "label": "Singularity 2.0 2.0 page",
+     "label": "Singularity 2.0 page",
      "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/"
     },
     {
      "label": "Ecosystem hub",
      "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/ecosystem/"
+    },
+    {
+     "label": "Classic site (untouched)",
+     "url": "https://justinahiggins614-cmyk.github.io/technological-singularity/"
     }
    ],
    "provenance": "Curated core Q&A generated from the Singularity 2.0 compartment profile (subject, tool, sections, examples); subject facts from ecosystem registry",

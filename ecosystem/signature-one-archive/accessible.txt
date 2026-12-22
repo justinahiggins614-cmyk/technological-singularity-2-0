@@ -1,6 +1,6 @@
 Signature Spec Catalog Pending Patents 2.0 — accessible plain version
 
-Original JAH-SPEC draft specs, draft ready to file — his original version of each harvested patent.
+Original JAH-SPEC draft specs, draft ready to file — the Anonymous of Peace original version of each harvested patent.
 
 Free to use. You ask. It builds.
 Tool: Spec builder. Try: make a spec for a solar kettle; what does draft ready to file mean; explain the signature line.

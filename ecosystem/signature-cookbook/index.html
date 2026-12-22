@@ -1,5 +1,5 @@
 <!DOCTYPE html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<title>The Signature Cookbook 2.0</title><meta name="description" content="The Signature Cookbook — hundreds of thousands of QA-gated recipes.">
+<title>The Signature Cookbook 2.0</title><meta name="description" content="The Signature Cookbook — a large QA-gated recipe collection (count in the cookbook catalog).">
 <style>:root{--a:#fb923c}*{box-sizing:border-box}body{margin:0;font-family:system-ui,sans-serif;background:#061224;color:#eaf4ff}
 header{padding:28px 18px;background:linear-gradient(135deg,#0a1f44,#123a7a)}h1{margin:6px 0;font-size:clamp(26px,6vw,44px)}
 .accent{color:var(--a)}.wrap{max-width:980px;margin:auto;padding:18px}.card{background:#0c2148;border:1px solid #1e4a8a;border-radius:16px;padding:16px;margin:12px 0}
@@ -9,7 +9,7 @@ button,a.btn{background:var(--a);color:#061224;border:0;border-radius:999px;padd
 input{width:100%;padding:13px;border-radius:12px;border:1px solid #1e4a8a;background:#081a36;color:#fff;font-size:16px}
 #log div{margin:8px 0;padding:10px;border-radius:10px;background:#081a36;white-space:pre-wrap}footer{text-align:center;padding:24px;color:#9db8dd}canvas{width:100%;height:180px}</style></head><body>
 <header><div class="wrap"><div class="accent" style="font-size:34px">🍳</div><h1>The Signature Cookbook <span class="accent">2.0</span></h1>
-<p>The Signature Cookbook — hundreds of thousands of QA-gated recipes.</p><p><b>Free to use.</b> You ask. It builds.</p>
+<p>The Signature Cookbook — a large QA-gated recipe collection (count in the cookbook catalog).</p><p><b>Free to use.</b> You ask. It builds.</p>
 <a class="btn" href="https://justinahiggins614-cmyk.github.io/signature-cookbook/">Classic site</a><a class="btn" href="https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/ecosystem/">Ecosystem hub</a><a class="btn" href="https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/">Singularity 2.0</a><a class="btn" href="accessible.txt">Accessible plain version</a></div></header>
 <main class="wrap">
 <section class="card"><h2>Recipe maker — subject AI chat</h2>
@@ -33,7 +33,7 @@ input{width:100%;padding:13px;border-radius:12px;border:1px solid #1e4a8a;backgr
 </div></section>
 </main><footer>THE JAH NETWORK · The Signature Cookbook 2.0 · By Anonymous of Peace · Free to use</footer>
 <script>
-const SITE={"n": 33, "name": "The Signature Cookbook", "slug": "signature-cookbook", "thing": "The Signature Cookbook \u2014 hundreds of thousands of QA-gated recipes.", "tool": "Recipe maker", "classic": "https://justinahiggins614-cmyk.github.io/signature-cookbook/", "hub": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/ecosystem/", "examples": ["scale recipe from 4 to 6 servings", "convert 1 cup to ml", "make a recipe with eggs and spinach"], "sections": ["Recipes", "Scaling", "Ingredients", "QA gate", "Menus", "Generators"], "accent": "#fb923c", "compartment": "cmp-signature-cookbook"};
+const SITE={"n": 33, "name": "The Signature Cookbook", "slug": "signature-cookbook", "thing": "The Signature Cookbook \u2014 a large QA-gated recipe collection (count in the cookbook catalog).", "tool": "Recipe maker", "classic": "https://justinahiggins614-cmyk.github.io/signature-cookbook/", "hub": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/ecosystem/", "examples": ["scale recipe from 4 to 6 servings", "convert 1 cup to ml", "make a recipe with eggs and spinach"], "sections": ["Recipes", "Scaling", "Ingredients", "QA gate", "Menus", "Generators"], "accent": "#fb923c", "compartment": "cmp-signature-cookbook"};
 function subjectBrain(q,raw){let n=nums(q);if(has(q,'scale','serving')&&n.length>=2)return 'Scale factor '+n[0]+' → '+n[1]+' servings = ×'+(n[1]/n[0]).toFixed(2)+'. Multiply every ingredient by that; keep oven temperature the same, watch time.';
 if(has(q,'cup')&&n.length)return n[0]+' cup ≈ '+Math.round(n[0]*237)+' ml.';
 if(has(q,'recipe','cook')){let t=raw.replace(/.*(with|for)\s+/i,'')||'what you have';return 'Recipe starter with '+t+': prep, season in layers, cook to safe temperature, rest, taste, adjust salt/acid. Order "make recipe package" for the full card.'}

@@ -14,7 +14,7 @@ Master Singularity 2.0: https://justinahiggins614-cmyk.github.io/technological-s
 Master Singularity classic: https://justinahiggins614-cmyk.github.io/technological-singularity/
 Ecosystem hub: https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/ecosystem/
 Container: https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/container/
-Sections: Universal Generators, Apps, Tools, Labs, Websites, Databases, AI Models, Calculators. Search by name or task.
+Sections: Universal Generators, Apps, Tools, Labs, Websites, Databases, AI Databases, AI Models, Calculators, Patents / Specs. Search by name or task. Counts verified snapshot 2026-12-21.
 Featured: ELF 2.0 (legal-only) and Technological Singularity 2.0.
 Free to use.
 

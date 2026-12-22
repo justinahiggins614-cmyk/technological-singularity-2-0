@@ -62,3 +62,20 @@ https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/container
 https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/completion/capabilities.json
 https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/completion/audit.json
 https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/completion/REPORT.txt
+
+ADDENDUM 2026-12-21 (round2 + Q&A + checker-gap repairs; this report's
+completion-phase sections above remain as written for that phase)
+- Round2 repair + marketing first screen + Q&A databases for 44 AIs
+  (1,323 full long answers, qa/ index + qa/api.json; ELF Q&A general
+  legal information only) shipped after the completion phase.
+- Checker rounds repaired Q&A facts (ELF/Singularity classics exist and
+  are linked untouched; ELF outbound is Signature Law Library
+  jurisdiction+issue keywords only, no case facts; ELF legal-only
+  framing, per-send consent; no duplicated "2.0 2.0" names), container
+  accessible/registry classic labels and live status, root api.json
+  counts/date/Q&A links, and ecosystem absolutes softened/date-stamped.
+- Tests after checker-gap repairs 2026-12-21: test-v2 268/268,
+  completion 67/67, round2 88/88, acceptance 26/26, qa 171/171,
+  checker-round2 179/179 (799 total).
+- Still honest: cloud backend not deployed, 105 package capabilities
+  not serving, db/ pages shard-pending, phone verdict owed.

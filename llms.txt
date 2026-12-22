@@ -21,3 +21,8 @@ Database audit: https://justinahiggins614-cmyk.github.io/technological-singulari
 Completion report: https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/completion/REPORT.txt
 Ecosystem hub: https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/ecosystem/
 Container: https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/container/
+Q&A databases (44 AIs, 1,323 full long answers; ELF general legal information only): https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/qa/
+Q&A API: https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/qa/api.json
+Singularity Q&A: https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/qa/singularity.json
+ELF Q&A (plain text): https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/qa/elf.txt
+Snapshot (verified 2026-12-21): 88,336 databases (main and live-shell match), 92,247 websites (main), 15,215,211 records (main).

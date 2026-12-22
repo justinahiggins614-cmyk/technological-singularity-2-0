@@ -1,6 +1,6 @@
 # The Signature Boundless Generator Archive 2.0
 
-> The boundless generator archive — over a million generated outputs and counting.
+> The boundless generator archive — over a million generated outputs recorded by 2026-11-10, and counting.
 
 - Slug: signature-boundless-generators
 - Number: 15

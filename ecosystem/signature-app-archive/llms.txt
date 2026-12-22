@@ -1,6 +1,6 @@
 # The Signature App Archive 2.0
 
-> The app archive — over a million generated apps, cataloged and searchable.
+> The app archive — generated apps cataloged and searchable (count in the archive catalog).
 
 - Slug: signature-app-archive
 - Number: 19

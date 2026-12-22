@@ -7,7 +7,7 @@ By: Anonymous of Peace
 The Signature Cookbook 2.0 — separate compartment in the Singularity 2.0 ecosystem.
 
 2. Field
-The Signature Cookbook — hundreds of thousands of QA-gated recipes.
+The Signature Cookbook — a large QA-gated recipe collection (count in the cookbook catalog).
 
 3. Background
 The classic website stays live and untouched. This 2.0 compartment is a

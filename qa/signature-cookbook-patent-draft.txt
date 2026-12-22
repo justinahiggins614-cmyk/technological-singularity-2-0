@@ -1,7 +1,7 @@
 The Signature Cookbook Q&A DATABASE — SPEC / PATENT DRAFT (draft, not filed, not a granted patent)
 By Anonymous of Peace. Free to use.
 
-Subject: an expandable per-AI question-and-answer database for The Signature Cookbook — hundreds of thousands of QA-gated recipes,
+Subject: an expandable per-AI question-and-answer database for The Signature Cookbook — a large QA-gated recipe collection (count in the cookbook catalog),
 with full long answers, question variants including typo forms, follow-up
 questions, sources and provenance on every entry, fuzzy typo-tolerant lookup
 wired into the AI brain before generic fallback, and an on-miss generator that
