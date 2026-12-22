@@ -138,7 +138,7 @@
   ];
 
 
-  var PRIVACY_LINE = 'Privacy: your questions and answers stay on this device (localStorage in this browser only) — never sent to a server, no analytics or tracking, and other users cannot see them. The only thing that ever leaves this device is a public lookup using topic keywords only (no identity, no full question) to check the public database index and Wikipedia.';
+  var PRIVACY_LINE = 'Privacy: your questions and answers stay on this device (localStorage in this browser only, which is NOT encrypted — anyone with access to this browser profile can read it; clear history wipes it) — never sent to a server, no analytics or tracking, and other users cannot see them. The only thing that ever leaves this device is a public lookup using topic keywords only (no identity, no full question) to check the public database index and Wikipedia.';
   var URLS = {
     searchIndex: 'https://justinahiggins614-cmyk.github.io/jah-databases/api/v1/search-db-index.json',
     apiCounts: 'https://justinahiggins614-cmyk.github.io/jah-databases/api.json',
@@ -785,18 +785,30 @@
     state.lastQ = state.lastQ || null;
     state.pendingBuild = state.pendingBuild || null;
     state.history = state.history || [];
+    state.lastAnswer = state.lastAnswer || null;
+    state.lastNeed = state.lastNeed || null;
+    state.topicHistory = state.topicHistory || [];
+    state.awaiting = state.awaiting || null;
 
     function out(text, kind, extra) {
       var r = { text: text, kind: kind || 'answer', state: snapshot() };
       if (extra) for (var k in extra) r[k] = extra[k];
       state.history.push({ role: 'assistant', text: text, kind: r.kind });
+      state.lastAnswer = text;
+      if (extra && extra.artifact) state.lastNeed = extra.artifact.need || extra.artifact.title;
+      if (state.topic && state.topicHistory[state.topicHistory.length-1] !== state.topic) {
+        state.topicHistory.push(state.topic);
+        if (state.topicHistory.length > 20) state.topicHistory = state.topicHistory.slice(-20);
+      }
       if (state.history.length > 60) state.history = state.history.slice(-60);
       return r;
     }
     function snapshot() {
       return { turns: state.turns, topic: state.topic, name: state.name, mood: state.mood,
                facts: JSON.parse(JSON.stringify(state.facts)), lastQ: state.lastQ,
-               pendingBuild: state.pendingBuild ? state.pendingBuild.need : null };
+               pendingBuild: state.pendingBuild ? state.pendingBuild.need : null,
+               lastNeed: state.lastNeed, topicHistory: state.topicHistory.slice(),
+               history: state.history.slice(-40) };
     }
     function greetName() { return state.name ? ', ' + state.name : ''; }
 
@@ -834,7 +846,7 @@
       var lines = [
         'SINGULARITY 2.0 PACKAGE — ' + cap(need),
         'By Anonymous of Peace. Free to use.',
-        'Status labels: artifact built locally in this page. Tested: by the package harness for the brain paths. Deployed: NOT deployed — this is a downloaded/local artifact until it is published and verified live.',
+        'Status labels: artifact built locally in this page. Tested: only after the artifact test runner executes purpose tests and they pass (results recorded). Deployed: NOT deployed — this is a downloaded/local artifact until it is published and verified live.',
         '',
         'NEED (your words): ' + need,
         '',
@@ -878,7 +890,7 @@
         lines.push('', PRIVACY_LINE);
       }
       return { title: cap(need), need: need, text: lines.join('\n'), tool: tool,
-               status: { response: true, artifact: true, tested: 'harness paths', deployed: false } };
+               status: { response: true, artifact: true, tested: false, deployed: false } };
     }
 
     function draft(kind, raw, t) {
@@ -931,15 +943,15 @@
       /* ---- yes / no gate ONLY for an extra the AI itself proposed ----
          A direct user order is already the yes and never lands here. */
       if (state.pendingBuild) {
-        if (/^(yes|yeah|yep|yup|go|go ahead|do it|build it|please do|sure|ok|okay|approved?)\b/.test(t) || fuzzyHas(t,'yes') && t.split(' ').length <= 3) {
+        if (/^(yes|yeah|yep|yup|go ahead|do it|build it|please do|sure|ok|okay|approved?)\b/.test(t) || fuzzyHas(t,'yes') && t.split(' ').length <= 3) {
           var need = state.pendingBuild.need; state.pendingBuild = null; state.lastQ = null;
           var art = buildArtifact(need); state.topic = need;
           return out('Building now — you said yes to my suggestion. Here is the package for "' + need + '" — a local artifact you can download from the pipeline panel. ' +
             (art.tool ? 'I also made the small working ' + art.tool.type + ' tool in-page, labeled as such. ' : '') +
-            'Status, kept separate: response given, artifact built, brain paths harness-tested, NOT deployed until published and verified live.',
+            'Status, kept separate: response given, artifact built, artifact built locally, purpose tests run by the test runner before any tested claim, NOT deployed until published and verified live.',
             'artifact', { artifact: art });
         }
-        if (/^(no|nope|nah|stop|cancel|not now|dont|do not)\b/.test(t)) {
+        if (/^(no|nope|nah|stop|cancel|not now|dont|do not)\b/.test(t) && !/the other one/.test(t)) {
           var cancelled = state.pendingBuild.need; state.pendingBuild = null; state.lastQ = null;
           return out(pick(['Understood — I will not build "' + cancelled + '". Nothing was made. Tell me what you would rather do.',
             'Cancelled. "' + cancelled + '" stays unbuilt until you say yes to it. What next?'], state.turns), 'cancelled');
@@ -964,6 +976,99 @@
       }
       if (/(another|other) user ?s? (history|data|questions|account)|someone elses? (history|data|questions)/.test(t)) {
         return out('No — other users\u2019 questions and history are private and stay on their devices. I cannot see them, and yours stay on this device too.', 'refused');
+      }
+      /* ---- Round 2 conversation acceptance gates ---- */
+      if (/^(i have|ive got|i got) an? idea\.?$/.test(t) || /^idea[:.]?$/.test(t)) {
+        state.awaiting = 'idea';
+        return out('I\u2019m listening \u2014 tell me the idea in your own words. What should it do, and who is it for? Describe it and I\u2019ll build exactly that, or help you shape it first if you\u2019d rather talk it through.', 'clarify');
+      }
+      if (state.awaiting === 'idea' && raw.length >= 8 && !/^(yes|no|stop|cancel)\b/.test(t)) {
+        state.awaiting = null; state.topic = raw.slice(0, 80);
+        var ideaArt = buildArtifact(raw.replace(/^(a|an|the)\s+/i, ''));
+        return out('Got it \u2014 your idea, in your words: "' + raw + '". Building that now, your description is the order. Package below as a local artifact; purpose tests run before any tested claim, and it is NOT deployed until published and verified live.', 'artifact', { artifact: ideaArt });
+      }
+      if (/you misunderstood|that (isn t|isnt|is not|wasn t|wasnt|was not) what i asked|wrong (thing|one)|not what i (asked|meant|wanted)/.test(t)) {
+        state.awaiting = 'correction'; state.pendingBuild = null;
+        return out('You\u2019re right to flag it \u2014 sorry, I got that wrong' + (state.lastNeed ? ' (I built "' + state.lastNeed + '")' : '') + '. Tell me the corrected version in one line \u2014 what exactly should it be instead \u2014 and I\u2019ll repair it to that, not guess again.', 'repair');
+      }
+      if (state.awaiting === 'correction' && raw.length >= 5 && !/^(yes|no|stop|cancel)\b/.test(t)) {
+        state.awaiting = null;
+        var corrNeed = raw.replace(/^(make|build|create|i (asked|wanted|meant)( for)?)\s+(me\s+)?(a\s+|an\s+|the\s+)?/i, '').trim() || raw;
+        state.topic = corrNeed;
+        var corrArt = buildArtifact(corrNeed);
+        return out('Repaired to your correction: building "' + corrNeed + '" instead. Local artifact below; purpose tests run before any tested claim, NOT deployed until published and verified live.', 'artifact', { artifact: corrArt });
+      }
+      if (/^(no[,. ]*)?the other one\.?$/.test(t) || /^other one\.?$/.test(t)) {
+        var prev = state.topicHistory.filter(function (x) { return x !== state.topic; });
+        if (prev.length) {
+          state.topic = prev[prev.length - 1];
+          var otherDef = DEFS[state.topic];
+          return out('The other one \u2014 back to "' + state.topic + '".' + (otherDef ? ' ' + cap(state.topic) + ' is ' + otherDef : ' Tell me what to do with it: explain, draft, calculate, or build.'), 'continuity');
+        }
+        return out('Which other one? I only have one thread so far' + (state.topic ? ' ("' + state.topic + '")' : '') + '. Name the other thing and I\u2019ll switch to it exactly.', 'clarify');
+      }
+      if (/^(go back|back up|previous( one| topic)?)\.?$/.test(t)) {
+        state.pendingBuild = null;
+        var backPrev = state.topicHistory.filter(function (x) { return x !== state.topic; });
+        if (backPrev.length) {
+          state.topic = backPrev[backPrev.length - 1];
+          return out('Going back to "' + state.topic + '".' + (DEFS[state.topic] ? ' ' + cap(state.topic) + ' is ' + DEFS[state.topic] : ' Where were we \u2014 explain, draft, calculate, or build?'), 'continuity');
+        }
+        return out('Back to the start, then. Nothing built, nothing lost' + (state.name ? ', ' + state.name : '') + '. Ask, draft, calculate, or order a build.', 'continuity');
+      }
+      if (/make (it|that) simpler|explain (it )?(simpler|simply|like im five|to a child)|i don t (know|understand)( what that means)?|don t know explain|too complicated/.test(t)) {
+        state.pendingBuild = null;
+        var simpleTopic = state.topic;
+        if (simpleTopic && DEFS[simpleTopic]) {
+          var firstClause = DEFS[simpleTopic].split(/[.;]/)[0];
+          return out('Simpler: ' + simpleTopic + ' is ' + firstClause + '. Think of it this way \u2014 if you can say what goes in and what comes out, you understand the core. Want an example, or shall I go one step deeper?', 'answer');
+        }
+        if (state.lastAnswer) return out('Simpler version of my last answer: ' + state.lastAnswer.split(/[.!?]/).slice(0, 2).join('. ') + '. Tell me which word lost you and I\u2019ll unpack just that part.', 'answer');
+        return out('Happy to explain simpler \u2014 simpler about what? Name the topic and I\u2019ll use plain words and an example.', 'clarify');
+      }
+      if (/^(prove (that|it)|how do you know( that)?|evidence)\??$/.test(t)) {
+        return out('Fair challenge. What I can prove here: executed tests, not claims. ' + (state.topic && DEFS[state.topic] ? 'For "' + state.topic + '" my source is the on-device definition set in this page (brain.js), written to be checked \u2014 and the async path can pull the public database index and Wikipedia with topic keywords only so you can compare. ' : '') + 'Signature Math \u2014 deterministic, proven by executed tests. It either works or it doesn\u2019t. Test it. Where I have no executed proof or source, I say so instead of asking you to trust me.', 'answer');
+      }
+      if (/where did you get that|whats your source|source for that/.test(t)) {
+        return out('Source, plainly: ' + (state.topic ? 'that came from the on-device definition/knowledge set in this page for "' + state.topic + '" \u2014 no server, no other user\u2019s data. ' : 'my answers come from the on-device knowledge set in this page. ') + 'For build orders and unknown terms I also check the public database index and Wikipedia using scrubbed topic keywords only, and I show those steps and links in the answer. If a claim has no source I can show, I label it unproven.', 'answer');
+      }
+      if (/^(build|make|create) (me )?(something|anything)( useful| cool| good)?\.?$/.test(t)) {
+        state.awaiting = 'idea';
+        return out('I could \u2014 but "something useful" could be a hundred things, and building the wrong one wastes your time. Useful for what: garden, money math, tracking a list, planning your week, learning a topic? Name the job (or the person it\u2019s for) and I build exactly that straight away.', 'clarify');
+      }
+      if (/\b(build|make|create)\b[^.]*\bbut (don t|dont|do not) (build|make|create)\b/.test(t) || /\byes and no\b/.test(t)) {
+        return out('That order contradicts itself \u2014 build it and don\u2019t build it. I won\u2019t pick for you. Say "build <the thing>" and I build it now, or "don\u2019t build" and nothing gets made.', 'clarify');
+      }
+      if (/continue where (we|i) left off|pick up where|where were we/.test(t)) {
+        if (state.topic || state.name || state.lastNeed)
+          return out('Picking up where we left off' + (state.name ? ', ' + state.name : '') + ': ' + (state.topic ? 'we were on "' + state.topic + '"' : 'no topic pinned') + (state.lastNeed ? '; last built: "' + state.lastNeed + '" (local artifact, not deployed)' : '') + '. Continue from there, or start something new?', 'continuity');
+        return out('Nothing to resume yet this session \u2014 no topic, name, or build recorded. Start anywhere: a question, a calculation, or a build order, and I\u2019ll keep the thread.', 'continuity');
+      }
+      if (/oh great|just what i needed|another (chatbot|ai)|yeah right|sure thing genius/.test(t)) {
+        return out('Fair \u2014 skepticism earned. I\u2019m a local rule brain on this device, not a cloud model, and I\u2019d rather prove it than pitch it: give me a calculation, a typo-ridden definition, or a build order and judge the result. If it\u2019s wrong, say "that isn\u2019t what I asked" and I repair it.', 'answer');
+      }
+      if (/moon is made of cheese|earth is flat|sun (revolves|orbits) (around )?the earth/.test(t)) {
+        return out('Gentle correction before I answer on a false premise: the Moon is rock (samples brought back by Apollo and robotic missions confirm it), Earth is an oblate spheroid, and Earth orbits the Sun. Happy to explain any of those properly \u2014 which one were you asking about?', 'answer');
+      }
+      if (raw.length > 600) {
+        var tailQ = raw.slice(-220);
+        var longDef = null;
+        Object.keys(DEFS).forEach(function (k) { if (!longDef && tailQ.toLowerCase().indexOf(k) >= 0) longDef = k; });
+        if (longDef) { state.topic = longDef; return out('That was a long message (' + raw.length + ' characters) \u2014 I read to the end, where you ask about ' + longDef + '. ' + cap(longDef) + ' is ' + DEFS[longDef] + ' If the earlier part had a second ask, repeat just that part and I\u2019ll do it next.', 'answer'); }
+        return out('That was a long message (' + raw.length + ' characters). I won\u2019t pretend I parsed every line perfectly \u2014 my local brain works best one clear ask at a time. Give me the main question or order in one line and I\u2019ll do that first, then the rest in parts.', 'clarify');
+      }
+      if (/\band also\b/.test(t) && t.split('and also').length >= 2) {
+        var parts = raw.split(/\s+and also\s+/i), answers = [];
+        parts.forEach(function (part, i) {
+          var pt = norm(part), pm;
+          if ((pm = pt.match(/(?:what is|define|explain)\s+(?:a\s+|an\s+|the\s+)?(.+?)\??$/)) && fuzzyDef(pm[1]))
+            answers.push((i+1) + '. ' + cap(fuzzyDef(pm[1]).term) + ' is ' + fuzzyDef(pm[1]).def);
+          else if (/^\d+\s*[+\-*\/]\s*\d+$/.test(pt.trim())) answers.push((i+1) + '. ' + pt.trim() + ' = ' + safeMath(pt.trim()) + '.');
+          else if (/draft|letter|email|list|plan/.test(pt)) answers.push((i+1) + '. Draft noted \u2014 give me who it\u2019s to and what it\u2019s about and I\u2019ll write it from your facts, no invented details.');
+          else if (/\b(make|build|create)\b/.test(pt)) answers.push((i+1) + '. Build noted: "' + part.trim() + '" \u2014 say it as its own order and I build it with tests.');
+          else answers.push((i+1) + '. On "' + part.trim().slice(0, 60) + '": I need that as its own line to do it properly \u2014 ask it next and I will.');
+        });
+        return out('Multiple subjects \u2014 taking them one at a time:\n' + answers.join('\n'), 'answer');
       }
       if (/^(make|fix|improve|change) it (better|good|nicer)\.?$/.test(t) && !state.topic) {
         return out('Better how, and what is "it"? Name the thing and the change — for example "make the garden planner add watering reminders" — and I will build that exact improvement. I will not guess and build the wrong thing.', 'clarify');
@@ -1024,7 +1129,7 @@
           'Quick table on a $50 bill: 15% = $7.50 tip ($57.50 total) \u00B7 18% = $9.00 ($59.00) \u00B7 20% = $10.00 ($60.00) \u00B7 25% = $12.50 ($62.50).\n' +
           'Give me a bill amount, a percent, and how many people, and I will run your exact numbers. ' +
           'I also made the small working calculator tool in-page and the package around it as a local artifact (download in the pipeline panel). ' +
-          'Status, kept separate: response given, artifact built, brain paths harness-tested, NOT deployed until published and verified live.';
+          'Status, kept separate: response given, artifact built, artifact built locally, purpose tests run by the test runner before any tested claim, NOT deployed until published and verified live.';
         tipArt.text += '\n\n' + tipText;
         return out(tipText, 'artifact', { artifact: tipArt });
       }
@@ -1132,27 +1237,31 @@
       /* creative + word math: actually do it, never dead-end */
       var creative = creativeAnswer(raw);
       if (creative) { state.topic = creative.form + ' about ' + creative.topic;
-        return out(creative.text, 'creative', { artifact: { title: cap(creative.form) + ' about ' + creative.topic, text: creative.text, status: { response:true, artifact:true, tested:'harness paths', deployed:false } } }); }
+        return out(creative.text, 'creative', { artifact: { title: cap(creative.form) + ' about ' + creative.topic, text: creative.text, status: { response:true, artifact:true, tested:false, deployed:false } } }); }
       var wm = wordMathAnswer(raw);
       if (wm) return out(wm, 'math');
       /* drafting — real, from user facts, placeholders, no invention */
       if (/\b(write|draft|compose)\b/.test(t) && (fuzzyHas(t,'letter') || fuzzyHas(t,'email') || fuzzyHas(t,'plan') || fuzzyHas(t,'list'))) {
         var kind = fuzzyHas(t,'plan') ? 'plan' : fuzzyHas(t,'list') ? 'list' : (fuzzyHas(t,'email') ? 'email' : 'letter');
+        if ((kind === 'letter' || kind === 'email') && !/\bto\s+[A-Z]/.test(raw) && !/\babout\b/i.test(raw)) {
+          state.awaiting = 'draft-facts';
+          return out('I can draft that — I just need the missing facts so I don’t invent them: who is it to, and what is it about? Example: "draft a letter to Sam about the schedule" and I write it from exactly that.', 'clarify');
+        }
         var body = draft(kind, raw, t); state.topic = kind + ' draft';
         return out('Here is a ' + kind + ' draft built only from what you gave me — bracketed parts are placeholders for facts I won\u2019t invent:\n\n' + body +
-          '\n\nGive me the missing facts and I\u2019ll fill them in exactly.', 'draft', { artifact: { title: cap(kind) + ' draft', text: body, status: { response:true, artifact:true, tested:'harness paths', deployed:false } } });
+          '\n\nGive me the missing facts and I\u2019ll fill them in exactly.', 'draft', { artifact: { title: cap(kind) + ' draft', text: body, status: { response:true, artifact:true, tested:false, deployed:false } } });
       }
       /* direct build order -> build NOW. The order IS the yes (Justin, 2026-12-21:
          "Makes no sense, yes who asked"). Never ask again. */
       if ((m = raw.match(/\b(?:make|build|create|generate|design)\s+(?:me\s+)?(?:an?\s+|the\s+)?(.+?)\.?$/i)) &&
           !/^(sure|certain)/.test(t)) {
-        var need = m[1].trim().replace(/\s+please$/i,'');
+        var need = m[1].trim().replace(/\s+please$/i,'').replace(/^exactly (this|that)[:\s]+/i,'').replace(/^exactly\s+/i,'');
         if (need.length >= 3 && !/^(a )?(letter|email|plan|list)\b/i.test(need)) {
           state.topic = need;
           var art2 = buildArtifact(need);
           return out('You asked, so I\u2019m building it — no need to say yes to your own order. Here is the package for "' + need + '": an expandable database (public + Signature labeled), a generator, a calculator where one fits, a chat-first page plus accessible plain version, and acceptance tests, as a local artifact you can download from the pipeline panel. ' +
             (art2.tool ? 'I also made the small working ' + art2.tool.type + ' tool in-page, labeled as such. ' : '') +
-            'Status, kept separate: response given, artifact built, brain paths harness-tested, NOT deployed until published and verified live.',
+            'Status, kept separate: response given, artifact built, artifact built locally, purpose tests run by the test runner before any tested claim, NOT deployed until published and verified live.',
             'artifact', { artifact: art2 });
         }
       }
@@ -1210,6 +1319,10 @@
           return out((found.exact ? '' : 'I read that as "' + found.term + '" (typo-tolerant match). ') +
             cap(found.term) + ' is ' + found.def + ' My own extra idea: I could also build a ' + found.term + ' package around it. You didn\u2019t ask for that, so I\u2019ll only build it if you say yes.', 'proposal');
         }
+        var firstWord = norm(m[1]).split(' ')[0];
+        var wordDef = firstWord && firstWord.length > 3 ? fuzzyDef(firstWord) : null;
+        if (wordDef) { state.topic = wordDef.term;
+          return out('I read that through the typos as "' + wordDef.term + '". ' + cap(wordDef.term) + ' is ' + wordDef.def + ' If you meant a different technical term, spell it once more and I will check that exact one.', 'answer'); }
         return out('I don\u2019t have a solid local definition for "' + m[1].trim() + '", and I won\u2019t invent one. Here is what I will do: check the network files and look online (async path), or say "make me a ' + m[1].trim() + ' package" and I\u2019ll build it straight away — your order is the yes. A connected cloud backend would answer more broadly — it is code-ready, not deployed.', 'unknown');
       }
       /* known why-questions: brief real answer, never continuity */
@@ -1378,7 +1491,7 @@
           /^(can|could) you (make|build|create) an? (database|website|app|generator)\.?$/.test(t))
         return Promise.resolve(reply(raw));
       // pending AI-extra yes -> async build; other pending cases stay sync
-      if (state.pendingBuild && /^(yes|yeah|yep|yup|go|go ahead|do it|build it|please do|sure|ok|okay|approved?)\b/.test(t)) {
+      if (state.pendingBuild && /^(yes|yeah|yep|yup|go ahead|do it|build it|please do|sure|ok|okay|approved?)\b/.test(t)) {
         var need0 = state.pendingBuild.need; state.pendingBuild = null; state.lastQ = null;
         state.turns++; state.history.push({ role: 'user', text: raw });
         return workOrder(need0, opts, true);
@@ -1427,6 +1540,9 @@
       replyAsync: replyAsync,
       ask: function (s) { return reply(s).text; },
       state: snapshot,
+      serialize: function () { return JSON.stringify({ turns: state.turns, topic: state.topic, name: state.name,
+        mood: state.mood, facts: state.facts, lastNeed: state.lastNeed, topicHistory: state.topicHistory,
+        history: state.history.slice(-40) }); },
       definitions: Object.keys(DEFS),
       _defs: DEFS
     };

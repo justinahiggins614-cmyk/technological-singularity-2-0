@@ -1,10 +1,36 @@
-/* Singularity 2.0 service worker — scoped to v2/ only (its own folder). */
-var CACHE='singularity-v2-2.0.1';
-var ASSETS=['./','./index.html','./accessible.html','./brain.js','./app.js','./design-tokens.css','./design-system.css',
-'./components.css','./animations.css','./responsive.css','./accessibility.css','./theme.js','./navigation.js',
-'./visuals.css','./accessible.txt','./completion/core.js','./completion/ui.js','./site-config.json','./manifest.webmanifest','./favicon.svg'];
-self.addEventListener('install',function(e){e.waitUntil(caches.open(CACHE).then(function(c){return c.addAll(ASSETS);}).then(function(){return self.skipWaiting();}));});
-self.addEventListener('activate',function(e){e.waitUntil(caches.keys().then(function(keys){return Promise.all(keys.map(function(k){return k===CACHE?null:caches.delete(k);}));}).then(function(){return self.clients.claim();}));});
-self.addEventListener('fetch',function(e){if(e.request.method!=='GET')return;if(new URL(e.request.url).origin!==self.location.origin)return;
-e.respondWith(caches.match(e.request).then(function(hit){return hit||fetch(e.request).then(function(res){
-var copy=res.clone();caches.open(CACHE).then(function(c){c.put(e.request,copy);});return res;}).catch(function(){return caches.match('./index.html');});}));});
+/* Singularity 2.0 service worker — scoped to this folder only.
+   Round 2: deletes ONLY Singularity-owned caches (singularity-v2- prefix),
+   offline fallback ONLY for navigation requests; JSON/assets fail honestly
+   instead of silently serving HTML. */
+var CACHE = 'singularity-v2-2.0.2';
+var PREFIX = 'singularity-v2-';
+var ASSETS = ['./', './index.html', './accessible.html', './brain.js', './app.js', './design-tokens.css', './design-system.css',
+  './components.css', './animations.css', './responsive.css', './accessibility.css', './theme.js', './navigation.js',
+  './visuals.css', './accessible.txt', './completion/core.js', './completion/ui.js', './completion/round2.js',
+  './qa/qa-lookup.js', './qa/singularity.json', './site-config.json', './manifest.webmanifest', './favicon.svg'];
+self.addEventListener('install', function (e) {
+  e.waitUntil(caches.open(CACHE).then(function (c) { return c.addAll(ASSETS); }).then(function () { return self.skipWaiting(); }));
+});
+self.addEventListener('activate', function (e) {
+  e.waitUntil(caches.keys().then(function (keys) {
+    return Promise.all(keys.map(function (k) {
+      return (k.indexOf(PREFIX) === 0 && k !== CACHE) ? caches.delete(k) : null;
+    }));
+  }).then(function () { return self.clients.claim(); }));
+});
+self.addEventListener('fetch', function (e) {
+  if (e.request.method !== 'GET') return;
+  if (new URL(e.request.url).origin!==self.location.origin) return;
+  e.respondWith(caches.match(e.request).then(function (hit) {
+    if (hit) return hit;
+    return fetch(e.request).then(function (res) {
+      var copy = res.clone();
+      caches.open(CACHE).then(function (c) { c.put(e.request, copy); });
+      return res;
+    }).catch(function () {
+      if (e.request.mode === 'navigate') return caches.match('./index.html');
+      return new Response(JSON.stringify({ error: 'offline', url: e.request.url }),
+        { status: 503, headers: { 'content-type': 'application/json' } });
+    });
+  }));
+});

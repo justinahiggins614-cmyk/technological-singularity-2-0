@@ -6,7 +6,7 @@
 <style>body{font-family:Georgia,serif;max-width:760px;margin:40px auto;padding:0 20px;line-height:1.65;color:#111;background:#fff}
 h1{font-size:2rem}a{color:#0645ad}</style></head><body>
 <h1>The Technological Singularity 2.0 — Accessible</h1>
-<p>By <strong>Anonymous of Peace</strong>. Free to use. This page needs no JavaScript and no login.</p>
+<p>By <strong>Anonymous of Peace</strong>. Free to use. No login. The reading content needs no JavaScript; the forms below are a usable alternative to the main chat — ask, build, and calculate right here, on this device.</p>
 <h2>What this is</h2>
 <p>A chat-first secretary: answers first, tracks the thread, drafts from your facts, does math and
 conversions, defines terms with typo tolerance, and builds what you order. <strong>You ask. It builds.</strong> If you said make it, that is the yes — it only asks first when the extra idea is its own.</p>
@@ -20,6 +20,67 @@ conversions, defines terms with typo tolerance, and builds what you order. <stro
 <h2>Network snapshot (verified 2026-12-21)</h2>
 <p>Databases 88,336 (main and live-shell match in this snapshot) · Websites 92,247 (main) · Records 15,215,211 (main).
 Snapshot verified 2026-12-21; counts move as the network grows.</p>
+<h2>Ask, build, calculate — form version</h2>
+<form id="askForm"><p><label for="askInput">Ask a question</label><br>
+<input id="askInput" name="ask" size="50" placeholder="e.g. what is entropy">
+<button type="submit">Ask</button></p></form>
+<form id="buildForm"><p><label for="buildInput">Build something (your order is the yes)</label><br>
+<input id="buildInput" name="build" size="50" placeholder="e.g. garden planner">
+<button type="submit">Build and test</button></p></form>
+<form id="calcForm"><p><label for="calcInputA">Calculate</label><br>
+<input id="calcInputA" name="calc" size="50" placeholder="e.g. 15% of 80">
+<button type="submit">Calculate</button></p></form>
+<p><button type="button" id="zipBtn" disabled>Download last build (.zip)</button></p>
+<h3>Result</h3>
+<div id="accOut" aria-live="polite" tabindex="0"><p>Results appear here. Everything runs on this device; localStorage is not encrypted; cloud backend is code-ready, not deployed, with a daily limit that resets tomorrow when connected.</p></div>
+<script src="brain.js"></script>
+<script src="completion/round2.js"></script>
+<script src="qa/qa-lookup.js"></script>
+<script src="qa/qa-generator.js"></script>
+<script>
+(function(){
+  var brain = window.SingularityBrain.createBrain();
+  var out = document.getElementById('accOut');
+  var lastZip = null, qa = null;
+  if (window.fetch) fetch('qa/singularity.json').then(function(r){return r.json();}).then(function(d){qa=d.entries;}).catch(function(){});
+  function show(text){ out.textContent=''; var pre=document.createElement('pre');
+    pre.style.whiteSpace='pre-wrap'; pre.textContent=text; out.appendChild(pre); out.focus(); }
+  document.getElementById('askForm').addEventListener('submit', function(e){
+    e.preventDefault();
+    var q=document.getElementById('askInput').value.trim(); if(!q) return;
+    var res=brain.reply(q);
+    if(qa && window.QALookup && (res.kind==='engage'||res.kind==='unknown')){
+      var hit=window.QALookup.lookup(qa,q);
+      if(hit){ show(hit.entry.answer+'\n\nSource: Singularity Q&A database ('+hit.entry.id+')'); return; }
+    }
+    show(res.text);
+  });
+  document.getElementById('buildForm').addEventListener('submit', function(e){
+    e.preventDefault();
+    var need=document.getElementById('buildInput').value.trim(); if(!need) return;
+    var R=window.SingularityRound2;
+    var pkg=R.buildSubjectPackage(need,{runTests:false});
+    var report=R.runArtifactTests(pkg);
+    lastZip=R.packageZip(pkg);
+    document.getElementById('zipBtn').disabled=false;
+    show('Built: '+need+' ('+pkg.kind+' subject package, '+lastZip.files.length+' files)\n'+
+      'Purpose tests executed: '+report.passed+'/'+report.total+' passed at '+report.timestamp+'\n'+
+      report.results.map(function(r){return (r.pass?'PASS ':'FAIL ')+r.name;}).join('\n')+
+      '\nTested: '+pkg.status.tested+' · Deployed: false (not published/live-verified). Download the ZIP below.');
+  });
+  document.getElementById('calcForm').addEventListener('submit', function(e){
+    e.preventDefault();
+    var q=document.getElementById('calcInputA').value.trim(); if(!q) return;
+    show(brain.ask(q));
+  });
+  document.getElementById('zipBtn').addEventListener('click', function(){
+    if(!lastZip) return;
+    var a=document.createElement('a');
+    a.href=URL.createObjectURL(new Blob([lastZip.bytes],{type:'application/zip'}));
+    a.download=lastZip.filename; document.body.appendChild(a); a.click(); a.remove();
+  });
+})();
+</script>
 <h2>Definitions</h2>
 <p><strong>Recursive self-improvement:</strong> a system improves itself, then the improved system
 improves itself again; gains can compound, runaway outcome unproven.</p>

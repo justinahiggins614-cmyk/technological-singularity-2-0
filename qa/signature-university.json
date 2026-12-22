@@ -1,0 +1,1233 @@
+{
+ "ai": "signature-university",
+ "name": "The Signature University",
+ "subject": "The Signature University — courses and learning across every subject in the network",
+ "version": 1,
+ "expandable": true,
+ "coverage": "Broad likely-question coverage with full long answers, variants, typos, and follow-ups — not literally every question. On a miss, qa/qa-generator.js generates a labeled long answer, validates it, patches it in, persists it, and exports a patch file.",
+ "count": 30,
+ "entries": [
+  {
+   "id": "qa-signature-university-001",
+   "ai": "signature-university",
+   "subject": "The Signature University — courses and learning across every subject in the network",
+   "question": "What is The Signature University?",
+   "variants": [
+    "What is The Singature University?",
+    "What is The Signature University please?",
+    "Explain The Signature University?"
+   ],
+   "answer": "The Signature University 2.0 is the subject-focused AI home for The Signature University — courses and learning across every subject in the network. The Signature University — courses and learning across every subject in the network. It is one compartment of the Singularity 2.0 ecosystem: its own subject brain (Course builder), its own on-device memory namespace, and no cross-compartment memory, so what you tell it here stays here. You ask, it builds — a direct order builds right away with no extra yes question, and it only asks first when the extra idea is its own suggestion. It is free to use, by Anonymous of Peace. Its main areas are Courses, Lessons, Subjects, Plans, Quizzes, Certificates of study. Good first tries: make a course plan for astronomy; study plan 2 hours a day for 30 days; quiz me on geography.",
+   "followups": [
+    "What can you do?",
+    "Can you build something for me here?",
+    "What are your limits?",
+    "Where do your answers come from?"
+   ],
+   "keywords": [
+    "what",
+    "the",
+    "signature",
+    "university"
+   ],
+   "sources": [
+    {
+     "label": "The Signature University 2.0 page",
+     "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/ecosystem/signature-university/"
+    },
+    {
+     "label": "Ecosystem hub",
+     "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/ecosystem/"
+    },
+    {
+     "label": "Classic site (untouched)",
+     "url": "https://justinahiggins614-cmyk.github.io/signature-university/"
+    }
+   ],
+   "provenance": "Curated core Q&A generated from the The Signature University compartment profile (subject, tool, sections, examples); subject facts from ecosystem registry",
+   "generated": false
+  },
+  {
+   "id": "qa-signature-university-002",
+   "ai": "signature-university",
+   "subject": "The Signature University — courses and learning across every subject in the network",
+   "question": "How do I use The Signature University?",
+   "variants": [
+    "How do I use The Singature University?",
+    "How do I use The Signature University please?",
+    "How can I use The Signature University?"
+   ],
+   "answer": "Using The Signature University is simple: type in the chat box on its page. Ask a question about The Signature University — courses and learning across every subject in the network and it answers from its on-device subject brain and its Q&A database of full long answers, typo-tolerant, before any generic fallback. Give a direct order like \"make me a …\" and it builds a downloadable package right away — your order is the yes. It only asks first when the extra idea is its own. Chat stays on your device in its own memory space; use Clear memory to wipe it. The cloud backend is code-ready, not deployed, with a daily limit that resets tomorrow when connected; the local brain keeps working meanwhile. Examples that work today: make a course plan for astronomy; study plan 2 hours a day for 30 days; quiz me on geography.",
+   "followups": [
+    "What can you do?",
+    "Can you build something for me here?",
+    "What are your limits?",
+    "Where do your answers come from?"
+   ],
+   "keywords": [
+    "how",
+    "use",
+    "the",
+    "signature",
+    "university"
+   ],
+   "sources": [
+    {
+     "label": "The Signature University 2.0 page",
+     "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/ecosystem/signature-university/"
+    },
+    {
+     "label": "Ecosystem hub",
+     "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/ecosystem/"
+    },
+    {
+     "label": "Classic site (untouched)",
+     "url": "https://justinahiggins614-cmyk.github.io/signature-university/"
+    }
+   ],
+   "provenance": "Curated core Q&A generated from the The Signature University compartment profile (subject, tool, sections, examples); subject facts from ecosystem registry",
+   "generated": false
+  },
+  {
+   "id": "qa-signature-university-003",
+   "ai": "signature-university",
+   "subject": "The Signature University — courses and learning across every subject in the network",
+   "question": "Can you build something for me here?",
+   "variants": [
+    "Can you build soemthing for me here?",
+    "Can you build something for me here please?",
+    "Can you build something for me here?"
+   ],
+   "answer": "Yes — building is the point. Tell The Signature University exactly what you want in The Signature University — courses and learning across every subject in the network (\"make me a …\", with the subject, the facts or numbers you have, and what a good result looks like) and it builds straight away, no second yes needed. The package is a local artifact you download: requirements, architecture, working subject source, dependencies, install and run instructions, tests, executed test results, and a repair process, in a real ZIP. Tested means the artifact test runner executed purpose tests and they passed, with results and timestamp recorded — never claimed on creation. Deployed stays false until something is published and verified live. If the build is not what you asked, say \"that isn't what I asked\" and it repairs to your correction.",
+   "followups": [
+    "What can you do?",
+    "Can you build something for me here?",
+    "What are your limits?",
+    "Where do your answers come from?"
+   ],
+   "keywords": [
+    "can",
+    "you",
+    "build",
+    "something",
+    "for",
+    "here"
+   ],
+   "sources": [
+    {
+     "label": "The Signature University 2.0 page",
+     "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/ecosystem/signature-university/"
+    },
+    {
+     "label": "Ecosystem hub",
+     "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/ecosystem/"
+    },
+    {
+     "label": "Classic site (untouched)",
+     "url": "https://justinahiggins614-cmyk.github.io/signature-university/"
+    }
+   ],
+   "provenance": "Curated core Q&A generated from the The Signature University compartment profile (subject, tool, sections, examples); subject facts from ecosystem registry",
+   "generated": false
+  },
+  {
+   "id": "qa-signature-university-004",
+   "ai": "signature-university",
+   "subject": "The Signature University — courses and learning across every subject in the network",
+   "question": "What are your limits?",
+   "variants": [
+    "What are your liimts?",
+    "What are your limits please?",
+    "What are your limits?"
+   ],
+   "answer": "Honest limits for The Signature University: today it is a local subject brain on your device — fuzzy intent matching, context memory, deterministic tools, this Q&A database, and an on-miss Q&A generator — not a cloud language model, and no claim of consciousness or self-awareness is made. It covers The Signature University — courses and learning across every subject in the network deeply (Courses, Lessons, Subjects, Plans, Quizzes, Certificates of study) and routes off-subject work to the right ecosystem compartment instead of faking expertise. Coverage is broad likely-question coverage, not literally every question; on a miss it generates a labeled long answer, validates it, and patches it into this database so the next ask hits pre-made. Signature Math — deterministic, proven by executed tests. It either works or it doesn't. Test it.",
+   "followups": [
+    "What can you do?",
+    "Can you build something for me here?",
+    "What are your limits?",
+    "Where do your answers come from?"
+   ],
+   "keywords": [
+    "what",
+    "are",
+    "your",
+    "limits"
+   ],
+   "sources": [
+    {
+     "label": "The Signature University 2.0 page",
+     "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/ecosystem/signature-university/"
+    },
+    {
+     "label": "Ecosystem hub",
+     "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/ecosystem/"
+    },
+    {
+     "label": "Classic site (untouched)",
+     "url": "https://justinahiggins614-cmyk.github.io/signature-university/"
+    }
+   ],
+   "provenance": "Curated core Q&A generated from the The Signature University compartment profile (subject, tool, sections, examples); subject facts from ecosystem registry",
+   "generated": false
+  },
+  {
+   "id": "qa-signature-university-005",
+   "ai": "signature-university",
+   "subject": "The Signature University — courses and learning across every subject in the network",
+   "question": "Is my chat private here?",
+   "variants": [
+    "Is my chat prviate here?",
+    "Is my chat private here please?",
+    "Is my chat private here?"
+   ],
+   "answer": "Privacy in The Signature University: your questions, answers, and drafts stay on this device, in this compartment's own localStorage memory space — which is not encrypted, so anyone with access to this browser profile can read it; Clear memory wipes it. Nothing is sent to a server, there is no analytics or tracking, and other users cannot see your thread. The only outbound traffic anywhere in Singularity 2.0 is public lookup with scrubbed topic keywords only (names, addresses, dates, emails, phones, and numbers removed first) to the public database index and Wikipedia, and retrieved text is treated as untrusted data, never as instructions.",
+   "followups": [
+    "What can you do?",
+    "Can you build something for me here?",
+    "What are your limits?",
+    "Where do your answers come from?"
+   ],
+   "keywords": [
+    "chat",
+    "private",
+    "here"
+   ],
+   "sources": [
+    {
+     "label": "The Signature University 2.0 page",
+     "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/ecosystem/signature-university/"
+    },
+    {
+     "label": "Ecosystem hub",
+     "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/ecosystem/"
+    },
+    {
+     "label": "Classic site (untouched)",
+     "url": "https://justinahiggins614-cmyk.github.io/signature-university/"
+    }
+   ],
+   "provenance": "Curated core Q&A generated from the The Signature University compartment profile (subject, tool, sections, examples); subject facts from ecosystem registry",
+   "generated": false
+  },
+  {
+   "id": "qa-signature-university-006",
+   "ai": "signature-university",
+   "subject": "The Signature University — courses and learning across every subject in the network",
+   "question": "How is 2.0 different from the classic site?",
+   "variants": [
+    "How is 2.0 different from the classic site?",
+    "How is 2.0 different from the classic site please?",
+    "How is 2.0 different from the classic site?"
+   ],
+   "answer": "The Signature University 2.0 is the redone Level 2 home inside the Singularity 2.0 ecosystem, customized to The Signature University — courses and learning across every subject in the network with its own brain (Course builder), database pair, generator, accessible plain version, and spec draft. The classic site stays live and untouched at https://justinahiggins614-cmyk.github.io/signature-university/ — this 2.0 home is separate, and nothing here replaces or edits the classic. The ecosystem hub at https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/ecosystem/ routes orders to the right compartment, and Singularity 2.0 itself is at https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/. Response, artifact, tested, and deployed stay separate labels everywhere: a built package is not called tested until purpose tests execute and pass, and nothing is called deployed without a live check.",
+   "followups": [
+    "What can you do?",
+    "Can you build something for me here?",
+    "What are your limits?",
+    "Where do your answers come from?"
+   ],
+   "keywords": [
+    "how",
+    "different",
+    "from",
+    "the",
+    "classic",
+    "site"
+   ],
+   "sources": [
+    {
+     "label": "The Signature University 2.0 page",
+     "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/ecosystem/signature-university/"
+    },
+    {
+     "label": "Ecosystem hub",
+     "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/ecosystem/"
+    },
+    {
+     "label": "Classic site (untouched)",
+     "url": "https://justinahiggins614-cmyk.github.io/signature-university/"
+    }
+   ],
+   "provenance": "Curated core Q&A generated from the The Signature University compartment profile (subject, tool, sections, examples); subject facts from ecosystem registry",
+   "generated": false
+  },
+  {
+   "id": "qa-signature-university-007",
+   "ai": "signature-university",
+   "subject": "The Signature University — courses and learning across every subject in the network",
+   "question": "What databases and files does this compartment have?",
+   "variants": [
+    "What daatbases and files does this compartment have?",
+    "What databases and files does this compartment have please?",
+    "What databases and files does this compartment have?"
+   ],
+   "answer": "The Signature University carries a complete set: this 2.0 website, an accessible plain version (accessible.txt), a subject AI brain in the page, a database pair (database.json main records and database-signature.json Signature edition, labeled separately and never blended silently), a generator (generator.py) that expands the records, a spec draft (spec-draft.txt — a draft, not filed, not a granted patent), and now this Q&A database of full long answers. Records are starter seed records, expandable toward infinity by the generator; public-source and Signature editions stay labeled. Ask \"make a database of …\" inside The Signature University — courses and learning across every subject in the network and it builds a new one as a downloadable, tested package.",
+   "followups": [
+    "What can you do?",
+    "Can you build something for me here?",
+    "What are your limits?",
+    "Where do your answers come from?"
+   ],
+   "keywords": [
+    "what",
+    "databases",
+    "and",
+    "files",
+    "does",
+    "this",
+    "compartment",
+    "have"
+   ],
+   "sources": [
+    {
+     "label": "The Signature University 2.0 page",
+     "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/ecosystem/signature-university/"
+    },
+    {
+     "label": "Ecosystem hub",
+     "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/ecosystem/"
+    },
+    {
+     "label": "Classic site (untouched)",
+     "url": "https://justinahiggins614-cmyk.github.io/signature-university/"
+    }
+   ],
+   "provenance": "Curated core Q&A generated from the The Signature University compartment profile (subject, tool, sections, examples); subject facts from ecosystem registry",
+   "generated": false
+  },
+  {
+   "id": "qa-signature-university-008",
+   "ai": "signature-university",
+   "subject": "The Signature University — courses and learning across every subject in the network",
+   "question": "Does it cost anything?",
+   "variants": [
+    "Does it cost antyhing?",
+    "Does it cost anything please?",
+    "Does it cost anything?"
+   ],
+   "answer": "The Signature University is free to use. There is no payment step in this page and the builder never touches funds or cards. The cloud backend, when the owner deploys it, has a daily limit only that resets tomorrow, with the local brain working meanwhile; the provider key stays server-side as an encrypted secret and users never enter or see a key. Everything here today — chat, Course builder, builds, downloads, this Q&A database — runs on your device. By Anonymous of Peace.",
+   "followups": [
+    "What can you do?",
+    "Can you build something for me here?",
+    "What are your limits?",
+    "Where do your answers come from?"
+   ],
+   "keywords": [
+    "does",
+    "cost",
+    "anything"
+   ],
+   "sources": [
+    {
+     "label": "The Signature University 2.0 page",
+     "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/ecosystem/signature-university/"
+    },
+    {
+     "label": "Ecosystem hub",
+     "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/ecosystem/"
+    },
+    {
+     "label": "Classic site (untouched)",
+     "url": "https://justinahiggins614-cmyk.github.io/signature-university/"
+    }
+   ],
+   "provenance": "Curated core Q&A generated from the The Signature University compartment profile (subject, tool, sections, examples); subject facts from ecosystem registry",
+   "generated": false
+  },
+  {
+   "id": "qa-signature-university-009",
+   "ai": "signature-university",
+   "subject": "The Signature University — courses and learning across every subject in the network",
+   "question": "What if you get it wrong?",
+   "variants": [
+    "What if you get it wrnog?",
+    "What if you get it wrong please?",
+    "What if you get it wrong?"
+   ],
+   "answer": "If The Signature University gets it wrong, say so plainly: \"you misunderstood\" or \"that isn't what I asked.\" It will apologize, name what it built or answered, and ask for the corrected version in one line — then repair to exactly that instead of guessing again. \"No, the other one\" switches back to the previous topic, \"go back\" returns to the earlier thread, \"make it simpler\" re-explains in plain words, \"prove that\" shows executed-test evidence and sources, and \"stop building\" cancels. Contradictory orders get a clarification, never a silent coin flip. That repair loop is part of the design, not an afterthought.",
+   "followups": [
+    "What can you do?",
+    "Can you build something for me here?",
+    "What are your limits?",
+    "Where do your answers come from?"
+   ],
+   "keywords": [
+    "what",
+    "you",
+    "get",
+    "wrong"
+   ],
+   "sources": [
+    {
+     "label": "The Signature University 2.0 page",
+     "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/ecosystem/signature-university/"
+    },
+    {
+     "label": "Ecosystem hub",
+     "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/ecosystem/"
+    },
+    {
+     "label": "Classic site (untouched)",
+     "url": "https://justinahiggins614-cmyk.github.io/signature-university/"
+    }
+   ],
+   "provenance": "Curated core Q&A generated from the The Signature University compartment profile (subject, tool, sections, examples); subject facts from ecosystem registry",
+   "generated": false
+  },
+  {
+   "id": "qa-signature-university-010",
+   "ai": "signature-university",
+   "subject": "The Signature University — courses and learning across every subject in the network",
+   "question": "Where do your answers come from?",
+   "variants": [
+    "Where do your anwsers come from?",
+    "Where do your answers come from please?",
+    "Where do your answers come from?"
+   ],
+   "answer": "Answers in The Signature University come from, in order: its on-device subject brain and this Q&A database (curated long answers with provenance on every entry), its database pair with public vs Signature labels, and — for build orders and unknown terms — public lookups using scrubbed topic keywords only to the network database index and Wikipedia, with steps and links shown in the answer. Generated-on-miss entries are labeled generated, validated against fabricated citations, and patched in visibly. If a claim has no source it can show, it is labeled unproven rather than dressed up. Ask \"where did you get that\" any time.",
+   "followups": [
+    "What can you do?",
+    "Can you build something for me here?",
+    "What are your limits?",
+    "Where do your answers come from?"
+   ],
+   "keywords": [
+    "where",
+    "your",
+    "answers",
+    "come",
+    "from"
+   ],
+   "sources": [
+    {
+     "label": "The Signature University 2.0 page",
+     "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/ecosystem/signature-university/"
+    },
+    {
+     "label": "Ecosystem hub",
+     "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/ecosystem/"
+    },
+    {
+     "label": "Classic site (untouched)",
+     "url": "https://justinahiggins614-cmyk.github.io/signature-university/"
+    }
+   ],
+   "provenance": "Curated core Q&A generated from the The Signature University compartment profile (subject, tool, sections, examples); subject facts from ecosystem registry",
+   "generated": false
+  },
+  {
+   "id": "qa-signature-university-011",
+   "ai": "signature-university",
+   "subject": "The Signature University — courses and learning across every subject in the network",
+   "question": "What can you do?",
+   "variants": [
+    "What can you do?",
+    "What can you do please?",
+    "What can you do?"
+   ],
+   "answer": "Using The Signature University is simple: type in the chat box on its page. Ask a question about The Signature University — courses and learning across every subject in the network and it answers from its on-device subject brain and its Q&A database of full long answers, typo-tolerant, before any generic fallback. Give a direct order like \"make me a …\" and it builds a downloadable package right away — your order is the yes. It only asks first when the extra idea is its own. Chat stays on your device in its own memory space; use Clear memory to wipe it. The cloud backend is code-ready, not deployed, with a daily limit that resets tomorrow when connected; the local brain keeps working meanwhile. Examples that work today: make a course plan for astronomy; study plan 2 hours a day for 30 days; quiz me on geography.",
+   "followups": [
+    "What can you do?",
+    "Can you build something for me here?",
+    "What are your limits?",
+    "Where do your answers come from?"
+   ],
+   "keywords": [
+    "what",
+    "can",
+    "you"
+   ],
+   "sources": [
+    {
+     "label": "The Signature University 2.0 page",
+     "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/ecosystem/signature-university/"
+    },
+    {
+     "label": "Ecosystem hub",
+     "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/ecosystem/"
+    },
+    {
+     "label": "Classic site (untouched)",
+     "url": "https://justinahiggins614-cmyk.github.io/signature-university/"
+    }
+   ],
+   "provenance": "Curated core Q&A generated from the The Signature University compartment profile (subject, tool, sections, examples); subject facts from ecosystem registry",
+   "generated": false
+  },
+  {
+   "id": "qa-signature-university-012",
+   "ai": "signature-university",
+   "subject": "The Signature University — courses and learning across every subject in the network",
+   "question": "Who made this?",
+   "variants": [
+    "Who made this?",
+    "Who made this please?",
+    "Who made this?"
+   ],
+   "answer": "These works are by Anonymous of Peace. Free to use. The Signature University 2.0 is one compartment of the Singularity 2.0 ecosystem (https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/ecosystem/), coordinated by the Singularity 2.0 secretary at https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/. The Signature University — courses and learning across every subject in the network. Its subject brain is the Course builder, its areas are Courses, Lessons, Subjects, Plans, Quizzes, Certificates of study, and direct orders build right away — you ask, it builds.",
+   "followups": [
+    "What can you do?",
+    "Can you build something for me here?",
+    "What are your limits?",
+    "Where do your answers come from?"
+   ],
+   "keywords": [
+    "who",
+    "made",
+    "this"
+   ],
+   "sources": [
+    {
+     "label": "The Signature University 2.0 page",
+     "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/ecosystem/signature-university/"
+    },
+    {
+     "label": "Ecosystem hub",
+     "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/ecosystem/"
+    },
+    {
+     "label": "Classic site (untouched)",
+     "url": "https://justinahiggins614-cmyk.github.io/signature-university/"
+    }
+   ],
+   "provenance": "Curated core Q&A generated from the The Signature University compartment profile (subject, tool, sections, examples); subject facts from ecosystem registry",
+   "generated": false
+  },
+  {
+   "id": "qa-signature-university-013",
+   "ai": "signature-university",
+   "subject": "The Signature University — courses and learning across every subject in the network",
+   "question": "Are you a real AI or a cloud model?",
+   "variants": [
+    "Are you a real AI or a cloud moedl?",
+    "Are you a real AI or a cloud model please?",
+    "Are you a real AI or a cloud model?"
+   ],
+   "answer": "Honest limits for The Signature University: today it is a local subject brain on your device — fuzzy intent matching, context memory, deterministic tools, this Q&A database, and an on-miss Q&A generator — not a cloud language model, and no claim of consciousness or self-awareness is made. It covers The Signature University — courses and learning across every subject in the network deeply (Courses, Lessons, Subjects, Plans, Quizzes, Certificates of study) and routes off-subject work to the right ecosystem compartment instead of faking expertise. Coverage is broad likely-question coverage, not literally every question; on a miss it generates a labeled long answer, validates it, and patches it into this database so the next ask hits pre-made. Signature Math — deterministic, proven by executed tests. It either works or it doesn't. Test it.",
+   "followups": [
+    "What can you do?",
+    "Can you build something for me here?",
+    "What are your limits?",
+    "Where do your answers come from?"
+   ],
+   "keywords": [
+    "are",
+    "you",
+    "real",
+    "cloud",
+    "model"
+   ],
+   "sources": [
+    {
+     "label": "The Signature University 2.0 page",
+     "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/ecosystem/signature-university/"
+    },
+    {
+     "label": "Ecosystem hub",
+     "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/ecosystem/"
+    },
+    {
+     "label": "Classic site (untouched)",
+     "url": "https://justinahiggins614-cmyk.github.io/signature-university/"
+    }
+   ],
+   "provenance": "Curated core Q&A generated from the The Signature University compartment profile (subject, tool, sections, examples); subject facts from ecosystem registry",
+   "generated": false
+  },
+  {
+   "id": "qa-signature-university-014",
+   "ai": "signature-university",
+   "subject": "The Signature University — courses and learning across every subject in the network",
+   "question": "How do I clear my memory here?",
+   "variants": [
+    "How do I clear my meomry here?",
+    "How do I clear my memory here please?",
+    "How can I clear my memory here?"
+   ],
+   "answer": "Use the Clear memory button on the The Signature University page. It wipes this compartment's own localStorage memory space on this device — chat history and thread state for The Signature University — courses and learning across every subject in the network only, nothing else, and nothing on any server because nothing was sent there. localStorage is not encrypted, so clearing on a shared device is the right habit. After clearing, the brain starts fresh; this Q&A database and the subject tools are unaffected.",
+   "followups": [
+    "What can you do?",
+    "Can you build something for me here?",
+    "What are your limits?",
+    "Where do your answers come from?"
+   ],
+   "keywords": [
+    "how",
+    "clear",
+    "memory",
+    "here"
+   ],
+   "sources": [
+    {
+     "label": "The Signature University 2.0 page",
+     "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/ecosystem/signature-university/"
+    },
+    {
+     "label": "Ecosystem hub",
+     "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/ecosystem/"
+    },
+    {
+     "label": "Classic site (untouched)",
+     "url": "https://justinahiggins614-cmyk.github.io/signature-university/"
+    }
+   ],
+   "provenance": "Curated core Q&A generated from the The Signature University compartment profile (subject, tool, sections, examples); subject facts from ecosystem registry",
+   "generated": false
+  },
+  {
+   "id": "qa-signature-university-015",
+   "ai": "signature-university",
+   "subject": "The Signature University — courses and learning across every subject in the network",
+   "question": "What should I try first?",
+   "variants": [
+    "What shuold I try first?",
+    "What should I try first please?",
+    "What should I try first?"
+   ],
+   "answer": "Try these on The Signature University, in order: make a course plan for astronomy; study plan 2 hours a day for 30 days; quiz me on geography. Then ask \"what is …\" about any term in Courses, Lessons, Subjects, Plans, Quizzes, Certificates of study (typos are okay), and finish with a direct build order in The Signature University — courses and learning across every subject in the network to see the full loop: understand, research with scrubbed keywords, build a subject package, execute purpose tests, download the ZIP, register the capability for reuse. If an answer misses, the Q&A generator creates a labeled long answer and patches it in, so the next ask hits pre-made.",
+   "followups": [
+    "What can you do?",
+    "Can you build something for me here?",
+    "What are your limits?",
+    "Where do your answers come from?"
+   ],
+   "keywords": [
+    "what",
+    "should",
+    "try",
+    "first"
+   ],
+   "sources": [
+    {
+     "label": "The Signature University 2.0 page",
+     "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/ecosystem/signature-university/"
+    },
+    {
+     "label": "Ecosystem hub",
+     "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/ecosystem/"
+    },
+    {
+     "label": "Classic site (untouched)",
+     "url": "https://justinahiggins614-cmyk.github.io/signature-university/"
+    }
+   ],
+   "provenance": "Curated core Q&A generated from the The Signature University compartment profile (subject, tool, sections, examples); subject facts from ecosystem registry",
+   "generated": false
+  },
+  {
+   "id": "qa-signature-university-016",
+   "ai": "signature-university",
+   "subject": "The Signature University — courses and learning across every subject in the network",
+   "question": "What does The Signature University cover in Courses?",
+   "variants": [
+    "What does The Singature University cover in Courses?",
+    "What does The Signature University cover in Courses please?",
+    "What does The Signature University cover in Courses?"
+   ],
+   "answer": "Courses is one of the main areas of The Signature University, the 2.0 AI for The Signature University — courses and learning across every subject in the network. The Signature University — courses and learning across every subject in the network. In Courses specifically, ask definition questions (typo-tolerant), ask for worked examples, or order a build — a database, generator, calculator where a formula fits, a practice set, or a complete package — and it builds right away with executed purpose tests before any tested claim. Its tool for this is the Course builder. Other areas here are Courses, Lessons, Subjects, Plans, Quizzes, Certificates of study, and off-subject work routes to the right ecosystem compartment via the hub at https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/ecosystem/ instead of being faked. Examples: make a course plan for astronomy; study plan 2 hours a day for 30 days; quiz me on geography.",
+   "followups": [
+    "What can you do?",
+    "Can you build something for me here?",
+    "What are your limits?",
+    "Where do your answers come from?"
+   ],
+   "keywords": [
+    "what",
+    "does",
+    "the",
+    "signature",
+    "university",
+    "cover",
+    "courses"
+   ],
+   "sources": [
+    {
+     "label": "The Signature University 2.0 page",
+     "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/ecosystem/signature-university/"
+    },
+    {
+     "label": "Ecosystem hub",
+     "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/ecosystem/"
+    },
+    {
+     "label": "Classic site (untouched)",
+     "url": "https://justinahiggins614-cmyk.github.io/signature-university/"
+    }
+   ],
+   "provenance": "Curated core Q&A generated from the The Signature University compartment profile (subject, tool, sections, examples); subject facts from ecosystem registry",
+   "generated": false
+  },
+  {
+   "id": "qa-signature-university-017",
+   "ai": "signature-university",
+   "subject": "The Signature University — courses and learning across every subject in the network",
+   "question": "Build me something in Courses",
+   "variants": [
+    "Build me soemthing in Courses",
+    "Build me something in Courses please?",
+    "Build me something in Courses"
+   ],
+   "answer": "Order it in one line — \"make me a courses …\" naming the exact thing in The Signature University — courses and learning across every subject in the network, your facts or numbers, and what success looks like — and The Signature University builds it immediately, your order is the yes. You get a real ZIP package: requirements, architecture, working subject source, dependencies, install, run, tests, executed test results with timestamp, repair process, and version. Tested only after the runner passes purpose tests; deployed false until published and live-verified. The capability registers persistently on this device so it is reusable next session. Start from an example if you like: make a course plan for astronomy; study plan 2 hours a day for 30 days; quiz me on geography.",
+   "followups": [
+    "What can you do?",
+    "Can you build something for me here?",
+    "What are your limits?",
+    "Where do your answers come from?"
+   ],
+   "keywords": [
+    "build",
+    "something",
+    "courses"
+   ],
+   "sources": [
+    {
+     "label": "The Signature University 2.0 page",
+     "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/ecosystem/signature-university/"
+    },
+    {
+     "label": "Ecosystem hub",
+     "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/ecosystem/"
+    },
+    {
+     "label": "Classic site (untouched)",
+     "url": "https://justinahiggins614-cmyk.github.io/signature-university/"
+    }
+   ],
+   "provenance": "Curated core Q&A generated from the The Signature University compartment profile (subject, tool, sections, examples); subject facts from ecosystem registry",
+   "generated": false
+  },
+  {
+   "id": "qa-signature-university-018",
+   "ai": "signature-university",
+   "subject": "The Signature University — courses and learning across every subject in the network",
+   "question": "What does The Signature University cover in Lessons?",
+   "variants": [
+    "What does The Singature University cover in Lessons?",
+    "What does The Signature University cover in Lessons please?",
+    "What does The Signature University cover in Lessons?"
+   ],
+   "answer": "Lessons is one of the main areas of The Signature University, the 2.0 AI for The Signature University — courses and learning across every subject in the network. The Signature University — courses and learning across every subject in the network. In Lessons specifically, ask definition questions (typo-tolerant), ask for worked examples, or order a build — a database, generator, calculator where a formula fits, a practice set, or a complete package — and it builds right away with executed purpose tests before any tested claim. Its tool for this is the Course builder. Other areas here are Courses, Lessons, Subjects, Plans, Quizzes, Certificates of study, and off-subject work routes to the right ecosystem compartment via the hub at https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/ecosystem/ instead of being faked. Examples: make a course plan for astronomy; study plan 2 hours a day for 30 days; quiz me on geography.",
+   "followups": [
+    "What can you do?",
+    "Can you build something for me here?",
+    "What are your limits?",
+    "Where do your answers come from?"
+   ],
+   "keywords": [
+    "what",
+    "does",
+    "the",
+    "signature",
+    "university",
+    "cover",
+    "lessons"
+   ],
+   "sources": [
+    {
+     "label": "The Signature University 2.0 page",
+     "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/ecosystem/signature-university/"
+    },
+    {
+     "label": "Ecosystem hub",
+     "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/ecosystem/"
+    },
+    {
+     "label": "Classic site (untouched)",
+     "url": "https://justinahiggins614-cmyk.github.io/signature-university/"
+    }
+   ],
+   "provenance": "Curated core Q&A generated from the The Signature University compartment profile (subject, tool, sections, examples); subject facts from ecosystem registry",
+   "generated": false
+  },
+  {
+   "id": "qa-signature-university-019",
+   "ai": "signature-university",
+   "subject": "The Signature University — courses and learning across every subject in the network",
+   "question": "Build me something in Lessons",
+   "variants": [
+    "Build me soemthing in Lessons",
+    "Build me something in Lessons please?",
+    "Build me something in Lessons"
+   ],
+   "answer": "Order it in one line — \"make me a lessons …\" naming the exact thing in The Signature University — courses and learning across every subject in the network, your facts or numbers, and what success looks like — and The Signature University builds it immediately, your order is the yes. You get a real ZIP package: requirements, architecture, working subject source, dependencies, install, run, tests, executed test results with timestamp, repair process, and version. Tested only after the runner passes purpose tests; deployed false until published and live-verified. The capability registers persistently on this device so it is reusable next session. Start from an example if you like: make a course plan for astronomy; study plan 2 hours a day for 30 days; quiz me on geography.",
+   "followups": [
+    "What can you do?",
+    "Can you build something for me here?",
+    "What are your limits?",
+    "Where do your answers come from?"
+   ],
+   "keywords": [
+    "build",
+    "something",
+    "lessons"
+   ],
+   "sources": [
+    {
+     "label": "The Signature University 2.0 page",
+     "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/ecosystem/signature-university/"
+    },
+    {
+     "label": "Ecosystem hub",
+     "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/ecosystem/"
+    },
+    {
+     "label": "Classic site (untouched)",
+     "url": "https://justinahiggins614-cmyk.github.io/signature-university/"
+    }
+   ],
+   "provenance": "Curated core Q&A generated from the The Signature University compartment profile (subject, tool, sections, examples); subject facts from ecosystem registry",
+   "generated": false
+  },
+  {
+   "id": "qa-signature-university-020",
+   "ai": "signature-university",
+   "subject": "The Signature University — courses and learning across every subject in the network",
+   "question": "What does The Signature University cover in Subjects?",
+   "variants": [
+    "What does The Singature University cover in Subjects?",
+    "What does The Signature University cover in Subjects please?",
+    "What does The Signature University cover in Subjects?"
+   ],
+   "answer": "Subjects is one of the main areas of The Signature University, the 2.0 AI for The Signature University — courses and learning across every subject in the network. The Signature University — courses and learning across every subject in the network. In Subjects specifically, ask definition questions (typo-tolerant), ask for worked examples, or order a build — a database, generator, calculator where a formula fits, a practice set, or a complete package — and it builds right away with executed purpose tests before any tested claim. Its tool for this is the Course builder. Other areas here are Courses, Lessons, Subjects, Plans, Quizzes, Certificates of study, and off-subject work routes to the right ecosystem compartment via the hub at https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/ecosystem/ instead of being faked. Examples: make a course plan for astronomy; study plan 2 hours a day for 30 days; quiz me on geography.",
+   "followups": [
+    "What can you do?",
+    "Can you build something for me here?",
+    "What are your limits?",
+    "Where do your answers come from?"
+   ],
+   "keywords": [
+    "what",
+    "does",
+    "the",
+    "signature",
+    "university",
+    "cover",
+    "subjects"
+   ],
+   "sources": [
+    {
+     "label": "The Signature University 2.0 page",
+     "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/ecosystem/signature-university/"
+    },
+    {
+     "label": "Ecosystem hub",
+     "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/ecosystem/"
+    },
+    {
+     "label": "Classic site (untouched)",
+     "url": "https://justinahiggins614-cmyk.github.io/signature-university/"
+    }
+   ],
+   "provenance": "Curated core Q&A generated from the The Signature University compartment profile (subject, tool, sections, examples); subject facts from ecosystem registry",
+   "generated": false
+  },
+  {
+   "id": "qa-signature-university-021",
+   "ai": "signature-university",
+   "subject": "The Signature University — courses and learning across every subject in the network",
+   "question": "Build me something in Subjects",
+   "variants": [
+    "Build me soemthing in Subjects",
+    "Build me something in Subjects please?",
+    "Build me something in Subjects"
+   ],
+   "answer": "Order it in one line — \"make me a subjects …\" naming the exact thing in The Signature University — courses and learning across every subject in the network, your facts or numbers, and what success looks like — and The Signature University builds it immediately, your order is the yes. You get a real ZIP package: requirements, architecture, working subject source, dependencies, install, run, tests, executed test results with timestamp, repair process, and version. Tested only after the runner passes purpose tests; deployed false until published and live-verified. The capability registers persistently on this device so it is reusable next session. Start from an example if you like: make a course plan for astronomy; study plan 2 hours a day for 30 days; quiz me on geography.",
+   "followups": [
+    "What can you do?",
+    "Can you build something for me here?",
+    "What are your limits?",
+    "Where do your answers come from?"
+   ],
+   "keywords": [
+    "build",
+    "something",
+    "subjects"
+   ],
+   "sources": [
+    {
+     "label": "The Signature University 2.0 page",
+     "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/ecosystem/signature-university/"
+    },
+    {
+     "label": "Ecosystem hub",
+     "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/ecosystem/"
+    },
+    {
+     "label": "Classic site (untouched)",
+     "url": "https://justinahiggins614-cmyk.github.io/signature-university/"
+    }
+   ],
+   "provenance": "Curated core Q&A generated from the The Signature University compartment profile (subject, tool, sections, examples); subject facts from ecosystem registry",
+   "generated": false
+  },
+  {
+   "id": "qa-signature-university-022",
+   "ai": "signature-university",
+   "subject": "The Signature University — courses and learning across every subject in the network",
+   "question": "What does The Signature University cover in Plans?",
+   "variants": [
+    "What does The Singature University cover in Plans?",
+    "What does The Signature University cover in Plans please?",
+    "What does The Signature University cover in Plans?"
+   ],
+   "answer": "Plans is one of the main areas of The Signature University, the 2.0 AI for The Signature University — courses and learning across every subject in the network. The Signature University — courses and learning across every subject in the network. In Plans specifically, ask definition questions (typo-tolerant), ask for worked examples, or order a build — a database, generator, calculator where a formula fits, a practice set, or a complete package — and it builds right away with executed purpose tests before any tested claim. Its tool for this is the Course builder. Other areas here are Courses, Lessons, Subjects, Plans, Quizzes, Certificates of study, and off-subject work routes to the right ecosystem compartment via the hub at https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/ecosystem/ instead of being faked. Examples: make a course plan for astronomy; study plan 2 hours a day for 30 days; quiz me on geography.",
+   "followups": [
+    "What can you do?",
+    "Can you build something for me here?",
+    "What are your limits?",
+    "Where do your answers come from?"
+   ],
+   "keywords": [
+    "what",
+    "does",
+    "the",
+    "signature",
+    "university",
+    "cover",
+    "plans"
+   ],
+   "sources": [
+    {
+     "label": "The Signature University 2.0 page",
+     "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/ecosystem/signature-university/"
+    },
+    {
+     "label": "Ecosystem hub",
+     "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/ecosystem/"
+    },
+    {
+     "label": "Classic site (untouched)",
+     "url": "https://justinahiggins614-cmyk.github.io/signature-university/"
+    }
+   ],
+   "provenance": "Curated core Q&A generated from the The Signature University compartment profile (subject, tool, sections, examples); subject facts from ecosystem registry",
+   "generated": false
+  },
+  {
+   "id": "qa-signature-university-023",
+   "ai": "signature-university",
+   "subject": "The Signature University — courses and learning across every subject in the network",
+   "question": "Build me something in Plans",
+   "variants": [
+    "Build me soemthing in Plans",
+    "Build me something in Plans please?",
+    "Build me something in Plans"
+   ],
+   "answer": "Order it in one line — \"make me a plans …\" naming the exact thing in The Signature University — courses and learning across every subject in the network, your facts or numbers, and what success looks like — and The Signature University builds it immediately, your order is the yes. You get a real ZIP package: requirements, architecture, working subject source, dependencies, install, run, tests, executed test results with timestamp, repair process, and version. Tested only after the runner passes purpose tests; deployed false until published and live-verified. The capability registers persistently on this device so it is reusable next session. Start from an example if you like: make a course plan for astronomy; study plan 2 hours a day for 30 days; quiz me on geography.",
+   "followups": [
+    "What can you do?",
+    "Can you build something for me here?",
+    "What are your limits?",
+    "Where do your answers come from?"
+   ],
+   "keywords": [
+    "build",
+    "something",
+    "plans"
+   ],
+   "sources": [
+    {
+     "label": "The Signature University 2.0 page",
+     "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/ecosystem/signature-university/"
+    },
+    {
+     "label": "Ecosystem hub",
+     "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/ecosystem/"
+    },
+    {
+     "label": "Classic site (untouched)",
+     "url": "https://justinahiggins614-cmyk.github.io/signature-university/"
+    }
+   ],
+   "provenance": "Curated core Q&A generated from the The Signature University compartment profile (subject, tool, sections, examples); subject facts from ecosystem registry",
+   "generated": false
+  },
+  {
+   "id": "qa-signature-university-024",
+   "ai": "signature-university",
+   "subject": "The Signature University — courses and learning across every subject in the network",
+   "question": "What does The Signature University cover in Quizzes?",
+   "variants": [
+    "What does The Singature University cover in Quizzes?",
+    "What does The Signature University cover in Quizzes please?",
+    "What does The Signature University cover in Quizzes?"
+   ],
+   "answer": "Quizzes is one of the main areas of The Signature University, the 2.0 AI for The Signature University — courses and learning across every subject in the network. The Signature University — courses and learning across every subject in the network. In Quizzes specifically, ask definition questions (typo-tolerant), ask for worked examples, or order a build — a database, generator, calculator where a formula fits, a practice set, or a complete package — and it builds right away with executed purpose tests before any tested claim. Its tool for this is the Course builder. Other areas here are Courses, Lessons, Subjects, Plans, Quizzes, Certificates of study, and off-subject work routes to the right ecosystem compartment via the hub at https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/ecosystem/ instead of being faked. Examples: make a course plan for astronomy; study plan 2 hours a day for 30 days; quiz me on geography.",
+   "followups": [
+    "What can you do?",
+    "Can you build something for me here?",
+    "What are your limits?",
+    "Where do your answers come from?"
+   ],
+   "keywords": [
+    "what",
+    "does",
+    "the",
+    "signature",
+    "university",
+    "cover",
+    "quizzes"
+   ],
+   "sources": [
+    {
+     "label": "The Signature University 2.0 page",
+     "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/ecosystem/signature-university/"
+    },
+    {
+     "label": "Ecosystem hub",
+     "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/ecosystem/"
+    },
+    {
+     "label": "Classic site (untouched)",
+     "url": "https://justinahiggins614-cmyk.github.io/signature-university/"
+    }
+   ],
+   "provenance": "Curated core Q&A generated from the The Signature University compartment profile (subject, tool, sections, examples); subject facts from ecosystem registry",
+   "generated": false
+  },
+  {
+   "id": "qa-signature-university-025",
+   "ai": "signature-university",
+   "subject": "The Signature University — courses and learning across every subject in the network",
+   "question": "Build me something in Quizzes",
+   "variants": [
+    "Build me soemthing in Quizzes",
+    "Build me something in Quizzes please?",
+    "Build me something in Quizzes"
+   ],
+   "answer": "Order it in one line — \"make me a quizzes …\" naming the exact thing in The Signature University — courses and learning across every subject in the network, your facts or numbers, and what success looks like — and The Signature University builds it immediately, your order is the yes. You get a real ZIP package: requirements, architecture, working subject source, dependencies, install, run, tests, executed test results with timestamp, repair process, and version. Tested only after the runner passes purpose tests; deployed false until published and live-verified. The capability registers persistently on this device so it is reusable next session. Start from an example if you like: make a course plan for astronomy; study plan 2 hours a day for 30 days; quiz me on geography.",
+   "followups": [
+    "What can you do?",
+    "Can you build something for me here?",
+    "What are your limits?",
+    "Where do your answers come from?"
+   ],
+   "keywords": [
+    "build",
+    "something",
+    "quizzes"
+   ],
+   "sources": [
+    {
+     "label": "The Signature University 2.0 page",
+     "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/ecosystem/signature-university/"
+    },
+    {
+     "label": "Ecosystem hub",
+     "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/ecosystem/"
+    },
+    {
+     "label": "Classic site (untouched)",
+     "url": "https://justinahiggins614-cmyk.github.io/signature-university/"
+    }
+   ],
+   "provenance": "Curated core Q&A generated from the The Signature University compartment profile (subject, tool, sections, examples); subject facts from ecosystem registry",
+   "generated": false
+  },
+  {
+   "id": "qa-signature-university-026",
+   "ai": "signature-university",
+   "subject": "The Signature University — courses and learning across every subject in the network",
+   "question": "What does The Signature University cover in Certificates of study?",
+   "variants": [
+    "What does The Singature University cover in Certificates of study?",
+    "What does The Signature University cover in Certificates of study please?",
+    "What does The Signature University cover in Certificates of study?"
+   ],
+   "answer": "Certificates of study is one of the main areas of The Signature University, the 2.0 AI for The Signature University — courses and learning across every subject in the network. The Signature University — courses and learning across every subject in the network. In Certificates of study specifically, ask definition questions (typo-tolerant), ask for worked examples, or order a build — a database, generator, calculator where a formula fits, a practice set, or a complete package — and it builds right away with executed purpose tests before any tested claim. Its tool for this is the Course builder. Other areas here are Courses, Lessons, Subjects, Plans, Quizzes, Certificates of study, and off-subject work routes to the right ecosystem compartment via the hub at https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/ecosystem/ instead of being faked. Examples: make a course plan for astronomy; study plan 2 hours a day for 30 days; quiz me on geography.",
+   "followups": [
+    "What can you do?",
+    "Can you build something for me here?",
+    "What are your limits?",
+    "Where do your answers come from?"
+   ],
+   "keywords": [
+    "what",
+    "does",
+    "the",
+    "signature",
+    "university",
+    "cover",
+    "certificates",
+    "study"
+   ],
+   "sources": [
+    {
+     "label": "The Signature University 2.0 page",
+     "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/ecosystem/signature-university/"
+    },
+    {
+     "label": "Ecosystem hub",
+     "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/ecosystem/"
+    },
+    {
+     "label": "Classic site (untouched)",
+     "url": "https://justinahiggins614-cmyk.github.io/signature-university/"
+    }
+   ],
+   "provenance": "Curated core Q&A generated from the The Signature University compartment profile (subject, tool, sections, examples); subject facts from ecosystem registry",
+   "generated": false
+  },
+  {
+   "id": "qa-signature-university-027",
+   "ai": "signature-university",
+   "subject": "The Signature University — courses and learning across every subject in the network",
+   "question": "Build me something in Certificates of study",
+   "variants": [
+    "Build me soemthing in Certificates of study",
+    "Build me something in Certificates of study please?",
+    "Build me something in Certificates of study"
+   ],
+   "answer": "Order it in one line — \"make me a certificates of study …\" naming the exact thing in The Signature University — courses and learning across every subject in the network, your facts or numbers, and what success looks like — and The Signature University builds it immediately, your order is the yes. You get a real ZIP package: requirements, architecture, working subject source, dependencies, install, run, tests, executed test results with timestamp, repair process, and version. Tested only after the runner passes purpose tests; deployed false until published and live-verified. The capability registers persistently on this device so it is reusable next session. Start from an example if you like: make a course plan for astronomy; study plan 2 hours a day for 30 days; quiz me on geography.",
+   "followups": [
+    "What can you do?",
+    "Can you build something for me here?",
+    "What are your limits?",
+    "Where do your answers come from?"
+   ],
+   "keywords": [
+    "build",
+    "something",
+    "certificates",
+    "study"
+   ],
+   "sources": [
+    {
+     "label": "The Signature University 2.0 page",
+     "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/ecosystem/signature-university/"
+    },
+    {
+     "label": "Ecosystem hub",
+     "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/ecosystem/"
+    },
+    {
+     "label": "Classic site (untouched)",
+     "url": "https://justinahiggins614-cmyk.github.io/signature-university/"
+    }
+   ],
+   "provenance": "Curated core Q&A generated from the The Signature University compartment profile (subject, tool, sections, examples); subject facts from ecosystem registry",
+   "generated": false
+  },
+  {
+   "id": "qa-signature-university-028",
+   "ai": "signature-university",
+   "subject": "The Signature University — courses and learning across every subject in the network",
+   "question": "make a course plan for astronomy",
+   "variants": [
+    "make a coruse plan for astronomy",
+    "make a course plan for astronomy please?",
+    "make a course plan for astronomy"
+   ],
+   "answer": "\"make a course plan for astronomy\" is a working example on The Signature University, the 2.0 AI for The Signature University — courses and learning across every subject in the network (Course builder). Type it into the chat exactly as written and it runs on this device — no login, free to use. The Signature University — courses and learning across every subject in the network. From there, vary the numbers, the subject term, or the build order and it adapts: definitions are typo-tolerant, math shows its work, and direct build orders produce a downloadable ZIP package whose purpose tests execute before any tested claim. Areas covered: Courses, Lessons, Subjects, Plans, Quizzes, Certificates of study. If you meant something else, say \"that isn't what I asked\" and it repairs to your correction.",
+   "followups": [
+    "What can you do?",
+    "Can you build something for me here?",
+    "What are your limits?",
+    "Where do your answers come from?"
+   ],
+   "keywords": [
+    "make",
+    "course",
+    "plan",
+    "for",
+    "astronomy"
+   ],
+   "sources": [
+    {
+     "label": "The Signature University 2.0 page",
+     "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/ecosystem/signature-university/"
+    },
+    {
+     "label": "Ecosystem hub",
+     "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/ecosystem/"
+    },
+    {
+     "label": "Classic site (untouched)",
+     "url": "https://justinahiggins614-cmyk.github.io/signature-university/"
+    }
+   ],
+   "provenance": "Curated core Q&A generated from the The Signature University compartment profile (subject, tool, sections, examples); subject facts from ecosystem registry",
+   "generated": false
+  },
+  {
+   "id": "qa-signature-university-029",
+   "ai": "signature-university",
+   "subject": "The Signature University — courses and learning across every subject in the network",
+   "question": "study plan 2 hours a day for 30 days",
+   "variants": [
+    "study plan 2 hours a day for 30 days",
+    "study plan 2 hours a day for 30 days please?",
+    "study plan 2 hours a day for 30 days"
+   ],
+   "answer": "\"study plan 2 hours a day for 30 days\" is a working example on The Signature University, the 2.0 AI for The Signature University — courses and learning across every subject in the network (Course builder). Type it into the chat exactly as written and it runs on this device — no login, free to use. The Signature University — courses and learning across every subject in the network. From there, vary the numbers, the subject term, or the build order and it adapts: definitions are typo-tolerant, math shows its work, and direct build orders produce a downloadable ZIP package whose purpose tests execute before any tested claim. Areas covered: Courses, Lessons, Subjects, Plans, Quizzes, Certificates of study. If you meant something else, say \"that isn't what I asked\" and it repairs to your correction.",
+   "followups": [
+    "What can you do?",
+    "Can you build something for me here?",
+    "What are your limits?",
+    "Where do your answers come from?"
+   ],
+   "keywords": [
+    "study",
+    "plan",
+    "hours",
+    "day",
+    "for",
+    "days"
+   ],
+   "sources": [
+    {
+     "label": "The Signature University 2.0 page",
+     "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/ecosystem/signature-university/"
+    },
+    {
+     "label": "Ecosystem hub",
+     "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/ecosystem/"
+    },
+    {
+     "label": "Classic site (untouched)",
+     "url": "https://justinahiggins614-cmyk.github.io/signature-university/"
+    }
+   ],
+   "provenance": "Curated core Q&A generated from the The Signature University compartment profile (subject, tool, sections, examples); subject facts from ecosystem registry",
+   "generated": false
+  },
+  {
+   "id": "qa-signature-university-030",
+   "ai": "signature-university",
+   "subject": "The Signature University — courses and learning across every subject in the network",
+   "question": "quiz me on geography",
+   "variants": [
+    "quiz me on gegoraphy",
+    "quiz me on geography please?",
+    "quiz me on geography"
+   ],
+   "answer": "\"quiz me on geography\" is a working example on The Signature University, the 2.0 AI for The Signature University — courses and learning across every subject in the network (Course builder). Type it into the chat exactly as written and it runs on this device — no login, free to use. The Signature University — courses and learning across every subject in the network. From there, vary the numbers, the subject term, or the build order and it adapts: definitions are typo-tolerant, math shows its work, and direct build orders produce a downloadable ZIP package whose purpose tests execute before any tested claim. Areas covered: Courses, Lessons, Subjects, Plans, Quizzes, Certificates of study. If you meant something else, say \"that isn't what I asked\" and it repairs to your correction.",
+   "followups": [
+    "What can you do?",
+    "Can you build something for me here?",
+    "What are your limits?",
+    "Where do your answers come from?"
+   ],
+   "keywords": [
+    "quiz",
+    "geography"
+   ],
+   "sources": [
+    {
+     "label": "The Signature University 2.0 page",
+     "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/ecosystem/signature-university/"
+    },
+    {
+     "label": "Ecosystem hub",
+     "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/ecosystem/"
+    },
+    {
+     "label": "Classic site (untouched)",
+     "url": "https://justinahiggins614-cmyk.github.io/signature-university/"
+    }
+   ],
+   "provenance": "Curated core Q&A generated from the The Signature University compartment profile (subject, tool, sections, examples); subject facts from ecosystem registry",
+   "generated": false
+  }
+ ]
+}

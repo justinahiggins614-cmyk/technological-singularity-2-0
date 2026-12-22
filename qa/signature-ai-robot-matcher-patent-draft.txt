@@ -1,0 +1,14 @@
+The Signature AI to Robot Matcher Q&A DATABASE — SPEC / PATENT DRAFT (draft, not filed, not a granted patent)
+By Anonymous of Peace. Free to use.
+
+Subject: an expandable per-AI question-and-answer database for Match an AI to a robot body — the right brain for the right machine,
+with full long answers, question variants including typo forms, follow-up
+questions, sources and provenance on every entry, fuzzy typo-tolerant lookup
+wired into the AI brain before generic fallback, and an on-miss generator that
+creates new likely questions plus a validated, labeled long answer, patches it
+into the database, persists it locally, and exports a patch file so the next
+ask hits the pre-made answer. Validation rejects fabricated citations (URLs
+must be allowlisted) and overclaims; legal entries carry a general-information
+disclaimer. Coverage is honestly broad, not literally every question.
+
+Status: draft ready to file. No claim any court ruled or prize was won.

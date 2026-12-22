@@ -78,7 +78,7 @@ ok('package deployed=false (no false success)', pkg.status.deployed === false);
   ok('database workspace populated in static HTML', (html.match(/<tr><td>/g) || []).length >= 12);
   ['research','file','database','generator','app'].forEach(k => ok('workspace demo + download: ' + k, html.includes('id="demo-' + k + '"') && html.includes('id="demoDl-' + k + '"')));
   ok('completion section + registry links', html.includes('id="completion"') && html.includes('completion/capabilities.json'));
-  ok('hybrid option, cloud disabled honest', html.includes('value="hybrid"') && /value="cloud" disabled/.test(html));
+  ok('hybrid option, cloud honest not-deployed label (Round2: selectable, adapter answers honestly)', html.includes('value="hybrid"') && /value="cloud">Cloud backend — code-ready, NOT deployed/.test(html));
   ok('aria-live + labels present', /aria-live="polite"/.test(html) && /aria-label="Search capability registry"/.test(html));
   const ui = read('completion/ui.js');
   ok('ui.js no innerHTML (XSS-safe)', !/innerHTML/.test(ui));

@@ -1,51 +1,93 @@
-/* Completion-phase UI: workspace demos, registry search, recursive test,
-   complete-package download. textContent only for user/record text (XSS-safe). */
+/* Completion UI — Round 2: workspace demos EXECUTE real operations and
+   downloads contain actual results; registry search + dispatcher;
+   recursive-permanent test; complete ZIP package with executed tests.
+   textContent only for user/record text (XSS-safe). */
 (function () {
   'use strict';
   var C = window.SingularityCompletion; if (!C) return;
+  var R2 = window.SingularityRound2 || null;
   function $(id) { return document.getElementById(id); }
-  function download(name, text) {
+  function download(name, content, type) {
     var a = document.createElement('a');
-    a.href = URL.createObjectURL(new Blob([text], { type: 'text/plain' })); a.download = name;
+    a.href = URL.createObjectURL(new Blob([content], { type: type || 'text/plain' })); a.download = name;
     document.body.appendChild(a); a.click(); a.remove();
+    setTimeout(function () { URL.revokeObjectURL(a.href); }, 500);
   }
-  var demos = {
-    research: ['Sample input: recursve self improvment', 'Sample output: Recursive self-improvement — a system that improves itself, each version better at improving. Try it above; download the result.'],
-    file: ['Sample input: Dear Sam, the schedule changes Friday.', 'Sample output: 7 words, draft saved as .txt on your device.'],
-    database: ['Sample input: search "calculator"', 'Sample output: Tip calculator · calculator · Signature (public vs Signature labeled).'],
-    generator: ['Sample input: garden planner', 'Sample output: complete package — database, generator, calculator where one fits, page, AI, tests, download.'],
-    app: ['Sample input: 15% of 80', 'Sample output: 12. Checklist adds and checks items on-device.']
+  /* demos run the real workspace operation now; download = that result */
+  var demoRuns = {
+    research: function () { return R2.workspaceOp('research', { query: 'recursive self improvement' }); },
+    file: function () { return R2.workspaceOp('file', { text: 'Dear Sam, the schedule changes Friday. Please confirm the new time. Bring the signed form.' }); },
+    database: function () { return R2.workspaceOp('database', { query: 'calculator' }); },
+    generator: function () { return R2.workspaceOp('generator', { need: 'garden planner' }); },
+    app: function () { return R2.workspaceOp('app', { expr: '15% of 80', items: ['Define the goal', 'Do first step', 'Check result'] }); }
   };
-  Object.keys(demos).forEach(function (k) {
-    var el = $('demo-' + k); if (el) el.textContent = demos[k].join('  ');
-    var btn = $('demoDl-' + k);
-    if (btn) btn.addEventListener('click', function () { download('singularity-demo-' + k + '.txt', demos[k].join('\n')); });
+  if (R2) Object.keys(demoRuns).forEach(function (k) {
+    var el = $('demo-' + k), btn = $('demoDl-' + k);
+    var result = null;
+    try { result = demoRuns[k](); } catch (e) { result = { text: 'Demo failed honestly: ' + e.message, download: { name: 'demo.txt', text: e.message } }; }
+    if (el) el.textContent = 'Live demo result (executed just now): ' + result.text.split('\n').slice(0, 3).join(' ');
+    if (btn) btn.addEventListener('click', function () {
+      var fresh = demoRuns[k](); /* re-execute so download is current, not static */
+      download(fresh.download.name, fresh.download.text);
+    });
   });
   var recBtn = $('recursiveBtn');
   if (recBtn) recBtn.addEventListener('click', function () {
-    var r = C.recursiveTest();
-    $('recursiveOut').textContent = 'Generations built and registered: ' + r.generations.join(' -> ') +
-      '. Second generator ran independently (' + r.records2.length + ' records), third reused from registry (' +
-      r.records3.length + ' records). Registry now holds ' + r.registry.counts().total + ' capabilities.';
+    if (R2) {
+      var r = R2.recursivePermanent(localStorage);
+      $('recursiveOut').textContent = 'Generations built, registered, persisted: ' + r.generations.join(' -> ') +
+        '. Gen2 ran independently, gen3 built by gen2, and after a simulated fresh session ' +
+        r.persistedCount + ' capabilities reloaded from storage and gen3 dispatched again (' +
+        (r.reuseAfterReload ? 'reuse verified' : 'reuse FAILED') + ').';
+    } else {
+      var r2 = C.recursiveTest();
+      $('recursiveOut').textContent = 'Generations: ' + r2.generations.join(' -> ');
+    }
   });
   var pkgBtn = $('packageBtn');
   if (pkgBtn) pkgBtn.addEventListener('click', function () {
     var need = ($('packageNeed').value || 'garden planner').trim();
-    var pkg = C.buildPackage(need);
-    var text = Object.keys(pkg.files).map(function (f) { return '===== ' + f + ' =====\n' + pkg.files[f]; }).join('\n');
-    download(pkg.id + '-complete-package.txt', text);
-    $('packageOut').textContent = 'Package downloaded: ' + pkg.manifest.length + ' files (requirements, architecture, source, zero dependencies, run, tests, report, repair). Status: artifact built, harness-tested, NOT deployed until published and verified live.';
+    if (R2) {
+      var pkg = R2.buildSubjectPackage(need, { runTests: false });
+      var report = R2.runArtifactTests(pkg);
+      var zip = R2.packageZip(pkg);
+      download(zip.filename, zip.bytes, 'application/zip');
+      $('packageOut').textContent = 'ZIP downloaded: ' + zip.filename + ' (' + zip.size + ' bytes, ' + zip.files.length +
+        ' files: requirements, architecture, subject source, dependencies, install, run, tests, test results, repair, version). ' +
+        'Purpose tests executed: ' + report.passed + '/' + report.total + ' passed. Tested: ' + pkg.status.tested +
+        '. Deployed: false until published and verified live.';
+    } else {
+      var pkg2 = C.buildPackage(need);
+      download(pkg2.id + '-complete-package.txt',
+        Object.keys(pkg2.files).map(function (f) { return '===== ' + f + ' =====\n' + pkg2.files[f]; }).join('\n'));
+    }
   });
   var search = $('capSearch');
   if (search && window.fetch) {
     fetch('completion/capabilities.json').then(function (r) { return r.json(); }).then(function (d) {
       var reg = C.makeRegistry(d.capabilities);
-      $('capCount').textContent = d.counts.total + ' capabilities registered · ' + d.counts.live + ' live · ' + d.counts.package + ' package (labeled, not serving). Each carries input/output schema, permissions, version, tests, health.';
+      var dispatcher = R2 ? R2.createDispatcher({ storage: localStorage, entries: d.capabilities.map(function (c) {
+        return Object.assign({}, c, { kind: /generator/i.test(c.category) ? 'generator' : /calculat/i.test(c.name) ? 'calculator' : 'echo',
+          permissions: ['execute-local'] });
+      }) }) : null;
+      $('capCount').textContent = d.counts.total + ' capabilities registered · ' + d.counts.live + ' live · ' + d.counts.package +
+        ' package (labeled, not serving). Each carries input/output schema, permissions, version, tests, health.' +
+        (dispatcher ? ' Dispatcher loaded ' + dispatcher.counts().total + ' (including persisted local registrations).' : '');
       search.addEventListener('input', function () {
         var hits = reg.find(search.value).slice(0, 12), ul = $('capResults'); ul.textContent = '';
         hits.forEach(function (c) {
           var li = document.createElement('li');
           li.textContent = c.name + ' — ' + c.category + ' · ' + c.status + ' · v' + c.version + ' · ' + c.health;
+          if (dispatcher) {
+            var btn = document.createElement('button');
+            btn.type = 'button'; btn.className = 'btn'; btn.textContent = 'Dispatch test';
+            btn.setAttribute('aria-label', 'Dispatch capability ' + c.name);
+            btn.addEventListener('click', function () {
+              var out = dispatcher.dispatch(c.id, { need: '12*8', seed: 'dispatch-test', count: 3 }, { allowPackage: true });
+              li.textContent = c.name + ' — dispatch: ' + out.state + (out.ok ? ' · ' + out.output.summary : ' · ' + out.error);
+            });
+            li.appendChild(document.createTextNode(' ')); li.appendChild(btn);
+          }
           ul.appendChild(li);
         });
         if (!hits.length) ul.textContent = 'No registered capability matches — honest empty, nothing invented.';

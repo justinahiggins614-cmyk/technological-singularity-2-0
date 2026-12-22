@@ -1,0 +1,93 @@
+SINGULARITY 2.0 ROUND 2 REPAIR + Q&A DATABASES + MARKETING FIRST SCREEN
+2026-12-21. By Anonymous of Peace. Free to use.
+Signature Math — deterministic, proven by executed tests. It either works or it doesn't. Test it.
+
+TESTS (all executed, all pass)
+- tests/test-v2.js: 253/253
+- tests/test-completion.js: 67/67
+- tests/test-round2.js: 88/88 (runner, adapter, dispatcher, recursive-permanent, ZIP, SW, privacy, workspaces, lifecycle, marketing)
+- tests/test-acceptance.js: 26/26 (separate AI Conversation Acceptance Suite, multi-turn)
+- tests/test-qa.js: 111/111 (44 Q&A databases, lookup variants/typos, miss->generate->patch->hit)
+Total: 545 checks.
+
+WHAT WAS FIXED (real code)
+1. Tested status: handleReply no longer sets Tested on creation. Artifact test runner
+   (completion/round2.js runArtifactTests) executes purpose tests; only success sets
+   tested, with results/failures/timestamp/evidence shown. Pipeline resets per request.
+   Deployed=false unless live-verified.
+2. Adapter in chat pipeline: model selector -> createAdapter2 -> local rule brain
+   (honestly labeled, not a cloud LLM) / cloud endpoint / hybrid fallback, timeout,
+   HTTP/empty/invalid failure detection, local fallback, daily limit (client counter
+   mirror; server-side enforcement design in every package CLOUD-LIMIT.txt, key
+   server-side only). Mode switching changes the processing path.
+3. Registry dispatcher: input/output schema validation, permission check, execution
+   records, live/package/unavailable/failed distinguished, duplicate protection,
+   versioned upgrade, persisted registrations (localStorage sing2-capabilities-v2)
+   discoverable next session.
+4. Recursive permanent: gen1 builds gen2, gen2 independently builds gen3, all
+   registered + persisted; fresh-session reload verified reusable via dispatcher.
+5. Real ZIP packages (store method + CRC32, verified by unzip in tests): README,
+   REQUIREMENTS, ARCHITECTURE, src/index.js, package.json, DEPENDENCIES, INSTALL,
+   RUN, tests/test.js, TEST-RESULTS (actual executed results), REPAIR, VERSION,
+   CLOUD-LIMIT. Subject apps: garden planner (plants, planting/sprout/harvest dates,
+   beds, watering, spacing calc, save/reload, export), calculator, tracker/list,
+   planner, generic — purpose tests executed before tested status.
+6. Service worker: deletes only singularity-v2- prefixed caches; offline fallback
+   only for navigation; JSON/assets get honest 503 JSON, never HTML in disguise.
+7. Privacy/security: scrubbing of names/addresses/dates/emails/phones/numbers before
+   any outbound lookup or cloud send; plain statement localStorage is NOT encrypted;
+   XSS escaping on rendered records/tools; retrieved docs treated untrusted
+   (instruction lines stripped, never obeyed).
+   OUTBOUND REQUESTS (complete list):
+   - jah-databases api.json (public network file) — GET, no user text
+   - ecosystem/ecosystem.json (same site) — GET, no user text
+   - jah-databases search-db-index.json (public index) — GET, no user text, matching on-device
+   - en.wikipedia.org summary/opensearch — scrubbed topic keywords only
+   - completion/capabilities.json, qa/*.json (same site) — GET, no user text
+   - cloud endpoint — NOT deployed (null); after owner deploy only: scrubbed message,
+     provider key server-side only, never in page
+8. Workspaces real: Research/File/Database/Generator/App execute operations; demos
+   re-execute on download; downloads contain actual results.
+9. Memory/accessibility: conversation + brain state restore after refresh, review/
+   export/clear history; keyboard tabs (arrows/Home/End, roving tabindex, aria-controls),
+   focus-visible, aria labels/live regions; accessible edition is an interactive
+   form-based ask/build/calculate alternative, not only description.
+10. Conversation Acceptance Suite (tests/test-acceptance.js): hey, what can you do,
+    idea, don't-know-explain, misunderstood, other one, go back, simpler, prove that,
+    source, build-something-useful clarify, build-exactly, repair, stop, continue,
+    contradictory, multi-subject, typos+technical, sarcasm, long message, missing
+    info, false assumption, malicious retrieved instruction, outside-knowledge admit.
+    Brain fixed where failing; deterministic local fallback retained.
+11. Lifecycle executed in tests: ask->understand->research->build->execute->test->
+    repair (broken copy caught)->package ZIP->download bytes->register->reuse fresh.
+
+Q&A DATABASES (Justin 20:04 + generator 20:05)
+44 databases, 1,323 full long answers: 41 compartment AIs (30 each) + Singularity (31)
++ ELF (34, general legal information only, Law Library/official-source referenced,
+no case advice) + Maker (28; Maker also has its compartment database).
+Each: qa/<slug>.json (expandable schema, variants/typos/follow-ups/sources/provenance),
+qa/<slug>.txt accessible, qa/<slug>-generator.py, qa/<slug>-patent-draft.txt (draft,
+not filed), plus qa/ website, qa/accessible.html, qa/api.json, qa/llms.txt.
+Wired into Singularity chat + accessible + all 41 compartment brains before fallback.
+Honest coverage: broad likely questions, not literally every question.
+On miss: qa/qa-generator.js creates likely questions + full long answer from subject
+profile/templates, validates (no fabricated citations — URLs allowlisted only, labeled
+generated, legal disclaimer), patches into the database, persists localStorage
+(sing2-qa-patch-v1-<ai>), exports patch JSON; next ask hits pre-made. Tested end to end.
+
+MARKETING FIRST SCREEN (Justin 20:08)
+"What would you like to accomplish?" — secretary for research/ideas/calculations/creation,
+real demo buttons above the fold (not a directory), audiences (entrepreneurs, developers,
+students, small business, everyday), Singularity product vs 'Merica-L ecosystem network
+vs Signature Seed explained, "You ask. It builds. One conversation, endless possibilities.",
+five ordinary requests challenge running real output with failures/repairs shown honest,
+first-task completion metrics counts-only in localStorage, never sent anywhere.
+Free to use, no money talk, Signature Math line kept, identity/chat-first preserved.
+
+HONEST LIMITS
+- Cloud backend NOT deployed; owner deploy is the remaining tap. No keys baked anywhere.
+- Local brain is a rule brain + Q&A databases, not a cloud LLM; no consciousness claim.
+- Phone + screen-reader verdict owed (tests are executed in Node; live URLs verified).
+- Package-status capabilities are labeled package, not serving, until published/live.
+- ELF/Maker full sites live in their own repos; their Q&A databases ship here in qa/
+  and ELF compartment wiring here is via qa/elf.json + Law Library compartment.

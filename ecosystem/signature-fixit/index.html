@@ -60,6 +60,16 @@ function brain(raw){
     return 'Built it — your package just downloaded. Direct order, done right away, no extra yes question.';
   }
   if(has(q,'what','about','who','help')) return SITE.thing+' I am its subject-focused 2.0 brain ('+SITE.tool+'). Try: '+SITE.examples.join(' · ');
+  if(window.QALookup&&window.__QA){
+    var hit=window.QALookup.lookup(window.__QA,raw);
+    if(hit)return hit.entry.answer+(hit.entry.followups&&hit.entry.followups.length?'\n\nFollow-ups I can answer: '+hit.entry.followups.join(' · '):'');
+    if(window.QAGenerator){
+      var profile={slug:SITE.slug,name:SITE.name,subject:SITE.thing,description:SITE.thing,tool:SITE.tool,examples:SITE.examples,
+        sources:[{label:SITE.name+' 2.0 page',url:SITE.hub}],allowedUrls:[SITE.hub,SITE.classic].filter(Boolean)};
+      var gen=window.QAGenerator.answerWithGenerator(profile,window.__QA,raw,window.QALookup.lookup,localStorage);
+      return gen.answer+'\n\n(Generated on demand, labeled, validated, and patched into the '+SITE.name+' Q&A database on this device — ask again and it hits pre-made.)';
+    }
+  }
   return 'I am focused on '+SITE.name+'. Try one of these: '+SITE.examples.join(' · ')+' — or order "make ..." and I build it right away.';
 }
 function ask(v){
@@ -78,4 +88,6 @@ if(typeof document!=='undefined' && document.getElementById && document.getEleme
   vals.forEach((v,i)=>{let w=560*v[1]/mx;x.fillStyle=SITE.accent;x.fillRect(230,12+i*28,w,18);x.fillStyle='#fff';x.fillText(v[0],10,28+i*28);});
 }
 
-</script></body></html>
+</script><script src="../../qa/qa-lookup.js"></script><script src="../../qa/qa-generator.js"></script>
+<script>window.__QA=null;fetch('../../qa/signature-fixit.json').then(function(r){return r.json();}).then(function(d){window.__QA=d.entries;try{if(window.QAGenerator)window.__QA=window.__QA.concat(window.QAGenerator.loadPatch(localStorage,'signature-fixit'));}catch(e){}}).catch(function(){});</script>
+</body></html>

@@ -8,9 +8,26 @@
 (function () {
   'use strict';
   var $ = function (id) { return document.getElementById(id); };
+  var R2 = window.SingularityRound2 || null;
+  var BRAIN_KEY = 'sing2-brain-state-v2';
   var brain = window.SingularityBrain.createBrain();
-  var lastArtifact = null;
+  try {
+    var savedBrain = JSON.parse(localStorage.getItem(BRAIN_KEY) || 'null');
+    if (savedBrain) brain = window.SingularityBrain.createBrain(savedBrain);
+  } catch (e) {}
+  var lastArtifact = null, lastPackage = null, lastZip = null;
   var HIST_KEY = 'singularity-v2-history';
+  var dispatcher = R2 ? R2.createDispatcher({ storage: localStorage, entries: [] }) : null;
+  var adapter = R2 ? R2.createAdapter2({ mode: 'local', endpoint: null, storage: localStorage }) : null;
+  var qaEntries = null;
+  if (window.fetch) fetch('qa/singularity.json').then(function (r) { return r.json(); })
+    .then(function (d) { qaEntries = d.entries;
+      try { if (window.QAGenerator) qaEntries = qaEntries.concat(window.QAGenerator.loadPatch(localStorage, 'singularity')); } catch (e) {}
+      log('Q&A database loaded: ' + qaEntries.length + ' long answers (including patched generated)'); })
+    .catch(function () { log('Q&A database not loaded (offline?) — local brain still works'); });
+  function persistBrain() {
+    try { if (brain.serialize) localStorage.setItem(BRAIN_KEY, brain.serialize()); } catch (e) {}
+  }
 
   function log(msg) {
     var c = $('consoleLog');
@@ -109,25 +126,79 @@
     if (res.artifact) {
       lastArtifact = res.artifact;
       stage('stageArtifact', true);
-      stage('stageTested', true);
+      stage('stageTested', false); /* never on creation — runner decides */
+      stage('stageDeployed', false);
       $('downloadArtifactBtn').disabled = false;
       $('copyArtifactBtn').disabled = false;
-      log('artifact built locally: ' + res.artifact.title + ' (deployed: no)');
+      log('artifact built locally: ' + res.artifact.title + ' (tested: pending runner, deployed: no)');
+      if (R2) {
+        lastPackage = R2.buildSubjectPackage(res.artifact.need || res.artifact.title, { runTests: false });
+        var report = R2.runArtifactTests(lastPackage);
+        lastZip = R2.packageZip(lastPackage);
+        res.artifact.status = lastPackage.status;
+        stage('stageTested', report.failed === 0 && report.passed > 0);
+        var zipBtn = $('downloadZipBtn'); if (zipBtn) zipBtn.disabled = false;
+        var ev = $('testEvidence');
+        if (ev) { ev.style.display = 'block'; ev.textContent =
+          'Artifact test runner — ' + report.passed + '/' + report.total + ' purpose tests passed at ' + report.timestamp +
+          '\n' + report.results.map(function (r) { return (r.pass ? 'PASS ' : 'FAIL ') + r.name; }).join('\n') +
+          '\nEvidence: ' + report.evidence + '\nDeployed: false (not published/live-verified). ZIP: ' + lastZip.filename + ' (' + lastZip.size + ' bytes).'; }
+        log('test runner: ' + report.passed + '/' + report.total + ' passed; tested=' + lastPackage.status.tested + '; deployed=false');
+        if (dispatcher) {
+          var reg = dispatcher.register({ id: lastPackage.id, name: res.artifact.title, category: 'Built artifacts',
+            kind: lastPackage.kind === 'garden' ? 'garden' : lastPackage.kind === 'calculator' ? 'calculator' : lastPackage.kind === 'tracker' ? 'tracker' : 'echo',
+            status: 'live', permissions: ['execute-local'],
+            input_schema: { type: 'object', properties: { need: { type: 'string' } }, required: ['need'] } });
+          log(reg.ok ? 'capability registered + persisted: ' + lastPackage.id : 'capability already registered: ' + lastPackage.id);
+        }
+      }
       if (res.artifact.tool) mountTool(res.artifact.tool);
     }
+    persistBrain();
+    recordTaskCompletion(res);
     log('reply kind: ' + res.kind);
     updateStateChip();
   }
+  /* privacy-respecting first-task metrics: counts only, this device only,
+     never sent anywhere; clear history resets them too */
+  var METRIC_KEY = 'sing2-first-task-metrics-v1';
+  function loadMetrics() {
+    try { return JSON.parse(localStorage.getItem(METRIC_KEY) || '{"started":0,"completed":0,"firstCompleted":false}'); }
+    catch (e) { return { started: 0, completed: 0, firstCompleted: false }; }
+  }
+  function renderMetrics() {
+    var el = $('firstTaskMetric'); if (!el) return;
+    var m = loadMetrics();
+    el.textContent = m.completed
+      ? 'On this device only: ' + m.completed + ' task(s) completed here' + (m.firstCompleted ? ' — first task done. ' : '. ') +
+        'Counts stay in localStorage (not encrypted), never sent anywhere.'
+      : 'Your first task counts only on this device — local metrics, never sent anywhere.';
+  }
+  function recordTaskCompletion(res) {
+    try {
+      var m = loadMetrics();
+      m.completed += 1;
+      if (!m.firstCompleted) m.firstCompleted = true;
+      localStorage.setItem(METRIC_KEY, JSON.stringify(m));
+    } catch (e) {}
+    renderMetrics();
+  }
   function send(text) {
     var v = String(text || '').trim(); if (!v) return;
+    /* reset stale pipeline on every new request */
+    ['stageResponse','stageArtifact','stageTested','stageDeployed'].forEach(function (id) { stage(id, false); });
+    lastArtifact = null; lastPackage = null; lastZip = null;
+    $('downloadArtifactBtn').disabled = true; $('copyArtifactBtn').disabled = true;
+    var zb = $('downloadZipBtn'); if (zb) zb.disabled = true;
     addMsg('user', v);
+    try { var mm = loadMetrics(); mm.started += 1; localStorage.setItem(METRIC_KEY, JSON.stringify(mm)); } catch (e) {}
     // Working message: steps appear live (checked files -> pulled data ->
     // looked online -> reorganized -> delivered), then it is replaced by
     // the final answer. Nothing here leaves the device except public
     // keyword lookups.
     var working = addMsg('bot', 'Working on it — checking files, pulling data, looking online…', true);
     var stepLines = [];
-    brain.replyAsync(v, { onStep: function (st) {
+    var localPath = function () { return brain.replyAsync(v, { onStep: function (st) {
       stepLines.push(st);
       working.innerHTML = '<div class="step-grid">' + stepLines.map(function (x) {
         var d = document.createElement('div'); d.className = 'step-card';
@@ -137,7 +208,44 @@
       }).join('') + '</div>';
       $('chatLog').scrollTop = $('chatLog').scrollHeight;
       log('step: ' + st.label);
-    } }).then(function (res) {
+    } }); };
+    var viaAdapter = adapter ? adapter.reply(v, localPath) : localPath();
+    viaAdapter.then(function (res) {
+      if (!res.text && res.fallbackText) res.text = res.fallbackText;
+      if (res.via) log('adapter via: ' + res.via + (res.note ? ' — ' + res.note : ''));
+      if (res.ok === false && adapter && adapter.getMode() === 'cloud') {
+        return localPath().then(function (localRes) {
+          localRes.text = res.text + '\n\nLocal rule brain answer:\n' + localRes.text;
+          return localRes;
+        });
+      }
+      /* Q&A database lookup before generic fallback */
+      if (qaEntries && window.QALookup && (res.kind === 'engage' || res.kind === 'unknown')) {
+        var hit = window.QALookup.lookup(qaEntries, v);
+        if (!hit && window.QAGenerator && res.kind === 'engage') {
+          var profile = { slug: 'singularity', name: 'Singularity 2.0',
+            subject: 'general builder and ecosystem coordinator',
+            description: 'Singularity 2.0 is the chat-first secretary at the center of the ecosystem.',
+            tool: 'local rule brain + capability registry dispatcher',
+            examples: ['what is recursive self improvement', '12*8', 'make me a garden planner'],
+            sources: [{ label: 'Singularity 2.0', url: 'https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/' }],
+            allowedUrls: ['https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/'] };
+          var gen = window.QAGenerator.answerWithGenerator(profile, qaEntries, v, window.QALookup.lookup, localStorage);
+          if (gen.generated) {
+            res = { text: gen.answer + '\n\n(Generated on demand, labeled, validated, patched into the Singularity Q&A database on this device — ask again and it hits pre-made. Export the patch from the Q&A card below.)',
+              kind: 'qa-generated', artifact: null };
+            log('Q&A miss -> generated + patched + persisted: ' + gen.entry.id);
+          }
+        } else if (hit) {
+          res = { text: hit.entry.answer + (hit.entry.followups && hit.entry.followups.length ?
+              '\n\nFollow-ups I can answer: ' + hit.entry.followups.join(' · ') : '') +
+              '\n\nSource: Singularity Q&A database (' + hit.entry.id + '), ' + hit.entry.provenance,
+            kind: 'qa', artifact: null };
+          log('Q&A database hit: ' + hit.entry.id + ' score ' + hit.score.toFixed(2));
+        }
+      }
+      return res;
+    }).then(function (res) {
       handleReply(res, stepLines.length ? working : null);
       if (!stepLines.length && working.parentNode) working.parentNode.removeChild(working);
     }).catch(function (e) {
@@ -152,12 +260,23 @@
   $('yesBtn').addEventListener('click', function () { send('yes'); });
   $('noBtn').addEventListener('click', function () { send('no'); });
   $('clearHistoryBtn').addEventListener('click', function () {
-    try { localStorage.removeItem(HIST_KEY); } catch (e) {} brain = window.SingularityBrain.createBrain(); lastArtifact = null;
+    try { localStorage.removeItem(HIST_KEY); localStorage.removeItem(BRAIN_KEY); localStorage.removeItem('sing2-first-task-metrics-v1'); } catch (e) {}
+    brain = window.SingularityBrain.createBrain(); lastArtifact = null; lastPackage = null; lastZip = null;
     $('chatLog').innerHTML = ''; renderHistory(); log('session history cleared');
     addMsg('bot', 'History cleared on this device. I\u2019m still here — what next?');
   });
   $('modelSelect').addEventListener('change', function () {
-    log('model selection: ' + $('modelSelect').value + ' (cloud option disabled until deployed)');
+    var mode = $('modelSelect').value;
+    if (adapter) adapter.setMode(mode);
+    log('model mode: ' + mode + (mode === 'cloud'
+      ? ' — cloud backend NOT deployed; you will get the honest not-deployed message plus local rule brain answer'
+      : mode === 'hybrid' ? ' — hybrid: local rule brain now, cloud only after owner deploy (daily limit, resets tomorrow)'
+      : ' — local rule brain on this device (not a cloud LLM)'));
+    addMsg('bot', mode === 'cloud'
+      ? 'Cloud mode selected. Honest label: the cloud backend is code-ready, not deployed — owner deploy is the remaining tap. Until then I answer with the local rule brain and say so.'
+      : mode === 'hybrid'
+      ? 'Hybrid mode: local rule brain answers now; cloud joins only after the owner deploy, with a daily limit that resets tomorrow.'
+      : 'Local mode: the on-device rule brain answers everything. It is not a cloud language model.');
   });
   $('themeBtn').addEventListener('click', function () { log('theme: ' + window.SingularityTheme.toggle()); });
 
@@ -203,14 +322,52 @@
     } else fallbackCopy();
   });
 
-  /* tabs */
-  document.querySelectorAll('.tab').forEach(function (tab) {
-    tab.addEventListener('click', function () {
-      document.querySelectorAll('.tab').forEach(function (x) { x.setAttribute('aria-selected', 'false'); });
-      document.querySelectorAll('.panel').forEach(function (x) { x.classList.remove('active'); });
-      tab.setAttribute('aria-selected', 'true');
-      $(tab.dataset.panel).classList.add('active');
-      log('workspace: ' + tab.textContent.trim());
+  var zipBtnEl = $('downloadZipBtn');
+  if (zipBtnEl) zipBtnEl.addEventListener('click', function () {
+    if (!lastZip) return;
+    try {
+      var a = document.createElement('a');
+      a.href = URL.createObjectURL(new Blob([lastZip.bytes], { type: 'application/zip' }));
+      a.download = lastZip.filename;
+      document.body.appendChild(a); a.click(); a.remove();
+      setTimeout(function () { URL.revokeObjectURL(a.href); }, 500);
+      log('ZIP package downloaded: ' + lastZip.filename);
+    } catch (e) { log('ZIP download blocked by this browser: ' + e.message); }
+  });
+  var exportQaBtn = $('exportQaPatchBtn');
+  if (exportQaBtn) exportQaBtn.addEventListener('click', function () {
+    if (!window.QAGenerator || !qaEntries) { log('Q&A patch export: database not loaded yet'); return; }
+    var patch = window.QAGenerator.exportPatch('singularity', qaEntries);
+    download(patch.filename, patch.text);
+    log('Q&A patch exported: ' + patch.count + ' generated entries');
+  });
+  var exportHistBtn = $('exportHistoryBtn');
+  if (exportHistBtn) exportHistBtn.addEventListener('click', function () {
+    download('singularity-history.txt', loadHistory().map(function (x) { return x.role + ': ' + x.text; }).join('\n'));
+    log('history exported (your copy, from this device)');
+  });
+
+  /* tabs — click + arrow-key keyboard navigation, roving tabindex */
+  var tabs = Array.prototype.slice.call(document.querySelectorAll('.tab'));
+  function selectTab(tab, focus) {
+    tabs.forEach(function (x) { x.setAttribute('aria-selected', 'false'); x.tabIndex = -1; });
+    document.querySelectorAll('.panel').forEach(function (x) { x.classList.remove('active'); });
+    tab.setAttribute('aria-selected', 'true'); tab.tabIndex = 0;
+    $(tab.dataset.panel).classList.add('active');
+    if (focus) tab.focus();
+    log('workspace: ' + tab.textContent.trim());
+  }
+  tabs.forEach(function (tab, i) {
+    tab.setAttribute('aria-controls', tab.dataset.panel);
+    tab.tabIndex = i === 0 ? 0 : -1;
+    tab.addEventListener('click', function () { selectTab(tab, false); });
+    tab.addEventListener('keydown', function (e) {
+      var j = null;
+      if (e.key === 'ArrowRight') j = (i + 1) % tabs.length;
+      else if (e.key === 'ArrowLeft') j = (i - 1 + tabs.length) % tabs.length;
+      else if (e.key === 'Home') j = 0;
+      else if (e.key === 'End') j = tabs.length - 1;
+      if (j !== null) { e.preventDefault(); selectTab(tabs[j], true); }
     });
   });
   document.querySelectorAll('[data-goto-tab]').forEach(function (a) {
@@ -248,8 +405,9 @@
   ];
   function renderDb(q) {
     var rows = RECORDS.filter(function (r) { return !q || r.join(' ').toLowerCase().indexOf(q.toLowerCase()) !== -1; });
+    var esc = R2 ? R2.escapeHtml : function (x) { return String(x); };
     $('dbBody').innerHTML = rows.map(function (r) {
-      return '<tr><td>' + r[0] + '</td><td>' + r[1] + '</td><td>' + r[2] + '</td></tr>';
+      return '<tr><td>' + esc(r[0]) + '</td><td>' + esc(r[1]) + '</td><td>' + esc(r[2]) + '</td></tr>';
     }).join('') || '<tr><td colspan="3">No sample records match.</td></tr>';
     $('dbCount').textContent = rows.length + ' of ' + RECORDS.length + ' sample records (demo set; network snapshot above).';
   }
@@ -295,9 +453,10 @@
   ];
   function renderTools(q) {
     var rows = TOOLS.filter(function (r) { return !q || r.join(' ').toLowerCase().indexOf(q.toLowerCase()) !== -1; });
+    var esc2 = R2 ? R2.escapeHtml : function (x) { return String(x); };
     $('toolGrid').innerHTML = rows.map(function (r) {
-      return '<div class="card"><span class="chip">' + r[3] + '</span><h3 style="margin-top:10px">' + r[0] +
-        '</h3><p class="muted">' + r[1] + '</p><a href="' + r[2] + '"' + (r[4] ? ' data-goto-tab="' + r[4] + '"' : '') + '>Open →</a></div>';
+      return '<div class="card"><span class="chip">' + esc2(r[3]) + '</span><h3 style="margin-top:10px">' + esc2(r[0]) +
+        '</h3><p class="muted">' + esc2(r[1]) + '</p><a href="' + esc2(r[2]) + '"' + (r[4] ? ' data-goto-tab="' + esc2(r[4]) + '"' : '') + '>Open →</a></div>';
     }).join('') || '<p class="muted">No tools match that search.</p>';
     $('toolCount').textContent = rows.length + ' of ' + TOOLS.length + ' tools/capabilities shown.';
   }
@@ -402,7 +561,41 @@
       .catch(function (e) { log('service worker not registered: ' + e.message); });
   }
 
+  document.querySelectorAll('[data-demo-ask]').forEach(function (btn) {
+    btn.addEventListener('click', function () {
+      document.getElementById('chat').scrollIntoView();
+      send(btn.getAttribute('data-demo-ask'));
+    });
+  });
+  document.querySelectorAll('[data-challenge]').forEach(function (btn) {
+    btn.addEventListener('click', function () {
+      var q = btn.getAttribute('data-challenge');
+      var out = $('challengeOut');
+      var res = brain.reply(q);
+      var lines = ['Request: ' + q, 'Result (' + res.kind + '): ' + res.text];
+      if (res.artifact && R2) {
+        var pkg = R2.buildSubjectPackage(res.artifact.need || res.artifact.title, { runTests: false });
+        var report = R2.runArtifactTests(pkg);
+        lines.push('Artifact test runner: ' + report.passed + '/' + report.total + ' purpose tests passed; tested=' +
+          pkg.status.tested + '; deployed=false. Download the ZIP from the pipeline panel after building in chat.');
+      }
+      if (res.kind === 'unknown' || res.kind === 'engage' || res.kind === 'clarify')
+        lines.push('Honest miss/clarify — repair path: say "that isn\u2019t what I asked" in chat, give the corrected version, and it rebuilds to exactly that.');
+      else
+        lines.push('Not what you wanted? Say "that isn\u2019t what I asked" in chat and it repairs to your correction.');
+      out.textContent = lines.join('\n\n');
+      log('challenge run: ' + q + ' -> ' + res.kind);
+      recordTaskCompletion(res);
+    });
+  });
+  renderMetrics();
   renderHistory(); updateStateChip();
-  addMsg('bot', 'Hello, explorer. I\u2019m the Singularity 2.0 secretary — local brain on this device, honest about its limits. Ask me anything I can really answer, draft with me, or tell me to build something and I\u2019ll check the files, pull the data, look online, reorganize it, and deliver — your order is the yes. ' + window.SingularityBrain.PRIVACY_LINE);
+  var prior = loadHistory();
+  if (prior.length) {
+    prior.slice(-20).forEach(function (x) { addMsg(x.role === 'user' ? 'user' : 'bot', x.text, true); });
+    addMsg('bot', 'Welcome back — restored ' + Math.min(prior.length, 20) + ' messages and my thread state from this device (localStorage, not encrypted). Review or clear history any time; continue where we left off, or start fresh.', true);
+    log('restored conversation + brain state from localStorage');
+  }
+  if (!prior.length) addMsg('bot', 'Hello, explorer. I\u2019m the Singularity 2.0 secretary — local brain on this device, honest about its limits. Ask me anything I can really answer, draft with me, or tell me to build something and I\u2019ll check the files, pull the data, look online, reorganize it, and deliver — your order is the yes. ' + window.SingularityBrain.PRIVACY_LINE);
   log('brain ready: ' + window.SingularityBrain.definitions.length + ' definitions, typo-tolerant');
 })();

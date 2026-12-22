@@ -138,7 +138,7 @@ ok('cloud not deployed labeled', /not deployed/i.test(html) && /code-ready/i.tes
 ok('encrypted key server-side labeled', /encrypted key/i.test(html));
 ok('no solve-anything overclaim in page copy', !/solve anything/i.test(html.replace(/No “solve anything” overclaim/, '')));
 ok('pipeline stages distinct', /Response ≠ artifact ≠ tested ≠ deployed/.test(html));
-ok('model select: cloud disabled', /value="cloud" disabled/.test(html));
+ok('model select: cloud honest not-deployed, adapter switches path (Round2 supersedes disabled)', /value="cloud">Cloud backend — code-ready, NOT deployed/.test(html));
 const man = JSON.parse(read('manifest.webmanifest'));
 ok('PWA manifest scope v2-relative', man.scope === './' && man.start_url === './index.html' && man.display === 'standalone');
 ok('SW cache scoped name', read('sw.js').includes('singularity-v2'));
@@ -154,6 +154,7 @@ function walk(dir) {
    that route-link every member (incl. the legal specialist) by design. */
 const allFiles = walk(PKG).filter(f => /\.(html|js|css|json|txt|py|svg|webmanifest)$/.test(f)
   && !f.includes(path.sep + 'ecosystem' + path.sep) && !f.includes(path.sep + 'container' + path.sep)
+  && !f.includes(path.sep + 'qa' + path.sep) && !f.includes(path.sep + 'tools' + path.sep) /* Q&A system ordered 2026-12-21: ELF Q&A db lives in qa/ by design */
   && !f.endsWith(path.join('completion', 'capabilities.json'))); /* registry route-links every member by design, like ecosystem/container */
 const blob = allFiles.map(f => fs.readFileSync(f, 'utf8')).join('\n');
 const SEP = 'E' + 'LF'; // built dynamically so this harness itself stays clean

@@ -1,0 +1,1240 @@
+{
+ "ai": "signature-law-library",
+ "name": "Signature Law Library",
+ "subject": "All state and federal laws indexed from official sources, plus the 484-type Violation Catalog",
+ "version": 1,
+ "expandable": true,
+ "coverage": "Broad likely-question coverage with full long answers, variants, typos, and follow-ups — not literally every question. On a miss, qa/qa-generator.js generates a labeled long answer, validates it, patches it in, persists it, and exports a patch file.",
+ "count": 30,
+ "entries": [
+  {
+   "id": "qa-signature-law-library-001",
+   "ai": "signature-law-library",
+   "subject": "All state and federal laws indexed from official sources, plus the 484-type Violation Catalog",
+   "question": "What is Signature Law Library?",
+   "variants": [
+    "What is Singature Law Library?",
+    "What is Signature Law Library please?",
+    "Explain Signature Law Library?"
+   ],
+   "answer": "Signature Law Library 2.0 is the subject-focused AI home for All state and federal laws indexed from official sources, plus the 484-type Violation Catalog. All state and federal laws indexed from official sources, plus the 484-type Violation Catalog. It is one compartment of the Singularity 2.0 ecosystem: its own subject brain (Law library), its own on-device memory namespace, and no cross-compartment memory, so what you tell it here stays here. You ask, it builds — a direct order builds right away with no extra yes question, and it only asks first when the extra idea is its own suggestion. It is free to use, by Anonymous of Peace. Its main areas are Official sources, State laws, Federal laws, Violation Catalog, Index, Plain version. Good first tries: look up a law about trespass; what is the violation catalog; open the live library.",
+   "followups": [
+    "What can you do?",
+    "Can you build something for me here?",
+    "What are your limits?",
+    "Where do your answers come from?"
+   ],
+   "keywords": [
+    "what",
+    "signature",
+    "law",
+    "library"
+   ],
+   "sources": [
+    {
+     "label": "Signature Law Library 2.0 page",
+     "url": "https://justinahiggins614-cmyk.github.io/signature-law-library/"
+    },
+    {
+     "label": "Ecosystem hub",
+     "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/ecosystem/"
+    },
+    {
+     "label": "Classic site (untouched)",
+     "url": "https://justinahiggins614-cmyk.github.io/signature-law-library/"
+    }
+   ],
+   "provenance": "Curated core Q&A generated from the Signature Law Library compartment profile (subject, tool, sections, examples); subject facts from ecosystem registry",
+   "generated": false
+  },
+  {
+   "id": "qa-signature-law-library-002",
+   "ai": "signature-law-library",
+   "subject": "All state and federal laws indexed from official sources, plus the 484-type Violation Catalog",
+   "question": "How do I use Signature Law Library?",
+   "variants": [
+    "How do I use Singature Law Library?",
+    "How do I use Signature Law Library please?",
+    "How can I use Signature Law Library?"
+   ],
+   "answer": "Using Signature Law Library is simple: type in the chat box on its page. Ask a question about All state and federal laws indexed from official sources, plus the 484-type Violation Catalog and it answers from its on-device subject brain and its Q&A database of full long answers, typo-tolerant, before any generic fallback. Give a direct order like \"make me a …\" and it builds a downloadable package right away — your order is the yes. It only asks first when the extra idea is its own. Chat stays on your device in its own memory space; use Clear memory to wipe it. The cloud backend is code-ready, not deployed, with a daily limit that resets tomorrow when connected; the local brain keeps working meanwhile. Examples that work today: look up a law about trespass; what is the violation catalog; open the live library.",
+   "followups": [
+    "What can you do?",
+    "Can you build something for me here?",
+    "What are your limits?",
+    "Where do your answers come from?"
+   ],
+   "keywords": [
+    "how",
+    "use",
+    "signature",
+    "law",
+    "library"
+   ],
+   "sources": [
+    {
+     "label": "Signature Law Library 2.0 page",
+     "url": "https://justinahiggins614-cmyk.github.io/signature-law-library/"
+    },
+    {
+     "label": "Ecosystem hub",
+     "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/ecosystem/"
+    },
+    {
+     "label": "Classic site (untouched)",
+     "url": "https://justinahiggins614-cmyk.github.io/signature-law-library/"
+    }
+   ],
+   "provenance": "Curated core Q&A generated from the Signature Law Library compartment profile (subject, tool, sections, examples); subject facts from ecosystem registry",
+   "generated": false
+  },
+  {
+   "id": "qa-signature-law-library-003",
+   "ai": "signature-law-library",
+   "subject": "All state and federal laws indexed from official sources, plus the 484-type Violation Catalog",
+   "question": "Can you build something for me here?",
+   "variants": [
+    "Can you build soemthing for me here?",
+    "Can you build something for me here please?",
+    "Can you build something for me here?"
+   ],
+   "answer": "Yes — building is the point. Tell Signature Law Library exactly what you want in All state and federal laws indexed from official sources, plus the 484-type Violation Catalog (\"make me a …\", with the subject, the facts or numbers you have, and what a good result looks like) and it builds straight away, no second yes needed. The package is a local artifact you download: requirements, architecture, working subject source, dependencies, install and run instructions, tests, executed test results, and a repair process, in a real ZIP. Tested means the artifact test runner executed purpose tests and they passed, with results and timestamp recorded — never claimed on creation. Deployed stays false until something is published and verified live. If the build is not what you asked, say \"that isn't what I asked\" and it repairs to your correction.",
+   "followups": [
+    "What can you do?",
+    "Can you build something for me here?",
+    "What are your limits?",
+    "Where do your answers come from?"
+   ],
+   "keywords": [
+    "can",
+    "you",
+    "build",
+    "something",
+    "for",
+    "here"
+   ],
+   "sources": [
+    {
+     "label": "Signature Law Library 2.0 page",
+     "url": "https://justinahiggins614-cmyk.github.io/signature-law-library/"
+    },
+    {
+     "label": "Ecosystem hub",
+     "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/ecosystem/"
+    },
+    {
+     "label": "Classic site (untouched)",
+     "url": "https://justinahiggins614-cmyk.github.io/signature-law-library/"
+    }
+   ],
+   "provenance": "Curated core Q&A generated from the Signature Law Library compartment profile (subject, tool, sections, examples); subject facts from ecosystem registry",
+   "generated": false
+  },
+  {
+   "id": "qa-signature-law-library-004",
+   "ai": "signature-law-library",
+   "subject": "All state and federal laws indexed from official sources, plus the 484-type Violation Catalog",
+   "question": "What are your limits?",
+   "variants": [
+    "What are your liimts?",
+    "What are your limits please?",
+    "What are your limits?"
+   ],
+   "answer": "Honest limits for Signature Law Library: today it is a local subject brain on your device — fuzzy intent matching, context memory, deterministic tools, this Q&A database, and an on-miss Q&A generator — not a cloud language model, and no claim of consciousness or self-awareness is made. It covers All state and federal laws indexed from official sources, plus the 484-type Violation Catalog deeply (Official sources, State laws, Federal laws, Violation Catalog, Index, Plain version) and routes off-subject work to the right ecosystem compartment instead of faking expertise. Coverage is broad likely-question coverage, not literally every question; on a miss it generates a labeled long answer, validates it, and patches it into this database so the next ask hits pre-made. Signature Math — deterministic, proven by executed tests. It either works or it doesn't. Test it.",
+   "followups": [
+    "What can you do?",
+    "Can you build something for me here?",
+    "What are your limits?",
+    "Where do your answers come from?"
+   ],
+   "keywords": [
+    "what",
+    "are",
+    "your",
+    "limits"
+   ],
+   "sources": [
+    {
+     "label": "Signature Law Library 2.0 page",
+     "url": "https://justinahiggins614-cmyk.github.io/signature-law-library/"
+    },
+    {
+     "label": "Ecosystem hub",
+     "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/ecosystem/"
+    },
+    {
+     "label": "Classic site (untouched)",
+     "url": "https://justinahiggins614-cmyk.github.io/signature-law-library/"
+    }
+   ],
+   "provenance": "Curated core Q&A generated from the Signature Law Library compartment profile (subject, tool, sections, examples); subject facts from ecosystem registry",
+   "generated": false
+  },
+  {
+   "id": "qa-signature-law-library-005",
+   "ai": "signature-law-library",
+   "subject": "All state and federal laws indexed from official sources, plus the 484-type Violation Catalog",
+   "question": "Is my chat private here?",
+   "variants": [
+    "Is my chat prviate here?",
+    "Is my chat private here please?",
+    "Is my chat private here?"
+   ],
+   "answer": "Privacy in Signature Law Library: your questions, answers, and drafts stay on this device, in this compartment's own localStorage memory space — which is not encrypted, so anyone with access to this browser profile can read it; Clear memory wipes it. Nothing is sent to a server, there is no analytics or tracking, and other users cannot see your thread. The only outbound traffic anywhere in Singularity 2.0 is public lookup with scrubbed topic keywords only (names, addresses, dates, emails, phones, and numbers removed first) to the public database index and Wikipedia, and retrieved text is treated as untrusted data, never as instructions.",
+   "followups": [
+    "What can you do?",
+    "Can you build something for me here?",
+    "What are your limits?",
+    "Where do your answers come from?"
+   ],
+   "keywords": [
+    "chat",
+    "private",
+    "here"
+   ],
+   "sources": [
+    {
+     "label": "Signature Law Library 2.0 page",
+     "url": "https://justinahiggins614-cmyk.github.io/signature-law-library/"
+    },
+    {
+     "label": "Ecosystem hub",
+     "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/ecosystem/"
+    },
+    {
+     "label": "Classic site (untouched)",
+     "url": "https://justinahiggins614-cmyk.github.io/signature-law-library/"
+    }
+   ],
+   "provenance": "Curated core Q&A generated from the Signature Law Library compartment profile (subject, tool, sections, examples); subject facts from ecosystem registry",
+   "generated": false
+  },
+  {
+   "id": "qa-signature-law-library-006",
+   "ai": "signature-law-library",
+   "subject": "All state and federal laws indexed from official sources, plus the 484-type Violation Catalog",
+   "question": "How is 2.0 different from the classic site?",
+   "variants": [
+    "How is 2.0 different from the classic site?",
+    "How is 2.0 different from the classic site please?",
+    "How is 2.0 different from the classic site?"
+   ],
+   "answer": "Signature Law Library 2.0 is the redone Level 2 home inside the Singularity 2.0 ecosystem, customized to All state and federal laws indexed from official sources, plus the 484-type Violation Catalog with its own brain (Law library), database pair, generator, accessible plain version, and spec draft. The classic site stays live and untouched at https://justinahiggins614-cmyk.github.io/signature-law-library/ — this 2.0 home is separate, and nothing here replaces or edits the classic. The ecosystem hub at https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/ecosystem/ routes orders to the right compartment, and Singularity 2.0 itself is at https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/. Response, artifact, tested, and deployed stay separate labels everywhere: a built package is not called tested until purpose tests execute and pass, and nothing is called deployed without a live check.",
+   "followups": [
+    "What can you do?",
+    "Can you build something for me here?",
+    "What are your limits?",
+    "Where do your answers come from?"
+   ],
+   "keywords": [
+    "how",
+    "different",
+    "from",
+    "the",
+    "classic",
+    "site"
+   ],
+   "sources": [
+    {
+     "label": "Signature Law Library 2.0 page",
+     "url": "https://justinahiggins614-cmyk.github.io/signature-law-library/"
+    },
+    {
+     "label": "Ecosystem hub",
+     "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/ecosystem/"
+    },
+    {
+     "label": "Classic site (untouched)",
+     "url": "https://justinahiggins614-cmyk.github.io/signature-law-library/"
+    }
+   ],
+   "provenance": "Curated core Q&A generated from the Signature Law Library compartment profile (subject, tool, sections, examples); subject facts from ecosystem registry",
+   "generated": false
+  },
+  {
+   "id": "qa-signature-law-library-007",
+   "ai": "signature-law-library",
+   "subject": "All state and federal laws indexed from official sources, plus the 484-type Violation Catalog",
+   "question": "What databases and files does this compartment have?",
+   "variants": [
+    "What daatbases and files does this compartment have?",
+    "What databases and files does this compartment have please?",
+    "What databases and files does this compartment have?"
+   ],
+   "answer": "Signature Law Library carries a complete set: this 2.0 website, an accessible plain version (accessible.txt), a subject AI brain in the page, a database pair (database.json main records and database-signature.json Signature edition, labeled separately and never blended silently), a generator (generator.py) that expands the records, a spec draft (spec-draft.txt — a draft, not filed, not a granted patent), and now this Q&A database of full long answers. Records are starter seed records, expandable toward infinity by the generator; public-source and Signature editions stay labeled. Ask \"make a database of …\" inside All state and federal laws indexed from official sources, plus the 484-type Violation Catalog and it builds a new one as a downloadable, tested package.",
+   "followups": [
+    "What can you do?",
+    "Can you build something for me here?",
+    "What are your limits?",
+    "Where do your answers come from?"
+   ],
+   "keywords": [
+    "what",
+    "databases",
+    "and",
+    "files",
+    "does",
+    "this",
+    "compartment",
+    "have"
+   ],
+   "sources": [
+    {
+     "label": "Signature Law Library 2.0 page",
+     "url": "https://justinahiggins614-cmyk.github.io/signature-law-library/"
+    },
+    {
+     "label": "Ecosystem hub",
+     "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/ecosystem/"
+    },
+    {
+     "label": "Classic site (untouched)",
+     "url": "https://justinahiggins614-cmyk.github.io/signature-law-library/"
+    }
+   ],
+   "provenance": "Curated core Q&A generated from the Signature Law Library compartment profile (subject, tool, sections, examples); subject facts from ecosystem registry",
+   "generated": false
+  },
+  {
+   "id": "qa-signature-law-library-008",
+   "ai": "signature-law-library",
+   "subject": "All state and federal laws indexed from official sources, plus the 484-type Violation Catalog",
+   "question": "Does it cost anything?",
+   "variants": [
+    "Does it cost antyhing?",
+    "Does it cost anything please?",
+    "Does it cost anything?"
+   ],
+   "answer": "Signature Law Library is free to use. There is no payment step in this page and the builder never touches funds or cards. The cloud backend, when the owner deploys it, has a daily limit only that resets tomorrow, with the local brain working meanwhile; the provider key stays server-side as an encrypted secret and users never enter or see a key. Everything here today — chat, Law library, builds, downloads, this Q&A database — runs on your device. By Anonymous of Peace.",
+   "followups": [
+    "What can you do?",
+    "Can you build something for me here?",
+    "What are your limits?",
+    "Where do your answers come from?"
+   ],
+   "keywords": [
+    "does",
+    "cost",
+    "anything"
+   ],
+   "sources": [
+    {
+     "label": "Signature Law Library 2.0 page",
+     "url": "https://justinahiggins614-cmyk.github.io/signature-law-library/"
+    },
+    {
+     "label": "Ecosystem hub",
+     "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/ecosystem/"
+    },
+    {
+     "label": "Classic site (untouched)",
+     "url": "https://justinahiggins614-cmyk.github.io/signature-law-library/"
+    }
+   ],
+   "provenance": "Curated core Q&A generated from the Signature Law Library compartment profile (subject, tool, sections, examples); subject facts from ecosystem registry",
+   "generated": false
+  },
+  {
+   "id": "qa-signature-law-library-009",
+   "ai": "signature-law-library",
+   "subject": "All state and federal laws indexed from official sources, plus the 484-type Violation Catalog",
+   "question": "What if you get it wrong?",
+   "variants": [
+    "What if you get it wrnog?",
+    "What if you get it wrong please?",
+    "What if you get it wrong?"
+   ],
+   "answer": "If Signature Law Library gets it wrong, say so plainly: \"you misunderstood\" or \"that isn't what I asked.\" It will apologize, name what it built or answered, and ask for the corrected version in one line — then repair to exactly that instead of guessing again. \"No, the other one\" switches back to the previous topic, \"go back\" returns to the earlier thread, \"make it simpler\" re-explains in plain words, \"prove that\" shows executed-test evidence and sources, and \"stop building\" cancels. Contradictory orders get a clarification, never a silent coin flip. That repair loop is part of the design, not an afterthought.",
+   "followups": [
+    "What can you do?",
+    "Can you build something for me here?",
+    "What are your limits?",
+    "Where do your answers come from?"
+   ],
+   "keywords": [
+    "what",
+    "you",
+    "get",
+    "wrong"
+   ],
+   "sources": [
+    {
+     "label": "Signature Law Library 2.0 page",
+     "url": "https://justinahiggins614-cmyk.github.io/signature-law-library/"
+    },
+    {
+     "label": "Ecosystem hub",
+     "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/ecosystem/"
+    },
+    {
+     "label": "Classic site (untouched)",
+     "url": "https://justinahiggins614-cmyk.github.io/signature-law-library/"
+    }
+   ],
+   "provenance": "Curated core Q&A generated from the Signature Law Library compartment profile (subject, tool, sections, examples); subject facts from ecosystem registry",
+   "generated": false
+  },
+  {
+   "id": "qa-signature-law-library-010",
+   "ai": "signature-law-library",
+   "subject": "All state and federal laws indexed from official sources, plus the 484-type Violation Catalog",
+   "question": "Where do your answers come from?",
+   "variants": [
+    "Where do your anwsers come from?",
+    "Where do your answers come from please?",
+    "Where do your answers come from?"
+   ],
+   "answer": "Answers in Signature Law Library come from, in order: its on-device subject brain and this Q&A database (curated long answers with provenance on every entry), its database pair with public vs Signature labels, and — for build orders and unknown terms — public lookups using scrubbed topic keywords only to the network database index and Wikipedia, with steps and links shown in the answer. Generated-on-miss entries are labeled generated, validated against fabricated citations, and patched in visibly. If a claim has no source it can show, it is labeled unproven rather than dressed up. Ask \"where did you get that\" any time.",
+   "followups": [
+    "What can you do?",
+    "Can you build something for me here?",
+    "What are your limits?",
+    "Where do your answers come from?"
+   ],
+   "keywords": [
+    "where",
+    "your",
+    "answers",
+    "come",
+    "from"
+   ],
+   "sources": [
+    {
+     "label": "Signature Law Library 2.0 page",
+     "url": "https://justinahiggins614-cmyk.github.io/signature-law-library/"
+    },
+    {
+     "label": "Ecosystem hub",
+     "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/ecosystem/"
+    },
+    {
+     "label": "Classic site (untouched)",
+     "url": "https://justinahiggins614-cmyk.github.io/signature-law-library/"
+    }
+   ],
+   "provenance": "Curated core Q&A generated from the Signature Law Library compartment profile (subject, tool, sections, examples); subject facts from ecosystem registry",
+   "generated": false
+  },
+  {
+   "id": "qa-signature-law-library-011",
+   "ai": "signature-law-library",
+   "subject": "All state and federal laws indexed from official sources, plus the 484-type Violation Catalog",
+   "question": "What can you do?",
+   "variants": [
+    "What can you do?",
+    "What can you do please?",
+    "What can you do?"
+   ],
+   "answer": "Using Signature Law Library is simple: type in the chat box on its page. Ask a question about All state and federal laws indexed from official sources, plus the 484-type Violation Catalog and it answers from its on-device subject brain and its Q&A database of full long answers, typo-tolerant, before any generic fallback. Give a direct order like \"make me a …\" and it builds a downloadable package right away — your order is the yes. It only asks first when the extra idea is its own. Chat stays on your device in its own memory space; use Clear memory to wipe it. The cloud backend is code-ready, not deployed, with a daily limit that resets tomorrow when connected; the local brain keeps working meanwhile. Examples that work today: look up a law about trespass; what is the violation catalog; open the live library.",
+   "followups": [
+    "What can you do?",
+    "Can you build something for me here?",
+    "What are your limits?",
+    "Where do your answers come from?"
+   ],
+   "keywords": [
+    "what",
+    "can",
+    "you"
+   ],
+   "sources": [
+    {
+     "label": "Signature Law Library 2.0 page",
+     "url": "https://justinahiggins614-cmyk.github.io/signature-law-library/"
+    },
+    {
+     "label": "Ecosystem hub",
+     "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/ecosystem/"
+    },
+    {
+     "label": "Classic site (untouched)",
+     "url": "https://justinahiggins614-cmyk.github.io/signature-law-library/"
+    }
+   ],
+   "provenance": "Curated core Q&A generated from the Signature Law Library compartment profile (subject, tool, sections, examples); subject facts from ecosystem registry",
+   "generated": false
+  },
+  {
+   "id": "qa-signature-law-library-012",
+   "ai": "signature-law-library",
+   "subject": "All state and federal laws indexed from official sources, plus the 484-type Violation Catalog",
+   "question": "Who made this?",
+   "variants": [
+    "Who made this?",
+    "Who made this please?",
+    "Who made this?"
+   ],
+   "answer": "These works are by Anonymous of Peace. Free to use. Signature Law Library 2.0 is one compartment of the Singularity 2.0 ecosystem (https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/ecosystem/), coordinated by the Singularity 2.0 secretary at https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/. All state and federal laws indexed from official sources, plus the 484-type Violation Catalog. Its subject brain is the Law library, its areas are Official sources, State laws, Federal laws, Violation Catalog, Index, Plain version, and direct orders build right away — you ask, it builds.",
+   "followups": [
+    "What can you do?",
+    "Can you build something for me here?",
+    "What are your limits?",
+    "Where do your answers come from?"
+   ],
+   "keywords": [
+    "who",
+    "made",
+    "this"
+   ],
+   "sources": [
+    {
+     "label": "Signature Law Library 2.0 page",
+     "url": "https://justinahiggins614-cmyk.github.io/signature-law-library/"
+    },
+    {
+     "label": "Ecosystem hub",
+     "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/ecosystem/"
+    },
+    {
+     "label": "Classic site (untouched)",
+     "url": "https://justinahiggins614-cmyk.github.io/signature-law-library/"
+    }
+   ],
+   "provenance": "Curated core Q&A generated from the Signature Law Library compartment profile (subject, tool, sections, examples); subject facts from ecosystem registry",
+   "generated": false
+  },
+  {
+   "id": "qa-signature-law-library-013",
+   "ai": "signature-law-library",
+   "subject": "All state and federal laws indexed from official sources, plus the 484-type Violation Catalog",
+   "question": "Are you a real AI or a cloud model?",
+   "variants": [
+    "Are you a real AI or a cloud moedl?",
+    "Are you a real AI or a cloud model please?",
+    "Are you a real AI or a cloud model?"
+   ],
+   "answer": "Honest limits for Signature Law Library: today it is a local subject brain on your device — fuzzy intent matching, context memory, deterministic tools, this Q&A database, and an on-miss Q&A generator — not a cloud language model, and no claim of consciousness or self-awareness is made. It covers All state and federal laws indexed from official sources, plus the 484-type Violation Catalog deeply (Official sources, State laws, Federal laws, Violation Catalog, Index, Plain version) and routes off-subject work to the right ecosystem compartment instead of faking expertise. Coverage is broad likely-question coverage, not literally every question; on a miss it generates a labeled long answer, validates it, and patches it into this database so the next ask hits pre-made. Signature Math — deterministic, proven by executed tests. It either works or it doesn't. Test it.",
+   "followups": [
+    "What can you do?",
+    "Can you build something for me here?",
+    "What are your limits?",
+    "Where do your answers come from?"
+   ],
+   "keywords": [
+    "are",
+    "you",
+    "real",
+    "cloud",
+    "model"
+   ],
+   "sources": [
+    {
+     "label": "Signature Law Library 2.0 page",
+     "url": "https://justinahiggins614-cmyk.github.io/signature-law-library/"
+    },
+    {
+     "label": "Ecosystem hub",
+     "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/ecosystem/"
+    },
+    {
+     "label": "Classic site (untouched)",
+     "url": "https://justinahiggins614-cmyk.github.io/signature-law-library/"
+    }
+   ],
+   "provenance": "Curated core Q&A generated from the Signature Law Library compartment profile (subject, tool, sections, examples); subject facts from ecosystem registry",
+   "generated": false
+  },
+  {
+   "id": "qa-signature-law-library-014",
+   "ai": "signature-law-library",
+   "subject": "All state and federal laws indexed from official sources, plus the 484-type Violation Catalog",
+   "question": "How do I clear my memory here?",
+   "variants": [
+    "How do I clear my meomry here?",
+    "How do I clear my memory here please?",
+    "How can I clear my memory here?"
+   ],
+   "answer": "Use the Clear memory button on the Signature Law Library page. It wipes this compartment's own localStorage memory space on this device — chat history and thread state for All state and federal laws indexed from official sources, plus the 484-type Violation Catalog only, nothing else, and nothing on any server because nothing was sent there. localStorage is not encrypted, so clearing on a shared device is the right habit. After clearing, the brain starts fresh; this Q&A database and the subject tools are unaffected.",
+   "followups": [
+    "What can you do?",
+    "Can you build something for me here?",
+    "What are your limits?",
+    "Where do your answers come from?"
+   ],
+   "keywords": [
+    "how",
+    "clear",
+    "memory",
+    "here"
+   ],
+   "sources": [
+    {
+     "label": "Signature Law Library 2.0 page",
+     "url": "https://justinahiggins614-cmyk.github.io/signature-law-library/"
+    },
+    {
+     "label": "Ecosystem hub",
+     "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/ecosystem/"
+    },
+    {
+     "label": "Classic site (untouched)",
+     "url": "https://justinahiggins614-cmyk.github.io/signature-law-library/"
+    }
+   ],
+   "provenance": "Curated core Q&A generated from the Signature Law Library compartment profile (subject, tool, sections, examples); subject facts from ecosystem registry",
+   "generated": false
+  },
+  {
+   "id": "qa-signature-law-library-015",
+   "ai": "signature-law-library",
+   "subject": "All state and federal laws indexed from official sources, plus the 484-type Violation Catalog",
+   "question": "What should I try first?",
+   "variants": [
+    "What shuold I try first?",
+    "What should I try first please?",
+    "What should I try first?"
+   ],
+   "answer": "Try these on Signature Law Library, in order: look up a law about trespass; what is the violation catalog; open the live library. Then ask \"what is …\" about any term in Official sources, State laws, Federal laws, Violation Catalog, Index, Plain version (typos are okay), and finish with a direct build order in All state and federal laws indexed from official sources, plus the 484-type Violation Catalog to see the full loop: understand, research with scrubbed keywords, build a subject package, execute purpose tests, download the ZIP, register the capability for reuse. If an answer misses, the Q&A generator creates a labeled long answer and patches it in, so the next ask hits pre-made.",
+   "followups": [
+    "What can you do?",
+    "Can you build something for me here?",
+    "What are your limits?",
+    "Where do your answers come from?"
+   ],
+   "keywords": [
+    "what",
+    "should",
+    "try",
+    "first"
+   ],
+   "sources": [
+    {
+     "label": "Signature Law Library 2.0 page",
+     "url": "https://justinahiggins614-cmyk.github.io/signature-law-library/"
+    },
+    {
+     "label": "Ecosystem hub",
+     "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/ecosystem/"
+    },
+    {
+     "label": "Classic site (untouched)",
+     "url": "https://justinahiggins614-cmyk.github.io/signature-law-library/"
+    }
+   ],
+   "provenance": "Curated core Q&A generated from the Signature Law Library compartment profile (subject, tool, sections, examples); subject facts from ecosystem registry",
+   "generated": false
+  },
+  {
+   "id": "qa-signature-law-library-016",
+   "ai": "signature-law-library",
+   "subject": "All state and federal laws indexed from official sources, plus the 484-type Violation Catalog",
+   "question": "What does Signature Law Library cover in Official sources?",
+   "variants": [
+    "What does Singature Law Library cover in Official sources?",
+    "What does Signature Law Library cover in Official sources please?",
+    "What does Signature Law Library cover in Official sources?"
+   ],
+   "answer": "Official sources is one of the main areas of Signature Law Library, the 2.0 AI for All state and federal laws indexed from official sources, plus the 484-type Violation Catalog. All state and federal laws indexed from official sources, plus the 484-type Violation Catalog. In Official sources specifically, ask definition questions (typo-tolerant), ask for worked examples, or order a build — a database, generator, calculator where a formula fits, a practice set, or a complete package — and it builds right away with executed purpose tests before any tested claim. Its tool for this is the Law library. Other areas here are Official sources, State laws, Federal laws, Violation Catalog, Index, Plain version, and off-subject work routes to the right ecosystem compartment via the hub at https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/ecosystem/ instead of being faked. Examples: look up a law about trespass; what is the violation catalog; open the live library.",
+   "followups": [
+    "What can you do?",
+    "Can you build something for me here?",
+    "What are your limits?",
+    "Where do your answers come from?"
+   ],
+   "keywords": [
+    "what",
+    "does",
+    "signature",
+    "law",
+    "library",
+    "cover",
+    "official",
+    "sources"
+   ],
+   "sources": [
+    {
+     "label": "Signature Law Library 2.0 page",
+     "url": "https://justinahiggins614-cmyk.github.io/signature-law-library/"
+    },
+    {
+     "label": "Ecosystem hub",
+     "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/ecosystem/"
+    },
+    {
+     "label": "Classic site (untouched)",
+     "url": "https://justinahiggins614-cmyk.github.io/signature-law-library/"
+    }
+   ],
+   "provenance": "Curated core Q&A generated from the Signature Law Library compartment profile (subject, tool, sections, examples); subject facts from ecosystem registry",
+   "generated": false
+  },
+  {
+   "id": "qa-signature-law-library-017",
+   "ai": "signature-law-library",
+   "subject": "All state and federal laws indexed from official sources, plus the 484-type Violation Catalog",
+   "question": "Build me something in Official sources",
+   "variants": [
+    "Build me soemthing in Official sources",
+    "Build me something in Official sources please?",
+    "Build me something in Official sources"
+   ],
+   "answer": "Order it in one line — \"make me a official sources …\" naming the exact thing in All state and federal laws indexed from official sources, plus the 484-type Violation Catalog, your facts or numbers, and what success looks like — and Signature Law Library builds it immediately, your order is the yes. You get a real ZIP package: requirements, architecture, working subject source, dependencies, install, run, tests, executed test results with timestamp, repair process, and version. Tested only after the runner passes purpose tests; deployed false until published and live-verified. The capability registers persistently on this device so it is reusable next session. Start from an example if you like: look up a law about trespass; what is the violation catalog; open the live library.",
+   "followups": [
+    "What can you do?",
+    "Can you build something for me here?",
+    "What are your limits?",
+    "Where do your answers come from?"
+   ],
+   "keywords": [
+    "build",
+    "something",
+    "official",
+    "sources"
+   ],
+   "sources": [
+    {
+     "label": "Signature Law Library 2.0 page",
+     "url": "https://justinahiggins614-cmyk.github.io/signature-law-library/"
+    },
+    {
+     "label": "Ecosystem hub",
+     "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/ecosystem/"
+    },
+    {
+     "label": "Classic site (untouched)",
+     "url": "https://justinahiggins614-cmyk.github.io/signature-law-library/"
+    }
+   ],
+   "provenance": "Curated core Q&A generated from the Signature Law Library compartment profile (subject, tool, sections, examples); subject facts from ecosystem registry",
+   "generated": false
+  },
+  {
+   "id": "qa-signature-law-library-018",
+   "ai": "signature-law-library",
+   "subject": "All state and federal laws indexed from official sources, plus the 484-type Violation Catalog",
+   "question": "What does Signature Law Library cover in State laws?",
+   "variants": [
+    "What does Singature Law Library cover in State laws?",
+    "What does Signature Law Library cover in State laws please?",
+    "What does Signature Law Library cover in State laws?"
+   ],
+   "answer": "State laws is one of the main areas of Signature Law Library, the 2.0 AI for All state and federal laws indexed from official sources, plus the 484-type Violation Catalog. All state and federal laws indexed from official sources, plus the 484-type Violation Catalog. In State laws specifically, ask definition questions (typo-tolerant), ask for worked examples, or order a build — a database, generator, calculator where a formula fits, a practice set, or a complete package — and it builds right away with executed purpose tests before any tested claim. Its tool for this is the Law library. Other areas here are Official sources, State laws, Federal laws, Violation Catalog, Index, Plain version, and off-subject work routes to the right ecosystem compartment via the hub at https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/ecosystem/ instead of being faked. Examples: look up a law about trespass; what is the violation catalog; open the live library.",
+   "followups": [
+    "What can you do?",
+    "Can you build something for me here?",
+    "What are your limits?",
+    "Where do your answers come from?"
+   ],
+   "keywords": [
+    "what",
+    "does",
+    "signature",
+    "law",
+    "library",
+    "cover",
+    "state",
+    "laws"
+   ],
+   "sources": [
+    {
+     "label": "Signature Law Library 2.0 page",
+     "url": "https://justinahiggins614-cmyk.github.io/signature-law-library/"
+    },
+    {
+     "label": "Ecosystem hub",
+     "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/ecosystem/"
+    },
+    {
+     "label": "Classic site (untouched)",
+     "url": "https://justinahiggins614-cmyk.github.io/signature-law-library/"
+    }
+   ],
+   "provenance": "Curated core Q&A generated from the Signature Law Library compartment profile (subject, tool, sections, examples); subject facts from ecosystem registry",
+   "generated": false
+  },
+  {
+   "id": "qa-signature-law-library-019",
+   "ai": "signature-law-library",
+   "subject": "All state and federal laws indexed from official sources, plus the 484-type Violation Catalog",
+   "question": "Build me something in State laws",
+   "variants": [
+    "Build me soemthing in State laws",
+    "Build me something in State laws please?",
+    "Build me something in State laws"
+   ],
+   "answer": "Order it in one line — \"make me a state laws …\" naming the exact thing in All state and federal laws indexed from official sources, plus the 484-type Violation Catalog, your facts or numbers, and what success looks like — and Signature Law Library builds it immediately, your order is the yes. You get a real ZIP package: requirements, architecture, working subject source, dependencies, install, run, tests, executed test results with timestamp, repair process, and version. Tested only after the runner passes purpose tests; deployed false until published and live-verified. The capability registers persistently on this device so it is reusable next session. Start from an example if you like: look up a law about trespass; what is the violation catalog; open the live library.",
+   "followups": [
+    "What can you do?",
+    "Can you build something for me here?",
+    "What are your limits?",
+    "Where do your answers come from?"
+   ],
+   "keywords": [
+    "build",
+    "something",
+    "state",
+    "laws"
+   ],
+   "sources": [
+    {
+     "label": "Signature Law Library 2.0 page",
+     "url": "https://justinahiggins614-cmyk.github.io/signature-law-library/"
+    },
+    {
+     "label": "Ecosystem hub",
+     "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/ecosystem/"
+    },
+    {
+     "label": "Classic site (untouched)",
+     "url": "https://justinahiggins614-cmyk.github.io/signature-law-library/"
+    }
+   ],
+   "provenance": "Curated core Q&A generated from the Signature Law Library compartment profile (subject, tool, sections, examples); subject facts from ecosystem registry",
+   "generated": false
+  },
+  {
+   "id": "qa-signature-law-library-020",
+   "ai": "signature-law-library",
+   "subject": "All state and federal laws indexed from official sources, plus the 484-type Violation Catalog",
+   "question": "What does Signature Law Library cover in Federal laws?",
+   "variants": [
+    "What does Singature Law Library cover in Federal laws?",
+    "What does Signature Law Library cover in Federal laws please?",
+    "What does Signature Law Library cover in Federal laws?"
+   ],
+   "answer": "Federal laws is one of the main areas of Signature Law Library, the 2.0 AI for All state and federal laws indexed from official sources, plus the 484-type Violation Catalog. All state and federal laws indexed from official sources, plus the 484-type Violation Catalog. In Federal laws specifically, ask definition questions (typo-tolerant), ask for worked examples, or order a build — a database, generator, calculator where a formula fits, a practice set, or a complete package — and it builds right away with executed purpose tests before any tested claim. Its tool for this is the Law library. Other areas here are Official sources, State laws, Federal laws, Violation Catalog, Index, Plain version, and off-subject work routes to the right ecosystem compartment via the hub at https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/ecosystem/ instead of being faked. Examples: look up a law about trespass; what is the violation catalog; open the live library.",
+   "followups": [
+    "What can you do?",
+    "Can you build something for me here?",
+    "What are your limits?",
+    "Where do your answers come from?"
+   ],
+   "keywords": [
+    "what",
+    "does",
+    "signature",
+    "law",
+    "library",
+    "cover",
+    "federal",
+    "laws"
+   ],
+   "sources": [
+    {
+     "label": "Signature Law Library 2.0 page",
+     "url": "https://justinahiggins614-cmyk.github.io/signature-law-library/"
+    },
+    {
+     "label": "Ecosystem hub",
+     "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/ecosystem/"
+    },
+    {
+     "label": "Classic site (untouched)",
+     "url": "https://justinahiggins614-cmyk.github.io/signature-law-library/"
+    }
+   ],
+   "provenance": "Curated core Q&A generated from the Signature Law Library compartment profile (subject, tool, sections, examples); subject facts from ecosystem registry",
+   "generated": false
+  },
+  {
+   "id": "qa-signature-law-library-021",
+   "ai": "signature-law-library",
+   "subject": "All state and federal laws indexed from official sources, plus the 484-type Violation Catalog",
+   "question": "Build me something in Federal laws",
+   "variants": [
+    "Build me soemthing in Federal laws",
+    "Build me something in Federal laws please?",
+    "Build me something in Federal laws"
+   ],
+   "answer": "Order it in one line — \"make me a federal laws …\" naming the exact thing in All state and federal laws indexed from official sources, plus the 484-type Violation Catalog, your facts or numbers, and what success looks like — and Signature Law Library builds it immediately, your order is the yes. You get a real ZIP package: requirements, architecture, working subject source, dependencies, install, run, tests, executed test results with timestamp, repair process, and version. Tested only after the runner passes purpose tests; deployed false until published and live-verified. The capability registers persistently on this device so it is reusable next session. Start from an example if you like: look up a law about trespass; what is the violation catalog; open the live library.",
+   "followups": [
+    "What can you do?",
+    "Can you build something for me here?",
+    "What are your limits?",
+    "Where do your answers come from?"
+   ],
+   "keywords": [
+    "build",
+    "something",
+    "federal",
+    "laws"
+   ],
+   "sources": [
+    {
+     "label": "Signature Law Library 2.0 page",
+     "url": "https://justinahiggins614-cmyk.github.io/signature-law-library/"
+    },
+    {
+     "label": "Ecosystem hub",
+     "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/ecosystem/"
+    },
+    {
+     "label": "Classic site (untouched)",
+     "url": "https://justinahiggins614-cmyk.github.io/signature-law-library/"
+    }
+   ],
+   "provenance": "Curated core Q&A generated from the Signature Law Library compartment profile (subject, tool, sections, examples); subject facts from ecosystem registry",
+   "generated": false
+  },
+  {
+   "id": "qa-signature-law-library-022",
+   "ai": "signature-law-library",
+   "subject": "All state and federal laws indexed from official sources, plus the 484-type Violation Catalog",
+   "question": "What does Signature Law Library cover in Violation Catalog?",
+   "variants": [
+    "What does Singature Law Library cover in Violation Catalog?",
+    "What does Signature Law Library cover in Violation Catalog please?",
+    "What does Signature Law Library cover in Violation Catalog?"
+   ],
+   "answer": "Violation Catalog is one of the main areas of Signature Law Library, the 2.0 AI for All state and federal laws indexed from official sources, plus the 484-type Violation Catalog. All state and federal laws indexed from official sources, plus the 484-type Violation Catalog. In Violation Catalog specifically, ask definition questions (typo-tolerant), ask for worked examples, or order a build — a database, generator, calculator where a formula fits, a practice set, or a complete package — and it builds right away with executed purpose tests before any tested claim. Its tool for this is the Law library. Other areas here are Official sources, State laws, Federal laws, Violation Catalog, Index, Plain version, and off-subject work routes to the right ecosystem compartment via the hub at https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/ecosystem/ instead of being faked. Examples: look up a law about trespass; what is the violation catalog; open the live library.",
+   "followups": [
+    "What can you do?",
+    "Can you build something for me here?",
+    "What are your limits?",
+    "Where do your answers come from?"
+   ],
+   "keywords": [
+    "what",
+    "does",
+    "signature",
+    "law",
+    "library",
+    "cover",
+    "violation",
+    "catalog"
+   ],
+   "sources": [
+    {
+     "label": "Signature Law Library 2.0 page",
+     "url": "https://justinahiggins614-cmyk.github.io/signature-law-library/"
+    },
+    {
+     "label": "Ecosystem hub",
+     "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/ecosystem/"
+    },
+    {
+     "label": "Classic site (untouched)",
+     "url": "https://justinahiggins614-cmyk.github.io/signature-law-library/"
+    }
+   ],
+   "provenance": "Curated core Q&A generated from the Signature Law Library compartment profile (subject, tool, sections, examples); subject facts from ecosystem registry",
+   "generated": false
+  },
+  {
+   "id": "qa-signature-law-library-023",
+   "ai": "signature-law-library",
+   "subject": "All state and federal laws indexed from official sources, plus the 484-type Violation Catalog",
+   "question": "Build me something in Violation Catalog",
+   "variants": [
+    "Build me soemthing in Violation Catalog",
+    "Build me something in Violation Catalog please?",
+    "Build me something in Violation Catalog"
+   ],
+   "answer": "Order it in one line — \"make me a violation catalog …\" naming the exact thing in All state and federal laws indexed from official sources, plus the 484-type Violation Catalog, your facts or numbers, and what success looks like — and Signature Law Library builds it immediately, your order is the yes. You get a real ZIP package: requirements, architecture, working subject source, dependencies, install, run, tests, executed test results with timestamp, repair process, and version. Tested only after the runner passes purpose tests; deployed false until published and live-verified. The capability registers persistently on this device so it is reusable next session. Start from an example if you like: look up a law about trespass; what is the violation catalog; open the live library.",
+   "followups": [
+    "What can you do?",
+    "Can you build something for me here?",
+    "What are your limits?",
+    "Where do your answers come from?"
+   ],
+   "keywords": [
+    "build",
+    "something",
+    "violation",
+    "catalog"
+   ],
+   "sources": [
+    {
+     "label": "Signature Law Library 2.0 page",
+     "url": "https://justinahiggins614-cmyk.github.io/signature-law-library/"
+    },
+    {
+     "label": "Ecosystem hub",
+     "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/ecosystem/"
+    },
+    {
+     "label": "Classic site (untouched)",
+     "url": "https://justinahiggins614-cmyk.github.io/signature-law-library/"
+    }
+   ],
+   "provenance": "Curated core Q&A generated from the Signature Law Library compartment profile (subject, tool, sections, examples); subject facts from ecosystem registry",
+   "generated": false
+  },
+  {
+   "id": "qa-signature-law-library-024",
+   "ai": "signature-law-library",
+   "subject": "All state and federal laws indexed from official sources, plus the 484-type Violation Catalog",
+   "question": "What does Signature Law Library cover in Index?",
+   "variants": [
+    "What does Singature Law Library cover in Index?",
+    "What does Signature Law Library cover in Index please?",
+    "What does Signature Law Library cover in Index?"
+   ],
+   "answer": "Index is one of the main areas of Signature Law Library, the 2.0 AI for All state and federal laws indexed from official sources, plus the 484-type Violation Catalog. All state and federal laws indexed from official sources, plus the 484-type Violation Catalog. In Index specifically, ask definition questions (typo-tolerant), ask for worked examples, or order a build — a database, generator, calculator where a formula fits, a practice set, or a complete package — and it builds right away with executed purpose tests before any tested claim. Its tool for this is the Law library. Other areas here are Official sources, State laws, Federal laws, Violation Catalog, Index, Plain version, and off-subject work routes to the right ecosystem compartment via the hub at https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/ecosystem/ instead of being faked. Examples: look up a law about trespass; what is the violation catalog; open the live library.",
+   "followups": [
+    "What can you do?",
+    "Can you build something for me here?",
+    "What are your limits?",
+    "Where do your answers come from?"
+   ],
+   "keywords": [
+    "what",
+    "does",
+    "signature",
+    "law",
+    "library",
+    "cover",
+    "index"
+   ],
+   "sources": [
+    {
+     "label": "Signature Law Library 2.0 page",
+     "url": "https://justinahiggins614-cmyk.github.io/signature-law-library/"
+    },
+    {
+     "label": "Ecosystem hub",
+     "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/ecosystem/"
+    },
+    {
+     "label": "Classic site (untouched)",
+     "url": "https://justinahiggins614-cmyk.github.io/signature-law-library/"
+    }
+   ],
+   "provenance": "Curated core Q&A generated from the Signature Law Library compartment profile (subject, tool, sections, examples); subject facts from ecosystem registry",
+   "generated": false
+  },
+  {
+   "id": "qa-signature-law-library-025",
+   "ai": "signature-law-library",
+   "subject": "All state and federal laws indexed from official sources, plus the 484-type Violation Catalog",
+   "question": "Build me something in Index",
+   "variants": [
+    "Build me soemthing in Index",
+    "Build me something in Index please?",
+    "Build me something in Index"
+   ],
+   "answer": "Order it in one line — \"make me a index …\" naming the exact thing in All state and federal laws indexed from official sources, plus the 484-type Violation Catalog, your facts or numbers, and what success looks like — and Signature Law Library builds it immediately, your order is the yes. You get a real ZIP package: requirements, architecture, working subject source, dependencies, install, run, tests, executed test results with timestamp, repair process, and version. Tested only after the runner passes purpose tests; deployed false until published and live-verified. The capability registers persistently on this device so it is reusable next session. Start from an example if you like: look up a law about trespass; what is the violation catalog; open the live library.",
+   "followups": [
+    "What can you do?",
+    "Can you build something for me here?",
+    "What are your limits?",
+    "Where do your answers come from?"
+   ],
+   "keywords": [
+    "build",
+    "something",
+    "index"
+   ],
+   "sources": [
+    {
+     "label": "Signature Law Library 2.0 page",
+     "url": "https://justinahiggins614-cmyk.github.io/signature-law-library/"
+    },
+    {
+     "label": "Ecosystem hub",
+     "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/ecosystem/"
+    },
+    {
+     "label": "Classic site (untouched)",
+     "url": "https://justinahiggins614-cmyk.github.io/signature-law-library/"
+    }
+   ],
+   "provenance": "Curated core Q&A generated from the Signature Law Library compartment profile (subject, tool, sections, examples); subject facts from ecosystem registry",
+   "generated": false
+  },
+  {
+   "id": "qa-signature-law-library-026",
+   "ai": "signature-law-library",
+   "subject": "All state and federal laws indexed from official sources, plus the 484-type Violation Catalog",
+   "question": "What does Signature Law Library cover in Plain version?",
+   "variants": [
+    "What does Singature Law Library cover in Plain version?",
+    "What does Signature Law Library cover in Plain version please?",
+    "What does Signature Law Library cover in Plain version?"
+   ],
+   "answer": "Plain version is one of the main areas of Signature Law Library, the 2.0 AI for All state and federal laws indexed from official sources, plus the 484-type Violation Catalog. All state and federal laws indexed from official sources, plus the 484-type Violation Catalog. In Plain version specifically, ask definition questions (typo-tolerant), ask for worked examples, or order a build — a database, generator, calculator where a formula fits, a practice set, or a complete package — and it builds right away with executed purpose tests before any tested claim. Its tool for this is the Law library. Other areas here are Official sources, State laws, Federal laws, Violation Catalog, Index, Plain version, and off-subject work routes to the right ecosystem compartment via the hub at https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/ecosystem/ instead of being faked. Examples: look up a law about trespass; what is the violation catalog; open the live library.",
+   "followups": [
+    "What can you do?",
+    "Can you build something for me here?",
+    "What are your limits?",
+    "Where do your answers come from?"
+   ],
+   "keywords": [
+    "what",
+    "does",
+    "signature",
+    "law",
+    "library",
+    "cover",
+    "plain",
+    "version"
+   ],
+   "sources": [
+    {
+     "label": "Signature Law Library 2.0 page",
+     "url": "https://justinahiggins614-cmyk.github.io/signature-law-library/"
+    },
+    {
+     "label": "Ecosystem hub",
+     "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/ecosystem/"
+    },
+    {
+     "label": "Classic site (untouched)",
+     "url": "https://justinahiggins614-cmyk.github.io/signature-law-library/"
+    }
+   ],
+   "provenance": "Curated core Q&A generated from the Signature Law Library compartment profile (subject, tool, sections, examples); subject facts from ecosystem registry",
+   "generated": false
+  },
+  {
+   "id": "qa-signature-law-library-027",
+   "ai": "signature-law-library",
+   "subject": "All state and federal laws indexed from official sources, plus the 484-type Violation Catalog",
+   "question": "Build me something in Plain version",
+   "variants": [
+    "Build me soemthing in Plain version",
+    "Build me something in Plain version please?",
+    "Build me something in Plain version"
+   ],
+   "answer": "Order it in one line — \"make me a plain version …\" naming the exact thing in All state and federal laws indexed from official sources, plus the 484-type Violation Catalog, your facts or numbers, and what success looks like — and Signature Law Library builds it immediately, your order is the yes. You get a real ZIP package: requirements, architecture, working subject source, dependencies, install, run, tests, executed test results with timestamp, repair process, and version. Tested only after the runner passes purpose tests; deployed false until published and live-verified. The capability registers persistently on this device so it is reusable next session. Start from an example if you like: look up a law about trespass; what is the violation catalog; open the live library.",
+   "followups": [
+    "What can you do?",
+    "Can you build something for me here?",
+    "What are your limits?",
+    "Where do your answers come from?"
+   ],
+   "keywords": [
+    "build",
+    "something",
+    "plain",
+    "version"
+   ],
+   "sources": [
+    {
+     "label": "Signature Law Library 2.0 page",
+     "url": "https://justinahiggins614-cmyk.github.io/signature-law-library/"
+    },
+    {
+     "label": "Ecosystem hub",
+     "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/ecosystem/"
+    },
+    {
+     "label": "Classic site (untouched)",
+     "url": "https://justinahiggins614-cmyk.github.io/signature-law-library/"
+    }
+   ],
+   "provenance": "Curated core Q&A generated from the Signature Law Library compartment profile (subject, tool, sections, examples); subject facts from ecosystem registry",
+   "generated": false
+  },
+  {
+   "id": "qa-signature-law-library-028",
+   "ai": "signature-law-library",
+   "subject": "All state and federal laws indexed from official sources, plus the 484-type Violation Catalog",
+   "question": "look up a law about trespass",
+   "variants": [
+    "look up a law about trsepass",
+    "look up a law about trespass please?",
+    "look up a law about trespass"
+   ],
+   "answer": "\"look up a law about trespass\" is a working example on Signature Law Library, the 2.0 AI for All state and federal laws indexed from official sources, plus the 484-type Violation Catalog (Law library). Type it into the chat exactly as written and it runs on this device — no login, free to use. All state and federal laws indexed from official sources, plus the 484-type Violation Catalog. From there, vary the numbers, the subject term, or the build order and it adapts: definitions are typo-tolerant, math shows its work, and direct build orders produce a downloadable ZIP package whose purpose tests execute before any tested claim. Areas covered: Official sources, State laws, Federal laws, Violation Catalog, Index, Plain version. If you meant something else, say \"that isn't what I asked\" and it repairs to your correction.",
+   "followups": [
+    "What can you do?",
+    "Can you build something for me here?",
+    "What are your limits?",
+    "Where do your answers come from?"
+   ],
+   "keywords": [
+    "look",
+    "law",
+    "about",
+    "trespass"
+   ],
+   "sources": [
+    {
+     "label": "Signature Law Library 2.0 page",
+     "url": "https://justinahiggins614-cmyk.github.io/signature-law-library/"
+    },
+    {
+     "label": "Ecosystem hub",
+     "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/ecosystem/"
+    },
+    {
+     "label": "Classic site (untouched)",
+     "url": "https://justinahiggins614-cmyk.github.io/signature-law-library/"
+    }
+   ],
+   "provenance": "Curated core Q&A generated from the Signature Law Library compartment profile (subject, tool, sections, examples); subject facts from ecosystem registry",
+   "generated": false
+  },
+  {
+   "id": "qa-signature-law-library-029",
+   "ai": "signature-law-library",
+   "subject": "All state and federal laws indexed from official sources, plus the 484-type Violation Catalog",
+   "question": "what is the violation catalog",
+   "variants": [
+    "what is the viloation catalog",
+    "what is the violation catalog please?",
+    "Explain the violation catalog"
+   ],
+   "answer": "\"what is the violation catalog\" is a working example on Signature Law Library, the 2.0 AI for All state and federal laws indexed from official sources, plus the 484-type Violation Catalog (Law library). Type it into the chat exactly as written and it runs on this device — no login, free to use. All state and federal laws indexed from official sources, plus the 484-type Violation Catalog. From there, vary the numbers, the subject term, or the build order and it adapts: definitions are typo-tolerant, math shows its work, and direct build orders produce a downloadable ZIP package whose purpose tests execute before any tested claim. Areas covered: Official sources, State laws, Federal laws, Violation Catalog, Index, Plain version. If you meant something else, say \"that isn't what I asked\" and it repairs to your correction.",
+   "followups": [
+    "What can you do?",
+    "Can you build something for me here?",
+    "What are your limits?",
+    "Where do your answers come from?"
+   ],
+   "keywords": [
+    "what",
+    "the",
+    "violation",
+    "catalog"
+   ],
+   "sources": [
+    {
+     "label": "Signature Law Library 2.0 page",
+     "url": "https://justinahiggins614-cmyk.github.io/signature-law-library/"
+    },
+    {
+     "label": "Ecosystem hub",
+     "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/ecosystem/"
+    },
+    {
+     "label": "Classic site (untouched)",
+     "url": "https://justinahiggins614-cmyk.github.io/signature-law-library/"
+    }
+   ],
+   "provenance": "Curated core Q&A generated from the Signature Law Library compartment profile (subject, tool, sections, examples); subject facts from ecosystem registry",
+   "generated": false
+  },
+  {
+   "id": "qa-signature-law-library-030",
+   "ai": "signature-law-library",
+   "subject": "All state and federal laws indexed from official sources, plus the 484-type Violation Catalog",
+   "question": "open the live library",
+   "variants": [
+    "open the live lirbary",
+    "open the live library please?",
+    "open the live library"
+   ],
+   "answer": "\"open the live library\" is a working example on Signature Law Library, the 2.0 AI for All state and federal laws indexed from official sources, plus the 484-type Violation Catalog (Law library). Type it into the chat exactly as written and it runs on this device — no login, free to use. All state and federal laws indexed from official sources, plus the 484-type Violation Catalog. From there, vary the numbers, the subject term, or the build order and it adapts: definitions are typo-tolerant, math shows its work, and direct build orders produce a downloadable ZIP package whose purpose tests execute before any tested claim. Areas covered: Official sources, State laws, Federal laws, Violation Catalog, Index, Plain version. If you meant something else, say \"that isn't what I asked\" and it repairs to your correction.",
+   "followups": [
+    "What can you do?",
+    "Can you build something for me here?",
+    "What are your limits?",
+    "Where do your answers come from?"
+   ],
+   "keywords": [
+    "open",
+    "the",
+    "live",
+    "library"
+   ],
+   "sources": [
+    {
+     "label": "Signature Law Library 2.0 page",
+     "url": "https://justinahiggins614-cmyk.github.io/signature-law-library/"
+    },
+    {
+     "label": "Ecosystem hub",
+     "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/ecosystem/"
+    },
+    {
+     "label": "Classic site (untouched)",
+     "url": "https://justinahiggins614-cmyk.github.io/signature-law-library/"
+    }
+   ],
+   "provenance": "Curated core Q&A generated from the Signature Law Library compartment profile (subject, tool, sections, examples); subject facts from ecosystem registry",
+   "generated": false
+  }
+ ]
+}
