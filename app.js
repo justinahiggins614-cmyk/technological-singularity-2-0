@@ -4,7 +4,11 @@
    browser only), never sent to a server, no analytics/tracking, other
    users cannot see them. ONLY outbound: public lookup with topic
    keywords only (database index, api counts, ecosystem registry,
-   Wikipedia). By Anonymous of Peace. */
+   Wikipedia). By Anonymous of Peace.
+   ANSWERS-ONLY RULE (Justin 2026-12-22): a user question never
+   rewrites Singularity code, Q&A, or registry. It only gets an
+   answer/artifact. Self-changes happen only in hourly checked
+   fixes, recorded with rollback. */
 (function () {
   'use strict';
   var $ = function (id) { return document.getElementById(id); };
@@ -24,6 +28,9 @@
   function masterIntent(v) {
     var t = String(v).toLowerCase();
     if (!masterAI) return false;
+    /* Subject answer beats generic package build: the brain delivers
+       the semiconductor alternatives + package itself. */
+    if (/semiconductor/.test(t) && /substitut|alternative|replac/.test(t)) return false;
     if (fixesCore && /\b(research|investigate|sources?|cite|evidence)\b/.test(t)) return true;
     if (/^(make it|test everything|fix (it|what failed))\b/.test(t) && masterAI.state().lastProject) return true;
     return /\b(build|make|create|generate|design)\b[^.]*\b(website|web site|app|package|zip)\b/.test(t) ||
@@ -47,8 +54,7 @@
   var qaEntries = null;
   if (window.fetch) fetch('qa/singularity.json').then(function (r) { return r.json(); })
     .then(function (d) { qaEntries = d.entries;
-      try { if (window.QAGenerator) qaEntries = qaEntries.concat(window.QAGenerator.loadPatch(localStorage, 'singularity')); } catch (e) {}
-      log('Q&A database loaded: ' + qaEntries.length + ' long answers (including patched generated)'); })
+      log('Q&A database loaded: ' + qaEntries.length + ' long answers'); })
     .catch(function () { log('Q&A database not loaded (offline?) — local brain still works'); });
   function persistBrain() {
     try { if (brain.serialize) localStorage.setItem(BRAIN_KEY, brain.serialize()); } catch (e) {}
@@ -181,13 +187,7 @@
           '\n' + report.results.map(function (r) { return (r.pass ? 'PASS ' : 'FAIL ') + r.name; }).join('\n') +
           '\nEvidence: ' + report.evidence + '\nDeployed: false (not published/live-verified). ZIP: ' + lastZip.filename + ' (' + lastZip.size + ' bytes).'; }
         log('test runner: ' + report.passed + '/' + report.total + ' passed; tested=' + lastPackage.status.tested + '; deployed=false');
-        if (dispatcher) {
-          var reg = dispatcher.register({ id: lastPackage.id, name: res.artifact.title, category: 'Built artifacts',
-            kind: lastPackage.kind === 'garden' ? 'garden' : lastPackage.kind === 'calculator' ? 'calculator' : lastPackage.kind === 'tracker' ? 'tracker' : 'echo',
-            status: 'live', permissions: ['execute-local'],
-            input_schema: { type: 'object', properties: { need: { type: 'string' } }, required: ['need'] } });
-          log(reg.ok ? 'capability registered + persisted: ' + lastPackage.id : 'capability already registered: ' + lastPackage.id);
-        }
+        log('answers-only: artifact delivered, not registered into Singularity');
       }
       if (res.artifact.tool) mountTool(res.artifact.tool);
     }
@@ -287,27 +287,13 @@
       /* Q&A database lookup before generic fallback */
       if (qaEntries && window.QALookup && (res.kind === 'engage' || res.kind === 'unknown')) {
         var hit = window.QALookup.lookup(qaEntries, v);
-        if (!hit && window.QAGenerator && (res.kind === 'engage' || res.kind === 'unknown')) {
-          var profile = { slug: 'singularity', name: 'Singularity 2.0',
-            subject: 'general builder and ecosystem coordinator',
-            description: 'Singularity 2.0 is the chat-first secretary at the center of the ecosystem.',
-            tool: 'local rule brain + capability registry dispatcher',
-            examples: ['what is recursive self improvement', '12*8', 'make me a garden planner'],
-            sources: [{ label: 'Singularity 2.0', url: 'https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/' }],
-            allowedUrls: ['https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/'] };
-          var gen = window.QAGenerator.answerWithGenerator(profile, qaEntries, v, window.QALookup.lookup, localStorage);
-          if (gen.generated) {
-            res = { text: gen.answer + '\n\n(Generated on demand, labeled, validated, patched into the Singularity Q&A database on this device — ask again and it hits pre-made. Export the patch from the Q&A card below.)',
-              kind: 'qa-generated', artifact: null };
-            log('Q&A miss -> generated + patched + persisted: ' + gen.entry.id);
-          }
-        } else if (hit) {
+        if (hit) {
           res = { text: hit.entry.answer + (hit.entry.followups && hit.entry.followups.length ?
               '\n\nFollow-ups I can answer: ' + hit.entry.followups.join(' · ') : '') +
               '\n\nSource: Singularity Q&A database (' + hit.entry.id + '), ' + hit.entry.provenance,
             kind: 'qa', artifact: null };
           log('Q&A database hit: ' + hit.entry.id + ' score ' + hit.score.toFixed(2));
-        }
+        } /* miss: honest fallback stands; no self-patch per question */
       }
       return res;
     }).then(function (res) {

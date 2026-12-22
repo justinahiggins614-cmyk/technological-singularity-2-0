@@ -36,7 +36,7 @@ ok('lookup honest miss',Lookup.lookup(sing,'zorblaxian flux capacitor warranty')
 /* wiring */
 const compHtml=fs.readFileSync(path.join(root,'ecosystem/signature-math/index.html'),'utf8');
 ok('compartment brain wired to QA lookup+generator',/qa-lookup\.js/.test(compHtml)&&/qa-generator\.js/.test(compHtml)&&/QALookup\.lookup/.test(compHtml));
-ok('singularity chat wired QA before fallback + generator on miss',/QALookup\.lookup/.test(fs.readFileSync(path.join(root,'app.js'),'utf8'))&&/answerWithGenerator/.test(fs.readFileSync(path.join(root,'app.js'),'utf8')));
+ok('singularity chat QA lookup, answers-only no self-patch (Justin 2026-12-22)',/QALookup\.lookup/.test(fs.readFileSync(path.join(root,'app.js'),'utf8'))&&!/answerWithGenerator|loadPatch/.test(fs.readFileSync(path.join(root,'app.js'),'utf8')));
 
 /* miss -> generate -> validate -> patch -> persist -> hit */
 const profile={slug:'singularity',name:'Singularity 2.0',subject:'general builder and ecosystem coordinator',
