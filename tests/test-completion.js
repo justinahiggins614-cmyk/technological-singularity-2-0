@@ -27,8 +27,8 @@ r = Brain.createBrain().reply('what is a database'); ok('explain + AI extra asks
 
 /* registry */
 const caps = JSON.parse(read('completion/capabilities.json'));
-ok('registry 148 total', caps.counts.total === 148, JSON.stringify(caps.counts));
-ok('registry 43 live / 105 package', caps.counts.live === 43 && caps.counts.package === 105);
+ok('registry 150 total', caps.counts.total === 150, JSON.stringify(caps.counts));
+ok('registry 45 live / 105 package', caps.counts.live === 45 && caps.counts.package === 105);
 ok('every capability has schema/permissions/version/tests/health', caps.capabilities.every(c => c.input_schema && c.output_schema && c.permissions.length && c.version && c.tests && c.health));
 const ids = caps.capabilities.map(c => c.id); ok('no duplicate capability ids', new Set(ids).size === ids.length);
 const reg = C.makeRegistry(caps.capabilities); ok('registry search finds ELF', reg.find('elf').length >= 1);

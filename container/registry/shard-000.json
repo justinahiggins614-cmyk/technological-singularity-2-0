@@ -1,6 +1,6 @@
 {
  "shard": 0,
- "count": 148,
+ "count": 150,
  "entries": [
   {
    "id": "eco-signature-case-advocate",
@@ -7129,6 +7129,86 @@
    "classic_untouched": true,
    "price": "Free to use",
    "section": "Databases"
+  },
+  {
+   "id": "signature-generator",
+   "slug": "signature-generator",
+   "name": "Signature Generator",
+   "category": "Generator",
+   "thing": "Separate Signature Generator - deterministically generates the canonical Signature into 32 data systems, seeded patterns labeled generated, measurement scale ladder down to atom-widths.",
+   "tool": "Signature generator",
+   "kind": "signature-system",
+   "source": "signature-system-2026-12-22",
+   "number": null,
+   "status": "live",
+   "status_label": "Live",
+   "open_url": "https://justinahiggins614-cmyk.github.io/signature-math/v2/generator/",
+   "classic_url": "https://justinahiggins614-cmyk.github.io/signature-math/",
+   "package_path": null,
+   "featured": false,
+   "legal_only": false,
+   "accent": "#12b5a5",
+   "icon": "\u2211",
+   "keywords": [
+    "signature",
+    "generator",
+    "generate",
+    "seed",
+    "universal",
+    "domain",
+    "measure",
+    "atom",
+    "conversion"
+   ],
+   "tasks": [
+    "generate signature",
+    "convert signature",
+    "measure signature"
+   ],
+   "compartment": "cmp-signature-generator",
+   "classic_untouched": true,
+   "price": "Free to use",
+   "section": "Universal Generators"
+  },
+  {
+   "id": "signature-ai",
+   "slug": "signature-ai",
+   "name": "Signature AI",
+   "category": "AI",
+   "thing": "Separate Signature AI - subject chat for the Signature math and theory, checks its Q&A database, pulls data, reorganizes and delivers with a link to the right compartment; questions stay on device.",
+   "tool": "Signature AI chat",
+   "kind": "signature-system",
+   "source": "signature-system-2026-12-22",
+   "number": null,
+   "status": "live",
+   "status_label": "Live",
+   "open_url": "https://justinahiggins614-cmyk.github.io/signature-math/v2/ai/",
+   "classic_url": "https://justinahiggins614-cmyk.github.io/signature-math/",
+   "package_path": null,
+   "featured": false,
+   "legal_only": false,
+   "accent": "#12b5a5",
+   "icon": "\u2211",
+   "keywords": [
+    "signature",
+    "ai",
+    "chat",
+    "math",
+    "theory",
+    "seed",
+    "universal",
+    "domain",
+    "ask"
+   ],
+   "tasks": [
+    "ask signature",
+    "explain signature theory",
+    "signature math help"
+   ],
+   "compartment": "cmp-signature-ai",
+   "classic_untouched": true,
+   "price": "Free to use",
+   "section": "AI Models"
   }
  ]
 }

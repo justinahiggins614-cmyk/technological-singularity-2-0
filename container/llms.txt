@@ -8,7 +8,7 @@ API: api.json
 Accessible: accessible.txt
 Search by name or task on-device; router.js routeTask(query, entries) ranks compartments with reasons.
 Featured: ELF 2.0 legal-only compartment. Classics untouched, secondary link per card.
-Counts: {"registry_entries": 148, "unique_slugs": 143, "ecosystem_members": 43, "batch1": 5, "wave1": 100, "live": 43, "package": 105, "catalog_databases_referenced": 88336, "catalog_websites_referenced": 92247, "catalog_records_referenced": 15215211, "db_pages_serving": "shard-pending (sampled 0/40 serving 2026-12-21)"}
+Counts: {"registry_entries": 150, "unique_slugs": 145, "ecosystem_members": 43, "batch1": 5, "wave1": 100, "live": 45, "package": 105, "catalog_databases_referenced": 88336, "catalog_websites_referenced": 92247, "catalog_records_referenced": 15215211, "db_pages_serving": "shard-pending (sampled 0/40 serving 2026-12-21)"}
 
 Master Singularity 2.0: https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/
 Master Singularity classic: https://justinahiggins614-cmyk.github.io/technological-singularity/
@@ -23,3 +23,5 @@ Patents/Specs are compartments too: patent catalog, spec catalog, JAH-N Wiki Lea
 
 Master index (every compartment, current): https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/container/master-index.json
 Master brain: container page Ask box / brain.js — search, pull, route, answer with data + plain link.
+- Signature Generator [Generator] (Live) - Separate Signature Generator, deterministically generates the canonical Signature into 32 data systems, measurement down to atom-widths. Open: https://justinahiggins614-cmyk.github.io/signature-math/v2/generator/ Classic: https://justinahiggins614-cmyk.github.io/signature-math/
+- Signature AI [AI] (Live) - Separate Signature AI, subject chat for Signature math and theory, Q&A database, questions stay on device. Open: https://justinahiggins614-cmyk.github.io/signature-math/v2/ai/ Classic: https://justinahiggins614-cmyk.github.io/signature-math/

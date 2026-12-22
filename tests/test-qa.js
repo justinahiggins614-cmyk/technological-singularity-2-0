@@ -89,7 +89,7 @@ const elfGen2=Gen.generateEntry(elfProfile,'How do I organize court paperwork?')
 ok('checker2012: ELF on-miss generator legal outbound + no build package',/jurisdiction and issue keywords only/.test(elfGen2.answer)&&!/make me a .* package|builds right away/.test(elfGen2.answer)&&/per-send consent/.test(elfGen2.answer));
 /* checker 20:12 gap5/9/10: container registry truth, api/llms/accessible qa links, absolutes */
 const contAcc=fs.readFileSync(path.join(root,'container/accessible.txt'),'utf8');
-ok('checker2012: container accessible Maker/Law no classic, ecosystem homes live',/Signature Anything Maker 2\.0 \[Flagship\] \(Live\)[^\n]*Classic: none — 2\.0 only/.test(contAcc)&&/Signature Law Library \[Flagship\] \(Live\)[^\n]*Classic: none — 2\.0 only/.test(contAcc)&&/Signature Math \[Math & Tools\] \(Live\)/.test(contAcc)&&/Duplicate\/variant note: 148 registry entries cover 143 unique slugs/.test(contAcc));
+ok('checker2012: container accessible Maker/Law no classic, ecosystem homes live',/Signature Anything Maker 2\.0 \[Flagship\] \(Live\)[^\n]*Classic: none — 2\.0 only/.test(contAcc)&&/Signature Law Library \[Flagship\] \(Live\)[^\n]*Classic: none — 2\.0 only/.test(contAcc)&&/Signature Math \[Math & Tools\] \(Live\)/.test(contAcc)&&/Duplicate\/variant note: 150 registry entries cover 145 unique slugs/.test(contAcc));
 const masterIdx=JSON.parse(fs.readFileSync(path.join(root,'container/master-index.json'),'utf8'));
 ok('checker2012: container registry no classic==open',masterIdx.entries.every(e=>!e.classic_url||e.classic_url!==e.open_url));
 const rootApi=JSON.parse(fs.readFileSync(path.join(root,'api.json'),'utf8'));

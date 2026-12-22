@@ -5,8 +5,8 @@
  "generated": "2026-12-21",
  "schema": "capability.schema.json",
  "counts": {
-  "total": 148,
-  "live": 43,
+  "total": 150,
+  "live": 45,
   "package": 105
  },
  "capabilities": [
@@ -6077,6 +6077,88 @@
    ],
    "tests": "harness paths executed; see completion/REPORT.txt",
    "provenance": "container registry; wave1-shard-00"
+  },
+  {
+   "id": "signature-generator",
+   "name": "Signature Generator",
+   "category": "Generator",
+   "version": "2.0.0",
+   "status": "live",
+   "health": "live compartment, verified 2026-12-22",
+   "url": "https://justinahiggins614-cmyk.github.io/signature-math/v2/generator/",
+   "input_schema": {
+    "type": "object",
+    "properties": {
+     "need": {
+      "type": "string"
+     }
+    },
+    "required": [
+     "need"
+    ]
+   },
+   "output_schema": {
+    "type": "object",
+    "properties": {
+     "result": {
+      "type": "string"
+     },
+     "status": {
+      "type": "object"
+     }
+    },
+    "required": [
+     "result",
+     "status"
+    ]
+   },
+   "permissions": [
+    "read-public-index",
+    "build-local-artifact"
+   ],
+   "tests": "Signature 2.0 audit 21/21 (2026-12-22)",
+   "provenance": "Signature ecosystem registry; public vs Signature labeled per record"
+  },
+  {
+   "id": "signature-ai",
+   "name": "Signature AI",
+   "category": "AI",
+   "version": "2.0.0",
+   "status": "live",
+   "health": "live compartment, verified 2026-12-22",
+   "url": "https://justinahiggins614-cmyk.github.io/signature-math/v2/ai/",
+   "input_schema": {
+    "type": "object",
+    "properties": {
+     "need": {
+      "type": "string"
+     }
+    },
+    "required": [
+     "need"
+    ]
+   },
+   "output_schema": {
+    "type": "object",
+    "properties": {
+     "result": {
+      "type": "string"
+     },
+     "status": {
+      "type": "object"
+     }
+    },
+    "required": [
+     "result",
+     "status"
+    ]
+   },
+   "permissions": [
+    "read-public-index",
+    "build-local-artifact"
+   ],
+   "tests": "Signature 2.0 audit 21/21 (2026-12-22)",
+   "provenance": "Signature ecosystem registry; public vs Signature labeled per record"
   }
  ]
 }
