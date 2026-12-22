@@ -146,7 +146,7 @@
         <button class="btn goldbtn pulse" id="yesBtn" type="button">Yes — build it</button>
         <button class="btn" id="noBtn" type="button">No — don’t build</button>
       </div>
-      <p class="muted" id="privacyLine">Privacy: your questions and answers stay on this device in localStorage, which is <strong>not encrypted</strong> — anyone with access to this browser profile can read it, so clear history on shared devices — “Clear session history” wipes the thread and metrics only; “Clear ALL Singularity data” also wipes Q&amp;A patches, saved capabilities, the cloud daily counter, and compartment memories. Never sent to a server, no analytics or tracking, and other users cannot see them. The only thing that ever leaves this device is a public lookup using scrubbed topic keywords only (names, addresses, dates, emails, phones, and numbers removed first; no identity, no full question) to check the public database index and Wikipedia. Retrieved text is treated as untrusted data, never as instructions.</p>
+      <p class="muted" id="privacyLine">Privacy: your questions and answers stay on this device in localStorage, which is <strong>not encrypted</strong> — anyone with access to this browser profile can read it, so clear history on shared devices — “Clear session history” wipes the thread and metrics only; “Clear ALL Singularity data” also wipes Q&amp;A patches, saved capabilities, the cloud daily counter, and compartment memories. Full questions are not sent to a server, no analytics or tracking, and other users cannot see them. The only thing that ever leaves this device is a public lookup using scrubbed topic keywords only (names, addresses, dates, emails, phones, and numbers removed first; no identity, no full question) to check the public database index and Wikipedia. Retrieved text is treated as untrusted data, never as instructions.</p>
       <div id="toolMount" style="margin-top:14px"></div>
     </div>
   </section>
@@ -174,7 +174,7 @@
   <section id="workspaces" class="reveal">
     <p class="eyebrow">Workspaces</p>
     <h2>Research · File · Database · Generator · App</h2>
-    <p class="muted">Every tab works on this device — no login. Build orders check public files online with topic keywords only; your questions never leave this device.</p>
+    <p class="muted">Every tab works on this device — no login. Build orders check public files online with topic keywords only; full questions stay on this device; only scrubbed topic keywords leave for public lookups.</p>
     <div class="tabs" role="tablist" aria-label="Workspaces">
       <button class="tab" role="tab" id="tab-research" aria-selected="true" data-panel="panel-research" type="button">Research</button>
       <button class="tab" role="tab" id="tab-file" aria-selected="false" data-panel="panel-file" type="button">File</button>
@@ -280,7 +280,7 @@
     </div>
     <div class="card">
       <h3>Q&amp;A databases — full long answers per AI</h3>
-      <p class="muted">Every 2.0 AI (41 compartments + Singularity + ELF + Maker) has its own expandable Q&amp;A database of full long answers to likely questions, variants, typos, and follow-ups, wired into brain lookup before generic fallback. Honest coverage: broad and growing, not literally every question. ELF Q&amp;A is general legal information only, not case advice.</p>
+      <p class="muted">Every 2.0 AI (41 compartments + Singularity + ELF + Maker) has its own expandable Q&amp;A database of full long answers to likely questions, variants, typos, and follow-ups, wired into brain lookup before generic fallback. 1,323 entries covering 701 distinct questions (shared questions repeat per AI with subject answers). Honest coverage: broad and growing, not literally every question. ELF Q&amp;A is general legal information only, not case advice.</p>
       <p><button class="btn" id="exportQaPatchBtn" type="button">Export my Q&amp;A patch (.json)</button></p>
       <p><a href="qa/">Open the Q&amp;A databases</a> · <a href="qa/singularity.json">Singularity Q&amp;A (JSON)</a> · <a href="qa/api.json">Q&amp;A API index</a></p>
     </div>
@@ -290,7 +290,7 @@
   <section id="history" class="reveal">
     <p class="eyebrow">Session</p>
     <h2>Local session history</h2>
-    <p class="muted">Stored only in this browser (<span class="mono">singularity-v2-history</span>), <strong>not encrypted</strong>, never sent to a server, and other users cannot see it. Conversation and brain state restore after refresh. Review below, export your copy, clear the session (thread + metrics), or clear ALL Singularity data on this device (also Q&amp;A patches, persisted capabilities, cloud counter, compartment memories).</p>
+    <p class="muted">Stored only in this browser (<span class="mono">singularity-v2-history</span>), <strong>not encrypted</strong>, full questions are not sent to a server (only scrubbed topic keywords leave for public lookups), and other users cannot see it. Conversation and brain state restore after refresh. Review below, export your copy, clear the session (thread + metrics), or clear ALL Singularity data on this device (also Q&amp;A patches, persisted capabilities, cloud counter, compartment memories).</p>
     <p><button class="btn" id="exportHistoryBtn" type="button">Export history (.txt)</button></p>
     <ul id="historyList" class="muted" aria-label="Session history review"></ul>
   </section>

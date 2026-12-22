@@ -6,6 +6,8 @@
  "front_door": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/container/",
  "counts": {
   "registry_entries": 148,
+  "registry_unique_slugs": 143,
+  "registry_note": "148 entries = 143 unique slugs; 5 package entries duplicate live compartments (batch1)",
   "unique_slugs": 143,
   "ecosystem_members": 43,
   "batch1": 5,

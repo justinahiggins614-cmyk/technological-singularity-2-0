@@ -1,0 +1,24 @@
+SINGULARITY 2.0 — FINAL ROADMAP REPORT (2026-12-21)
+By Anonymous of Peace. Free to use.
+Signature Math — deterministic, proven by executed tests. It either works or it doesn't. Test it.
+
+CHECKER FIXES (all fixed this phase)
+F1 Container route/card no longer links package entries to planned 404 URLs; held, labeled.
+F2 Service worker network-first HTML/JS/JSON/CSS/TXT, cache offline fallback only, cache 2.0.4, deletes only Singularity caches.
+F3 Registry labeled 148 entries = 143 unique slugs (5 batch1 duplicates of live) in api/container/completion.
+F4 Privacy absolutes softened: full questions stay on device, only scrubbed topic keywords leave for public index/Wikipedia.
+F5 Ecosystem canonical 43 members; 41 folders include 4 local mirrors of direct flagships, flagship canonical.
+F6 Llama flagship older-snapshot note on hub; canonical counts on hub.
+F7 Q&A labeled 1,323 entries / 701 distinct questions.
+F9 freeForever -> freeToUse; completion/index.html added.
+
+ROADMAP PHASES
+1 Intelligence/cloud: local brain + Q&A + adapter wired; cloud code-ready NOT deployed, owner tap, daily limit, server key/limit design. Unfamiliar-prompt acceptance suite in tests.
+2 Ecosystem: 43 members / 37 homes + 6 direct verified in source; registry dispatcher, routing held-safe.
+3 Recursive: gen1->gen2->gen3 persisted, reload/reuse tested (round2).
+4 Signature Seed: formal spec + SHA-256 test vectors, completion/SIGNATURE-SEED.txt, cross-model reproducible.
+5 Acceptance: full test suite reproduced (see counts in commit), lifecycle ask-build-test-repair-ZIP-register-reuse (round2/acceptance).
+6 Polish: marketing first screen, demos, Signature Seed + completion index linked.
+
+LIMITS HONEST
+Cloud LLM not deployed (owner tap). Phone/screen-reader verdict owed. Catalog db pages shard-pending. 105 package capabilities not serving. Local brain+Q&A is not a cloud model.

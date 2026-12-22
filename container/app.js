@@ -4,7 +4,7 @@ var entries=CONTAINER_ENTRIES.slice(), counts=CONTAINER_COUNTS, cat="All";
 var local=/^(file:|https?:\/\/localhost|https?:\/\/127\.)/.test(location.href);
 function esc(s){return String(s||"").replace(/[&<>"]/g,function(c){return{"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c];});}
 function safeHref(u){u=String(u||"#");return /^(https:\/\/|\.\/|#|ecosystem\/|container\/)/.test(u)?u:"#";}
-function openHref(e){return safeHref((local&&e.package_path)?e.package_path:(e.open_url||e.planned_url||e.package_path||"#"));}
+function openHref(e){if(e.status!=="live")return "#held";return safeHref((local&&e.package_path)?e.package_path:(e.open_url||e.package_path||"#"));}
 function card(e){
  var badge=e.status==="live"?'<span class="badge live">Live</span>':'<span class="badge held">Built — deploying in rollout waves</span>';
  var classic=e.classic_url?'<a class="classic" href="'+esc(safeHref(e.classic_url))+'">Classic site (untouched)</a>':'<span class="classic">New 2.0 compartment</span>';
@@ -12,7 +12,7 @@ function card(e){
   +'<div class="icon" aria-hidden="true">'+esc(e.icon)+'</div><h3>'+esc(e.name)+'</h3>'
   +'<p class="thing">'+esc(e.thing)+'</p>'
   +'<p class="meta">'+esc(e.category)+' · '+esc(e.tool)+(e.legal_only?" · Legal-only compartment":"")+'</p>'
-  +'<p>'+badge+'</p>'+(e.status==="live"?'<a class="open" href="'+esc(openHref(e))+'">Open 2.0</a>':'<span class="open held">Built — deploying, not live yet</span>')+classic+'<p class="meta">'+esc(openHref(e))+'</p></article>';
+  +'<p>'+badge+'</p>'+(e.status==="live"?'<a class="open" href="'+esc(openHref(e))+'">Open 2.0</a>':'<span class="open held">Built — deploying, not live yet</span>')+classic+(e.status==="live"?'<p class="meta">'+esc(openHref(e))+'</p>':'<p class="meta">Planned address held until live — no dead link.</p>')+'</article>';
 }
 function render(list){
  document.getElementById("grid").innerHTML=list.map(card).join("");
@@ -36,8 +36,9 @@ function route(q){
  if(!q){box.innerHTML="";return;}
  var hits=ContainerRouter.routeTask(q,entries,5);
  box.innerHTML=hits.length?("<p><b>Best compartments for that task:</b></p>"+hits.map(function(h){
-   return '<a class="hit" href="'+esc(openHref(h.entry))+'"><b>'+esc(h.entry.name)+'</b> — '+esc(h.entry.tool)
-    +'<br><span class="why">'+esc(h.reasons.join(" · ")||"keyword match")+" · score "+h.score+"</span></a>";}).join(""))
+   var inner='<b>'+esc(h.entry.name)+'</b> — '+esc(h.entry.tool)
+    +'<br><span class="why">'+esc(h.reasons.join(" · ")||"keyword match")+" · score "+h.score+(h.entry.status==="live"?"":" · built, deploying — not live yet, no link until it serves")+"</span>";
+   return h.entry.status==="live"?'<a class="hit" href="'+esc(openHref(h.entry))+'">'+inner+"</a>":'<div class="hit held" aria-disabled="true">'+inner+"</div>";}).join(""))
   :"<p>No compartment matches yet — try a name, or words like legal, math, song, recipe.</p>";
 }
 function recent(){

@@ -39,6 +39,8 @@
     "audit": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/completion/audit.json",
     "report": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/completion/REPORT.txt",
     "registry_entries": 148,
+    "registry_unique_slugs": 143,
+    "registry_note": "148 entries = 143 unique slugs; 5 package entries duplicate live compartments (batch1)",
     "live": 43,
     "package": 105
   }

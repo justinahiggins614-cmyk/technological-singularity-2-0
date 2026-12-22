@@ -1,0 +1,43 @@
+SIGNATURE SEED — FORMAL SPECIFICATION v1 (2026-12-21)
+By Anonymous of Peace. Free to use.
+
+WHAT IT IS
+The Signature Seed is a deterministic identity seed: a named input string bound
+to the Signature (Anonymous of Peace) that reproducibly derives identifiers,
+ordering, and generated-record identity across the ecosystem. Same seed + same
+generator version = same output, on any machine, any AI model, forever.
+Signature Math — deterministic, proven by executed tests. It either works or it doesn't. Test it.
+
+DETERMINISTIC (proven by test vectors below)
+- Identity derivation: SHA-256("Anonymous of Peace|" + seed) hex digest.
+- Record IDs, ordering, and generator choices derived from that digest.
+- Repeatability: re-running with the same seed/version reproduces output exactly.
+- Scaling: seed space is unbounded (any string); digest collisions are
+  cryptographically negligible at ecosystem scale.
+
+PROBABILISTIC / NOT DETERMINISTIC
+- Cloud LLM wording, research results, and human judgment are not seed-derived
+  and may vary. The seed governs identity and generation, not truth.
+- A seed does not create knowledge, verify facts, or prove consciousness,
+  self-awareness, or scientific singularity. Those claims are not made.
+
+RELATIONSHIP
+Signature (authorship/identity) + seed (input string) -> digest -> generator
+(versioned) -> output records/website/AI compartment, registered with version
+and tests before reuse. Failed/unverified outputs are never registered live.
+
+TEST VECTORS (SHA-256, reproduce anywhere)
+seed="signature-seed-v1" digest=f92aba342db59887ed7c7d72e828c0ef2029bbb7e0baad484351795fd170ec88
+seed="cat" digest=d5d45610cad70bbb95d9e80b2a6163557effd1c1c2988b3a688d4f8dca2855b5
+seed="garden planner" digest=8be2607e0c818c2bff1ed8f084cdffdb77c3ed2404cf61438b1b00fc99c7feb7
+seed="ELF" digest=54fd835a4c981a701b275982c325ee36d0424fb267cc71e6228b1bd0c889c0b1
+seed="Singularity 2.0" digest=424bf74fd17de75860828e907b8ccd004efb78c1bb9ac0c5acc8c99ba420646c
+
+CROSS-MODEL CHECK
+Any AI can recompute the vectors above with any SHA-256 tool; matching digests
+prove the invariant. Generator compatibility: generators must declare seed +
+version in their registry entry; changing either is a new version, old kept.
+
+WHAT NEEDS ADDITIONAL SOFTWARE
+Rendering, hosting, cloud inference, and live data need their own systems;
+the seed alone is identity + reproducibility, not a running program.
