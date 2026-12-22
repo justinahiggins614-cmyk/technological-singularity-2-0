@@ -7,7 +7,7 @@
    Honest nature: a local conversational engine (fuzzy intent matching,
    context state, deterministic tools, drafting from user facts).
    It is NOT a cloud language model and never claims to be.
-   Singularity / self-aware wording is a design label, not established fact.
+   Signature Math — deterministic, proven by executed tests. It either works or it doesn't. Test it. No claim of consciousness or self-awareness is made.
    Works in browser (window.SingularityBrain) and Node (module.exports). */
 (function (global) {
   'use strict';
@@ -966,7 +966,7 @@
       }
       /* identity / honesty */
       if (fuzzyHas(t,'backend') || /cloud|model|are you (an? )?(ai|llm|conscious|alive|self aware|sentient)/.test(t) || fuzzyHas(t,'conscious')) {
-        return out('Honest answer: right now I am the local Singularity 2.0 brain running on this device — fuzzy intent matching, context memory, deterministic tools, and drafting from your facts. I am not a cloud language model and not proven conscious; "singularity" and "self-aware" are design labels, not established fact. The cloud backend is code-ready but NOT deployed: it needs the owner\u2019s Cloudflare deploy with the provider key stored as an encrypted server-side secret. No key ever goes in this page, and I will not fake a cloud answer.', 'honest');
+        return out('Honest answer: right now I am the local Singularity 2.0 brain running on this device — fuzzy intent matching, context memory, deterministic tools, and drafting from your facts. I am not a cloud language model and make no claim of consciousness or self-awareness. Signature Math — deterministic, proven by executed tests. It either works or it doesn\'t. Test it. The cloud backend is code-ready but NOT deployed: it needs the owner\u2019s Cloudflare deploy with the provider key stored as an encrypted server-side secret. No key ever goes in this page, and I will not fake a cloud answer.', 'honest');
       }
       if (/who (made|wrote|created)|author/.test(t)) {
         /* Authorship boilerplate ONLY for these works/site/network.

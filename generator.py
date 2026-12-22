@@ -15,7 +15,7 @@ def package(need):
                        "local brain now; cloud backend code-ready, not deployed"],
         "acceptance": ["opens without login", "buttons do what they say", "honest labels present",
                        "no invented facts; placeholders stay placeholders"],
-        "honestLabels": ["Singularity/self-aware = design label, not established fact"],
+        "honestLabels": ["Signature Math — deterministic, proven by executed tests. It either works or it doesn't. Test it. No claim of consciousness or self-awareness is made."],
     }
 
 if __name__ == "__main__":

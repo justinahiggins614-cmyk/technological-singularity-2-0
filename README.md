@@ -2,7 +2,7 @@
 
 Chat-first secretary AI operating interface. You ask. It builds. A direct order is the yes; it only asks first for extras it suggests itself.
 Local brain on this device now; cloud backend code-ready, not deployed.
-Singularity / self-aware are design labels, not established fact.
+Signature Math — deterministic, proven by executed tests. It either works or it doesn't. Test it. No claim of consciousness or self-awareness is made.
 
 By Anonymous of Peace. Free to use.
 

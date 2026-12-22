@@ -9,7 +9,7 @@ You ask. It builds. If you said make it, that is the yes — it does not ask
 again. It only asks first when the extra idea is its own, not your order.
 
 HONEST LABELS
-- "Singularity" and "self-aware" are design labels, not established fact.
+- Signature Math — deterministic, proven by executed tests. It either works or it doesn't. Test it. No claim of consciousness or self-awareness is made.
   The technological singularity is a hypothesis, not a proven event.
 - Right now the brain is local, on your device. It is not a cloud language
   model and does not claim to be conscious.

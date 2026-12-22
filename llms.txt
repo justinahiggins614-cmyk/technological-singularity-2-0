@@ -2,7 +2,7 @@
 By Anonymous of Peace. Free to use.
 Chat-first secretary AI: You ask. It builds. Direct order builds immediately; asks first only for AI-suggested extras.
 Subject focus: general builder and ecosystem coordinator. LLM-smart pattern (checked files -> pulled data -> looked online -> reorganized -> delivered), subject-focused per site; off-subject routes to ecosystem specialist.
-Honest labels: local brain today, cloud LLM queued (Cloudflare, encrypted server-side key). Singularity/self-aware = design label, not established fact.
+Honest labels: local brain today, cloud LLM queued (Cloudflare, encrypted server-side key). Signature Math — deterministic, proven by executed tests. It either works or it doesn't. Test it. No claim of consciousness or self-awareness is made.
 Privacy: questions stay on device; only public lookups with topic keywords leave it. No analytics. Other users cannot see your questions.
 
 ## Links

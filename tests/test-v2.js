@@ -133,7 +133,7 @@ ok('authorship Anonymous of Peace in page', (html.match(/Anonymous of Peace/g) |
 ok('meta author', html.includes('name="author" content="Anonymous of Peace"'));
 ok('OG tags', html.includes('og:title') && html.includes('og:description'));
 ok('JSON-LD author', html.includes('application/ld+json') && html.includes('"Anonymous of Peace"'));
-ok('honest design label', /design labels?, not established fact/.test(html));
+ok('Signature Math wording', /Signature Math — deterministic, proven by executed tests/.test(html) && !/not established fact/.test(html));
 ok('cloud not deployed labeled', /not deployed/i.test(html) && /code-ready/i.test(html));
 ok('encrypted key server-side labeled', /encrypted key/i.test(html));
 ok('no solve-anything overclaim in page copy', !/solve anything/i.test(html.replace(/No “solve anything” overclaim/, '')));
