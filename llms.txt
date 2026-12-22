@@ -19,6 +19,14 @@ Privacy: questions stay on device; only public lookups with topic keywords leave
 Completion registry: https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/completion/capabilities.json
 Database audit: https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/completion/audit.json
 Completion report: https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/completion/REPORT.txt
+Final roadmap report: https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/completion/FINAL-REPORT.txt
+Signature Seed specification: https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/completion/SIGNATURE-SEED.txt
+Signature Seed (HTML): https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/completion/signature-seed.html
+Completion llms.txt: https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/completion/llms.txt
+Completion API: https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/completion/api.json
+Completion accessible: https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/completion/accessible.html
+Completion plain text: https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/completion/accessible.txt
+Q&A accessible plain text: https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/qa/accessible.txt
 Ecosystem hub: https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/ecosystem/
 Container: https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/container/
 Q&A databases (44 AIs, 1,323 full long answer entries, 701 distinct questions; ELF general legal information only): https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/qa/

@@ -515,6 +515,28 @@ function mockFetch(calls, opts) {
   ok('direct2112: summarize city keeps 6-3/spring/opening/tax, condensed', /worried about taxes/.test(r.text) && /voted six to three to approve funding/.test(r.text) && /construction starting next spring/.test(r.text) && /opening planned for the following year/.test(r.text) && !/on Tuesday/.test(r.text) && !/In the end/.test(r.text), r.text);
   r = await Brain.createBrain().replyAsync('summarize: Volcanoes form where magma rises through cracks in Earth crust. When pressure builds, eruptions can throw ash, lava and gases into the air. Over time repeated eruptions build mountains, but they also create fertile soil and new land.', off);
   ok('direct2112: summarize volcanoes keeps fertile soil/new land outcome', /fertile soil and new land/.test(r.text) && /build mountains/.test(r.text) && /gases into the air/.test(r.text), r.text);
+  /* 22:12 stress: octopus/black-hole-child/limerick/typo/summarize-key-clauses/robot-joke/compare-train-flying + generalization */
+  const direct2212 = [
+    ['what is an octopus', /^An octopus is a soft-bodied sea animal/, /eight arms/],
+    ['explain a black hole to a child', /^A black hole, explained for a child:/, /event horizon/],
+    ['write a limerick about a frog', /^Here is a limerick about frog:/, /frog by a bog/],
+    ['waht is an octupus', /read that as "octopus"/, /three hearts/],
+    ['tell me a joke about a robot', /robot go on holiday/, /recharge its batteries/],
+    ['compare taking a train versus flying for a 500 mile trip', /^Train vs Flying for a 500 mile trip/, /8\.3 hours station to station/],
+    ['what is a zebra', /^A zebra is a wild African horse relative/, /black-and-white stripes/],
+    ['what is a black hole', /^A black hole is a region of space/, /event horizon/],
+    ['write a limerick about a dragon', /^Here is a limerick about dragon:/, /dragon by the bay/],
+    ['compare riding a bus versus a train', /^Bus vs Train, pros and cons:/, /cheapest ticket/],
+    ['compare coffee and tea', /^Coffee vs Tea, pros and cons:/, /caffeine/],
+    ['tell me a joke about a train', /train get in trouble at school/, /off track/],
+    ['what are octopuses', /^An octopus is a soft-bodied sea animal/, /blue blood/]
+  ];
+  for (const [q, head, body] of direct2212) {
+    r = await Brain.createBrain().replyAsync(q, off);
+    ok('direct2212: ' + q, head.test(r.text) && body.test(r.text) && noDump(r.text), r.text.slice(0,200));
+  }
+  r = await Brain.createBrain().replyAsync('summarize: Photosynthesis is how green plants use sunlight, water and carbon dioxide to make sugar for energy, releasing oxygen. It happens mainly in leaves, inside chloroplasts.', off);
+  ok('direct2212: summarize photosynthesis keeps CO2/sugar/oxygen/chloroplasts', /^Summary \(condensed/.test(r.text) && /carbon dioxide/.test(r.text) && /sugar for energy/.test(r.text) && /releasing oxygen/.test(r.text) && /chloroplasts/.test(r.text) && noDump(r.text), r.text);
   const contAccHtml = read('container/accessible.html');
   ok('checker2112: container accessible.html mirrors txt truth 43 live/105 package/classic-none', /43 live \(37 customized ecosystem homes \+ 6 existing 2\.0 sites linked direct\), 105 built package/.test(contAccHtml) && /Classic: none \u2014 2\.0 only/.test(contAccHtml) && /Anonymous of Peace\. Free to use/.test(contAccHtml), contAccHtml.slice(0,200));
   /* 19:12 checker in-repo: container partial labels + ecosystem same-target cards */

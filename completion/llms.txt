@@ -1,0 +1,21 @@
+# Singularity 2.0 — Completion & Final Roadmap
+By Anonymous of Peace. Free to use.
+Signature Math — deterministic, proven by executed tests. It either works or it doesn't. Test it. No claim of consciousness or self-awareness is made.
+Privacy: questions stay on device; only public lookups with topic keywords leave it. No analytics. Other users cannot see your questions.
+Snapshot (verified 2026-12-21): 88,336 databases, 92,247 websites, 15,215,211 records.
+
+## Links
+- Completion index: https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/completion/
+- Final roadmap report: https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/completion/FINAL-REPORT.txt
+- Signature Seed specification: https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/completion/SIGNATURE-SEED.txt
+- Signature Seed (HTML): https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/completion/signature-seed.html
+- Completion report: https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/completion/REPORT.txt
+- Round 2 report: https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/completion/ROUND2-REPORT.txt
+- Capability registry (148 entries, 143 unique slugs, 43 live / 105 package): https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/completion/capabilities.json
+- Database audit: https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/completion/audit.json
+- Accessible: https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/completion/accessible.html
+- Plain text: https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/completion/accessible.txt
+- API: https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/completion/api.json
+- Singularity 2.0: https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/
+- Q&A databases (44, 1,323 entries, 701 distinct questions): https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/qa/
+Honest limits: cloud LLM not deployed (owner tap, daily limit, local brain meanwhile); phone/screen-reader verdict owed; catalog db pages shard-pending; 105 package capabilities not serving, labeled.

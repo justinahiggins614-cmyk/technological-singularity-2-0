@@ -477,14 +477,25 @@
   /* Creative: poem/haiku/story actually written, varied by topic seed. */
   function creativeAnswer(raw) {
     var t = norm(raw);
-    var m = t.match(/\b(poem|haiku|story|song|verse)\b(?:\s+about|\s+for|\s+on)?\s*(.*)$/);
+    var m = t.match(/\b(poem|haiku|story|song|verse|limerick)\b(?:\s+about|\s+for|\s+on)?\s*(.*)$/);
     if (!/\b(write|draft|compose|make|give|tell)\b/.test(t) || !m) return null;
     var form = m[1], topic = (m[2]||'').replace(/^(my|the|a|an)\s+/,'').replace(/[?.!]+$/,'').trim() || 'the quiet hours';
     var seed = 0; for (var i=0;i<topic.length;i++) seed = (seed*31 + topic.charCodeAt(i)) >>> 0;
     function pickN(arr, n){ return arr[(seed + n*7) % arr.length]; }
     var T = topic;
     var text;
-    if (form === 'haiku') {
+    if (form === 'limerick') {
+      var LIMERICKS = {
+        frog: 'There once was a frog by a bog,\nwho sang every night through the fog.\nHe leapt with a cheer,\nthe whole pond could hear \u2014\nthat joyful, jolly green frog!',
+        cat: 'There once was a cat in a hat,\nwho napped every day on the mat.\nShe dreamed of a mouse\nin a gingerbread house,\nthen woke with a stretch, just like that!',
+        dog: 'There once was a dog by the sea,\nwho chased every wave with great glee.\nHe dug in the sand\nwith a stick close at hand,\nthe happiest pup there could be!',
+        robot: 'There once was a robot named Ray,\nwho danced in a stiff, clanky way.\nHe beeped out a tune\nto the stars and the moon,\nand boogied till break of the day!',
+        penguin: 'There once was a penguin named Flo,\nwho slid on her belly through snow.\nShe splashed in the sea\nwith a fish or with three,\nthen waddled back home, all aglow!'
+      };
+      var limKey = T.replace(/^(a|an|the)\s+/,'').split(' ')[0].replace(/s$/,'');
+      text = 'Here is a limerick about ' + T + ':\n\n' + (LIMERICKS[limKey] ||
+        ('There once was a ' + T + ' by the bay,\nwho sang a bright tune every day.\nIt danced through the light\nfrom morning to night,\nand merrily went on its way!'));
+    } else if (form === 'haiku') {
       text = 'Here is a haiku about ' + T + ':\n\n' +
         pickN(['Soft light on the sill','Rain taps the window','Morning holds its breath','Dust turns in the sun'],0) + '\n' +
         T + ' ' + pickN(['waits beside the door','keeps the small hours warm','answers without words','rests where the heart is'],1) + '\n' +
@@ -622,7 +633,25 @@
     skeleton: 'Why don\u2019t skeletons fight each other? They don\u2019t have the guts.',
     pirate: 'Why are pirates called pirates? Because they arrr.',
     math: 'Why was the math book so sad? Because it had too many problems.',
-    computer: 'Why did the computer go to the doctor? It had a virus.'
+    computer: 'Why did the computer go to the doctor? It had a virus.',
+    robot: 'Why did the robot go on holiday? To recharge its batteries. Bonus: what is a robot\u2019s favorite kind of music? Heavy metal.',
+    octopus: 'How many tickles does it take to make an octopus laugh? Ten-tickles.',
+    train: 'Why did the train get in trouble at school? It kept getting off track.',
+    airplane: 'Why do airplanes make good comedians? They always land their jokes.',
+    plane: 'Why do airplanes make good comedians? They always land their jokes.',
+    doctor: 'Why did the doctor carry a red pen? In case she had to draw blood.',
+    teacher: 'Why did the teacher wear sunglasses? Because her students were so bright.',
+    book: 'Why did the book join the gym? It wanted to work on its spine.',
+    moon: 'Why did the moon skip dinner? It was already full.',
+    star: 'Why did the star go to school? To get a little brighter.',
+    spider: 'What do you call a spider with a laptop? A web designer.',
+    shark: 'What did the shark say when it ate the clownfish? That tasted a little funny.',
+    turtle: 'Why did the turtle cross the road? To get to the shell station.',
+    zebra: 'What do you call a zebra that is out of shape? A blob of stripes. (It is working on it.)',
+    banana2: 'Why did the banana go out with the prune? Because it could not find a date.',
+    clock: 'Why did the clock go to the doctor? It was feeling a little run down.',
+    bicycle: 'Why did the bicycle fall over? It was two-tired.',
+    pizza: 'Why did the pizza go to the party alone? It wanted a slice of the action.'
   };
   function jokeAnswer(t) {
     if (!/\bjokes?\b/.test(t) || !/\b(tell|give|say|make|another|funny)\b/.test(t)) return null;
@@ -630,7 +659,14 @@
     if (m) {
       var topic = m[1].replace(/s$/, '');
       if (TOPIC_JOKES[topic]) return TOPIC_JOKES[topic];
-      return 'Here is one about ' + topic + ': why did the ' + topic + ' bring a ladder to the party? Because everyone said the drinks were on the house. Honest label: that one is from my small on-device joke shelf, topic swapped in \u2014 ask for a penguin, cat, or pirate joke and I have a real one ready.';
+      var genericJokes = [
+        'Why did the ' + topic + ' go to school? To get a little brighter.',
+        'Why did the ' + topic + ' bring a notebook everywhere? It never wanted to lose the plot.',
+        'What did the ' + topic + ' say to the mirror? Looking good \u2014 same time tomorrow?',
+        'Why was the ' + topic + ' so calm? It took everything one step at a time.'
+      ];
+      var jSeed = 0; for (var ji = 0; ji < topic.length; ji++) jSeed = (jSeed * 31 + topic.charCodeAt(ji)) >>> 0;
+      return 'Here is one about the ' + topic + ': ' + genericJokes[jSeed % genericJokes.length];
     }
     return true;
   }
@@ -697,7 +733,7 @@
          never truncate mid-list or drop the ending that matters
          (voted to approve + construction/opening, loyalty + care).
          Only plain tails (time/place, filler coordination) drop. */
-      var keepClauseRe = /\b(approve[ds]?|voted?|funding|construction|opening|planned|starting|worried|taxes|supported|loyalty|need|needs|release[ds]?|share[ds]?|raised|enough|finally|result|saved|won|doubled|fundraiser|outcome|success\w*|recovered|returned|agreed|decided|closed|opened|ended|care|exercise|companionship|hunting|forming|base|supports|fertile|soil|create[ds]?|new land|gases|builds?|mountains?|eruptions?|pressure|magma)\b|\d/i;
+      var keepClauseRe = /\b(approve[ds]?|voted?|funding|construction|opening|planned|starting|worried|taxes|supported|loyalty|need|needs|release[ds]?|share[ds]?|raised|enough|finally|result|saved|won|doubled|fundraiser|outcome|success\w*|recovered|returned|agreed|decided|closed|opened|ended|care|exercise|companionship|hunting|forming|base|supports|fertile|soil|create[ds]?|new land|gases|builds?|mountains?|eruptions?|pressure|magma|carbon|dioxide|sugar|oxygen|energy|chloroplasts?|sunlight|produce[ds]?|releas\w*|convert\w*|turn\w* into|mak\w+|food|grows?|grew)\b|\d/i;
       var condense = function (sent) {
         var c = sent.replace(/[.!?]+["')\]]*$/, '');
         /* Real condensation, not near-verbatim: drop meeting filler,
@@ -790,6 +826,88 @@
     .forEach(function (w) { COMMON_WORDS[w] = 1; });
   Object.keys(DEFS).forEach(function (k) { words(k).forEach(function (w) { COMMON_WORDS[w] = 1; }); });
 
+
+  /* Compare X vs Y, generalized (22:12 stress): curated item facts
+     composed into a real comparison; transport pairs get door-to-door
+     time worked from any distance given. Solar/wind keeps its text. */
+  var COMPARE_ITEMS = {
+    train: { label: 'Train', speed: 60, pros: 'city-center to city-center with no airport security lines, room to walk around, work or sleep, generous baggage, usually lower emissions per passenger than flying or driving alone, and you can board minutes before departure', cons: 'slower over long distances, schedules and routes are fixed, and service quality and price vary a lot by route', best: 'trips under about 500 miles between cities with good rail, and anyone who wants the journey itself to be usable time' },
+    flying: { label: 'Flying', speed: 500, pros: 'by far the fastest over long distances, reaches places rail does not, and fares can be cheap if booked ahead', cons: 'airport time, security, baggage fees and delays eat the speed advantage on short trips; cramped seats; highest emissions per passenger of the common options; airports are often far from where you actually want to be', best: 'long distances (roughly 700+ miles), tight schedules, and routes with no good rail' },
+    plane: { label: 'Flying', speed: 500, pros: 'by far the fastest over long distances, reaches places rail does not, and fares can be cheap if booked ahead', cons: 'airport time, security, baggage fees and delays eat the speed advantage on short trips; cramped seats; highest emissions per passenger of the common options', best: 'long distances (roughly 700+ miles) and tight schedules' },
+    bus: { label: 'Bus', speed: 50, pros: 'usually the cheapest ticket, serves towns trains and planes skip, no driving or parking, simple boarding', cons: 'slowest of the motorized options, traffic delays, less legroom and privacy, schedules can be sparse', best: 'tight budgets and shorter hops where the bus actually goes where you need' },
+    car: { label: 'Driving a car', speed: 55, pros: 'door to door on your own schedule, carries people and luggage, stops anywhere, cost is per vehicle not per person so groups split it', cons: 'you do the driving (fatigue, traffic, parking), fuel/tolls/wear add up, and a solo driver is the highest-emission way to move one person', best: 'groups, rural destinations, multi-stop trips, and places transit does not reach' },
+    driving: { label: 'Driving a car', speed: 55, pros: 'door to door on your own schedule, carries people and luggage, stops anywhere, cost splits across passengers', cons: 'you do the driving, traffic and parking are yours, fuel and wear add up', best: 'groups, rural destinations, and multi-stop trips' },
+    bicycle: { label: 'Bicycle', speed: 12, pros: 'nearly free to run, no fuel or parking hunt, exercise built in, often fastest door-to-door in dense city traffic', cons: 'weather, hills, distance, cargo limits, and safety depends heavily on local roads', best: 'short city trips and anyone who enjoys the ride itself' },
+    walking: { label: 'Walking', speed: 3, pros: 'free, no schedule, no parking, healthy, and you notice the place you are in', cons: 'slow, weather-exposed, limited range and carrying capacity', best: 'under a couple of miles, and as the first/last leg of any trip' },
+    cat: { label: 'Cat', pros: 'independent for hours, litter-box trained indoors, quiet, small space and food costs, no walks needed', cons: 'scratching, shedding and litter upkeep; aloof on their own terms; allergies are common', best: 'smaller homes, busy or irregular schedules, quieter households' },
+    dog: { label: 'Dog', pros: 'companionship and loyalty, gets you walking and outside daily, trainable for help and work, social ice-breaker', cons: 'daily walks and attention are non-negotiable, bigger food/vet/boarding costs, barking and shedding', best: 'active households with time every single day and space to move' },
+    coffee: { label: 'Coffee', pros: 'more caffeine per cup (roughly 95 mg vs 40-50 for tea), fast ritual, wide flavor range', cons: 'can jitter, stain teeth, and disturb sleep if late; acidity bothers some stomachs', best: 'a strong morning start and coffee flavor itself' },
+    tea: { label: 'Tea', pros: 'gentler caffeine with L-theanine for calmer alertness, huge variety, hydrating and low-calorie unsweetened', cons: 'weaker kick if you want one, good tea needs proper water temperature and steeping, caffeine still counts late in the day', best: 'steady focus, evenings (herbal), and sensitive stomachs' },
+    renting: { label: 'Renting', pros: 'flexibility to move, no maintenance bills or property tax, predictable monthly cost, no large down payment locked up', cons: 'rent can rise, no equity built, landlord rules, less control over the space', best: 'shorter stays (under about 5 years), uncertain plans, and avoiding repair risk' },
+    buying: { label: 'Buying a home', pros: 'builds equity, payment can be fixed for decades, freedom to renovate, stability in one place', cons: 'down payment plus closing costs, all repairs and taxes are yours, selling is slow and costly if plans change', best: 'staying put 5+ years with stable income and an emergency cushion beyond the down payment' },
+    solar: { label: 'Solar power', pros: 'works almost anywhere the sun shines including rooftops, no moving parts, silent, peaks near midday demand', cons: 'no output at night, less in winter/cloud, needs area, batteries add cost for after-dark power', best: 'sunny sites, rooftops, and pairing with storage' },
+    wind: { label: 'Wind power', pros: 'cheap per unit at good sites, generates day and night and in winter, small land footprint per turbine', cons: 'site matters enormously, moving parts need maintenance, noise/visual impact, wildlife siting care', best: 'steady-wind sites and pairing with solar plus storage' },
+    nuclear: { label: 'Nuclear power', pros: 'huge steady output day and night, very low carbon per unit, small land footprint', cons: 'expensive and slow to build, waste must be stored safely for very long times, public and regulatory hurdles', best: 'firm low-carbon baseload where a society accepts the waste and cost trade' },
+    city: { label: 'City living', pros: 'jobs, transit, food, culture and services close by; often no car needed', cons: 'higher rent, noise, less space and privacy', best: 'career access, car-free life, and being around people' },
+    country: { label: 'Country living', pros: 'space, quiet, lower housing cost, nature at the door', cons: 'car-dependent, fewer jobs and services nearby, longer trips for everything', best: 'space, quiet, and remote work or local work' }
+  };
+  function compareAnswer(t) {
+    var m = t.match(/\bcompare\s+(?:taking\s+|riding\s+|using\s+|the\s+)?(.+?)\s+(?:versus|vs|or|and)\s+(?:taking\s+|riding\s+|using\s+|the\s+)?(.+?)(?:\s+for\s+(.+))?$/);
+    if (!m) m = t.match(/\bdifference between\s+(?:the\s+)?(.+?)\s+and\s+(?:the\s+)?(.+?)(?:\s+for\s+(.+))?$/);
+    if (!m) m = t.match(/\bwhich is better[,:]?\s+(?:the\s+)?(.+?)\s+or\s+(?:the\s+)?(.+?)(?:\s+for\s+(.+))?$/);
+    if (!m) return null;
+    function itemKey(phrase) {
+      var wordsIn = phrase.replace(/\b(power|trip|travel|a|an|the|home|house|living|life)\b/g, ' ').split(/\s+/).filter(Boolean);
+      for (var i = 0; i < wordsIn.length; i++) {
+        if (COMPARE_ITEMS[wordsIn[i]]) return wordsIn[i];
+        var w = wordsIn[i].replace(/s$/, '');
+        if (COMPARE_ITEMS[w]) return w;
+        if (w === 'flight' || w === 'fly') return 'flying';
+        if (w === 'rent') return 'renting';
+        if (w === 'buy') return 'buying';
+        if (w === 'bike' || w === 'cycling') return 'bicycle';
+        if (w === 'walk') return 'walking';
+        if (w === 'drive') return 'driving';
+      }
+      return null;
+    }
+    var aKey = itemKey(m[1]), bKey = itemKey(m[2]);
+    var context = (m[3] || '').trim();
+    if (!aKey || !bKey || aKey === bKey) {
+      /* Unknown pair: honest framework with the decision factors,
+         never a dead-end or invented facts about either side. */
+      var A = m[1].trim(), B = m[2].trim();
+      return 'Comparing ' + A + ' vs ' + B + (context ? ' for ' + context : '') + ' \u2014 I do not have verified on-device facts for that exact pair, so here is the honest framework to decide it, and tell me the details and I will fill it in:\n' +
+        '1. Cost: total cost of each, including fees, upkeep, and what your time is worth \u2014 not just the sticker price.\n' +
+        '2. Time and effort: how long each takes start to finish, and how much work falls on you.\n' +
+        '3. Fit: which one matches how you will actually use it week to week, not the best-case day.\n' +
+        '4. Risk and flexibility: what happens if plans change \u2014 which is easier to undo, resell, or walk away from?\n' +
+        '5. Downside: the worst realistic day with each option, not the brochure day.\n' +
+        'Give me your budget, timeline, and what matters most, and I will run ' + A + ' vs ' + B + ' with your real numbers.';
+    }
+    var a = COMPARE_ITEMS[aKey], b = COMPARE_ITEMS[bKey];
+    var distM = (context + ' ' + t).match(/(\d+(?:\.\d+)?)\s*(?:mile|mi)\b/);
+    var lines = [a.label + ' vs ' + b.label + (context ? ' for ' + context : '') + ', pros and cons:'];
+    if (distM && a.speed && b.speed) {
+      var dist = parseFloat(distM[1]);
+      function doorTime(item, key) {
+        var travel = dist / item.speed;
+        if (key === 'flying' || key === 'plane') return 'about ' + fmt(Math.round(travel * 10) / 10) + ' hour(s) in the air, roughly ' + fmt(Math.round((travel + 2.5) * 10) / 10) + ' hours door to door once airport arrival, security, baggage and ground transport are counted';
+        if (key === 'train') return 'about ' + fmt(Math.round(travel * 10) / 10) + ' hours station to station at a typical average near ' + item.speed + ' mph (faster corridors beat this), and stations are usually central so door to door adds little';
+        return 'about ' + fmt(Math.round(travel * 10) / 10) + ' hours of travel at a typical average near ' + item.speed + ' mph, before stops and delays';
+      }
+      lines.push('Time for ' + distM[1] + ' miles: ' + a.label + ' \u2014 ' + doorTime(a, aKey) + '. ' + b.label + ' \u2014 ' + doorTime(b, bKey) + '.');
+    }
+    lines.push(a.label + ' \u2014 pros: ' + a.pros + '. Cons: ' + a.cons + '. Best for: ' + a.best + '.');
+    lines.push(b.label + ' \u2014 pros: ' + b.pros + '. Cons: ' + b.cons + '. Best for: ' + b.best + '.');
+    if ((aKey === 'train' && (bKey === 'flying' || bKey === 'plane')) || (bKey === 'train' && (aKey === 'flying' || aKey === 'plane'))) {
+      lines.push('Bottom line: at around 500 miles this is the crossover zone \u2014 flying still wins on raw hours, but the train often wins door to door once airport time is counted, and it is calmer, roomier, and lower-emission. Under about 400 miles with good rail, take the train; over about 700, fly. Prices vary too much by date and route to quote honestly here \u2014 compare the actual fares for your dates, including baggage and getting to/from the airport.');
+    } else {
+      lines.push('Bottom line: pick ' + a.label.toLowerCase() + ' if ' + a.best + '; pick ' + b.label.toLowerCase() + ' if ' + b.best + '. Tell me your budget, distance, and what matters most and I will call it with your numbers.');
+    }
+    return lines.join('\n');
+  }
+
   function directAnswer(raw) {
     var t = norm(raw), m;
     /* Summarize/build orders are never topic answers: "summarize:
@@ -798,7 +916,7 @@
     if (/^\s*(please\s+)?summar/i.test(String(raw || ''))) return null;
     /* Creative orders are written, not topic-answered: "poem about
        autumn leaves" gets a poem, not the leaf-color explanation. */
-    if (/\b(write|draft|compose|make|give|tell)\b[^.]*\b(poem|haiku|story|song|verse|joke)\b/.test(t)) return null;
+    if (/\b(write|draft|compose|make|give|tell)\b[^.]*\b(poem|haiku|story|song|verse|joke|limerick)\b/.test(t)) return null;
     if (/^(build|make|create|generate|design)\b/.test(t) &&
         /\b(database|website|app|calculator|generator)\b/.test(t)) return null;
     /* 21:12 knowledge cluster: direct answer first, never db-list.
@@ -870,6 +988,8 @@
         return 'Water boils at 100 degrees Celsius at sea-level air pressure (212 degrees Fahrenheit). At higher altitude, lower air pressure means it boils at a lower temperature.';
       return 'Water boils at 212 degrees Fahrenheit at sea-level air pressure (100 degrees Celsius). At higher altitude, lower air pressure means it boils at a lower temperature \u2014 about 202\u00B0F in Denver, for example.';
     }
+    var cmpAns = compareAnswer(t);
+    if (cmpAns && !(/\bsolar\b/.test(t) && /\bwind\b/.test(t))) return cmpAns;
     if (/\bcompare\b/.test(t) && /\bsolar\b/.test(t) && /\bwind\b/.test(t)) {
       return 'Solar power vs wind power, pros and cons:\n' +
         'Solar \u2014 pros: works almost anywhere the sun shines, including rooftops; no moving parts, so low maintenance; silent; output peaks near midday when demand is often high; panels last 25+ years. Cons: no output at night and less on cloudy days or in winter; needs a lot of area for large output; making panels is energy- and material-intensive; batteries add cost if you want power after dark.\n' +
@@ -948,6 +1068,16 @@
     if (fuzzyHas(t, 'photosynthesis')) {
       return 'Photosynthesis, simply: it is how green plants make their own food. A plant takes in sunlight, water from the soil, and carbon dioxide from the air, and turns them into sugar for energy — releasing oxygen as a leftover, which is the oxygen we breathe. ' +
         'In short: sunlight + water + carbon dioxide → sugar + oxygen. The green pigment chlorophyll in the leaves is what catches the sunlight.';
+    }
+    /* black hole: definition + child explanation first, never db dump */
+    if (/\bblack holes?\b/.test(t) && /\b(what|explain|child|kid|simple|simply|define|tell me about)\b/.test(t)) {
+      if (/\b(child|kid|simple|simply|5 year old|five year old)\b/.test(t))
+        return 'A black hole, explained for a child: imagine a place in space where gravity \u2014 the pulling force that keeps your feet on the ground \u2014 is so incredibly strong that nothing can escape it, not even light, which is the fastest thing there is. That is why it looks black: no light comes out for our eyes to see. ' +
+          'A black hole forms when a very big star runs out of fuel and collapses in on itself, squeezing a huge amount of stuff into a tiny space. Around it there is an invisible boundary called the event horizon: cross that line and even light cannot get back out. ' +
+          'Do not worry \u2014 the nearest black holes are very far away, and our Sun will never become one; it is not big enough. Scientists can \u201Csee\u201D black holes by watching stars and gas swirl around them, glowing hot as they fall in.';
+      return 'A black hole is a region of space where so much mass is squeezed into so small a volume that gravity there is overwhelming: inside its boundary, the event horizon, the escape velocity exceeds the speed of light, so nothing \u2014 not even light \u2014 can get out, which is why it is black. ' +
+        'Most known black holes formed when massive stars collapsed at the end of their lives; supermassive ones, millions to billions of times the Sun\u2019s mass, sit at the centers of most large galaxies, including ours (Sagittarius A*). ' +
+        'We detect them by their effects: stars orbiting an unseen mass, gas heating and glowing as it spirals in, gravitational waves from mergers, and in 2019 the first direct image of a black hole\u2019s shadow (M87*).';
     }
     /* gravity explained simply / to a child — never a Child Care dump */
     if (/\bgravity\b/.test(t) && /\b(child|kid|simple|simply|explain|what|why|how)\b/.test(t)) {
@@ -1043,7 +1173,32 @@
       owl: 'An owl is a mostly nocturnal bird of prey with large forward-facing eyes, silent flight feathers, and a head that can turn far around. Owls hunt mainly small mammals and birds.',
       monkey: 'A monkey is a primate, usually with a tail, grasping hands, and forward-facing eyes. Monkeys live mainly in tropical forests of Africa, Asia, and the Americas.',
       kangaroo: 'A kangaroo is a large Australian marsupial that hops on powerful hind legs and carries its young (joeys) in a pouch.',
-      panda: 'A giant panda is a black-and-white bear native to mountain forests of China that eats almost entirely bamboo, despite having a carnivore\u2019s digestive system.'
+      panda: 'A giant panda is a black-and-white bear native to mountain forests of China that eats almost entirely bamboo, despite having a carnivore\u2019s digestive system.',
+      octopus: 'An octopus is a soft-bodied sea animal (a cephalopod mollusk, kin to squid and cuttlefish) with eight arms lined with suckers, three hearts, blue blood, and a beak at the center of its arms. Octopuses are famously intelligent problem-solvers, can squeeze through any gap bigger than their beak, and change color and texture to camouflage in a blink; when threatened, many squirt ink to escape. Most live only 1\u20135 years, hunt crabs and shellfish at night, and taste with their arms. That is the on-device definition, so it works offline; order a database of octopuses and I will build it next.',
+      squid: 'A squid is a sea cephalopod with eight arms and two longer feeding tentacles, a streamlined body, and fins; it swims by jet propulsion and can squirt ink. The giant squid is among the largest invertebrates known.',
+      jellyfish: 'A jellyfish is a soft, umbrella-shaped sea animal with trailing stinging tentacles. It has no brain, heart, or bones, drifts with currents, and pulses its bell to swim.',
+      turtle: 'A turtle is a reptile with a hard shell (carapace on top, plastron below) that protects its body. Sea turtles swim with flippers and return to beaches to lay eggs; land kinds are often called tortoises.',
+      crocodile: 'A crocodile is a large semi-aquatic reptile with a long snout, powerful jaws, and armored skin. Crocodiles are ambush predators of rivers and wetlands in the tropics.',
+      zebra: 'A zebra is a wild African horse relative with bold black-and-white stripes, each animal\u2019s pattern unique like a fingerprint. Zebras graze in herds; the stripes may confuse biting flies and predators. The three kinds are the plains, mountain, and Grevy\u2019s zebra.',
+      tiger: 'A tiger is the largest wild cat (Panthera tigris), orange with black stripes, native to Asia. Tigers are mostly solitary hunters of deer and wild pigs and are strong swimmers; all wild populations are endangered.',
+      leopard: 'A leopard is a spotted big cat of Africa and Asia, a powerful climber that often hauls prey into trees. Its rosettes camouflage it in dappled light.',
+      cheetah: 'A cheetah is a slender spotted big cat of Africa (and a few in Iran), the fastest land animal over short sprints \u2014 about 60 mph (95 km/h) \u2014 built for speed, not endurance.',
+      gorilla: 'A gorilla is the largest living primate, a mostly herbivorous great ape of central African forests. Gorillas live in family groups led by a silverback male and are gentle unless threatened.',
+      spider: 'A spider is an eight-legged arachnid (not an insect, which has six legs) with two body parts and silk glands. Most spiders catch prey in webs or by hunting; nearly all are harmless to people.',
+      ant: 'An ant is a small social insect that lives in colonies with a queen, workers, and sometimes soldiers. Ants communicate with scent chemicals and can carry many times their own weight.',
+      crab: 'A crab is a crustacean with a broad hard shell, ten legs, and the front pair as claws. Most live in the sea, some in fresh water or on land, and they walk sideways.',
+      dolphin: 'A dolphin is an intelligent marine mammal (a toothed whale) that breathes air, nurses its young, and navigates by echolocation clicks. Dolphins live in social pods and are known for play and cooperation.',
+      bat: 'A bat is the only mammal that truly flies, with wings of skin stretched over long finger bones. Most bats hunt insects at night using echolocation; some eat fruit or nectar and pollinate plants.',
+      mouse: 'A mouse is a small rodent with a pointed snout, large ears, and a long tail. Mice are omnivores, breed quickly, and are important prey for owls, snakes, and cats.',
+      goat: 'A goat is a domesticated hoofed mammal raised for milk, meat, and fiber. Goats are agile climbers, browsers of shrubs and weeds, and famously curious.',
+      sheep: 'A sheep is a domesticated hoofed mammal raised for wool, milk, and meat. Sheep flock together for safety and graze grass close to the ground.',
+      duck: 'A duck is a waterbird with a broad flat bill, webbed feet, and waterproof feathers. Ducks swim, dabble or dive for food, and most kinds can fly strongly.',
+      eagle: 'An eagle is a large bird of prey with powerful talons, a hooked beak, and exceptionally sharp eyesight. Eagles soar on broad wings and hunt fish, birds, and mammals.',
+      parrot: 'A parrot is a colorful bird with a strong curved beak and zygodactyl feet (two toes forward, two back) for climbing. Many parrots mimic sounds, including human speech.',
+      hippo: 'A hippopotamus is a huge semi-aquatic African mammal that spends days in rivers and lakes and grazes on land at night. Despite its bulk it is fast and can be very dangerous.',
+      rhinoceros: 'A rhinoceros is a massive hoofed mammal with one or two horns made of keratin (like fingernails) on its snout. Rhinos are herbivores and several kinds are critically endangered from poaching.',
+      rhino: 'A rhinoceros is a massive hoofed mammal with one or two horns made of keratin (like fingernails) on its snout. Rhinos are herbivores and several kinds are critically endangered from poaching.',
+      snail: 'A snail is a soft-bodied mollusk that carries a coiled shell on its back and glides on a muscular foot, leaving a slime trail. Garden snails eat plants; sea snails are far more varied.'
     };
     /* common objects too (bicycle/computer/car...), typo-tolerant:
        "waht is a elephent" reads as elephant, definition first. */
@@ -1063,18 +1218,21 @@
       boat: 'A boat is a watercraft smaller than a ship, moved by oars, sails, or a motor.',
       airplane: 'An airplane is a powered flying vehicle with fixed wings; forward motion from engines makes air flow over the wings, which generate lift.'
     };
-    if ((m = t.match(/^(what is|whats|waht is|wat is|wht is|what iz|define|meaning of|explain|tell me about)\s+(a\s+|an\s+|the\s+)?([a-z]+)s?\??$/))) {
+    if ((m = t.match(/^(what is|what are|whats|waht is|wat is|wht is|what iz|define|meaning of|explain|tell me about)\s+(a\s+|an\s+|the\s+)?([a-z]+)s?\??$/))) {
       var ALL_DEFS = {};
       Object.keys(ANIMAL_DEFS).forEach(function (k) { ALL_DEFS[k] = ANIMAL_DEFS[k]; });
       Object.keys(OBJECT_DEFS).forEach(function (k) { ALL_DEFS[k] = OBJECT_DEFS[k]; });
-      if (ALL_DEFS[m[3]]) return ALL_DEFS[m[3]];
+      var singular = m[3].replace(/ies$/, 'y').replace(/es$/, '').replace(/s$/, '');
+      var variants = [m[3], m[3].replace(/ies$/, 'y'), m[3].replace(/es$/, ''), m[3].replace(/s$/, '')];
+      for (var vi = 0; vi < variants.length; vi++) if (ALL_DEFS[variants[vi]]) return ALL_DEFS[variants[vi]];
       if (m[3].length >= 5) {
-        var bestKey = null, bestDist = 2;
+        var tol = m[3].length >= 8 ? 2 : 1;
+        var bestKey = null, bestDist = tol + 1;
         Object.keys(ALL_DEFS).forEach(function (k) {
-          var d = lev(m[3], k);
+          var d = Math.min(lev(m[3], k), lev(singular, k));
           if (d < bestDist) { bestDist = d; bestKey = k; }
         });
-        if (bestKey && bestDist <= 1)
+        if (bestKey && bestDist <= tol)
           return 'I read that as "' + bestKey + '" (typo-tolerant match). ' + ALL_DEFS[bestKey];
       }
     }

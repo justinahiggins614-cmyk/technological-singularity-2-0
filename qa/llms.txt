@@ -2,3 +2,6 @@ Q&A databases for every Singularity 2.0 AI. By Anonymous of Peace. Free to use.
 44 databases, 1323 full long answers. Machine-readable: api.json; per-AI: <slug>.json; plain text: <slug>.txt.
 Lookup: qa-lookup.js. On-miss generator: qa-generator.js. ELF = general legal information only.
 Index: https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/qa/
+Accessible: https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/qa/accessible.html
+Plain text: https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/qa/accessible.txt
+API: https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/qa/api.json

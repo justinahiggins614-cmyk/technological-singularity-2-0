@@ -1,0 +1,29 @@
+{
+  "name": "Singularity 2.0 \u2014 Completion & Final Roadmap",
+  "author": "Anonymous of Peace",
+  "free_label": "Free to use",
+  "updated": "2026-12-21",
+  "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/completion/",
+  "llms": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/completion/llms.txt",
+  "accessible": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/completion/accessible.html",
+  "plain_text": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/completion/accessible.txt",
+  "final_report": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/completion/FINAL-REPORT.txt",
+  "signature_seed": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/completion/SIGNATURE-SEED.txt",
+  "signature_seed_html": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/completion/signature-seed.html",
+  "report": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/completion/REPORT.txt",
+  "round2_report": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/completion/ROUND2-REPORT.txt",
+  "capabilities": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/completion/capabilities.json",
+  "audit": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/completion/audit.json",
+  "registry_entries": 148,
+  "registry_unique_slugs": 143,
+  "live": 43,
+  "package": 105,
+  "snapshot": {
+    "date": "2026-12-21",
+    "databases": 88336,
+    "websites": 92247,
+    "records": 15215211
+  },
+  "privacy": "questions on device only; public keyword lookups only; no analytics",
+  "honest_limits": "Cloud LLM not deployed (owner tap); phone/screen-reader verdict owed; catalog db pages shard-pending; 105 package capabilities not serving, labeled. No claim of consciousness or self-awareness is made."
+}

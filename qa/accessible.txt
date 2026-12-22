@@ -1,0 +1,56 @@
+Q&A Databases — Accessible Plain Text
+By Anonymous of Peace. Free to use. 1,323 full long answers across 44 AI databases (701 distinct questions).
+ELF Q&A is general legal information only. Privacy: questions stay on device; only public lookups with topic keywords leave it.
+Snapshot (verified 2026-12-21): 88,336 databases, 92,247 websites, 15,215,211 records.
+Index: https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/qa/
+Accessible HTML: https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/qa/accessible.html
+Plain text: https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/qa/accessible.txt
+API: https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/qa/api.json
+LLMs: https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/qa/llms.txt
+
+- cyber-patent-catalog Q&A (plain text, 30 answers): https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/qa/cyber-patent-catalog.txt
+- elf Q&A (plain text, 34 answers): https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/qa/elf.txt
+- jah-ai-models Q&A (plain text, 30 answers): https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/qa/jah-ai-models.txt
+- jah-calculator Q&A (plain text, 30 answers): https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/qa/jah-calculator.txt
+- jah-computer-systems Q&A (plain text, 30 answers): https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/qa/jah-computer-systems.txt
+- jah-dictionary Q&A (plain text, 30 answers): https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/qa/jah-dictionary.txt
+- jah-n-wiki-leaks Q&A (plain text, 30 answers): https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/qa/jah-n-wiki-leaks.txt
+- jah-wiki Q&A (plain text, 30 answers): https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/qa/jah-wiki.txt
+- maker Q&A (plain text, 28 answers): https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/qa/maker.txt
+- signature-3d-print Q&A (plain text, 30 answers): https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/qa/signature-3d-print.txt
+- signature-ai-image-video-maker Q&A (plain text, 30 answers): https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/qa/signature-ai-image-video-maker.txt
+- signature-ai-mixlab Q&A (plain text, 30 answers): https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/qa/signature-ai-mixlab.txt
+- signature-ai-olypics Q&A (plain text, 30 answers): https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/qa/signature-ai-olypics.txt
+- signature-ai-robot-matcher Q&A (plain text, 30 answers): https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/qa/signature-ai-robot-matcher.txt
+- signature-ai-song-maker Q&A (plain text, 30 answers): https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/qa/signature-ai-song-maker.txt
+- signature-antivirus Q&A (plain text, 30 answers): https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/qa/signature-antivirus.txt
+- signature-anything-maker-2-0 Q&A (plain text, 30 answers): https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/qa/signature-anything-maker-2-0.txt
+- signature-app-archive Q&A (plain text, 30 answers): https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/qa/signature-app-archive.txt
+- signature-backend Q&A (plain text, 30 answers): https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/qa/signature-backend.txt
+- signature-books Q&A (plain text, 30 answers): https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/qa/signature-books.txt
+- signature-boundless-generators Q&A (plain text, 30 answers): https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/qa/signature-boundless-generators.txt
+- signature-chip-maker Q&A (plain text, 30 answers): https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/qa/signature-chip-maker.txt
+- signature-comics Q&A (plain text, 30 answers): https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/qa/signature-comics.txt
+- signature-cookbook Q&A (plain text, 30 answers): https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/qa/signature-cookbook.txt
+- signature-cyber-mega-mall Q&A (plain text, 30 answers): https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/qa/signature-cyber-mega-mall.txt
+- signature-earth Q&A (plain text, 30 answers): https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/qa/signature-earth.txt
+- signature-experiment-solver Q&A (plain text, 30 answers): https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/qa/signature-experiment-solver.txt
+- signature-fixit Q&A (plain text, 30 answers): https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/qa/signature-fixit.txt
+- signature-flight-school Q&A (plain text, 30 answers): https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/qa/signature-flight-school.txt
+- signature-game-store Q&A (plain text, 30 answers): https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/qa/signature-game-store.txt
+- signature-image-grid-measure Q&A (plain text, 30 answers): https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/qa/signature-image-grid-measure.txt
+- signature-law-library Q&A (plain text, 30 answers): https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/qa/signature-law-library.txt
+- signature-llama Q&A (plain text, 30 answers): https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/qa/signature-llama.txt
+- signature-llama-2 Q&A (plain text, 30 answers): https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/qa/signature-llama-2.txt
+- signature-math Q&A (plain text, 30 answers): https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/qa/signature-math.txt
+- signature-newspapers Q&A (plain text, 30 answers): https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/qa/signature-newspapers.txt
+- signature-one-archive Q&A (plain text, 30 answers): https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/qa/signature-one-archive.txt
+- signature-os-updater Q&A (plain text, 30 answers): https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/qa/signature-os-updater.txt
+- signature-space-mapping Q&A (plain text, 30 answers): https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/qa/signature-space-mapping.txt
+- signature-spell-check Q&A (plain text, 30 answers): https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/qa/signature-spell-check.txt
+- signature-the-ai Q&A (plain text, 30 answers): https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/qa/signature-the-ai.txt
+- signature-university Q&A (plain text, 30 answers): https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/qa/signature-university.txt
+- signature-website-creator Q&A (plain text, 30 answers): https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/qa/signature-website-creator.txt
+- singularity Q&A (plain text, 31 answers): https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/qa/singularity.txt
+
+Singularity accessible version: https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/accessible.html

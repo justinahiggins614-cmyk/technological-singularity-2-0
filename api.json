@@ -32,7 +32,9 @@
     "elf": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/qa/elf.txt",
     "databases": 44,
     "answers": 1323,
-    "note": "Per-AI Q&A databases, full long answers; broad likely-question coverage, not literally every question. ELF Q&A is general legal information only."
+    "note": "Per-AI Q&A databases, full long answers; broad likely-question coverage, not literally every question. ELF Q&A is general legal information only.",
+    "accessible": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/qa/accessible.html",
+    "plain_text": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/qa/accessible.txt"
   },
   "completion": {
     "capabilities": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/completion/capabilities.json",
@@ -42,6 +44,13 @@
     "registry_unique_slugs": 143,
     "registry_note": "148 entries = 143 unique slugs; 5 package entries duplicate live compartments (batch1)",
     "live": 43,
-    "package": 105
+    "package": 105,
+    "final_report": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/completion/FINAL-REPORT.txt",
+    "signature_seed": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/completion/SIGNATURE-SEED.txt",
+    "signature_seed_html": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/completion/signature-seed.html",
+    "llms": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/completion/llms.txt",
+    "api": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/completion/api.json",
+    "accessible": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/completion/accessible.html",
+    "plain_text": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/completion/accessible.txt"
   }
 }
