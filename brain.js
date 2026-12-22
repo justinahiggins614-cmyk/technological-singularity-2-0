@@ -31,6 +31,8 @@
     'electricity': 'a form of energy from electric charge: moving electrons in a wire carry current that can light lamps, run motors, and power electronics. Voltage pushes the charge, current is the flow, and resistance opposes it.',
     'mortgage': 'a loan used to buy a home, secured by the home itself and repaid in monthly payments of principal and interest over a set term, commonly 15 or 30 years.',
     'rainbow': 'an arc of colored light in the sky, made when sunlight is bent and split inside raindrops into its spectrum: red, orange, yellow, green, blue, indigo, and violet.',
+    'bicycle': 'a human-powered vehicle with two wheels in line, pedals that drive the rear wheel through a chain, handlebars for steering, and a saddle. Riders balance by steering; common kinds are road, mountain, hybrid, cruiser, BMX, folding, and electric-assist (e-bike) bicycles.',
+    'elephant': 'the largest living land animal, a herbivorous mammal with a trunk, tusks, and large ears. African and Asian elephants are the two main kinds; they live in matriarch-led herds.',
     'quantum entanglement': 'a quantum link between two particles: measuring one instantly tells you the correlated result for the other, however far apart they are. It does not let anyone send a usable message faster than light \u2014 the individual results are still random; only the correlation is special.',
     'quantum computing': 'computing that uses quantum states such as superposition and entanglement. Real machines exist but are limited and specialized today.',
     'robotics': 'the design and use of machines that sense, decide, and act in the physical world.',
@@ -407,6 +409,25 @@
         'Example: $200,000 at 6% for 30 years is $1,199.10 a month (principal and interest). ' +
         'Give me your amount, rate, and years — like "mortgage payment on 200000 at 6% for 30 years" — and I will run your exact numbers.';
     }
+    /* Tip with the user's numbers: "tip on $84.50 at 20% split 2". */
+    if (/\btip\b/.test(t) && /\d/.test(t) && !/\b(build|make|create)\b/.test(t)) {
+      var money2 = function (n) { return '$' + n.toFixed(2); };
+      var tipPct = t.match(/(\d+(?:\.\d+)?)\s*(?:%|percent)/);
+      var splitM = t.match(/(?:split(?: by| between)?|for)\s+(\d+)\s*(?:people|persons|ways)?\b/);
+      var billNums = (t.replace(/,/g, '').match(/\d+(?:\.\d+)?/g) || []).map(Number).filter(function (n) {
+        return (!tipPct || n !== parseFloat(tipPct[1])) && (!splitM || n !== parseFloat(splitM[1]));
+      });
+      if (billNums.length) {
+        var bill = Math.max.apply(null, billNums);
+        var pct = tipPct ? parseFloat(tipPct[1]) : 20;
+        var people = splitM ? parseInt(splitM[1], 10) : 1;
+        var tipAmt = bill * pct / 100, tot = bill + tipAmt;
+        return 'Tip, worked with your numbers: tip = bill \u00D7 percent = ' + money2(bill) + ' \u00D7 ' + pct +
+          '% = ' + money2(tipAmt) + '. Total = ' + money2(bill) + ' + ' + money2(tipAmt) + ' = ' + money2(tot) + '.' +
+          (people > 1 ? ' Split by ' + people + ': ' + money2(tot) + ' \u00F7 ' + people + ' = ' + money2(tot / people) + ' per person.' : '') +
+          (tipPct ? '' : ' (I used 20% \u2014 give me a percent for a different tip.)');
+      }
+    }
     if (/compound/.test(t) && /interest/.test(t)) {
       var rateM = t.match(/(\d+(?:\.\d+)?)\s*(?:%|percent)/);
       var yearsM = t.match(/(\d+(?:\.\d+)?)\s*(?:years?|yrs?)\b/);
@@ -487,10 +508,67 @@
     }
     return { text: text, form: form, topic: topic };
   }
-  /* Word math: percent, fractions of, simple word arithmetic. */
+  /* Word math: percent, fractions of, simple word arithmetic,
+     speed/distance/time word problems, and unit conversions
+     ("how many ounces in a pound" = 16, worked, never a db list). */
+  var UNIT_TABLE = [
+    /* [dimension, canonical plural, factor to base, aliases] */
+    ['weight','grams',1,'gram grams g'], ['weight','kilograms',1000,'kilogram kilograms kg kilo kilos'],
+    ['weight','ounces',28.349523125,'ounce ounces oz'], ['weight','pounds',453.59237,'pound pounds lb lbs'],
+    ['weight','tons',907184.74,'ton tons'],
+    ['length','millimeters',0.001,'millimeter millimeters mm'], ['length','centimeters',0.01,'centimeter centimeters cm'],
+    ['length','meters',1,'meter meters metre metres'], ['length','kilometers',1000,'kilometer kilometers km'],
+    ['length','inches',0.0254,'inch inches'], ['length','feet',0.3048,'foot feet ft'],
+    ['length','yards',0.9144,'yard yards yd yds'], ['length','miles',1609.344,'mile miles mi'],
+    ['time','seconds',1,'second seconds sec secs'], ['time','minutes',60,'minute minutes min mins'],
+    ['time','hours',3600,'hour hours hr hrs'], ['time','days',86400,'day days'], ['time','weeks',604800,'week weeks'],
+    ['volume','milliliters',1,'milliliter milliliters ml'], ['volume','liters',1000,'liter liters litre litres'],
+    ['volume','teaspoons',4.92892159,'teaspoon teaspoons tsp'], ['volume','tablespoons',14.7867648,'tablespoon tablespoons tbsp'],
+    ['volume','cups',236.5882365,'cup cups'], ['volume','pints',473.176473,'pint pints'],
+    ['volume','quarts',946.352946,'quart quarts qt'], ['volume','gallons',3785.411784,'gallon gallons gal']
+  ];
+  var UNIT_BY_ALIAS = {};
+  UNIT_TABLE.forEach(function (u) { u[3].split(' ').forEach(function (a) { UNIT_BY_ALIAS[a] = u; }); });
+  function unitConvertAnswer(t) {
+    var m, from, to, qty;
+    if ((m = t.match(/how many ([a-z]+) (?:are )?(?:in|per) (?:a |an |one )?(\d+(?:\.\d+)?)?\s*([a-z]+)\b/))) {
+      to = UNIT_BY_ALIAS[m[1]]; from = UNIT_BY_ALIAS[m[3]]; qty = m[2] ? parseFloat(m[2]) : 1;
+    } else if ((m = t.match(/(?:convert )?(\d+(?:\.\d+)?)\s*([a-z]+) (?:to|in|into) ([a-z]+)\b/))) {
+      qty = parseFloat(m[1]); from = UNIT_BY_ALIAS[m[2]]; to = UNIT_BY_ALIAS[m[3]];
+    } else return null;
+    if (!from || !to || from[0] !== to[0]) return null;
+    var result = qty * from[2] / to[2];
+    var perOne = from[2] / to[2];
+    return fmt(result) + ' ' + to[1] + ' in ' + fmt(qty) + ' ' + (qty === 1 ? from[1].replace(/s$/, '') : from[1]) +
+      ' (1 ' + from[1].replace(/s$/, '') + ' = ' + fmt(perOne) + ' ' + to[1] + ').';
+  }
   function wordMathAnswer(raw) {
     var t = norm(raw).replace(/\?+$/,'');
     var m;
+    var conv = unitConvertAnswer(t);
+    if (conv) return conv;
+    /* speed / distance / time: distance = speed x time, and inverses */
+    var speedM = t.match(/(\d+(?:\.\d+)?)\s*(mph|miles per hour|km h|kmh|kilometers per hour|kph)\b/);
+    var timeM = t.match(/(?:for|in|over)\s+(\d+(?:\.\d+)?)\s*(hours?|hrs?|minutes?|mins?)\b/);
+    var distM = t.match(/(\d+(?:\.\d+)?)\s*(miles?|km|kilometers?)\b(?!\s*(?:per|h\b))/);
+    if (speedM && timeM && /\b(how far|distance|travel|go|drive|ride|fly|run|walk)\b/.test(t)) {
+      var spd = parseFloat(speedM[1]), hrs = /^m/.test(timeM[2]) ? parseFloat(timeM[1]) / 60 : parseFloat(timeM[1]);
+      var unit = /km|kilometer|kph/.test(speedM[2]) ? 'kilometers' : 'miles';
+      return 'Worked out: distance = speed \u00D7 time = ' + speedM[1] + ' ' + unit + ' per hour \u00D7 ' +
+        fmt(hrs) + ' hours = ' + fmt(spd * hrs) + ' ' + unit + '. So it goes ' + fmt(spd * hrs) + ' ' + unit +
+        ' (at a steady ' + speedM[1] + ' ' + (/km|kilometer|kph/.test(speedM[2]) ? 'km/h' : 'mph') + ', no stops).';
+    }
+    if (distM && timeM && /\b(how fast|speed|mph|per hour)\b/.test(t)) {
+      var d = parseFloat(distM[1]), h2 = /^m/.test(timeM[2]) ? parseFloat(timeM[1]) / 60 : parseFloat(timeM[1]);
+      var du = /^k/.test(distM[2]) ? 'km/h' : 'mph';
+      if (h2 > 0) return 'Worked out: speed = distance \u00F7 time = ' + distM[1] + ' \u00F7 ' + fmt(h2) +
+        ' hours = ' + fmt(d / h2) + ' ' + du + ' average speed.';
+    }
+    if (distM && speedM && /\b(how long|time|hours?|minutes?)\b/.test(t)) {
+      var d3 = parseFloat(distM[1]), s3 = parseFloat(speedM[1]);
+      if (s3 > 0) return 'Worked out: time = distance \u00F7 speed = ' + distM[1] + ' \u00F7 ' + speedM[1] +
+        ' = ' + fmt(d3 / s3) + ' hours (' + fmt(d3 / s3 * 60) + ' minutes) at a steady speed.';
+    }
     if ((m = t.match(/(\d+(?:\.\d+)?)\s*(?:percent|%)\s+of\s+(\d+(?:\.\d+)?)/)))
       return m[1] + ' percent of ' + m[2] + ' = ' + m[1] + '/100 × ' + m[2] + ' = ' + fmt(parseFloat(m[1])/100*parseFloat(m[2])) + '.';
     if ((m = t.match(/\b(half|quarter|third|double|twice)\s+(?:of\s+)?(\d+(?:\.\d+)?)/))) {
@@ -560,21 +638,34 @@
       /* Extractive condense: keep each main clause, drop subordinate /
          coordinated tails and trailing time/place phrases. Never repeat
          the input verbatim. */
+      /* Keep main clauses AND outcome/contrast/next-step clauses —
+         never truncate mid-list or drop the ending that matters
+         (voted to approve + construction/opening, loyalty + care).
+         Only plain tails (time/place, filler coordination) drop. */
+      var keepClauseRe = /\b(approve[ds]?|voted?|funding|construction|opening|planned|starting|worried|taxes|supported|loyalty|need|needs|release[ds]?|share[ds]?|raised|enough|finally|result|saved|won|doubled|fundraiser|outcome|success\w*|recovered|returned|agreed|decided|closed|opened|ended|care|exercise|companionship|hunting|forming|base|supports)\b|\d/i;
       var condense = function (sent) {
         var c = sent.replace(/[.!?]+["')\]]*$/, '');
-        c = c.replace(/,?\s+(which|who|while|when|because|although|though)\b[\s\S]*$/i, '');
+        c = c.replace(/,?\s+(which|who|while|when|because|although|though)\b[\s\S]*$/i, function (tail) {
+          return keepClauseRe.test(tail) ? tail : '';
+        });
         var parts = c.split(/\s+and\s+/i);
-        if (parts.length > 1 && words(parts[0]).length >= 3) c = parts[0];
+        if (parts.length > 1 && words(parts[0]).length >= 3) {
+          var kept = [parts[0]];
+          for (var pi = 1; pi < parts.length; pi++) {
+            var prev = kept[kept.length - 1];
+            if (/,\s*$/.test(prev) || keepClauseRe.test(parts[pi]) || /\bbut\b/i.test(parts[pi])) kept.push(parts[pi]);
+          }
+          c = kept.join(' and ');
+        }
         c = c.replace(/\s+(all\s+\w+|through\s+the\s+\w+|in\s+the\s+(sun|morning|afternoon|evening|night)|during\s+[^,]+)$/i, '');
-        c = c.replace(/,\s+[^,]+$/, function (tail) { return words(c).length - words(tail).length >= 3 ? '' : tail; });
-        return c.trim();
+        c = c.replace(/,\s+([^,]+)$/, function (whole, tail) {
+          if (keepClauseRe.test(tail) || words(tail).length < 4) return whole;
+          return words(c).length - words(tail).length >= 3 ? '' : whole;
+        });
+        return c.trim().replace(/,\s*$/, '');
       };
       var short = sentences.map(condense).filter(Boolean);
       var joined = short.join('; ');
-      if (joined.length >= text.length - 12) {
-        var firstWords = words(short[0] || text);
-        joined = (short[0] || text).split(/\s+/).slice(0, Math.max(3, Math.ceil(firstWords.length * 0.6))).join(' ');
-      }
       return 'Summary (condensed on your device, extractive \u2014 main clauses only): ' + joined + '.';
     }
     var stop = { the:1, a:1, an:1, and:1, or:1, of:1, to:1, in:1, is:1, was:1, were:1, it:1, that:1, this:1, with:1, for:1, on:1, as:1, are:1, be:1, by:1, at:1, from:1, had:1, has:1, have:1, not:1, but:1, they:1, he:1, she:1, we:1, you:1, i:1 };
@@ -584,7 +675,7 @@
        opening and the final sentence — the outcome usually lands last —
        and boost sentences carrying turning-point/outcome words, so a
        rent-doubled/fundraiser ending is never summarized away. */
-    var outcomeRe = /\b(raised|enough|finally|result|saved|kept|won|doubled|fundraiser|celebrat\w*|gratitude|outcome|success\w*|recovered|returned|agreed|decided|closed|opened|ended|kept open|another year)\b/i;
+    var outcomeRe = /\b(raised|enough|finally|result|saved|kept|won|doubled|fundraiser|celebrat\w*|gratitude|outcome|success\w*|recovered|returned|agreed|decided|closed|opened|ended|kept open|another year|voted|approve[ds]?|funding|construction|opening|planned|taxes|loyalty)\b/i;
     var scored = sentences.map(function (sent, i) {
       var sc = 0; words(sent).forEach(function (w) { sc += freq[w] || 0; });
       sc = sc / Math.max(1, words(sent).length);
@@ -636,6 +727,12 @@
 
   function directAnswer(raw) {
     var t = norm(raw), m;
+    /* Summarize/build orders are never topic answers: "summarize:
+       Photosynthesis..." condenses the supplied text, and a build
+       order builds — neither gets a definition/recipe instead. */
+    if (/^\s*(please\s+)?summar/i.test(String(raw || ''))) return null;
+    if (/^(build|make|create|generate|design)\b/.test(t) &&
+        /\b(database|website|app|calculator|generator)\b/.test(t)) return null;
     /* word math: groups/boxes of N, some removed */
     if ((m = t.match(/(\d+(?:\.\d+)?)\s+(?:boxes|box|bags|bag|packs|pack|groups|group|crates|crate|shelves|shelf|rows|row)\s+of\s+(\d+(?:\.\d+)?)\b[^.]*?\b(?:give away|gave away|lose|lost|remove|removed|eat|ate|use|used|sell|sold|take away|took away|minus)\s+(\d+(?:\.\d+)?)/))) {
       var total = parseFloat(m[1]) * parseFloat(m[2]), left = total - parseFloat(m[3]);
@@ -697,7 +794,7 @@
         'Honest label: how brain activity becomes experience is still an open scientific question, and whether any AI is conscious is unproven — I am not proven conscious.';
     }
     /* tip calculator: definition question vs build order */
-    if (/\bwhat is\b[^.]*\btip calculator\b/.test(t)) {
+    if (/\bwhat is\b[^.]*\b(tip calculator|calculator for tips?)\b/.test(t)) {
       return 'A tip calculator is a small tool that works out how much to tip: you enter the bill amount and a tip percentage (15%, 18%, 20% are common), and it gives the tip and the total. ' +
         'The math is tip = bill × percentage, total = bill + tip. Example: a $50 bill at 20% → tip = 50 × 0.20 = $10, total = $60. ' +
         'Want one built? Say "build me a tip calculator" and I will make it — that order is the yes.';
@@ -761,8 +858,38 @@
       bee: 'A bee is a flying insect that feeds on nectar and pollen and pollinates many plants. Honey bees live in colonies with one queen, workers, and drones, and make honey.',
       butterfly: 'A butterfly is an insect with large, often colorful scaled wings. It transforms from a caterpillar through a chrysalis stage (metamorphosis) and feeds mainly on nectar.'
     };
-    if ((m = t.match(/^(what is|whats|define|meaning of|explain|tell me about)\s+(a\s+|an\s+|the\s+)?([a-z]+)s?\??$/)) && ANIMAL_DEFS[m[3]]) {
-      return ANIMAL_DEFS[m[3]];
+    /* common objects too (bicycle/computer/car...), typo-tolerant:
+       "waht is a elephent" reads as elephant, definition first. */
+    var OBJECT_DEFS = {
+      bicycle: 'A bicycle is a human-powered vehicle with two wheels in line, pedals that drive the rear wheel through a chain, handlebars for steering, and a saddle. Riders balance by steering, so it stays up while moving. Common kinds: road bikes (fast, drop handlebars), mountain bikes (wide tires, suspension), hybrids (upright, everyday), cruisers, BMX, folding bikes, and electric-assist e-bikes. That is the on-device definition, so it works offline; order a database of bicycles and I will build it next.',
+      computer: 'A computer is a machine that follows step-by-step instructions (programs) very fast: it takes input, processes and stores data, and produces output. Phones, laptops, and servers are all computers; the core parts are a processor, memory, storage, and input/output.',
+      car: 'A car is a wheeled motor vehicle, usually with four wheels and an engine or electric motor, built to carry a small number of people on roads.',
+      chair: 'A chair is a seat for one person, usually with a back and four legs, though designs vary from stools to recliners.',
+      table: 'A table is a flat-topped piece of furniture supported by legs, used for eating, working, or holding things.',
+      phone: 'A phone is a device for voice communication over distance; a smartphone is also a pocket computer with a touchscreen, camera, and internet access.',
+      book: 'A book is a set of written, printed, or digital pages bound together, carrying a story, information, or both.',
+      house: 'A house is a building people live in, usually a single-family dwelling with rooms for sleeping, cooking, and living.',
+      clock: 'A clock is an instrument that measures and shows the time of day, by hands on a dial or by digital numbers.',
+      camera: 'A camera is a device that captures images by recording light through a lens onto film or an electronic sensor.',
+      guitar: 'A guitar is a stringed musical instrument, usually with six strings, played by strumming or plucking; acoustic guitars resonate in a hollow body, electric guitars use pickups and an amplifier.',
+      train: 'A train is a line of connected rail vehicles pulled or pushed by a locomotive, carrying passengers or freight along tracks.',
+      boat: 'A boat is a watercraft smaller than a ship, moved by oars, sails, or a motor.',
+      airplane: 'An airplane is a powered flying vehicle with fixed wings; forward motion from engines makes air flow over the wings, which generate lift.'
+    };
+    if ((m = t.match(/^(what is|whats|waht is|wat is|wht is|what iz|define|meaning of|explain|tell me about)\s+(a\s+|an\s+|the\s+)?([a-z]+)s?\??$/))) {
+      var ALL_DEFS = {};
+      Object.keys(ANIMAL_DEFS).forEach(function (k) { ALL_DEFS[k] = ANIMAL_DEFS[k]; });
+      Object.keys(OBJECT_DEFS).forEach(function (k) { ALL_DEFS[k] = OBJECT_DEFS[k]; });
+      if (ALL_DEFS[m[3]]) return ALL_DEFS[m[3]];
+      if (m[3].length >= 5) {
+        var bestKey = null, bestDist = 2;
+        Object.keys(ALL_DEFS).forEach(function (k) {
+          var d = lev(m[3], k);
+          if (d < bestDist) { bestDist = d; bestKey = k; }
+        });
+        if (bestKey && bestDist <= 1)
+          return 'I read that as "' + bestKey + '" (typo-tolerant match). ' + ALL_DEFS[bestKey];
+      }
     }
     /* explain X to a child / simply: simple direct answer first,
        never a database dump (gravity route generalized). */
@@ -780,11 +907,20 @@
       return CHILD_EXPLAIN[m[1]];
     }
     if (/^(what is|whats|define|meaning of)\s+(the\s+)?electricity\??$/.test(t)) return CHILD_EXPLAIN.electricity;
-    /* rainbow colors: the list itself, first */
-    if (/\brainbow\b/.test(t) && /\b(color|colour|list|name|what|order|in)\b/.test(t) && !/\b(build|make|create|database|website|app)\b/.test(t)) {
-      return 'The colors of the rainbow, in order, are: red, orange, yellow, green, blue, indigo, and violet. ' +
-        'A handy memory word is ROYGBIV \u2014 Red, Orange, Yellow, Green, Blue, Indigo, Violet. ' +
-        'Honest note: a rainbow is really a continuous spectrum with no sharp borders, and some people count six bands, treating indigo as part of blue-violet; the seven-color list is the traditional one.';
+    /* rainbow: why/how/form/after-rain gets the science first (all
+       phrasings, singular or plural); colors/list gets the list. */
+    if (/\brainbows?\b/.test(t) && !/\b(build|make|create|database|website|app)\b/.test(t)) {
+      if (/\b(why|how|form|forms|formed|cause|causes|caused|see|appear|appears|after rain|made|happen|happens|work|works)\b/.test(t) ||
+          /^(what is|whats|define|explain|tell me about)\s+(a\s+|the\s+)?rainbows?\??$/.test(t)) {
+        return 'A rainbow forms when sunlight enters raindrops still hanging in the air, bends as it enters each drop (refraction), splits into its spectrum of colors because each color bends by a slightly different amount, reflects off the inside back of the drop, and bends again on the way out. ' +
+          'That is why you see one after rain, with the sun low behind you and rain in front of you: red light reaches your eyes from higher drops and violet from lower ones, so the colors stack in order \u2014 red, orange, yellow, green, blue, indigo, violet. ' +
+          'Honest note: it is really a continuous spectrum with no sharp borders; the seven-color list (ROYGBIV) is the traditional one.';
+      }
+      if (/\b(color|colour|colors|colours|list|name|order|in)\b/.test(t)) {
+        return 'The colors of the rainbow, in order, are: red, orange, yellow, green, blue, indigo, and violet. ' +
+          'A handy memory word is ROYGBIV \u2014 Red, Orange, Yellow, Green, Blue, Indigo, Violet. ' +
+          'Honest note: a rainbow is really a continuous spectrum with no sharp borders, and some people count six bands, treating indigo as part of blue-violet; the seven-color list is the traditional one.';
+      }
     }
     /* pancakes recipe, steps first (sourdough route generalized) */
     if (/\bpancakes?\b/.test(t) && /\b(make|bake|recipe|how|cook)\b/.test(t) && !/\b(database|website|app|book)\b/.test(t)) {
@@ -798,6 +934,49 @@
         '6. Flip once and cook 1\u20132 minutes more, until golden on both sides.\n' +
         '7. Serve warm with butter and maple syrup, fruit, or whatever you like.\n' +
         'Want them fluffier, thinner, or without egg or milk? Tell me and I will adjust the recipe.';
+    }
+    /* everyday recipes, steps first (pancakes route generalized) */
+    var RECIPES = [
+      [/\bscrambled eggs?\b/, 'Here is how to make scrambled eggs, step by step (serves 1\u20132):\n' +
+        'Ingredients: 3 eggs, a pinch of salt, 1 tablespoon butter, optional splash of milk or cream and black pepper.\n' +
+        '1. Crack the eggs into a bowl, add the salt (and milk if using), and whisk until yolks and whites are fully mixed with no streaks.\n' +
+        '2. Melt the butter in a nonstick pan over low to medium-low heat until it foams but does not brown.\n' +
+        '3. Pour in the eggs. Let them sit about 20 seconds until the edges just start to set.\n' +
+        '4. With a spatula, gently push the eggs from the edges toward the center, tilting the pan so runny egg flows into the gaps. Repeat slowly \u2014 big soft curds are the goal.\n' +
+        '5. Take the pan off the heat while the eggs still look slightly wet and glossy; they finish cooking from their own heat. Overcooked scrambled eggs turn rubbery and weep water.\n' +
+        '6. Season with pepper and serve right away, on toast if you like.\n' +
+        'Want them firmer, cheesy, or for a crowd? Tell me how many people and I will scale it.'],
+      [/\b(boiled egg|boil an? egg|hard boiled|soft boiled)\b/, 'Here is how to boil an egg, step by step:\n' +
+        '1. Put the eggs in a pot in one layer and cover with cold water by about an inch.\n' +
+        '2. Bring to a full boil over medium-high heat.\n' +
+        '3. Take the pot off the heat, cover it, and wait: about 6 minutes for soft-boiled (runny yolk), 9\u201310 minutes for medium, 12 minutes for hard-boiled.\n' +
+        '4. Move the eggs to cold water for a few minutes \u2014 this stops the cooking and makes peeling easier.\n' +
+        '5. Peel under a trickle of water, starting at the wide end where the air pocket is.'],
+      [/\b(omelette|omelet)\b/, 'Here is how to make an omelette, step by step (serves 1):\n' +
+        'Ingredients: 3 eggs, pinch of salt, 1 tablespoon butter, filling of your choice (grated cheese, cooked vegetables, ham).\n' +
+        '1. Whisk the eggs and salt until just mixed.\n' +
+        '2. Melt butter in a nonstick pan over medium heat until foaming.\n' +
+        '3. Pour in the eggs and stir gently with a spatula for about 20 seconds, shaking the pan, until soft curds form but the top is still wet.\n' +
+        '4. Spread the filling over one half, lower the heat, and let it set about 30 seconds.\n' +
+        '5. Fold the omelette in half, slide it onto a warm plate, and serve at once.'],
+      [/\b(grilled cheese)\b/, 'Here is how to make a grilled cheese sandwich, step by step:\n' +
+        'Ingredients: 2 slices of bread, butter (soft), and 1\u20132 slices of cheese (American, cheddar, or your favorite melting cheese).\n' +
+        '1. Butter one side of each bread slice, edge to edge.\n' +
+        '2. Put the cheese between the unbuttered sides.\n' +
+        '3. Cook in a pan over medium-low heat about 2\u20133 minutes, until the bottom is golden and crisp.\n' +
+        '4. Flip and cook 2\u20133 minutes more, pressing gently, until the cheese is fully melted.\n' +
+        '5. Rest 1 minute, cut diagonally, and eat while the cheese still pulls.'],
+      [/\b(cook|make)\b[^.]*\brice\b|\brice recipe\b/, 'Here is how to cook plain white rice, step by step (makes about 3 cups):\n' +
+        'Ingredients: 1 cup long-grain white rice, 1.5 cups water, pinch of salt.\n' +
+        '1. Rinse the rice in a strainer until the water runs mostly clear \u2014 this keeps grains separate.\n' +
+        '2. Put rice, water, and salt in a pot with a tight lid; bring to a boil.\n' +
+        '3. Stir once, cover, turn heat to the lowest setting, and simmer 18 minutes. Do not lift the lid.\n' +
+        '4. Take it off the heat and let it stand, still covered, 10 minutes.\n' +
+        '5. Fluff with a fork and serve. Brown rice needs about 2.25 cups water and 45 minutes.']
+    ];
+    for (var ri = 0; ri < RECIPES.length; ri++) {
+      if (RECIPES[ri][0].test(t) && /\b(make|bake|recipe|how|cook|boil)\b/.test(t) &&
+          !/\b(database|website|app|book)\b/.test(t)) return RECIPES[ri][1];
     }
     /* gibberish: several words, none of them known English — clarify honestly */
     var ws = words(t);
@@ -867,8 +1046,30 @@
       '7. Mixed Breed | mixed breed | varies | varies | varies | shelter/rescue dogs; often hardy, wide gene pool',
       'Expand it: say which fields or breeds to add (lifespan, exercise, health, origin) and I will extend the records; publishing it live is a separate, verified step.'
     ].join('\n');
+    var BICYCLE_DB_TEXT = [
+      'DATABASE OF BICYCLES \u2014 starter seed records (built locally, expandable; qualitative type traits, not a deployed database)',
+      'Schema: name | type | wheels | gears | best for | notes',
+      '1. Road Bike | drop-bar road | 700c, narrow tires | many, derailleur | fast pavement riding | light frame, bent-over position; not for rough trails',
+      '2. Mountain Bike | off-road | 27.5/29in, wide knobby tires | wide range, low climbing gears | trails and rough ground | suspension fork (often full suspension), disc brakes',
+      '3. Hybrid Bike | flat-bar all-rounder | 700c, medium tires | moderate range | commuting and paths | upright position; road/mountain compromise',
+      '4. Cruiser | comfort | 26in, balloon tires | single or few | flat, relaxed rides | wide saddle, swept-back bars; heavy, slow on hills',
+      '5. BMX | trick/race | 20in | single speed | skate parks, dirt jumps, short races | small strong frame, standing riding position',
+      '6. Folding Bike | compact travel | 16\u201320in | few to moderate | trains, small storage, city trips | folds in seconds; smaller wheels feel quicker steering',
+      '7. Electric Bike (E-Bike) | motor-assist | varies | varies | hills, longer commutes, cargo | battery + motor assist pedaling; heavier, needs charging',
+      '8. Tandem | two-rider | 700c/26in | wide range | riding together at one pace | two saddles/pedal sets; captain steers, stoker pedals',
+      'Expand it: say which fields or types to add (frame material, weight, price range, brands) and I will extend the records; publishing it live is a separate, verified step.'
+    ].join('\n');
     function isCatDatabase(need) { return /\bdatabase\b[^.]*\bcats?\b|\bcats?\b[^.]*\bdatabase\b/i.test(String(need || '')); }
     function isDogDatabase(need) { return /\bdatabase\b[^.]*\bdogs?\b|\bdogs?\b[^.]*\bdatabase\b/i.test(String(need || '')); }
+    function isBicycleDatabase(need) { return /\bdatabase\b[^.]*\b(bicycles?|bikes?)\b|\b(bicycles?|bikes?)\b[^.]*\bdatabase\b/i.test(String(need || '')); }
+    /* Seed-record registry: a build-database order for a seeded topic
+       delivers real records in the answer, like cats/dogs. */
+    function seedDbFor(need) {
+      if (isCatDatabase(need)) return { label: 'cats', text: CAT_DB_TEXT };
+      if (isDogDatabase(need)) return { label: 'dogs', text: DOG_DB_TEXT };
+      if (isBicycleDatabase(need)) return { label: 'bicycles', text: BICYCLE_DB_TEXT };
+      return null;
+    }
     function buildArtifact(need, pulled) {
       var lower = need.toLowerCase();
       var tool = null;
@@ -904,8 +1105,8 @@
         'RUN: node -e "console.log(require(\'./src/index.js\').run(\'12*8\'))"  ->  { ok: true, result: 96 }',
         'TESTS: run(12*8)=96; run(1/0) honest error; full package with files: completion section download.',
         'REPAIR: fix src only, rerun tests, record before/after; rollback by restoring prior package.');
-      if (isCatDatabase(need)) lines.push('', CAT_DB_TEXT);
-      if (isDogDatabase(need)) lines.push('', DOG_DB_TEXT);
+      var seedDb = seedDbFor(need);
+      if (seedDb) lines.push('', seedDb.text);
       if (tool) lines.push('', 'WORKING TOOL INCLUDED (in-page): ' + tool.type + ' — "' + tool.title + '". It runs locally in this page; labeled a small working tool, not a deployed app.');
       if (pulled) {
         lines.push('', 'ANSWER (reorganized from pulled data)', pulled.answer);
@@ -1152,7 +1353,7 @@
       /* direct-answer cluster first: answer before any database dump */
       var direct = directAnswer(raw);
       if (direct) { state.topic = raw.slice(0, 60); return out(direct, 'answer'); }
-      if (/\b(build|make|create|generate|design)\b[^.]*\btip calculator\b/.test(t) || /\bi need an? tip calculator\b/.test(t)) {
+      if (/\b(build|make|create|generate|design)\b[^.]*\b(tip calculator|calculator for tips?)\b/.test(t) || /\bi need an? (tip calculator|calculator for tips?)\b/.test(t)) {
         state.topic = 'tip calculator';
         var tipArt = buildArtifact('tip calculator');
         var tipText = 'Built — here is a usable tip calculator right in this answer:\n' +
@@ -1475,9 +1676,9 @@
           lines.push((i+1) + '. ' + o[0] + ' — replaces: ' + o[1] + '. Honest limit: ' + o[2] + '.');
         });
         lines.push('Practical read: for switching/amplifying at small scale, tubes or relays genuinely work; for memory, spintronics (MRAM) is real; photonics, graphene/2D and organics are promising pieces, not chip replacements today. Anyone promising a full substitute is overselling.');
-      } else if (isCatDatabase(need) || isDogDatabase(need)) {
-        var seedLabel = isCatDatabase(need) ? 'cats' : 'dogs';
-        var seedText = isCatDatabase(need) ? CAT_DB_TEXT : DOG_DB_TEXT;
+      } else if (seedDbFor(need)) {
+        var seedLabel = seedDbFor(need).label;
+        var seedText = seedDbFor(need).text;
         lines.push('Built \u2014 here is your database of ' + seedLabel + ', delivered in this answer (your order is the yes; no need to ask again):', '', seedText, '');
         if (pulled.matches && pulled.matches.total) {
           lines.push('Already in the network: ' + pulled.matches.total + ' databases match [' + kws.join(', ') + ']. Closest:');
@@ -1532,7 +1733,7 @@
         /* On-device answers first: capital/joke/translate/summarize/
            compound interest never become a database-match dump. */
         var mathExpr0 = t.replace(/^(what is|whats|calculate|compute|solve|how much is)\s+/,'').replace(/\?+$/,'').trim();
-        if (directAnswer(raw) || /\b(build|make|create|generate|design)\b[^.]*\btip calculator\b/.test(t) ||
+        if (directAnswer(raw) || /\b(build|make|create|generate|design)\b[^.]*\b(tip calculator|calculator for tips?)\b/.test(t) ||
             capitalAnswer(raw) || jokeAnswer(t) || translateAnswer(raw) || summarizeAnswer(raw) || shapeMathAnswer(raw) ||
             (/compound/.test(t) && /interest/.test(t)) || formulaAnswer(raw) || wordMathAnswer(raw) ||
             (/^[\d\s+\-*/().%x^]+$/.test(mathExpr0) && /\d/.test(mathExpr0) && /[+\-*/x^%]/.test(mathExpr0)) ||

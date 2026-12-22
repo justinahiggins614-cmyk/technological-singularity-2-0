@@ -441,6 +441,35 @@ function mockFetch(calls, opts) {
   ok('direct1912: build database of dogs delivers seed records + artifact', /^Built \u2014 here is your database of dogs/.test(r.text) && /DATABASE OF DOGS/.test(r.text) && /Labrador Retriever/.test(r.text) && /German Shepherd/.test(r.text) && !!r.artifact && /DATABASE OF DOGS/.test(r.artifact.text), r.text.slice(0,300));
   r = await Brain.createBrain().replyAsync('summarize this: Maria opened the bakery before dawn every day for twenty years. She knew every customer by name and remembered their usual orders. When the rent doubled, the neighborhood organized a fundraiser. Together they raised enough to keep the bakery open another year. Maria cried with gratitude at the celebration.', off);
   ok('direct1912: summarize longer keeps turning point + outcome', /rent doubled/.test(r.text) && /fundraiser/.test(r.text) && /raised enough to keep the bakery open another year/.test(r.text) && /gratitude/.test(r.text), r.text);
+  /* 20:12 stress: rainbow science all phrasings / bicycle / scrambled
+     eggs / ounces=16 / train word-math / typo elephant / build bicycles
+     seed records / build calculator for tips / summarize clauses kept */
+  for (const q of ['why is there a rainbow', 'how do rainbows form?', 'why do we see rainbows after rain', 'what causes a rainbow']) {
+    r = await Brain.createBrain().replyAsync(q, off);
+    ok('direct2012: rainbow science direct: ' + q, /^A rainbow forms when sunlight/.test(r.text) && /refraction/.test(r.text) && /raindrops/.test(r.text) && noDump(r.text), r.text.slice(0,200));
+  }
+  r = await Brain.createBrain().replyAsync('what is a bicycle', off);
+  ok('direct2012: bicycle definition first, no dump', /^A bicycle is a human-powered vehicle with two wheels/.test(r.text) && /pedals/.test(r.text) && noDump(r.text), r.text.slice(0,200));
+  r = await Brain.createBrain().replyAsync('how do I make scrambled eggs', off);
+  ok('direct2012: scrambled eggs recipe steps first', /^Here is how to make scrambled eggs, step by step/.test(r.text) && /whisk/.test(r.text) && /off the heat/.test(r.text) && noDump(r.text), r.text.slice(0,200));
+  r = await Brain.createBrain().replyAsync('how many ounces in a pound', off);
+  ok('direct2012: ounces in a pound = 16', /^16 ounces in 1 pound/.test(r.text) && noDump(r.text), r.text.slice(0,200));
+  r = await Brain.createBrain().replyAsync('how many minutes in 3 hours', off);
+  ok('direct2012: minutes in 3 hours = 180 (conversion generalized)', /^180 minutes in 3 hours/.test(r.text), r.text.slice(0,200));
+  r = await Brain.createBrain().replyAsync('a train travels 60 mph for 2.5 hours, how far does it go?', off);
+  ok('direct2012: train 60mph x 2.5h = 150 miles worked', /distance = speed/.test(r.text) && /150 miles/.test(r.text) && !/Let me work that/.test(r.text), r.text.slice(0,200));
+  r = await Brain.createBrain().replyAsync('waht is a elephent', off);
+  ok('direct2012: typo elephent -> elephant definition', /read that as "elephant"/.test(r.text) && /largest living land animal/.test(r.text) && !/Let me work that/.test(r.text), r.text.slice(0,200));
+  r = await Brain.createBrain().replyAsync('build a database of bicycles', off);
+  ok('direct2012: build database of bicycles delivers seed records + artifact', /^Built \u2014 here is your database of bicycles/.test(r.text) && /DATABASE OF BICYCLES/.test(r.text) && /Road Bike/.test(r.text) && /Mountain Bike/.test(r.text) && !!r.artifact && /DATABASE OF BICYCLES/.test(r.artifact.text), r.text.slice(0,300));
+  r = await Brain.createBrain().replyAsync('build a calculator for tips', off);
+  ok('direct2012: build calculator for tips = formula + example + tool', /^Built \u2014 here is a usable tip calculator/.test(r.text) && /Formula: tip = bill/.test(r.text) && /\$10\.00/.test(r.text) && !!r.artifact && !!(r.artifact.tool && r.artifact.tool.type === 'calculator') && noDump(r.text), r.text.slice(0,300));
+  r = await Brain.createBrain().replyAsync('summarize: Photosynthesis is how plants make food. Using sunlight, water, and carbon dioxide, plants produce sugar and release oxygen. This process supports nearly all life on Earth, directly or indirectly, by forming the base of most food chains.', off);
+  ok('direct2012: summarize keeps clauses, not topic answer', /^Summary \(condensed/.test(r.text) && /release oxygen/.test(r.text) && /base of most food chains/.test(r.text) && !/Photosynthesis, simply/.test(r.text), r.text.slice(0,300));
+  r = await Brain.createBrain().replyAsync('summarize this: The city council met on Tuesday to discuss the new library. Members debated the budget for two hours, hearing from residents who supported the project and others worried about taxes. In the end the council voted six to three to approve funding, with construction starting next spring and opening planned for the following year.', off);
+  ok('direct2012: summarize keeps outcome (approve/construction/opening)', /worried about taxes/.test(r.text) && /voted six to three to approve funding/.test(r.text) && /construction starting next spring/.test(r.text) && /opening planned/.test(r.text), r.text.slice(0,300));
+  r = await Brain.createBrain().replyAsync('summarize: Dogs are domesticated mammals. They have been bred for thousands of years for work, hunting, and companionship. Different breeds vary greatly in size and temperament, but all dogs share loyalty to humans and need exercise, food, and care.', off);
+  ok('direct2012: summarize keeps full clauses (companionship/loyalty/care)', /hunting, and companionship/.test(r.text) && /size and temperament/.test(r.text) && /loyalty to humans/.test(r.text) && /exercise, food, and care/.test(r.text), r.text.slice(0,300));
   /* 19:12 checker in-repo: container partial labels + ecosystem same-target cards */
   const contHtml = read('container/index.html');
   ok('checker1912: container partial lists labeled showing X of Y', /Apps<\/b> \u2014 9 live, 0 built deploying \(showing 4 of 9 live/.test(contHtml) && /Websites<\/b> \u2014 7 live, 0 built deploying \(showing 4 of 7 live/.test(contHtml) && /Databases<\/b> \u2014 5 live, 68 built deploying \(showing 4 of 5 live/.test(contHtml) && /AI Models<\/b> \u2014 7 live, 0 built deploying \(showing 4 of 7 live/.test(contHtml) && /Calculators<\/b> \u2014 5 live, 10 built deploying \(showing 4 of 5 live/.test(contHtml) && /showing 0 of 0 live/.test(contHtml), contHtml.slice(0,200));
