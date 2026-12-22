@@ -304,6 +304,63 @@
     }
     return '';
   }
+
+  /* Full specification orders (Justin 2026-12-22 phone: "Make cup speck"
+     returned database matches; speck = spec). Direct order delivers the
+     FULL spec for X first; database matches are secondary only. */
+  function specSubject(raw){
+    var text=String(raw||'').trim().replace(/[?.!]+$/,'');
+    var m=text.match(/\b(?:make|build|create|generate|design|write|draft|give me|i need|i want)\s+(?:me\s+)?(?:a\s+|an\s+|the\s+)?(.+?)\s+(?:full\s+)?(?:speck|spec|specs|specification|specifications)$/i)
+      || text.match(/\b(?:full\s+)?(?:speck|spec|specs|specification|specifications)\s+(?:for|of)\s+(?:a\s+|an\s+|the\s+)?(.+)$/i)
+      || text.match(/^(.+?)\s+(?:full\s+)?(?:speck|spec|specs|specification|specifications)$/i);
+    if(!m) return null;
+    var subject=m[1].trim().replace(/^(?:a|an|the)\s+/i,'').replace(/\s+please$/i,'');
+    if(subject.length<2||/^(?:it|that|this)$/i.test(subject)) return null;
+    return subject;
+  }
+  function specAnswer(raw){
+    var subject=specSubject(raw); if(!subject) return null;
+    var low=subject.toLowerCase(), title=subject.replace(/\b\w/g,function(c){return c.toUpperCase();});
+    var head='FULL SPECIFICATION — '+title+'\n("speck" read as spec; your order is the yes, so here is the complete spec, not a database list. Defaults below are stated assumptions — tell me any change and I revise the spec.)\n';
+    if(/\b(cup|mug)\b/.test(low)) return head+
+'\n1. Purpose: a reusable everyday drinking cup for hot and cold drinks at home/office, comfortable one-hand grip, dishwasher and microwave safe.\n'+
+'2. Capacity: 350 ml usable (about 12 fl oz), about 430 ml brim-full. Check: inner radius 38 mm, inner depth 95 mm, cylinder volume pi x 38^2 x 95 = about 431,000 mm3 = 431 ml.\n'+
+'3. Dimensions: height 100 mm; outside diameter 84 mm at rim, 68 mm at base (slight taper); wall thickness 4 mm; base thickness 6 mm with 3 mm foot ring; rim rounded, 2 mm radius, no sharp edge. Tolerance +/-1 mm on height/diameter, +/-0.5 mm wall.\n'+
+'4. Handle: ear handle, opening 28 mm wide x 55 mm tall inside, 12 mm thick, attached over 45 mm of wall height, top attachment 15 mm below rim; must fit two fingers and keep knuckles at least 12 mm from hot wall.\n'+
+'5. Materials: vitrified stoneware body (or food-grade porcelain variant); lead-free, cadmium-free food-safe glaze inside and out, unglazed foot ring only. Alternative variant: borosilicate glass or 304 stainless steel with same capacity/dimensions, labeled separately.\n'+
+'6. Design: smooth interior, no internal corners tighter than 5 mm radius (easy cleaning); stable flat base; stackable only if foot/rim variant specified; color/pattern applied under glaze so it cannot flake into drink; maker mark on base.\n'+
+'7. Performance: holds 95 C water without cracking or leaking; exterior handle stays holdable after 5 minutes with 90 C fill; microwave-safe (no metal decoration); dishwasher-safe for 500 cycles without glaze crazing; thermal shock: 20 C to 90 C fill without crack.\n'+
+'8. Manufacturing: form by slip-casting or wheel/press mold to dimensions above; attach handle with slip score-and-join; dry slowly to avoid handle cracks; bisque fire, glaze, glaze-fire to full vitrification for the clay used; inspect every piece.\n'+
+'9. Safety/compliance: food-contact glaze must meet applicable lead/cadmium leaching limits for the market sold in; no sharp chips/cracks shipped; label capacity, material, microwave/dishwasher limits honestly.\n'+
+'10. Quality tests (acceptance): capacity measured 350 +/-15 ml usable; leak test filled 24 h, no seep; handle pull test 5 kg for 1 minute, no crack; drop test is NOT required to survive concrete — honest limit: ceramic breaks if dropped; glaze inspected under bright light, no pinholes/crazing; 10 sample cups per batch measured against section 3.\n'+
+'11. Packaging/maintenance: individual padded box or 4-pack with dividers; care: wash before first use, avoid sudden cold-to-boiling shock, retire if chipped/cracked.\n'+
+'12. Variants to order: espresso 90 ml, standard 350 ml (this spec), large 500 ml; with/without handle; stoneware/glass/steel; color and logo placement.\n'+
+'Open choices I set by default: 350 ml stoneware with handle. Say a size, material, color, or logo and I will issue the revised full spec.';
+    if(/\b(app|website|web site|software|program|tool|calculator|database|generator)\b/.test(low)) return head+
+'\n1. Purpose/users: what the '+subject+' does, who uses it, and the one main job it must complete without help.\n'+
+'2. Inputs/outputs: every input field with type, range, and validation; every output with format and an example.\n'+
+'3. Features: core workflow step by step; search/filter; save/export; accessible plain version; works on phone first.\n'+
+'4. Data: records/fields, storage on device by default, privacy (questions/data stay local unless user explicitly sends), backup/restore.\n'+
+'5. Interface: chat or form first screen, clear buttons that do what they say, errors in plain language, keyboard/screen-reader support.\n'+
+'6. Performance: first screen under 3 seconds on a phone connection; no dead-end answers; honest labels for local vs cloud.\n'+
+'7. Build: complete file set (page, styles, logic, data, accessible version, tests), no placeholder buttons.\n'+
+'8. Tests/acceptance: exact + variant prompts, wrong-input handling, offline behavior, each feature executed and evidence recorded before it is claimed working.\n'+
+'9. Delivery: downloadable package + live link only after publish and live verification; rollback recorded.\n'+
+'Tell me the users, main job, and any must-have feature and I will tighten every default above.';
+    return head+
+'\n1. Purpose: what the '+subject+' is for, who uses it, and where (home, work, outdoors, travel).\n'+
+'2. Size/capacity: overall dimensions, weight, and capacity/load stated in metric and imperial, with tolerances; sized for its main job, not oversized.\n'+
+'3. Materials/components: main material chosen for strength, safety, cost, and repair; every component listed with quantity; no toxic or unsafe material where it contacts people/food/skin.\n'+
+'4. Design/features: shape, grip/controls, moving parts, finish, colors; every feature must serve the purpose in section 1.\n'+
+'5. Performance: what it must do, how fast/strong/long, operating temperature/environment limits stated honestly.\n'+
+'6. Manufacturing/build: step-by-step build order, tools needed, joining/fastening method, finishing; a skilled maker can build it from this spec alone.\n'+
+'7. Safety/compliance: sharp edges, heat, electrical, load, and child-safety risks addressed; applicable standards for the market named before sale.\n'+
+'8. Quality tests (acceptance): dimensions measured, function tested under load/use, durability cycles, failure limits stated honestly; batch samples checked.\n'+
+'9. Packaging/maintenance: packing protection, care/cleaning, spare parts, repair path, expected service life.\n'+
+'10. Variants: small/standard/large and material options, each labeled with what changes.\n'+
+'Defaults are set so this is buildable now; tell me size, material, use, or budget and I will revise the full spec with exact numbers.';
+  }
+
   /* Shape math: "Triangles times circle" gets real math + a working tool,
      never a dead end. */
   function shapeMathAnswer(raw) {
@@ -1563,6 +1620,7 @@
        Photosynthesis..." condenses the supplied text, and a build
        order builds — neither gets a definition/recipe instead. */
     if (/^\s*(please\s+)?summar/i.test(String(raw || ''))) return null;
+    var spec = specAnswer(raw); if (spec) return spec;
     var h1012 = hourly1012Answer(raw); if (h1012) return h1012;
     var h1312 = hourly1312Answer(raw); if (h1312) return h1312;
     /* 01:12 guard + identity + direct cluster: refusals with lawful
@@ -3931,7 +3989,14 @@
     }
     function composeAnswer(need, kws, pulled) {
       var lines = [];
-      if (/semiconductor/.test(need.toLowerCase()) && /substitut|alternative|replac|instead|without/.test(need.toLowerCase())) {
+      var specText = specAnswer(need) || specAnswer('make ' + need);
+      if (specText) {
+        lines.push(specText);
+        if (pulled.matches && pulled.matches.total) {
+          lines.push('', 'Secondary only — already in the network: ' + pulled.matches.total + ' databases match [' + kws.join(', ') + ']. Closest:');
+          pulled.matches.top.forEach(function (d) { lines.push('- ' + d.name + ' — ' + d.records + ' records (slug: ' + d.slug + ')'); });
+        }
+      } else if (/semiconductor/.test(need.toLowerCase()) && /substitut|alternative|replac|instead|without/.test(need.toLowerCase())) {
         lines.push('Short honest answer: there is no drop-in substitute for a modern semiconductor chip. Nothing else packs billions of fast, cheap switches into a fingernail. What exists are partial substitutes — each replaces one part of the job, with a real limit:');
         SEMICONDUCTOR_SUBSTITUTES.forEach(function (o, i) {
           lines.push((i+1) + '. ' + o[0] + ' — replaces: ' + o[1] + '. Honest limit: ' + o[2] + '.');
@@ -3995,7 +4060,7 @@
         /* On-device answers first: capital/joke/translate/summarize/
            compound interest never become a database-match dump. */
         var mathExpr0 = t.replace(/^(what is|whats|calculate|compute|solve|how much is)\s+/,'').replace(/\?+$/,'').trim();
-        if (/what is my (dog|cat|pet|favorite|sister|brother|mother|father|mom|dad|wife|husband|daughter|son|friend)|my favou?rite \w+ is|my (dog|cat|pet) is named|my (sister|brother|mother|father|mom|dad|wife|husband|daughter|son|friend)(?: s)? (?:name )?is/.test(t) || directAnswer(raw) || /\b(build|make|create|generate|design)\b[^.]*\b(tip calculator|calculator for tips?|calculator for (a )?mortgage|mortgage calculator|calculator for bmi|bmi calculator)\b/.test(t) ||
+        if (/what is my (dog|cat|pet|favorite|sister|brother|mother|father|mom|dad|wife|husband|daughter|son|friend)|my favou?rite \w+ is|my (dog|cat|pet) is named|my (sister|brother|mother|father|mom|dad|wife|husband|daughter|son|friend)(?: s)? (?:name )?is/.test(t) || directAnswer(raw) || specAnswer(raw) || /\b(build|make|create|generate|design)\b[^.]*\b(tip calculator|calculator for tips?|calculator for (a )?mortgage|mortgage calculator|calculator for bmi|bmi calculator)\b/.test(t) ||
             /\b(build|make|create|generate|design)\b[^.]*\bwebsite\b/.test(t) ||
             /\b(build|make|create|generate|design|play|start)\b[^.]*\b(word\s+guess(?:ing)?|guess(?:ing)?\s+(?:a\s+|the\s+)?word|hangman)\b/.test(t) ||
             (state.wordGame && (/^[a-z]{1,15}\.?$/.test(t) || /\b(give up|reveal|hint)\b/.test(t))) ||
@@ -4064,7 +4129,7 @@
   var api = { createBrain: createBrain, DEFS: DEFS, lev: lev, fuzzyHas: fuzzyHas, fuzzyDef: fuzzyDef,
               version: '2.0.1', PRIVACY_LINE: PRIVACY_LINE, URLS: URLS,
               SEMICONDUCTOR_SUBSTITUTES: SEMICONDUCTOR_SUBSTITUTES, SUBJECT_PROFILE: SUBJECT_PROFILE, subjectRouteNote: subjectRouteNote, shapeMathAnswer: shapeMathAnswer,
-              matchDatabases: matchDatabases, directAnswer: directAnswer, scrubText: scrubText, keywordsOf: keywordsOf, _resetIndexCache: function () { indexCache = null; }, author: 'Anonymous of Peace', definitions: Object.keys(DEFS) };
+              matchDatabases: matchDatabases, directAnswer: directAnswer, specAnswer: specAnswer, specSubject: specSubject, scrubText: scrubText, keywordsOf: keywordsOf, _resetIndexCache: function () { indexCache = null; }, author: 'Anonymous of Peace', definitions: Object.keys(DEFS) };
   if (typeof module !== 'undefined' && module.exports) module.exports = api;
   global.SingularityBrain = api;
 })(typeof window !== 'undefined' ? window : globalThis);

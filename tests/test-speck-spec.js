@@ -1,0 +1,22 @@
+/* Justin phone 2026-12-22: Make cup speck -> full spec, not db list */
+const fs=require('fs'),path=require('path');
+let pass=0,fail=0;const ok=(n,c)=>{c?pass++:(fail++,console.log('FAIL',n))};
+const Brain=require('../brain.js');
+const cup=Brain.createBrain().ask('Make cup speck');
+ok('cup full spec head',/FULL SPECIFICATION — Cup/.test(cup));
+ok('cup capacity+dimensions',/350 ml/.test(cup)&&/height 100 mm/.test(cup)&&/84 mm/.test(cup));
+ok('cup materials+manufacturing',/stoneware/.test(cup)&&/Manufacturing/.test(cup)&&/slip-casting/.test(cup));
+ok('cup tests+safety',/Quality tests/.test(cup)&&/leak test/.test(cup)&&/lead-free/.test(cup));
+ok('cup not db dump first',!/Already in the network/.test(cup.split('\n')[0])&&cup.indexOf('FULL SPECIFICATION')<cup.indexOf('databases match')||!/databases match/.test(cup));
+for(const q of ['Make a chair spec','spec for a wooden table','Build bicycle specification','Make app speck','Give me a mug specs']){
+  const r=Brain.createBrain().ask(q);
+  ok(q+' full spec',/FULL SPECIFICATION/.test(r)&&/Purpose/.test(r)&&/(Tests|Quality tests|acceptance)/i.test(r));
+}
+ok('non-spec unchanged',!/FULL SPECIFICATION/.test(Brain.createBrain().ask('Make cup')));
+const app=fs.readFileSync(path.join(__dirname,'..','app.js'),'utf8');
+ok('app spec bypasses generic build',/speck\|spec/.test(app));
+(async()=>{
+  const r=await Brain.createBrain().replyAsync('Make cup speck',{fetchFn:()=>Promise.reject(new Error('offline'))});
+  ok('async cup spec',/FULL SPECIFICATION — Cup/.test(r.text)&&/350 ml/.test(r.text));
+  console.log(`speck-spec: ${pass} pass, ${fail} fail`);process.exit(fail?1:0);
+})();

@@ -31,6 +31,8 @@
     /* Subject answer beats generic package build: the brain delivers
        the semiconductor alternatives + package itself. */
     if (/semiconductor/.test(t) && /substitut|alternative|replac/.test(t)) return false;
+    /* Full spec order beats generic build: brain delivers the spec. */
+    if (/\b(speck|spec|specs|specification|specifications)\b/.test(t)) return false;
     if (fixesCore && /\b(research|investigate|sources?|cite|evidence)\b/.test(t)) return true;
     if (/^(make it|test everything|fix (it|what failed))\b/.test(t) && masterAI.state().lastProject) return true;
     return /\b(build|make|create|generate|design)\b[^.]*\b(website|web site|app|package|zip)\b/.test(t) ||
