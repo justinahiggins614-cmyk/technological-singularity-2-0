@@ -20,9 +20,11 @@
      config only). Tool/build intents execute locally; existing brain/Q&A
      keep everything else. Cloud/WebGPU/Ollama code-ready, not deployed. */
   var masterAI = window.MasterAI ? window.MasterAI.createMasterAI({ name: 'Singularity Master AI', subject: 'ecosystem', seed: 'signature-seed-v1' }) : null;
+  var fixesCore = window.SignatureCore ? new window.SignatureCore.Brain({}) : null; window.__fixesCore = fixesCore;
   function masterIntent(v) {
     var t = String(v).toLowerCase();
     if (!masterAI) return false;
+    if (fixesCore && /\b(research|investigate|sources?|cite|evidence)\b/.test(t)) return true;
     if (/^(make it|test everything|fix (it|what failed))\b/.test(t) && masterAI.state().lastProject) return true;
     return /\b(build|make|create|generate|design)\b[^.]*\b(website|web site|app|package|zip)\b/.test(t) ||
       /\d+(?:\.\d+)?\s*(km|kilometers?|miles?|mi|kg|kilograms?|lb|lbs|pounds?|celsius|fahrenheit|meters?|feet|ft)\s+(?:to|in)\s+\w+/.test(t) ||
@@ -32,6 +34,7 @@
       /\b(webgpu|ollama)\b/.test(t) || /my favou?rite \w+ is/.test(t) || /what is my favou?rite/.test(t);
   }
   function masterReply(v) {
+    if (fixesCore && /\b(research|investigate|sources?|cite|evidence)\b/i.test(v)) { return fixesCore.answer(v).then(function(r){return {text:r.text,kind:r.kind||'research',artifact:null,engineLabel:'Engine: Required-Fixes core (identical Signature) — research citations, layer labelled; cloud not deployed'};}); }
     var r = masterAI.reply(v);
     var res = { text: r.text, kind: r.kind, artifact: null, engineLabel: 'Engine: MasterAI local tools (identical Signature engine) — executed on this device; cloud/WebGPU/Ollama code-ready, not deployed' };
     if (r.artifact) res.artifact = { title: r.artifact.title, need: r.artifact.title,

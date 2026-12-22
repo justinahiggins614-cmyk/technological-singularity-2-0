@@ -1,0 +1,2 @@
+const c=require('../required-fixes-core.js');let p=0,f=0;const ok=(n,v)=>{v?p++:(f++,console.log('FAIL',n))};
+(async()=>{const b=new c.Brain({});let r=await b.answer('what is recursve');ok('typo',/recursive/i.test(r.text));r=await b.answer('my instrument is cello');r=await b.answer('what is my instrument');ok('context',/cello/.test(r.text));r=await b.answer('12*8');ok('calc',/96/.test(r.text)&&r.layer==='calculation');ok('tools',!!c.TOOLS.calculator&&!!c.TOOLS.research);console.log(`required-fixes ${p} pass ${f} fail`);process.exit(f?1:0)})();

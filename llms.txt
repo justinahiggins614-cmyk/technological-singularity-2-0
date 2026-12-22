@@ -34,3 +34,5 @@ Q&A API: https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/
 Singularity Q&A: https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/qa/singularity.json
 ELF Q&A (plain text): https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/qa/elf.txt
 Snapshot (verified 2026-12-21): 88,336 databases (main and live-shell match), 92,247 websites (main), 15,215,211 records (main).
+
+Required Fixes phases1-4 wired: required-fixes-core.js identical Singularity2+Signature AI, research citations, tool registry, builder Node honest, cloud not deployed.
