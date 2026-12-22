@@ -600,6 +600,61 @@ function mockFetch(calls, opts) {
   ok('checker1912: ecosystem.json classic null + note on 2.0-only sites', ecoJson.sites.filter(s => s.classic === null && /2\.0 only/.test(s.classic_note || '')).length === 4 && ecoJson.sites.every(s => !s.classic || s.classic !== s.two));
   const accTxt = fs.readFileSync(path.join(V2, 'accessible.txt'), 'utf8');
   ok('checker1812: accessible.txt consistent snapshot + full plain URLs', /verified 2026-12-21/.test(accTxt) && /88,336 \(main and live-shell match/.test(accTxt) && accTxt.includes('https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/accessible.txt') && !/Main 2\.0 page: index\.html/.test(accTxt), accTxt.slice(0,300));
+  /* 00:12 stress: 13 non-pass exact prompts + generalization families */
+  const direct0012 = [
+    ['what is a hedgehog', /^A hedgehog is a small spiny mammal/, /rolls into a tight ball/],
+    ['waht is a hedgheog', /read that as "hedgehog"/, /spiny mammal/],
+    ['what is a squirrel', /^A squirrel is a small-to-medium rodent/, /bushy tail/],
+    ['how does a dishwasher clean dishes', /^A dishwasher cleans dishes by spraying hot water/, /spray arms/],
+    ['how does a washing machine clean clothes', /^A washing machine cleans clothes/, /detergent/],
+    ['how does a vacuum cleaner work', /^A vacuum cleaner works by making a pressure difference/, /nozzle/],
+    ["who wrote Alice's Adventures in Wonderland", /^Lewis Carroll wrote/, /1865/],
+    ['who wrote Frankenstein', /^Mary Shelley wrote Frankenstein/, /1818/],
+    ['who is the author of Dracula', /^Bram Stoker wrote Dracula/, /1897/],
+    ['how do I jump start a car safely', /^How to jump start a car safely, step by step:/, /engine block/],
+    ['what year did the Berlin Wall fall', /^The Berlin Wall fell on November 9, 1989/, /reunified/],
+    ['when did the Titanic sink', /^The Titanic sank on April 15, 1912/, /iceberg/],
+    ['what should I pack for a winter camping trip', /^Here is a winter camping packing list/, /sleeping bag rated/],
+    ['what should I pack for a beach trip', /^Here is a beach trip packing list/, /sunscreen/],
+    ['I feel stressed, what can I do to relax', /sorry you feel stressed/, /Breathe slow/],
+    ['how can I relax', /Breathe slow for two minutes/, /Shrink the pile/],
+    ['make me a study plan for learning Spanish in 30 days', /^Here is a 30-day study plan for learning Spanish/, /Days 1-10/],
+    ['make me a study plan for learning French in 14 days', /^Here is a 14-day study plan for learning French/, /French words/]
+  ];
+  for (const [q, head, body] of direct0012) {
+    r = await Brain.createBrain().replyAsync(q, off);
+    ok('direct0012: ' + q, head.test(r.text) && body.test(r.text) && noDump(r.text), r.text.slice(0,200));
+  }
+  r = await Brain.createBrain().replyAsync('make me a study plan for learning Spanish in 30 days', off);
+  ok('direct0012: Spanish plan uses subject+days, no re-ask', /Spanish/.test(r.text) && /30-day/.test(r.text) && /day 30/.test(r.text) && !/Tell me the subject/.test(r.text), r.text.slice(0,300));
+  r = await Brain.createBrain().replyAsync('build me a website for a dog grooming business', off);
+  ok('direct0012: dog grooming website sections/copy in answer', /^Built — here is your website for a dog grooming business/.test(r.text) && /SERVICES/.test(r.text) && /Full groom/.test(r.text) && /BOOK \/ CONTACT/.test(r.text) && !!r.artifact && noDump(r.text), r.text.slice(0,300));
+  r = await Brain.createBrain().replyAsync('build me a website for a plumbing business', off);
+  ok('direct0012: business website generalizes (plumbing)', /^Built — here is your website for a plumbing business/.test(r.text) && /Leak repair/.test(r.text) && noDump(r.text), r.text.slice(0,300));
+  const gameBrain = Brain.createBrain();
+  r = await gameBrain.replyAsync('build a game where you guess a number', off);
+  ok('direct0012: guess-number game playable + code', /^Built — here is a guess-the-number game, playable/.test(r.text) && /between 1 and 100/.test(r.text) && /function guess\(n\)/.test(r.text) && !!r.artifact && noDump(r.text), r.text.slice(0,300));
+  r = await gameBrain.replyAsync('50', off);
+  ok('direct0012: in-chat guess answered higher/lower/correct', /^(Higher|Lower) than 50|Correct!/.test(r.text), r.text);
+  r = await gameBrain.replyAsync('give up', off);
+  ok('direct0012: give up reveals number or already won', /The number was \d+|play again/.test(r.text), r.text);
+  r = await Brain.createBrain().replyAsync('build a database of volcanoes', off);
+  ok('direct0012: volcanoes real seed records like owls', /^Built — here is your database of volcanoes/.test(r.text) && /DATABASE OF VOLCANOES/.test(r.text) && /Mount Etna/.test(r.text) && /Mount Vesuvius/.test(r.text) && /Kilauea/.test(r.text) && !/\[first volcano/.test(r.text) && !!r.artifact, r.text.slice(0,300));
+  r = await Brain.createBrain().replyAsync('build a database of planets', off);
+  ok('direct0012: seed database generalizes (planets)', /DATABASE OF PLANETS/.test(r.text) && /Jupiter/.test(r.text) && !/\[first planet/.test(r.text), r.text.slice(0,300));
+  r = await Brain.createBrain().replyAsync('what is 240 divided by 16', off);
+  ok('direct0012: 240/16=15 no invented money', /240 ÷ 16 = 15/.test(r.text) && !/\$/.test(r.text) && !/each/.test(r.text), r.text);
+  r = await Brain.createBrain().replyAsync('what is 100 divided by 4', off);
+  ok('direct0012: plain division generalizes, no $', /100 ÷ 4 = 25/.test(r.text) && !/\$/.test(r.text), r.text);
+  r = await Brain.createBrain().replyAsync('split $100 between 4 people', off);
+  ok('direct0012: money split keeps $ each', /\$100 ÷ 4 = \$25 each/.test(r.text), r.text);
+  /* checker0012 gap4: completion root + FINAL-REPORT full Signature Math, api signature_math */
+  const SM0012 = "Signature Math — deterministic, proven by executed tests. It either works or it doesn't. Test it. No claim of consciousness or self-awareness is made.";
+  for (const f of ['completion/index.html','completion/FINAL-REPORT.txt','completion/REPORT.txt','completion/ROUND2-REPORT.txt','completion/SIGNATURE-SEED.txt','completion/signature-seed.html']) {
+    ok('checker0012 full Signature Math: ' + f, read(f).includes(SM0012), f);
+  }
+  ok('checker0012 completion api signature_math', JSON.parse(read('completion/api.json')).signature_math === SM0012);
+  ok('checker0012 FINAL-REPORT dated test count 2026-12-22', /tests pass \(2026-12-22/.test(read('completion/FINAL-REPORT.txt')), read('completion/FINAL-REPORT.txt').slice(0,400));
   console.log(`\nTOTAL: ${pass} passed, ${fail} failed, ${pass + fail} checks`);
   if (fails.length) { console.log('FAILURES:\n' + fails.join('\n')); process.exit(1); }
 })().catch(e => { console.error('HARNESS ERROR', e); process.exit(1); });

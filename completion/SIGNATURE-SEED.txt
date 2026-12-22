@@ -6,7 +6,7 @@ The Signature Seed is a deterministic identity seed: a named input string bound
 to the Signature (Anonymous of Peace) that reproducibly derives identifiers,
 ordering, and generated-record identity across the ecosystem. Same seed + same
 generator version = same output, on any machine, any AI model, forever.
-Signature Math — deterministic, proven by executed tests. It either works or it doesn't. Test it.
+Signature Math — deterministic, proven by executed tests. It either works or it doesn't. Test it. No claim of consciousness or self-awareness is made.
 
 DETERMINISTIC (proven by test vectors below)
 - Identity derivation: SHA-256("Anonymous of Peace|" + seed) hex digest.

@@ -1,6 +1,6 @@
 SINGULARITY 2.0 ROUND 2 REPAIR + Q&A DATABASES + MARKETING FIRST SCREEN
 2026-12-21. By Anonymous of Peace. Free to use.
-Signature Math — deterministic, proven by executed tests. It either works or it doesn't. Test it.
+Signature Math — deterministic, proven by executed tests. It either works or it doesn't. Test it. No claim of consciousness or self-awareness is made.
 
 TESTS (all executed, all pass)
 - tests/test-v2.js: 253/253

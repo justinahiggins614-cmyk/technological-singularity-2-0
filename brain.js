@@ -646,7 +646,9 @@
     if ((m = t.match(/(?:split|divide|share)\s+\$?\s*(\d+(?:\.\d+)?)\b[^.]*?\b(?:between|among|by)\s+(\d+(?:\.\d+)?)/)) ||
         (m = t.match(/\$?\s*(\d+(?:\.\d+)?)\s*(?:dollars?\s*)?(?:bill|total|check)?\s*(?:split|divided|shared)\s+(?:between|among|by)\s+(\d+(?:\.\d+)?)\s*(?:people|persons|friends|ways)?/))) {
       var per = parseFloat(m[1]) / parseFloat(m[2]);
-      return 'Worked out: ' + moneyFmt(parseFloat(m[1])) + ' ÷ ' + m[2] + ' = ' + moneyFmt(per) + ' each.';
+      if (/\$|dollars?|bill|check|people|persons|friends|each|split|share/.test(t))
+        return 'Worked out: ' + moneyFmt(parseFloat(m[1])) + ' ÷ ' + m[2] + ' = ' + moneyFmt(per) + ' each.';
+      return 'Worked out: ' + m[1] + ' ÷ ' + m[2] + ' = ' + fmt(per) + '.';
     }
     if ((m = t.match(/(?:have|had|start(?:ed)? with)\s+\$?\s*(\d+(?:\.\d+)?)\b[^.]*?\b(?:spend|spent|buy|bought|pay|paid|give|gave|lose|lost|use|used|eat|ate)\b[^.]*?\$?\s*(\d+(?:\.\d+)?)\b[^.]*\b(left|remain|remaining|change)\b/))) {
       var h3 = parseFloat(m[1]), s3 = parseFloat(m[2]);
@@ -1017,6 +1019,27 @@
     if (/\bmicrowave\b/.test(t) && /\b(heat|hot|work|cook|warm|how|why)\b/.test(t)) {
       return 'A microwave heats food with radio waves (about 2.45 GHz) that make water molecules in the food wiggle very fast. That molecular motion is heat, so the food warms from within the outer layer or two inward — which is why microwaved food can be steaming outside and cold in the middle, and why dry foods heat poorly. The oven walls and air stay comparatively cool because the waves mostly pass through glass, ceramic, and plastic and are absorbed by water, fats, and sugars. Metal reflects the waves, which is why metal in a microwave can spark. Stirring or letting food stand lets heat spread evenly.';
     }
+    /* 00:12 appliance family: how a household machine works, direct */
+    if (/\bdishwasher\b/.test(t) && /\b(clean|wash|work|how|why)\b/.test(t)) {
+      return 'A dishwasher cleans dishes by spraying hot water, not by scrubbing. Here is the cycle: ' +
+        '1) Fill and heat: it takes in water and heats it to about 120-140°F (49-60°C), which melts grease and helps detergent work. ' +
+        '2) Wash: a pump pushes the hot, detergent-loaded water through spinning spray arms, jetting it at the dishes from below and above; the detergent breaks down food soil and keeps it suspended so it rinses away instead of redepositing. ' +
+        '3) Drain and rinse: the dirty water is pumped out (through a filter that traps food bits), fresh hot water sprays again to rinse off detergent and loosened soil, sometimes with rinse aid so water sheets off instead of spotting. ' +
+        '4) Dry: the heat stored in the dishes and tub evaporates the remaining water; some models add a fan or a heated dry element. ' +
+        'That is why loading matters: dishes must face the spray and not nest inside each other, big food scraps should be scraped off first, and only dishwasher-safe items go in — the heat and detergent are hard on wood, cast iron, and delicate glass.';
+    }
+    if (/\b(washing machine|laundry machine|washer)\b/.test(t) && /\b(clean|wash|work|how|clothes)\b/.test(t) && !/\bdish/.test(t)) {
+      return 'A washing machine cleans clothes with water, detergent, and motion. It fills with water, dissolves detergent, then agitates or tumbles the load so the soapy water is forced through the fabric; detergent molecules surround dirt and oils and lift them off the fibers into the water. It drains that dirty water, refills with clean water to rinse the detergent and soil away, then spins the drum fast so centrifugal force throws most of the remaining water out of the clothes. Hotter water and longer agitation clean harder but are rougher on fabrics and colors, which is why delicates get cold, gentle cycles.';
+    }
+    if (/\b(clothes dryer|tumble dryer|dryer)\b/.test(t) && /\b(dry|work|how|clothes)\b/.test(t)) {
+      return 'A clothes dryer dries by tumbling clothes in hot air. A heating element (electric) or gas burner heats air, a fan blows it through the rotating drum, and the warm air evaporates water from the fabric while the tumbling keeps items separated so air reaches all of them. The moist air is vented outside (or condensed in ventless models), and a lint filter catches fibers — clean it every load, because lint buildup is both a drying problem and a fire risk. Sensors or a timer stop the cycle when the load is dry; over-drying wastes energy and wears fabric.';
+    }
+    if (/\bvacuum( cleaner)?\b/.test(t) && /\b(work|how|clean|pick up|suck)\b/.test(t)) {
+      return 'A vacuum cleaner works by making a pressure difference. A motor spins a fan that pushes air out of the machine, lowering the air pressure inside; the higher-pressure room air then rushes in through the nozzle, and that moving air carries dust and debris with it. The dirt is trapped by a bag, a filter, or a cyclone that spins it out of the airflow, while the cleaned air exits through an exhaust filter. Brushes and beater bars loosen dirt from carpet pile so the airflow can lift it. Suction drops when the bag or filter clogs or a hose leaks, because less air can move.';
+    }
+    if (/\b(air conditioner|air conditioning|ac unit)\b/.test(t) && /\b(cool|work|how)\b/.test(t)) {
+      return 'An air conditioner cools a room the same way a refrigerator cools food: it moves heat, it does not make cold. Refrigerant evaporates in indoor coils, absorbing heat from room air blown over them (which also wrings moisture out of the air, hence the drip drain). A compressor squeezes that refrigerant gas and sends it to outdoor coils, where a fan blows the heat away outside as the refrigerant condenses back to liquid. Then it expands, cools, and repeats. That is why the outdoor unit blows hot air and why the system needs airflow on both sides to work.';
+    }
     if (/\b(ocean|sea|seawater)\b/.test(t) && /\b(salty|salt)\b/.test(t)) {
       return 'The ocean is salty because rivers have carried dissolved minerals into it for billions of years. Rainwater is slightly acidic, so as it flows over rocks it dissolves tiny amounts of salts — mainly sodium and chloride, which together make table salt — and rivers deliver them to the sea. When ocean water evaporates to form clouds and rain, the salt stays behind, so it concentrates over time. Undersea volcanoes and hydrothermal vents add more dissolved minerals. The ocean is about 3.5% salt by weight; it does not keep getting saltier forever because salt is also removed when it is buried in seafloor sediments and when sea spray carries it onto land.';
     }
@@ -1036,6 +1059,37 @@
         'Honest limit: general fitness information, not medical advice. Sharp pain, chest pain, or dizziness means stop; if you have a heart condition, joint problems, or have been inactive for years, check with a clinician first. Tell me your equipment, days per week, and any sore joints and I will adjust the plan exactly.';
     }
     if (/\bstudy plan\b|\bplan\b[^.]*\bstudy/.test(t) && !/\b(database|website|app)\b/.test(t)) {
+      /* Use the subject and duration actually given (Spanish in 30 days
+         gets a Spanish 30-day schedule, never a generic exam plan that
+         asks for the subject already stated). */
+      var daysM = t.match(/(\d+)\s*(days?|weeks?|months?)\b/);
+      var totalDays = daysM ? parseInt(daysM[1], 10) * (/week/.test(daysM[2]) ? 7 : /month/.test(daysM[2]) ? 30 : 1) : null;
+      var subjM = t.match(/(?:learning|learn|studying)\s+([a-z][a-z ]*?)(?:\s+in\s+\d|\s+for\s+\d|\s+over\s+\d|$)/) ||
+                  t.match(/study plan\s+for\s+(?:learning\s+|learn\s+|studying\s+)?([a-z][a-z ]*?)(?:\s+in\s+\d|\s+for\s+\d|\s+over\s+\d|$)/);
+      var subject = subjM ? subjM[1].trim().replace(/\s+(in|for|over)$/, '') : null;
+      if (subject && /^(a|an|the|my|me|exam|test|school)$/.test(subject)) subject = null;
+      if (subject || totalDays) {
+        var subjLabel = subject ? cap(subject) : 'your subject';
+        var isLang = subject && /\b(spanish|french|german|italian|portuguese|japanese|chinese|korean|arabic|russian|hindi|dutch|latin|greek|mandarin|cantonese|vietnamese|thai|polish|turkish|swedish|norwegian|danish|finnish|hebrew|persian|urdu|bengali|tamil|telugu|indonesian|ukrainian)\b/.test(subject);
+        var d1 = totalDays ? Math.max(1, Math.round(totalDays / 3)) : null;
+        var d2 = totalDays ? Math.max(d1 + 1, Math.round(totalDays * 2 / 3)) : null;
+        var when = function (a, b) { return totalDays ? 'Days ' + a + '-' + b : 'Phase'; };
+        var head = 'Here is a ' + (totalDays ? totalDays + '-day ' : '') + 'study plan for ' +
+          (isLang ? 'learning ' : '') + subjLabel + (totalDays ? ', built on the ' + totalDays + ' days you gave' : '') + ':\n';
+        var phases = isLang ? [
+          when(1, d1) + ' — sounds and survival core: learn the pronunciation rules and the 300 most common ' + subjLabel + ' words, greetings, numbers, and how to introduce yourself, ask directions, order food, and say you do not understand. Speak out loud from day one; 15 minutes of listening daily (slow, clear ' + subjLabel + ') even before you understand it all.',
+          when(d1 + 1, d2) + ' — build sentences: present-tense verbs (the 20 most used), question words, negation, and connectors (and, but, because, then). Grow vocabulary to about 800 words with spaced repetition. Write 5 sentences about your day every day and read them aloud; hold a 5-minute conversation (partner, tutor, or talking to yourself) at least every other day.',
+          when(d2 + 1, totalDays || 0) + ' — use it for real: past and future tenses, the phrases for your actual goal (travel, work, family), listening at natural speed, and reading short texts. Aim for 15-30 minute conversations; note every word you reach for and cannot find, and learn exactly those next.'
+        ] : [
+          when(1, d1) + ' — foundations: list every ' + subjLabel + ' topic, mark each red (shaky), yellow (okay), green (solid), and work the reds first, easiest red first for momentum. Learn the core definitions and one worked example per topic.',
+          when(d1 + 1, d2) + ' — depth and practice: harder problems and mixed-topic sets, closed-book recall (retrieval practice) instead of re-reading, and teach each idea out loud in plain words; where your explanation stalls is exactly what to restudy.',
+          when(d2 + 1, totalDays || 0) + ' — test conditions: timed practice under exam-like conditions, review every miss the same day, revisit topics on a spaced schedule (after 1 day, 3 days, a week), and taper to light review plus sleep the final day.'
+        ];
+        return head + phases.map(function (x, n) { return (n + 1) + '. ' + x; }).join('\n') + '\n' +
+          'Daily routine that makes it stick: ' + (isLang ? '30-45 minutes split as 10 new words (spaced repetition), 15 speaking/listening, 10 writing or grammar, 5 reviewing yesterday' : 'focused blocks of 25 minutes studying, 5 minutes break; phone in another room; end each block by writing what you remember without looking') + '. ' +
+          'Milestones: by day ' + (d1 || '?') + ' the basics should feel familiar, by day ' + (d2 || '?') + ' you should handle the middle material without notes, and on day ' + (totalDays || 'the last day') + ' test yourself end to end and list what is still red — that list is the next plan. ' +
+          'Tell me your hours per day and your goal' + (isLang ? ' (travel, conversation, exam)' : '') + ' and I will tune the daily load exactly.';
+      }
       return 'Here is a study plan that works, step by step:\n' +
         '1. List every topic to cover and mark each red (shaky), yellow (okay), or green (solid). Spend most time on reds.\n' +
         '2. Work in focused blocks: 25 minutes studying, 5 minutes break; after 4 blocks take 20-30 minutes off. Phone in another room during blocks.\n' +
@@ -1077,9 +1131,57 @@
       'to kill a mockingbird': 'Harper Lee wrote To Kill a Mockingbird (published 1960).',
       '1984': 'George Orwell wrote 1984 (published 1949).',
       'the odyssey': 'The Odyssey is attributed to Homer, the ancient Greek poet.',
-      'the iliad': 'The Iliad is attributed to Homer, the ancient Greek poet.'
+      'the iliad': 'The Iliad is attributed to Homer, the ancient Greek poet.',
+      'alice s adventures in wonderland': 'Lewis Carroll wrote Alice\u2019s Adventures in Wonderland (published 1865). Lewis Carroll was the pen name of Charles Lutwidge Dodgson, an Oxford mathematician.',
+      'alice adventures in wonderland': 'Lewis Carroll wrote Alice\u2019s Adventures in Wonderland (published 1865). Lewis Carroll was the pen name of Charles Lutwidge Dodgson, an Oxford mathematician.',
+      'alice in wonderland': 'Lewis Carroll wrote Alice\u2019s Adventures in Wonderland (published 1865), the book usually shortened to Alice in Wonderland. Lewis Carroll was the pen name of Charles Lutwidge Dodgson.',
+      'through the looking glass': 'Lewis Carroll wrote Through the Looking-Glass (published 1871), the sequel to Alice\u2019s Adventures in Wonderland.',
+      'jane eyre': 'Charlotte Bronte wrote Jane Eyre (published 1847, under the pen name Currer Bell).',
+      'wuthering heights': 'Emily Bronte wrote Wuthering Heights (published 1847, under the pen name Ellis Bell).',
+      'great expectations': 'Charles Dickens wrote Great Expectations (published 1861).',
+      'oliver twist': 'Charles Dickens wrote Oliver Twist (published 1838).',
+      'a tale of two cities': 'Charles Dickens wrote A Tale of Two Cities (published 1859).',
+      'tale of two cities': 'Charles Dickens wrote A Tale of Two Cities (published 1859).',
+      'adventures of huckleberry finn': 'Mark Twain wrote Adventures of Huckleberry Finn (published 1884).',
+      'huckleberry finn': 'Mark Twain wrote Adventures of Huckleberry Finn (published 1884).',
+      'adventures of tom sawyer': 'Mark Twain wrote The Adventures of Tom Sawyer (published 1876).',
+      'tom sawyer': 'Mark Twain wrote The Adventures of Tom Sawyer (published 1876).',
+      'treasure island': 'Robert Louis Stevenson wrote Treasure Island (published 1883).',
+      'dracula': 'Bram Stoker wrote Dracula (published 1897).',
+      'frankenstein': 'Mary Shelley wrote Frankenstein (published 1818).',
+      'sherlock holmes': 'Arthur Conan Doyle created Sherlock Holmes, first appearing in A Study in Scarlet (1887).',
+      'the hobbit': 'J. R. R. Tolkien wrote The Hobbit (published 1937).',
+      'hobbit': 'J. R. R. Tolkien wrote The Hobbit (published 1937).',
+      'the lord of the rings': 'J. R. R. Tolkien wrote The Lord of the Rings (published 1954-55).',
+      'lord of the rings': 'J. R. R. Tolkien wrote The Lord of the Rings (published 1954-55).',
+      'harry potter': 'J. K. Rowling wrote the Harry Potter series (first book, Harry Potter and the Philosopher\u2019s Stone, published 1997).',
+      'charlotte s web': 'E. B. White wrote Charlotte\u2019s Web (published 1952).',
+      'the cat in the hat': 'Dr. Seuss (Theodor Geisel) wrote The Cat in the Hat (published 1957).',
+      'war and peace': 'Leo Tolstoy wrote War and Peace (published 1869).',
+      'crime and punishment': 'Fyodor Dostoevsky wrote Crime and Punishment (published 1866).',
+      'les miserables': 'Victor Hugo wrote Les Miserables (published 1862).',
+      'the count of monte cristo': 'Alexandre Dumas wrote The Count of Monte Cristo (published 1844).',
+      'little women': 'Louisa May Alcott wrote Little Women (published 1868).',
+      'anne of green gables': 'L. M. Montgomery wrote Anne of Green Gables (published 1908).',
+      'the wonderful wizard of oz': 'L. Frank Baum wrote The Wonderful Wizard of Oz (published 1900).',
+      'the wizard of oz': 'L. Frank Baum wrote The Wonderful Wizard of Oz (published 1900).',
+      'peter pan': 'J. M. Barrie wrote Peter Pan (play 1904, novel 1911).',
+      'winnie the pooh': 'A. A. Milne wrote Winnie-the-Pooh (published 1926).',
+      'the chronicles of narnia': 'C. S. Lewis wrote The Chronicles of Narnia (published 1950-56).',
+      'brave new world': 'Aldous Huxley wrote Brave New World (published 1932).',
+      'animal farm': 'George Orwell wrote Animal Farm (published 1945).',
+      'the catcher in the rye': 'J. D. Salinger wrote The Catcher in the Rye (published 1951).',
+      'the grapes of wrath': 'John Steinbeck wrote The Grapes of Wrath (published 1939).',
+      'of mice and men': 'John Steinbeck wrote Of Mice and Men (published 1937).',
+      'emma': 'Jane Austen wrote Emma (published 1815).',
+      'sense and sensibility': 'Jane Austen wrote Sense and Sensibility (published 1811).',
+      'the picture of dorian gray': 'Oscar Wilde wrote The Picture of Dorian Gray (published 1890).',
+      'the scarlet letter': 'Nathaniel Hawthorne wrote The Scarlet Letter (published 1850).',
+      'don quixote': 'Miguel de Cervantes wrote Don Quixote (published 1605 and 1615).',
+      'the little prince': 'Antoine de Saint-Exupery wrote The Little Prince (published 1943).',
+      'the bible': 'The Bible is a collection of books by many authors over many centuries; it has no single human author.'
     };
-    if ((m = t.match(/who (?:wrote|authored)\s+(?:the\s+)?(.+?)\??$/))) {
+    if ((m = t.match(/who (?:wrote|authored)\s+(?:the\s+)?(.+?)\??$/)) || (m = t.match(/who is the author of\s+(?:the\s+)?(.+?)\??$/))) {
       var workKey = m[1].trim().replace(/\s+/g, ' ');
       if (WHO_WROTE[workKey]) return WHO_WROTE[workKey];
     }
@@ -1089,6 +1191,62 @@
     }
     if (/\bworld war (i|1|one)\b|\bwwi\b|\bww1\b/.test(t) && /\b(end|ended|finish|over)\b/.test(t)) {
       return 'World War I ended with the armistice of November 11, 1918 (the Treaty of Versailles followed in 1919).';
+    }
+    /* 00:12 history-year family: what year/when did X, curated facts */
+    if (/\b(what year|when|what date|in what year)\b/.test(t)) {
+      var EVENTS = [
+        [/berlin wall/, /\b(built|build|erected|went up|constructed)\b/.test(t)
+          ? 'The Berlin Wall was built starting August 13, 1961, by East Germany to stop people fleeing to West Berlin. It stood for 28 years.'
+          : 'The Berlin Wall fell on November 9, 1989. After weeks of mass protests and an East German announcement that travel restrictions were lifted, crowds gathered at the checkpoints and border guards let people through; Berliners climbed the wall that night, and it was demolished over the following months. Germany reunified the next year, on October 3, 1990.'],
+        [/titanic/, 'The Titanic sank on April 15, 1912, after striking an iceberg late on April 14 during her maiden voyage from Southampton to New York. About 1,500 people died.'],
+        [/cold war/, 'The Cold War ended in 1991: the Berlin Wall fell in 1989, Germany reunified in 1990, and the Soviet Union dissolved on December 26, 1991, which is the date usually given for the end.'],
+        [/soviet union|ussr/, 'The Soviet Union dissolved on December 26, 1991, when its remaining republics became independent states.'],
+        [/american civil war/, 'The American Civil War ended in 1865: General Lee surrendered at Appomattox on April 9, 1865, and the last Confederate forces surrendered over the following weeks.'],
+        [/declaration of independence/, 'The United States Declaration of Independence was adopted on July 4, 1776, by the Continental Congress in Philadelphia — the date celebrated as Independence Day. Most delegates signed the engrossed copy later, in August 1776.'],
+        [/great depression/, 'The Great Depression began in 1929, with the stock market crash of October 1929 (Black Tuesday, October 29), and lasted through most of the 1930s.'],
+        [/first man|first person|first human/, /space/.test(t)
+          ? 'Yuri Gagarin became the first human in space on April 12, 1961, orbiting Earth once aboard Vostok 1.'
+          : 'Neil Armstrong became the first person to walk on the Moon on July 20, 1969, during Apollo 11.'],
+        [/world trade center|9 11|september 11/, 'The September 11 attacks happened on September 11, 2001, when hijacked planes struck the World Trade Center in New York, the Pentagon, and a field in Pennsylvania.'],
+        [/internet/, 'The internet grew out of ARPANET, whose first message was sent in 1969; the World Wide Web on top of it was invented by Tim Berners-Lee in 1989 and opened to the public in 1991-93.']
+      ];
+      for (var evi = 0; evi < EVENTS.length; evi++) if (EVENTS[evi][0].test(t)) return EVENTS[evi][1];
+    }
+    /* 00:12 relax family: stressed/anxious + what can I do, real steps */
+    if (/\b(relax|calm down|de-?stress|unwind|destress)\b/.test(t) &&
+        /\b(stressed|stress|anxious|anxiety|overwhelmed|tense|how|what|ways|help|can i|tips)\b/.test(t)) {
+      return 'I\u2019m sorry you feel stressed \u2014 here are things that actually help, starting now:\n' +
+        '1. Breathe slow for two minutes: in for 4 counts, out for 6. The longer exhale is the part that tells your nervous system the danger is passing. Repeat until your shoulders drop.\n' +
+        '2. Unclench and move: drop your shoulders, unclench your jaw and fists, then walk \u2014 even 10 minutes outside. Movement burns off stress hormones better than sitting and stewing.\n' +
+        '3. Shrink the pile: write everything weighing on you in a list, then circle the one smallest next step you can do in 10 minutes. Stress shrinks when the problem becomes a list with a first step; I can help you break it down here, on this device.\n' +
+        '4. Basics check: water, food, daylight, sleep. Go easy on caffeine and alcohol, and put the phone/news down for an hour \u2014 doom-scrolling feeds the stress response.\n' +
+        '5. Warmth and quiet: a shower, a cup of tea, stretching, or sitting somewhere green. Small physical comforts are a real signal of safety to the body.\n' +
+        'Honest limit: I am a local brain, not a clinician, and this is general information. If stress is constant, comes with panic, chest pain, or thoughts of harming yourself, please reach a trusted person, a clinician, or local emergency/crisis help right away. Want me to help sort the pile into a list, or would a distraction help more?';
+    }
+    /* 00:12 packing family: what should I pack for X, real list */
+    if (/\b(pack|packing list|bring)\b/.test(t) && /\b(camping|trip|hiking|beach|winter|travel|backpacking|road trip)\b/.test(t)) {
+      var winter = /\bwinter|snow|cold\b/.test(t), camp = /\bcamping|backpacking|tent\b/.test(t);
+      if (camp && winter) return 'Here is a winter camping packing list \u2014 the rule is layers, insulation from the ground, and a dry backup for everything:\n' +
+        'Shelter and sleep: 4-season or sturdy 3-season tent with snow stakes, sleeping bag rated at least 10\u00B0F below the coldest expected night, insulated sleeping pad (R-value 4+, the pad matters as much as the bag), pillow or stuff sack of clothes.\n' +
+        'Clothing (no cotton \u2014 it stays cold when wet): merino or synthetic base layers top and bottom, insulating mid-layer (fleece or puffy jacket), waterproof/windproof shell jacket and pants, warm hat, balaclava or neck gaiter, liner gloves plus insulated mittens, wool socks (2-3 pairs, one kept dry for sleep), insulated waterproof boots, camp shoes if space allows.\n' +
+        'Gear: headlamp with spare batteries (cold drains them \u2014 keep spares in a pocket), stove and fuel that works in cold (white gas or isobutane kept warm), pot, lighter plus waterproof matches, knife, trekking poles with snow baskets, shovel if snow camping.\n' +
+        'Food and water: high-calorie meals plus snacks you can eat with gloves on, insulated bottle, thermos for hot drinks, water filter or purifier (keep it from freezing) or a plan to melt snow.\n' +
+        'Safety and small things: first aid kit, map and compass (phone batteries die fast in cold), whistle, sunscreen and lip balm (snow glare burns), sunglasses or goggles, hand warmers, repair kit, trash bag, toilet paper and trowel.\n' +
+        'Before you go: check the forecast and avalanche conditions if relevant, tell someone your plan and return time, and test your sleep system somewhere safe first. Tell me the expected low temperature and nights out and I will tune the list.';
+      if (camp) return 'Here is a camping packing list:\n' +
+        'Shelter and sleep: tent with stakes and footprint, sleeping bag rated for the expected low, sleeping pad, pillow.\n' +
+        'Clothing: layers (base, warm mid-layer, rain shell), sleep clothes kept dry, hiking socks plus a spare pair, hat, sturdy shoes.\n' +
+        'Gear: headlamp, stove and fuel, lighter, pot and utensils, knife, camp chair if car camping.\n' +
+        'Food and water: meals plus snacks, more water than you think (or a filter), mug and bottle.\n' +
+        'Safety and small things: first aid kit, map, sunscreen, insect repellent, toilet paper and trowel, trash bag, repair tape.\n' +
+        'Tell me car camping or backpacking, how many nights, and the expected weather and I will tune the list.';
+      if (/\bbeach\b/.test(t)) return 'Here is a beach trip packing list: swimsuit (two if you swim daily), towel, sunscreen SPF 30+ and lip balm, hat and sunglasses, sandals plus walking shoes, light layers for evenings, dry bag or zip bags for phone and wallet, water bottle, snacks, a book, aloe or after-sun lotion, and a bag for wet clothes. Tell me how many days and whether you are flying or driving and I will tune it.';
+      return 'Here is a trip packing list that covers most trips:\n' +
+        'Essentials: ID/passport, payment cards plus a little cash, phone and charger, medications in hand luggage.\n' +
+        'Clothing: outfits by day plus one spare, sleepwear, underwear and socks, layers for the forecast, comfortable walking shoes, rain layer.\n' +
+        'Toiletries: toothbrush and toothpaste, deodorant, sunscreen, any prescriptions, small first aid (pain relief, plasters).\n' +
+        'Gear: reusable water bottle, snacks, book or headphones, zip bags for liquids and dirty laundry, small day bag.\n' +
+        'Before leaving: check the forecast, tell someone your plan, photograph important documents (kept on your device). Tell me where, how many days, and the weather and I will tune the list exactly.';
     }
     if (/\bsleep\b/.test(t) && /\b(better|how|help|improve|tips|trouble|can i|get)\b/.test(t)) {
       return 'To sleep better at night, the highest-value habits are:\n' +
@@ -1134,6 +1292,19 @@
         '5. Remove the lug nuts, pull the flat straight off, and mount the spare, aligning the holes.\n' +
         '6. Hand-tighten lug nuts in a star pattern, lower the car until the tire touches and resists turning, then tighten firmly in the star pattern. Lower fully and re-check tightness.\n' +
         '7. Stow the flat and tools, check spare pressure at the first station, and get the flat repaired or replaced soon \u2014 many spares are temporary: follow its speed/distance limit (often 50 mph / 50 miles). Re-torque lug nuts after about 50 miles.';
+    }
+    /* 00:12 jump-start family: steps plus safety, never a db list */
+    if (/\bjump[ -]?start/.test(t) || (/\bdead battery\b/.test(t) && /\b(start|jump|boost|how)\b/.test(t)) || /\bboost\b[^.]*\bcar battery\b/.test(t)) {
+      return 'How to jump start a car safely, step by step:\n' +
+        'Safety first: park the working car close enough for the cables but not touching the dead car, both in park/neutral with parking brakes on, ignitions off, lights and accessories off. Keep flames, sparks, and smoking away \u2014 batteries can vent flammable gas. If a battery is cracked, leaking, swollen, or frozen, do not jump it; call roadside help. Wear eye protection if you have it, and remove metal jewelry.\n' +
+        '1. Identify the terminals: + (positive, usually red, marked +) and \u2212 (negative, usually black, marked \u2212) on both batteries.\n' +
+        '2. Red cable to the dead battery\u2019s + terminal.\n' +
+        '3. Other end of the red cable to the good battery\u2019s + terminal.\n' +
+        '4. Black cable to the good battery\u2019s \u2212 terminal.\n' +
+        '5. Other end of the black cable to a solid unpainted metal part of the dead car\u2019s engine block, away from the battery (this is the ground; never the dead battery\u2019s \u2212 terminal, to keep any spark away from battery gas). Keep cables clear of belts and fans.\n' +
+        '6. Start the working car and let it idle a few minutes, then try starting the dead car. If it only clicks, wait a few more minutes and try again; if it will not start after a few tries, the battery or starter needs a mechanic.\n' +
+        '7. Once running, remove cables in reverse order: black from the engine block, black from the good battery, red from the good battery, red from the now-running car. Do not let cable ends touch each other.\n' +
+        '8. Drive the revived car at least 20-30 minutes to recharge, and get the battery and charging system tested soon \u2014 a battery that died once often dies again. A portable jump pack follows the same terminal order; follow its instructions for the ground connection.';
     }
     if (/\b(i feel|i am|im|feeling)\s+(anxious|worried|nervous|lonely|bored)\b/.test(t) || /^i feel anxious/.test(t)) {
       var feelM = t.match(/(anxious|worried|nervous|lonely|bored)/);
@@ -1277,6 +1448,21 @@
     /* what is a dog (and common animals): on-device definition first,
        offline, never a database dump. Generalizes the cat route. */
     var ANIMAL_DEFS = {
+      hedgehog: 'A hedgehog is a small spiny mammal (family Erinaceidae) found across Europe, Asia, and Africa, with a coat of stiff, sharp spines made of keratin over its back. When threatened it rolls into a tight ball with the spines pointing out. Hedgehogs are mostly nocturnal, have poor eyesight but keen smell and hearing, and eat insects, worms, snails, and other small invertebrates, plus some fruit. They are not rodents and not related to porcupines; a common pet kind is the African pygmy hedgehog. That is the on-device definition, so it works offline; order a database of hedgehogs and I will build it next.',
+      squirrel: 'A squirrel is a small-to-medium rodent with a bushy tail, strong hind legs, and ever-growing front teeth, known for gathering and burying nuts and seeds. Tree squirrels climb and leap between branches; ground squirrels live in burrows.',
+      raccoon: 'A raccoon is a medium-sized North American mammal with a black face mask, ringed tail, and nimble front paws it uses like hands. Raccoons are nocturnal omnivores and famously curious problem-solvers.',
+      otter: 'An otter is a sleek, playful semi-aquatic mammal with dense waterproof fur, webbed feet, and a long tail, feeding mainly on fish and shellfish. Sea otters float on their backs and use rocks as tools to crack shells.',
+      skunk: 'A skunk is a black-and-white North American mammal known for spraying a strong-smelling musk from glands under its tail when threatened. Skunks are mostly nocturnal and eat insects, small animals, eggs, and fruit.',
+      porcupine: 'A porcupine is a large rodent covered in sharp quills it can raise for defense; the quills detach easily and stick in an attacker, but porcupines cannot shoot them. They are herbivores, mostly nocturnal.',
+      armadillo: 'An armadillo is a mammal with a leathery armored shell of bony plates, native to the Americas. Most kinds dig burrows and eat insects; the three-banded armadillo can roll into a complete ball.',
+      koala: 'A koala is a tree-dwelling Australian marsupial that feeds almost entirely on eucalyptus leaves and sleeps up to 18-20 hours a day to conserve energy. Joeys develop in the mother\u2019s pouch.',
+      sloth: 'A sloth is a slow-moving tree mammal of Central and South American rainforests that hangs upside down from branches, eating leaves. Its slow metabolism and algae-tinted fur help it hide from predators.',
+      moose: 'A moose is the largest member of the deer family, a tall long-legged herbivore of northern forests with broad palmate antlers on males. Moose browse twigs, leaves, and aquatic plants and are strong swimmers.',
+      bison: 'A bison is a large hoofed mammal with a massive humped shoulder and shaggy head; the American bison once roamed the Great Plains in huge herds and was brought back from near extinction. Bison graze grasses and can run surprisingly fast.',
+      camel: 'A camel is a desert mammal with one hump (dromedary) or two (Bactrian) that store fat, long legs, and adaptations for conserving water. Camels have been domesticated for transport and milk for thousands of years.',
+      llama: 'A llama is a domesticated South American camel relative bred as a pack animal, with a long neck, soft wool, and a calm temperament. Llamas hum to communicate and can spit when annoyed.',
+      donkey: 'A donkey is a domesticated hoofed mammal related to the horse, known for endurance, sure footing, and a loud bray. Donkeys have carried loads and guarded livestock for thousands of years.',
+      reindeer: 'A reindeer (called caribou in North America) is a deer of Arctic and subarctic regions where both males and females grow antlers. Reindeer migrate long distances and are herded in northern Europe and Asia.',
       dog: 'A dog is a domesticated mammal (Canis familiaris), descended from wolves and bred over thousands of years into hundreds of breeds \u2014 from the tiny Chihuahua to the giant Great Dane. Dogs are social, trainable, and omnivorous, with a keen sense of smell; people keep them as pets, for work like herding, guarding, and search-and-rescue, and as assistance animals. A typical dog lives roughly 10\u201315 years, smaller breeds usually longer. That is the on-device definition, so it works offline; ask what dogs eat, or order a database of dogs, and I will do that next.',
       horse: 'A horse is a large domesticated hoofed mammal (Equus ferus caballus), bred for riding, pulling, racing, and farm work. Horses are herbivores that graze on grass and hay, live in social herds, and can sleep standing up.',
       bird: 'A bird is a warm-blooded, egg-laying animal with feathers, a beak, and wings; most species can fly. Birds range from the tiny hummingbird to the flightless ostrich.',
@@ -1587,6 +1773,52 @@
       '8. Elf Owl | Micrathene whitneyi | about 12-14 cm | deserts of the US Southwest and Mexico | moths, beetles, crickets | world\'s smallest owl by weight; nests in saguaro cactus holes',
       'Expand it: say which fields or species to add (population, conservation status, calls, wingspan) and I will extend the records; publishing it live is a separate, verified step.'
     ].join('\n');
+    var VOLCANO_DB_TEXT = [
+      'DATABASE OF VOLCANOES — starter seed records (built locally, expandable; well-known volcanoes with approximate heights, not a deployed database)',
+      'Schema: name | country/region | type | height | last eruption | notes',
+      '1. Mount Etna | Sicily, Italy | stratovolcano | about 3,357 m | active, frequent eruptions (2024-2025 activity) | one of the most active volcanoes on Earth; lava flows and ash plumes often close Catania airport',
+      '2. Mount Vesuvius | near Naples, Italy | stratovolcano | about 1,281 m | 1944 | destroyed Pompeii and Herculaneum in 79 AD; millions live in its hazard zone today',
+      '3. Krakatoa (Anak Krakatau) | Sunda Strait, Indonesia | caldera / island volcano | about 157 m (growing) | active since 2018 collapse | the 1883 eruption was among the loudest in recorded history and sent tsunamis across the region',
+      '4. Mount St. Helens | Washington, USA | stratovolcano | about 2,550 m | 2004-2008 (major eruption 1980) | the 1980 lateral blast removed the summit and devastated the north flank',
+      '5. Mauna Loa | Hawaii, USA | shield volcano | about 4,169 m above sea level | 2022 | largest active shield volcano on Earth by volume; broad, gentle slopes from fluid lava',
+      '6. Kilauea | Hawaii, USA | shield volcano | about 1,247 m | active, frequent eruptions | among the most active volcanoes anywhere; summit caldera and rift-zone flows',
+      '7. Mount Fuji | Honshu, Japan | stratovolcano | 3,776 m | 1707-1708 | Japan\u2019s highest mountain and a sacred symbol; last eruption buried Edo (Tokyo) in ash',
+      '8. Eyjafjallajokull | Iceland | stratovolcano under a glacier | about 1,651 m | 2010 | its 2010 ash cloud shut down European air travel for days',
+      '9. Popocatepetl | central Mexico | stratovolcano | about 5,426 m | active, frequent ash emissions | one of Mexico\u2019s most active volcanoes, close to Mexico City and Puebla',
+      '10. Mount Merapi | Java, Indonesia | stratovolcano | about 2,930 m | active, frequent eruptions | Indonesia\u2019s most active volcano; deadly pyroclastic flows in 2010',
+      '11. Yellowstone Caldera | Wyoming, USA | caldera / supervolcano system | about 2,805 m (rim) | last major caldera eruption about 640,000 years ago | huge magma system under the national park; geysers and hot springs are its surface expression',
+      '12. Mount Kilimanjaro | Tanzania | dormant stratovolcano | 5,895 m | last major activity about 360,000 years ago | Africa\u2019s highest mountain; three cones, Kibo, Mawenzi, and Shira',
+      'Expand it: say which fields or volcanoes to add (eruption history, VEI, monitoring status, hazards) and I will extend the records; publishing it live is a separate, verified step.'
+    ].join('\n');
+    function isVolcanoDatabase(need) { return /\bdatabase\b[^.]*\bvolcanoe?s?\b|\bvolcanoe?s?\b[^.]*\bdatabase\b/i.test(String(need || '')); }
+    var PLANET_DB_TEXT = [
+      'DATABASE OF PLANETS — starter seed records (built locally, expandable; solar-system planets, approximate figures, not a deployed database)',
+      'Schema: name | type | diameter | distance from Sun | orbital period | notes',
+      '1. Mercury | rocky | about 4,879 km | about 58 million km | 88 Earth days | smallest planet; huge day-night temperature swing',
+      '2. Venus | rocky | about 12,104 km | about 108 million km | 225 Earth days | hottest planet; thick CO2 atmosphere, spins backwards',
+      '3. Earth | rocky | about 12,742 km | about 150 million km | 365.25 days | only known planet with life and liquid-water oceans',
+      '4. Mars | rocky | about 6,779 km | about 228 million km | 687 Earth days | red from iron oxide; largest volcano in the solar system, Olympus Mons',
+      '5. Jupiter | gas giant | about 139,820 km | about 779 million km | about 12 Earth years | largest planet; Great Red Spot storm bigger than Earth',
+      '6. Saturn | gas giant | about 116,460 km | about 1.43 billion km | about 29 Earth years | famous wide rings of ice and rock',
+      '7. Uranus | ice giant | about 50,724 km | about 2.87 billion km | about 84 Earth years | rolls on its side, axis tilted about 98 degrees',
+      '8. Neptune | ice giant | about 49,244 km | about 4.50 billion km | about 165 Earth years | fastest winds in the solar system, supersonic gusts',
+      'Expand it: say which fields to add (moons, gravity, temperature, dwarf planets, exoplanets) and I will extend the records; publishing it live is a separate, verified step.'
+    ].join('\n');
+    function isPlanetDatabase(need) { return /\bdatabase\b[^.]*\bplanets?\b|\bplanets?\b[^.]*\bdatabase\b/i.test(String(need || '')); }
+    var DINOSAUR_DB_TEXT = [
+      'DATABASE OF DINOSAURS — starter seed records (built locally, expandable; well-known dinosaurs, approximate sizes, not a deployed database)',
+      'Schema: name | group | length | lived | diet | notes',
+      '1. Tyrannosaurus rex | theropod | about 12 m | about 68-66 million years ago | carnivore | huge skull and bone-crushing bite; tiny two-fingered arms',
+      '2. Triceratops | ceratopsian | about 8-9 m | about 68-66 million years ago | herbivore | three horns and a large neck frill',
+      '3. Velociraptor | theropod | about 2 m | about 75-71 million years ago | carnivore | turkey-sized, feathered, sickle claw on each foot',
+      '4. Brachiosaurus | sauropod | about 26 m | about 154-150 million years ago | herbivore | long neck held high for browsing treetops',
+      '5. Stegosaurus | stegosaur | about 9 m | about 155-150 million years ago | herbivore | rows of back plates and a spiked tail',
+      '6. Ankylosaurus | ankylosaur | about 6-8 m | about 68-66 million years ago | herbivore | armored body and a heavy tail club',
+      '7. Allosaurus | theropod | about 8.5-12 m | about 155-145 million years ago | carnivore | apex predator of Jurassic North America',
+      '8. Parasaurolophus | hadrosaur | about 9.5 m | about 76-73 million years ago | herbivore | long hollow head crest, likely used for calls',
+      'Expand it: say which fields or dinosaurs to add (discovery site, fossils, extinction, bird descendants) and I will extend the records; publishing it live is a separate, verified step.'
+    ].join('\n');
+    function isDinosaurDatabase(need) { return /\bdatabase\b[^.]*\bdinosaurs?\b|\bdinosaurs?\b[^.]*\bdatabase\b/i.test(String(need || '')); }
     function isOwlDatabase(need) { return /\bdatabase\b[^.]*\bowls?\b|\bowls?\b[^.]*\bdatabase\b/i.test(String(need || '')); }
     /* Generic build-database: schema + honest starter rows for any
        subject, so a database order never gets only a db-list head. */
@@ -1616,6 +1848,9 @@
       if (isBicycleDatabase(need)) return { label: 'bicycles', text: BICYCLE_DB_TEXT };
       if (isPenguinDatabase(need)) return { label: 'penguins', text: PENGUIN_DB_TEXT };
       if (isOwlDatabase(need)) return { label: 'owls', text: OWL_DB_TEXT };
+      if (isVolcanoDatabase(need)) return { label: 'volcanoes', text: VOLCANO_DB_TEXT };
+      if (isPlanetDatabase(need)) return { label: 'planets', text: PLANET_DB_TEXT };
+      if (isDinosaurDatabase(need)) return { label: 'dinosaurs', text: DINOSAUR_DB_TEXT };
       return genericDbFor(need);
     }
     function buildArtifact(need, pulled) {
@@ -1982,6 +2217,92 @@
           return out('BMI, worked with your numbers: BMI = 703 \u00D7 ' + lbM[1] + ' lb / (' + fmt(inches) + ' in)^2 = ' + bmiV2.toFixed(1) + '. Adult ranges (general information, not a diagnosis): under 18.5 underweight, 18.5\u201324.9 healthy range, 25\u201329.9 overweight, 30+ obesity range.', 'math');
         }
       }
+      /* 00:12 build a guess-the-number game: playable in this chat
+         right now, plus the working logic/code in the answer. */
+      if (/\b(build|make|create|generate|design|play|start)\b[^.]*\b(guess(?:ing)?\s+(?:a\s+|the\s+)?number|number\s+guess(?:ing)?|guessing game)\b/.test(t) ||
+          /\bguess the number game\b/.test(t)) {
+        state.topic = 'guess the number game';
+        state.guessGame = { secret: 1 + Math.floor(Math.random() * 100), tries: 0, max: 100 };
+        var gameArt = buildArtifact('guess the number game');
+        var gameText = 'Built — here is a guess-the-number game, playable right here in this chat:\n' +
+          'I have picked a secret number between 1 and 100. Reply with your guess (just the number, like 42) and I will tell you higher or lower until you get it. Say "give up" and I will reveal it.\n\n' +
+          'The working logic, so you can run it anywhere (JavaScript):\n' +
+          'const secret = 1 + Math.floor(Math.random() * 100);\n' +
+          'let tries = 0;\n' +
+          'function guess(n) {\n' +
+          '  tries++;\n' +
+          '  if (n === secret) return "Correct in " + tries + " tries!";\n' +
+          '  return n < secret ? "Higher" : "Lower";\n' +
+          '}\n' +
+          'console.log(guess(50));  // "Higher", "Lower", or "Correct..."\n\n' +
+          'Smart play: guess the middle each time (50, then 25 or 75, and so on) and you will always find it in at most 7 guesses — that is binary search. ' +
+          'I also made the package around it as a local artifact (download in the pipeline panel). Status, kept separate: response given, artifact built, NOT deployed until published and verified live. Your first guess?';
+        gameArt.text += '\n\n' + gameText;
+        return out(gameText, 'artifact', { artifact: gameArt });
+      }
+      /* in-chat guessing game turns */
+      if (state.guessGame && /^(?:my guess is\s+|guess\s+)?(\d{1,3})\.?$/.test(t)) {
+        var gn = parseInt(t.match(/(\d{1,3})/)[1], 10);
+        state.guessGame.tries++;
+        if (gn === state.guessGame.secret) {
+          var gtries = state.guessGame.tries; state.guessGame = null;
+          return out('Correct! The number was ' + gn + ' — you got it in ' + gtries + (gtries === 1 ? ' try' : ' tries') + '. Say "build a game where you guess a number" to play again with a new number.', 'game');
+        }
+        return out((gn < state.guessGame.secret ? 'Higher' : 'Lower') + ' than ' + gn + '. Guess ' + (state.guessGame.tries + 1) + ' — what is your next number (1-100)?', 'game');
+      }
+      if (state.guessGame && /\b(give up|reveal|i quit|show me the number)\b/.test(t)) {
+        var gsecret = state.guessGame.secret, gt2 = state.guessGame.tries; state.guessGame = null;
+        return out('The number was ' + gsecret + ' (you had made ' + gt2 + (gt2 === 1 ? ' guess' : ' guesses') + '). Say "build a game where you guess a number" to play again.', 'game');
+      }
+      /* 00:12 build a website for any business: sections/copy/structure
+         delivered in the answer, tailored services, placeholders labeled
+         (bakery keeps its own richer version below). */
+      var webM = t.match(/\b(?:build|make|create|generate|design)\b[^.]*\bwebsite\b[^.]*?\bfor\s+(?:a\s+|an\s+|the\s+)?(.+?)\.?$/) ||
+                 t.match(/\b(?:build|make|create|generate|design)\b[^.]*?\b(.+?)\s+website\.?$/);
+      if (webM && webM[1].trim().length >= 3 && !/\bbakery\b/.test(webM[1])) {
+        var biz = webM[1].trim().replace(/\s+business$/, ' business');
+        var bizTitle = biz.replace(/\b\w/g, function (c) { return c.toUpperCase(); });
+        var SERVICES = [
+          [/groom/, ['Full groom — bath, brush-out, haircut, nails, and ear cleaning, sized and priced by breed and coat [$ price]', 'Bath and tidy — wash, blow-dry, brush, nails, and sanitary trim [$ price]', 'Puppy first groom — gentle introduction, short and positive [$ price]', 'De-shedding treatment — undercoat removal for heavy shedders [$ price]', 'Nail trim and file — walk-ins welcome [$ price]']],
+          [/vet|veterinar|animal clinic/, ['Wellness exams and vaccinations [$ price]', 'Dental care and cleaning [$ price]', 'Spay and neuter surgery [$ price]', 'Same-day sick visits — call by [time] [$ price]']],
+          [/plumb/, ['Leak repair and pipe replacement [$ price]', 'Drain cleaning and unclogging [$ price]', 'Water heater install and repair [$ price]', 'Emergency call-outs, 24/7 [$ price]']],
+          [/electric/, ['Panel upgrades and rewiring [$ price]', 'Lighting, outlets, and ceiling fans [$ price]', 'Generator installation [$ price]', 'Safety inspections [$ price]']],
+          [/restaurant|cafe|coffee|diner|pizza/, ['Breakfast, lunch, and dinner menus with today\u2019s specials', 'Order ahead for pickup — ready in [minutes]', 'Catering for events and offices [$ price]', 'Gift cards in any amount']],
+          [/florist|flower/, ['Same-day bouquets, hand-tied to order [$ price]', 'Wedding and event flowers — free consultation', 'Subscriptions: fresh flowers weekly or monthly [$ price]', 'Sympathy arrangements, delivered with care']],
+          [/barber|salon|hair/, ['Haircut and style [$ price]', 'Color and highlights [$ price]', 'Beard trim and hot-towel shave [$ price]', 'Kids\u2019 cuts [$ price]']],
+          [/landscap|lawn|garden/, ['Weekly mowing and edging [$ price]', 'Garden design and planting [$ price]', 'Mulch, pruning, and seasonal cleanup [$ price]', 'Irrigation checks and repairs [$ price]']],
+          [/clean/, ['Regular home cleaning — weekly or every two weeks [$ price]', 'Deep cleaning, top to bottom [$ price]', 'Move-in / move-out cleaning [$ price]', 'Office cleaning after hours [$ price]']],
+          [/photo/, ['Portraits and headshots [$ price]', 'Weddings and events [$ price]', 'Product photography for sellers [$ price]', 'Prints and albums, made to order']],
+          [/fitness|gym|trainer/, ['Personal training, one to one [$ price]', 'Small-group classes, all levels [$ price]', 'First session free — come see the space', 'Nutrition coaching add-on [$ price]']],
+          [/tutor|lesson|teaching/, ['One-to-one tutoring, in person or online [$ price]', 'Exam preparation with practice tests [$ price]', 'First assessment free', 'Progress report to parents every month']],
+          [/mechanic|auto repair|car repair/, ['Oil, brakes, and scheduled maintenance [$ price]', 'Diagnostics — honest estimate before any work', 'Tires, alignment, and batteries [$ price]', 'State inspections while you wait']],
+          [/pet sitting|dog walk/, ['Daily dog walking, GPS-tracked [$ price]', 'In-home pet sitting and feeding [$ price]', 'Overnight stays in your home [$ price]', 'Photo updates after every visit']],
+          [/cater/, ['Weddings and private parties [$ price per guest]', 'Office lunches, delivered hot [$ price]', 'Tastings before you book', 'Full service: staff, rentals, cleanup']],
+          [/contractor|construction|remodel/, ['Kitchens and bathrooms, designed and built [$ price]', 'Additions and decks [$ price]', 'Free written estimates, no pressure', 'Licensed and insured — references on request']]
+        ];
+        var svc = null;
+        for (var si = 0; si < SERVICES.length; si++) if (SERVICES[si][0].test(biz)) { svc = SERVICES[si][1]; break; }
+        if (!svc) svc = ['[Your main service, in one plain line] [$ price]', '[Second service] [$ price]', '[Third service] [$ price]', '[A package or special offer] [$ price]'];
+        state.topic = biz + ' website';
+        var webArt = buildArtifact('website for a ' + biz);
+        var webText = 'Built — here is your website for a ' + biz + ', delivered in this answer (your order is the yes). Bracketed parts are placeholders for your real name, hours, and prices — I will not invent them:\n\n' +
+          '[BUSINESS NAME] — ' + bizTitle + ' in [town/neighborhood]\n' +
+          'Nav: Home | Services | Prices | About | Book | Contact\n\n' +
+          'HERO\nHeadline: ' + bizTitle + ' you can trust, done right the first time.\n' +
+          'Subhead: [One honest sentence: who you serve, where, and what makes you different — years in business, a specialty, a promise you keep.]\n' +
+          'Buttons: Book now · Call [phone]\n\n' +
+          'SERVICES\n' + svc.map(function (x) { return '- ' + x; }).join('\n') + '\n\n' +
+          'WHY CHOOSE US\n- [Real credential: licensed, insured, certified, or years of experience]\n- [Real proof: review count, repeat customers, before/after photos]\n- [Real promise: guarantee, free estimate, same-day service]\n\n' +
+          'ABOUT\n[Two or three honest sentences: who started it, when, and what you refuse to compromise on.]\n\n' +
+          'BOOK / CONTACT\nCall or text [phone], email [email], or use the booking form: name, service, preferred day and time — we confirm within one business day.\n' +
+          'Visit: [street address] · [days and hours] · Parking: [note].\n\n' +
+          'FOOTER\n[BUSINESS NAME] · [address] · [phone] · Free to use. Questions stay on your device; no account needed to browse.\n\n' +
+          'Structure, ready to build from: one chat-first page with these sections as cards (Services / Prices / Book as tap targets), an accessible plain-text version with the same words, and a services-and-prices database you can update so the site is never stale. ' +
+          'I also made the package around it as a local artifact (download in the pipeline panel). Status, kept separate: response given, artifact built, artifact built locally, NOT deployed until published and verified live. ' +
+          'Give me the business name, town, hours, and your real services with prices and I will fill every bracket exactly.';
+        webArt.text += '\n\n' + webText;
+        return out(webText, 'artifact', { artifact: webArt });
+      }
       /* build website for a bakery: actual sections/copy/structure in
          the answer, placeholders labeled, never a db list */
       if (/\b(build|make|create|generate|design)\b[^.]*\bwebsite\b[^.]*\bbakery\b/.test(t) || /\b(build|make|create|generate|design)\b[^.]*\bbakery website\b/.test(t)) {
@@ -2187,7 +2508,7 @@
         return out(m[1] + '% of ' + m[2] + ' = ' + fmt(parseFloat(m[1]) / 100 * parseFloat(m[2])) + '.', 'math');
       }
       /* definition — fuzzy, typo-tolerant */
-      if ((m = t.match(/(?:what is|whats|wat is|wht is|what iz|define|meaning of|explain|tell me about)\s+(?:an?\s+|the\s+)?(.+?)\??$/))) {
+      if ((m = t.match(/(?:what is|whats|waht is|wat is|wht is|what iz|define|meaning of|explain|tell me about)\s+(?:an?\s+|the\s+)?(.+?)\??$/))) {
         var found = fuzzyDef(m[1]);
         if (found) {
           state.topic = found.term;
@@ -2378,7 +2699,10 @@
            compound interest never become a database-match dump. */
         var mathExpr0 = t.replace(/^(what is|whats|calculate|compute|solve|how much is)\s+/,'').replace(/\?+$/,'').trim();
         if (directAnswer(raw) || /\b(build|make|create|generate|design)\b[^.]*\b(tip calculator|calculator for tips?|calculator for (a )?mortgage|mortgage calculator|calculator for bmi|bmi calculator)\b/.test(t) ||
-            /\b(build|make|create|generate|design)\b[^.]*\b(website\b[^.]*\bbakery|bakery website)\b/.test(t) || (/\bbmi\b/.test(t) && /\d/.test(t)) ||
+            /\b(build|make|create|generate|design)\b[^.]*\bwebsite\b/.test(t) ||
+            /\b(build|make|create|generate|design|play|start)\b[^.]*\b(guess(?:ing)?\s+(?:a\s+|the\s+)?number|number\s+guess(?:ing)?|guessing game)\b/.test(t) ||
+            (state.guessGame && (/^(?:my guess is\s+|guess\s+)?\d{1,3}\.?$/.test(t) || /\b(give up|reveal|i quit)\b/.test(t))) ||
+            (/\bbmi\b/.test(t) && /\d/.test(t)) ||
             capitalAnswer(raw) || jokeAnswer(t) || translateAnswer(raw) || summarizeAnswer(raw) || shapeMathAnswer(raw) ||
             (/compound/.test(t) && /interest/.test(t)) || formulaAnswer(raw) || wordMathAnswer(raw) ||
             (/^[\d\s+\-*/().%x^]+$/.test(mathExpr0) && /\d/.test(mathExpr0) && /[+\-*/x^%]/.test(mathExpr0)) ||
@@ -2400,7 +2724,7 @@
           state.turns++; state.history.push({ role: 'user', text: raw });
           return workOrder(need2, opts, true);
         }
-        if ((m = t.match(/(?:what is|whats|wat is|wht is|what iz|define|meaning of|explain|tell me about)\s+(?:an?\s+|the\s+)?(.+?)\??$/)) && !fuzzyDef(m[1])) {
+        if ((m = t.match(/(?:what is|whats|waht is|wat is|wht is|what iz|define|meaning of|explain|tell me about)\s+(?:an?\s+|the\s+)?(.+?)\??$/)) && !fuzzyDef(m[1])) {
           state.turns++; state.history.push({ role: 'user', text: raw });
           return workOrder(m[1].trim(), opts, false);
         }

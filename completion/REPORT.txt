@@ -1,8 +1,7 @@
 SINGULARITY 2.0 — COMPLETION PHASE REPORT
 2026-12-21 · By Anonymous of Peace · Free to use
 Outside review taken where it works; identity, navy/blue/gold, chat-first,
-classics untouched. Signature Math — deterministic, proven by executed
-tests. It either works or it doesn't. Test it.
+classics untouched. Signature Math — deterministic, proven by executed tests. It either works or it doesn't. Test it. No claim of consciousness or self-awareness is made.
 
 WHAT WAS BUILT (this phase)
 1. Shared capability registry: completion/capabilities.json — 148 capabilities

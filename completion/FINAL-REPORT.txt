@@ -1,6 +1,6 @@
 SINGULARITY 2.0 — FINAL ROADMAP REPORT (2026-12-21)
 By Anonymous of Peace. Free to use.
-Signature Math — deterministic, proven by executed tests. It either works or it doesn't. Test it.
+Signature Math — deterministic, proven by executed tests. It either works or it doesn't. Test it. No claim of consciousness or self-awareness is made.
 
 CHECKER FIXES (all fixed this phase)
 F1 Container route/card no longer links package entries to planned 404 URLs; held, labeled.
@@ -18,7 +18,7 @@ ROADMAP PHASES
 2 Ecosystem: 43 members / 37 homes + 6 direct verified in source; registry dispatcher, routing held-safe.
 3 Recursive: gen1->gen2->gen3 persisted, reload/reuse tested (round2).
 4 Signature Seed: formal spec + SHA-256 test vectors, completion/SIGNATURE-SEED.txt, cross-model reproducible.
-5 Acceptance: full test suite reproduced — 864/864 tests pass (2026-12-21, 22:12 hourly run; acceptance 26, checker-round2 179, completion 67, final 24, qa 171, round2 88, v2 309), lifecycle ask-build-test-repair-ZIP-register-reuse (round2/acceptance).
+5 Acceptance: full test suite reproduced — 936/936 tests pass (2026-12-22, 00:12 hourly run; acceptance 26, checker-round2 179, completion 67, final 24, qa 171, round2 88, v2 381), lifecycle ask-build-test-repair-ZIP-register-reuse (round2/acceptance).
 6 Polish: marketing first screen, demos, Signature Seed + completion index linked.
 
 LIMITS HONEST
