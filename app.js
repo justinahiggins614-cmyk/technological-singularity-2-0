@@ -16,6 +16,28 @@
     if (savedBrain) brain = window.SingularityBrain.createBrain(savedBrain);
   } catch (e) {}
   var lastArtifact = null, lastPackage = null, lastZip = null;
+  /* MasterAI: identical engine in Singularity + Signature AI (subject via
+     config only). Tool/build intents execute locally; existing brain/Q&A
+     keep everything else. Cloud/WebGPU/Ollama code-ready, not deployed. */
+  var masterAI = window.MasterAI ? window.MasterAI.createMasterAI({ name: 'Singularity Master AI', subject: 'ecosystem', seed: 'signature-seed-v1' }) : null;
+  function masterIntent(v) {
+    var t = String(v).toLowerCase();
+    if (!masterAI) return false;
+    if (/^(make it|test everything|fix (it|what failed))\b/.test(t) && masterAI.state().lastProject) return true;
+    return /\b(build|make|create|generate|design)\b[^.]*\b(website|web site|app|package|zip)\b/.test(t) ||
+      /\d+(?:\.\d+)?\s*(km|kilometers?|miles?|mi|kg|kilograms?|lb|lbs|pounds?|celsius|fahrenheit|meters?|feet|ft)\s+(?:to|in)\s+\w+/.test(t) ||
+      /\d+(?:\.\d+)?\s*%\s*of\s*\d/.test(t) ||
+      /\b(research|look it up|search the web|search online)\b/.test(t) ||
+      /\b(which site|which tool|which compartment|route me)\b/.test(t) ||
+      /\b(webgpu|ollama)\b/.test(t) || /my favou?rite \w+ is/.test(t) || /what is my favou?rite/.test(t);
+  }
+  function masterReply(v) {
+    var r = masterAI.reply(v);
+    var res = { text: r.text, kind: r.kind, artifact: null, engineLabel: 'Engine: MasterAI local tools (identical Signature engine) — executed on this device; cloud/WebGPU/Ollama code-ready, not deployed' };
+    if (r.artifact) res.artifact = { title: r.artifact.title, need: r.artifact.title,
+      text: r.artifact.files.map(function (f) { return '--- ' + f.name + ' ---\n' + f.content; }).join('\n\n') };
+    return res;
+  }
   var HIST_KEY = 'singularity-v2-history';
   var dispatcher = R2 ? R2.createDispatcher({ storage: localStorage, entries: [] }) : null;
   var adapter = R2 ? R2.createAdapter2({ mode: 'local', endpoint: null, storage: localStorage }) : null;
@@ -239,7 +261,9 @@
         if (route.hit) qaPreHit = route.hit;
       }
     } catch (e) {}
-    var viaAdapter = qaPreHit
+    var viaAdapter = masterIntent(v)
+      ? Promise.resolve(masterReply(v))
+      : qaPreHit
       ? Promise.resolve({ text: qaPreHit.entry.answer +
           (qaPreHit.entry.followups && qaPreHit.entry.followups.length ?
             '\n\nFollow-ups I can answer: ' + qaPreHit.entry.followups.join(' · ') : '') +
