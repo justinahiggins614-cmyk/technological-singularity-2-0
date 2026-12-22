@@ -336,17 +336,32 @@
 '11. Packaging/maintenance: individual padded box or 4-pack with dividers; care: wash before first use, avoid sudden cold-to-boiling shock, retire if chipped/cracked.\n'+
 '12. Variants to order: espresso 90 ml, standard 350 ml (this spec), large 500 ml; with/without handle; stoneware/glass/steel; color and logo placement.\n'+
 'Open choices I set by default: 350 ml stoneware with handle. Say a size, material, color, or logo and I will issue the revised full spec.';
+    if(/\b(chair|stool|bench|seat)\b/.test(low)) return head+
+'\n1. Purpose: a standard adult dining/desk chair for one person, indoor home/office use, comfortable for 2 hours of sitting, movable by one hand.\n'+
+'2. Dimensions: overall height 820 mm, width 460 mm, depth 500 mm; seat height 460 mm (about 18 in), seat 440 mm wide x 420 mm deep; backrest top 820 mm, backrest width 420 mm, slight 5-degree back tilt. Tolerance +/-3 mm overall, +/-2 mm seat height. Floor footprint 460 x 500 mm.\n'+
+'3. Load/capacity: rated for a 120 kg (265 lb) sitter; proof load 180 kg static on seat center for 1 hour with no crack and permanent set under 2 mm; target weight 5-7 kg.\n'+
+'4. Materials/components: solid beech or oak legs/frame (or labeled equivalent hardwood), seat panel 18 mm plywood or solid wood, backrest slats/panel same species; components: 2 front legs, 2 back legs continuing to backrest, 1 seat, 1 backrest, 4 stretchers, floor glides x4. No toxic finish where skin contacts.\n'+
+'5. Design/features: seat front edge rounded (waterfall, 10 mm radius) so it does not cut circulation; all exposed edges eased to at least 2 mm radius; legs splayed no more than 3 degrees; matte clear finish, natural wood default; stackable only in a labeled variant.\n'+
+'6. Performance: no wobble on flat floor (all 4 glides contact, rock under 1 mm); backrest supports leaning load of 40 kg horizontal at top rail; glides do not scratch wood floors; indoor humidity 30-70% without joint loosening.\n'+
+'7. Manufacturing/build: cut parts to section 2, mortise-and-tenon or dowel joints glued and clamped (no staples as primary structure), sand to 180 grit, seal/finish 2 coats, cure fully before packing; a skilled maker can build it from this spec alone.\n'+
+'8. Safety/compliance: no sharp edges, splinters, or pinch points; stable against tipping when 25 kg is hung on backrest top; finish non-toxic when cured; label load rating honestly, never above section 3.\n'+
+'9. Quality tests (acceptance): measure 10 sample chairs against section 2; 180 kg proof load per section 3; racking test: 30 kg sideways at seat height, no joint opening; drop seat-height onto one leg from 50 mm, no crack; inspect finish under bright light.\n'+
+'10. Packaging/maintenance: flat-pack or assembled in padded carton with corner protection; care: wipe damp, tighten/check joints yearly, replace glides when worn; spare glides and finish touch-up available; expected service life 10+ years indoor.\n'+
+'11. Variants: dining (this spec), desk with arms, counter stool seat height 650 mm, child seat height 300 mm; oak/walnut/painted; upholstered seat pad variant labeled separately.\n'+
+'Open choices I set by default: adult dining chair, beech/oak, seat height 460 mm, 120 kg rating. Say arms, height, wood, color, or upholstery and I will issue the revised full spec.';
+
     if(/\b(app|website|web site|software|program|tool|calculator|database|generator)\b/.test(low)) return head+
-'\n1. Purpose/users: what the '+subject+' does, who uses it, and the one main job it must complete without help.\n'+
-'2. Inputs/outputs: every input field with type, range, and validation; every output with format and an example.\n'+
-'3. Features: core workflow step by step; search/filter; save/export; accessible plain version; works on phone first.\n'+
-'4. Data: records/fields, storage on device by default, privacy (questions/data stay local unless user explicitly sends), backup/restore.\n'+
-'5. Interface: chat or form first screen, clear buttons that do what they say, errors in plain language, keyboard/screen-reader support.\n'+
-'6. Performance: first screen under 3 seconds on a phone connection; no dead-end answers; honest labels for local vs cloud.\n'+
-'7. Build: complete file set (page, styles, logic, data, accessible version, tests), no placeholder buttons.\n'+
-'8. Tests/acceptance: exact + variant prompts, wrong-input handling, offline behavior, each feature executed and evidence recorded before it is claimed working.\n'+
-'9. Delivery: downloadable package + live link only after publish and live verification; rollback recorded.\n'+
-'Tell me the users, main job, and any must-have feature and I will tighten every default above.';
+'\n1. Purpose/users (default set, revisable): a single-purpose personal organizer app for one user on a phone — capture a task/note in under 10 seconds, see today\'s list, mark done. If your app has a different main job, say it and every section below is re-issued for that job; this default exists so the spec is complete now, not a questionnaire.\n'+
+'2. Inputs/outputs: input fields — title (text, 1-120 chars, required), note (text, 0-2000 chars), due date/time (optional), priority (low/normal/high, default normal); invalid input shows a plain-language error next to the field and keeps typed text. Outputs — today list sorted by due time then priority, done list, plain-text export of all records.\n'+
+'3. Features: add/edit/delete/complete a record; search by word; filter today/upcoming/done; save/export/import as plain text or JSON; accessible plain version; works phone-first, one-thumb, every button does what it says, no placeholder buttons.\n'+
+'4. Data/privacy: records stored on device by default (localStorage or equivalent), no account, no analytics/tracking; nothing leaves the device unless the user explicitly exports/sends; backup = one-tap export file, restore = import that file; clear-all control wipes every record.\n'+
+'5. Interface: first screen is the today list plus one clear Add button; minimum tap target 44 x 44 px; readable at 200% text zoom; keyboard and screen-reader support with labeled controls; errors in plain language, never a dead end.\n'+
+'6. Performance: first screen interactive under 3 seconds on a mid-range phone connection; add/complete actions respond under 100 ms locally; works offline after first load; honest labels for local vs cloud (cloud only if a backend is actually deployed).\n'+
+'7. Build/delivery set: complete file set — page, styles, logic, data layer, accessible plain version, manifest/icons for install, tests; downloadable package first, live link only after publish and live verification; rollback commit recorded.\n'+
+'8. Tests/acceptance: exact prompts/actions plus variants, empty-title and over-length input rejected with text kept, 1,000-record list still scrolls/searches, offline reload keeps records, export-then-import round-trip loses nothing; each feature executed and evidence recorded before it is claimed working.\n'+
+'9. Safety/honesty: no fake cloud/AI claims, no invented user data, delete asks once or offers undo, destructive clear-all is separate from clear-session.\n'+
+'10. Variants: notes-only, task-only, shared/family (needs accounts — labeled, not default), desktop-wide layout; each variant states what changes.\n'+
+'Open choices I set by default: personal organizer, on-device only, phone-first. Tell me the users, main job, and any must-have feature and I will re-issue the full spec tightened to them.';
     return head+
 '\n1. Purpose: what the '+subject+' is for, who uses it, and where (home, work, outdoors, travel).\n'+
 '2. Size/capacity: overall dimensions, weight, and capacity/load stated in metric and imperial, with tolerances; sized for its main job, not oversized.\n'+
@@ -358,7 +373,7 @@
 '8. Quality tests (acceptance): dimensions measured, function tested under load/use, durability cycles, failure limits stated honestly; batch samples checked.\n'+
 '9. Packaging/maintenance: packing protection, care/cleaning, spare parts, repair path, expected service life.\n'+
 '10. Variants: small/standard/large and material options, each labeled with what changes.\n'+
-'Defaults are set so this is buildable now; tell me size, material, use, or budget and I will revise the full spec with exact numbers.';
+'Default acceptance numbers until you change them: dimensions within +/-2 mm or +/-1% (whichever is larger), rated load/capacity proof-tested at 1.5x rating, 10 sample units measured, failure limit stated honestly. Tell me size, material, use, or budget and I will revise the full spec with exact numbers for the '+subject+'.';
   }
 
   /* Shape math: "Triangles times circle" gets real math + a working tool,
