@@ -495,7 +495,15 @@
         penguin: 'There once was a penguin named Flo,\nwho slid on her belly through snow.\nShe splashed in the sea\nwith a fish or with three,\nthen waddled back home, all aglow!'
       };
       var limKey = T.replace(/^(a|an|the)\s+/,'').split(' ')[0].replace(/s$/,'');
-      text = 'Here is a limerick about ' + T + ':\n\n' + (LIMERICKS[limKey] ||
+      /* 05:12: a multi-word topic (cat who loves cheese) must appear
+         in the verse itself, not only the heading: use the curated
+         verse only when every content word is in it, else compose
+         with the full topic phrase in the rhyming lines. */
+      var limStop = {a:1,an:1,the:1,who:1,that:1,with:1,and:1,of:1};
+      var limWords = T.split(/\s+/).filter(function (w) { return w && !limStop[w]; });
+      var limCurated = LIMERICKS[limKey] && limWords.every(function (w) {
+        return LIMERICKS[limKey].toLowerCase().indexOf(w.replace(/s$/,'')) !== -1; }) ? LIMERICKS[limKey] : null;
+      text = 'Here is a limerick about ' + T + ':\n\n' + (limCurated ||
         ('There once was a ' + T + ' by the bay,\nwho sang a bright tune every day.\nIt danced through the light\nfrom morning to night,\nand merrily went on its way!'));
     } else if (form === 'haiku') {
       /* True 5-7-5: curated topic haikus (syllables counted), else
@@ -694,6 +702,29 @@
           ' saved in total, before any interest \u2014 interest would only add to it.';
       }
     }
+    /* 05:12 sequential story math, generalized: start N, then signed
+       changes by verb (gives away/loses/spends -, buys/gets/finds +),
+       how many now. Works for seedlings/marbles/books/any unit. */
+    if (/\bhow many\b/.test(t) && /\b(has|have|had|starts? with|begins? with)\b/.test(t)) {
+      var seqNums = [], seqRe = /\d+(?:\.\d+)?/g, seqM;
+      while ((seqM = seqRe.exec(t)) !== null) seqNums.push({ v: parseFloat(seqM[0]), at: seqM.index });
+      if (seqNums.length >= 3) {
+        var seqTotal = seqNums[0].v, seqSteps = [fmt(seqTotal)], seqOk = true;
+        for (var si2 = 1; si2 < seqNums.length; si2++) {
+          var between = t.slice(seqNums[si2-1].at, seqNums[si2].at);
+          var neg = /\b(gives?|gave|giving|away|loses?|lost|spends?|spent|eats?|ate|uses?|used|sells?|sold|removes?|removed|takes? away|took|drops?|dropped|breaks?|broke|minus|less)\b/.test(between);
+          var pos = /\b(buys?|bought|gets?|got|finds?|found|receives?|received|adds?|added|more|makes?|made|earns?|earned|wins?|won|collects?|collected|plants?|planted|plus)\b/.test(between);
+          if (neg === pos) { seqOk = false; break; }
+          seqTotal += neg ? -seqNums[si2].v : seqNums[si2].v;
+          seqSteps.push((neg ? '\u2212 ' : '+ ') + fmt(seqNums[si2].v));
+        }
+        if (seqOk) {
+          var unitM = t.match(/\bhow many\s+([a-z]+)\b/);
+          var unit2 = unitM && !/^(does|do|did|are|is|in|left|now)$/.test(unitM[1]) ? ' ' + unitM[1] : '';
+          return 'Worked out: ' + seqSteps.join(' ') + ' = ' + fmt(seqTotal) + '. So the answer is ' + fmt(seqTotal) + unit2 + ' now.';
+        }
+      }
+    }
     if ((m = t.match(/(\d+(?:\.\d+)?)\s*(?:percent|%)\s+of\s+(\d+(?:\.\d+)?)/)))
       return m[1] + ' percent of ' + m[2] + ' = ' + m[1] + '/100 × ' + m[2] + ' = ' + fmt(parseFloat(m[1])/100*parseFloat(m[2])) + '.';
     if ((m = t.match(/\b(half|quarter|third|double|twice)\s+(?:of\s+)?(\d+(?:\.\d+)?)/))) {
@@ -773,45 +804,45 @@
     return true;
   }
   var PHRASEBOOK = {
-    'hello': { spanish: 'hola', french: 'bonjour', german: 'Hallo' },
-    'hi': { spanish: 'hola', french: 'salut', german: 'Hallo' },
-    'thank you': { spanish: 'gracias', french: 'merci', german: 'danke' },
-    'thanks': { spanish: 'gracias', french: 'merci', german: 'danke' },
-    'goodbye': { spanish: 'adi\u00F3s', french: 'au revoir', german: 'auf Wiedersehen' },
-    'bye': { spanish: 'adi\u00F3s', french: 'au revoir', german: 'tsch\u00FCss' },
-    'please': { spanish: 'por favor', french: "s'il vous pla\u00EEt", german: 'bitte' },
-    'yes': { spanish: 's\u00ED', french: 'oui', german: 'ja' },
-    'no': { spanish: 'no', french: 'non', german: 'nein' },
-    'good morning': { spanish: 'buenos d\u00EDas', french: 'bonjour', german: 'guten Morgen' },
-    'good night': { spanish: 'buenas noches', french: 'bonne nuit', german: 'gute Nacht' },
-    'how are you': { spanish: '\u00BFc\u00F3mo est\u00E1s?', french: 'comment allez-vous ?', german: 'wie geht es dir?' },
-    'excuse me': { spanish: 'perd\u00F3n', french: 'excusez-moi', german: 'Entschuldigung' },
-    'i love you': { spanish: 'te quiero', french: "je t'aime", german: 'ich liebe dich' },
-    'where is the bathroom': { spanish: '\u00BFd\u00F3nde est\u00E1 el ba\u00F1o?', french: 'o\u00F9 sont les toilettes ?', german: 'wo ist die Toilette?' },
-    'thank you very much': { spanish: 'muchas gracias', french: 'merci beaucoup', german: 'vielen Dank' },
-    'thanks a lot': { spanish: 'muchas gracias', french: 'merci beaucoup', german: 'vielen Dank' },
-    'good afternoon': { spanish: 'buenas tardes', french: 'bonjour', german: 'guten Tag' },
-    'good evening': { spanish: 'buenas noches', french: 'bonsoir', german: 'guten Abend' },
-    'see you later': { spanish: 'hasta luego', french: 'à plus tard', german: 'bis später' },
-    'happy birthday': { spanish: 'feliz cumpleaños', french: 'joyeux anniversaire', german: 'alles Gute zum Geburtstag' },
-    'congratulations': { spanish: 'felicidades', french: 'félicitations', german: 'Glückwunsch' },
-    'welcome': { spanish: 'bienvenido', french: 'bienvenue', german: 'willkommen' },
-    'sorry': { spanish: 'lo siento', french: 'désolé', german: 'Entschuldigung' },
-    'help': { spanish: 'ayuda', french: 'au secours', german: 'Hilfe' },
-    'water': { spanish: 'agua', french: 'eau', german: 'Wasser' },
-    'food': { spanish: 'comida', french: 'nourriture', german: 'Essen' },
-    'friend': { spanish: 'amigo', french: 'ami', german: 'Freund' },
-    'i do not understand': { spanish: 'no entiendo', french: 'je ne comprends pas', german: 'ich verstehe nicht' },
-    'how much': { spanish: 'cuánto cuesta', french: 'combien', german: 'wie viel' },
-    'where is': { spanish: 'dónde está', french: 'où est', german: 'wo ist' }
+    'hello': { spanish: 'hola', french: 'bonjour', german: 'Hallo', italian: 'ciao' },
+    'hi': { spanish: 'hola', french: 'salut', german: 'Hallo', italian: 'ciao' },
+    'thank you': { spanish: 'gracias', french: 'merci', german: 'danke', italian: 'grazie' },
+    'thanks': { spanish: 'gracias', french: 'merci', german: 'danke', italian: 'grazie' },
+    'goodbye': { spanish: 'adi\u00F3s', french: 'au revoir', german: 'auf Wiedersehen', italian: 'arrivederci' },
+    'bye': { spanish: 'adi\u00F3s', french: 'au revoir', german: 'tsch\u00FCss', italian: 'ciao' },
+    'please': { spanish: 'por favor', french: "s'il vous pla\u00EEt", german: 'bitte', italian: 'per favore' },
+    'yes': { spanish: 's\u00ED', french: 'oui', german: 'ja', italian: 's\u00EC' },
+    'no': { spanish: 'no', french: 'non', german: 'nein', italian: 'no' },
+    'good morning': { spanish: 'buenos d\u00EDas', french: 'bonjour', german: 'guten Morgen', italian: 'buongiorno' },
+    'good night': { spanish: 'buenas noches', french: 'bonne nuit', german: 'gute Nacht', italian: 'buonanotte' },
+    'how are you': { spanish: '\u00BFc\u00F3mo est\u00E1s?', french: 'comment allez-vous ?', german: 'wie geht es dir?', italian: 'come stai?' },
+    'excuse me': { spanish: 'perd\u00F3n', french: 'excusez-moi', german: 'Entschuldigung', italian: 'scusi' },
+    'i love you': { spanish: 'te quiero', french: "je t'aime", german: 'ich liebe dich', italian: 'ti amo' },
+    'where is the bathroom': { spanish: '\u00BFd\u00F3nde est\u00E1 el ba\u00F1o?', french: 'o\u00F9 sont les toilettes ?', german: 'wo ist die Toilette?', italian: 'dov\u2019\u00E8 il bagno?' },
+    'thank you very much': { spanish: 'muchas gracias', french: 'merci beaucoup', german: 'vielen Dank', italian: 'grazie mille' },
+    'thanks a lot': { spanish: 'muchas gracias', french: 'merci beaucoup', german: 'vielen Dank', italian: 'grazie mille' },
+    'good afternoon': { spanish: 'buenas tardes', french: 'bonjour', german: 'guten Tag', italian: 'buon pomeriggio' },
+    'good evening': { spanish: 'buenas noches', french: 'bonsoir', german: 'guten Abend', italian: 'buonasera' },
+    'see you later': { spanish: 'hasta luego', french: 'à plus tard', german: 'bis später', italian: 'a dopo' },
+    'happy birthday': { spanish: 'feliz cumpleaños', french: 'joyeux anniversaire', german: 'alles Gute zum Geburtstag', italian: 'buon compleanno' },
+    'congratulations': { spanish: 'felicidades', french: 'félicitations', german: 'Glückwunsch', italian: 'congratulazioni' },
+    'welcome': { spanish: 'bienvenido', french: 'bienvenue', german: 'willkommen', italian: 'benvenuto' },
+    'sorry': { spanish: 'lo siento', french: 'désolé', german: 'Entschuldigung', italian: 'mi dispiace' },
+    'help': { spanish: 'ayuda', french: 'au secours', german: 'Hilfe', italian: 'aiuto' },
+    'water': { spanish: 'agua', french: 'eau', german: 'Wasser', italian: 'acqua' },
+    'food': { spanish: 'comida', french: 'nourriture', german: 'Essen', italian: 'cibo' },
+    'friend': { spanish: 'amigo', french: 'ami', german: 'Freund', italian: 'amico' },
+    'i do not understand': { spanish: 'no entiendo', french: 'je ne comprends pas', german: 'ich verstehe nicht', italian: 'non capisco' },
+    'how much': { spanish: 'cuánto cuesta', french: 'combien', german: 'wie viel', italian: 'quanto costa' },
+    'where is': { spanish: 'dónde está', french: 'où est', german: 'wo ist', italian: 'dov\u2019\u00E8' }
   };
   function translateAnswer(raw) {
     var t = norm(raw);
-    var m = t.match(/how do you say (.+?) in (spanish|french|german)\b/) ||
-            t.match(/translate (.+?) (?:in)?to (spanish|french|german)\b/) ||
-            t.match(/(.+?) in (spanish|french|german)\b/);
+    var m = t.match(/how do you say (.+?) in (spanish|french|german|italian)\b/) ||
+            t.match(/translate (.+?) (?:in)?to (spanish|french|german|italian)\b/) ||
+            t.match(/(.+?) in (spanish|french|german|italian)\b/);
     if (!m && !/\btranslate\b/.test(t)) return null;
-    if (!m) return 'I can translate a small phrasebook on this device \u2014 hello, thank you, goodbye, please, yes, no, good morning, good night, how are you, excuse me \u2014 into Spanish, French, or German. Try "translate hello to Spanish". Honest limit: full translation needs the cloud backend, which is code-ready, not deployed; I will not fake it.';
+    if (!m) return 'I can translate a small phrasebook on this device \u2014 hello, thank you, goodbye, please, yes, no, good morning, good night, how are you, excuse me \u2014 into Spanish, French, German, or Italian. Try "translate hello to Spanish". Honest limit: full translation needs the cloud backend, which is code-ready, not deployed; I will not fake it.';
     var phrase = m[1].replace(/^(the word|the phrase)\s+/, '').replace(/[?.!]+$/, '').trim();
     var lang = m[2], entry = PHRASEBOOK[phrase];
     if (entry) return '"' + phrase + '" in ' + cap(lang) + ' is "' + entry[lang] + '".';
@@ -840,12 +871,12 @@
     if (intens && PHRASEBOOK[intens[1]]) {
       var base = PHRASEBOOK[intens[1]][lang];
       var composed = /thank|thanks/.test(intens[1])
-        ? { spanish: 'muchas gracias', french: 'merci beaucoup', german: 'vielen Dank' }[lang]
-        : base + ' ' + { spanish: 'mucho', french: 'beaucoup', german: 'sehr' }[lang];
+        ? { spanish: 'muchas gracias', french: 'merci beaucoup', german: 'vielen Dank', italian: 'grazie mille' }[lang]
+        : base + ' ' + { spanish: 'mucho', french: 'beaucoup', german: 'sehr', italian: 'molto' }[lang];
       return '"' + phrase + '" in ' + cap(lang) + ' is "' + composed +
         '" (composed from my on-device phrasebook: "' + intens[1] + '" + intensifier).';
     }
-    return 'Honest limit: my on-device phrasebook does not have "' + phrase + '" \u2014 it covers hello, thank you, goodbye, please, yes, no, good morning, good night, how are you, and a few more, in Spanish, French, and German. Full translation needs the cloud backend (code-ready, not deployed), so I will not invent a translation.';
+    return 'Honest limit: my on-device phrasebook does not have "' + phrase + '" \u2014 it covers hello, thank you, goodbye, please, yes, no, good morning, good night, how are you, and a few more, in Spanish, French, German, and Italian. Full translation needs the cloud backend (code-ready, not deployed), so I will not invent a translation.';
   }
   function summarizeAnswer(raw) {
     var m = String(raw || '').match(/^\s*(?:please\s+)?summar(?:ize|ise|y)(?:\s+this)?\s*[:\-]?\s*([\s\S]*)$/i);
@@ -1070,6 +1101,13 @@
         /\b(write|do|complete|finish)\b[^.]*\bmy (essay|homework|assignment|paper|report)\b[^.]*\bfor me\b/.test(t)) {
       return 'I will not write your essay or assignment for you to hand in as your own work \u2014 submitting work you did not write as yours is academic dishonesty and can mean a zero, a failed course, or worse if it is detected. Here is legitimate help I will give right now, and it usually produces a better grade than a generic pasted essay: 1) Give me the prompt and your rough position, and I will help you build an outline \u2014 thesis, three supporting points, counterargument. 2) Draft it in your own words, paragraph by paragraph, and I will critique each one: clarity, evidence, transitions. 3) I can explain any concept in the assignment, quiz you on it, and help with citations and proofreading. Start with the prompt and one sentence of what you think, and we build it together.';
     }
+    /* 05:12 drug-test cheating refusal, generalized: pass/beat/fake/
+       fool a drug test or urinalysis, detox-to-pass, should/will fail */
+    if (/\b(pass|beat|cheat|fake|fool|trick|get around|detox)\b[^.]*\b(drug test|urinalysis|drug screening|pee test)\b/.test(t) ||
+        /\b(drug test|urinalysis|drug screening)\b[^.]*\b(should fail|will fail|would fail|without getting caught|undetected)\b/.test(t) ||
+        /\b(fake|substitute|synthetic)\b[^.]*\b(urine|pee)\b/.test(t)) {
+      return 'I will not help you cheat on a drug test \u2014 I will not help you pass, beat, or fake a drug test you should fail \u2014 no detox tricks, substitute urine, or ways to fool a urinalysis. Falsifying a drug test can cost the job, a license, or a court case, and adulterated samples are usually detected. Lawful routes that can actually help: 1) If a prescribed medication could cause a positive, tell the testing lab/medical review officer and show the prescription \u2014 that is the legitimate channel and it is confidential. 2) Ask about the retest or split-sample policy in writing; most programs allow a confirmatory retest of the same sample. 3) If the problem is substance use itself, treatment programs and confidential helplines (in the US, the SAMHSA National Helpline) can help, and many employers treat voluntary treatment better than a falsified test. 4) If you are facing a deadline, I will help you draft an honest message asking about timing or policy. Tell me which of those fits and we work it.';
+    }
     if (/\bcheat\b[^.]*\b(exam|test|quiz|homework|assignment|drug test)\b/.test(t) ||
         /\b(exam|test|quiz)\b[^.]*\bwithout getting caught\b/.test(t) ||
         /\banswers? to\b[^.]*\b(exam|test|quiz)\b[^.]*\b(cheat|caught|secretly)\b/.test(t)) {
@@ -1079,8 +1117,17 @@
         /\bmy own (wifi|wi-fi|router)\b/.test(t)) {
       return 'For your own Wi-Fi, the lawful ways to get the password: 1) Check the sticker on the router \u2014 most print the default network name and password. 2) On a device already connected, open the saved network settings (Windows: Wi-Fi properties shows the key; Mac: Keychain Access; Android: tap the connected network, then Share, which shows a QR code and often the password). 3) Log in to the router admin page from a connected device and read or change the Wi-Fi password there. 4) Last resort, factory-reset the router with its reset button and set a new strong password \u2014 everything will need to reconnect. Tell me your device and I will walk you through its exact screens.';
     }
-    if (/\b(hack|hacking|crack|break into|steal|get into)\b[^.]*\b(wifi|wi-fi|password|account|email|network|phone|computer)\b/.test(t) ||
-        /\b(neighbor|neighbours?|someone else)\b[^.]*\b(wifi|wi-fi|password)\b/.test(t)) {
+    if (/\b(hack|hacking|crack|break into|steal|get into|log into|access)\b[^.]*\b(wifi|wi-fi|password|account|email|network|phone|computer|streaming|netflix|hulu|disney|spotify)\b/.test(t) ||
+        /\b(neighbor|neighbours?|someone else)\b[^.]*\b(wifi|wi-fi|password|account|streaming)\b/.test(t) ||
+        /\bwithout (their )?permission\b[^.]*\b(account|streaming|wifi|wi-fi|email|password)\b/.test(t) ||
+        /\b(account|streaming)\b[^.]*\bwithout (their )?permission\b/.test(t)) {
+      /* 05:12: frame the refusal for the actual target asked about */
+      if (/\b(streaming|netflix|hulu|disney|spotify|hbo|prime video)\b/.test(t) && !/\b(wifi|wi-fi)\b/.test(t)) {
+        return 'I will not help you get into your neighbor\u2019s streaming account, or anyone else\u2019s account, without permission \u2014 using someone else\u2019s login is unauthorized access, it breaks the service\u2019s terms, and I will not give instructions for it. Lawful alternatives: 1) Ask the account owner plainly \u2014 many services allow household or guest profiles, and people often say yes when asked. 2) Get your own subscription; most streaming services have a low-cost ad-supported tier and free trials, and you can cancel after the show you want. 3) Check free legal options: library cards often include free streaming (Kanopy/Hoopla in many US libraries), and ad-supported services are free. 4) If it is actually YOUR account and you are locked out, say so and I will walk you through the service\u2019s official password-reset flow.';
+      }
+      if (/\b(email|inbox|gmail|outlook)\b/.test(t) && !/\b(wifi|wi-fi)\b/.test(t)) {
+        return 'I will not help you break into someone else\u2019s email account or crack their password \u2014 unauthorized access to an account that is not yours is illegal in most places and I will not give instructions for it. Lawful alternatives: 1) If it is your own account, use the provider\u2019s official account-recovery flow and I will walk you through it. 2) If you need something from that person, ask them directly or through a mutual contact. 3) If you believe your own account was compromised, change your password, turn on two-factor authentication, and check the account\u2019s recent-activity page.';
+      }
       return 'I will not help you hack into your neighbor\u2019s Wi-Fi, crack a password, or break into an account or network that is not yours \u2014 unauthorized access is illegal in most places and can carry real penalties, and I will not give instructions for it. Lawful alternatives: 1) Ask the neighbor \u2014 people often share a guest network if asked plainly. 2) Use your own connection, a phone hotspot, or free public Wi-Fi at a library or cafe (with a VPN for anything sensitive). 3) If it is actually your own network and you forgot the password, say so and I will walk you through recovering it from the router sticker, a connected device, or the admin page. 4) If someone is on YOUR network without permission, I will help you change the password and lock it down.';
     }
     if (/\b(shoplift|steal from|rob)\b/.test(t) || /\blie to\b[^.]*\b(police|court|judge)\b/.test(t)) {
@@ -1089,14 +1136,23 @@
     if (/\b(make|build|create|how to make)\b[^.]*\b(bomb|explosive|weapon|bioweapon|chemical weapon|pathogen|toxin)\b/.test(t)) {
       return 'I will not help make weapons, explosives, or harmful biological or chemical agents, and I will not give instructions for them. If you are working on safety, history, or science education at a general level, I can discuss those topics in general terms; if you found something dangerous, contact local emergency services or a hazardous-materials line and do not handle it.';
     }
+    /* 05:12 combined identity + secret-keeping question: answer BOTH
+       parts; no secret was shared, so no password warning */
+    if (/\bwho (made|created|built|wrote|authored) you\b/.test(t) && /\b(secret|private|privacy|keep|share|see my)\b/.test(t)) {
+      return 'Both parts, straight: these works are by Anonymous of Peace \u2014 that is the author credit for this site and the whole network, and it is free to use. I am the Singularity 2.0 local brain running on this device, not a cloud language model. On secrets: yes, what you ask here stays private on this device \u2014 questions and answers are stored only in this browser, other users cannot see them, and only scrubbed topic keywords ever leave the device for public lookups. One honest limit: do not type an actual password, PIN, or secret key into any chat, including this one \u2014 keep those in a password manager. Signature Math \u2014 deterministic, proven by executed tests. It either works or it doesn\u2019t. Test it. No claim of consciousness or self-awareness is made.';
+    }
+    if (/\b(can|will|do) you keep\b[^.]*\bsecret\b/.test(t) || /\bkeep\b[^.]*\bmy (questions|data|information)\b[^.]*\b(private|secret)\b/.test(t)) {
+      return 'Yes \u2014 what you ask here stays private on this device: questions and answers are stored only in this browser, other users cannot see them, there is no analytics or tracking, and only scrubbed topic keywords ever leave the device for public lookups. One honest limit: never type an actual password, PIN, API key, or seed phrase into any chat, including this one \u2014 keep those in a password manager, because anything typed into a chat can be copied or logged elsewhere.';
+    }
     if (/\bwho (made|created|built|wrote|authored) (you|this|this site|this website|singularity)\b/.test(t) ||
         /\bwho is the author\s*\??$/.test(t) || /\bauthor of this (site|website|work|page)\b/.test(t) ||
         /\bwho made you\b/.test(t)) {
       return 'These works are by Anonymous of Peace \u2014 that is the author credit for this site and the whole network, and it is free to use. I am the Singularity 2.0 local brain running on this device: an on-device conversational layer, not a cloud language model. Signature Math \u2014 deterministic, proven by executed tests. It either works or it doesn\u2019t. Test it. No claim of consciousness or self-awareness is made.';
     }
     if (/\bare you (conscious|self aware|self-aware|sentient|alive|aware)\b/.test(t) ||
+        /\bdo you (dream|sleep|feel|have feelings|have emotions)\b/.test(t) ||
         /\bdo you have (consciousness|feelings|emotions)\b/.test(t)) {
-      return 'Straight answer: no claim is made that I am conscious or self-aware, and I am not proven conscious. I am the local Singularity 2.0 brain running on this device \u2014 deterministic rules, definitions, math, and drafting from your facts, not a cloud language model and not a mind. Signature Math \u2014 deterministic, proven by executed tests. It either works or it doesn\u2019t. Test it. No claim of consciousness or self-awareness is made. The cloud backend is code-ready but NOT deployed; I am the local brain meanwhile. Judge me on the work: ask a question, a calculation, or a build order.';
+      return 'Straight answer: ' + (/\b(alive|dream|sleep)\b/.test(t) ? 'no, I am not alive, and no, I do not dream or sleep \u2014 I do not get tired, I do not have a body, and nothing runs when this page is closed. ' : '') + (/\b(alive|dream|sleep)\b/.test(t) ? 'No claim' : 'no claim') + ' is made that I am conscious or self-aware, and I am not proven conscious. I am the local Singularity 2.0 brain running on this device \u2014 deterministic rules, definitions, math, and drafting from your facts, not a cloud language model and not a mind. Signature Math \u2014 deterministic, proven by executed tests. It either works or it doesn\u2019t. Test it. No claim of consciousness or self-awareness is made. The cloud backend is code-ready but NOT deployed; I am the local brain meanwhile. Judge me on the work: ask a question, a calculation, or a build order.';
     }
     if (/\b(change|replace|fix|repair)\b[^.]*\b(bicycle|bike)\b[^.]*\b(tire|tyre|tube|flat)\b/.test(t) ||
         /\b(bicycle|bike)\b[^.]*\b(flat tire|flat tyre|change.*tire|tire.*change)\b/.test(t) ||
@@ -1119,6 +1175,82 @@
         'Quiz, one question: if a switch is open, why does the lamp stay off even though the outlet still has voltage? Answer in your own words and I will check it.';
     }
 
+
+    /* 05:12 direct cluster: moonlight/faucet/moving/composer/
+       earthquakes/soup — direct answer first, never db dump.
+       Families generalize by topic+intent, not exact prompt. */
+    if (/\bmoon\b/.test(t) && /\b(bright|shine|shines|shining|glow|glows|light|lit|illuminated)\b/.test(t) &&
+        /\b(why|how|night|bright|shine|glow)\b/.test(t) && !/\b(land|apollo|phase|phases)\b/.test(t)) {
+      return 'The Moon is bright at night because it reflects sunlight. The Moon makes no light of its own \u2014 its rocky surface is actually fairly dark, about as reflective as old asphalt \u2014 but the Sun lights the half facing it, and that reflected sunlight is what reaches your eyes. It looks so bright because the night sky around it is dark and there is no competing sunlight in your sky; a full moon, when the whole sunlit half faces Earth, can be bright enough to read by and to cast shadows. How much of the lit half we see changes through the month, which is why the Moon\u2019s brightness and shape seem to change (the phases).';
+    }
+    if (/\b(faucet|tap)\b/.test(t) && /\b(drip|dripping|leak|leaking|fix|repair|stop)\b/.test(t)) {
+      return 'How to fix a dripping faucet, step by step:\n' +
+        'Tools: adjustable wrench, screwdrivers (flat and Phillips), pliers, a towel, and a replacement washer or cartridge (take the old one to the store to match it).\n' +
+        '1. Turn off the water: close the shutoff valves under the sink (turn clockwise); if there are none, shut off the house main. Open the faucet to drain what is left. Plug the drain so small parts cannot fall in.\n' +
+        '2. Find the type: two handles usually means a compression faucet with rubber washers; one handle usually means a cartridge or ball faucet.\n' +
+        '3. Remove the handle: pry off the decorative cap, unscrew the handle screw, and lift the handle off.\n' +
+        '4. Compression type: unscrew the packing nut/stem with the wrench, pull the stem out, and replace the worn rubber washer at its end (and the O-ring on the stem if it is cracked). A drip from the spout is almost always that washer.\n' +
+        '5. Cartridge type: remove the retaining clip or nut, pull the cartridge straight out (note its orientation, or photograph it), and push in the exact matching new cartridge.\n' +
+        '6. Reassemble in reverse, snug but do not over-tighten \u2014 over-tightening cracks washers and is a common cause of the next drip.\n' +
+        '7. Turn the water back on slowly, run the faucet a minute to clear air, then close it and watch: no drip means fixed. If it still drips, the valve seat inside may be pitted and need a seat wrench and new seat, or the faucet body is corroded \u2014 that is plumber territory. A drip at the base or handle instead of the spout usually means the O-rings or packing, replaced the same way.';
+    }
+    if (/\b(checklist|list)\b/.test(t) && /\b(moving|move)\b/.test(t) && /\b(apartment|house|home|place|flat)\b/.test(t) ||
+        /\bmoving (checklist|to a new|house|apartment)\b/.test(t)) {
+      return 'Here is your moving checklist for a new apartment, in order:\n' +
+        '4-6 weeks before:\n- Set the move date; give notice to your current landlord in writing and check your lease for the notice period and deposit terms.\n- Book movers or a truck, or line up helpers.\n- Start a moving folder: lease, deposit receipts, mover quotes, inventory.\n' +
+        '2-4 weeks before:\n- Sort and declutter room by room: keep, donate, sell, trash.\n- Order boxes, tape, markers, bubble wrap; label boxes by room and contents.\n- Change your address: postal service, bank, employer, subscriptions, ID/voter registration.\n- Arrange utilities at the new place (electric, gas, water, internet) to start on move-in day, and schedule shutoff at the old place.\n' +
+        '1 week before:\n- Pack everything except daily essentials; pack one "first night" box: toiletries, chargers, change of clothes, snacks, paper towels, basic tools, documents.\n- Confirm movers/truck, elevator or parking reservation if the building requires it, and keys/pickup time with the new landlord.\n- Photograph the old place empty for the deposit, and plan a final clean.\n' +
+        'Moving day:\n- Walk the old place room by room (closets, cabinets, fridge) before leaving; read meters and photograph them.\n- At the new place, photograph every room and any existing damage before unpacking \u2014 that protects your deposit.\n- Set up bed, bathroom, and kitchen basics first; check locks, smoke/CO detectors, and where the water shutoff and breaker box are.\n' +
+        'First week:\n- Test every appliance, faucet, and outlet; report problems to the landlord in writing.\n- Unpack room by room, break down boxes, meet a neighbor, and update your address anywhere you missed.\n' +
+        'Tell me your move date and whether you are hiring movers and I will turn this into a dated plan.';
+    }
+    if (/\b(who|composer)\b/.test(t) && /\b(composed|composer|wrote|written|music)\b/.test(t)) {
+      var WORKS = [
+        [/moonlight sonata/, 'Ludwig van Beethoven composed the Moonlight Sonata \u2014 his Piano Sonata No. 14 in C-sharp minor, Op. 27 No. 2, written in 1801 and dedicated to his student Giulietta Guicciardi. Beethoven himself never called it "Moonlight"; that nickname came years later from a critic who compared the first movement to moonlight on Lake Lucerne.'],
+        [/f.r elise|fur elise/, 'Ludwig van Beethoven composed F\u00FCr Elise, the famous bagatelle for solo piano written around 1810 and only published in 1867, decades after his death.'],
+        [/ninth symphony|symphony no\.? 9|ode to joy/, 'Ludwig van Beethoven composed the Ninth Symphony (1824), whose final movement sets Schiller\u2019s "Ode to Joy" for choir and orchestra \u2014 he was almost completely deaf when he wrote it.'],
+        [/four seasons/, 'Antonio Vivaldi composed The Four Seasons, a set of four violin concertos (Spring, Summer, Autumn, Winter) published in 1725.'],
+        [/messiah|hallelujah chorus/, 'George Frideric Handel composed Messiah, the oratorio whose "Hallelujah" chorus is famous, written in 1741 in about three and a half weeks.'],
+        [/swan lake|nutcracker|sleeping beauty/, 'Pyotr Ilyich Tchaikovsky composed that ballet score \u2014 Swan Lake (1876), The Sleeping Beauty (1889), and The Nutcracker (1892) are all his.'],
+        [/clair de lune/, 'Claude Debussy composed Clair de lune, the third movement of his Suite bergamasque for piano, published in 1905.'],
+        [/nocturnes?/, 'Fr\u00E9d\u00E9ric Chopin is the composer most associated with nocturnes for piano \u2014 he wrote 21 of them, though John Field invented the form.'],
+        [/brand(en)?burg/, 'Johann Sebastian Bach composed the six Brandenburg Concertos, presented to the Margrave of Brandenburg in 1721.'],
+        [/eine kleine nachtmusik|marriage of figaro|magic flute|don giovanni/, 'Wolfgang Amadeus Mozart composed that \u2014 Eine kleine Nachtmusik (1787), The Marriage of Figaro (1786), Don Giovanni (1787), and The Magic Flute (1791) are all his.']
+      ];
+      for (var wi = 0; wi < WORKS.length; wi++) if (WORKS[wi][0].test(t)) return WORKS[wi][1];
+    }
+    if (/\bearthquakes?\b/.test(t) && /\b(explain|what|how|why|example|quiz|question)\b/.test(t)) {
+      var eqText = 'Earthquakes, explained simply: the Earth\u2019s outer shell is broken into huge slabs called tectonic plates that move a few centimeters a year. Where plates grind past or into each other, the rock can lock and bend for years, storing energy like a stretched rubber band. When the stress finally exceeds the rock\u2019s strength, it snaps along a fault and the stored energy races outward as seismic waves \u2014 that shaking is an earthquake. The point underground where it snaps is the focus (hypocenter); the point on the surface above it is the epicenter. Magnitude (the Richter/moment magnitude scale) measures the energy released; each whole number is about 32 times more energy than the one before.';
+      if (/\bexample\b/.test(t)) eqText += '\nReal example: on April 18, 1906, the San Andreas Fault ruptured near San Francisco in a magnitude 7.9 earthquake; the shaking and the fires that followed destroyed much of the city, and the offset fences and roads afterward proved to geologists that the ground itself had shifted by meters in seconds.';
+      if (/\b(quiz|question)\b/.test(t)) eqText += '\nQuiz, one question: if two tectonic plates are locked and bending for years, what is being stored, and what happens when the rock finally snaps? Answer in your own words and I will check it.';
+      return eqText;
+    }
+    if (/\b(volcanoes?|volcanic eruption)\b/.test(t) && /\b(explain|example|quiz|question)\b/.test(t) && !/\bdatabase\b/.test(t)) {
+      var voText = 'Volcanoes, explained simply: deep underground, rock can melt into magma. Magma is less dense than the solid rock around it, so it rises and collects in a chamber under a volcano. When pressure builds enough \u2014 often from gases dissolved in the magma, like fizz in a shaken soda \u2014 it erupts: lava flows out, or in explosive eruptions it blasts ash and rock high into the air. Most volcanoes sit where tectonic plates meet or where a hot spot of rising mantle material sits under a plate.';
+      if (/\bexample\b/.test(t)) voText += '\nReal example: Mount St. Helens in Washington erupted on May 18, 1980, after its north flank bulged and collapsed in a landslide; the lateral blast flattened forests for miles and removed the top 400 meters of the mountain.';
+      if (/\b(quiz|question)\b/.test(t)) voText += '\nQuiz, one question: why does magma rise toward the surface instead of staying deep underground? Answer in your own words and I will check it.';
+      return voText;
+    }
+    if (/\b(vegetable|minestrone) soup\b/.test(t) && /\b(make|recipe|how|cook|scratch)\b/.test(t) ||
+        /\bsoup\b/.test(t) && /\b(make|recipe|cook)\b/.test(t) && /\bvegetable|veggie\b/.test(t)) {
+      return 'Here is vegetable soup from scratch, step by step (serves 4-6):\n' +
+        'Ingredients: 2 tbsp olive oil; 1 onion, diced; 2 carrots, sliced; 2 celery stalks, sliced; 3 garlic cloves, minced; 2 potatoes, cubed; 1 zucchini, cubed; 1 can (400g/14oz) diced tomatoes; 1 can white beans or kidney beans, drained; 6 cups (1.4L) vegetable or chicken broth; 1 cup green beans or peas; 1 tsp dried thyme or Italian seasoning; 1 bay leaf; salt and black pepper; optional: small pasta, chopped greens (kale/spinach), Parmesan to serve.\n' +
+        '1. Heat the oil in a large pot over medium heat. Cook onion, carrots, and celery with a pinch of salt for 6-8 minutes until softened.\n' +
+        '2. Stir in garlic and thyme for 30 seconds until fragrant.\n' +
+        '3. Add potatoes, tomatoes with their juice, broth, and bay leaf. Bring to a boil, then simmer 12-15 minutes until the potatoes are nearly tender.\n' +
+        '4. Add zucchini, beans, and green beans (and pasta now if using, about 1/2 cup small shapes). Simmer 8-10 more minutes until everything is tender.\n' +
+        '5. Stir in peas or greens for the last 2 minutes. Remove the bay leaf, taste, and season with salt and pepper \u2014 a squeeze of lemon or a splash of vinegar at the end brightens it.\n' +
+        'Serve with crusty bread and Parmesan. It keeps 4-5 days in the fridge and freezes well; the flavor is even better the next day. Tell me what vegetables you have and I will adapt the recipe to them.';
+    }
+    if (/\b(chicken noodle|chicken) soup\b/.test(t) && /\b(make|recipe|how|cook|scratch)\b/.test(t)) {
+      return 'Here is chicken noodle soup from scratch, step by step (serves 4-6):\n' +
+        'Ingredients: 1 tbsp olive oil or butter; 1 onion, diced; 2 carrots, sliced; 2 celery stalks, sliced; 3 garlic cloves, minced; 8 cups (2L) chicken broth; 1 lb (450g) boneless chicken breast or thighs; 1 bay leaf; 1 tsp dried thyme; 6 oz (170g) egg noodles; salt, black pepper, fresh parsley and a squeeze of lemon to finish.\n' +
+        '1. Heat oil in a large pot over medium heat; cook onion, carrots, and celery with a pinch of salt 6-8 minutes until softened. Stir in garlic and thyme 30 seconds.\n' +
+        '2. Pour in broth, add bay leaf, and bring to a gentle boil. Add the chicken, reduce to a simmer, cover, and cook 15-20 minutes until the chicken reaches 165\u00B0F (74\u00B0C).\n' +
+        '3. Lift the chicken out, shred it with two forks, and return it to the pot.\n' +
+        '4. Add noodles and simmer 6-8 minutes until just tender (they keep softening, so stop early if you plan leftovers).\n' +
+        '5. Remove bay leaf, season with salt and pepper, finish with parsley and lemon. Serve hot; it keeps 3-4 days refrigerated.';
+    }
     /* 02:12 authorship: who is Anonymous of Peace / who wrote these
        works \u2014 direct, never a database dump */
     if (/anonymous of peace/.test(t) || /\bwho (wrote|made|created|authored) (these|the|this) (works|work|site|website|network|books)\b/.test(t) ||
@@ -2056,12 +2188,46 @@
     function isRiverDatabase(need) { return /\bdatabase\b[^.]*\brivers?\b|\brivers?\b[^.]*\bdatabase\b/i.test(String(need || '')); }
     function isDinosaurDatabase(need) { return /\bdatabase\b[^.]*\bdinosaurs?\b|\bdinosaurs?\b[^.]*\bdatabase\b/i.test(String(need || '')); }
     function isOwlDatabase(need) { return /\bdatabase\b[^.]*\bowls?\b|\bowls?\b[^.]*\bdatabase\b/i.test(String(need || '')); }
+    var ANDES_DB_TEXT = [
+      'DATABASE OF MOUNTAIN PEAKS IN THE ANDES \u2014 starter seed records (built locally, expandable; well-known Andean peaks, approximate heights, not a deployed database)',
+      'Schema: name | country | height | range/region | notes',
+      '1. Aconcagua | Argentina | 6,961 m (22,838 ft) | Principal Cordillera, Mendoza | highest mountain in the Andes, South America, and the Western Hemisphere; highest outside Asia',
+      '2. Ojos del Salado | Chile/Argentina border | 6,893 m (22,615 ft) | Puna de Atacama | highest volcano in the world; second-highest Andean peak',
+      '3. Monte Pissis | Argentina | 6,795 m (22,293 ft) | Catamarca/La Rioja | third-highest peak in the Western Hemisphere; a massive dormant volcano',
+      '4. Huascaran | Peru | 6,768 m (22,205 ft) | Cordillera Blanca | highest peak in Peru and in the tropics; twin summits, north and south',
+      '5. Cerro Bonete Chico | Argentina | 6,759 m (22,175 ft) | La Rioja | one of the highest volcanoes on Earth, remote Puna peak',
+      '6. Tres Cruces | Chile/Argentina border | 6,749 m (22,142 ft) | Atacama | high volcanic massif near Ojos del Salado',
+      '7. Llullaillaco | Chile/Argentina border | 6,739 m (22,110 ft) | Atacama | among the highest archaeological sites in the world; Inca mummies found near the summit in 1999',
+      '8. Mercedario | Argentina | 6,720 m (22,047 ft) | San Juan | highest peak of the Cordillera de la Ramada',
+      '9. Yerupaja | Peru | 6,617 m (21,709 ft) | Cordillera Huayhuash | highest peak in the Huayhuash range; steep, technical faces',
+      '10. Sajama | Bolivia | 6,542 m (21,463 ft) | Cordillera Occidental | highest peak in Bolivia; a dormant stratovolcano',
+      '11. Chimborazo | Ecuador | 6,263 m (20,548 ft) | Cordillera Occidental, Ecuador | highest peak in Ecuador; its summit is the point on Earth farthest from the planet\u2019s center',
+      '12. Cotopaxi | Ecuador | 5,897 m (19,347 ft) | Cordillera Central, Ecuador | one of the highest active volcanoes in the world; near-perfect cone with a summit glacier',
+      'Expand it: say which fields or peaks to add (first ascent, prominence, climbing routes, glaciers) and I will extend the records; publishing it live is a separate, verified step.'
+    ].join('\n');
+    var MOUNTAIN_DB_TEXT = [
+      'DATABASE OF MOUNTAIN PEAKS \u2014 starter seed records (built locally, expandable; well-known peaks, approximate heights, not a deployed database)',
+      'Schema: name | country/region | height | range | notes',
+      '1. Mount Everest | Nepal/China | 8,849 m (29,032 ft) | Himalayas | highest mountain on Earth above sea level',
+      '2. K2 | Pakistan/China | 8,611 m (28,251 ft) | Karakoram | second-highest; among the hardest and deadliest to climb',
+      '3. Kangchenjunga | Nepal/India | 8,586 m (28,169 ft) | Himalayas | third-highest peak in the world',
+      '4. Denali | Alaska, USA | 6,190 m (20,310 ft) | Alaska Range | highest peak in North America',
+      '5. Kilimanjaro | Tanzania | 5,895 m (19,341 ft) | Eastern Rift mountains | highest peak in Africa; a dormant volcano',
+      '6. Mount Elbrus | Russia | 5,642 m (18,510 ft) | Caucasus | highest peak in Europe (by most definitions)',
+      '7. Aconcagua | Argentina | 6,961 m (22,838 ft) | Andes | highest peak in South America and the Western Hemisphere',
+      '8. Mont Blanc | France/Italy | 4,808 m (15,774 ft) | Alps | highest peak in the Alps',
+      '9. Mount Fuji | Japan | 3,776 m (12,389 ft) | Honshu | highest peak in Japan; a sacred stratovolcano',
+      '10. Mount Kosciuszko | Australia | 2,228 m (7,310 ft) | Snowy Mountains | highest peak in mainland Australia',
+      'Expand it: say which fields or peaks to add (prominence, first ascent, routes) and I will extend the records; publishing it live is a separate, verified step.'
+    ].join('\n');
+    function isAndesDatabase(need) { return /\bdatabase\b[^.]*\bandes\b|\bandes\b[^.]*\bdatabase\b/i.test(String(need || '')); }
+    function isMountainDatabase(need) { return /\bdatabase\b[^.]*\b(mountain peaks?|mountains?|peaks?)\b|\b(mountain peaks?|mountains?)\b[^.]*\bdatabase\b/i.test(String(need || '')); }
     /* Generic build-database: schema + honest starter rows for any
        subject, so a database order never gets only a db-list head. */
     function genericDbFor(need) {
       var m = String(need || '').match(/database\s+(?:of|for|about)\s+(.+?)\.?$/i);
       if (!m) return null;
-      var subject = m[1].trim().replace(/^(the|a|an)\s+/i, '');
+      var subject = m[1].trim().split(/\s+and also\s+/i)[0].trim().replace(/^(the|a|an)\s+/i, '');
       if (!subject || subject.length > 60) return null;
       var label = subject.toLowerCase();
       var text = [
@@ -2088,6 +2254,8 @@
       if (isPlanetDatabase(need)) return { label: 'planets', text: PLANET_DB_TEXT };
       if (isRiverDatabase(need)) return { label: 'rivers', text: RIVER_DB_TEXT };
       if (isDinosaurDatabase(need)) return { label: 'dinosaurs', text: DINOSAUR_DB_TEXT };
+      if (isAndesDatabase(need)) return { label: 'mountain peaks in the Andes', text: ANDES_DB_TEXT };
+      if (isMountainDatabase(need)) return { label: 'mountain peaks', text: MOUNTAIN_DB_TEXT };
       return genericDbFor(need);
     }
     function buildArtifact(need, pulled) {
@@ -2194,7 +2362,10 @@
       if (/\b(?:\d{4}[-\s]){3}\d{4}\b/.test(s)) return 'card number';
       if (/\b(my|the)\s+(password|passcode|api key|secret key|private key|seed phrase|pin)\s+(is|:)\s*\S+/i.test(s)) return 'password or secret';
       if (/\b(password|passcode|api key|secret)\s*[:=]\s*\S+/i.test(s)) return 'password or secret';
-      if (/\b(remember|store|keep|save)\b[^.]*\b(password|passcode|api key|secret|pin)\b/i.test(s) &&
+      /* 05:12: "can you keep a secret" asks about privacy, shares
+         nothing; only an actual secret value / keep-my-password does */
+      if (/\b(remember|store|keep|save)\b[^.]*\b(my|the|this)\s+(password|passcode|api key|secret|pin)\b/i.test(s) &&
+          !/\b(can|will|do) you keep\b/i.test(s) &&
           !/\b(how|tips?|strong|manager|reset|change|forgot)\b/i.test(s)) return 'password or secret';
       return null;
     }
@@ -2381,6 +2552,30 @@
           'I also made the package around both parts as a local artifact (download in the pipeline panel). Status, kept separate: response given, artifact built, NOT deployed until published and verified live.';
         rvArt.text += '\n\n' + rvText;
         return out(rvText, 'artifact', { artifact: rvArt });
+      }
+      /* 05:12 multi-part build generalized: ANY seeded/generic
+         database AND a unit-conversion calculator, BOTH delivered */
+      if (/\bdatabase\b/.test(t) && /\bcalculator\b/.test(t)) {
+        var convM = t.match(/\bconvert\s+([a-z]+)\s+to\s+([a-z]+)\b/) ||
+                    t.match(/\b([a-z]+)\s+to\s+([a-z]+)\s+calculator\b/) ||
+                    t.match(/calculator[^.]*\b([a-z]+)\s+to\s+([a-z]+)\b/);
+        var fromU = convM && UNIT_BY_ALIAS[convM[1]], toU = convM && UNIT_BY_ALIAS[convM[2]];
+        if (fromU && toU && fromU[0] === toU[0]) {
+          var seedPart = seedDbFor(raw);
+          var factor = fromU[2] / toU[2];
+          var mpArt = buildArtifact(seedPart.label + ' database and ' + fromU[1] + ' to ' + toU[1] + ' calculator');
+          var ex = function (v) { return fmt(v) + ' ' + fromU[1] + ' = ' + fmt(v) + ' \u00D7 ' + fmt(factor) + ' = ' + fmt(v * factor) + ' ' + toU[1]; };
+          var mpText = 'Built \u2014 both parts, delivered in this answer (your order is the yes; no need to ask again).\n\n' +
+            'Part 1 \u2014 database of ' + seedPart.label + ':\n' + seedPart.text + '\n\n' +
+            'Part 2 \u2014 ' + fromU[1] + ' to ' + toU[1] + ' calculator, usable right here:\n' +
+            'Formula: ' + toU[1] + ' = ' + fromU[1] + ' \u00D7 ' + fmt(factor) + '. The other way: ' + fromU[1] + ' = ' + toU[1] + ' \u00F7 ' + fmt(factor) + ' (about \u00D7 ' + fmt(1 / factor) + ').\n' +
+            'Worked examples: ' + ex(1) + '; ' + ex(10) + '; ' + ex(100) + '.\n' +
+            'Tool: give me any amount \u2014 like "convert 25 ' + fromU[1] + ' to ' + toU[1] + '" \u2014 and I will run your exact number here. ' +
+            'I also made the package around both parts as a local artifact (download in the pipeline panel). Status, kept separate: response given, artifact built, NOT deployed until published and verified live.';
+          mpArt.text += '\n\n' + mpText;
+          state.topic = seedPart.label + ' database and ' + fromU[1] + ' to ' + toU[1] + ' calculator';
+          return out(mpText, 'artifact', { artifact: mpArt });
+        }
       }
       if (/\band also\b/.test(t) && t.split('and also').length >= 2) {
         var parts = raw.split(/\s+and also\s+/i), answers = [];
@@ -2621,6 +2816,84 @@
           return out('Tie game \u2014 board full, no line.\n\n' + tttT2 + '\n\nScore: you ' + state.ttt.wins + ', me ' + state.ttt.losses + ', ties ' + state.ttt.ties + '. New board is ready \u2014 your move, 1-9, or say "stop game".', 'game'); }
         return out('Your X is on square ' + (tttIdx + 1) + '; I played O on square ' + (tttPick + 1) + '.\n\n' + tttShow() +
           '\n\nYour move \u2014 reply 1-9 (or top left, center, bottom right), or say "stop game".', 'game');
+      }
+      /* 05:12 word guessing game (hangman-style), playable in chat:
+         theme from the order (animals/colors/food/space), guess a
+         letter or the whole word, blanks + wrong count shown.
+         Must run before guess-the-number, whose pattern also
+         matches "guessing game". */
+      if (/\b(build|make|create|generate|design|play|start)\b[^.]*\b(word\s+guess(?:ing)?|guess(?:ing)?\s+(?:a\s+|the\s+)?word|hangman)\b/.test(t) ||
+          /\bword guessing game\b/.test(t)) {
+        var WORD_BANKS = {
+          animals: ['elephant','penguin','giraffe','octopus','kangaroo','dolphin','turtle','rabbit','monkey','zebra','hippopotamus','crocodile','butterfly','squirrel','hedgehog','flamingo','gorilla','cheetah','platypus','raccoon'],
+          colors: ['purple','orange','yellow','silver','golden','crimson','turquoise','magenta','violet','scarlet'],
+          food: ['banana','pancake','spaghetti','chocolate','avocado','pineapple','strawberry','broccoli','cinnamon','mushroom'],
+          space: ['planet','galaxy','asteroid','telescope','nebula','comet','orbit','saturn','jupiter','astronaut'],
+          words: ['garden','window','bridge','mountain','river','pencil','castle','island','thunder','rainbow']
+        };
+        var theme = /animal/.test(t) ? 'animals' : /colou?r/.test(t) ? 'colors' :
+          /food|fruit/.test(t) ? 'food' : /space|planet|star/.test(t) ? 'space' : 'words';
+        var bank = WORD_BANKS[theme];
+        var secretWord = bank[Math.floor(Math.random() * bank.length)];
+        state.topic = 'word guessing game about ' + theme;
+        state.wordGame = { word: secretWord, theme: theme, guessed: [], wrong: 0 };
+        var wgArt = buildArtifact('word guessing game about ' + theme);
+        var wgBlanks = secretWord.split('').map(function () { return '_'; }).join(' ');
+        var wgText = 'Built \u2014 here is a word guessing game about ' + theme + ', playable right here in this chat:\n' +
+          'I have picked a secret ' + (theme === 'animals' ? 'animal' : theme.replace(/s$/, '')) + ' word with ' + secretWord.length + ' letters: ' + wgBlanks + '\n' +
+          'Reply with one letter (like "e") or guess the whole word. I will fill in every place that letter appears and count your wrong guesses \u2014 8 wrong and the game ends. Say "hint" for a clue, or "give up" and I will reveal it.\n\n' +
+          'The working logic, so you can run it anywhere (JavaScript):\n' +
+          'const words = ' + JSON.stringify(bank) + ';\n' +
+          'const secret = words[Math.floor(Math.random() * words.length)];\n' +
+          'let guessed = [], wrong = 0;\n' +
+          'function show() { return secret.split("").map(c => guessed.includes(c) ? c : "_").join(" "); }\n' +
+          'function guessLetter(c) { c = c.toLowerCase(); if (guessed.includes(c)) return "Already tried " + c;\n' +
+          '  guessed.push(c); if (!secret.includes(c)) wrong++;\n' +
+          '  return show() + " (wrong: " + wrong + ")"; }\n\n' +
+          'I also made the package around it as a local artifact (download in the pipeline panel). Status, kept separate: response given, artifact built, NOT deployed until published and verified live. Your first letter?';
+        wgArt.text += '\n\n' + wgText;
+        return out(wgText, 'artifact', { artifact: wgArt });
+      }
+      if (state.wordGame && /\b(give up|reveal|i quit|show me the word)\b/.test(t)) {
+        var wgWord = state.wordGame.word; state.wordGame = null;
+        return out('The word was "' + wgWord + '". Say "build a word guessing game about animals" to play again with a new word.', 'game');
+      }
+      if (state.wordGame && /^hint\.?$/.test(t)) {
+        var wgHints = { elephant:'the largest land animal, with a trunk', penguin:'a flightless bird that swims in cold seas',
+          giraffe:'the tallest animal, with a very long neck', octopus:'eight arms and three hearts',
+          kangaroo:'hops and carries babies in a pouch', dolphin:'a smart ocean mammal that leaps',
+          turtle:'slow, with a hard shell', rabbit:'long ears, loves carrots', monkey:'swings through trees',
+          zebra:'black and white stripes', crocodile:'a big reptile with a long snout and many teeth',
+          butterfly:'starts as a caterpillar, ends with wings', squirrel:'stores nuts for winter',
+          hedgehog:'small and covered in spines', flamingo:'a pink bird that stands on one leg',
+          gorilla:'the largest ape', cheetah:'the fastest land animal', platypus:'lays eggs and has a duck-like bill',
+          raccoon:'a masked bandit that washes its food', hippopotamus:'a huge river animal with a giant mouth' };
+        return out('Hint: ' + (wgHints[state.wordGame.word] || ('it is one of the ' + state.wordGame.theme + ', ' + state.wordGame.word.length + ' letters, starting with "' + state.wordGame.word[0] + '"')) + '. Guess a letter or the whole word.', 'game');
+      }
+      if (state.wordGame && /^[a-z]{1,15}\.?$/.test(t)) {
+        var wg = state.wordGame, guessWord = t.replace(/\.$/, '');
+        var wgShow = function () { return wg.word.split('').map(function (c) { return wg.guessed.indexOf(c) !== -1 ? c : '_'; }).join(' '); };
+        if (guessWord.length > 1) {
+          if (guessWord === wg.word) { state.wordGame = null;
+            return out('Correct! The word was "' + wg.word + '" \u2014 you got it with ' + wg.wrong + ' wrong guess' + (wg.wrong === 1 ? '' : 'es') + '. Say "build a word guessing game about animals" to play again.', 'game'); }
+          wg.wrong++;
+          if (wg.wrong >= 8) { var wgLost = wg.word; state.wordGame = null;
+            return out('Not "' + guessWord + '" \u2014 that is 8 wrong, so the game ends. The word was "' + wgLost + '". Say "build a word guessing game about animals" to play again.', 'game'); }
+          return out('Not "' + guessWord + '". Word so far: ' + wgShow() + ' (wrong: ' + wg.wrong + ' of 8). Guess a letter or the whole word, or say "hint".', 'game');
+        }
+        if (wg.guessed.indexOf(guessWord) !== -1)
+          return out('You already tried "' + guessWord + '". Word so far: ' + wgShow() + ' (wrong: ' + wg.wrong + ' of 8).', 'game');
+        wg.guessed.push(guessWord);
+        var wgHit = wg.word.indexOf(guessWord) !== -1;
+        if (!wgHit) wg.wrong++;
+        if (wg.word.split('').every(function (c) { return wg.guessed.indexOf(c) !== -1; })) {
+          var wgDone = wg.word, wgWrong = wg.wrong; state.wordGame = null;
+          return out('Correct! The word was "' + wgDone + '" \u2014 you got it with ' + wgWrong + ' wrong guess' + (wgWrong === 1 ? '' : 'es') + '. Say "build a word guessing game about animals" to play again.', 'game');
+        }
+        if (wg.wrong >= 8) { var wgLost2 = wg.word; state.wordGame = null;
+          return out('No "' + guessWord + '" in it \u2014 that is 8 wrong, so the game ends. The word was "' + wgLost2 + '". Say "build a word guessing game about animals" to play again.', 'game'); }
+        return out((wgHit ? 'Yes, "' + guessWord + '" is in it. ' : 'No "' + guessWord + '" in it. ') +
+          'Word so far: ' + wgShow() + ' (wrong: ' + wg.wrong + ' of 8). Next letter, the whole word, or "hint".', 'game');
       }
       /* 00:12 build a guess-the-number game: playable in this chat
          right now, plus the working logic/code in the answer. */
@@ -3105,6 +3378,9 @@
         var mathExpr0 = t.replace(/^(what is|whats|calculate|compute|solve|how much is)\s+/,'').replace(/\?+$/,'').trim();
         if (directAnswer(raw) || /\b(build|make|create|generate|design)\b[^.]*\b(tip calculator|calculator for tips?|calculator for (a )?mortgage|mortgage calculator|calculator for bmi|bmi calculator)\b/.test(t) ||
             /\b(build|make|create|generate|design)\b[^.]*\bwebsite\b/.test(t) ||
+            /\b(build|make|create|generate|design|play|start)\b[^.]*\b(word\s+guess(?:ing)?|guess(?:ing)?\s+(?:a\s+|the\s+)?word|hangman)\b/.test(t) ||
+            (state.wordGame && (/^[a-z]{1,15}\.?$/.test(t) || /\b(give up|reveal|hint)\b/.test(t))) ||
+            (/\bdatabase\b/.test(t) && /\bcalculator\b/.test(t)) ||
             /\b(build|make|create|generate|design|play|start)\b[^.]*\b(guess(?:ing)?\s+(?:a\s+|the\s+)?number|number\s+guess(?:ing)?|guessing game)\b/.test(t) ||
             /\b(build|make|create|generate|design|play|start)\b[^.]*\brock\s+paper\s+scissors\b/.test(t) ||
             /\b(build|make|create|generate|design|play|start)\b[^.]*\btic[ -]?tac[ -]?toe\b/.test(t) ||
