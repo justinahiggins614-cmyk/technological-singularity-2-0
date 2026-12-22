@@ -1,0 +1,6082 @@
+{
+ "name": "Singularity 2.0 shared capability registry",
+ "by": "Anonymous of Peace",
+ "price": "Free to use",
+ "generated": "2026-12-21",
+ "schema": "capability.schema.json",
+ "counts": {
+  "total": 148,
+  "live": 43,
+  "package": 105
+ },
+ "capabilities": [
+  {
+   "id": "eco-signature-math",
+   "name": "Signature Math",
+   "category": "Math & Tools",
+   "version": "2.0.0",
+   "status": "live",
+   "health": "live compartment, rollout-verified 2026-12-21",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/ecosystem/signature-math/",
+   "input_schema": {
+    "type": "object",
+    "properties": {
+     "need": {
+      "type": "string"
+     }
+    },
+    "required": [
+     "need"
+    ]
+   },
+   "output_schema": {
+    "type": "object",
+    "properties": {
+     "result": {
+      "type": "string"
+     },
+     "status": {
+      "type": "object"
+     }
+    },
+    "required": [
+     "result",
+     "status"
+    ]
+   },
+   "permissions": [
+    "read-public-index",
+    "build-local-artifact"
+   ],
+   "tests": "ecosystem rollout tests 1929/1929 (2026-12-21)",
+   "provenance": "Signature ecosystem registry; public vs Signature labeled per record"
+  },
+  {
+   "id": "eco-jah-calculator",
+   "name": "Signature Universal Paradox Immune Calculator",
+   "category": "Math & Tools",
+   "version": "2.0.0",
+   "status": "live",
+   "health": "live compartment, rollout-verified 2026-12-21",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/ecosystem/jah-calculator/",
+   "input_schema": {
+    "type": "object",
+    "properties": {
+     "need": {
+      "type": "string"
+     }
+    },
+    "required": [
+     "need"
+    ]
+   },
+   "output_schema": {
+    "type": "object",
+    "properties": {
+     "result": {
+      "type": "string"
+     },
+     "status": {
+      "type": "object"
+     }
+    },
+    "required": [
+     "result",
+     "status"
+    ]
+   },
+   "permissions": [
+    "read-public-index",
+    "build-local-artifact"
+   ],
+   "tests": "ecosystem rollout tests 1929/1929 (2026-12-21)",
+   "provenance": "Signature ecosystem registry; public vs Signature labeled per record"
+  },
+  {
+   "id": "eco-jah-dictionary",
+   "name": "The Signature Dictionary",
+   "category": "Knowledge",
+   "version": "2.0.0",
+   "status": "live",
+   "health": "live compartment, rollout-verified 2026-12-21",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/ecosystem/jah-dictionary/",
+   "input_schema": {
+    "type": "object",
+    "properties": {
+     "need": {
+      "type": "string"
+     }
+    },
+    "required": [
+     "need"
+    ]
+   },
+   "output_schema": {
+    "type": "object",
+    "properties": {
+     "result": {
+      "type": "string"
+     },
+     "status": {
+      "type": "object"
+     }
+    },
+    "required": [
+     "result",
+     "status"
+    ]
+   },
+   "permissions": [
+    "read-public-index",
+    "build-local-artifact"
+   ],
+   "tests": "ecosystem rollout tests 1929/1929 (2026-12-21)",
+   "provenance": "Signature ecosystem registry; public vs Signature labeled per record"
+  },
+  {
+   "id": "eco-jah-wiki",
+   "name": "JAH Wiki",
+   "category": "Knowledge",
+   "version": "2.0.0",
+   "status": "live",
+   "health": "live compartment, rollout-verified 2026-12-21",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/ecosystem/jah-wiki/",
+   "input_schema": {
+    "type": "object",
+    "properties": {
+     "need": {
+      "type": "string"
+     }
+    },
+    "required": [
+     "need"
+    ]
+   },
+   "output_schema": {
+    "type": "object",
+    "properties": {
+     "result": {
+      "type": "string"
+     },
+     "status": {
+      "type": "object"
+     }
+    },
+    "required": [
+     "result",
+     "status"
+    ]
+   },
+   "permissions": [
+    "read-public-index",
+    "build-local-artifact"
+   ],
+   "tests": "ecosystem rollout tests 1929/1929 (2026-12-21)",
+   "provenance": "Signature ecosystem registry; public vs Signature labeled per record"
+  },
+  {
+   "id": "eco-jah-n-wiki-leaks",
+   "name": "JAH-N Wiki Leaks",
+   "category": "Knowledge",
+   "version": "2.0.0",
+   "status": "live",
+   "health": "live compartment, rollout-verified 2026-12-21",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/ecosystem/jah-n-wiki-leaks/",
+   "input_schema": {
+    "type": "object",
+    "properties": {
+     "need": {
+      "type": "string"
+     }
+    },
+    "required": [
+     "need"
+    ]
+   },
+   "output_schema": {
+    "type": "object",
+    "properties": {
+     "result": {
+      "type": "string"
+     },
+     "status": {
+      "type": "object"
+     }
+    },
+    "required": [
+     "result",
+     "status"
+    ]
+   },
+   "permissions": [
+    "read-public-index",
+    "build-local-artifact"
+   ],
+   "tests": "ecosystem rollout tests 1929/1929 (2026-12-21)",
+   "provenance": "Signature ecosystem registry; public vs Signature labeled per record"
+  },
+  {
+   "id": "eco-signature-llama",
+   "name": "Signature Llama: The Fully Cyber Utilizable AI",
+   "category": "AI",
+   "version": "2.0.0",
+   "status": "live",
+   "health": "live compartment, rollout-verified 2026-12-21",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/ecosystem/signature-llama/",
+   "input_schema": {
+    "type": "object",
+    "properties": {
+     "need": {
+      "type": "string"
+     }
+    },
+    "required": [
+     "need"
+    ]
+   },
+   "output_schema": {
+    "type": "object",
+    "properties": {
+     "result": {
+      "type": "string"
+     },
+     "status": {
+      "type": "object"
+     }
+    },
+    "required": [
+     "result",
+     "status"
+    ]
+   },
+   "permissions": [
+    "read-public-index",
+    "build-local-artifact"
+   ],
+   "tests": "ecosystem rollout tests 1929/1929 (2026-12-21)",
+   "provenance": "Signature ecosystem registry; public vs Signature labeled per record"
+  },
+  {
+   "id": "eco-jah-ai-models",
+   "name": "The Signature AI Phone Book",
+   "category": "AI",
+   "version": "2.0.0",
+   "status": "live",
+   "health": "live compartment, rollout-verified 2026-12-21",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/ecosystem/jah-ai-models/",
+   "input_schema": {
+    "type": "object",
+    "properties": {
+     "need": {
+      "type": "string"
+     }
+    },
+    "required": [
+     "need"
+    ]
+   },
+   "output_schema": {
+    "type": "object",
+    "properties": {
+     "result": {
+      "type": "string"
+     },
+     "status": {
+      "type": "object"
+     }
+    },
+    "required": [
+     "result",
+     "status"
+    ]
+   },
+   "permissions": [
+    "read-public-index",
+    "build-local-artifact"
+   ],
+   "tests": "ecosystem rollout tests 1929/1929 (2026-12-21)",
+   "provenance": "Signature ecosystem registry; public vs Signature labeled per record"
+  },
+  {
+   "id": "eco-cyber-patent-catalog",
+   "name": "Globally Rejustered Patent Catalog",
+   "category": "Catalogs",
+   "version": "2.0.0",
+   "status": "live",
+   "health": "live compartment, rollout-verified 2026-12-21",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/ecosystem/cyber-patent-catalog/",
+   "input_schema": {
+    "type": "object",
+    "properties": {
+     "need": {
+      "type": "string"
+     }
+    },
+    "required": [
+     "need"
+    ]
+   },
+   "output_schema": {
+    "type": "object",
+    "properties": {
+     "result": {
+      "type": "string"
+     },
+     "status": {
+      "type": "object"
+     }
+    },
+    "required": [
+     "result",
+     "status"
+    ]
+   },
+   "permissions": [
+    "read-public-index",
+    "build-local-artifact"
+   ],
+   "tests": "ecosystem rollout tests 1929/1929 (2026-12-21)",
+   "provenance": "Signature ecosystem registry; public vs Signature labeled per record"
+  },
+  {
+   "id": "eco-signature-one-archive",
+   "name": "Signature Spec Catalog Pending Patents",
+   "category": "Catalogs",
+   "version": "2.0.0",
+   "status": "live",
+   "health": "live compartment, rollout-verified 2026-12-21",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/ecosystem/signature-one-archive/",
+   "input_schema": {
+    "type": "object",
+    "properties": {
+     "need": {
+      "type": "string"
+     }
+    },
+    "required": [
+     "need"
+    ]
+   },
+   "output_schema": {
+    "type": "object",
+    "properties": {
+     "result": {
+      "type": "string"
+     },
+     "status": {
+      "type": "object"
+     }
+    },
+    "required": [
+     "result",
+     "status"
+    ]
+   },
+   "permissions": [
+    "read-public-index",
+    "build-local-artifact"
+   ],
+   "tests": "ecosystem rollout tests 1929/1929 (2026-12-21)",
+   "provenance": "Signature ecosystem registry; public vs Signature labeled per record"
+  },
+  {
+   "id": "eco-jah-computer-systems",
+   "name": "The Signature PC System Depository",
+   "category": "Catalogs",
+   "version": "2.0.0",
+   "status": "live",
+   "health": "live compartment, rollout-verified 2026-12-21",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/ecosystem/jah-computer-systems/",
+   "input_schema": {
+    "type": "object",
+    "properties": {
+     "need": {
+      "type": "string"
+     }
+    },
+    "required": [
+     "need"
+    ]
+   },
+   "output_schema": {
+    "type": "object",
+    "properties": {
+     "result": {
+      "type": "string"
+     },
+     "status": {
+      "type": "object"
+     }
+    },
+    "required": [
+     "result",
+     "status"
+    ]
+   },
+   "permissions": [
+    "read-public-index",
+    "build-local-artifact"
+   ],
+   "tests": "ecosystem rollout tests 1929/1929 (2026-12-21)",
+   "provenance": "Signature ecosystem registry; public vs Signature labeled per record"
+  },
+  {
+   "id": "eco-signature-books",
+   "name": "The Signature Book Depository",
+   "category": "Media",
+   "version": "2.0.0",
+   "status": "live",
+   "health": "live compartment, rollout-verified 2026-12-21",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/ecosystem/signature-books/",
+   "input_schema": {
+    "type": "object",
+    "properties": {
+     "need": {
+      "type": "string"
+     }
+    },
+    "required": [
+     "need"
+    ]
+   },
+   "output_schema": {
+    "type": "object",
+    "properties": {
+     "result": {
+      "type": "string"
+     },
+     "status": {
+      "type": "object"
+     }
+    },
+    "required": [
+     "result",
+     "status"
+    ]
+   },
+   "permissions": [
+    "read-public-index",
+    "build-local-artifact"
+   ],
+   "tests": "ecosystem rollout tests 1929/1929 (2026-12-21)",
+   "provenance": "Signature ecosystem registry; public vs Signature labeled per record"
+  },
+  {
+   "id": "eco-signature-comics",
+   "name": "The Signature Comic Store",
+   "category": "Media",
+   "version": "2.0.0",
+   "status": "live",
+   "health": "live compartment, rollout-verified 2026-12-21",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/ecosystem/signature-comics/",
+   "input_schema": {
+    "type": "object",
+    "properties": {
+     "need": {
+      "type": "string"
+     }
+    },
+    "required": [
+     "need"
+    ]
+   },
+   "output_schema": {
+    "type": "object",
+    "properties": {
+     "result": {
+      "type": "string"
+     },
+     "status": {
+      "type": "object"
+     }
+    },
+    "required": [
+     "result",
+     "status"
+    ]
+   },
+   "permissions": [
+    "read-public-index",
+    "build-local-artifact"
+   ],
+   "tests": "ecosystem rollout tests 1929/1929 (2026-12-21)",
+   "provenance": "Signature ecosystem registry; public vs Signature labeled per record"
+  },
+  {
+   "id": "eco-signature-newspapers",
+   "name": "The Signature Global Newspaper Archive",
+   "category": "Media",
+   "version": "2.0.0",
+   "status": "live",
+   "health": "live compartment, rollout-verified 2026-12-21",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/ecosystem/signature-newspapers/",
+   "input_schema": {
+    "type": "object",
+    "properties": {
+     "need": {
+      "type": "string"
+     }
+    },
+    "required": [
+     "need"
+    ]
+   },
+   "output_schema": {
+    "type": "object",
+    "properties": {
+     "result": {
+      "type": "string"
+     },
+     "status": {
+      "type": "object"
+     }
+    },
+    "required": [
+     "result",
+     "status"
+    ]
+   },
+   "permissions": [
+    "read-public-index",
+    "build-local-artifact"
+   ],
+   "tests": "ecosystem rollout tests 1929/1929 (2026-12-21)",
+   "provenance": "Signature ecosystem registry; public vs Signature labeled per record"
+  },
+  {
+   "id": "eco-signature-backend",
+   "name": "The Signature AI Mix and Match Generator",
+   "category": "AI",
+   "version": "2.0.0",
+   "status": "live",
+   "health": "live compartment, rollout-verified 2026-12-21",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/ecosystem/signature-backend/",
+   "input_schema": {
+    "type": "object",
+    "properties": {
+     "need": {
+      "type": "string"
+     }
+    },
+    "required": [
+     "need"
+    ]
+   },
+   "output_schema": {
+    "type": "object",
+    "properties": {
+     "result": {
+      "type": "string"
+     },
+     "status": {
+      "type": "object"
+     }
+    },
+    "required": [
+     "result",
+     "status"
+    ]
+   },
+   "permissions": [
+    "read-public-index",
+    "build-local-artifact"
+   ],
+   "tests": "ecosystem rollout tests 1929/1929 (2026-12-21)",
+   "provenance": "Signature ecosystem registry; public vs Signature labeled per record"
+  },
+  {
+   "id": "eco-signature-boundless-generators",
+   "name": "The Signature Boundless Generator Archive",
+   "category": "Generators",
+   "version": "2.0.0",
+   "status": "live",
+   "health": "live compartment, rollout-verified 2026-12-21",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/ecosystem/signature-boundless-generators/",
+   "input_schema": {
+    "type": "object",
+    "properties": {
+     "need": {
+      "type": "string"
+     }
+    },
+    "required": [
+     "need"
+    ]
+   },
+   "output_schema": {
+    "type": "object",
+    "properties": {
+     "result": {
+      "type": "string"
+     },
+     "status": {
+      "type": "object"
+     }
+    },
+    "required": [
+     "result",
+     "status"
+    ]
+   },
+   "permissions": [
+    "read-public-index",
+    "build-local-artifact"
+   ],
+   "tests": "ecosystem rollout tests 1929/1929 (2026-12-21)",
+   "provenance": "Signature ecosystem registry; public vs Signature labeled per record"
+  },
+  {
+   "id": "eco-signature-ai-mixlab",
+   "name": "The Signature AI Mix Lab",
+   "category": "AI",
+   "version": "2.0.0",
+   "status": "live",
+   "health": "live compartment, rollout-verified 2026-12-21",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/ecosystem/signature-ai-mixlab/",
+   "input_schema": {
+    "type": "object",
+    "properties": {
+     "need": {
+      "type": "string"
+     }
+    },
+    "required": [
+     "need"
+    ]
+   },
+   "output_schema": {
+    "type": "object",
+    "properties": {
+     "result": {
+      "type": "string"
+     },
+     "status": {
+      "type": "object"
+     }
+    },
+    "required": [
+     "result",
+     "status"
+    ]
+   },
+   "permissions": [
+    "read-public-index",
+    "build-local-artifact"
+   ],
+   "tests": "ecosystem rollout tests 1929/1929 (2026-12-21)",
+   "provenance": "Signature ecosystem registry; public vs Signature labeled per record"
+  },
+  {
+   "id": "eco-signature-ai-olypics",
+   "name": "AI Olympics",
+   "category": "AI",
+   "version": "2.0.0",
+   "status": "live",
+   "health": "live compartment, rollout-verified 2026-12-21",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/ecosystem/signature-ai-olypics/",
+   "input_schema": {
+    "type": "object",
+    "properties": {
+     "need": {
+      "type": "string"
+     }
+    },
+    "required": [
+     "need"
+    ]
+   },
+   "output_schema": {
+    "type": "object",
+    "properties": {
+     "result": {
+      "type": "string"
+     },
+     "status": {
+      "type": "object"
+     }
+    },
+    "required": [
+     "result",
+     "status"
+    ]
+   },
+   "permissions": [
+    "read-public-index",
+    "build-local-artifact"
+   ],
+   "tests": "ecosystem rollout tests 1929/1929 (2026-12-21)",
+   "provenance": "Signature ecosystem registry; public vs Signature labeled per record"
+  },
+  {
+   "id": "eco-signature-chip-maker",
+   "name": "The Signature Computer Chip Maker and Archive",
+   "category": "Catalogs",
+   "version": "2.0.0",
+   "status": "live",
+   "health": "live compartment, rollout-verified 2026-12-21",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/ecosystem/signature-chip-maker/",
+   "input_schema": {
+    "type": "object",
+    "properties": {
+     "need": {
+      "type": "string"
+     }
+    },
+    "required": [
+     "need"
+    ]
+   },
+   "output_schema": {
+    "type": "object",
+    "properties": {
+     "result": {
+      "type": "string"
+     },
+     "status": {
+      "type": "object"
+     }
+    },
+    "required": [
+     "result",
+     "status"
+    ]
+   },
+   "permissions": [
+    "read-public-index",
+    "build-local-artifact"
+   ],
+   "tests": "ecosystem rollout tests 1929/1929 (2026-12-21)",
+   "provenance": "Signature ecosystem registry; public vs Signature labeled per record"
+  },
+  {
+   "id": "eco-signature-app-archive",
+   "name": "The Signature App Archive",
+   "category": "Catalogs",
+   "version": "2.0.0",
+   "status": "live",
+   "health": "live compartment, rollout-verified 2026-12-21",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/ecosystem/signature-app-archive/",
+   "input_schema": {
+    "type": "object",
+    "properties": {
+     "need": {
+      "type": "string"
+     }
+    },
+    "required": [
+     "need"
+    ]
+   },
+   "output_schema": {
+    "type": "object",
+    "properties": {
+     "result": {
+      "type": "string"
+     },
+     "status": {
+      "type": "object"
+     }
+    },
+    "required": [
+     "result",
+     "status"
+    ]
+   },
+   "permissions": [
+    "read-public-index",
+    "build-local-artifact"
+   ],
+   "tests": "ecosystem rollout tests 1929/1929 (2026-12-21)",
+   "provenance": "Signature ecosystem registry; public vs Signature labeled per record"
+  },
+  {
+   "id": "eco-signature-ai-robot-matcher",
+   "name": "The Signature AI to Robot Matcher",
+   "category": "AI",
+   "version": "2.0.0",
+   "status": "live",
+   "health": "live compartment, rollout-verified 2026-12-21",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/ecosystem/signature-ai-robot-matcher/",
+   "input_schema": {
+    "type": "object",
+    "properties": {
+     "need": {
+      "type": "string"
+     }
+    },
+    "required": [
+     "need"
+    ]
+   },
+   "output_schema": {
+    "type": "object",
+    "properties": {
+     "result": {
+      "type": "string"
+     },
+     "status": {
+      "type": "object"
+     }
+    },
+    "required": [
+     "result",
+     "status"
+    ]
+   },
+   "permissions": [
+    "read-public-index",
+    "build-local-artifact"
+   ],
+   "tests": "ecosystem rollout tests 1929/1929 (2026-12-21)",
+   "provenance": "Signature ecosystem registry; public vs Signature labeled per record"
+  },
+  {
+   "id": "eco-signature-experiment-solver",
+   "name": "The Signature Experiment Solver",
+   "category": "Math & Tools",
+   "version": "2.0.0",
+   "status": "live",
+   "health": "live compartment, rollout-verified 2026-12-21",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/ecosystem/signature-experiment-solver/",
+   "input_schema": {
+    "type": "object",
+    "properties": {
+     "need": {
+      "type": "string"
+     }
+    },
+    "required": [
+     "need"
+    ]
+   },
+   "output_schema": {
+    "type": "object",
+    "properties": {
+     "result": {
+      "type": "string"
+     },
+     "status": {
+      "type": "object"
+     }
+    },
+    "required": [
+     "result",
+     "status"
+    ]
+   },
+   "permissions": [
+    "read-public-index",
+    "build-local-artifact"
+   ],
+   "tests": "ecosystem rollout tests 1929/1929 (2026-12-21)",
+   "provenance": "Signature ecosystem registry; public vs Signature labeled per record"
+  },
+  {
+   "id": "eco-signature-ai-image-video-maker",
+   "name": "Signature AI Pixel",
+   "category": "Media",
+   "version": "2.0.0",
+   "status": "live",
+   "health": "live compartment, rollout-verified 2026-12-21",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/ecosystem/signature-ai-image-video-maker/",
+   "input_schema": {
+    "type": "object",
+    "properties": {
+     "need": {
+      "type": "string"
+     }
+    },
+    "required": [
+     "need"
+    ]
+   },
+   "output_schema": {
+    "type": "object",
+    "properties": {
+     "result": {
+      "type": "string"
+     },
+     "status": {
+      "type": "object"
+     }
+    },
+    "required": [
+     "result",
+     "status"
+    ]
+   },
+   "permissions": [
+    "read-public-index",
+    "build-local-artifact"
+   ],
+   "tests": "ecosystem rollout tests 1929/1929 (2026-12-21)",
+   "provenance": "Signature ecosystem registry; public vs Signature labeled per record"
+  },
+  {
+   "id": "eco-signature-ai-song-maker",
+   "name": "Signature Music Studio",
+   "category": "Media",
+   "version": "2.0.0",
+   "status": "live",
+   "health": "live compartment, rollout-verified 2026-12-21",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/ecosystem/signature-ai-song-maker/",
+   "input_schema": {
+    "type": "object",
+    "properties": {
+     "need": {
+      "type": "string"
+     }
+    },
+    "required": [
+     "need"
+    ]
+   },
+   "output_schema": {
+    "type": "object",
+    "properties": {
+     "result": {
+      "type": "string"
+     },
+     "status": {
+      "type": "object"
+     }
+    },
+    "required": [
+     "result",
+     "status"
+    ]
+   },
+   "permissions": [
+    "read-public-index",
+    "build-local-artifact"
+   ],
+   "tests": "ecosystem rollout tests 1929/1929 (2026-12-21)",
+   "provenance": "Signature ecosystem registry; public vs Signature labeled per record"
+  },
+  {
+   "id": "eco-signature-fixit",
+   "name": "The Signature Mr Fix-It",
+   "category": "Math & Tools",
+   "version": "2.0.0",
+   "status": "live",
+   "health": "live compartment, rollout-verified 2026-12-21",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/ecosystem/signature-fixit/",
+   "input_schema": {
+    "type": "object",
+    "properties": {
+     "need": {
+      "type": "string"
+     }
+    },
+    "required": [
+     "need"
+    ]
+   },
+   "output_schema": {
+    "type": "object",
+    "properties": {
+     "result": {
+      "type": "string"
+     },
+     "status": {
+      "type": "object"
+     }
+    },
+    "required": [
+     "result",
+     "status"
+    ]
+   },
+   "permissions": [
+    "read-public-index",
+    "build-local-artifact"
+   ],
+   "tests": "ecosystem rollout tests 1929/1929 (2026-12-21)",
+   "provenance": "Signature ecosystem registry; public vs Signature labeled per record"
+  },
+  {
+   "id": "eco-signature-university",
+   "name": "The Signature University",
+   "category": "Knowledge",
+   "version": "2.0.0",
+   "status": "live",
+   "health": "live compartment, rollout-verified 2026-12-21",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/ecosystem/signature-university/",
+   "input_schema": {
+    "type": "object",
+    "properties": {
+     "need": {
+      "type": "string"
+     }
+    },
+    "required": [
+     "need"
+    ]
+   },
+   "output_schema": {
+    "type": "object",
+    "properties": {
+     "result": {
+      "type": "string"
+     },
+     "status": {
+      "type": "object"
+     }
+    },
+    "required": [
+     "result",
+     "status"
+    ]
+   },
+   "permissions": [
+    "read-public-index",
+    "build-local-artifact"
+   ],
+   "tests": "ecosystem rollout tests 1929/1929 (2026-12-21)",
+   "provenance": "Signature ecosystem registry; public vs Signature labeled per record"
+  },
+  {
+   "id": "eco-signature-earth",
+   "name": "Signature Earth",
+   "category": "World",
+   "version": "2.0.0",
+   "status": "live",
+   "health": "live compartment, rollout-verified 2026-12-21",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/ecosystem/signature-earth/",
+   "input_schema": {
+    "type": "object",
+    "properties": {
+     "need": {
+      "type": "string"
+     }
+    },
+    "required": [
+     "need"
+    ]
+   },
+   "output_schema": {
+    "type": "object",
+    "properties": {
+     "result": {
+      "type": "string"
+     },
+     "status": {
+      "type": "object"
+     }
+    },
+    "required": [
+     "result",
+     "status"
+    ]
+   },
+   "permissions": [
+    "read-public-index",
+    "build-local-artifact"
+   ],
+   "tests": "ecosystem rollout tests 1929/1929 (2026-12-21)",
+   "provenance": "Signature ecosystem registry; public vs Signature labeled per record"
+  },
+  {
+   "id": "eco-signature-flight-school",
+   "name": "The Signature Flight School",
+   "category": "World",
+   "version": "2.0.0",
+   "status": "live",
+   "health": "live compartment, rollout-verified 2026-12-21",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/ecosystem/signature-flight-school/",
+   "input_schema": {
+    "type": "object",
+    "properties": {
+     "need": {
+      "type": "string"
+     }
+    },
+    "required": [
+     "need"
+    ]
+   },
+   "output_schema": {
+    "type": "object",
+    "properties": {
+     "result": {
+      "type": "string"
+     },
+     "status": {
+      "type": "object"
+     }
+    },
+    "required": [
+     "result",
+     "status"
+    ]
+   },
+   "permissions": [
+    "read-public-index",
+    "build-local-artifact"
+   ],
+   "tests": "ecosystem rollout tests 1929/1929 (2026-12-21)",
+   "provenance": "Signature ecosystem registry; public vs Signature labeled per record"
+  },
+  {
+   "id": "eco-signature-game-store",
+   "name": "The Signature Game Store",
+   "category": "Media",
+   "version": "2.0.0",
+   "status": "live",
+   "health": "live compartment, rollout-verified 2026-12-21",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/ecosystem/signature-game-store/",
+   "input_schema": {
+    "type": "object",
+    "properties": {
+     "need": {
+      "type": "string"
+     }
+    },
+    "required": [
+     "need"
+    ]
+   },
+   "output_schema": {
+    "type": "object",
+    "properties": {
+     "result": {
+      "type": "string"
+     },
+     "status": {
+      "type": "object"
+     }
+    },
+    "required": [
+     "result",
+     "status"
+    ]
+   },
+   "permissions": [
+    "read-public-index",
+    "build-local-artifact"
+   ],
+   "tests": "ecosystem rollout tests 1929/1929 (2026-12-21)",
+   "provenance": "Signature ecosystem registry; public vs Signature labeled per record"
+  },
+  {
+   "id": "eco-signature-website-creator",
+   "name": "Signature Website Creator",
+   "category": "Generators",
+   "version": "2.0.0",
+   "status": "live",
+   "health": "live compartment, rollout-verified 2026-12-21",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/ecosystem/signature-website-creator/",
+   "input_schema": {
+    "type": "object",
+    "properties": {
+     "need": {
+      "type": "string"
+     }
+    },
+    "required": [
+     "need"
+    ]
+   },
+   "output_schema": {
+    "type": "object",
+    "properties": {
+     "result": {
+      "type": "string"
+     },
+     "status": {
+      "type": "object"
+     }
+    },
+    "required": [
+     "result",
+     "status"
+    ]
+   },
+   "permissions": [
+    "read-public-index",
+    "build-local-artifact"
+   ],
+   "tests": "ecosystem rollout tests 1929/1929 (2026-12-21)",
+   "provenance": "Signature ecosystem registry; public vs Signature labeled per record"
+  },
+  {
+   "id": "eco-signature-antivirus",
+   "name": "The Signature Antivirus",
+   "category": "System",
+   "version": "2.0.0",
+   "status": "live",
+   "health": "live compartment, rollout-verified 2026-12-21",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/ecosystem/signature-antivirus/",
+   "input_schema": {
+    "type": "object",
+    "properties": {
+     "need": {
+      "type": "string"
+     }
+    },
+    "required": [
+     "need"
+    ]
+   },
+   "output_schema": {
+    "type": "object",
+    "properties": {
+     "result": {
+      "type": "string"
+     },
+     "status": {
+      "type": "object"
+     }
+    },
+    "required": [
+     "result",
+     "status"
+    ]
+   },
+   "permissions": [
+    "read-public-index",
+    "build-local-artifact"
+   ],
+   "tests": "ecosystem rollout tests 1929/1929 (2026-12-21)",
+   "provenance": "Signature ecosystem registry; public vs Signature labeled per record"
+  },
+  {
+   "id": "eco-signature-os-updater",
+   "name": "The Signature OS Updater",
+   "category": "System",
+   "version": "2.0.0",
+   "status": "live",
+   "health": "live compartment, rollout-verified 2026-12-21",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/ecosystem/signature-os-updater/",
+   "input_schema": {
+    "type": "object",
+    "properties": {
+     "need": {
+      "type": "string"
+     }
+    },
+    "required": [
+     "need"
+    ]
+   },
+   "output_schema": {
+    "type": "object",
+    "properties": {
+     "result": {
+      "type": "string"
+     },
+     "status": {
+      "type": "object"
+     }
+    },
+    "required": [
+     "result",
+     "status"
+    ]
+   },
+   "permissions": [
+    "read-public-index",
+    "build-local-artifact"
+   ],
+   "tests": "ecosystem rollout tests 1929/1929 (2026-12-21)",
+   "provenance": "Signature ecosystem registry; public vs Signature labeled per record"
+  },
+  {
+   "id": "eco-signature-space-mapping",
+   "name": "Signature Space Mapping",
+   "category": "World",
+   "version": "2.0.0",
+   "status": "live",
+   "health": "live compartment, rollout-verified 2026-12-21",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/ecosystem/signature-space-mapping/",
+   "input_schema": {
+    "type": "object",
+    "properties": {
+     "need": {
+      "type": "string"
+     }
+    },
+    "required": [
+     "need"
+    ]
+   },
+   "output_schema": {
+    "type": "object",
+    "properties": {
+     "result": {
+      "type": "string"
+     },
+     "status": {
+      "type": "object"
+     }
+    },
+    "required": [
+     "result",
+     "status"
+    ]
+   },
+   "permissions": [
+    "read-public-index",
+    "build-local-artifact"
+   ],
+   "tests": "ecosystem rollout tests 1929/1929 (2026-12-21)",
+   "provenance": "Signature ecosystem registry; public vs Signature labeled per record"
+  },
+  {
+   "id": "eco-signature-cookbook",
+   "name": "The Signature Cookbook",
+   "category": "Media",
+   "version": "2.0.0",
+   "status": "live",
+   "health": "live compartment, rollout-verified 2026-12-21",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/ecosystem/signature-cookbook/",
+   "input_schema": {
+    "type": "object",
+    "properties": {
+     "need": {
+      "type": "string"
+     }
+    },
+    "required": [
+     "need"
+    ]
+   },
+   "output_schema": {
+    "type": "object",
+    "properties": {
+     "result": {
+      "type": "string"
+     },
+     "status": {
+      "type": "object"
+     }
+    },
+    "required": [
+     "result",
+     "status"
+    ]
+   },
+   "permissions": [
+    "read-public-index",
+    "build-local-artifact"
+   ],
+   "tests": "ecosystem rollout tests 1929/1929 (2026-12-21)",
+   "provenance": "Signature ecosystem registry; public vs Signature labeled per record"
+  },
+  {
+   "id": "eco-signature-spell-check",
+   "name": "The Signature Spell Check",
+   "category": "Math & Tools",
+   "version": "2.0.0",
+   "status": "live",
+   "health": "live compartment, rollout-verified 2026-12-21",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/ecosystem/signature-spell-check/",
+   "input_schema": {
+    "type": "object",
+    "properties": {
+     "need": {
+      "type": "string"
+     }
+    },
+    "required": [
+     "need"
+    ]
+   },
+   "output_schema": {
+    "type": "object",
+    "properties": {
+     "result": {
+      "type": "string"
+     },
+     "status": {
+      "type": "object"
+     }
+    },
+    "required": [
+     "result",
+     "status"
+    ]
+   },
+   "permissions": [
+    "read-public-index",
+    "build-local-artifact"
+   ],
+   "tests": "ecosystem rollout tests 1929/1929 (2026-12-21)",
+   "provenance": "Signature ecosystem registry; public vs Signature labeled per record"
+  },
+  {
+   "id": "eco-signature-image-grid-measure",
+   "name": "The Signature Image Grid and Measure",
+   "category": "Math & Tools",
+   "version": "2.0.0",
+   "status": "live",
+   "health": "live compartment, rollout-verified 2026-12-21",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/ecosystem/signature-image-grid-measure/",
+   "input_schema": {
+    "type": "object",
+    "properties": {
+     "need": {
+      "type": "string"
+     }
+    },
+    "required": [
+     "need"
+    ]
+   },
+   "output_schema": {
+    "type": "object",
+    "properties": {
+     "result": {
+      "type": "string"
+     },
+     "status": {
+      "type": "object"
+     }
+    },
+    "required": [
+     "result",
+     "status"
+    ]
+   },
+   "permissions": [
+    "read-public-index",
+    "build-local-artifact"
+   ],
+   "tests": "ecosystem rollout tests 1929/1929 (2026-12-21)",
+   "provenance": "Signature ecosystem registry; public vs Signature labeled per record"
+  },
+  {
+   "id": "eco-signature-cyber-mega-mall",
+   "name": "The Signature Cyber Mega-Mall",
+   "category": "Stores",
+   "version": "2.0.0",
+   "status": "live",
+   "health": "live compartment, rollout-verified 2026-12-21",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/ecosystem/signature-cyber-mega-mall/",
+   "input_schema": {
+    "type": "object",
+    "properties": {
+     "need": {
+      "type": "string"
+     }
+    },
+    "required": [
+     "need"
+    ]
+   },
+   "output_schema": {
+    "type": "object",
+    "properties": {
+     "result": {
+      "type": "string"
+     },
+     "status": {
+      "type": "object"
+     }
+    },
+    "required": [
+     "result",
+     "status"
+    ]
+   },
+   "permissions": [
+    "read-public-index",
+    "build-local-artifact"
+   ],
+   "tests": "ecosystem rollout tests 1929/1929 (2026-12-21)",
+   "provenance": "Signature ecosystem registry; public vs Signature labeled per record"
+  },
+  {
+   "id": "eco-signature-3d-print",
+   "name": "The Signature 3D Print Mega Mall",
+   "category": "Stores",
+   "version": "2.0.0",
+   "status": "live",
+   "health": "live compartment, rollout-verified 2026-12-21",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/ecosystem/signature-3d-print/",
+   "input_schema": {
+    "type": "object",
+    "properties": {
+     "need": {
+      "type": "string"
+     }
+    },
+    "required": [
+     "need"
+    ]
+   },
+   "output_schema": {
+    "type": "object",
+    "properties": {
+     "result": {
+      "type": "string"
+     },
+     "status": {
+      "type": "object"
+     }
+    },
+    "required": [
+     "result",
+     "status"
+    ]
+   },
+   "permissions": [
+    "read-public-index",
+    "build-local-artifact"
+   ],
+   "tests": "ecosystem rollout tests 1929/1929 (2026-12-21)",
+   "provenance": "Signature ecosystem registry; public vs Signature labeled per record"
+  },
+  {
+   "id": "eco-signature-llama-2",
+   "name": "Signature Llama 2.0",
+   "category": "AI",
+   "version": "2.0.0",
+   "status": "live",
+   "health": "live compartment, rollout-verified 2026-12-21",
+   "url": "https://justinahiggins614-cmyk.github.io/signature-llama-2/",
+   "input_schema": {
+    "type": "object",
+    "properties": {
+     "need": {
+      "type": "string"
+     }
+    },
+    "required": [
+     "need"
+    ]
+   },
+   "output_schema": {
+    "type": "object",
+    "properties": {
+     "result": {
+      "type": "string"
+     },
+     "status": {
+      "type": "object"
+     }
+    },
+    "required": [
+     "result",
+     "status"
+    ]
+   },
+   "permissions": [
+    "read-public-index",
+    "build-local-artifact"
+   ],
+   "tests": "ecosystem rollout tests 1929/1929 (2026-12-21)",
+   "provenance": "Signature ecosystem registry; public vs Signature labeled per record"
+  },
+  {
+   "id": "eco-signature-the-ai",
+   "name": "The Signature AI",
+   "category": "AI",
+   "version": "2.0.0",
+   "status": "live",
+   "health": "live compartment, rollout-verified 2026-12-21",
+   "url": "https://justinahiggins614-cmyk.github.io/signature-the-ai/",
+   "input_schema": {
+    "type": "object",
+    "properties": {
+     "need": {
+      "type": "string"
+     }
+    },
+    "required": [
+     "need"
+    ]
+   },
+   "output_schema": {
+    "type": "object",
+    "properties": {
+     "result": {
+      "type": "string"
+     },
+     "status": {
+      "type": "object"
+     }
+    },
+    "required": [
+     "result",
+     "status"
+    ]
+   },
+   "permissions": [
+    "read-public-index",
+    "build-local-artifact"
+   ],
+   "tests": "ecosystem rollout tests 1929/1929 (2026-12-21)",
+   "provenance": "Signature ecosystem registry; public vs Signature labeled per record"
+  },
+  {
+   "id": "eco-technological-singularity-2-0",
+   "name": "Singularity 2.0",
+   "category": "Flagship",
+   "version": "2.0.0",
+   "status": "live",
+   "health": "live compartment, rollout-verified 2026-12-21",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/",
+   "input_schema": {
+    "type": "object",
+    "properties": {
+     "need": {
+      "type": "string"
+     }
+    },
+    "required": [
+     "need"
+    ]
+   },
+   "output_schema": {
+    "type": "object",
+    "properties": {
+     "result": {
+      "type": "string"
+     },
+     "status": {
+      "type": "object"
+     }
+    },
+    "required": [
+     "result",
+     "status"
+    ]
+   },
+   "permissions": [
+    "read-public-index",
+    "build-local-artifact"
+   ],
+   "tests": "ecosystem rollout tests 1929/1929 (2026-12-21)",
+   "provenance": "Signature ecosystem registry; public vs Signature labeled per record"
+  },
+  {
+   "id": "eco-signature-case-advocate",
+   "name": "ELF 2.0 — Empire (Pre) Law Firm",
+   "category": "Flagship",
+   "version": "2.0.0",
+   "status": "live",
+   "health": "live compartment, rollout-verified 2026-12-21",
+   "url": "https://justinahiggins614-cmyk.github.io/signature-case-advocate/v2/",
+   "input_schema": {
+    "type": "object",
+    "properties": {
+     "need": {
+      "type": "string"
+     }
+    },
+    "required": [
+     "need"
+    ]
+   },
+   "output_schema": {
+    "type": "object",
+    "properties": {
+     "result": {
+      "type": "string"
+     },
+     "status": {
+      "type": "object"
+     }
+    },
+    "required": [
+     "result",
+     "status"
+    ]
+   },
+   "permissions": [
+    "read-public-index",
+    "build-local-artifact"
+   ],
+   "tests": "ecosystem rollout tests 1929/1929 (2026-12-21)",
+   "provenance": "Signature ecosystem registry; public vs Signature labeled per record"
+  },
+  {
+   "id": "eco-signature-anything-maker-2-0",
+   "name": "Signature Anything Maker 2.0",
+   "category": "Flagship",
+   "version": "2.0.0",
+   "status": "live",
+   "health": "live compartment, rollout-verified 2026-12-21",
+   "url": "https://justinahiggins614-cmyk.github.io/signature-anything-maker-2-0/",
+   "input_schema": {
+    "type": "object",
+    "properties": {
+     "need": {
+      "type": "string"
+     }
+    },
+    "required": [
+     "need"
+    ]
+   },
+   "output_schema": {
+    "type": "object",
+    "properties": {
+     "result": {
+      "type": "string"
+     },
+     "status": {
+      "type": "object"
+     }
+    },
+    "required": [
+     "result",
+     "status"
+    ]
+   },
+   "permissions": [
+    "read-public-index",
+    "build-local-artifact"
+   ],
+   "tests": "ecosystem rollout tests 1929/1929 (2026-12-21)",
+   "provenance": "Signature ecosystem registry; public vs Signature labeled per record"
+  },
+  {
+   "id": "eco-signature-law-library",
+   "name": "Signature Law Library",
+   "category": "Flagship",
+   "version": "2.0.0",
+   "status": "live",
+   "health": "live compartment, rollout-verified 2026-12-21",
+   "url": "https://justinahiggins614-cmyk.github.io/signature-law-library/",
+   "input_schema": {
+    "type": "object",
+    "properties": {
+     "need": {
+      "type": "string"
+     }
+    },
+    "required": [
+     "need"
+    ]
+   },
+   "output_schema": {
+    "type": "object",
+    "properties": {
+     "result": {
+      "type": "string"
+     },
+     "status": {
+      "type": "object"
+     }
+    },
+    "required": [
+     "result",
+     "status"
+    ]
+   },
+   "permissions": [
+    "read-public-index",
+    "build-local-artifact"
+   ],
+   "tests": "ecosystem rollout tests 1929/1929 (2026-12-21)",
+   "provenance": "Signature ecosystem registry; public vs Signature labeled per record"
+  },
+  {
+   "id": "batch1-signature-math",
+   "name": "Signature Math 2.0",
+   "category": "Math & Tools",
+   "version": "2.0.0",
+   "status": "package",
+   "health": "Built — deploying in rollout waves",
+   "url": "https://justinahiggins614-cmyk.github.io/signature-math/v2/",
+   "input_schema": {
+    "type": "object",
+    "properties": {
+     "need": {
+      "type": "string"
+     }
+    },
+    "required": [
+     "need"
+    ]
+   },
+   "output_schema": {
+    "type": "object",
+    "properties": {
+     "result": {
+      "type": "string"
+     },
+     "status": {
+      "type": "object"
+     }
+    },
+    "required": [
+     "result",
+     "status"
+    ]
+   },
+   "permissions": [
+    "read-public-index",
+    "build-local-artifact"
+   ],
+   "tests": "harness paths executed; see completion/REPORT.txt",
+   "provenance": "container registry; batch1"
+  },
+  {
+   "id": "batch1-jah-calculator",
+   "name": "Signature Universal Paradox Immune Calculator 2.0",
+   "category": "Math & Tools",
+   "version": "2.0.0",
+   "status": "package",
+   "health": "Built — deploying in rollout waves",
+   "url": "https://justinahiggins614-cmyk.github.io/jah-calculator/v2/",
+   "input_schema": {
+    "type": "object",
+    "properties": {
+     "need": {
+      "type": "string"
+     }
+    },
+    "required": [
+     "need"
+    ]
+   },
+   "output_schema": {
+    "type": "object",
+    "properties": {
+     "result": {
+      "type": "string"
+     },
+     "status": {
+      "type": "object"
+     }
+    },
+    "required": [
+     "result",
+     "status"
+    ]
+   },
+   "permissions": [
+    "read-public-index",
+    "build-local-artifact"
+   ],
+   "tests": "harness paths executed; see completion/REPORT.txt",
+   "provenance": "container registry; batch1"
+  },
+  {
+   "id": "batch1-jah-dictionary",
+   "name": "The Signature Dictionary 2.0",
+   "category": "Knowledge",
+   "version": "2.0.0",
+   "status": "package",
+   "health": "Built — deploying in rollout waves",
+   "url": "https://justinahiggins614-cmyk.github.io/jah-dictionary/v2/",
+   "input_schema": {
+    "type": "object",
+    "properties": {
+     "need": {
+      "type": "string"
+     }
+    },
+    "required": [
+     "need"
+    ]
+   },
+   "output_schema": {
+    "type": "object",
+    "properties": {
+     "result": {
+      "type": "string"
+     },
+     "status": {
+      "type": "object"
+     }
+    },
+    "required": [
+     "result",
+     "status"
+    ]
+   },
+   "permissions": [
+    "read-public-index",
+    "build-local-artifact"
+   ],
+   "tests": "harness paths executed; see completion/REPORT.txt",
+   "provenance": "container registry; batch1"
+  },
+  {
+   "id": "batch1-jah-wiki",
+   "name": "JAH Wiki 2.0",
+   "category": "Knowledge",
+   "version": "2.0.0",
+   "status": "package",
+   "health": "Built — deploying in rollout waves",
+   "url": "https://justinahiggins614-cmyk.github.io/jah-wiki/v2/",
+   "input_schema": {
+    "type": "object",
+    "properties": {
+     "need": {
+      "type": "string"
+     }
+    },
+    "required": [
+     "need"
+    ]
+   },
+   "output_schema": {
+    "type": "object",
+    "properties": {
+     "result": {
+      "type": "string"
+     },
+     "status": {
+      "type": "object"
+     }
+    },
+    "required": [
+     "result",
+     "status"
+    ]
+   },
+   "permissions": [
+    "read-public-index",
+    "build-local-artifact"
+   ],
+   "tests": "harness paths executed; see completion/REPORT.txt",
+   "provenance": "container registry; batch1"
+  },
+  {
+   "id": "batch1-jah-n-wiki-leaks",
+   "name": "JAH-N Wiki Leaks 2.0",
+   "category": "Knowledge",
+   "version": "2.0.0",
+   "status": "package",
+   "health": "Built — deploying in rollout waves",
+   "url": "https://justinahiggins614-cmyk.github.io/jah-n-wiki-leaks/v2/",
+   "input_schema": {
+    "type": "object",
+    "properties": {
+     "need": {
+      "type": "string"
+     }
+    },
+    "required": [
+     "need"
+    ]
+   },
+   "output_schema": {
+    "type": "object",
+    "properties": {
+     "result": {
+      "type": "string"
+     },
+     "status": {
+      "type": "object"
+     }
+    },
+    "required": [
+     "result",
+     "status"
+    ]
+   },
+   "permissions": [
+    "read-public-index",
+    "build-local-artifact"
+   ],
+   "tests": "harness paths executed; see completion/REPORT.txt",
+   "provenance": "container registry; batch1"
+  },
+  {
+   "id": "wave1-ai-build-hardware-abstraction-layer-builder",
+   "name": "AI Build Tool: Hardware Abstraction Layer Builder — Signature Edition",
+   "category": "Tool",
+   "version": "2.0.0",
+   "status": "package",
+   "health": "Built — deploying in rollout waves",
+   "url": null,
+   "input_schema": {
+    "type": "object",
+    "properties": {
+     "need": {
+      "type": "string"
+     }
+    },
+    "required": [
+     "need"
+    ]
+   },
+   "output_schema": {
+    "type": "object",
+    "properties": {
+     "result": {
+      "type": "string"
+     },
+     "status": {
+      "type": "object"
+     }
+    },
+    "required": [
+     "result",
+     "status"
+    ]
+   },
+   "permissions": [
+    "read-public-index",
+    "build-local-artifact"
+   ],
+   "tests": "harness paths executed; see completion/REPORT.txt",
+   "provenance": "container registry; wave1-shard-00"
+  },
+  {
+   "id": "wave1-ai-build-video-metadata-extractor",
+   "name": "AI Build Tool: Video Metadata Extractor — Signature Edition",
+   "category": "Tool",
+   "version": "2.0.0",
+   "status": "package",
+   "health": "Built — deploying in rollout waves",
+   "url": null,
+   "input_schema": {
+    "type": "object",
+    "properties": {
+     "need": {
+      "type": "string"
+     }
+    },
+    "required": [
+     "need"
+    ]
+   },
+   "output_schema": {
+    "type": "object",
+    "properties": {
+     "result": {
+      "type": "string"
+     },
+     "status": {
+      "type": "object"
+     }
+    },
+    "required": [
+     "result",
+     "status"
+    ]
+   },
+   "permissions": [
+    "read-public-index",
+    "build-local-artifact"
+   ],
+   "tests": "harness paths executed; see completion/REPORT.txt",
+   "provenance": "container registry; wave1-shard-00"
+  },
+  {
+   "id": "wave1-apexeng-composite-design-workbench",
+   "name": "Composite Design Workbench Public Engineering Tools Database",
+   "category": "Database",
+   "version": "2.0.0",
+   "status": "package",
+   "health": "Built — deploying in rollout waves",
+   "url": null,
+   "input_schema": {
+    "type": "object",
+    "properties": {
+     "need": {
+      "type": "string"
+     }
+    },
+    "required": [
+     "need"
+    ]
+   },
+   "output_schema": {
+    "type": "object",
+    "properties": {
+     "result": {
+      "type": "string"
+     },
+     "status": {
+      "type": "object"
+     }
+    },
+    "required": [
+     "result",
+     "status"
+    ]
+   },
+   "permissions": [
+    "read-public-index",
+    "build-local-artifact"
+   ],
+   "tests": "harness paths executed; see completion/REPORT.txt",
+   "provenance": "container registry; wave1-shard-00"
+  },
+  {
+   "id": "wave1-boundless-capability-049-educational-websites",
+   "name": "Educational websites Database",
+   "category": "Database",
+   "version": "2.0.0",
+   "status": "package",
+   "health": "Built — deploying in rollout waves",
+   "url": null,
+   "input_schema": {
+    "type": "object",
+    "properties": {
+     "need": {
+      "type": "string"
+     }
+    },
+    "required": [
+     "need"
+    ]
+   },
+   "output_schema": {
+    "type": "object",
+    "properties": {
+     "result": {
+      "type": "string"
+     },
+     "status": {
+      "type": "object"
+     }
+    },
+    "required": [
+     "result",
+     "status"
+    ]
+   },
+   "permissions": [
+    "read-public-index",
+    "build-local-artifact"
+   ],
+   "tests": "harness paths executed; see completion/REPORT.txt",
+   "provenance": "container registry; wave1-shard-00"
+  },
+  {
+   "id": "wave1-full-songs-truckin-songs-signature",
+   "name": "Full Songs: Truckin' Songs (Signature)",
+   "category": "Database",
+   "version": "2.0.0",
+   "status": "package",
+   "health": "Built — deploying in rollout waves",
+   "url": null,
+   "input_schema": {
+    "type": "object",
+    "properties": {
+     "need": {
+      "type": "string"
+     }
+    },
+    "required": [
+     "need"
+    ]
+   },
+   "output_schema": {
+    "type": "object",
+    "properties": {
+     "result": {
+      "type": "string"
+     },
+     "status": {
+      "type": "object"
+     }
+    },
+    "required": [
+     "result",
+     "status"
+    ]
+   },
+   "permissions": [
+    "read-public-index",
+    "build-local-artifact"
+   ],
+   "tests": "harness paths executed; see completion/REPORT.txt",
+   "provenance": "container registry; wave1-shard-00"
+  },
+  {
+   "id": "wave1-fundamental-medicine-signature",
+   "name": "Fundamentals of Medicine — Signature Edition Database",
+   "category": "Database",
+   "version": "2.0.0",
+   "status": "package",
+   "health": "Built — deploying in rollout waves",
+   "url": null,
+   "input_schema": {
+    "type": "object",
+    "properties": {
+     "need": {
+      "type": "string"
+     }
+    },
+    "required": [
+     "need"
+    ]
+   },
+   "output_schema": {
+    "type": "object",
+    "properties": {
+     "result": {
+      "type": "string"
+     },
+     "status": {
+      "type": "object"
+     }
+    },
+    "required": [
+     "result",
+     "status"
+    ]
+   },
+   "permissions": [
+    "read-public-index",
+    "build-local-artifact"
+   ],
+   "tests": "harness paths executed; see completion/REPORT.txt",
+   "provenance": "container registry; wave1-shard-00"
+  },
+  {
+   "id": "wave1-fundamental-metamaterials",
+   "name": "Fundamentals of Metamaterials Database",
+   "category": "Database",
+   "version": "2.0.0",
+   "status": "package",
+   "health": "Built — deploying in rollout waves",
+   "url": null,
+   "input_schema": {
+    "type": "object",
+    "properties": {
+     "need": {
+      "type": "string"
+     }
+    },
+    "required": [
+     "need"
+    ]
+   },
+   "output_schema": {
+    "type": "object",
+    "properties": {
+     "result": {
+      "type": "string"
+     },
+     "status": {
+      "type": "object"
+     }
+    },
+    "required": [
+     "result",
+     "status"
+    ]
+   },
+   "permissions": [
+    "read-public-index",
+    "build-local-artifact"
+   ],
+   "tests": "harness paths executed; see completion/REPORT.txt",
+   "provenance": "container registry; wave1-shard-00"
+  },
+  {
+   "id": "wave1-futuretech-ocean-regeneration-infrastructure-signature",
+   "name": "Future Technology Engineering Database: Ocean Regeneration Infrastructure (Signature Edition)",
+   "category": "Database",
+   "version": "2.0.0",
+   "status": "package",
+   "health": "Built — deploying in rollout waves",
+   "url": null,
+   "input_schema": {
+    "type": "object",
+    "properties": {
+     "need": {
+      "type": "string"
+     }
+    },
+    "required": [
+     "need"
+    ]
+   },
+   "output_schema": {
+    "type": "object",
+    "properties": {
+     "result": {
+      "type": "string"
+     },
+     "status": {
+      "type": "object"
+     }
+    },
+    "required": [
+     "result",
+     "status"
+    ]
+   },
+   "permissions": [
+    "read-public-index",
+    "build-local-artifact"
+   ],
+   "tests": "harness paths executed; see completion/REPORT.txt",
+   "provenance": "container registry; wave1-shard-00"
+  },
+  {
+   "id": "wave1-e2-billiards-training",
+   "name": "JAH Billiards Training Database",
+   "category": "Database",
+   "version": "2.0.0",
+   "status": "package",
+   "health": "Built — deploying in rollout waves",
+   "url": null,
+   "input_schema": {
+    "type": "object",
+    "properties": {
+     "need": {
+      "type": "string"
+     }
+    },
+    "required": [
+     "need"
+    ]
+   },
+   "output_schema": {
+    "type": "object",
+    "properties": {
+     "result": {
+      "type": "string"
+     },
+     "status": {
+      "type": "object"
+     }
+    },
+    "required": [
+     "result",
+     "status"
+    ]
+   },
+   "permissions": [
+    "read-public-index",
+    "build-local-artifact"
+   ],
+   "tests": "harness paths executed; see completion/REPORT.txt",
+   "provenance": "container registry; wave1-shard-00"
+  },
+  {
+   "id": "wave1-e2-flower-daisy-flowers-species",
+   "name": "JAH Daisy Flowers Flower Database",
+   "category": "Database",
+   "version": "2.0.0",
+   "status": "package",
+   "health": "Built — deploying in rollout waves",
+   "url": null,
+   "input_schema": {
+    "type": "object",
+    "properties": {
+     "need": {
+      "type": "string"
+     }
+    },
+    "required": [
+     "need"
+    ]
+   },
+   "output_schema": {
+    "type": "object",
+    "properties": {
+     "result": {
+      "type": "string"
+     },
+     "status": {
+      "type": "object"
+     }
+    },
+    "required": [
+     "result",
+     "status"
+    ]
+   },
+   "permissions": [
+    "read-public-index",
+    "build-local-artifact"
+   ],
+   "tests": "harness paths executed; see completion/REPORT.txt",
+   "provenance": "container registry; wave1-shard-00"
+  },
+  {
+   "id": "wave1-e2-dance-hustle-dance-form",
+   "name": "JAH Hustle Dance Dance Form Database",
+   "category": "Database",
+   "version": "2.0.0",
+   "status": "package",
+   "health": "Built — deploying in rollout waves",
+   "url": null,
+   "input_schema": {
+    "type": "object",
+    "properties": {
+     "need": {
+      "type": "string"
+     }
+    },
+    "required": [
+     "need"
+    ]
+   },
+   "output_schema": {
+    "type": "object",
+    "properties": {
+     "result": {
+      "type": "string"
+     },
+     "status": {
+      "type": "object"
+     }
+    },
+    "required": [
+     "result",
+     "status"
+    ]
+   },
+   "permissions": [
+    "read-public-index",
+    "build-local-artifact"
+   ],
+   "tests": "harness paths executed; see completion/REPORT.txt",
+   "provenance": "container registry; wave1-shard-00"
+  },
+  {
+   "id": "wave1-e2-landmark-masai-mara-landmark",
+   "name": "JAH Masai Mara Landmark Database",
+   "category": "Database",
+   "version": "2.0.0",
+   "status": "package",
+   "health": "Built — deploying in rollout waves",
+   "url": null,
+   "input_schema": {
+    "type": "object",
+    "properties": {
+     "need": {
+      "type": "string"
+     }
+    },
+    "required": [
+     "need"
+    ]
+   },
+   "output_schema": {
+    "type": "object",
+    "properties": {
+     "result": {
+      "type": "string"
+     },
+     "status": {
+      "type": "object"
+     }
+    },
+    "required": [
+     "result",
+     "status"
+    ]
+   },
+   "permissions": [
+    "read-public-index",
+    "build-local-artifact"
+   ],
+   "tests": "harness paths executed; see completion/REPORT.txt",
+   "provenance": "container registry; wave1-shard-00"
+  },
+  {
+   "id": "wave1-e2-photo-newborn-photography-tech",
+   "name": "JAH Newborn Photography Photography Database",
+   "category": "Database",
+   "version": "2.0.0",
+   "status": "package",
+   "health": "Built — deploying in rollout waves",
+   "url": null,
+   "input_schema": {
+    "type": "object",
+    "properties": {
+     "need": {
+      "type": "string"
+     }
+    },
+    "required": [
+     "need"
+    ]
+   },
+   "output_schema": {
+    "type": "object",
+    "properties": {
+     "result": {
+      "type": "string"
+     },
+     "status": {
+      "type": "object"
+     }
+    },
+    "required": [
+     "result",
+     "status"
+    ]
+   },
+   "permissions": [
+    "read-public-index",
+    "build-local-artifact"
+   ],
+   "tests": "harness paths executed; see completion/REPORT.txt",
+   "provenance": "container registry; wave1-shard-00"
+  },
+  {
+   "id": "wave1-e2-signature2-retirement-planning-101-signature",
+   "name": "JAH Retirement Planning 101 Database",
+   "category": "Database",
+   "version": "2.0.0",
+   "status": "package",
+   "health": "Built — deploying in rollout waves",
+   "url": null,
+   "input_schema": {
+    "type": "object",
+    "properties": {
+     "need": {
+      "type": "string"
+     }
+    },
+    "required": [
+     "need"
+    ]
+   },
+   "output_schema": {
+    "type": "object",
+    "properties": {
+     "result": {
+      "type": "string"
+     },
+     "status": {
+      "type": "object"
+     }
+    },
+    "required": [
+     "result",
+     "status"
+    ]
+   },
+   "permissions": [
+    "read-public-index",
+    "build-local-artifact"
+   ],
+   "tests": "harness paths executed; see completion/REPORT.txt",
+   "provenance": "container registry; wave1-shard-00"
+  },
+  {
+   "id": "wave1-scifi-tesla-projector",
+   "name": "JAH Tesla Projector Database",
+   "category": "Database",
+   "version": "2.0.0",
+   "status": "package",
+   "health": "Built — deploying in rollout waves",
+   "url": null,
+   "input_schema": {
+    "type": "object",
+    "properties": {
+     "need": {
+      "type": "string"
+     }
+    },
+    "required": [
+     "need"
+    ]
+   },
+   "output_schema": {
+    "type": "object",
+    "properties": {
+     "result": {
+      "type": "string"
+     },
+     "status": {
+      "type": "object"
+     }
+    },
+    "required": [
+     "result",
+     "status"
+    ]
+   },
+   "permissions": [
+    "read-public-index",
+    "build-local-artifact"
+   ],
+   "tests": "harness paths executed; see completion/REPORT.txt",
+   "provenance": "container registry; wave1-shard-00"
+  },
+  {
+   "id": "wave1-e2-war-winter-war",
+   "name": "JAH Winter War War Database",
+   "category": "Database",
+   "version": "2.0.0",
+   "status": "package",
+   "health": "Built — deploying in rollout waves",
+   "url": null,
+   "input_schema": {
+    "type": "object",
+    "properties": {
+     "need": {
+      "type": "string"
+     }
+    },
+    "required": [
+     "need"
+    ]
+   },
+   "output_schema": {
+    "type": "object",
+    "properties": {
+     "result": {
+      "type": "string"
+     },
+     "status": {
+      "type": "object"
+     }
+    },
+    "required": [
+     "result",
+     "status"
+    ]
+   },
+   "permissions": [
+    "read-public-index",
+    "build-local-artifact"
+   ],
+   "tests": "harness paths executed; see completion/REPORT.txt",
+   "provenance": "container registry; wave1-shard-00"
+  },
+  {
+   "id": "wave1-kernel-cell-4",
+   "name": "Kernel Cell Four Database",
+   "category": "Database",
+   "version": "2.0.0",
+   "status": "package",
+   "health": "Built — deploying in rollout waves",
+   "url": null,
+   "input_schema": {
+    "type": "object",
+    "properties": {
+     "need": {
+      "type": "string"
+     }
+    },
+    "required": [
+     "need"
+    ]
+   },
+   "output_schema": {
+    "type": "object",
+    "properties": {
+     "result": {
+      "type": "string"
+     },
+     "status": {
+      "type": "object"
+     }
+    },
+    "required": [
+     "result",
+     "status"
+    ]
+   },
+   "permissions": [
+    "read-public-index",
+    "build-local-artifact"
+   ],
+   "tests": "harness paths executed; see completion/REPORT.txt",
+   "provenance": "container registry; wave1-shard-00"
+  },
+  {
+   "id": "wave1-mars-infrastructure-generation",
+   "name": "Mars Infrastructure Generation Database",
+   "category": "Database",
+   "version": "2.0.0",
+   "status": "package",
+   "health": "Built — deploying in rollout waves",
+   "url": null,
+   "input_schema": {
+    "type": "object",
+    "properties": {
+     "need": {
+      "type": "string"
+     }
+    },
+    "required": [
+     "need"
+    ]
+   },
+   "output_schema": {
+    "type": "object",
+    "properties": {
+     "result": {
+      "type": "string"
+     },
+     "status": {
+      "type": "object"
+     }
+    },
+    "required": [
+     "result",
+     "status"
+    ]
+   },
+   "permissions": [
+    "read-public-index",
+    "build-local-artifact"
+   ],
+   "tests": "harness paths executed; see completion/REPORT.txt",
+   "provenance": "container registry; wave1-shard-00"
+  },
+  {
+   "id": "wave1-future-perovskite-device-layers-2-0",
+   "name": "Perovskite Device Layers 2.0 Future Technology Database",
+   "category": "Database",
+   "version": "2.0.0",
+   "status": "package",
+   "health": "Built — deploying in rollout waves",
+   "url": null,
+   "input_schema": {
+    "type": "object",
+    "properties": {
+     "need": {
+      "type": "string"
+     }
+    },
+    "required": [
+     "need"
+    ]
+   },
+   "output_schema": {
+    "type": "object",
+    "properties": {
+     "result": {
+      "type": "string"
+     },
+     "status": {
+      "type": "object"
+     }
+    },
+    "required": [
+     "result",
+     "status"
+    ]
+   },
+   "permissions": [
+    "read-public-index",
+    "build-local-artifact"
+   ],
+   "tests": "harness paths executed; see completion/REPORT.txt",
+   "provenance": "container registry; wave1-shard-00"
+  },
+  {
+   "id": "wave1-progtool-desktop-application-framework-signature",
+   "name": "Programmer Tool: Desktop Application Framework — Signature Edition",
+   "category": "Tool",
+   "version": "2.0.0",
+   "status": "package",
+   "health": "Built — deploying in rollout waves",
+   "url": null,
+   "input_schema": {
+    "type": "object",
+    "properties": {
+     "need": {
+      "type": "string"
+     }
+    },
+    "required": [
+     "need"
+    ]
+   },
+   "output_schema": {
+    "type": "object",
+    "properties": {
+     "result": {
+      "type": "string"
+     },
+     "status": {
+      "type": "object"
+     }
+    },
+    "required": [
+     "result",
+     "status"
+    ]
+   },
+   "permissions": [
+    "read-public-index",
+    "build-local-artifact"
+   ],
+   "tests": "harness paths executed; see completion/REPORT.txt",
+   "provenance": "container registry; wave1-shard-00"
+  },
+  {
+   "id": "wave1-company-intc",
+   "name": "Public Intel Corporation Database",
+   "category": "Database",
+   "version": "2.0.0",
+   "status": "package",
+   "health": "Built — deploying in rollout waves",
+   "url": null,
+   "input_schema": {
+    "type": "object",
+    "properties": {
+     "need": {
+      "type": "string"
+     }
+    },
+    "required": [
+     "need"
+    ]
+   },
+   "output_schema": {
+    "type": "object",
+    "properties": {
+     "result": {
+      "type": "string"
+     },
+     "status": {
+      "type": "object"
+     }
+    },
+    "required": [
+     "result",
+     "status"
+    ]
+   },
+   "permissions": [
+    "read-public-index",
+    "build-local-artifact"
+   ],
+   "tests": "harness paths executed; see completion/REPORT.txt",
+   "provenance": "container registry; wave1-shard-00"
+  },
+  {
+   "id": "wave1-creature-chupacabra-signature",
+   "name": "Signature Chupacabra Creature Database",
+   "category": "Database",
+   "version": "2.0.0",
+   "status": "package",
+   "health": "Built — deploying in rollout waves",
+   "url": null,
+   "input_schema": {
+    "type": "object",
+    "properties": {
+     "need": {
+      "type": "string"
+     }
+    },
+    "required": [
+     "need"
+    ]
+   },
+   "output_schema": {
+    "type": "object",
+    "properties": {
+     "result": {
+      "type": "string"
+     },
+     "status": {
+      "type": "object"
+     }
+    },
+    "required": [
+     "result",
+     "status"
+    ]
+   },
+   "permissions": [
+    "read-public-index",
+    "build-local-artifact"
+   ],
+   "tests": "harness paths executed; see completion/REPORT.txt",
+   "provenance": "container registry; wave1-shard-00"
+  },
+  {
+   "id": "wave1-sport-cross-country-skiing-signature",
+   "name": "Signature Cross-Country Skiing Sport Database",
+   "category": "Database",
+   "version": "2.0.0",
+   "status": "package",
+   "health": "Built — deploying in rollout waves",
+   "url": null,
+   "input_schema": {
+    "type": "object",
+    "properties": {
+     "need": {
+      "type": "string"
+     }
+    },
+    "required": [
+     "need"
+    ]
+   },
+   "output_schema": {
+    "type": "object",
+    "properties": {
+     "result": {
+      "type": "string"
+     },
+     "status": {
+      "type": "object"
+     }
+    },
+    "required": [
+     "result",
+     "status"
+    ]
+   },
+   "permissions": [
+    "read-public-index",
+    "build-local-artifact"
+   ],
+   "tests": "harness paths executed; see completion/REPORT.txt",
+   "provenance": "container registry; wave1-shard-00"
+  },
+  {
+   "id": "wave1-db-five-second-challenge-signature",
+   "name": "Signature Five-Second Challenge Database",
+   "category": "Database",
+   "version": "2.0.0",
+   "status": "package",
+   "health": "Built — deploying in rollout waves",
+   "url": null,
+   "input_schema": {
+    "type": "object",
+    "properties": {
+     "need": {
+      "type": "string"
+     }
+    },
+    "required": [
+     "need"
+    ]
+   },
+   "output_schema": {
+    "type": "object",
+    "properties": {
+     "result": {
+      "type": "string"
+     },
+     "status": {
+      "type": "object"
+     }
+    },
+    "required": [
+     "result",
+     "status"
+    ]
+   },
+   "permissions": [
+    "read-public-index",
+    "build-local-artifact"
+   ],
+   "tests": "harness paths executed; see completion/REPORT.txt",
+   "provenance": "container registry; wave1-shard-00"
+  },
+  {
+   "id": "wave1-movies-signature",
+   "name": "Signature Movies Database",
+   "category": "Database",
+   "version": "2.0.0",
+   "status": "package",
+   "health": "Built — deploying in rollout waves",
+   "url": null,
+   "input_schema": {
+    "type": "object",
+    "properties": {
+     "need": {
+      "type": "string"
+     }
+    },
+    "required": [
+     "need"
+    ]
+   },
+   "output_schema": {
+    "type": "object",
+    "properties": {
+     "result": {
+      "type": "string"
+     },
+     "status": {
+      "type": "object"
+     }
+    },
+    "required": [
+     "result",
+     "status"
+    ]
+   },
+   "permissions": [
+    "read-public-index",
+    "build-local-artifact"
+   ],
+   "tests": "harness paths executed; see completion/REPORT.txt",
+   "provenance": "container registry; wave1-shard-00"
+  },
+  {
+   "id": "wave1-signature-schema-chameleon",
+   "name": "Signature Schema Chameleon Database",
+   "category": "Database",
+   "version": "2.0.0",
+   "status": "package",
+   "health": "Built — deploying in rollout waves",
+   "url": null,
+   "input_schema": {
+    "type": "object",
+    "properties": {
+     "need": {
+      "type": "string"
+     }
+    },
+    "required": [
+     "need"
+    ]
+   },
+   "output_schema": {
+    "type": "object",
+    "properties": {
+     "result": {
+      "type": "string"
+     },
+     "status": {
+      "type": "object"
+     }
+    },
+    "required": [
+     "result",
+     "status"
+    ]
+   },
+   "permissions": [
+    "read-public-index",
+    "build-local-artifact"
+   ],
+   "tests": "harness paths executed; see completion/REPORT.txt",
+   "provenance": "container registry; wave1-shard-00"
+  },
+  {
+   "id": "wave1-universal-api-gateway-integration-signature",
+   "name": "Signature Universal API Gateway Integration Database",
+   "category": "Database",
+   "version": "2.0.0",
+   "status": "package",
+   "health": "Built — deploying in rollout waves",
+   "url": null,
+   "input_schema": {
+    "type": "object",
+    "properties": {
+     "need": {
+      "type": "string"
+     }
+    },
+    "required": [
+     "need"
+    ]
+   },
+   "output_schema": {
+    "type": "object",
+    "properties": {
+     "result": {
+      "type": "string"
+     },
+     "status": {
+      "type": "object"
+     }
+    },
+    "required": [
+     "result",
+     "status"
+    ]
+   },
+   "permissions": [
+    "read-public-index",
+    "build-local-artifact"
+   ],
+   "tests": "harness paths executed; see completion/REPORT.txt",
+   "provenance": "container registry; wave1-shard-00"
+  },
+  {
+   "id": "wave1-equations",
+   "name": "Signature Universal Paradox Immune Calculator Database",
+   "category": "Database",
+   "version": "2.0.0",
+   "status": "package",
+   "health": "Built — deploying in rollout waves",
+   "url": null,
+   "input_schema": {
+    "type": "object",
+    "properties": {
+     "need": {
+      "type": "string"
+     }
+    },
+    "required": [
+     "need"
+    ]
+   },
+   "output_schema": {
+    "type": "object",
+    "properties": {
+     "result": {
+      "type": "string"
+     },
+     "status": {
+      "type": "object"
+     }
+    },
+    "required": [
+     "result",
+     "status"
+    ]
+   },
+   "permissions": [
+    "read-public-index",
+    "build-local-artifact"
+   ],
+   "tests": "harness paths executed; see completion/REPORT.txt",
+   "provenance": "container registry; wave1-shard-00"
+  },
+  {
+   "id": "wave1-lighthouse-smalls-lighthouse",
+   "name": "Smalls Lighthouse Lighthouse Database",
+   "category": "Database",
+   "version": "2.0.0",
+   "status": "package",
+   "health": "Built — deploying in rollout waves",
+   "url": null,
+   "input_schema": {
+    "type": "object",
+    "properties": {
+     "need": {
+      "type": "string"
+     }
+    },
+    "required": [
+     "need"
+    ]
+   },
+   "output_schema": {
+    "type": "object",
+    "properties": {
+     "result": {
+      "type": "string"
+     },
+     "status": {
+      "type": "object"
+     }
+    },
+    "required": [
+     "result",
+     "status"
+    ]
+   },
+   "permissions": [
+    "read-public-index",
+    "build-local-artifact"
+   ],
+   "tests": "harness paths executed; see completion/REPORT.txt",
+   "provenance": "container registry; wave1-shard-00"
+  },
+  {
+   "id": "wave1-archive-toolkit-specialized-archive-generator",
+   "name": "Specialized Archive Generator Database",
+   "category": "Generator",
+   "version": "2.0.0",
+   "status": "package",
+   "health": "Built — deploying in rollout waves",
+   "url": null,
+   "input_schema": {
+    "type": "object",
+    "properties": {
+     "need": {
+      "type": "string"
+     }
+    },
+    "required": [
+     "need"
+    ]
+   },
+   "output_schema": {
+    "type": "object",
+    "properties": {
+     "result": {
+      "type": "string"
+     },
+     "status": {
+      "type": "object"
+     }
+    },
+    "required": [
+     "result",
+     "status"
+    ]
+   },
+   "permissions": [
+    "read-public-index",
+    "build-local-artifact"
+   ],
+   "tests": "harness paths executed; see completion/REPORT.txt",
+   "provenance": "container registry; wave1-shard-00"
+  },
+  {
+   "id": "wave1-system-wide-dependency-risk",
+   "name": "System-Wide Dependency Risk Database — JAH Databases",
+   "category": "Database",
+   "version": "2.0.0",
+   "status": "package",
+   "health": "Built — deploying in rollout waves",
+   "url": null,
+   "input_schema": {
+    "type": "object",
+    "properties": {
+     "need": {
+      "type": "string"
+     }
+    },
+    "required": [
+     "need"
+    ]
+   },
+   "output_schema": {
+    "type": "object",
+    "properties": {
+     "result": {
+      "type": "string"
+     },
+     "status": {
+      "type": "object"
+     }
+    },
+    "required": [
+     "result",
+     "status"
+    ]
+   },
+   "permissions": [
+    "read-public-index",
+    "build-local-artifact"
+   ],
+   "tests": "harness paths executed; see completion/REPORT.txt",
+   "provenance": "container registry; wave1-shard-00"
+  },
+  {
+   "id": "wave1-software-asmr-signature",
+   "name": "The ASMR Apps Signature Database",
+   "category": "Database",
+   "version": "2.0.0",
+   "status": "package",
+   "health": "Built — deploying in rollout waves",
+   "url": null,
+   "input_schema": {
+    "type": "object",
+    "properties": {
+     "need": {
+      "type": "string"
+     }
+    },
+    "required": [
+     "need"
+    ]
+   },
+   "output_schema": {
+    "type": "object",
+    "properties": {
+     "result": {
+      "type": "string"
+     },
+     "status": {
+      "type": "object"
+     }
+    },
+    "required": [
+     "result",
+     "status"
+    ]
+   },
+   "permissions": [
+    "read-public-index",
+    "build-local-artifact"
+   ],
+   "tests": "harness paths executed; see completion/REPORT.txt",
+   "provenance": "container registry; wave1-shard-00"
+  },
+  {
+   "id": "wave1-algorithm-analysis-generator-signature",
+   "name": "The Algorithm Analysis Generator Database — Signature Edition",
+   "category": "Generator",
+   "version": "2.0.0",
+   "status": "package",
+   "health": "Built — deploying in rollout waves",
+   "url": null,
+   "input_schema": {
+    "type": "object",
+    "properties": {
+     "need": {
+      "type": "string"
+     }
+    },
+    "required": [
+     "need"
+    ]
+   },
+   "output_schema": {
+    "type": "object",
+    "properties": {
+     "result": {
+      "type": "string"
+     },
+     "status": {
+      "type": "object"
+     }
+    },
+    "required": [
+     "result",
+     "status"
+    ]
+   },
+   "permissions": [
+    "read-public-index",
+    "build-local-artifact"
+   ],
+   "tests": "harness paths executed; see completion/REPORT.txt",
+   "provenance": "container registry; wave1-shard-00"
+  },
+  {
+   "id": "wave1-flink-db",
+   "name": "The Apache Flink Database",
+   "category": "Database",
+   "version": "2.0.0",
+   "status": "package",
+   "health": "Built — deploying in rollout waves",
+   "url": null,
+   "input_schema": {
+    "type": "object",
+    "properties": {
+     "need": {
+      "type": "string"
+     }
+    },
+    "required": [
+     "need"
+    ]
+   },
+   "output_schema": {
+    "type": "object",
+    "properties": {
+     "result": {
+      "type": "string"
+     },
+     "status": {
+      "type": "object"
+     }
+    },
+    "required": [
+     "result",
+     "status"
+    ]
+   },
+   "permissions": [
+    "read-public-index",
+    "build-local-artifact"
+   ],
+   "tests": "harness paths executed; see completion/REPORT.txt",
+   "provenance": "container registry; wave1-shard-00"
+  },
+  {
+   "id": "wave1-budget-planning-generator-singularity",
+   "name": "The Budget Planning Generator Database (Singularity)",
+   "category": "Generator",
+   "version": "2.0.0",
+   "status": "package",
+   "health": "Built — deploying in rollout waves",
+   "url": null,
+   "input_schema": {
+    "type": "object",
+    "properties": {
+     "need": {
+      "type": "string"
+     }
+    },
+    "required": [
+     "need"
+    ]
+   },
+   "output_schema": {
+    "type": "object",
+    "properties": {
+     "result": {
+      "type": "string"
+     },
+     "status": {
+      "type": "object"
+     }
+    },
+    "required": [
+     "result",
+     "status"
+    ]
+   },
+   "permissions": [
+    "read-public-index",
+    "build-local-artifact"
+   ],
+   "tests": "harness paths executed; see completion/REPORT.txt",
+   "provenance": "container registry; wave1-shard-00"
+  },
+  {
+   "id": "wave1-cholesterol-ratio-calculator-signature",
+   "name": "The Cholesterol Ratio Calculator Database (Signature)",
+   "category": "Calculator",
+   "version": "2.0.0",
+   "status": "package",
+   "health": "Built — deploying in rollout waves",
+   "url": null,
+   "input_schema": {
+    "type": "object",
+    "properties": {
+     "need": {
+      "type": "string"
+     }
+    },
+    "required": [
+     "need"
+    ]
+   },
+   "output_schema": {
+    "type": "object",
+    "properties": {
+     "result": {
+      "type": "string"
+     },
+     "status": {
+      "type": "object"
+     }
+    },
+    "required": [
+     "result",
+     "status"
+    ]
+   },
+   "permissions": [
+    "read-public-index",
+    "build-local-artifact"
+   ],
+   "tests": "harness paths executed; see completion/REPORT.txt",
+   "provenance": "container registry; wave1-shard-00"
+  },
+  {
+   "id": "wave1-circular-manufacturing-planner-signature",
+   "name": "The Circular Manufacturing Planner Database (Signature)",
+   "category": "Database",
+   "version": "2.0.0",
+   "status": "package",
+   "health": "Built — deploying in rollout waves",
+   "url": null,
+   "input_schema": {
+    "type": "object",
+    "properties": {
+     "need": {
+      "type": "string"
+     }
+    },
+    "required": [
+     "need"
+    ]
+   },
+   "output_schema": {
+    "type": "object",
+    "properties": {
+     "result": {
+      "type": "string"
+     },
+     "status": {
+      "type": "object"
+     }
+    },
+    "required": [
+     "result",
+     "status"
+    ]
+   },
+   "permissions": [
+    "read-public-index",
+    "build-local-artifact"
+   ],
+   "tests": "harness paths executed; see completion/REPORT.txt",
+   "provenance": "container registry; wave1-shard-00"
+  },
+  {
+   "id": "wave1-city-planning-database-generator-singularity-signature",
+   "name": "The City Planning Database Generator Database (Singularity Signature)",
+   "category": "Generator",
+   "version": "2.0.0",
+   "status": "package",
+   "health": "Built — deploying in rollout waves",
+   "url": null,
+   "input_schema": {
+    "type": "object",
+    "properties": {
+     "need": {
+      "type": "string"
+     }
+    },
+    "required": [
+     "need"
+    ]
+   },
+   "output_schema": {
+    "type": "object",
+    "properties": {
+     "result": {
+      "type": "string"
+     },
+     "status": {
+      "type": "object"
+     }
+    },
+    "required": [
+     "result",
+     "status"
+    ]
+   },
+   "permissions": [
+    "read-public-index",
+    "build-local-artifact"
+   ],
+   "tests": "harness paths executed; see completion/REPORT.txt",
+   "provenance": "container registry; wave1-shard-00"
+  },
+  {
+   "id": "wave1-computer-vision-database-signature",
+   "name": "The Computer Vision Database (Signature)",
+   "category": "Database",
+   "version": "2.0.0",
+   "status": "package",
+   "health": "Built — deploying in rollout waves",
+   "url": null,
+   "input_schema": {
+    "type": "object",
+    "properties": {
+     "need": {
+      "type": "string"
+     }
+    },
+    "required": [
+     "need"
+    ]
+   },
+   "output_schema": {
+    "type": "object",
+    "properties": {
+     "result": {
+      "type": "string"
+     },
+     "status": {
+      "type": "object"
+     }
+    },
+    "required": [
+     "result",
+     "status"
+    ]
+   },
+   "permissions": [
+    "read-public-index",
+    "build-local-artifact"
+   ],
+   "tests": "harness paths executed; see completion/REPORT.txt",
+   "provenance": "container registry; wave1-shard-00"
+  },
+  {
+   "id": "wave1-createability-conclusion-writing",
+   "name": "The Conclusion writing Capability Database",
+   "category": "Database",
+   "version": "2.0.0",
+   "status": "package",
+   "health": "Built — deploying in rollout waves",
+   "url": null,
+   "input_schema": {
+    "type": "object",
+    "properties": {
+     "need": {
+      "type": "string"
+     }
+    },
+    "required": [
+     "need"
+    ]
+   },
+   "output_schema": {
+    "type": "object",
+    "properties": {
+     "result": {
+      "type": "string"
+     },
+     "status": {
+      "type": "object"
+     }
+    },
+    "required": [
+     "result",
+     "status"
+    ]
+   },
+   "permissions": [
+    "read-public-index",
+    "build-local-artifact"
+   ],
+   "tests": "harness paths executed; see completion/REPORT.txt",
+   "provenance": "container registry; wave1-shard-00"
+  },
+  {
+   "id": "wave1-emotion-contempt",
+   "name": "The Contempt Emotion Database",
+   "category": "Database",
+   "version": "2.0.0",
+   "status": "package",
+   "health": "Built — deploying in rollout waves",
+   "url": null,
+   "input_schema": {
+    "type": "object",
+    "properties": {
+     "need": {
+      "type": "string"
+     }
+    },
+    "required": [
+     "need"
+    ]
+   },
+   "output_schema": {
+    "type": "object",
+    "properties": {
+     "result": {
+      "type": "string"
+     },
+     "status": {
+      "type": "object"
+     }
+    },
+    "required": [
+     "result",
+     "status"
+    ]
+   },
+   "permissions": [
+    "read-public-index",
+    "build-local-artifact"
+   ],
+   "tests": "harness paths executed; see completion/REPORT.txt",
+   "provenance": "container registry; wave1-shard-00"
+  },
+  {
+   "id": "wave1-differential-geometry-generator",
+   "name": "The Differential Geometry Generator Database",
+   "category": "Generator",
+   "version": "2.0.0",
+   "status": "package",
+   "health": "Built — deploying in rollout waves",
+   "url": null,
+   "input_schema": {
+    "type": "object",
+    "properties": {
+     "need": {
+      "type": "string"
+     }
+    },
+    "required": [
+     "need"
+    ]
+   },
+   "output_schema": {
+    "type": "object",
+    "properties": {
+     "result": {
+      "type": "string"
+     },
+     "status": {
+      "type": "object"
+     }
+    },
+    "required": [
+     "result",
+     "status"
+    ]
+   },
+   "permissions": [
+    "read-public-index",
+    "build-local-artifact"
+   ],
+   "tests": "harness paths executed; see completion/REPORT.txt",
+   "provenance": "container registry; wave1-shard-00"
+  },
+  {
+   "id": "wave1-dragon-legends",
+   "name": "The Dragon Legends Database",
+   "category": "Database",
+   "version": "2.0.0",
+   "status": "package",
+   "health": "Built — deploying in rollout waves",
+   "url": null,
+   "input_schema": {
+    "type": "object",
+    "properties": {
+     "need": {
+      "type": "string"
+     }
+    },
+    "required": [
+     "need"
+    ]
+   },
+   "output_schema": {
+    "type": "object",
+    "properties": {
+     "result": {
+      "type": "string"
+     },
+     "status": {
+      "type": "object"
+     }
+    },
+    "required": [
+     "result",
+     "status"
+    ]
+   },
+   "permissions": [
+    "read-public-index",
+    "build-local-artifact"
+   ],
+   "tests": "harness paths executed; see completion/REPORT.txt",
+   "provenance": "container registry; wave1-shard-00"
+  },
+  {
+   "id": "wave1-hospital-wing-ent",
+   "name": "The ENT Otolaryngology Hospital Wing Database",
+   "category": "Database",
+   "version": "2.0.0",
+   "status": "package",
+   "health": "Built — deploying in rollout waves",
+   "url": null,
+   "input_schema": {
+    "type": "object",
+    "properties": {
+     "need": {
+      "type": "string"
+     }
+    },
+    "required": [
+     "need"
+    ]
+   },
+   "output_schema": {
+    "type": "object",
+    "properties": {
+     "result": {
+      "type": "string"
+     },
+     "status": {
+      "type": "object"
+     }
+    },
+    "required": [
+     "result",
+     "status"
+    ]
+   },
+   "permissions": [
+    "read-public-index",
+    "build-local-artifact"
+   ],
+   "tests": "harness paths executed; see completion/REPORT.txt",
+   "provenance": "container registry; wave1-shard-00"
+  },
+  {
+   "id": "wave1-entropy-chemistry-calculator",
+   "name": "The Entropy Chemistry Calculator Database",
+   "category": "Calculator",
+   "version": "2.0.0",
+   "status": "package",
+   "health": "Built — deploying in rollout waves",
+   "url": null,
+   "input_schema": {
+    "type": "object",
+    "properties": {
+     "need": {
+      "type": "string"
+     }
+    },
+    "required": [
+     "need"
+    ]
+   },
+   "output_schema": {
+    "type": "object",
+    "properties": {
+     "result": {
+      "type": "string"
+     },
+     "status": {
+      "type": "object"
+     }
+    },
+    "required": [
+     "result",
+     "status"
+    ]
+   },
+   "permissions": [
+    "read-public-index",
+    "build-local-artifact"
+   ],
+   "tests": "harness paths executed; see completion/REPORT.txt",
+   "provenance": "container registry; wave1-shard-00"
+  },
+  {
+   "id": "wave1-db-fact-or-fiction-challenge",
+   "name": "The Fact or Fiction Challenge Database",
+   "category": "Database",
+   "version": "2.0.0",
+   "status": "package",
+   "health": "Built — deploying in rollout waves",
+   "url": null,
+   "input_schema": {
+    "type": "object",
+    "properties": {
+     "need": {
+      "type": "string"
+     }
+    },
+    "required": [
+     "need"
+    ]
+   },
+   "output_schema": {
+    "type": "object",
+    "properties": {
+     "result": {
+      "type": "string"
+     },
+     "status": {
+      "type": "object"
+     }
+    },
+    "required": [
+     "result",
+     "status"
+    ]
+   },
+   "permissions": [
+    "read-public-index",
+    "build-local-artifact"
+   ],
+   "tests": "harness paths executed; see completion/REPORT.txt",
+   "provenance": "container registry; wave1-shard-00"
+  },
+  {
+   "id": "wave1-tech-321-foldable-e-ink-color-tablets-signature",
+   "name": "The Foldable E-Ink Color Tablets Signature Database",
+   "category": "Database",
+   "version": "2.0.0",
+   "status": "package",
+   "health": "Built — deploying in rollout waves",
+   "url": null,
+   "input_schema": {
+    "type": "object",
+    "properties": {
+     "need": {
+      "type": "string"
+     }
+    },
+    "required": [
+     "need"
+    ]
+   },
+   "output_schema": {
+    "type": "object",
+    "properties": {
+     "result": {
+      "type": "string"
+     },
+     "status": {
+      "type": "object"
+     }
+    },
+    "required": [
+     "result",
+     "status"
+    ]
+   },
+   "permissions": [
+    "read-public-index",
+    "build-local-artifact"
+   ],
+   "tests": "harness paths executed; see completion/REPORT.txt",
+   "provenance": "container registry; wave1-shard-00"
+  },
+  {
+   "id": "wave1-full-songs-soul-blues",
+   "name": "The Full Songs: Soul Blues Database",
+   "category": "Database",
+   "version": "2.0.0",
+   "status": "package",
+   "health": "Built — deploying in rollout waves",
+   "url": null,
+   "input_schema": {
+    "type": "object",
+    "properties": {
+     "need": {
+      "type": "string"
+     }
+    },
+    "required": [
+     "need"
+    ]
+   },
+   "output_schema": {
+    "type": "object",
+    "properties": {
+     "result": {
+      "type": "string"
+     },
+     "status": {
+      "type": "object"
+     }
+    },
+    "required": [
+     "result",
+     "status"
+    ]
+   },
+   "permissions": [
+    "read-public-index",
+    "build-local-artifact"
+   ],
+   "tests": "harness paths executed; see completion/REPORT.txt",
+   "provenance": "container registry; wave1-shard-00"
+  },
+  {
+   "id": "wave1-fundamental-compilers",
+   "name": "The Fundamentals of Compilers Database",
+   "category": "Database",
+   "version": "2.0.0",
+   "status": "package",
+   "health": "Built — deploying in rollout waves",
+   "url": null,
+   "input_schema": {
+    "type": "object",
+    "properties": {
+     "need": {
+      "type": "string"
+     }
+    },
+    "required": [
+     "need"
+    ]
+   },
+   "output_schema": {
+    "type": "object",
+    "properties": {
+     "result": {
+      "type": "string"
+     },
+     "status": {
+      "type": "object"
+     }
+    },
+    "required": [
+     "result",
+     "status"
+    ]
+   },
+   "permissions": [
+    "read-public-index",
+    "build-local-artifact"
+   ],
+   "tests": "harness paths executed; see completion/REPORT.txt",
+   "provenance": "container registry; wave1-shard-00"
+  },
+  {
+   "id": "wave1-gas-cal-signature",
+   "name": "The Gas Analyzer Calibration Signature Database",
+   "category": "Database",
+   "version": "2.0.0",
+   "status": "package",
+   "health": "Built — deploying in rollout waves",
+   "url": null,
+   "input_schema": {
+    "type": "object",
+    "properties": {
+     "need": {
+      "type": "string"
+     }
+    },
+    "required": [
+     "need"
+    ]
+   },
+   "output_schema": {
+    "type": "object",
+    "properties": {
+     "result": {
+      "type": "string"
+     },
+     "status": {
+      "type": "object"
+     }
+    },
+    "required": [
+     "result",
+     "status"
+    ]
+   },
+   "permissions": [
+    "read-public-index",
+    "build-local-artifact"
+   ],
+   "tests": "harness paths executed; see completion/REPORT.txt",
+   "provenance": "container registry; wave1-shard-00"
+  },
+  {
+   "id": "wave1-geometry-calculator",
+   "name": "The Geometry Calculator Database",
+   "category": "Calculator",
+   "version": "2.0.0",
+   "status": "package",
+   "health": "Built — deploying in rollout waves",
+   "url": null,
+   "input_schema": {
+    "type": "object",
+    "properties": {
+     "need": {
+      "type": "string"
+     }
+    },
+    "required": [
+     "need"
+    ]
+   },
+   "output_schema": {
+    "type": "object",
+    "properties": {
+     "result": {
+      "type": "string"
+     },
+     "status": {
+      "type": "object"
+     }
+    },
+    "required": [
+     "result",
+     "status"
+    ]
+   },
+   "permissions": [
+    "read-public-index",
+    "build-local-artifact"
+   ],
+   "tests": "harness paths executed; see completion/REPORT.txt",
+   "provenance": "container registry; wave1-shard-00"
+  },
+  {
+   "id": "wave1-grinding-wheels",
+   "name": "The Grinding Wheels Database",
+   "category": "Database",
+   "version": "2.0.0",
+   "status": "package",
+   "health": "Built — deploying in rollout waves",
+   "url": null,
+   "input_schema": {
+    "type": "object",
+    "properties": {
+     "need": {
+      "type": "string"
+     }
+    },
+    "required": [
+     "need"
+    ]
+   },
+   "output_schema": {
+    "type": "object",
+    "properties": {
+     "result": {
+      "type": "string"
+     },
+     "status": {
+      "type": "object"
+     }
+    },
+    "required": [
+     "result",
+     "status"
+    ]
+   },
+   "permissions": [
+    "read-public-index",
+    "build-local-artifact"
+   ],
+   "tests": "harness paths executed; see completion/REPORT.txt",
+   "provenance": "container registry; wave1-shard-00"
+  },
+  {
+   "id": "wave1-blueprint-guitars",
+   "name": "The Guitar Blueprint Database",
+   "category": "Database",
+   "version": "2.0.0",
+   "status": "package",
+   "health": "Built — deploying in rollout waves",
+   "url": null,
+   "input_schema": {
+    "type": "object",
+    "properties": {
+     "need": {
+      "type": "string"
+     }
+    },
+    "required": [
+     "need"
+    ]
+   },
+   "output_schema": {
+    "type": "object",
+    "properties": {
+     "result": {
+      "type": "string"
+     },
+     "status": {
+      "type": "object"
+     }
+    },
+    "required": [
+     "result",
+     "status"
+    ]
+   },
+   "permissions": [
+    "read-public-index",
+    "build-local-artifact"
+   ],
+   "tests": "harness paths executed; see completion/REPORT.txt",
+   "provenance": "container registry; wave1-shard-00"
+  },
+  {
+   "id": "wave1-intellectual-property-royalty-modeling-calculator",
+   "name": "The Intellectual Property Royalty Modeling Calculator Database",
+   "category": "Calculator",
+   "version": "2.0.0",
+   "status": "package",
+   "health": "Built — deploying in rollout waves",
+   "url": null,
+   "input_schema": {
+    "type": "object",
+    "properties": {
+     "need": {
+      "type": "string"
+     }
+    },
+    "required": [
+     "need"
+    ]
+   },
+   "output_schema": {
+    "type": "object",
+    "properties": {
+     "result": {
+      "type": "string"
+     },
+     "status": {
+      "type": "object"
+     }
+    },
+    "required": [
+     "result",
+     "status"
+    ]
+   },
+   "permissions": [
+    "read-public-index",
+    "build-local-artifact"
+   ],
+   "tests": "harness paths executed; see completion/REPORT.txt",
+   "provenance": "container registry; wave1-shard-00"
+  },
+  {
+   "id": "wave1-tool-keyboard-input-tool",
+   "name": "The Keyboard Input Tool Database",
+   "category": "Tool",
+   "version": "2.0.0",
+   "status": "package",
+   "health": "Built — deploying in rollout waves",
+   "url": null,
+   "input_schema": {
+    "type": "object",
+    "properties": {
+     "need": {
+      "type": "string"
+     }
+    },
+    "required": [
+     "need"
+    ]
+   },
+   "output_schema": {
+    "type": "object",
+    "properties": {
+     "result": {
+      "type": "string"
+     },
+     "status": {
+      "type": "object"
+     }
+    },
+    "required": [
+     "result",
+     "status"
+    ]
+   },
+   "permissions": [
+    "read-public-index",
+    "build-local-artifact"
+   ],
+   "tests": "harness paths executed; see completion/REPORT.txt",
+   "provenance": "container registry; wave1-shard-00"
+  },
+  {
+   "id": "wave1-laplacian-operator-generator-signature",
+   "name": "The Laplacian Operator Generator Database — Signature Edition",
+   "category": "Generator",
+   "version": "2.0.0",
+   "status": "package",
+   "health": "Built — deploying in rollout waves",
+   "url": null,
+   "input_schema": {
+    "type": "object",
+    "properties": {
+     "need": {
+      "type": "string"
+     }
+    },
+    "required": [
+     "need"
+    ]
+   },
+   "output_schema": {
+    "type": "object",
+    "properties": {
+     "result": {
+      "type": "string"
+     },
+     "status": {
+      "type": "object"
+     }
+    },
+    "required": [
+     "result",
+     "status"
+    ]
+   },
+   "permissions": [
+    "read-public-index",
+    "build-local-artifact"
+   ],
+   "tests": "harness paths executed; see completion/REPORT.txt",
+   "provenance": "container registry; wave1-shard-00"
+  },
+  {
+   "id": "wave1-make-your-own-video-game-generator-singularity-signature",
+   "name": "The Make Your Own Video Game Generator Database (Singularity Signature)",
+   "category": "Generator",
+   "version": "2.0.0",
+   "status": "package",
+   "health": "Built — deploying in rollout waves",
+   "url": null,
+   "input_schema": {
+    "type": "object",
+    "properties": {
+     "need": {
+      "type": "string"
+     }
+    },
+    "required": [
+     "need"
+    ]
+   },
+   "output_schema": {
+    "type": "object",
+    "properties": {
+     "result": {
+      "type": "string"
+     },
+     "status": {
+      "type": "object"
+     }
+    },
+    "required": [
+     "result",
+     "status"
+    ]
+   },
+   "permissions": [
+    "read-public-index",
+    "build-local-artifact"
+   ],
+   "tests": "harness paths executed; see completion/REPORT.txt",
+   "provenance": "container registry; wave1-shard-00"
+  },
+  {
+   "id": "wave1-manjaro-signature",
+   "name": "The Manjaro Signature Database",
+   "category": "Database",
+   "version": "2.0.0",
+   "status": "package",
+   "health": "Built — deploying in rollout waves",
+   "url": null,
+   "input_schema": {
+    "type": "object",
+    "properties": {
+     "need": {
+      "type": "string"
+     }
+    },
+    "required": [
+     "need"
+    ]
+   },
+   "output_schema": {
+    "type": "object",
+    "properties": {
+     "result": {
+      "type": "string"
+     },
+     "status": {
+      "type": "object"
+     }
+    },
+    "required": [
+     "result",
+     "status"
+    ]
+   },
+   "permissions": [
+    "read-public-index",
+    "build-local-artifact"
+   ],
+   "tests": "harness paths executed; see completion/REPORT.txt",
+   "provenance": "container registry; wave1-shard-00"
+  },
+  {
+   "id": "wave1-multiplayer-story-builder-singularity",
+   "name": "The Multiplayer Story Builder Database (Singularity)",
+   "category": "Tool",
+   "version": "2.0.0",
+   "status": "package",
+   "health": "Built — deploying in rollout waves",
+   "url": null,
+   "input_schema": {
+    "type": "object",
+    "properties": {
+     "need": {
+      "type": "string"
+     }
+    },
+    "required": [
+     "need"
+    ]
+   },
+   "output_schema": {
+    "type": "object",
+    "properties": {
+     "result": {
+      "type": "string"
+     },
+     "status": {
+      "type": "object"
+     }
+    },
+    "required": [
+     "result",
+     "status"
+    ]
+   },
+   "permissions": [
+    "read-public-index",
+    "build-local-artifact"
+   ],
+   "tests": "harness paths executed; see completion/REPORT.txt",
+   "provenance": "container registry; wave1-shard-00"
+  },
+  {
+   "id": "wave1-nuclear-propulsion-analysis-calculator-signature",
+   "name": "The Nuclear Propulsion Analysis Calculator Database (Signature)",
+   "category": "Calculator",
+   "version": "2.0.0",
+   "status": "package",
+   "health": "Built — deploying in rollout waves",
+   "url": null,
+   "input_schema": {
+    "type": "object",
+    "properties": {
+     "need": {
+      "type": "string"
+     }
+    },
+    "required": [
+     "need"
+    ]
+   },
+   "output_schema": {
+    "type": "object",
+    "properties": {
+     "result": {
+      "type": "string"
+     },
+     "status": {
+      "type": "object"
+     }
+    },
+    "required": [
+     "result",
+     "status"
+    ]
+   },
+   "permissions": [
+    "read-public-index",
+    "build-local-artifact"
+   ],
+   "tests": "harness paths executed; see completion/REPORT.txt",
+   "provenance": "container registry; wave1-shard-00"
+  },
+  {
+   "id": "wave1-online-franchise-creator",
+   "name": "The Online Franchise Creator Database",
+   "category": "Database",
+   "version": "2.0.0",
+   "status": "package",
+   "health": "Built — deploying in rollout waves",
+   "url": null,
+   "input_schema": {
+    "type": "object",
+    "properties": {
+     "need": {
+      "type": "string"
+     }
+    },
+    "required": [
+     "need"
+    ]
+   },
+   "output_schema": {
+    "type": "object",
+    "properties": {
+     "result": {
+      "type": "string"
+     },
+     "status": {
+      "type": "object"
+     }
+    },
+    "required": [
+     "result",
+     "status"
+    ]
+   },
+   "permissions": [
+    "read-public-index",
+    "build-local-artifact"
+   ],
+   "tests": "harness paths executed; see completion/REPORT.txt",
+   "provenance": "container registry; wave1-shard-00"
+  },
+  {
+   "id": "wave1-optimization-solver-compatibility-database",
+   "name": "The Optimization Solver Compatibility Database Database",
+   "category": "Database",
+   "version": "2.0.0",
+   "status": "package",
+   "health": "Built — deploying in rollout waves",
+   "url": null,
+   "input_schema": {
+    "type": "object",
+    "properties": {
+     "need": {
+      "type": "string"
+     }
+    },
+    "required": [
+     "need"
+    ]
+   },
+   "output_schema": {
+    "type": "object",
+    "properties": {
+     "result": {
+      "type": "string"
+     },
+     "status": {
+      "type": "object"
+     }
+    },
+    "required": [
+     "result",
+     "status"
+    ]
+   },
+   "permissions": [
+    "read-public-index",
+    "build-local-artifact"
+   ],
+   "tests": "harness paths executed; see completion/REPORT.txt",
+   "provenance": "container registry; wave1-shard-00"
+  },
+  {
+   "id": "wave1-partial-derivative-generator-signature",
+   "name": "The Partial Derivative Generator Database — Signature Edition",
+   "category": "Generator",
+   "version": "2.0.0",
+   "status": "package",
+   "health": "Built — deploying in rollout waves",
+   "url": null,
+   "input_schema": {
+    "type": "object",
+    "properties": {
+     "need": {
+      "type": "string"
+     }
+    },
+    "required": [
+     "need"
+    ]
+   },
+   "output_schema": {
+    "type": "object",
+    "properties": {
+     "result": {
+      "type": "string"
+     },
+     "status": {
+      "type": "object"
+     }
+    },
+    "required": [
+     "result",
+     "status"
+    ]
+   },
+   "permissions": [
+    "read-public-index",
+    "build-local-artifact"
+   ],
+   "tests": "harness paths executed; see completion/REPORT.txt",
+   "provenance": "container registry; wave1-shard-00"
+  },
+  {
+   "id": "wave1-professional-directories-signature",
+   "name": "The Professional Directories Database (Signature Edition)",
+   "category": "Database",
+   "version": "2.0.0",
+   "status": "package",
+   "health": "Built — deploying in rollout waves",
+   "url": null,
+   "input_schema": {
+    "type": "object",
+    "properties": {
+     "need": {
+      "type": "string"
+     }
+    },
+    "required": [
+     "need"
+    ]
+   },
+   "output_schema": {
+    "type": "object",
+    "properties": {
+     "result": {
+      "type": "string"
+     },
+     "status": {
+      "type": "object"
+     }
+    },
+    "required": [
+     "result",
+     "status"
+    ]
+   },
+   "permissions": [
+    "read-public-index",
+    "build-local-artifact"
+   ],
+   "tests": "harness paths executed; see completion/REPORT.txt",
+   "provenance": "container registry; wave1-shard-00"
+  },
+  {
+   "id": "wave1-quantum-algorithm-simulator-generator",
+   "name": "The Quantum Algorithm Simulator Generator Database",
+   "category": "Generator",
+   "version": "2.0.0",
+   "status": "package",
+   "health": "Built — deploying in rollout waves",
+   "url": null,
+   "input_schema": {
+    "type": "object",
+    "properties": {
+     "need": {
+      "type": "string"
+     }
+    },
+    "required": [
+     "need"
+    ]
+   },
+   "output_schema": {
+    "type": "object",
+    "properties": {
+     "result": {
+      "type": "string"
+     },
+     "status": {
+      "type": "object"
+     }
+    },
+    "required": [
+     "result",
+     "status"
+    ]
+   },
+   "permissions": [
+    "read-public-index",
+    "build-local-artifact"
+   ],
+   "tests": "harness paths executed; see completion/REPORT.txt",
+   "provenance": "container registry; wave1-shard-00"
+  },
+  {
+   "id": "wave1-ring-size-converter",
+   "name": "The Ring Size Converter Database",
+   "category": "Calculator",
+   "version": "2.0.0",
+   "status": "package",
+   "health": "Built — deploying in rollout waves",
+   "url": null,
+   "input_schema": {
+    "type": "object",
+    "properties": {
+     "need": {
+      "type": "string"
+     }
+    },
+    "required": [
+     "need"
+    ]
+   },
+   "output_schema": {
+    "type": "object",
+    "properties": {
+     "result": {
+      "type": "string"
+     },
+     "status": {
+      "type": "object"
+     }
+    },
+    "required": [
+     "result",
+     "status"
+    ]
+   },
+   "permissions": [
+    "read-public-index",
+    "build-local-artifact"
+   ],
+   "tests": "harness paths executed; see completion/REPORT.txt",
+   "provenance": "container registry; wave1-shard-00"
+  },
+  {
+   "id": "wave1-construction-mining-road-grader-horse-early",
+   "name": "The Road Grader (Horse/Early) Database",
+   "category": "Database",
+   "version": "2.0.0",
+   "status": "package",
+   "health": "Built — deploying in rollout waves",
+   "url": null,
+   "input_schema": {
+    "type": "object",
+    "properties": {
+     "need": {
+      "type": "string"
+     }
+    },
+    "required": [
+     "need"
+    ]
+   },
+   "output_schema": {
+    "type": "object",
+    "properties": {
+     "result": {
+      "type": "string"
+     },
+     "status": {
+      "type": "object"
+     }
+    },
+    "required": [
+     "result",
+     "status"
+    ]
+   },
+   "permissions": [
+    "read-public-index",
+    "build-local-artifact"
+   ],
+   "tests": "harness paths executed; see completion/REPORT.txt",
+   "provenance": "container registry; wave1-shard-00"
+  },
+  {
+   "id": "wave1-advdb-scientific-unit-conversion",
+   "name": "The Scientific Unit and Conversion Database",
+   "category": "Database",
+   "version": "2.0.0",
+   "status": "package",
+   "health": "Built — deploying in rollout waves",
+   "url": null,
+   "input_schema": {
+    "type": "object",
+    "properties": {
+     "need": {
+      "type": "string"
+     }
+    },
+    "required": [
+     "need"
+    ]
+   },
+   "output_schema": {
+    "type": "object",
+    "properties": {
+     "result": {
+      "type": "string"
+     },
+     "status": {
+      "type": "object"
+     }
+    },
+    "required": [
+     "result",
+     "status"
+    ]
+   },
+   "permissions": [
+    "read-public-index",
+    "build-local-artifact"
+   ],
+   "tests": "harness paths executed; see completion/REPORT.txt",
+   "provenance": "container registry; wave1-shard-00"
+  },
+  {
+   "id": "wave1-software-screenshot-tools-signature",
+   "name": "The Screenshot Tool Software Signature Database",
+   "category": "Tool",
+   "version": "2.0.0",
+   "status": "package",
+   "health": "Built — deploying in rollout waves",
+   "url": null,
+   "input_schema": {
+    "type": "object",
+    "properties": {
+     "need": {
+      "type": "string"
+     }
+    },
+    "required": [
+     "need"
+    ]
+   },
+   "output_schema": {
+    "type": "object",
+    "properties": {
+     "result": {
+      "type": "string"
+     },
+     "status": {
+      "type": "object"
+     }
+    },
+    "required": [
+     "result",
+     "status"
+    ]
+   },
+   "permissions": [
+    "read-public-index",
+    "build-local-artifact"
+   ],
+   "tests": "harness paths executed; see completion/REPORT.txt",
+   "provenance": "container registry; wave1-shard-00"
+  },
+  {
+   "id": "wave1-self-model-ai",
+   "name": "The Self-Model AI Database",
+   "category": "Database",
+   "version": "2.0.0",
+   "status": "package",
+   "health": "Built — deploying in rollout waves",
+   "url": null,
+   "input_schema": {
+    "type": "object",
+    "properties": {
+     "need": {
+      "type": "string"
+     }
+    },
+    "required": [
+     "need"
+    ]
+   },
+   "output_schema": {
+    "type": "object",
+    "properties": {
+     "result": {
+      "type": "string"
+     },
+     "status": {
+      "type": "object"
+     }
+    },
+    "required": [
+     "result",
+     "status"
+    ]
+   },
+   "permissions": [
+    "read-public-index",
+    "build-local-artifact"
+   ],
+   "tests": "harness paths executed; see completion/REPORT.txt",
+   "provenance": "container registry; wave1-shard-00"
+  },
+  {
+   "id": "wave1-ai-build-three-dimensional-reconstruction-tool-signature",
+   "name": "The Signature AI Build Tool: Three-Dimensional Reconstruction Tool — Signature Edition",
+   "category": "Tool",
+   "version": "2.0.0",
+   "status": "package",
+   "health": "Built — deploying in rollout waves",
+   "url": null,
+   "input_schema": {
+    "type": "object",
+    "properties": {
+     "need": {
+      "type": "string"
+     }
+    },
+    "required": [
+     "need"
+    ]
+   },
+   "output_schema": {
+    "type": "object",
+    "properties": {
+     "result": {
+      "type": "string"
+     },
+     "status": {
+      "type": "object"
+     }
+    },
+    "required": [
+     "result",
+     "status"
+    ]
+   },
+   "permissions": [
+    "read-public-index",
+    "build-local-artifact"
+   ],
+   "tests": "harness paths executed; see completion/REPORT.txt",
+   "provenance": "container registry; wave1-shard-00"
+  },
+  {
+   "id": "wave1-ai-build-websocket-server-builder-pub-signature",
+   "name": "The Signature AI Build Tool: WebSocket Server Builder — Public Edition",
+   "category": "Tool",
+   "version": "2.0.0",
+   "status": "package",
+   "health": "Built — deploying in rollout waves",
+   "url": null,
+   "input_schema": {
+    "type": "object",
+    "properties": {
+     "need": {
+      "type": "string"
+     }
+    },
+    "required": [
+     "need"
+    ]
+   },
+   "output_schema": {
+    "type": "object",
+    "properties": {
+     "result": {
+      "type": "string"
+     },
+     "status": {
+      "type": "object"
+     }
+    },
+    "required": [
+     "result",
+     "status"
+    ]
+   },
+   "permissions": [
+    "read-public-index",
+    "build-local-artifact"
+   ],
+   "tests": "harness paths executed; see completion/REPORT.txt",
+   "provenance": "container registry; wave1-shard-00"
+  },
+  {
+   "id": "wave1-future-tool-autonomous-simulation-experimenter-signature",
+   "name": "The Signature Autonomous Simulation Experimenter Database",
+   "category": "Tool",
+   "version": "2.0.0",
+   "status": "package",
+   "health": "Built — deploying in rollout waves",
+   "url": null,
+   "input_schema": {
+    "type": "object",
+    "properties": {
+     "need": {
+      "type": "string"
+     }
+    },
+    "required": [
+     "need"
+    ]
+   },
+   "output_schema": {
+    "type": "object",
+    "properties": {
+     "result": {
+      "type": "string"
+     },
+     "status": {
+      "type": "object"
+     }
+    },
+    "required": [
+     "result",
+     "status"
+    ]
+   },
+   "permissions": [
+    "read-public-index",
+    "build-local-artifact"
+   ],
+   "tests": "harness paths executed; see completion/REPORT.txt",
+   "provenance": "container registry; wave1-shard-00"
+  },
+  {
+   "id": "wave1-e2-beer-belgian-dubbel-beer-signature",
+   "name": "The Signature Belgian Dubbel Beer Style Database",
+   "category": "Database",
+   "version": "2.0.0",
+   "status": "package",
+   "health": "Built — deploying in rollout waves",
+   "url": null,
+   "input_schema": {
+    "type": "object",
+    "properties": {
+     "need": {
+      "type": "string"
+     }
+    },
+    "required": [
+     "need"
+    ]
+   },
+   "output_schema": {
+    "type": "object",
+    "properties": {
+     "result": {
+      "type": "string"
+     },
+     "status": {
+      "type": "object"
+     }
+    },
+    "required": [
+     "result",
+     "status"
+    ]
+   },
+   "permissions": [
+    "read-public-index",
+    "build-local-artifact"
+   ],
+   "tests": "harness paths executed; see completion/REPORT.txt",
+   "provenance": "container registry; wave1-shard-00"
+  },
+  {
+   "id": "wave1-brewery-tours-signature",
+   "name": "The Signature Brewery Tours Database",
+   "category": "Database",
+   "version": "2.0.0",
+   "status": "package",
+   "health": "Built — deploying in rollout waves",
+   "url": null,
+   "input_schema": {
+    "type": "object",
+    "properties": {
+     "need": {
+      "type": "string"
+     }
+    },
+    "required": [
+     "need"
+    ]
+   },
+   "output_schema": {
+    "type": "object",
+    "properties": {
+     "result": {
+      "type": "string"
+     },
+     "status": {
+      "type": "object"
+     }
+    },
+    "required": [
+     "result",
+     "status"
+    ]
+   },
+   "permissions": [
+    "read-public-index",
+    "build-local-artifact"
+   ],
+   "tests": "harness paths executed; see completion/REPORT.txt",
+   "provenance": "container registry; wave1-shard-00"
+  },
+  {
+   "id": "wave1-creative-project-dependency-database-signature",
+   "name": "The Signature Creative Project Dependency Database Database",
+   "category": "Database",
+   "version": "2.0.0",
+   "status": "package",
+   "health": "Built — deploying in rollout waves",
+   "url": null,
+   "input_schema": {
+    "type": "object",
+    "properties": {
+     "need": {
+      "type": "string"
+     }
+    },
+    "required": [
+     "need"
+    ]
+   },
+   "output_schema": {
+    "type": "object",
+    "properties": {
+     "result": {
+      "type": "string"
+     },
+     "status": {
+      "type": "object"
+     }
+    },
+    "required": [
+     "result",
+     "status"
+    ]
+   },
+   "permissions": [
+    "read-public-index",
+    "build-local-artifact"
+   ],
+   "tests": "harness paths executed; see completion/REPORT.txt",
+   "provenance": "container registry; wave1-shard-00"
+  },
+  {
+   "id": "wave1-e2-profession-arborist-signature",
+   "name": "The Signature JAH Arborist Profession Database",
+   "category": "Database",
+   "version": "2.0.0",
+   "status": "package",
+   "health": "Built — deploying in rollout waves",
+   "url": null,
+   "input_schema": {
+    "type": "object",
+    "properties": {
+     "need": {
+      "type": "string"
+     }
+    },
+    "required": [
+     "need"
+    ]
+   },
+   "output_schema": {
+    "type": "object",
+    "properties": {
+     "result": {
+      "type": "string"
+     },
+     "status": {
+      "type": "object"
+     }
+    },
+    "required": [
+     "result",
+     "status"
+    ]
+   },
+   "permissions": [
+    "read-public-index",
+    "build-local-artifact"
+   ],
+   "tests": "harness paths executed; see completion/REPORT.txt",
+   "provenance": "container registry; wave1-shard-00"
+  },
+  {
+   "id": "wave1-e2-dessert-banana-split-dessert-signature",
+   "name": "The Signature JAH Banana Split Dessert Database",
+   "category": "Database",
+   "version": "2.0.0",
+   "status": "package",
+   "health": "Built — deploying in rollout waves",
+   "url": null,
+   "input_schema": {
+    "type": "object",
+    "properties": {
+     "need": {
+      "type": "string"
+     }
+    },
+    "required": [
+     "need"
+    ]
+   },
+   "output_schema": {
+    "type": "object",
+    "properties": {
+     "result": {
+      "type": "string"
+     },
+     "status": {
+      "type": "object"
+     }
+    },
+    "required": [
+     "result",
+     "status"
+    ]
+   },
+   "permissions": [
+    "read-public-index",
+    "build-local-artifact"
+   ],
+   "tests": "harness paths executed; see completion/REPORT.txt",
+   "provenance": "container registry; wave1-shard-00"
+  },
+  {
+   "id": "wave1-e2-games2-gta-franchise-game-signature",
+   "name": "The Signature JAH Grand Theft Auto Franchise Database",
+   "category": "Database",
+   "version": "2.0.0",
+   "status": "package",
+   "health": "Built — deploying in rollout waves",
+   "url": null,
+   "input_schema": {
+    "type": "object",
+    "properties": {
+     "need": {
+      "type": "string"
+     }
+    },
+    "required": [
+     "need"
+    ]
+   },
+   "output_schema": {
+    "type": "object",
+    "properties": {
+     "result": {
+      "type": "string"
+     },
+     "status": {
+      "type": "object"
+     }
+    },
+    "required": [
+     "result",
+     "status"
+    ]
+   },
+   "permissions": [
+    "read-public-index",
+    "build-local-artifact"
+   ],
+   "tests": "harness paths executed; see completion/REPORT.txt",
+   "provenance": "container registry; wave1-shard-00"
+  },
+  {
+   "id": "wave1-e2-botanical2-huntington-gardens2-signature",
+   "name": "The Signature JAH Huntington Gardens2 Database",
+   "category": "Database",
+   "version": "2.0.0",
+   "status": "package",
+   "health": "Built — deploying in rollout waves",
+   "url": null,
+   "input_schema": {
+    "type": "object",
+    "properties": {
+     "need": {
+      "type": "string"
+     }
+    },
+    "required": [
+     "need"
+    ]
+   },
+   "output_schema": {
+    "type": "object",
+    "properties": {
+     "result": {
+      "type": "string"
+     },
+     "status": {
+      "type": "object"
+     }
+    },
+    "required": [
+     "result",
+     "status"
+    ]
+   },
+   "permissions": [
+    "read-public-index",
+    "build-local-artifact"
+   ],
+   "tests": "harness paths executed; see completion/REPORT.txt",
+   "provenance": "container registry; wave1-shard-00"
+  },
+  {
+   "id": "wave1-e2-surf-noosa-heads-signature",
+   "name": "The Signature JAH Noosa Heads Surf Spot Database",
+   "category": "Database",
+   "version": "2.0.0",
+   "status": "package",
+   "health": "Built — deploying in rollout waves",
+   "url": null,
+   "input_schema": {
+    "type": "object",
+    "properties": {
+     "need": {
+      "type": "string"
+     }
+    },
+    "required": [
+     "need"
+    ]
+   },
+   "output_schema": {
+    "type": "object",
+    "properties": {
+     "result": {
+      "type": "string"
+     },
+     "status": {
+      "type": "object"
+     }
+    },
+    "required": [
+     "result",
+     "status"
+    ]
+   },
+   "permissions": [
+    "read-public-index",
+    "build-local-artifact"
+   ],
+   "tests": "harness paths executed; see completion/REPORT.txt",
+   "provenance": "container registry; wave1-shard-00"
+  },
+  {
+   "id": "wave1-e2-landmark-terracotta-army-landmark-signature",
+   "name": "The Signature JAH Terracotta Army Landmark Database",
+   "category": "Database",
+   "version": "2.0.0",
+   "status": "package",
+   "health": "Built — deploying in rollout waves",
+   "url": null,
+   "input_schema": {
+    "type": "object",
+    "properties": {
+     "need": {
+      "type": "string"
+     }
+    },
+    "required": [
+     "need"
+    ]
+   },
+   "output_schema": {
+    "type": "object",
+    "properties": {
+     "result": {
+      "type": "string"
+     },
+     "status": {
+      "type": "object"
+     }
+    },
+    "required": [
+     "result",
+     "status"
+    ]
+   },
+   "permissions": [
+    "read-public-index",
+    "build-local-artifact"
+   ],
+   "tests": "harness paths executed; see completion/REPORT.txt",
+   "provenance": "container registry; wave1-shard-00"
+  },
+  {
+   "id": "wave1-padel-signature",
+   "name": "The Signature Padel Database",
+   "category": "Database",
+   "version": "2.0.0",
+   "status": "package",
+   "health": "Built — deploying in rollout waves",
+   "url": null,
+   "input_schema": {
+    "type": "object",
+    "properties": {
+     "need": {
+      "type": "string"
+     }
+    },
+    "required": [
+     "need"
+    ]
+   },
+   "output_schema": {
+    "type": "object",
+    "properties": {
+     "result": {
+      "type": "string"
+     },
+     "status": {
+      "type": "object"
+     }
+    },
+    "required": [
+     "result",
+     "status"
+    ]
+   },
+   "permissions": [
+    "read-public-index",
+    "build-local-artifact"
+   ],
+   "tests": "harness paths executed; see completion/REPORT.txt",
+   "provenance": "container registry; wave1-shard-00"
+  },
+  {
+   "id": "wave1-public-educational-guidance-and-career-counselors-and-advisors-signature",
+   "name": "The Signature Public Educational, Guidance, and Career Counselors and Advisors Database",
+   "category": "Database",
+   "version": "2.0.0",
+   "status": "package",
+   "health": "Built — deploying in rollout waves",
+   "url": null,
+   "input_schema": {
+    "type": "object",
+    "properties": {
+     "need": {
+      "type": "string"
+     }
+    },
+    "required": [
+     "need"
+    ]
+   },
+   "output_schema": {
+    "type": "object",
+    "properties": {
+     "result": {
+      "type": "string"
+     },
+     "status": {
+      "type": "object"
+     }
+    },
+    "required": [
+     "result",
+     "status"
+    ]
+   },
+   "permissions": [
+    "read-public-index",
+    "build-local-artifact"
+   ],
+   "tests": "harness paths executed; see completion/REPORT.txt",
+   "provenance": "container registry; wave1-shard-00"
+  },
+  {
+   "id": "wave1-universal-parks-signature",
+   "name": "The Signature Universal Parks Database",
+   "category": "Database",
+   "version": "2.0.0",
+   "status": "package",
+   "health": "Built — deploying in rollout waves",
+   "url": null,
+   "input_schema": {
+    "type": "object",
+    "properties": {
+     "need": {
+      "type": "string"
+     }
+    },
+    "required": [
+     "need"
+    ]
+   },
+   "output_schema": {
+    "type": "object",
+    "properties": {
+     "result": {
+      "type": "string"
+     },
+     "status": {
+      "type": "object"
+     }
+    },
+    "required": [
+     "result",
+     "status"
+    ]
+   },
+   "permissions": [
+    "read-public-index",
+    "build-local-artifact"
+   ],
+   "tests": "harness paths executed; see completion/REPORT.txt",
+   "provenance": "container registry; wave1-shard-00"
+  },
+  {
+   "id": "wave1-volcano-energy-signature",
+   "name": "The Signature Volcano Energy Database",
+   "category": "Database",
+   "version": "2.0.0",
+   "status": "package",
+   "health": "Built — deploying in rollout waves",
+   "url": null,
+   "input_schema": {
+    "type": "object",
+    "properties": {
+     "need": {
+      "type": "string"
+     }
+    },
+    "required": [
+     "need"
+    ]
+   },
+   "output_schema": {
+    "type": "object",
+    "properties": {
+     "result": {
+      "type": "string"
+     },
+     "status": {
+      "type": "object"
+     }
+    },
+    "required": [
+     "result",
+     "status"
+    ]
+   },
+   "permissions": [
+    "read-public-index",
+    "build-local-artifact"
+   ],
+   "tests": "harness paths executed; see completion/REPORT.txt",
+   "provenance": "container registry; wave1-shard-00"
+  },
+  {
+   "id": "wave1-blueprint-soccer-stadiums-signature",
+   "name": "The Soccer Stadiums Blueprint Signature Database",
+   "category": "Database",
+   "version": "2.0.0",
+   "status": "package",
+   "health": "Built — deploying in rollout waves",
+   "url": null,
+   "input_schema": {
+    "type": "object",
+    "properties": {
+     "need": {
+      "type": "string"
+     }
+    },
+    "required": [
+     "need"
+    ]
+   },
+   "output_schema": {
+    "type": "object",
+    "properties": {
+     "result": {
+      "type": "string"
+     },
+     "status": {
+      "type": "object"
+     }
+    },
+    "required": [
+     "result",
+     "status"
+    ]
+   },
+   "permissions": [
+    "read-public-index",
+    "build-local-artifact"
+   ],
+   "tests": "harness paths executed; see completion/REPORT.txt",
+   "provenance": "container registry; wave1-shard-00"
+  },
+  {
+   "id": "wave1-tensor-generator",
+   "name": "The Tensor Generator Database",
+   "category": "Generator",
+   "version": "2.0.0",
+   "status": "package",
+   "health": "Built — deploying in rollout waves",
+   "url": null,
+   "input_schema": {
+    "type": "object",
+    "properties": {
+     "need": {
+      "type": "string"
+     }
+    },
+    "required": [
+     "need"
+    ]
+   },
+   "output_schema": {
+    "type": "object",
+    "properties": {
+     "result": {
+      "type": "string"
+     },
+     "status": {
+      "type": "object"
+     }
+    },
+    "required": [
+     "result",
+     "status"
+    ]
+   },
+   "permissions": [
+    "read-public-index",
+    "build-local-artifact"
+   ],
+   "tests": "harness paths executed; see completion/REPORT.txt",
+   "provenance": "container registry; wave1-shard-00"
+  },
+  {
+   "id": "wave1-theorem-discovery-assistant",
+   "name": "The Theorem Discovery Assistant Database",
+   "category": "Database",
+   "version": "2.0.0",
+   "status": "package",
+   "health": "Built — deploying in rollout waves",
+   "url": null,
+   "input_schema": {
+    "type": "object",
+    "properties": {
+     "need": {
+      "type": "string"
+     }
+    },
+    "required": [
+     "need"
+    ]
+   },
+   "output_schema": {
+    "type": "object",
+    "properties": {
+     "result": {
+      "type": "string"
+     },
+     "status": {
+      "type": "object"
+     }
+    },
+    "required": [
+     "result",
+     "status"
+    ]
+   },
+   "permissions": [
+    "read-public-index",
+    "build-local-artifact"
+   ],
+   "tests": "harness paths executed; see completion/REPORT.txt",
+   "provenance": "container registry; wave1-shard-00"
+  },
+  {
+   "id": "wave1-tech-617-underwater-compressed-air-energy-storage",
+   "name": "The Underwater Compressed-Air Energy Storage Database",
+   "category": "Database",
+   "version": "2.0.0",
+   "status": "package",
+   "health": "Built — deploying in rollout waves",
+   "url": null,
+   "input_schema": {
+    "type": "object",
+    "properties": {
+     "need": {
+      "type": "string"
+     }
+    },
+    "required": [
+     "need"
+    ]
+   },
+   "output_schema": {
+    "type": "object",
+    "properties": {
+     "result": {
+      "type": "string"
+     },
+     "status": {
+      "type": "object"
+     }
+    },
+    "required": [
+     "result",
+     "status"
+    ]
+   },
+   "permissions": [
+    "read-public-index",
+    "build-local-artifact"
+   ],
+   "tests": "harness paths executed; see completion/REPORT.txt",
+   "provenance": "container registry; wave1-shard-00"
+  },
+  {
+   "id": "wave1-universal-ai-registry-signature",
+   "name": "The Universal AI Registry Database (Signature)",
+   "category": "Database",
+   "version": "2.0.0",
+   "status": "package",
+   "health": "Built — deploying in rollout waves",
+   "url": null,
+   "input_schema": {
+    "type": "object",
+    "properties": {
+     "need": {
+      "type": "string"
+     }
+    },
+    "required": [
+     "need"
+    ]
+   },
+   "output_schema": {
+    "type": "object",
+    "properties": {
+     "result": {
+      "type": "string"
+     },
+     "status": {
+      "type": "object"
+     }
+    },
+    "required": [
+     "result",
+     "status"
+    ]
+   },
+   "permissions": [
+    "read-public-index",
+    "build-local-artifact"
+   ],
+   "tests": "harness paths executed; see completion/REPORT.txt",
+   "provenance": "container registry; wave1-shard-00"
+  },
+  {
+   "id": "wave1-universal-calculator-intelligence",
+   "name": "The Universal Calculator Intelligence Database",
+   "category": "Calculator",
+   "version": "2.0.0",
+   "status": "package",
+   "health": "Built — deploying in rollout waves",
+   "url": null,
+   "input_schema": {
+    "type": "object",
+    "properties": {
+     "need": {
+      "type": "string"
+     }
+    },
+    "required": [
+     "need"
+    ]
+   },
+   "output_schema": {
+    "type": "object",
+    "properties": {
+     "result": {
+      "type": "string"
+     },
+     "status": {
+      "type": "object"
+     }
+    },
+    "required": [
+     "result",
+     "status"
+    ]
+   },
+   "permissions": [
+    "read-public-index",
+    "build-local-artifact"
+   ],
+   "tests": "harness paths executed; see completion/REPORT.txt",
+   "provenance": "container registry; wave1-shard-00"
+  },
+  {
+   "id": "wave1-universal-technology-expansion-engine-singularity",
+   "name": "The Universal Technology Expansion Engine Database (Singularity)",
+   "category": "Database",
+   "version": "2.0.0",
+   "status": "package",
+   "health": "Built — deploying in rollout waves",
+   "url": null,
+   "input_schema": {
+    "type": "object",
+    "properties": {
+     "need": {
+      "type": "string"
+     }
+    },
+    "required": [
+     "need"
+    ]
+   },
+   "output_schema": {
+    "type": "object",
+    "properties": {
+     "result": {
+      "type": "string"
+     },
+     "status": {
+      "type": "object"
+     }
+    },
+    "required": [
+     "result",
+     "status"
+    ]
+   },
+   "permissions": [
+    "read-public-index",
+    "build-local-artifact"
+   ],
+   "tests": "harness paths executed; see completion/REPORT.txt",
+   "provenance": "container registry; wave1-shard-00"
+  },
+  {
+   "id": "wave1-videogame-history-vectrex-signature",
+   "name": "The Vectrex Signature Database",
+   "category": "Database",
+   "version": "2.0.0",
+   "status": "package",
+   "health": "Built — deploying in rollout waves",
+   "url": null,
+   "input_schema": {
+    "type": "object",
+    "properties": {
+     "need": {
+      "type": "string"
+     }
+    },
+    "required": [
+     "need"
+    ]
+   },
+   "output_schema": {
+    "type": "object",
+    "properties": {
+     "result": {
+      "type": "string"
+     },
+     "status": {
+      "type": "object"
+     }
+    },
+    "required": [
+     "result",
+     "status"
+    ]
+   },
+   "permissions": [
+    "read-public-index",
+    "build-local-artifact"
+   ],
+   "tests": "harness paths executed; see completion/REPORT.txt",
+   "provenance": "container registry; wave1-shard-00"
+  },
+  {
+   "id": "wave1-telegraph-vibroplex-bug",
+   "name": "The Vibroplex Bug Database",
+   "category": "Database",
+   "version": "2.0.0",
+   "status": "package",
+   "health": "Built — deploying in rollout waves",
+   "url": null,
+   "input_schema": {
+    "type": "object",
+    "properties": {
+     "need": {
+      "type": "string"
+     }
+    },
+    "required": [
+     "need"
+    ]
+   },
+   "output_schema": {
+    "type": "object",
+    "properties": {
+     "result": {
+      "type": "string"
+     },
+     "status": {
+      "type": "object"
+     }
+    },
+    "required": [
+     "result",
+     "status"
+    ]
+   },
+   "permissions": [
+    "read-public-index",
+    "build-local-artifact"
+   ],
+   "tests": "harness paths executed; see completion/REPORT.txt",
+   "provenance": "container registry; wave1-shard-00"
+  },
+  {
+   "id": "wave1-voice-to-application-generator-singularity",
+   "name": "The Voice-to-Application Generator Database (Singularity)",
+   "category": "Generator",
+   "version": "2.0.0",
+   "status": "package",
+   "health": "Built — deploying in rollout waves",
+   "url": null,
+   "input_schema": {
+    "type": "object",
+    "properties": {
+     "need": {
+      "type": "string"
+     }
+    },
+    "required": [
+     "need"
+    ]
+   },
+   "output_schema": {
+    "type": "object",
+    "properties": {
+     "result": {
+      "type": "string"
+     },
+     "status": {
+      "type": "object"
+     }
+    },
+    "required": [
+     "result",
+     "status"
+    ]
+   },
+   "permissions": [
+    "read-public-index",
+    "build-local-artifact"
+   ],
+   "tests": "harness paths executed; see completion/REPORT.txt",
+   "provenance": "container registry; wave1-shard-00"
+  },
+  {
+   "id": "wave1-your-alternate-universe-generator-singularity-signature",
+   "name": "The Your Alternate Universe Generator Database (Singularity Signature)",
+   "category": "Generator",
+   "version": "2.0.0",
+   "status": "package",
+   "health": "Built — deploying in rollout waves",
+   "url": null,
+   "input_schema": {
+    "type": "object",
+    "properties": {
+     "need": {
+      "type": "string"
+     }
+    },
+    "required": [
+     "need"
+    ]
+   },
+   "output_schema": {
+    "type": "object",
+    "properties": {
+     "result": {
+      "type": "string"
+     },
+     "status": {
+      "type": "object"
+     }
+    },
+    "required": [
+     "result",
+     "status"
+    ]
+   },
+   "permissions": [
+    "read-public-index",
+    "build-local-artifact"
+   ],
+   "tests": "harness paths executed; see completion/REPORT.txt",
+   "provenance": "container registry; wave1-shard-00"
+  },
+  {
+   "id": "wave1-zed-editor",
+   "name": "The Zed Database",
+   "category": "Database",
+   "version": "2.0.0",
+   "status": "package",
+   "health": "Built — deploying in rollout waves",
+   "url": null,
+   "input_schema": {
+    "type": "object",
+    "properties": {
+     "need": {
+      "type": "string"
+     }
+    },
+    "required": [
+     "need"
+    ]
+   },
+   "output_schema": {
+    "type": "object",
+    "properties": {
+     "result": {
+      "type": "string"
+     },
+     "status": {
+      "type": "object"
+     }
+    },
+    "required": [
+     "result",
+     "status"
+    ]
+   },
+   "permissions": [
+    "read-public-index",
+    "build-local-artifact"
+   ],
+   "tests": "harness paths executed; see completion/REPORT.txt",
+   "provenance": "container registry; wave1-shard-00"
+  },
+  {
+   "id": "wave1-future-underwater-hotel-concepts-signature",
+   "name": "Underwater Hotel Concepts Future Technology Database — Signature Edition",
+   "category": "Database",
+   "version": "2.0.0",
+   "status": "package",
+   "health": "Built — deploying in rollout waves",
+   "url": null,
+   "input_schema": {
+    "type": "object",
+    "properties": {
+     "need": {
+      "type": "string"
+     }
+    },
+    "required": [
+     "need"
+    ]
+   },
+   "output_schema": {
+    "type": "object",
+    "properties": {
+     "result": {
+      "type": "string"
+     },
+     "status": {
+      "type": "object"
+     }
+    },
+    "required": [
+     "result",
+     "status"
+    ]
+   },
+   "permissions": [
+    "read-public-index",
+    "build-local-artifact"
+   ],
+   "tests": "harness paths executed; see completion/REPORT.txt",
+   "provenance": "container registry; wave1-shard-00"
+  },
+  {
+   "id": "wave1-writer-virginia-woolf",
+   "name": "Virginia Woolf Writer Database",
+   "category": "Database",
+   "version": "2.0.0",
+   "status": "package",
+   "health": "Built — deploying in rollout waves",
+   "url": null,
+   "input_schema": {
+    "type": "object",
+    "properties": {
+     "need": {
+      "type": "string"
+     }
+    },
+    "required": [
+     "need"
+    ]
+   },
+   "output_schema": {
+    "type": "object",
+    "properties": {
+     "result": {
+      "type": "string"
+     },
+     "status": {
+      "type": "object"
+     }
+    },
+    "required": [
+     "result",
+     "status"
+    ]
+   },
+   "permissions": [
+    "read-public-index",
+    "build-local-artifact"
+   ],
+   "tests": "harness paths executed; see completion/REPORT.txt",
+   "provenance": "container registry; wave1-shard-00"
+  }
+ ]
+}

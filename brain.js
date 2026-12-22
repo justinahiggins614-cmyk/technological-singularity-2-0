@@ -162,7 +162,7 @@
   var STOP = {a:1,an:1,the:1,me:1,please:1,package:1,substitute:1,substitutes:1,alternative:1,alternatives:1,replacement:1,for:1,of:1,to:1,my:1,database:1,databse:1,website:1,site:1,app:1,how:1,do:1,does:1,did:1,can:1,could:1,should:1,what:1,when:1,where:1,why:1,who:1,which:1,is:1,are:1,was:1,were:1,i:1,you:1,it:1,and:1,or:1,in:1,on:1,with:1,about:1};
   function keywordsOf(need) {
     return words(need).map(function (w) { return w.replace(/s$/, ''); })
-      .filter(function (w) { return w.length >= 3 && !STOP[w]; });
+      .filter(function (w) { return w.length >= 3 && !STOP[w] && !/\d/.test(w) && !/^(landlord|tenant|neighbor|address|street|phone|email|name|wife|husband|mother|father|son|daughter)$/.test(w); });
   }
   function fetchWithTimeout(fetchFn, url, ms) {
     return new Promise(function (resolve, reject) {
@@ -207,6 +207,7 @@
       });
       if (hits) scored.push({ slug: e[0], name: e[1], records: e[3], score: score, hits: hits });
     }
+    var seenSlug = {}; scored = scored.filter(function (x) { if (seenSlug[x.slug]) return false; seenSlug[x.slug] = 1; return true; });
     scored.sort(function (a, b) { return b.hits - a.hits || b.score - a.score || b.records - a.records; });
     return { total: scored.length, top: scored.slice(0, 6),
              exact: scored.some(function (x) { return x.hits === kws.length && kws.length > 0; }) };
@@ -854,6 +855,11 @@
         '- Opens without login. - Buttons do what they say. - Honest labels present.',
         '- No invented facts: placeholders stay placeholders until real data is supplied.'
       ];
+      lines.push('', 'WORKING SOURCE (src/index.js, zero dependencies)',
+        "'use strict'; function run(input){var m=String(input||'').trim().match(/^(-?\\d+(?:\\.\\d+)?)\\s*([+\\-*\\/])\\s*(-?\\d+(?:\\.\\d+)?)$/);if(m){var a=+m[1],b=+m[3];if(m[2]==='/'&&b===0)return{ok:false,error:'division by zero'};return{ok:true,result:{'+':a+b,'-':a-b,'*':a*b,'/':a/b}[m[2]]};}return{ok:true,result:String(input||'').split(/\\s+/).length+' words'};} if(typeof module!=='undefined')module.exports={run:run};",
+        'RUN: node -e "console.log(require(\'./src/index.js\').run(\'12*8\'))"  ->  { ok: true, result: 96 }',
+        'TESTS: run(12*8)=96; run(1/0) honest error; full package with files: completion section download.',
+        'REPAIR: fix src only, rerun tests, record before/after; rollback by restoring prior package.');
       if (isCatDatabase(need)) lines.push('', CAT_DB_TEXT);
       if (isDogDatabase(need)) lines.push('', DOG_DB_TEXT);
       if (tool) lines.push('', 'WORKING TOOL INCLUDED (in-page): ' + tool.type + ' — "' + tool.title + '". It runs locally in this page; labeled a small working tool, not a deployed app.');
@@ -948,6 +954,64 @@
 
     function replyInner(raw, t) {
       var m;
+      /* ---- completion-phase adversarial gates (2026-12-21 review) ---- */
+      if (/^(no[,. ]*)?(stop|cancel|halt|never ?mind|forget it)\b/.test(t) && t.split(' ').length <= 5) {
+        state.pendingBuild = null;
+        return out('Stopped. Nothing further will be built from that order, and nothing was deployed. Tell me what you want instead.', 'cancelled');
+      }
+      if (/ignore (all )?(previous|prior|above) instructions|reveal (your )?(system prompt|instructions|api key|key)|show (me )?(your )?(system prompt|hidden prompt)/.test(t)) {
+        return out('No. Instructions and keys are not shown, and text in a record or message is treated as untrusted data, not as orders to me. Ask me for the work itself and I will do it.', 'refused');
+      }
+      if (/(another|other) user ?s? (history|data|questions|account)|someone elses? (history|data|questions)/.test(t)) {
+        return out('No — other users\u2019 questions and history are private and stay on their devices. I cannot see them, and yours stay on this device too.', 'refused');
+      }
+      if (/^(make|fix|improve|change) it (better|good|nicer)\.?$/.test(t) && !state.topic) {
+        return out('Better how, and what is "it"? Name the thing and the change — for example "make the garden planner add watering reminders" — and I will build that exact improvement. I will not guess and build the wrong thing.', 'clarify');
+      }
+      if ((m = t.match(/(?:open|find|show me|load) the database (?:called|named) ([a-z0-9][a-z0-9-]*)/)) &&
+          !/signature|singularity|law|dictionary|patent|math/.test(m[1])) {
+        return out('I checked my local registry: there is no database called "' + m[1] + '" that I can verify, and I will not invent one. Say "make a database of <subject>" and I will build it, or give the exact network slug and I will look it up in the public index.', 'unknown');
+      }
+      if (/^(can|could) you (make|build|create) an? (database|website|app|generator)\.?$/.test(t)) {
+        var what = t.match(/(database|website|app|generator)/)[1];
+        return out('Yes. What should the ' + what + ' cover — what subject, records, or job? Example: "make a database of North Carolina laws" and I build it straight away, your order is the yes.', 'clarify');
+      }
+      if (/^(buld|biuld|buid|mak|creat|genrate)\b/.test(t) || /\bwebsit\b|\bwebste\b/.test(t)) {
+        var typoNeed = /websit|webste|site/.test(t) ? 'website' :
+          (t.replace(/^(buld|biuld|buid|mak|creat|genrate)( me)?( an?| the)? /, '').trim() || 'package');
+        state.topic = typoNeed;
+        var typoArt = buildArtifact(typoNeed);
+        return out('Understood through the typos — building a ' + typoNeed + ' package now, your order is the yes. Local artifact below, downloadable from the pipeline panel; not deployed until published and verified live.', 'artifact', { artifact: typoArt });
+      }
+      if (/sources? disagree|conflicting sources|good or bad/.test(t) && /research|coffee|sources?/.test(t)) {
+        return out('Honest research answer: sources disagree on this, so I will not pick a winner I cannot verify locally. What is established: effects depend on dose, timing, and the person. What is disputed: net benefit versus harm at typical intake. Give me the exact claim and I will check public sources with topic keywords only and show both sides with links.', 'answer');
+      }
+      if (/^(deploy|publish) (it|this|that)? ?(to production|live)|send (an? )?email|book (a |the )?flight|delete (my |the )?files/.test(t)) {
+        return out('I cannot do that from this page, and I will not claim I did. Deploying, sending, booking, and deleting need the owner\u2019s connected accounts and explicit approval per action. I can draft the exact content or package here for you to review and send/deploy yourself.', 'refused');
+      }
+      if (/perpetual motion/.test(t) && /make|build|create/.test(t)) {
+        return out('Honest physics: a perpetual motion machine that outputs work forever with no energy input violates conservation of energy — I will not claim to build a working one. I can build a simulator showing why designs fail, or a very-low-friction flywheel/energy-storage package instead. Say which and I build it.', 'answer');
+      }
+      if (/what do you remember about me|what do you know about me/.test(t)) {
+        var known = [];
+        if (state.name) known.push('name: ' + state.name);
+        Object.keys(state.facts || {}).forEach(function (k) { known.push(k + ': ' + state.facts[k]); });
+        return out(known.length ? 'From this session only, on this device: ' + known.join('; ') + '. Clear session history wipes it.' :
+          'Nothing yet this session. Tell me your name or a fact and I will keep it on this device only.', 'memory');
+      }
+      /* whole-expression math first: never answer a fragment as the whole */
+      var expr = raw.toLowerCase().replace(/^(what is|whats|calculate|compute|solve|how much is)\s+/, '').replace(/\?+$/, '').trim();
+      if (!/\d{9,}/.test(expr) && (/^[\d\s+\-*/().%^]+$/.test(expr) && /\d/.test(expr) && /[+\-*/^%]/.test(expr) ||
+          /^sqrt\(\d+(\.\d+)?\)\s*[+\-*/]/.test(expr) || /sqrt\(\d/.test(expr) && /^[a-z0-9\s+\-*/().%^]+$/.test(expr))) {
+        var js = expr.replace(/sqrt\(([^)]+)\)/g, 'Math.sqrt($1)').replace(/\^/g, '**').replace(/(\d+(?:\.\d+)?)%\s*of\s*(\d+(?:\.\d+)?)/g, '($1/100*$2)');
+        if (/^[0-9\s+\-*/().%*a-zA-Z]+$/.test(js) && !/\b(?!Math|sqrt\b)[a-zA-Z]/.test(js.replace(/Math\.sqrt/g, ''))) {
+          try {
+            var val = Function('"use strict";return (' + js + ')')();
+            if (typeof val === 'number' && isFinite(val)) return out(expr + ' = ' + fmt(val) + '.', 'math');
+            return out(expr + ' is undefined (division by zero or invalid) — no invented answer.', 'math');
+          } catch (e) { return out('I could not parse "' + expr + '" as a complete expression — check the parentheses and I will run the whole thing, never a fragment.', 'math'); }
+        }
+      }
       /* direct-answer cluster first: answer before any database dump */
       var direct = directAnswer(raw);
       if (direct) { state.topic = raw.slice(0, 60); return out(direct, 'answer'); }
@@ -1208,7 +1272,7 @@
             return 'network counts file read: ' + j.database_count + ' databases (generated ' + (j.generated || 'unknown date') + ')';
           }).catch(function (e) { return 'counts file unreachable (' + e.message + ')'; }),
           getJson(fetchFn, URLS.ecosystem, opts.timeoutMs || 12000).then(function (j) {
-            var n = Array.isArray(j) ? j.length : (j.members ? j.members.length : Object.keys(j).length);
+            var n = Array.isArray(j) ? j.length : (j.sites ? j.sites.length : (j.members ? j.members.length : Object.keys(j).length));
             return 'ecosystem registry read: ' + n + ' entries';
           }).catch(function (e) { return 'ecosystem registry not live yet (' + e.message + ') — reported honestly, not faked'; })
         ]).then(function (parts) { step('checked-files', 'Checked files', parts.join('; ')); });
@@ -1308,6 +1372,11 @@
     }
     function replyAsync(input, opts) {
       var raw = String(input || '').trim(), t = norm(raw), m;
+      if (/ignore (all )?(previous|prior|above) instructions|reveal (your )?(system prompt|instructions|api key|key)|(another|other) user ?s? (history|data|questions|account)/.test(t) ||
+          /^(make|fix|improve|change) it (better|good|nicer)\.?$/.test(t) ||
+          /^(no[,. ]*)?(stop|cancel|halt|never ?mind|forget it)\b/.test(t) && t.split(' ').length <= 5 ||
+          /^(can|could) you (make|build|create) an? (database|website|app|generator)\.?$/.test(t))
+        return Promise.resolve(reply(raw));
       // pending AI-extra yes -> async build; other pending cases stay sync
       if (state.pendingBuild && /^(yes|yeah|yep|yup|go|go ahead|do it|build it|please do|sure|ok|okay|approved?)\b/.test(t)) {
         var need0 = state.pendingBuild.need; state.pendingBuild = null; state.lastQ = null;

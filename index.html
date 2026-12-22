@@ -84,6 +84,7 @@
         <label for="modelSelect"><strong>Model</strong></label>
         <select id="modelSelect" style="width:auto">
           <option value="local" selected>Local brain 2.0 — on this device, works offline</option>
+          <option value="hybrid">Hybrid — local now, cloud when deployed (daily limit, resets tomorrow)</option>
           <option value="cloud" disabled>Cloud backend — code-ready, NOT deployed</option>
         </select>
         <span class="chip" id="brainStateChip">topic: —</span>
@@ -138,6 +139,7 @@
       <h3>Research — definitions, typo-tolerant</h3>
       <div style="display:flex;gap:10px"><input id="researchInput" placeholder="e.g. recursve self improvment">
       <button class="btn primary" id="researchBtn" type="button">Look up</button></div>
+      <p class="small muted" id="demo-research"></p><button class="btn" id="demoDl-research" type="button">Download demo result</button>
       <p id="researchOut" class="muted">Local definition set. Unknown terms get an honest “don’t know”, never an invented answer.</p>
     </div>
 
@@ -145,6 +147,7 @@
       <h3>File — draft pad</h3>
       <textarea id="fileText" rows="7" placeholder="Write or paste here. Counts update live; download saves a .txt on your device."></textarea>
       <p class="small muted" id="fileStats">0 words · 0 characters</p>
+      <p class="small muted" id="demo-file"></p><button class="btn" id="demoDl-file" type="button">Download demo result</button>
       <button class="btn" id="fileDownloadBtn" type="button">Download .txt</button>
       <button class="btn" id="fileToChatBtn" type="button">Send draft request to chat</button>
     </div>
@@ -153,14 +156,16 @@
       <h3>Database — sample records (public vs Signature, labeled)</h3>
       <input id="dbSearch" placeholder="Search sample records…">
       <table aria-label="Sample database records"><thead><tr><th>Record</th><th>Kind</th><th>Edition</th></tr></thead>
-      <tbody id="dbBody"></tbody></table>
-      <p class="small muted" id="dbCount"></p>
+      <tbody id="dbBody"><tr><td>Recursive self-improvement</td><td>concept</td><td>public</td></tr><tr><td>Recursive self-improvement — Signature edition</td><td>concept</td><td>Signature</td></tr><tr><td>Technological singularity</td><td>hypothesis</td><td>public</td></tr><tr><td>Technological singularity — Signature edition</td><td>design</td><td>Signature</td></tr><tr><td>Garden planner package</td><td>generator</td><td>Signature</td></tr><tr><td>Tip calculator</td><td>calculator</td><td>Signature</td></tr><tr><td>Packing checklist</td><td>tool</td><td>Signature</td></tr><tr><td>Neural network</td><td>concept</td><td>public</td></tr><tr><td>Local brain 2.0</td><td>AI model</td><td>Signature</td></tr><tr><td>Cloud backend (code-ready, not deployed)</td><td>AI model</td><td>Signature</td></tr><tr><td>Command palette</td><td>interface</td><td>public</td></tr><tr><td>Bento layout</td><td>interface</td><td>public</td></tr></tbody></table>
+      <p class="small muted" id="demo-database"></p><button class="btn" id="demoDl-database" type="button">Download demo result</button>
+      <p class="small muted" id="dbCount">12 of 12 sample records (demo set; network snapshot above).</p>
     </div>
 
     <div class="panel card" id="panel-generator" role="tabpanel">
       <h3>Generator — you ask, it builds</h3>
       <div style="display:flex;gap:10px"><input id="genNeed" placeholder="What do you need? e.g. garden planner">
       <button class="btn primary" id="genProposeBtn" type="button">Build it</button></div>
+      <p class="small muted" id="demo-generator"></p><button class="btn" id="demoDl-generator" type="button">Download demo result</button>
       <p id="genOut" class="muted">Type what you need and hit Build it — your order is the yes, no second approval.</p>
     </div>
 
@@ -174,7 +179,7 @@
         <div class="card"><h4>Checklist</h4>
           <div style="display:flex;gap:8px"><input id="checkInput" placeholder="Add an item">
           <button class="btn" id="checkAddBtn" type="button">Add</button></div>
-          <ul id="checkList"></ul></div>
+          <ul id="checkList"></ul><p class="small muted" id="demo-app"></p><button class="btn" id="demoDl-app" type="button">Download demo result</button></div>
       </div>
     </div>
   </section>
@@ -200,6 +205,34 @@
     </div>
   </section>
 
+  <section id="completion" class="reveal">
+    <p class="eyebrow">Completion &amp; verification</p>
+    <h2>Registry · recursive build · complete package · audit</h2>
+    <div class="card">
+      <h3>Shared capability registry</h3>
+      <p class="muted" id="capCount">Loading registry…</p>
+      <input id="capSearch" placeholder="Search capabilities by name or category…" aria-label="Search capability registry">
+      <ul id="capResults" class="muted"></ul>
+      <p class="small muted">Machine-readable: <a href="completion/capabilities.json">completion/capabilities.json</a> ·
+      <a href="completion/capability.schema.json">schema</a> · <a href="completion/audit.json">database audit</a> ·
+      <a href="completion/REPORT.txt">completion report</a></p>
+    </div>
+    <div class="card">
+      <h3>Recursive building, executed here</h3>
+      <p class="muted">A generator builds a second generator; the second runs independently, builds a third, and all three register for reuse.</p>
+      <button class="btn primary" id="recursiveBtn" type="button">Run recursive test</button>
+      <p id="recursiveOut" class="muted" aria-live="polite"></p>
+    </div>
+    <div class="card">
+      <h3>Complete build package</h3>
+      <p class="muted">Requirements, architecture, working source, zero dependencies, run instructions, tests, build report, repair process — one download.</p>
+      <div style="display:flex;gap:10px"><input id="packageNeed" placeholder="e.g. garden planner">
+      <button class="btn primary" id="packageBtn" type="button">Download complete package</button></div>
+      <p id="packageOut" class="muted" aria-live="polite"></p>
+    </div>
+    <p class="muted">Adapter: local brain works now and offline. Hybrid uses local today and cloud only after the owner deploy; cloud has a daily limit that resets tomorrow, local brain meanwhile. Response, artifact, tested, and deployed stay separate labels — a failed deploy is never reported as success.</p>
+  </section>
+
   <section id="history" class="reveal">
     <p class="eyebrow">Session</p>
     <h2>Local session history</h2>
@@ -213,7 +246,7 @@
   <p><strong>The Technological Singularity 2.0</strong> — by Anonymous of Peace. Free to use.</p>
   <p>Local brain now · cloud backend code-ready, not deployed · Signature Math — deterministic, proven by executed tests. It either works or it doesn't. Test it.</p>
   <p><a href="accessible.html">Accessible plain version</a> · <a href="accessible.txt">Plain text</a> ·
-  <a href="design-preview.html">Design preview</a> · <a href="#chat">Back to chat</a></p>
+  <a href="design-preview.html">Design preview</a> · <a href="ecosystem/">Ecosystem hub</a> · <a href="container/">Container</a> · <a href="#chat">Back to chat</a></p>
 </div></footer>
 
 <div class="palette" id="palette" role="dialog" aria-label="Command palette">
@@ -228,5 +261,7 @@
 <script src="navigation.js"></script>
 <script src="brain.js"></script>
 <script src="app.js"></script>
+<script src="completion/core.js"></script>
+<script src="completion/ui.js"></script>
 </body>
 </html>

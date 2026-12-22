@@ -51,3 +51,9 @@ AI-readable index:
 https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/llms.txt
 API description:
 https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/api.json
+
+Completion registry: https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/completion/capabilities.json
+Database audit: https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/completion/audit.json
+Completion report: https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/completion/REPORT.txt
+Ecosystem hub: https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/ecosystem/
+Container: https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/container/

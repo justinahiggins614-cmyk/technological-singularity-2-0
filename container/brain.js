@@ -11,9 +11,10 @@ function answer(q){
   if(!hits.length)hits=ContainerRouter.searchByName(q,entries,5).map(function(e){return{entry:e,score:0,reasons:["name match"]};});
   if(!hits.length)return "<p>I searched all "+entries.length+" compartments in the master index and found no match yet. Try words like legal, patent, equation, song, database, generator, calculator.</p>";
   var top=hits[0].entry;
+  function link(e){var u=e.open_url;return u&&/^https:\/\//.test(u)?'<a href="'+esc(u)+'">Open it: '+esc(u)+'</a>':'<span>Built — deploying in rollout waves, not live yet (no dead link).</span>';}
   var html="<p><b>"+esc(top.name)+"</b> ("+esc(top.section||top.category)+") — "+esc(top.thing)+"</p>"
     +"<p>Tool: "+esc(top.tool)+" · Status: "+esc(top.status_label||top.status)+" · Free to use</p>"
-    +'<p><a href="'+esc(top.open_url)+'">Open it: '+esc(top.open_url)+"</a>"
+    +'<p>'+link(top)
     +(top.classic_url?'<br>Classic (untouched): <a href="'+esc(top.classic_url)+'">'+esc(top.classic_url)+"</a>":"")+"</p>";
   if(hits.length>1)html+="<p>Also pulled from the index:</p><ul>"+hits.slice(1).map(function(h){
     return '<li><a href="'+esc(h.entry.open_url)+'">'+esc(h.entry.name)+"</a> — "+esc(h.entry.section||h.entry.category)

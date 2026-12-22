@@ -1,0 +1,35 @@
+{
+ "generated": "2026-12-21",
+ "by": "Anonymous of Peace",
+ "price": "Free to use",
+ "catalog_referenced": {
+  "databases": 88336,
+  "websites": 92247,
+  "records": 15215211,
+  "note": "Snapshot counts published 2026-12-21; full db/ pages shard-pending, not all serving. Referenced is not the same as serving."
+ },
+ "ecosystem": {
+  "members": 43,
+  "live": 43,
+  "customized_homes_here": 37,
+  "existing_2_0_linked_direct": 6,
+  "catalog_databases_referenced": 88336,
+  "catalog_websites_referenced": 92247,
+  "catalog_records_referenced": 15215211
+ },
+ "registry": {
+  "total": 148,
+  "live": 43,
+  "package": 105
+ },
+ "registry_duplicate_ids": [],
+ "sample_records_audit": {
+  "total": 12,
+  "duplicates": [],
+  "broken": [],
+  "public": 6,
+  "signature": 6
+ },
+ "provenance": "Root records: public/Signature split labeled. Compartment database.json files are Signature-generated starter records (honest per-record source label), not a stored public edition — public edition is referenced via classic/official sources, labeled gap.",
+ "broken": "Broken-file detection: JSON parse of ecosystem/container/records in build-data.js; duplicate-id check above. Full 88,336-file content audit requires shard serving — labeled gap, not claimed."
+}

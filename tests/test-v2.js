@@ -153,7 +153,8 @@ function walk(dir) {
 /* Root package only: ecosystem/ + container/ are separate ordered compartments
    that route-link every member (incl. the legal specialist) by design. */
 const allFiles = walk(PKG).filter(f => /\.(html|js|css|json|txt|py|svg|webmanifest)$/.test(f)
-  && !f.includes(path.sep + 'ecosystem' + path.sep) && !f.includes(path.sep + 'container' + path.sep));
+  && !f.includes(path.sep + 'ecosystem' + path.sep) && !f.includes(path.sep + 'container' + path.sep)
+  && !f.endsWith(path.join('completion', 'capabilities.json'))); /* registry route-links every member by design, like ecosystem/container */
 const blob = allFiles.map(f => fs.readFileSync(f, 'utf8')).join('\n');
 const SEP = 'E' + 'LF'; // built dynamically so this harness itself stays clean
 /* Ecosystem routing (Justin 2026-12-21): linking to the legal specialist is

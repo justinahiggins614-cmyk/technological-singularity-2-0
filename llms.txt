@@ -15,3 +15,9 @@ Privacy: questions stay on device; only public lookups with topic keywords leave
 - Anything Maker 2.0: https://justinahiggins614-cmyk.github.io/signature-anything-maker-2-0/
 - Law Library: https://justinahiggins614-cmyk.github.io/signature-law-library/
 - Network databases API: https://justinahiggins614-cmyk.github.io/jah-databases/api.json
+
+Completion registry: https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/completion/capabilities.json
+Database audit: https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/completion/audit.json
+Completion report: https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/completion/REPORT.txt
+Ecosystem hub: https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/ecosystem/
+Container: https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/container/

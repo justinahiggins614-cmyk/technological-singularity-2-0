@@ -152,7 +152,7 @@
   $('yesBtn').addEventListener('click', function () { send('yes'); });
   $('noBtn').addEventListener('click', function () { send('no'); });
   $('clearHistoryBtn').addEventListener('click', function () {
-    try { localStorage.removeItem(HIST_KEY); } catch (e) {}
+    try { localStorage.removeItem(HIST_KEY); } catch (e) {} brain = window.SingularityBrain.createBrain(); lastArtifact = null;
     $('chatLog').innerHTML = ''; renderHistory(); log('session history cleared');
     addMsg('bot', 'History cleared on this device. I\u2019m still here — what next?');
   });
@@ -277,12 +277,12 @@
   /* tool directory */
   var TOOLS = [
     ['Secretary chat','You ask. It builds.','#chat','AI'],
-    ['Definitions','Typo-tolerant local definitions','#workspaces','Research'],
+    ['Definitions','Typo-tolerant local definitions','#workspaces','Research','tab-research'],
     ['Drafting','Letters, plans, lists from your facts','#chat','File'],
-    ['Calculator','Math, percents, conversions','#workspaces','Math'],
-    ['Checklist tool','Small working in-page tool','#workspaces','App'],
-    ['Generator','Order → package artifact, built straight away','#workspaces','Generator'],
-    ['Database browser','Public vs Signature records, labeled','#workspaces','Database'],
+    ['Calculator','Math, percents, conversions','#workspaces','Math','tab-app'],
+    ['Checklist tool','Small working in-page tool','#workspaces','App','tab-app'],
+    ['Generator','Order → package artifact, built straight away','#workspaces','Generator','tab-generator'],
+    ['Database browser','Public vs Signature records, labeled','#workspaces','Database','tab-database'],
     ['Command palette','Ctrl/⌘+K jump to anything','#top','Interface'],
     ['Execution console','See every local action logged','#status','Status'],
     ['Pipeline status','Response / artifact / tested / deployed','#status','Status'],
@@ -297,7 +297,7 @@
     var rows = TOOLS.filter(function (r) { return !q || r.join(' ').toLowerCase().indexOf(q.toLowerCase()) !== -1; });
     $('toolGrid').innerHTML = rows.map(function (r) {
       return '<div class="card"><span class="chip">' + r[3] + '</span><h3 style="margin-top:10px">' + r[0] +
-        '</h3><p class="muted">' + r[1] + '</p><a href="' + r[2] + '">Open →</a></div>';
+        '</h3><p class="muted">' + r[1] + '</p><a href="' + r[2] + '"' + (r[4] ? ' data-goto-tab="' + r[4] + '"' : '') + '>Open →</a></div>';
     }).join('') || '<p class="muted">No tools match that search.</p>';
     $('toolCount').textContent = rows.length + ' of ' + TOOLS.length + ' tools/capabilities shown.';
   }
