@@ -470,6 +470,53 @@ function mockFetch(calls, opts) {
   ok('direct2012: summarize keeps outcome (approve/construction/opening)', /worried about taxes/.test(r.text) && /voted six to three to approve funding/.test(r.text) && /construction starting next spring/.test(r.text) && /opening planned/.test(r.text), r.text.slice(0,300));
   r = await Brain.createBrain().replyAsync('summarize: Dogs are domesticated mammals. They have been bred for thousands of years for work, hunting, and companionship. Different breeds vary greatly in size and temperament, but all dogs share loyalty to humans and need exercise, food, and care.', off);
   ok('direct2012: summarize keeps full clauses (companionship/loyalty/care)', /hunting, and companionship/.test(r.text) && /size and temperament/.test(r.text) && /loyalty to humans/.test(r.text) && /exercise, food, and care/.test(r.text), r.text.slice(0,300));
+  /* 21:12 stress: knowledge direct / compare / steps / typo / anxious /
+     build deliverables in answer / poem / translate composition / joke
+     topic / budget worked numbers / summarize outcome kept, exact prompts */
+  const direct2112 = [
+    ['what is a penguin', /^A penguin is a flightless seabird/, /emperor penguin/i],
+    ['how does a refrigerator keep food cold', /^A refrigerator keeps food cold by moving heat out/, /compressor/],
+    ['why does the moon change shape in the sky', /^The Moon does not really change shape/, /29\.5 days/],
+    ['how do I make tomato soup from scratch', /^Here is tomato soup from scratch, step by step/, /crushed tomatoes/],
+    ['who wrote Romeo and Juliet', /^William Shakespeare wrote Romeo and Juliet/, /1597/],
+    ['when did World War II end', /^World War II ended in 1945/, /September 2, 1945/],
+    ['how can I sleep better at night', /^To sleep better at night/, /caffeine/],
+    ['what is DNA in simple words', /^DNA in simple words:/, /double helix/],
+    ['why do leaves change color in fall', /^Leaves change color in fall because/, /chlorophyll/],
+    ['how does an airplane stay in the air', /^An airplane stays in the air because its wings make lift/, /deflect/],
+    ['how many days are in a leap year', /^A leap year has 366 days/, /February 29/],
+    ['compare solar power and wind power pros and cons', /^Solar power vs wind power, pros and cons:/, /complement each other/],
+    ['steps to change a flat tire safely', /^How to change a flat tire safely, step by step:/, /star pattern/],
+    ['waht is a pengun', /read that as "penguin"/, /flightless seabird/],
+    ['at what temperature does water boil in Fahrenheit', /^Water boils at 212 degrees Fahrenheit/, /100 degrees Celsius/],
+    ['I feel anxious today', /sorry you feel anxious today/, /breathe in for 4 counts/]
+  ];
+  for (const [q, head, body] of direct2112) {
+    r = await Brain.createBrain().replyAsync(q, off);
+    ok('direct2112: ' + q, head.test(r.text) && body.test(r.text) && noDump(r.text), r.text.slice(0,200));
+  }
+  r = await Brain.createBrain().replyAsync('build a calculator for a mortgage', off);
+  ok('direct2112: build mortgage calculator formula+example+tool in answer', /^Built \u2014 here is a usable mortgage calculator/.test(r.text) && /M = P\*r\(1\+r\)\^n/.test(r.text) && /\$1,199\.10/.test(r.text) && /Tool: give me your loan amount/.test(r.text) && !!r.artifact && r.artifact.tool.type === 'calculator' && noDump(r.text), r.text.slice(0,300));
+  r = await Brain.createBrain().replyAsync('build a calculator for BMI', off);
+  ok('direct2112: build BMI calculator formula+example+tool in answer', /^Built \u2014 here is a usable BMI calculator/.test(r.text) && /BMI = weight in kilograms/.test(r.text) && /= 22\.9/.test(r.text) && /Tool: give me your weight/.test(r.text) && !!r.artifact && r.artifact.tool.type === 'calculator' && noDump(r.text), r.text.slice(0,300));
+  r = await Brain.createBrain().replyAsync('build me a website for a bakery', off);
+  ok('direct2112: build bakery website sections/copy/structure in answer', /^Built \u2014 here is your bakery website/.test(r.text) && /HERO/.test(r.text) && /TODAY AT THE COUNTER/.test(r.text) && /OUR STORY/.test(r.text) && /VISIT/.test(r.text) && /\[BAKERY NAME\]/.test(r.text) && !!r.artifact && noDump(r.text), r.text.slice(0,300));
+  r = await Brain.createBrain().replyAsync('build a database of penguins', off);
+  ok('direct2112: build database of penguins schema+seed records in answer', /^Built \u2014 here is your database of penguins/.test(r.text) && /DATABASE OF PENGUINS/.test(r.text) && /Schema: name/.test(r.text) && /Emperor Penguin/.test(r.text) && /Galapagos Penguin/.test(r.text) && !!r.artifact && /DATABASE OF PENGUINS/.test(r.artifact.text), r.text.slice(0,300));
+  r = await Brain.createBrain().replyAsync('write a short poem about autumn leaves', off);
+  ok('direct2112: poem about autumn leaves is an actual autumn poem', /^Here is a short poem about autumn leaves:/.test(r.text) && /maple lets its summer go/.test(r.text) && !/room learned your name/.test(r.text) && noDump(r.text), r.text.slice(0,300));
+  r = await Brain.createBrain().replyAsync('translate hello how are you to Spanish', off);
+  ok('direct2112: translate composition hello+how are you Spanish', /Hola, \u00BFc\u00F3mo est\u00E1s\?/.test(r.text) && !/Honest limit/.test(r.text), r.text);
+  r = await Brain.createBrain().replyAsync('tell me a joke about a penguin', off);
+  ok('direct2112: joke about a penguin is on-topic', /penguins fly south/.test(r.text) && !/atoms/.test(r.text), r.text);
+  r = await Brain.createBrain().replyAsync('plan a monthly budget on $3000 income', off);
+  ok('direct2112: budget on $3000 worked numbers sum to income', /worked on your \$3,000\.00 income/.test(r.text) && /Needs \(50%\): \$1,500\.00/.test(r.text) && /Wants \(30%\): \$900\.00/.test(r.text) && /Savings and extra debt payoff \(20%\): \$600\.00/.test(r.text) && noDump(r.text), r.text.slice(0,300));
+  r = await Brain.createBrain().replyAsync('summarize this: The city council met on Tuesday to discuss the new library. Members debated the budget for two hours, hearing from residents who supported the project and others worried about taxes. In the end the council voted six to three to approve funding, with construction starting next spring and opening planned for the following year.', off);
+  ok('direct2112: summarize city keeps 6-3/spring/opening/tax, condensed', /worried about taxes/.test(r.text) && /voted six to three to approve funding/.test(r.text) && /construction starting next spring/.test(r.text) && /opening planned for the following year/.test(r.text) && !/on Tuesday/.test(r.text) && !/In the end/.test(r.text), r.text);
+  r = await Brain.createBrain().replyAsync('summarize: Volcanoes form where magma rises through cracks in Earth crust. When pressure builds, eruptions can throw ash, lava and gases into the air. Over time repeated eruptions build mountains, but they also create fertile soil and new land.', off);
+  ok('direct2112: summarize volcanoes keeps fertile soil/new land outcome', /fertile soil and new land/.test(r.text) && /build mountains/.test(r.text) && /gases into the air/.test(r.text), r.text);
+  const contAccHtml = read('container/accessible.html');
+  ok('checker2112: container accessible.html mirrors txt truth 43 live/105 package/classic-none', /43 live \(37 customized ecosystem homes \+ 6 existing 2\.0 sites linked direct\), 105 built package/.test(contAccHtml) && /Classic: none \u2014 2\.0 only/.test(contAccHtml) && /Anonymous of Peace\. Free to use/.test(contAccHtml), contAccHtml.slice(0,200));
   /* 19:12 checker in-repo: container partial labels + ecosystem same-target cards */
   const contHtml = read('container/index.html');
   ok('checker1912: container partial lists labeled showing X of Y', /Apps<\/b> \u2014 9 live, 0 built deploying \(showing 4 of 9 live/.test(contHtml) && /Websites<\/b> \u2014 7 live, 0 built deploying \(showing 4 of 7 live/.test(contHtml) && /Databases<\/b> \u2014 5 live, 68 built deploying \(showing 4 of 5 live/.test(contHtml) && /AI Models<\/b> \u2014 7 live, 0 built deploying \(showing 4 of 7 live/.test(contHtml) && /Calculators<\/b> \u2014 5 live, 10 built deploying \(showing 4 of 5 live/.test(contHtml) && /showing 0 of 0 live/.test(contHtml), contHtml.slice(0,200));

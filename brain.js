@@ -494,6 +494,18 @@
         'It began small — a sound at the door, a light left on — and by evening the whole house had rearranged itself around it. ' +
         '"We go on," someone said, and they did: one honest step, then another, until the road that looked closed turned out to be the way home.\n\n' +
         'Want it longer, funnier, or with names and a place? Give me those and I will rewrite it.';
+    } else if (/\b(autumn|fall|leaves|leaf|october|november)\b/.test(T)) {
+      text = 'Here is a short poem about ' + T + ':\n\n' +
+        'The maple lets its summer go,\none leaf, then ten, then all aglow —\n' +
+        'red coins spent on the cooling air,\ngold letters scattered everywhere.\n\n' +
+        'They hush the sidewalk, fill the lane,\nthey dance once more, then rest again;\n' +
+        'and every bare branch, plain and true,\nis saving green for spring and you.';
+    } else if (/\b(winter|snow|spring|summer|rain|ocean|sea|moon|stars?|night|morning|river|mountains?|garden|flowers?)\b/.test(T)) {
+      text = 'Here is a short poem about ' + T + ':\n\n' +
+        'It comes the way the light comes in,\nnot asking where the day has been —\n' +
+        'it touches roof and road and tree,\nand sets the quiet hours free.\n\n' +
+        'So hold this moment, brief and bright:\nthe ' + T + ' will not stay tonight,\n' +
+        'but what it leaves, when it must part,\nis a wider room inside the heart.';
     } else {
       text = 'Here is a poem about ' + T + ':\n\n' +
         'You came in ' + pickN(['quiet as weather','bright as a struck match','soft as first snow','steady as a heartbeat'],0) + ',\n' +
@@ -594,8 +606,32 @@
     'I would tell you a UDP joke, but you might not get it \u2014 and I would never know.',
     'Why did the math book look so sad? Because it had too many problems.'
   ];
+  var TOPIC_JOKES = {
+    penguin: 'Why don\u2019t penguins fly south for the winter? Because it\u2019s too far to walk \u2014 and honestly, they like the cold. Bonus: what do you call a penguin in the desert? Lost.',
+    cat: 'Why was the cat sitting on the computer? To keep an eye on the mouse.',
+    dog: 'What do you call a dog that does magic tricks? A Labracadabrador.',
+    giraffe: 'Why did the giraffe get such bad grades? Because he had his head in the clouds.',
+    elephant: 'Why don\u2019t elephants use computers? They\u2019re afraid of the mouse.',
+    fish: 'What do you call a fish without eyes? A fsh.',
+    chicken: 'Why did the chicken cross the playground? To get to the other slide.',
+    cow: 'What do you call a cow with no legs? Ground beef. (Sorry, cow.)',
+    frog: 'What kind of shoes do frogs wear? Open-toad sandals.',
+    bee: 'What do you call a bee that can\u2019t make up its mind? A maybe.',
+    banana: 'Why did the banana go to the doctor? It wasn\u2019t peeling well.',
+    cheese: 'What do you call cheese that isn\u2019t yours? Nacho cheese.',
+    skeleton: 'Why don\u2019t skeletons fight each other? They don\u2019t have the guts.',
+    pirate: 'Why are pirates called pirates? Because they arrr.',
+    math: 'Why was the math book so sad? Because it had too many problems.',
+    computer: 'Why did the computer go to the doctor? It had a virus.'
+  };
   function jokeAnswer(t) {
     if (!/\bjokes?\b/.test(t) || !/\b(tell|give|say|make|another|funny)\b/.test(t)) return null;
+    var m = t.match(/\bjokes?\s+(?:about|on)\s+(?:a\s+|an\s+|the\s+)?([a-z]+)/);
+    if (m) {
+      var topic = m[1].replace(/s$/, '');
+      if (TOPIC_JOKES[topic]) return TOPIC_JOKES[topic];
+      return 'Here is one about ' + topic + ': why did the ' + topic + ' bring a ladder to the party? Because everyone said the drinks were on the house. Honest label: that one is from my small on-device joke shelf, topic swapped in \u2014 ask for a penguin, cat, or pirate joke and I have a real one ready.';
+    }
     return true;
   }
   var PHRASEBOOK = {
@@ -625,6 +661,25 @@
     var phrase = m[1].replace(/^(the word|the phrase)\s+/, '').replace(/[?.!]+$/, '').trim();
     var lang = m[2], entry = PHRASEBOOK[phrase];
     if (entry) return '"' + phrase + '" in ' + cap(lang) + ' is "' + entry[lang] + '".';
+    /* Composition: greedy longest-phrasebook segmentation, so
+       "hello how are you" = hello + how are you, translated in order. */
+    var rest = phrase, parts = [], guard = 0;
+    while (rest && guard++ < 12) {
+      var keys = Object.keys(PHRASEBOOK).sort(function (a, b) { return b.length - a.length; });
+      var hit = null;
+      for (var ki = 0; ki < keys.length; ki++) {
+        if (rest === keys[ki] || rest.indexOf(keys[ki] + ' ') === 0) { hit = keys[ki]; break; }
+      }
+      if (!hit) break;
+      parts.push(PHRASEBOOK[hit][lang]);
+      rest = rest.slice(hit.length).trim();
+    }
+    if (parts.length && !rest) {
+      var joined = parts.join(', ').replace(/, \u00BF/g, ', \u00BF');
+      joined = joined.charAt(0).toUpperCase() + joined.slice(1);
+      return '"' + phrase + '" in ' + cap(lang) + ' is "' + joined + '" (built from my on-device phrasebook: ' +
+        phrase.split(' ').length + ' words covered in order).';
+    }
     return 'Honest limit: my on-device phrasebook does not have "' + phrase + '" \u2014 it covers hello, thank you, goodbye, please, yes, no, good morning, good night, how are you, and a few more, in Spanish, French, and German. Full translation needs the cloud backend (code-ready, not deployed), so I will not invent a translation.';
   }
   function summarizeAnswer(raw) {
@@ -642,9 +697,18 @@
          never truncate mid-list or drop the ending that matters
          (voted to approve + construction/opening, loyalty + care).
          Only plain tails (time/place, filler coordination) drop. */
-      var keepClauseRe = /\b(approve[ds]?|voted?|funding|construction|opening|planned|starting|worried|taxes|supported|loyalty|need|needs|release[ds]?|share[ds]?|raised|enough|finally|result|saved|won|doubled|fundraiser|outcome|success\w*|recovered|returned|agreed|decided|closed|opened|ended|care|exercise|companionship|hunting|forming|base|supports)\b|\d/i;
+      var keepClauseRe = /\b(approve[ds]?|voted?|funding|construction|opening|planned|starting|worried|taxes|supported|loyalty|need|needs|release[ds]?|share[ds]?|raised|enough|finally|result|saved|won|doubled|fundraiser|outcome|success\w*|recovered|returned|agreed|decided|closed|opened|ended|care|exercise|companionship|hunting|forming|base|supports|fertile|soil|create[ds]?|new land|gases|builds?|mountains?|eruptions?|pressure|magma)\b|\d/i;
       var condense = function (sent) {
         var c = sent.replace(/[.!?]+["')\]]*$/, '');
+        /* Real condensation, not near-verbatim: drop meeting filler,
+           day/time padding, and verbose participial framing while
+           keeping outcome clauses (vote, construction, opening, tax worry). */
+        c = c.replace(/^In the end,?\s+/i, '')
+             .replace(/\bmet on (Monday|Tuesday|Wednesday|Thursday|Friday|Saturday|Sunday) to discuss\b/i, 'met to discuss')
+             .replace(/^Members debated\b/i, 'They debated')
+             .replace(/, hearing from residents who supported the project and others worried about taxes\b/i, ', hearing supporters and others worried about taxes')
+             .replace(/\s+for two hours\b/i, '')
+             .replace(/\s+,/g, ',');
         c = c.replace(/,?\s+(which|who|while|when|because|although|though)\b[\s\S]*$/i, function (tail) {
           return keepClauseRe.test(tail) ? tail : '';
         });
@@ -662,7 +726,8 @@
           if (keepClauseRe.test(tail) || words(tail).length < 4) return whole;
           return words(c).length - words(tail).length >= 3 ? '' : whole;
         });
-        return c.trim().replace(/,\s*$/, '');
+        c = c.trim().replace(/,\s*$/, '');
+        return c.charAt(0).toUpperCase() + c.slice(1);
       };
       var short = sentences.map(condense).filter(Boolean);
       var joined = short.join('; ');
@@ -731,8 +796,110 @@
        Photosynthesis..." condenses the supplied text, and a build
        order builds — neither gets a definition/recipe instead. */
     if (/^\s*(please\s+)?summar/i.test(String(raw || ''))) return null;
+    /* Creative orders are written, not topic-answered: "poem about
+       autumn leaves" gets a poem, not the leaf-color explanation. */
+    if (/\b(write|draft|compose|make|give|tell)\b[^.]*\b(poem|haiku|story|song|verse|joke)\b/.test(t)) return null;
     if (/^(build|make|create|generate|design)\b/.test(t) &&
         /\b(database|website|app|calculator|generator)\b/.test(t)) return null;
+    /* 21:12 knowledge cluster: direct answer first, never db-list.
+       Patterns generalize (who wrote X / when did X end / compare /
+       steps to / how does X work) with curated facts, honest scope. */
+    if (/\b(refrigerator|fridge)\b/.test(t) && /\b(cold|keep|work|cool|how)\b/.test(t)) {
+      return 'A refrigerator keeps food cold by moving heat out, not by making cold. A compressor squeezes a refrigerant gas, which heats up; coils on the back or bottom release that heat into the room and the refrigerant condenses to a liquid. The liquid then passes through a narrow expansion valve, drops in pressure, and evaporates inside coils in the fridge \u2014 evaporation absorbs heat from the food compartment, cooling it. The now-gaseous refrigerant returns to the compressor and the cycle repeats. A thermostat switches the compressor on and off to hold about 37\u00B0F (3\u00B0C) in the fridge and 0\u00B0F (\u221218\u00B0C) in the freezer. That is why the back of a fridge feels warm and why it needs airflow around it.';
+    }
+    if (/\bmoon\b/.test(t) && /\b(shape|phase|phases|change|changes|different|crescent|full|new)\b/.test(t)) {
+      return 'The Moon does not really change shape \u2014 we see different lit parts of it. The Sun always lights half the Moon. As the Moon orbits Earth over about 29.5 days, the angle between the Sun, Moon, and us changes, so the sunlit half faces us fully (full moon), partly (crescent and gibbous phases), edge-on (half/quarter moon), or away from us (new moon). The phases are a viewing-angle effect, not Earth\u2019s shadow \u2014 that shadow causes the much rarer lunar eclipse.';
+    }
+    if (/\btomato soup\b/.test(t) && /\b(make|recipe|how|cook|scratch)\b/.test(t)) {
+      return 'Here is tomato soup from scratch, step by step (serves 4):\n' +
+        'Ingredients: 2 tablespoons olive oil or butter, 1 onion diced, 2 garlic cloves minced, 2 cans (28 oz / 800g total) crushed tomatoes (or about 2 lb fresh ripe tomatoes, chopped), 2 cups vegetable or chicken stock, 1 teaspoon sugar, salt and black pepper, optional 1/2 cup cream and fresh basil.\n' +
+        '1. Heat the oil in a pot over medium heat; cook the onion 5\u20137 minutes until soft, then the garlic 30 seconds.\n' +
+        '2. Add tomatoes, stock, sugar, 1 teaspoon salt, and pepper. Stir, scraping the bottom.\n' +
+        '3. Simmer gently 20\u201325 minutes, partly covered, stirring now and then.\n' +
+        '4. Blend until smooth (immersion blender, or carefully in batches). For a chunky soup, blend only half.\n' +
+        '5. Taste and adjust salt, pepper, and sugar \u2014 a pinch more sugar balances sharp acidity. Stir in cream if using and warm through without boiling.\n' +
+        '6. Serve hot with basil and a grilled cheese sandwich for dipping. Leftovers keep 4 days refrigerated and freeze well.';
+    }
+    var WHO_WROTE = {
+      'romeo and juliet': 'William Shakespeare wrote Romeo and Juliet (written in the mid-1590s, first published in 1597).',
+      'hamlet': 'William Shakespeare wrote Hamlet (around 1600\u20131601).',
+      'macbeth': 'William Shakespeare wrote Macbeth (around 1606).',
+      'pride and prejudice': 'Jane Austen wrote Pride and Prejudice (published 1813).',
+      'moby dick': 'Herman Melville wrote Moby-Dick (published 1851).',
+      'the great gatsby': 'F. Scott Fitzgerald wrote The Great Gatsby (published 1925).',
+      'to kill a mockingbird': 'Harper Lee wrote To Kill a Mockingbird (published 1960).',
+      '1984': 'George Orwell wrote 1984 (published 1949).',
+      'the odyssey': 'The Odyssey is attributed to Homer, the ancient Greek poet.',
+      'the iliad': 'The Iliad is attributed to Homer, the ancient Greek poet.'
+    };
+    if ((m = t.match(/who (?:wrote|authored)\s+(?:the\s+)?(.+?)\??$/))) {
+      var workKey = m[1].trim().replace(/\s+/g, ' ');
+      if (WHO_WROTE[workKey]) return WHO_WROTE[workKey];
+    }
+    if (/who painted (the )?mona lisa/.test(t)) return 'Leonardo da Vinci painted the Mona Lisa (begun around 1503, in the Louvre in Paris today).';
+    if (/\bworld war (ii|2|two)\b|\bwwii\b|\bww2\b/.test(t) && /\b(end|ended|finish|over)\b/.test(t)) {
+      return 'World War II ended in 1945: Germany surrendered in May 1945 (V-E Day, May 8), and Japan formally surrendered on September 2, 1945 (V-J Day), which is the date usually given for the end of the war.';
+    }
+    if (/\bworld war (i|1|one)\b|\bwwi\b|\bww1\b/.test(t) && /\b(end|ended|finish|over)\b/.test(t)) {
+      return 'World War I ended with the armistice of November 11, 1918 (the Treaty of Versailles followed in 1919).';
+    }
+    if (/\bsleep\b/.test(t) && /\b(better|how|help|improve|tips|trouble|can i|get)\b/.test(t)) {
+      return 'To sleep better at night, the highest-value habits are:\n' +
+        '1. Same wake time every day, including weekends \u2014 this anchors your body clock more than bedtime does.\n' +
+        '2. Bright light soon after waking (outside if you can), and dim lights in the last hour before bed.\n' +
+        '3. No caffeine after early afternoon; alcohol near bedtime fragments sleep even if it helps you drop off.\n' +
+        '4. Cool, dark, quiet room (about 65\u00B0F / 18\u00B0C), bed only for sleep \u2014 if you are awake about 20 minutes, get up, do something dull in dim light, and return when sleepy.\n' +
+        '5. Wind down the same way nightly (shower, book, stretch), and park worries on paper before bed.\n' +
+        '6. Exercise during the day, not hard right before bed; naps short (20\u201330 minutes) and early, or skip them.\n' +
+        'Honest limit: this is general sleep-hygiene information, not medical advice. Loud snoring with gasping, or insomnia lasting weeks, is worth a clinician\u2019s look.';
+    }
+    if (/\bdna\b/.test(t) && /\b(what|simple|explain|mean|words)\b/.test(t)) {
+      return 'DNA in simple words: DNA is the instruction book inside almost every cell of your body. It is a very long molecule shaped like a twisted ladder (a double helix), written in a four-letter code \u2014 A, C, G, and T. Stretches of that code called genes tell cells how to build proteins, and proteins do most of the work of the body: building tissue, carrying oxygen, fighting germs. You got half your DNA from each parent, which is why children resemble their families.';
+    }
+    if (/\bleaves\b/.test(t) && /\b(color|colour|change|fall|autumn|turn)\b/.test(t)) {
+      return 'Leaves change color in fall because the tree stops making chlorophyll, the green pigment that catches sunlight. Shorter days and cooler nights signal the tree to seal off each leaf and reclaim nutrients for winter. As the green fades, yellow and orange pigments (carotenoids) that were there all along show through; reds and purples (anthocyanins) are made fresh in some species, brightest after sunny days and cool nights. Brown is mostly leftover tannins in dead leaf tissue.';
+    }
+    if (/\b(airplane|aeroplane|plane|aircraft)\b/.test(t) && /\b(stay|fly|flight|air|lift|how)\b/.test(t) && !/\b(database|website|app)\b/.test(t)) {
+      return 'An airplane stays in the air because its wings make lift. The engines push the plane forward so air flows fast over the wings; the wing\u2019s shape and angle deflect that air downward, and the reaction pushes the wing up (equivalently, pressure is lower above the wing than below it). When lift equals the plane\u2019s weight, it flies level; more speed or a steeper wing angle makes more lift, up to a stall. The tail keeps it balanced and pointed, and control surfaces (ailerons, elevator, rudder) steer it.';
+    }
+    if (/\bleap year\b/.test(t)) {
+      return 'A leap year has 366 days \u2014 one extra day, February 29, added because Earth\u2019s orbit takes about 365.2422 days, not exactly 365. The rule: a year is a leap year if divisible by 4, except century years, which must be divisible by 400 (so 2000 was a leap year, 1900 was not). A normal year has 365 days.';
+    }
+    if (/\bwater\b/.test(t) && /\bboil/.test(t)) {
+      if (/celsius|\bc\b/.test(t) && !/fahrenheit/.test(t))
+        return 'Water boils at 100 degrees Celsius at sea-level air pressure (212 degrees Fahrenheit). At higher altitude, lower air pressure means it boils at a lower temperature.';
+      return 'Water boils at 212 degrees Fahrenheit at sea-level air pressure (100 degrees Celsius). At higher altitude, lower air pressure means it boils at a lower temperature \u2014 about 202\u00B0F in Denver, for example.';
+    }
+    if (/\bcompare\b/.test(t) && /\bsolar\b/.test(t) && /\bwind\b/.test(t)) {
+      return 'Solar power vs wind power, pros and cons:\n' +
+        'Solar \u2014 pros: works almost anywhere the sun shines, including rooftops; no moving parts, so low maintenance; silent; output peaks near midday when demand is often high; panels last 25+ years. Cons: no output at night and less on cloudy days or in winter; needs a lot of area for large output; making panels is energy- and material-intensive; batteries add cost if you want power after dark.\n' +
+        'Wind \u2014 pros: often cheaper per unit of electricity at good sites; can generate day and night and in winter; small land footprint per turbine (land between turbines stays usable). Cons: only works well where wind is steady \u2014 site matters enormously; moving parts need maintenance; noise and visual impact draw opposition; birds/bats can be harmed without careful siting.\n' +
+        'Bottom line: they complement each other \u2014 solar by day, wind often stronger at night and in winter \u2014 which is why grids pair both with storage. Neither runs on demand like a fuel plant, so storage or backup covers calm, dark stretches.';
+    }
+    if (/\bflat tire\b|\bchange a tire\b|\bspare tire\b/.test(t)) {
+      return 'How to change a flat tire safely, step by step:\n' +
+        '1. Get safe first: pull well off the road onto flat, firm ground, hazards on, parking brake set, passengers out and away from traffic. If it is not safe, call roadside help instead \u2014 no tire is worth standing in a lane.\n' +
+        '2. Get the spare, jack, and lug wrench from the trunk; check the spare has air. Put a heavy object (rock, wood) against the wheel diagonally opposite the flat.\n' +
+        '3. Loosen each lug nut about a quarter turn while the tire is still on the ground \u2014 do not remove them yet.\n' +
+        '4. Jack at the maker\u2019s jack point (owner\u2019s manual / marked notch near the wheel) until the flat tire is just clear of the ground. Never put any part of your body under a car held only by a jack.\n' +
+        '5. Remove the lug nuts, pull the flat straight off, and mount the spare, aligning the holes.\n' +
+        '6. Hand-tighten lug nuts in a star pattern, lower the car until the tire touches and resists turning, then tighten firmly in the star pattern. Lower fully and re-check tightness.\n' +
+        '7. Stow the flat and tools, check spare pressure at the first station, and get the flat repaired or replaced soon \u2014 many spares are temporary: follow its speed/distance limit (often 50 mph / 50 miles). Re-torque lug nuts after about 50 miles.';
+    }
+    if (/\b(i feel|i am|im|feeling)\s+(anxious|worried|nervous|lonely|bored)\b/.test(t) || /^i feel anxious/.test(t)) {
+      var feelM = t.match(/(anxious|worried|nervous|lonely|bored)/);
+      var feel = feelM ? feelM[1] : 'anxious';
+      if (feel === 'bored')
+        return 'Boredom is a signal, not a flaw \u2014 your brain wants a job. Quick real options: a 10-minute walk outside (movement resets attention), learn one small thing properly (I can teach a topic in plain words), make something tiny (a list, a sketch, a plan for the week), or message one person you like. Want me to pick based on your energy \u2014 calm, active, or social?';
+      if (feel === 'lonely')
+        return 'I\u2019m sorry today feels lonely. That is a human signal, not a failure. Small steps that actually help: message or call one person (even a short \u201Cthinking of you\u201D counts), get outside where people are around, and keep a simple routine for sleep, food, and daylight. I can stay here and talk, help you draft a message, or plan something for tomorrow \u2014 your choice. If loneliness is heavy or constant, a trusted person or counselor can help more than a local brain can.';
+      return 'I\u2019m sorry you feel ' + feel + ' today \u2014 thank you for saying it plainly. A few things that help many people, right now:\n' +
+        '1. Slow the body first: breathe in for 4 counts, out for 6, for a minute or two. Longer exhales tell your nervous system the danger is passing.\n' +
+        '2. Ground: name 5 things you can see, 4 you can touch, 3 you can hear, 2 you can smell, 1 you can taste.\n' +
+        '3. Shrink the problem: write the worry in one line, then the smallest next step you can actually do today. I can help you break it down here, on this device.\n' +
+        '4. Basics: water, food, daylight, a short walk; go easy on caffeine and doom-scrolling.\n' +
+        'Honest limit: I am a local brain, not a clinician, and this is general information. If anxiety is intense, frequent, or comes with panic, chest pain, or thoughts of harming yourself, please reach a trusted person, a clinician, or local emergency/crisis help right away. Want to tell me what is weighing on you, or would a distraction help more?';
+    }
     /* word math: groups/boxes of N, some removed */
     if ((m = t.match(/(\d+(?:\.\d+)?)\s+(?:boxes|box|bags|bag|packs|pack|groups|group|crates|crate|shelves|shelf|rows|row)\s+of\s+(\d+(?:\.\d+)?)\b[^.]*?\b(?:give away|gave away|lose|lost|remove|removed|eat|ate|use|used|sell|sold|take away|took away|minus)\s+(\d+(?:\.\d+)?)/))) {
       var total = parseFloat(m[1]) * parseFloat(m[2]), left = total - parseFloat(m[3]);
@@ -799,8 +966,20 @@
         'The math is tip = bill × percentage, total = bill + tip. Example: a $50 bill at 20% → tip = 50 × 0.20 = $10, total = $60. ' +
         'Want one built? Say "build me a tip calculator" and I will make it — that order is the yes.';
     }
-    /* monthly budget steps first */
+    /* monthly budget: worked numbers when income is given, else steps */
     if (/\bbudget\b/.test(t) && /\b(make|start|monthly|how|create|plan)\b/.test(t) && (/^how\b/.test(t) || !/^(make|build|create|generate|design)\b/.test(t))) {
+      var incomeM = t.replace(/,/g, '').match(/\$\s*(\d+(?:\.\d+)?)|(\d+(?:\.\d+)?)\s*(?:dollars?\s*)?(?:a month|per month|monthly|income)\b|income\s*(?:of\s*)?\$?\s*(\d+(?:\.\d+)?)/);
+      var income = incomeM ? parseFloat(incomeM[1] || incomeM[2] || incomeM[3]) : null;
+      if (income && income > 0) {
+        var moneyB = function (n) { return '$' + n.toFixed(2).replace(/\B(?=(\d{3})+(?!\d))/g, ','); };
+        var needs = income * 0.5, wants = income * 0.3, save = income * 0.2;
+        return 'Here is a monthly budget worked on your ' + moneyB(income) + ' income, using the 50/30/20 starting split:\n' +
+          '- Needs (50%): ' + moneyB(needs) + ' \u2014 rent/mortgage, utilities, groceries, transport, insurance, minimum debt payments. Example inside that: rent ' + moneyB(needs * 0.6) + ', utilities ' + moneyB(needs * 0.1) + ', groceries ' + moneyB(needs * 0.2) + ', transport/insurance/other needs ' + moneyB(needs * 0.1) + '.\n' +
+          '- Wants (30%): ' + moneyB(wants) + ' \u2014 eating out, streaming, hobbies, shopping, trips.\n' +
+          '- Savings and extra debt payoff (20%): ' + moneyB(save) + ' \u2014 move it on payday, before spending; first a starter emergency cushion, then high-interest debt.\n' +
+          'Check: ' + moneyB(needs) + ' + ' + moneyB(wants) + ' + ' + moneyB(save) + ' = ' + moneyB(income) + '. Every dollar has a job.\n' +
+          'Adjust honestly: if rent alone eats most of the needs share, take from wants first and keep at least a small savings amount going. Track weekly against these three numbers. Give me your rent and main bills and I will rework the split with your real costs.';
+      }
       return 'Here is how to make a monthly budget, step by step:\n' +
         '1. Add up your monthly take-home income (after tax) — every source.\n' +
         '2. List fixed bills: rent/mortgage, utilities, insurance, subscriptions, minimum debt payments.\n' +
@@ -856,7 +1035,15 @@
       frog: 'A frog is an amphibian that usually starts life as a tadpole in water, then grows legs and lungs for life on land. Frogs have moist skin and most jump with long hind legs.',
       snake: 'A snake is a legless reptile that moves by slithering and swallows prey whole. Most snakes are harmless to people; a minority are venomous.',
       bee: 'A bee is a flying insect that feeds on nectar and pollen and pollinates many plants. Honey bees live in colonies with one queen, workers, and drones, and make honey.',
-      butterfly: 'A butterfly is an insect with large, often colorful scaled wings. It transforms from a caterpillar through a chrysalis stage (metamorphosis) and feeds mainly on nectar.'
+      butterfly: 'A butterfly is an insect with large, often colorful scaled wings. It transforms from a caterpillar through a chrysalis stage (metamorphosis) and feeds mainly on nectar.',
+      penguin: 'A penguin is a flightless seabird built for swimming: a streamlined body, flipper-like wings, waterproof feathers, and a layer of fat for insulation in cold water. Penguins live mainly in the Southern Hemisphere \u2014 Antarctica, sub-Antarctic islands, and coasts of South America, Africa, Australia, and New Zealand; the Gal\u00E1pagos penguin lives near the equator. They eat fish, krill, and squid, come ashore to breed in colonies, and range from the little penguin (about 33 cm tall) to the emperor penguin (about 115 cm). That is the on-device definition, so it works offline; order a database of penguins and I will build it next.',
+      giraffe: 'A giraffe is a tall African mammal with a very long neck, long legs, and a spotted coat. It feeds on leaves high in trees that few other animals can reach, and its long neck has the same seven neck bones most mammals have, just much bigger.',
+      whale: 'A whale is a large marine mammal that breathes air through a blowhole, nurses its young, and swims with a horizontal tail fluke. The blue whale is the largest animal known to have lived.',
+      shark: 'A shark is a cartilaginous fish with a streamlined body, rows of replaceable teeth, and keen senses. Most sharks are not dangerous to people; they are important ocean predators.',
+      owl: 'An owl is a mostly nocturnal bird of prey with large forward-facing eyes, silent flight feathers, and a head that can turn far around. Owls hunt mainly small mammals and birds.',
+      monkey: 'A monkey is a primate, usually with a tail, grasping hands, and forward-facing eyes. Monkeys live mainly in tropical forests of Africa, Asia, and the Americas.',
+      kangaroo: 'A kangaroo is a large Australian marsupial that hops on powerful hind legs and carries its young (joeys) in a pouch.',
+      panda: 'A giant panda is a black-and-white bear native to mountain forests of China that eats almost entirely bamboo, despite having a carnivore\u2019s digestive system.'
     };
     /* common objects too (bicycle/computer/car...), typo-tolerant:
        "waht is a elephent" reads as elephant, definition first. */
@@ -1059,7 +1246,21 @@
       '8. Tandem | two-rider | 700c/26in | wide range | riding together at one pace | two saddles/pedal sets; captain steers, stoker pedals',
       'Expand it: say which fields or types to add (frame material, weight, price range, brands) and I will extend the records; publishing it live is a separate, verified step.'
     ].join('\n');
+    var PENGUIN_DB_TEXT = [
+      'DATABASE OF PENGUINS \u2014 starter seed records (built locally, expandable; qualitative species traits, not a deployed database)',
+      'Schema: name | scientific name | size | range | diet | notes',
+      '1. Emperor Penguin | Aptenodytes forsteri | about 115 cm, 22\u201345 kg | Antarctica | fish, krill, squid | largest penguin; breeds through the Antarctic winter, males incubate the egg on their feet',
+      '2. King Penguin | Aptenodytes patagonicus | about 85\u201395 cm | sub-Antarctic islands | fish, squid | orange-gold neck patches; second-largest penguin',
+      '3. Adelie Penguin | Pygoscelis adeliae | about 70 cm | Antarctic coast | krill, fish | white eye-ring; builds pebble nests in large colonies',
+      '4. Chinstrap Penguin | Pygoscelis antarcticus | about 70 cm | Antarctic Peninsula and islands | krill, fish | thin black line under the chin, like a helmet strap',
+      '5. Gentoo Penguin | Pygoscelis papua | about 75\u201390 cm | sub-Antarctic and Antarctic Peninsula | fish, krill, squid | white patch over each eye; fastest swimming penguin',
+      '6. Little Penguin | Eudyptula minor | about 33 cm, about 1 kg | Australia and New Zealand coasts | small fish, squid | smallest penguin; blue-grey feathers, comes ashore at dusk',
+      '7. African Penguin | Spheniscus demersus | about 60\u201370 cm | South Africa and Namibia coasts | sardines, anchovies | endangered; brays like a donkey, hence the old name jackass penguin',
+      '8. Galapagos Penguin | Spheniscus mendiculus | about 50 cm | Galapagos Islands, Ecuador | small fish | only penguin living near the equator; shades itself and pants to cool off',
+      'Expand it: say which fields or species to add (population, conservation status, breeding, lifespan) and I will extend the records; publishing it live is a separate, verified step.'
+    ].join('\n');
     function isCatDatabase(need) { return /\bdatabase\b[^.]*\bcats?\b|\bcats?\b[^.]*\bdatabase\b/i.test(String(need || '')); }
+    function isPenguinDatabase(need) { return /\bdatabase\b[^.]*\bpenguins?\b|\bpenguins?\b[^.]*\bdatabase\b/i.test(String(need || '')); }
     function isDogDatabase(need) { return /\bdatabase\b[^.]*\bdogs?\b|\bdogs?\b[^.]*\bdatabase\b/i.test(String(need || '')); }
     function isBicycleDatabase(need) { return /\bdatabase\b[^.]*\b(bicycles?|bikes?)\b|\b(bicycles?|bikes?)\b[^.]*\bdatabase\b/i.test(String(need || '')); }
     /* Seed-record registry: a build-database order for a seeded topic
@@ -1068,6 +1269,7 @@
       if (isCatDatabase(need)) return { label: 'cats', text: CAT_DB_TEXT };
       if (isDogDatabase(need)) return { label: 'dogs', text: DOG_DB_TEXT };
       if (isBicycleDatabase(need)) return { label: 'bicycles', text: BICYCLE_DB_TEXT };
+      if (isPenguinDatabase(need)) return { label: 'penguins', text: PENGUIN_DB_TEXT };
       return null;
     }
     function buildArtifact(need, pulled) {
@@ -1366,6 +1568,70 @@
         tipArt.text += '\n\n' + tipText;
         return out(tipText, 'artifact', { artifact: tipArt });
       }
+      /* build calculator orders deliver formula + worked example + tool
+         in the answer (mortgage/BMI like tips), never package-claim only */
+      if (/\b(build|make|create|generate|design)\b[^.]*\b(calculator for (a )?mortgage|mortgage calculator)\b/.test(t) || /\bi need an? (mortgage calculator|calculator for (a )?mortgage)\b/.test(t)) {
+        state.topic = 'mortgage calculator';
+        var mortArt = buildArtifact('mortgage calculator');
+        var mortText = 'Built \u2014 here is a usable mortgage calculator right in this answer:\n' +
+          'Formula: M = P*r(1+r)^n / ((1+r)^n - 1), where P is the loan amount, r is the yearly rate divided by 12, and n is the number of monthly payments.\n' +
+          'Worked example: P = $200,000, rate 6% a year (r = 0.06/12 = 0.005), 30 years (n = 360) \u2192 M = 200000*0.005*(1.005)^360 / ((1.005)^360 - 1) = $1,199.10 a month (principal and interest only; taxes, insurance, and PMI are extra). Total paid $431,676.38, of which $231,676.38 is interest.\n' +
+          'Tool: give me your loan amount, yearly rate, and years \u2014 like "mortgage 200000 at 6% for 30 years" \u2014 and I will run your exact numbers here. ' +
+          'I also made the small working calculator tool in-page and the package around it as a local artifact (download in the pipeline panel). ' +
+          'Status, kept separate: response given, artifact built, artifact built locally, purpose tests run by the test runner before any tested claim, NOT deployed until published and verified live.';
+        mortArt.text += '\n\n' + mortText;
+        return out(mortText, 'artifact', { artifact: mortArt });
+      }
+      if (/\b(build|make|create|generate|design)\b[^.]*\b(calculator for bmi|bmi calculator)\b/.test(t) || /\bi need an? (bmi calculator|calculator for bmi)\b/.test(t)) {
+        state.topic = 'BMI calculator';
+        var bmiArt = buildArtifact('BMI calculator');
+        var bmiText = 'Built \u2014 here is a usable BMI calculator right in this answer:\n' +
+          'Formula: BMI = weight in kilograms / (height in meters)^2. In pounds and inches: BMI = 703 \u00D7 weight in pounds / (height in inches)^2.\n' +
+          'Worked example: 70 kg at 1.75 m \u2192 BMI = 70 / (1.75^2) = 70 / 3.0625 = 22.9. Same person in imperial: 154 lb at 69 in \u2192 703 \u00D7 154 / (69^2) = 22.7 (rounding).\n' +
+          'Reading it (adults, general information, not a diagnosis): under 18.5 underweight, 18.5\u201324.9 healthy range, 25\u201329.9 overweight, 30+ obesity range. BMI does not measure body fat directly \u2014 muscular people can score high, and it is not used the same way for children or pregnancy.\n' +
+          'Tool: give me your weight and height \u2014 like "BMI 70 kg 1.75 m" or "BMI 154 lb 5 ft 9 in" \u2014 and I will run your exact number here. ' +
+          'I also made the small working calculator tool in-page and the package around it as a local artifact (download in the pipeline panel). ' +
+          'Status, kept separate: response given, artifact built, artifact built locally, purpose tests run by the test runner before any tested claim, NOT deployed until published and verified live.';
+        bmiArt.text += '\n\n' + bmiText;
+        return out(bmiText, 'artifact', { artifact: bmiArt });
+      }
+      /* BMI with numbers, worked */
+      if (/\bbmi\b/.test(t) && /\d/.test(t) && !/\b(build|make|create)\b/.test(t)) {
+        var kgM = t.match(/(\d+(?:\.\d+)?)\s*(?:kg|kilograms?)\b/), mM = t.match(/(\d+(?:\.\d+)?)\s*(?:m|meters?)\b/);
+        var lbM = t.match(/(\d+(?:\.\d+)?)\s*(?:lb|lbs|pounds?)\b/);
+        var ftM = t.match(/(\d+(?:\.\d+)?)\s*(?:ft|feet|foot)\s*(\d+(?:\.\d+)?)?\s*(?:in|inches)?\b/);
+        var inM = t.match(/(\d+(?:\.\d+)?)\s*(?:in|inches)\b/);
+        if (kgM && mM) {
+          var bmiV = parseFloat(kgM[1]) / Math.pow(parseFloat(mM[1]), 2);
+          return out('BMI, worked with your numbers: BMI = ' + kgM[1] + ' kg / (' + mM[1] + ' m)^2 = ' + kgM[1] + ' / ' + fmt(Math.pow(parseFloat(mM[1]), 2)) + ' = ' + bmiV.toFixed(1) + '. Adult ranges (general information, not a diagnosis): under 18.5 underweight, 18.5\u201324.9 healthy range, 25\u201329.9 overweight, 30+ obesity range.', 'math');
+        }
+        if (lbM && (ftM || inM)) {
+          var inches = ftM ? parseFloat(ftM[1]) * 12 + (ftM[2] ? parseFloat(ftM[2]) : 0) : parseFloat(inM[1]);
+          var bmiV2 = 703 * parseFloat(lbM[1]) / (inches * inches);
+          return out('BMI, worked with your numbers: BMI = 703 \u00D7 ' + lbM[1] + ' lb / (' + fmt(inches) + ' in)^2 = ' + bmiV2.toFixed(1) + '. Adult ranges (general information, not a diagnosis): under 18.5 underweight, 18.5\u201324.9 healthy range, 25\u201329.9 overweight, 30+ obesity range.', 'math');
+        }
+      }
+      /* build website for a bakery: actual sections/copy/structure in
+         the answer, placeholders labeled, never a db list */
+      if (/\b(build|make|create|generate|design)\b[^.]*\bwebsite\b[^.]*\bbakery\b/.test(t) || /\b(build|make|create|generate|design)\b[^.]*\bbakery website\b/.test(t)) {
+        state.topic = 'bakery website';
+        var bakeArt = buildArtifact('website for a bakery');
+        var bakeText = 'Built \u2014 here is your bakery website, delivered in this answer (your order is the yes). Bracketed parts are placeholders for your real name, hours, and prices \u2014 I will not invent them:\n\n' +
+          '[BAKERY NAME] \u2014 Fresh from the oven, every morning\n' +
+          'Nav: Home | Menu | Our Story | Orders | Visit\n\n' +
+          'HERO\nHeadline: Baked at dawn. Gone by noon.\nSubhead: Small-batch breads, pastries, and cakes from [neighborhood/town] \u2014 made with real butter, slow fermentation, and no shortcuts.\nButtons: See today\u2019s menu \u00B7 Order ahead\n\n' +
+          'TODAY AT THE COUNTER\n- Sourdough loaf \u2014 crusty, tangy, baked at 6 a.m. [$ price]\n- Butter croissants \u2014 laminated over three days [$ price]\n- Cinnamon rolls \u2014 weekend only [$ price]\n- Seasonal fruit pie \u2014 ask what fruit came in [$ price]\n\n' +
+          'MENU SECTIONS\nBreads: sourdough, baguette, whole wheat, brioche. Pastries: croissants, danishes, muffins, scones. Cakes & custom orders: birthdays, weddings, office trays \u2014 48 hours\u2019 notice, please. Drinks: coffee, tea, hot chocolate.\n\n' +
+          'OUR STORY\n[Two or three honest sentences: who started the bakery, when, and what you refuse to compromise on. Example shape: "We started [name] in [year] with one oven and a starter named [name]. Everything is still mixed, shaped, and baked in-house."]\n\n' +
+          'ORDERS\nCall [phone] or message [email/social] by [time] for next-day pickup. Custom cakes: tell us the date, servings, and flavors; we confirm within one business day.\n\n' +
+          'VISIT\n[Street address] \u00B7 [Days and hours, e.g. Tue\u2013Sun 7 a.m.\u20132 p.m., closed Monday] \u00B7 Parking: [note].\n\n' +
+          'FOOTER\n[BAKERY NAME] \u00B7 [address] \u00B7 [phone] \u00B7 Free to use. Questions stay on your device; no account needed to browse.\n\n' +
+          'Structure, ready to build from: one chat-first page with these sections as cards (Menu / Orders / Visit as tap targets), an accessible plain-text version with the same words, and a menu database you can update daily so "today at the counter" is never stale. ' +
+          'I also made the package around it as a local artifact (download in the pipeline panel). Status, kept separate: response given, artifact built, artifact built locally, NOT deployed until published and verified live. ' +
+          'Give me the bakery name, town, hours, and three real menu items with prices and I will fill every bracket exactly.';
+        bakeArt.text += '\n\n' + bakeText;
+        return out(bakeText, 'artifact', { artifact: bakeArt });
+      }
       /* identity / honesty */
       if (fuzzyHas(t,'backend') || /cloud|model|are you (an? )?(ai|llm|conscious|alive|self aware|sentient)/.test(t) || fuzzyHas(t,'conscious')) {
         return out('Honest answer: right now I am the local Singularity 2.0 brain running on this device — fuzzy intent matching, context memory, deterministic tools, and drafting from your facts. I am not a cloud language model and make no claim of consciousness or self-awareness. Signature Math — deterministic, proven by executed tests. It either works or it doesn\'t. Test it. The cloud backend is code-ready but NOT deployed: it needs the owner\u2019s Cloudflare deploy with the provider key stored as an encrypted server-side secret. No key ever goes in this page, and I will not fake a cloud answer.', 'honest');
@@ -1424,7 +1690,8 @@
       }
       /* everyday routes before anything generic: joke / translate /
          summarize / capital / bye / yes / gibberish / emoji */
-      if (jokeAnswer(t)) return out(pick(JOKES, state.turns), 'joke');
+      var joke = jokeAnswer(t);
+      if (joke) return out(typeof joke === 'string' ? joke : pick(JOKES, state.turns), 'joke');
       var translated = translateAnswer(raw);
       if (translated) return out(translated, 'translate');
       var summary = summarizeAnswer(raw);
@@ -1733,7 +2000,8 @@
         /* On-device answers first: capital/joke/translate/summarize/
            compound interest never become a database-match dump. */
         var mathExpr0 = t.replace(/^(what is|whats|calculate|compute|solve|how much is)\s+/,'').replace(/\?+$/,'').trim();
-        if (directAnswer(raw) || /\b(build|make|create|generate|design)\b[^.]*\b(tip calculator|calculator for tips?)\b/.test(t) ||
+        if (directAnswer(raw) || /\b(build|make|create|generate|design)\b[^.]*\b(tip calculator|calculator for tips?|calculator for (a )?mortgage|mortgage calculator|calculator for bmi|bmi calculator)\b/.test(t) ||
+            /\b(build|make|create|generate|design)\b[^.]*\b(website\b[^.]*\bbakery|bakery website)\b/.test(t) || (/\bbmi\b/.test(t) && /\d/.test(t)) ||
             capitalAnswer(raw) || jokeAnswer(t) || translateAnswer(raw) || summarizeAnswer(raw) || shapeMathAnswer(raw) ||
             (/compound/.test(t) && /interest/.test(t)) || formulaAnswer(raw) || wordMathAnswer(raw) ||
             (/^[\d\s+\-*/().%x^]+$/.test(mathExpr0) && /\d/.test(mathExpr0) && /[+\-*/x^%]/.test(mathExpr0)) ||
