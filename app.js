@@ -48,10 +48,16 @@
       ul.appendChild(li);
     });
   }
-  function addMsg(role, text, skipHistory) {
+  function addMsg(role, text, skipHistory, engineLabel) {
     var d = document.createElement('div');
     d.className = 'msg ' + (role === 'user' ? 'user' : 'bot');
     d.textContent = text;
+    if (role !== 'user' && engineLabel) {
+      var lab = document.createElement('div');
+      lab.className = 'small muted engine-label';
+      lab.textContent = engineLabel;
+      d.appendChild(lab);
+    }
     $('chatLog').appendChild(d);
     $('chatLog').scrollTop = $('chatLog').scrollHeight;
     if (!skipHistory) { var h = loadHistory(); h.push({ role: role, text: text }); saveHistory(h); }
@@ -118,9 +124,15 @@
   function handleReply(res, replaceEl) {
     if (replaceEl) {
       replaceEl.textContent = res.text;
+      if (res.engineLabel) {
+        var lab2 = document.createElement('div');
+        lab2.className = 'small muted engine-label';
+        lab2.textContent = res.engineLabel;
+        replaceEl.appendChild(lab2);
+      }
       var h = loadHistory(); h.push({ role: 'bot', text: res.text }); saveHistory(h);
       $('chatLog').scrollTop = $('chatLog').scrollHeight;
-    } else addMsg('bot', res.text);
+    } else addMsg('bot', res.text, false, res.engineLabel);
     stage('stageResponse', true);
     $('gateRow').style.display = res.kind === 'proposal' ? 'flex' : 'none';
     if (res.artifact) {

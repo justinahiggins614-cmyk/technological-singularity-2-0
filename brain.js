@@ -2247,9 +2247,33 @@
     state.topicHistory = state.topicHistory || [];
     state.awaiting = state.awaiting || null;
 
+    /* ChatGPT review 2026-12-22: every answer labels which engine produced it
+       and its verification state — PASS (executed/deterministic), PARTIAL
+       (local knowledge or artifact awaiting its test runner), FAIL (honest
+       miss/refusal-to-fabricate), UNTESTED (clarifying question). */
+    function engineFor(kind) {
+      return { calculate: 'Calculator engine', math: 'Calculator engine', build: 'Generator engine', artifact: 'Generator engine',
+        proposal: 'Generator engine', draft: 'Draft engine', route: 'Registry router',
+        clarify: 'Clarifier', refusal: 'Safety guard', refused: 'Safety guard', game: 'Game engine',
+        memory: 'Memory engine', research: 'Research engine' }[kind] || 'Local knowledge engine';
+    }
+    function verificationFor(kind, extra) {
+      if (kind === 'calculate' || kind === 'math' || kind === 'refusal' || kind === 'refused') return 'PASS';
+      if (kind === 'unknown') return 'FAIL';
+      if (kind === 'clarify') return 'UNTESTED';
+      if (extra && extra.artifact) return 'PARTIAL';
+      if (kind === 'build' || kind === 'proposal') return 'PARTIAL';
+      return 'PARTIAL';
+    }
     function out(text, kind, extra) {
       var r = { text: text, kind: kind || 'answer', state: snapshot() };
       if (extra) for (var k in extra) r[k] = extra[k];
+      if (!r.engine) r.engine = engineFor(r.kind);
+      if (!r.verification) r.verification = verificationFor(r.kind, extra);
+      if (r.kind === 'answer' && /I will not guess|do you mean|which one do you/.test(text)) {
+        r.engine = 'Clarifier'; r.verification = 'UNTESTED';
+      }
+      r.engineLabel = 'Engine: ' + r.engine + ' · Verification: ' + r.verification;
       state.history.push({ role: 'assistant', text: text, kind: r.kind });
       state.lastAnswer = text;
       if (extra && extra.artifact) state.lastNeed = extra.artifact.need || extra.artifact.title;

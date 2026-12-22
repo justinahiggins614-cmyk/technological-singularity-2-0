@@ -108,7 +108,7 @@ ok('lifecycle overall + deployed false',lc.ok&&lc.deployed===false);
 const idx=read('index.html');
 ok('hero: What would you like to accomplish?',/What would you like to/.test(idx)&&/accomplish/.test(idx));
 ok('hero: research/ideas/calculations/creation + taglines',/research, ideas, calculations, and creation/.test(idx)&&/You ask\. It builds\. One conversation, endless possibilities\./.test(idx));
-ok('hero real demos above fold (data-demo-ask)',(idx.match(/data-demo-ask/g)||[]).length>=8);
+ok('hero real demos above fold (data-demo-ask)',(idx.match(/data-demo-ask/g)||[]).length>=7); /* ChatGPT review 2026-12-22: first use simplified to Ask/Build/Calculate */
 ok('audiences present',['Entrepreneurs','Developers','Students','Small business','Everyday life'].every(a=>idx.includes(a)));
 ok('product vs ecosystem vs Signature Seed explained',/Singularity 2\.0 — the product/.test(idx)&&/'Merica-L — the ecosystem network/.test(idx)&&/Signature Seed — the starting pattern/.test(idx));
 ok('five ordinary requests challenge with repair honesty',(idx.match(/data-challenge/g)||[]).length===5&&/failures and repairs included/.test(idx));
