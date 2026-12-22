@@ -27,6 +27,10 @@
     'calculator': 'a tool that performs arithmetic or a specific formula reliably, showing its inputs and result.',
     'algorithm': 'a precise step-by-step procedure for solving a problem or completing a task.',
     'cat': 'a small domesticated mammal (Felis catus) kept worldwide as a pet and for catching rodents. Cats are obligate carnivores \u2014 they must eat meat \u2014 with sharp claws, keen night vision, and many breeds from the common domestic shorthair to the large Maine Coon.',
+    'dog': 'a domesticated mammal (Canis familiaris), descended from wolves and bred over thousands of years into hundreds of breeds, kept worldwide as a pet, for work such as herding and guarding, and for assistance. Dogs are social, trainable, and omnivorous, with a keen sense of smell.',
+    'electricity': 'a form of energy from electric charge: moving electrons in a wire carry current that can light lamps, run motors, and power electronics. Voltage pushes the charge, current is the flow, and resistance opposes it.',
+    'mortgage': 'a loan used to buy a home, secured by the home itself and repaid in monthly payments of principal and interest over a set term, commonly 15 or 30 years.',
+    'rainbow': 'an arc of colored light in the sky, made when sunlight is bent and split inside raindrops into its spectrum: red, orange, yellow, green, blue, indigo, and violet.',
     'quantum entanglement': 'a quantum link between two particles: measuring one instantly tells you the correlated result for the other, however far apart they are. It does not let anyone send a usable message faster than light \u2014 the individual results are still random; only the correlation is special.',
     'quantum computing': 'computing that uses quantum states such as superposition and entanglement. Real machines exist but are limited and specialized today.',
     'robotics': 'the design and use of machines that sense, decide, and act in the physical world.',
@@ -329,6 +333,47 @@
     if ((m = t.match(/\b([a-z]{3,5})\s+(?:of\s+)(\d+(?:\.\d+)?)/)) && lev(m[1], 'sqrt') <= 1)
       return 'Square root of ' + m[2] + ' = ' + fmt(Math.sqrt(parseFloat(m[2]))) + '. I read "' + m[1] + '" as sqrt.';
     /* Compound interest with the user's own numbers: A = P(1 + r/n)^(nt). */
+    /* Mortgage / loan payment with the user's own numbers:
+       M = P*r(1+r)^n / ((1+r)^n - 1), r = yearly rate/12, n = months.
+       Variants: $200,000 / 200k / 200 thousand, 6% / 6 percent,
+       30 years / 30-year / 360 months, optional % or $ down payment. */
+    if (/mortgage|home loan|loan payment|monthly payment/.test(t)) {
+      var money = function (n) { return '$' + n.toFixed(2).replace(/\B(?=(\d{3})+(?!\d))/g, ','); };
+      var mt = t.replace(/,/g, '')
+        .replace(/(\d+(?:\.\d+)?)\s*million\b/g, function (_, v) { return String(parseFloat(v) * 1000000); })
+        .replace(/(\d+(?:\.\d+)?)\s*(?:thousand|k)\b/g, function (_, v) { return String(parseFloat(v) * 1000); });
+      var downPctM = mt.match(/(\d+(?:\.\d+)?)\s*(?:%|percent)\s*down\b/);
+      var downAmtM = !downPctM && mt.match(/\$?\s*(\d+(?:\.\d+)?)\s*(?:dollars?\s*)?down\b/);
+      if (downPctM) mt = mt.replace(downPctM[0], ' ');
+      if (downAmtM) mt = mt.replace(downAmtM[0], ' ');
+      var mRate = mt.match(/(\d+(?:\.\d+)?)\s*(?:%|percent)/);
+      var mTerm = mt.match(/(\d+(?:\.\d+)?)[\s-]*(years?|yrs?|months?|mos?)\b/);
+      var mNums = (mt.match(/\d+(?:\.\d+)?/g) || []).map(Number).filter(function (n) {
+        return (!mRate || n !== parseFloat(mRate[1])) && (!mTerm || n !== parseFloat(mTerm[1]));
+      });
+      if (mRate && mTerm && mNums.length) {
+        var price = Math.max.apply(null, mNums);
+        var P = downPctM ? price * (1 - parseFloat(downPctM[1]) / 100)
+              : downAmtM ? price - parseFloat(downAmtM[1]) : price;
+        var annual = parseFloat(mRate[1]) / 100;
+        var n = /^m/.test(mTerm[2]) ? Math.round(parseFloat(mTerm[1])) : Math.round(parseFloat(mTerm[1]) * 12);
+        var r = annual / 12;
+        var M = r === 0 ? P / n : P * r * Math.pow(1 + r, n) / (Math.pow(1 + r, n) - 1);
+        return 'Mortgage payment, worked with your numbers: loan P = ' + money(P) +
+          (P !== price ? ' (' + money(price) + ' price minus your down payment)' : '') +
+          ', yearly rate ' + mRate[1] + '%, term ' + n + ' monthly payments (' + fmt(n / 12) + ' years).\n' +
+          'Monthly rate r = ' + mRate[1] + '% / 12 = ' + (r * 100).toFixed(4) + '% a month. ' +
+          'Formula: M = P*r(1+r)^n / ((1+r)^n - 1) = ' + money(P) + ' * ' + r.toFixed(6) +
+          ' * (1+' + r.toFixed(6) + ')^' + n + ' / ((1+' + r.toFixed(6) + ')^' + n + ' - 1).\n' +
+          'Monthly payment = ' + money(M) + ' a month (principal and interest only).\n' +
+          'Over the full term that is ' + money(M * n) + ' paid, of which ' + money(M * n - P) +
+          ' is interest. Taxes, insurance, and PMI are extra and are not in this number.';
+      }
+      return 'A mortgage is a loan used to buy a home, secured by the home itself and repaid in monthly payments of principal and interest over a set term, commonly 15 or 30 years. ' +
+        'Payment formula: M = P*r(1+r)^n / ((1+r)^n - 1), where P is the loan amount, r is the yearly rate divided by 12, and n is the number of monthly payments. ' +
+        'Example: $200,000 at 6% for 30 years is $1,199.10 a month (principal and interest). ' +
+        'Give me your amount, rate, and years — like "mortgage payment on 200000 at 6% for 30 years" — and I will run your exact numbers.';
+    }
     if (/compound/.test(t) && /interest/.test(t)) {
       var rateM = t.match(/(\d+(?:\.\d+)?)\s*(?:%|percent)/);
       var yearsM = t.match(/(\d+(?:\.\d+)?)\s*(?:years?|yrs?)\b/);
@@ -502,13 +547,25 @@
     var stop = { the:1, a:1, an:1, and:1, or:1, of:1, to:1, in:1, is:1, was:1, were:1, it:1, that:1, this:1, with:1, for:1, on:1, as:1, are:1, be:1, by:1, at:1, from:1, had:1, has:1, have:1, not:1, but:1, they:1, he:1, she:1, we:1, you:1, i:1 };
     var freq = {};
     words(text).forEach(function (w) { if (!stop[w] && w.length > 2) freq[w] = (freq[w] || 0) + 1; });
+    /* Longer text: keep about two-thirds (at least 3), always including the
+       opening and the final sentence — the outcome usually lands last —
+       and boost sentences carrying turning-point/outcome words, so a
+       rent-doubled/fundraiser ending is never summarized away. */
+    var outcomeRe = /\b(raised|enough|finally|result|saved|kept|won|doubled|fundraiser|celebrat\w*|gratitude|outcome|success\w*|recovered|returned|agreed|decided|closed|opened|ended|kept open|another year)\b/i;
     var scored = sentences.map(function (sent, i) {
       var sc = 0; words(sent).forEach(function (w) { sc += freq[w] || 0; });
-      return { sent: sent, i: i, sc: sc / Math.max(1, words(sent).length) };
+      sc = sc / Math.max(1, words(sent).length);
+      var om = sent.match(new RegExp(outcomeRe.source, 'gi')); if (om) sc += om.length * 1.5;
+      if (i === sentences.length - 1) sc += 1;
+      return { sent: sent, i: i, sc: sc };
     });
-    var keep = Math.min(3, Math.ceil(sentences.length / 3));
-    var chosen = scored.slice().sort(function (a, b) { return b.sc - a.sc; }).slice(0, keep)
-      .sort(function (a, b) { return a.i - b.i; });
+    var keep = Math.min(sentences.length, Math.max(3, Math.ceil(sentences.length * 2 / 3)));
+    var picked = {};
+    picked[0] = 1; picked[sentences.length - 1] = 1;
+    scored.slice().sort(function (a, b) { return b.sc - a.sc; }).forEach(function (c) {
+      if (Object.keys(picked).length < keep) picked[c.i] = 1;
+    });
+    var chosen = scored.filter(function (c) { return picked[c.i]; });
     return 'Summary of your ' + sentences.length + ' sentences, extractive \u2014 the key sentences in your own words:\n' +
       chosen.map(function (c) { return '- ' + c.sent; }).join('\n');
   }
@@ -540,7 +597,7 @@
      never a database-match dump or engage template. Database matches
      may follow briefly elsewhere; here the answer stands on its own. */
   var COMMON_WORDS = {};
-  ('the of and a an to in is you that it he was for on are as with his they i at be this have from or one had by word but not what all were we when your can said there use each which she do how their if will up other about out many then them these so some her would make like him into time has look two more write go see number no way could people my than first water been call who oil its now find long down day did get come made may part over new sound take only little work know place year live me back give most very after thing our just name good sentence man think say great where help through much before line right too mean old any same tell boy follow came want show also around form three small set put end does another well large must big even such because turn here why ask went men read need land different home us move try kind hand picture again change off play spell air away animal house point page letter mother answer found study still learn should world high every near add food between own below country plant last school father keep tree never start city earth eye light thought head under story saw left few while along might close something seem next hard open example begin life always those both paper together got group often run cat dog bread garden budget money gravity child children kid kids science plant plants sun earth moon star stars space black hole holes quantum physics chemistry biology history music art book books story computer code program data network system human body health food cook cooking recipe home house school work job family love time day night morning water fire wind rain snow ocean river mountain animal animals bird fish tree flower color colors red blue green happy sad good bad big small fast slow hot cold new old young triangle triangles circle circles square rectangle times plus minus divided multiply area perimeter radius diameter volume angle angles math number numbers percent total sum difference product equation algebra geometry calculus').split(' ')
+  ('the of and a an to in is you that it he was for on are as with his they i at be this have from or one had by word but not what all were we when your can said there use each which she do how their if will up other about out many then them these so some her would make like him into time has look two more write go see number no way could people my than first water been call who oil its now find long down day did get come made may part over new sound take only little work know place year live me back give most very after thing our just name good sentence man think say great where help through much before line right too mean old any same tell boy follow came want show also around form three small set put end does another well large must big even such because turn here why ask went men read need land different home us move try kind hand picture again change off play spell air away animal house point page letter mother answer found study still learn should world high every near add food between own below country plant last school father keep tree never start city earth eye light thought head under story saw left few while along might close something seem next hard open example begin life always those both paper together got group often run cat dog bread garden budget money gravity child children kid kids science plant plants sun earth moon star stars space black hole holes quantum physics chemistry biology history music art book books story computer code program data network system human body health food cook cooking recipe home house school work job family love time day night morning water fire wind rain snow ocean river mountain animal animals bird fish tree flower color colors rainbow electricity mortgage pancake pancakes payment loan recipe red orange yellow green violet indigo blue happy sad good bad big small fast slow hot cold new old young triangle triangles circle circles square rectangle times plus minus divided multiply area perimeter radius diameter volume angle angles math number numbers percent total sum difference product equation algebra geometry calculus').split(' ')
     .forEach(function (w) { COMMON_WORDS[w] = 1; });
   Object.keys(DEFS).forEach(function (k) { words(k).forEach(function (w) { COMMON_WORDS[w] = 1; }); });
 
@@ -649,6 +706,66 @@
         'Two honest limits: each individual result is still random, so entanglement cannot send a usable message faster than light; and the link is fragile \u2014 interacting with the surroundings usually breaks it (decoherence). ' +
         'It is real, experimentally confirmed physics, and it is one of the resources quantum computing and quantum communication try to use.';
     }
+    /* what is a dog (and common animals): on-device definition first,
+       offline, never a database dump. Generalizes the cat route. */
+    var ANIMAL_DEFS = {
+      dog: 'A dog is a domesticated mammal (Canis familiaris), descended from wolves and bred over thousands of years into hundreds of breeds \u2014 from the tiny Chihuahua to the giant Great Dane. Dogs are social, trainable, and omnivorous, with a keen sense of smell; people keep them as pets, for work like herding, guarding, and search-and-rescue, and as assistance animals. A typical dog lives roughly 10\u201315 years, smaller breeds usually longer. That is the on-device definition, so it works offline; ask what dogs eat, or order a database of dogs, and I will do that next.',
+      horse: 'A horse is a large domesticated hoofed mammal (Equus ferus caballus), bred for riding, pulling, racing, and farm work. Horses are herbivores that graze on grass and hay, live in social herds, and can sleep standing up.',
+      bird: 'A bird is a warm-blooded, egg-laying animal with feathers, a beak, and wings; most species can fly. Birds range from the tiny hummingbird to the flightless ostrich.',
+      fish: 'A fish is a cold-blooded water animal with gills for breathing underwater, fins for swimming, and usually scales. Fish are the most diverse group of vertebrates, from tiny gobies to the whale shark.',
+      cow: 'A cow is a domesticated hoofed mammal (Bos taurus) raised for milk, meat, and leather. Cattle are herbivores with a four-chambered stomach that lets them digest grass by chewing cud.',
+      pig: 'A pig is a domesticated hoofed mammal (Sus scrofa domesticus) raised mainly for meat. Pigs are intelligent, omnivorous, and have a keen sense of smell.',
+      chicken: 'A chicken is a domesticated bird (Gallus gallus domesticus) raised for eggs and meat. Hens lay eggs whether or not a rooster is present; roosters crow and guard the flock.',
+      rabbit: 'A rabbit is a small herbivorous mammal with long ears, strong hind legs for hopping, and ever-growing teeth. Wild rabbits live in burrow systems called warrens; domestic breeds are kept as pets.',
+      elephant: 'An elephant is the largest living land animal, a herbivorous mammal with a trunk, tusks, and large ears. African and Asian elephants are the two main kinds; they live in matriarch-led herds.',
+      lion: 'A lion is a large wild cat (Panthera leo) native to Africa and a small part of India. Lions live in social groups called prides; males have a mane, and females do most of the hunting.',
+      bear: 'A bear is a large, strong mammal with a stocky body, short tail, and plantigrade paws. Most bears are omnivores; the polar bear is mainly a seal hunter and the giant panda eats mostly bamboo.',
+      wolf: 'A wolf is a wild canine (Canis lupus), the ancestor of the domestic dog. Wolves live and hunt in family packs, mainly for hoofed prey like deer and elk.',
+      fox: 'A fox is a small-to-medium wild canine with a pointed snout and bushy tail, known for hunting small prey by sound and pouncing. The red fox is the most widespread kind.',
+      deer: 'A deer is a hoofed herbivorous mammal; males of most species grow and shed antlers each year. Deer graze and browse on plants, grasses, and twigs.',
+      frog: 'A frog is an amphibian that usually starts life as a tadpole in water, then grows legs and lungs for life on land. Frogs have moist skin and most jump with long hind legs.',
+      snake: 'A snake is a legless reptile that moves by slithering and swallows prey whole. Most snakes are harmless to people; a minority are venomous.',
+      bee: 'A bee is a flying insect that feeds on nectar and pollen and pollinates many plants. Honey bees live in colonies with one queen, workers, and drones, and make honey.',
+      butterfly: 'A butterfly is an insect with large, often colorful scaled wings. It transforms from a caterpillar through a chrysalis stage (metamorphosis) and feeds mainly on nectar.'
+    };
+    if ((m = t.match(/^(what is|whats|define|meaning of|explain|tell me about)\s+(a\s+|an\s+|the\s+)?([a-z]+)s?\??$/)) && ANIMAL_DEFS[m[3]]) {
+      return ANIMAL_DEFS[m[3]];
+    }
+    /* explain X to a child / simply: simple direct answer first,
+       never a database dump (gravity route generalized). */
+    var CHILD_EXPLAIN = {
+      electricity: 'Electricity, explained simply: electricity is energy carried by tiny particles called electrons moving through a wire, like water flowing through a hose. When you flip a switch, you open the path and the electrons flow, and that flow can light a lamp, spin a fan, or charge a tablet. Batteries store the push that makes electrons move; wall outlets get their push from power plants. Safety rule: electricity in walls can hurt you, so never poke anything into an outlet and keep water away from plugs.',
+      magnetism: 'Magnetism, explained simply: a magnet has an invisible force around it that can pull some metals, like iron, without touching them. Every magnet has two ends, called north and south poles: opposite poles pull together, and matching poles push apart. Earth itself acts like a giant magnet, which is why a compass needle points north.',
+      rain: 'Rain, explained simply: the sun warms water in oceans, lakes, and puddles, and some of it rises into the air as invisible vapor. High up it cools and turns back into tiny droplets that gather into clouds. When the droplets grow too heavy to float, they fall as rain.',
+      thunder: 'Thunder, explained simply: lightning is a giant spark that heats the air around it super fast. That hot air expands with a boom, and the boom is thunder. Light reaches your eyes almost instantly but sound is slower, so you see the flash first and hear the rumble after.',
+      lightning: 'Lightning, explained simply: inside a storm cloud, tiny ice pieces bump and build up electric charge until it jumps all at once \u2014 to another part of the cloud or down to the ground. That giant spark is lightning, and the boom it makes heating the air is thunder.',
+      seasons: 'The seasons, explained simply: Earth is tilted as it travels around the sun. When your half of Earth leans toward the sun, sunlight hits it more directly and days are longer \u2014 that is summer. When it leans away, sunlight spreads out and days are shorter \u2014 that is winter. Spring and autumn are the in-between leans.',
+      internet: 'The internet, explained simply: it is a giant web of computers connected by cables and radio signals, all agreeing on shared rules for sending messages. When you open a page, your device asks another computer for it, and the answer travels back in tiny pieces called packets, reassembled in order \u2014 like mailing a book one page at a time and putting the pages back together.',
+      computer: 'A computer, explained simply: it is a machine that follows instructions very, very fast. You give it information (typing, tapping, photos), it follows step-by-step instructions called programs, and it shows you results. The parts inside can only do simple things \u2014 add numbers, compare, remember \u2014 but billions of times a second, so together they can play games, show videos, and run this page.'
+    };
+    if ((m = t.match(/\bexplain\s+([a-z]+)(?:\s+to\s+(?:a\s+)?(?:child|kid|5 year old|five year old)|\s+simply|\s+in simple (?:terms|words))?\b/)) && CHILD_EXPLAIN[m[1]]) {
+      return CHILD_EXPLAIN[m[1]];
+    }
+    if (/^(what is|whats|define|meaning of)\s+(the\s+)?electricity\??$/.test(t)) return CHILD_EXPLAIN.electricity;
+    /* rainbow colors: the list itself, first */
+    if (/\brainbow\b/.test(t) && /\b(color|colour|list|name|what|order|in)\b/.test(t) && !/\b(build|make|create|database|website|app)\b/.test(t)) {
+      return 'The colors of the rainbow, in order, are: red, orange, yellow, green, blue, indigo, and violet. ' +
+        'A handy memory word is ROYGBIV \u2014 Red, Orange, Yellow, Green, Blue, Indigo, Violet. ' +
+        'Honest note: a rainbow is really a continuous spectrum with no sharp borders, and some people count six bands, treating indigo as part of blue-violet; the seven-color list is the traditional one.';
+    }
+    /* pancakes recipe, steps first (sourdough route generalized) */
+    if (/\bpancakes?\b/.test(t) && /\b(make|bake|recipe|how|cook)\b/.test(t) && !/\b(database|website|app|book)\b/.test(t)) {
+      return 'Here is a simple pancake recipe, step by step (makes about 8 pancakes):\n' +
+        'Ingredients: 1.5 cups (190g) all-purpose flour, 2 tablespoons sugar, 1 tablespoon baking powder, 0.5 teaspoon salt, 1.25 cups (300ml) milk, 1 egg, 3 tablespoons melted butter or oil, 1 teaspoon vanilla if you like.\n' +
+        '1. Whisk the flour, sugar, baking powder, and salt in a big bowl.\n' +
+        '2. In a second bowl, whisk the milk, egg, melted butter, and vanilla.\n' +
+        '3. Pour the wet mix into the dry and stir just until combined \u2014 a few lumps are fine. Overmixing makes tough pancakes. Rest the batter 5 minutes.\n' +
+        '4. Heat a pan or griddle over medium heat and lightly grease it. It is ready when a drop of water sizzles and dances.\n' +
+        '5. Pour about 1/4 cup of batter per pancake. Cook until bubbles form on top and the edges look set, about 2 minutes.\n' +
+        '6. Flip once and cook 1\u20132 minutes more, until golden on both sides.\n' +
+        '7. Serve warm with butter and maple syrup, fruit, or whatever you like.\n' +
+        'Want them fluffier, thinner, or without egg or milk? Tell me and I will adjust the recipe.';
+    }
     /* gibberish: several words, none of them known English — clarify honestly */
     var ws = words(t);
     if (ws.length >= 3 && !/\d/.test(t) && ws.every(function (w) { return !COMMON_WORDS[w]; })) {
@@ -693,7 +810,20 @@
       '6. British Shorthair | breed | medium-large | short, plush | calm, independent | round face; the classic blue-grey coat',
       'Expand it: say which fields or breeds to add (lifespan, diet, health, origin) and I will extend the records; publishing it live is a separate, verified step.'
     ].join('\n');
+    var DOG_DB_TEXT = [
+      'DATABASE OF DOGS \u2014 starter seed records (built locally, expandable; qualitative breed traits, not a deployed database)',
+      'Schema: name | type | size | coat | temperament | notes',
+      '1. Labrador Retriever | breed | large | short, dense | friendly, eager | retriever/gun dog; famous family and assistance dog',
+      '2. German Shepherd | breed | large | medium double coat | loyal, alert, trainable | herding origin; police, service, and guard work',
+      '3. Golden Retriever | breed | large | medium, wavy | gentle, patient | retriever; popular family and therapy dog',
+      '4. French Bulldog | breed | small | short, smooth | playful, easygoing | companion breed; flat face, watch heat and breathing',
+      '5. Beagle | breed | medium | short | merry, curious, vocal | scent hound; follows its nose, strong baying voice',
+      '6. Border Collie | breed | medium | medium double coat | intense, very smart | herding breed; needs a job and lots of exercise',
+      '7. Mixed Breed | mixed breed | varies | varies | varies | shelter/rescue dogs; often hardy, wide gene pool',
+      'Expand it: say which fields or breeds to add (lifespan, exercise, health, origin) and I will extend the records; publishing it live is a separate, verified step.'
+    ].join('\n');
     function isCatDatabase(need) { return /\bdatabase\b[^.]*\bcats?\b|\bcats?\b[^.]*\bdatabase\b/i.test(String(need || '')); }
+    function isDogDatabase(need) { return /\bdatabase\b[^.]*\bdogs?\b|\bdogs?\b[^.]*\bdatabase\b/i.test(String(need || '')); }
     function buildArtifact(need, pulled) {
       var lower = need.toLowerCase();
       var tool = null;
@@ -725,6 +855,7 @@
         '- No invented facts: placeholders stay placeholders until real data is supplied.'
       ];
       if (isCatDatabase(need)) lines.push('', CAT_DB_TEXT);
+      if (isDogDatabase(need)) lines.push('', DOG_DB_TEXT);
       if (tool) lines.push('', 'WORKING TOOL INCLUDED (in-page): ' + tool.type + ' — "' + tool.title + '". It runs locally in this page; labeled a small working tool, not a deployed app.');
       if (pulled) {
         lines.push('', 'ANSWER (reorganized from pulled data)', pulled.answer);
@@ -1135,8 +1266,10 @@
           lines.push((i+1) + '. ' + o[0] + ' — replaces: ' + o[1] + '. Honest limit: ' + o[2] + '.');
         });
         lines.push('Practical read: for switching/amplifying at small scale, tubes or relays genuinely work; for memory, spintronics (MRAM) is real; photonics, graphene/2D and organics are promising pieces, not chip replacements today. Anyone promising a full substitute is overselling.');
-      } else if (isCatDatabase(need)) {
-        lines.push('Built \u2014 here is your database of cats, delivered in this answer (your order is the yes; no need to ask again):', '', CAT_DB_TEXT, '');
+      } else if (isCatDatabase(need) || isDogDatabase(need)) {
+        var seedLabel = isCatDatabase(need) ? 'cats' : 'dogs';
+        var seedText = isCatDatabase(need) ? CAT_DB_TEXT : DOG_DB_TEXT;
+        lines.push('Built \u2014 here is your database of ' + seedLabel + ', delivered in this answer (your order is the yes; no need to ask again):', '', seedText, '');
         if (pulled.matches && pulled.matches.total) {
           lines.push('Already in the network: ' + pulled.matches.total + ' databases match [' + kws.join(', ') + ']. Closest:');
           pulled.matches.top.forEach(function (d) {

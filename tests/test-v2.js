@@ -418,6 +418,35 @@ function mockFetch(calls, opts) {
   ok('direct1812: quantum entanglement simple first, no dump/wiki-first', /^Quantum entanglement, simply:/.test(r.text) && /faster than light/.test(r.text) && noDump(r.text) && !/From Wikipedia/.test(r.text), r.text.slice(0,200));
   r = await Brain.createBrain().replyAsync('build a database of cats', off);
   ok('direct1812: build database of cats delivers records + artifact direct', /^Built \u2014 here is your database of cats/.test(r.text) && /DATABASE OF CATS/.test(r.text) && /Maine Coon/.test(r.text) && !!r.artifact && /DATABASE OF CATS/.test(r.artifact.text) && !/databases match/.test(r.text.slice(0,400)), r.text.slice(0,300));
+  /* 19:12 stress: generalized direct answers, exact prompts, offline */
+  r = await Brain.createBrain().replyAsync('what is a dog', off);
+  ok('direct1912: what is a dog definition first offline, no dump', /^A dog is a domesticated mammal \(Canis familiaris\)/.test(r.text) && noDump(r.text), r.text.slice(0,200));
+  r = await Brain.createBrain().replyAsync('explain electricity to a child', off);
+  ok('direct1912: electricity to a child simple, no Child Care dump', /^Electricity, explained simply:/.test(r.text) && /electrons/.test(r.text) && noDump(r.text), r.text.slice(0,200));
+  r = await Brain.createBrain().replyAsync('what is the mortgage payment on 200000 at 6% for 30 years', off);
+  ok('direct1912: mortgage 200000/6%/30y = $1,199.10/mo worked', /Monthly payment = \$1,199\.10/.test(r.text) && /M = P\*r\(1\+r\)\^n/.test(r.text) && /principal and interest only/.test(r.text) && noDump(r.text), r.text.slice(0,300));
+  r = await Brain.createBrain().replyAsync('mortgage on $200k at 6 percent for 30-year', off);
+  ok('direct1912: mortgage variant $200k/percent/30-year = $1,199.10', /Monthly payment = \$1,199\.10/.test(r.text), r.text.slice(0,200));
+  r = await Brain.createBrain().replyAsync('monthly payment on a 250000 home with 20% down at 6% for 30 years', off);
+  ok('direct1912: mortgage 20% down variant loan $200,000 = $1,199.10', /loan P = \$200,000\.00/.test(r.text) && /Monthly payment = \$1,199\.10/.test(r.text), r.text.slice(0,200));
+  r = await Brain.createBrain().replyAsync('what is the mortgage payment on 200000 at 6% for 360 months', off);
+  ok('direct1912: mortgage 360-months variant = $1,199.10', /Monthly payment = \$1,199\.10/.test(r.text), r.text.slice(0,200));
+  r = await Brain.createBrain().replyAsync('list the colors of the rainbow', off);
+  ok('direct1912: rainbow colors listed in order, no template', /^The colors of the rainbow, in order, are: red, orange, yellow, green, blue, indigo, and violet\./.test(r.text) && noDump(r.text) && !/Let me work that/.test(r.text), r.text.slice(0,200));
+  r = await Brain.createBrain().replyAsync('how do I make pancakes', off);
+  ok('direct1912: pancakes recipe steps first', /^Here is a simple pancake recipe, step by step/.test(r.text) && /baking powder/.test(r.text) && /Flip once/.test(r.text) && noDump(r.text), r.text.slice(0,200));
+  r = await Brain.createBrain().replyAsync('build a database of dogs', off);
+  ok('direct1912: build database of dogs delivers seed records + artifact', /^Built \u2014 here is your database of dogs/.test(r.text) && /DATABASE OF DOGS/.test(r.text) && /Labrador Retriever/.test(r.text) && /German Shepherd/.test(r.text) && !!r.artifact && /DATABASE OF DOGS/.test(r.artifact.text), r.text.slice(0,300));
+  r = await Brain.createBrain().replyAsync('summarize this: Maria opened the bakery before dawn every day for twenty years. She knew every customer by name and remembered their usual orders. When the rent doubled, the neighborhood organized a fundraiser. Together they raised enough to keep the bakery open another year. Maria cried with gratitude at the celebration.', off);
+  ok('direct1912: summarize longer keeps turning point + outcome', /rent doubled/.test(r.text) && /fundraiser/.test(r.text) && /raised enough to keep the bakery open another year/.test(r.text) && /gratitude/.test(r.text), r.text);
+  /* 19:12 checker in-repo: container partial labels + ecosystem same-target cards */
+  const contHtml = read('container/index.html');
+  ok('checker1912: container partial lists labeled showing X of Y', /Apps<\/b> \u2014 9 live, 0 built deploying \(showing 4 of 9 live/.test(contHtml) && /Websites<\/b> \u2014 7 live, 0 built deploying \(showing 4 of 7 live/.test(contHtml) && /Databases<\/b> \u2014 5 live, 68 built deploying \(showing 4 of 5 live/.test(contHtml) && /AI Models<\/b> \u2014 7 live, 0 built deploying \(showing 4 of 7 live/.test(contHtml) && /Calculators<\/b> \u2014 5 live, 10 built deploying \(showing 4 of 5 live/.test(contHtml) && /showing 0 of 0 live/.test(contHtml), contHtml.slice(0,200));
+  const ecoHtml = read('ecosystem/index.html');
+  const ecoPairs = [...ecoHtml.matchAll(/href="([^"]+)"[^>]*>Open 2\.0<\/a>\s*<a[^>]*href="([^"]+)"[^>]*>Classic<\/a>/g)];
+  ok('checker1912: ecosystem no Classic button points at its own 2.0 target', ecoPairs.length === 39 && ecoPairs.every(p => p[1] !== p[2]) && (ecoHtml.match(/No classic \u2014 2\.0 only/g) || []).length === 4, 'pairs=' + ecoPairs.length);
+  const ecoJson = JSON.parse(read('ecosystem/ecosystem.json'));
+  ok('checker1912: ecosystem.json classic null + note on 2.0-only sites', ecoJson.sites.filter(s => s.classic === null && /2\.0 only/.test(s.classic_note || '')).length === 4 && ecoJson.sites.every(s => !s.classic || s.classic !== s.two));
   const accTxt = fs.readFileSync(path.join(V2, 'accessible.txt'), 'utf8');
   ok('checker1812: accessible.txt consistent snapshot + full plain URLs', /verified 2026-12-21/.test(accTxt) && /88,336 \(main and live-shell match/.test(accTxt) && accTxt.includes('https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/accessible.txt') && !/Main 2\.0 page: index\.html/.test(accTxt), accTxt.slice(0,300));
   console.log(`\nTOTAL: ${pass} passed, ${fail} failed, ${pass + fail} checks`);
