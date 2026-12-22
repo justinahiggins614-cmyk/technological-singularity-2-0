@@ -175,6 +175,10 @@
       : 'Your first task counts only on this device — local metrics, never sent anywhere.';
   }
   function recordTaskCompletion(res) {
+    /* completed counts ONLY on task success (artifact tested / math /
+       draft / Q&A / real answer) — never on engage/unknown/clarify/
+       greeting/help replies */
+    if (R2 && R2.isTaskSuccess && !R2.isTaskSuccess(res)) { renderMetrics(); return; }
     try {
       var m = loadMetrics();
       m.completed += 1;
@@ -209,7 +213,29 @@
       $('chatLog').scrollTop = $('chatLog').scrollHeight;
       log('step: ' + st.label);
     } }); };
-    var viaAdapter = adapter ? adapter.reply(v, localPath) : localPath();
+    /* Q&A database lookup BEFORE generic what/about/who/help catch-alls
+       and engage/unknown fallbacks (checker round 2). Direct math and
+       direct build/draft orders still run first and do the work.
+       Skipped mid-conversation (pending AI-extra yes/no, awaiting an
+       idea/correction) so thread state is never hijacked. */
+    var qaPreHit = null;
+    try {
+      var bst = brain.state();
+      if (qaEntries && window.QALookup && window.QALookup.lookupBeforeFallback &&
+          !bst.pendingBuild && !bst.awaiting) {
+        var route = window.QALookup.lookupBeforeFallback(qaEntries, v);
+        if (route.hit) qaPreHit = route.hit;
+      }
+    } catch (e) {}
+    var viaAdapter = qaPreHit
+      ? Promise.resolve({ text: qaPreHit.entry.answer +
+          (qaPreHit.entry.followups && qaPreHit.entry.followups.length ?
+            '\n\nFollow-ups I can answer: ' + qaPreHit.entry.followups.join(' · ') : '') +
+          '\n\nSource: Singularity Q&A database (' + qaPreHit.entry.id + '), ' + qaPreHit.entry.provenance,
+          kind: 'qa', artifact: null })
+      : (adapter ? adapter.reply(v, localPath) : localPath());
+    if (qaPreHit) log('Q&A database hit before generic fallback: ' + qaPreHit.entry.id +
+      ' score ' + qaPreHit.score.toFixed(2));
     viaAdapter.then(function (res) {
       if (!res.text && res.fallbackText) res.text = res.fallbackText;
       if (res.via) log('adapter via: ' + res.via + (res.note ? ' — ' + res.note : ''));
@@ -222,7 +248,7 @@
       /* Q&A database lookup before generic fallback */
       if (qaEntries && window.QALookup && (res.kind === 'engage' || res.kind === 'unknown')) {
         var hit = window.QALookup.lookup(qaEntries, v);
-        if (!hit && window.QAGenerator && res.kind === 'engage') {
+        if (!hit && window.QAGenerator && (res.kind === 'engage' || res.kind === 'unknown')) {
           var profile = { slug: 'singularity', name: 'Singularity 2.0',
             subject: 'general builder and ecosystem coordinator',
             description: 'Singularity 2.0 is the chat-first secretary at the center of the ecosystem.',
@@ -260,10 +286,29 @@
   $('yesBtn').addEventListener('click', function () { send('yes'); });
   $('noBtn').addEventListener('click', function () { send('no'); });
   $('clearHistoryBtn').addEventListener('click', function () {
+    /* session scope ONLY: history + brain thread + metrics.
+       Q&A patches, persisted capabilities and the cloud counter stay —
+       use Clear ALL for those. Labeled honestly. */
     try { localStorage.removeItem(HIST_KEY); localStorage.removeItem(BRAIN_KEY); localStorage.removeItem('sing2-first-task-metrics-v1'); } catch (e) {}
     brain = window.SingularityBrain.createBrain(); lastArtifact = null; lastPackage = null; lastZip = null;
-    $('chatLog').innerHTML = ''; renderHistory(); log('session history cleared');
-    addMsg('bot', 'History cleared on this device. I\u2019m still here — what next?');
+    $('chatLog').innerHTML = ''; renderHistory(); renderMetrics(); updateStateChip();
+    log('session history cleared (history + brain thread + metrics only)');
+    addMsg('bot', 'Session history cleared on this device (thread + metrics only; Q&A patches and saved capabilities stay). Use “Clear ALL Singularity data” to wipe everything. I\u2019m still here — what next?');
+  });
+  var clearAllBtn = $('clearAllBtn');
+  if (clearAllBtn) clearAllBtn.addEventListener('click', function () {
+    var result = R2 && R2.clearAllLocalData ? R2.clearAllLocalData(localStorage)
+      : { removed: [], count: 0, scope: 'unavailable' };
+    brain = window.SingularityBrain.createBrain();
+    lastArtifact = null; lastPackage = null; lastZip = null;
+    if (qaEntries) qaEntries = qaEntries.filter(function (e) { return !e.generated; });
+    dispatcher = R2 ? R2.createDispatcher({ storage: localStorage, entries: [] }) : null;
+    adapter = R2 ? R2.createAdapter2({ mode: adapter ? adapter.getMode() : 'local', endpoint: null, storage: localStorage }) : null;
+    $('chatLog').innerHTML = ''; renderHistory(); renderMetrics(); updateStateChip();
+    log('clear ALL: removed ' + result.count + ' keys: ' + result.removed.join(', '));
+    addMsg('bot', 'All Singularity data cleared on this device — removed ' + result.count +
+      ' stored item(s): ' + result.scope + '. Other sites and other devices are untouched. ' +
+      'localStorage was never encrypted. What next?');
   });
   $('modelSelect').addEventListener('change', function () {
     var mode = $('modelSelect').value;
@@ -481,6 +526,7 @@
     ['Toggle theme', function () { window.SingularityTheme.toggle(); }],
     ['Accessible plain version', function () { location.href = 'accessible.html'; }],
     ['Clear session history', function () { $('clearHistoryBtn').click(); }],
+    ['Clear ALL Singularity data on this device', function () { var b = $('clearAllBtn'); if (b) b.click(); }],
     ['Ask: what can you do', function () { send('help'); }]
   ];
   function renderPalette(q) {

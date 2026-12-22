@@ -43,25 +43,30 @@ function nums(q){return (q.match(/-?[\d,]+(?:\.\d+)?/g)||[]).map(s=>parseFloat(s
 function has(q){for(let i=1;i<arguments.length;i++)if(q.includes(arguments[i]))return true;return false}
 function brain(raw){
   let q=String(raw).toLowerCase().trim(); if(!q) return 'Ask me something, or give a direct order.';
+  /* 1. direct subject/math answer, 2. direct build order — these do the
+     work. 3. Q&A lookup BEFORE generic what/about/who/help catch-alls.
+     4. generic routes. 5. on-miss generator at the fallback. */
   let r=subjectBrain(q,raw); if(r) return r;
-  if(has(q,'privacy','private','my data')) return 'Privacy: this compartment keeps chat and drafts on this device, in its own memory space ('+SITE.compartment+'). Nothing is sent anywhere unless you choose to share or publish. Use Clear memory to wipe it.';
-  if(has(q,'daily limit','limit','cloud')) return 'Cloud AI has a daily limit that refreshes tomorrow. The on-device subject brain here keeps working meanwhile.';
-  if(has(q,'cost','price','pay','free')) return 'Free to use.';
-  if(has(q,'classic','original')) return 'The classic site stays live and untouched: '+SITE.classic;
-  if(has(q,'ecosystem','hub','singularity','front door')) return 'One front door: the Singularity 2.0 ecosystem hub routes orders to this compartment — '+SITE.hub;
-  if(has(q,'database','records')) return 'This compartment has a database pair: database.json (main) and database-signature.json (Signature edition), generated starter records, expandable by generator.py.';
-  if(has(q,'spec','patent','draft')) return 'Spec draft: spec-draft.txt — a draft, not filed, not a granted patent.';
-  if(/^(make|build|create|generate|add)\b/.test(q)){
+  if(/^(make|build|create|generate|add|bild|buld|biuld|mak|creat)\b/.test(q)){
     let pkg=SITE.name+' 2.0 package\nOrder: '+raw+'\n'+SITE.thing+'\nTool: '+SITE.tool+'\nBy Anonymous of Peace. Free to use.\n';
     if(typeof document!=='undefined' && document.createElement){
       try{let blob=new Blob([pkg],{type:'text/plain'});let a=document.createElement('a');a.href=URL.createObjectURL(blob);a.download=SITE.slug+'-package.txt';a.click();}catch(e){}
     }
     return 'Built it — your package just downloaded. Direct order, done right away, no extra yes question.';
   }
+  if(window.QALookup&&window.__QA&&window.QALookup.lookupBeforeFallback){
+    var route=window.QALookup.lookupBeforeFallback(window.__QA,raw);
+    if(route.hit)return route.hit.entry.answer+(route.hit.entry.followups&&route.hit.entry.followups.length?'\n\nFollow-ups I can answer: '+route.hit.entry.followups.join(' · '):'')+'\n\nSource: '+SITE.name+' Q&A database ('+route.hit.entry.id+')';
+  }
+  if(has(q,'privacy','private','my data','privcy')) return 'Privacy: this compartment keeps chat and drafts on this device, in its own memory space ('+SITE.compartment+'), not encrypted. Nothing is sent anywhere unless you choose to share or publish. Clear memory wipes this compartment thread and its Q&A patch; Clear ALL on Singularity 2.0 wipes every Singularity key.';
+  if(has(q,'daily limit','limit','cloud')) return 'Cloud AI has a daily limit that refreshes tomorrow. The on-device subject brain here keeps working meanwhile.';
+  if(has(q,'cost','price','pay','free')) return 'Free to use.';
+  if(has(q,'classic','original')) return 'The classic site stays live and untouched: '+SITE.classic;
+  if(has(q,'ecosystem','hub','singularity','front door')) return 'One front door: the Singularity 2.0 ecosystem hub routes orders to this compartment — '+SITE.hub;
+  if(has(q,'database','records')) return 'This compartment has a database pair: database.json (main) and database-signature.json (Signature edition), generated starter records, expandable by generator.py.';
+  if(has(q,'spec','patent')) return 'Spec draft: spec-draft.txt — a draft, not filed, not a granted patent.';
   if(has(q,'what','about','who','help')) return SITE.thing+' I am its subject-focused 2.0 brain ('+SITE.tool+'). Try: '+SITE.examples.join(' · ');
   if(window.QALookup&&window.__QA){
-    var hit=window.QALookup.lookup(window.__QA,raw);
-    if(hit)return hit.entry.answer+(hit.entry.followups&&hit.entry.followups.length?'\n\nFollow-ups I can answer: '+hit.entry.followups.join(' · '):'');
     if(window.QAGenerator){
       var profile={slug:SITE.slug,name:SITE.name,subject:SITE.thing,description:SITE.thing,tool:SITE.tool,examples:SITE.examples,
         sources:[{label:SITE.name+' 2.0 page',url:SITE.hub}],allowedUrls:[SITE.hub,SITE.classic].filter(Boolean)};
@@ -80,7 +85,7 @@ function ask(v){
   try{let k=SITE.compartment;let h=JSON.parse(localStorage.getItem(k)||'[]');h.push({q:q,a:a});localStorage.setItem(k,JSON.stringify(h.slice(-50)));}catch(e){}
   document.getElementById('q').value='';
 }
-function clearMemory(){try{localStorage.removeItem(SITE.compartment);}catch(e){} document.getElementById('log').innerHTML='<div>Memory cleared on this device.</div>';}
+function clearMemory(){try{localStorage.removeItem(SITE.compartment);localStorage.removeItem('sing2-qa-patch-v1-'+SITE.slug);}catch(e){} if(window.__QA)window.__QA=window.__QA.filter(function(e){return !e.generated;}); document.getElementById('log').innerHTML='<div>Memory cleared on this device: this compartment thread and its Q&A patch. Use Clear ALL on Singularity 2.0 to wipe every Singularity key.</div>';}
 if(typeof document!=='undefined' && document.getElementById && document.getElementById('g')){
   let cv=document.getElementById('g'),x=cv.getContext('2d');let vals=SITE.sections.map((s,i)=>[s,3+((i*37+SITE.n*13)%7)]);
   let mx=Math.max.apply(null,vals.map(v=>v[1]));x.font='22px system-ui';

@@ -30,7 +30,10 @@ Snapshot verified 2026-12-21; counts move as the network grows.</p>
 <form id="calcForm"><p><label for="calcInputA">Calculate</label><br>
 <input id="calcInputA" name="calc" size="50" placeholder="e.g. 15% of 80">
 <button type="submit">Calculate</button></p></form>
-<p><button type="button" id="zipBtn" disabled>Download last build (.zip)</button></p>
+<p><button type="button" id="zipBtn" disabled>Download last build (.zip)</button>
+<button type="button" id="exportPatchBtn">Export my Q&amp;A patch (.json)</button>
+<button type="button" id="clearAllBtn">Clear ALL Singularity data on this device</button></p>
+<p>Clear ALL removes history, brain state, metrics, Q&amp;A patch keys for all AIs, persisted capabilities, the cloud daily counter, theme, and compartment memories on this device/browser profile. Other sites and devices are untouched. localStorage is not encrypted.</p>
 <h3>Result</h3>
 <div id="accOut" aria-live="polite" tabindex="0"><p>Results appear here. Everything runs on this device; localStorage is not encrypted; cloud backend is code-ready, not deployed, with a daily limit that resets tomorrow when connected.</p></div>
 <script src="brain.js"></script>
@@ -42,16 +45,31 @@ Snapshot verified 2026-12-21; counts move as the network grows.</p>
   var brain = window.SingularityBrain.createBrain();
   var out = document.getElementById('accOut');
   var lastZip = null, qa = null;
-  if (window.fetch) fetch('qa/singularity.json').then(function(r){return r.json();}).then(function(d){qa=d.entries;}).catch(function(){});
+  if (window.fetch) fetch('qa/singularity.json').then(function(r){return r.json();}).then(function(d){qa=d.entries;
+    try{if(window.QAGenerator)qa=qa.concat(window.QAGenerator.loadPatch(localStorage,'singularity'));}catch(e){}}).catch(function(){});
   function show(text){ out.textContent=''; var pre=document.createElement('pre');
     pre.style.whiteSpace='pre-wrap'; pre.textContent=text; out.appendChild(pre); out.focus(); }
   document.getElementById('askForm').addEventListener('submit', function(e){
     e.preventDefault();
     var q=document.getElementById('askInput').value.trim(); if(!q) return;
+    /* Q&A lookup BEFORE generic catch-all/fallback; direct math/build
+       orders still run first (lookupBeforeFallback enforces that) */
+    if(qa && window.QALookup && window.QALookup.lookupBeforeFallback){
+      var route=window.QALookup.lookupBeforeFallback(qa,q);
+      if(route.hit){ show(route.hit.entry.answer+'\n\nSource: Singularity Q&A database ('+route.hit.entry.id+'), '+route.hit.entry.provenance); return; }
+    }
     var res=brain.reply(q);
-    if(qa && window.QALookup && (res.kind==='engage'||res.kind==='unknown')){
-      var hit=window.QALookup.lookup(qa,q);
-      if(hit){ show(hit.entry.answer+'\n\nSource: Singularity Q&A database ('+hit.entry.id+')'); return; }
+    if(qa && window.QALookup && window.QAGenerator && (res.kind==='engage'||res.kind==='unknown')){
+      /* on-miss generator fires for unknown too; patch persists on device */
+      var profile={slug:'singularity',name:'Singularity 2.0',subject:'general builder and ecosystem coordinator',
+        description:'Singularity 2.0 is the chat-first secretary at the center of the ecosystem.',
+        tool:'local rule brain + capability registry dispatcher',
+        examples:['what is recursive self improvement','12*8','make me a garden planner'],
+        sources:[{label:'Singularity 2.0',url:'https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/'}],
+        allowedUrls:['https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/']};
+      var gen=window.QAGenerator.answerWithGenerator(profile,qa,q,window.QALookup.lookup,localStorage);
+      if(gen.generated){ show(gen.answer+'\n\n(Generated on demand, labeled, validated, patched into the Singularity Q&A database on this device — ask again and it hits pre-made. Export the patch with the button above.)'); return; }
+      if(gen.hit){ show(gen.answer+'\n\nSource: Singularity Q&A database ('+gen.entry.id+')'); return; }
     }
     show(res.text);
   });
@@ -72,6 +90,21 @@ Snapshot verified 2026-12-21; counts move as the network grows.</p>
     e.preventDefault();
     var q=document.getElementById('calcInputA').value.trim(); if(!q) return;
     show(brain.ask(q));
+  });
+  document.getElementById('exportPatchBtn').addEventListener('click', function(){
+    if(!window.QAGenerator||!qa){ show('Q&A patch export: database not loaded yet.'); return; }
+    var patch=window.QAGenerator.exportPatch('singularity',qa);
+    var a=document.createElement('a');
+    a.href=URL.createObjectURL(new Blob([patch.text],{type:'application/json'}));
+    a.download=patch.filename; document.body.appendChild(a); a.click(); a.remove();
+    show('Q&A patch exported: '+patch.count+' generated entries ('+patch.filename+').');
+  });
+  document.getElementById('clearAllBtn').addEventListener('click', function(){
+    var R=window.SingularityRound2;
+    var result=R&&R.clearAllLocalData?R.clearAllLocalData(localStorage):{count:0,scope:'unavailable',removed:[]};
+    if(qa)qa=qa.filter(function(e){return !e.generated;});
+    brain=window.SingularityBrain.createBrain();
+    show('All Singularity data cleared on this device — removed '+result.count+' stored item(s): '+result.scope+'. Other sites and other devices are untouched.');
   });
   document.getElementById('zipBtn').addEventListener('click', function(){
     if(!lastZip) return;

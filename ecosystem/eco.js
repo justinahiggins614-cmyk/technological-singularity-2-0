@@ -17,7 +17,12 @@
  }
  function reply(q){
    var s=q.toLowerCase();
-   if(/^(make|build|create|generate|i need|give me)\b/.test(s)) return build(q);
+   /* direct build first, then Q&A lookup BEFORE generic catch-alls */
+   if(/^(make|build|create|generate|bild|buld|mak|creat|i need|give me)\b/.test(s)) return build(q);
+   if(window.QALookup&&window.__QA&&window.QALookup.lookupBeforeFallback){
+     var route=window.QALookup.lookupBeforeFallback(window.__QA,q);
+     if(route.hit) return add(route.hit.entry.answer+"\n\nSource: "+d.name+" Q&A database ("+route.hit.entry.id+")","ai");
+   }
    if(/classic|original|old site/.test(s)) return add("The classic site stays live and untouched: "+d.classic+" — this 2.0 page sits alongside it, connected to Singularity 2.0.","ai");
    if(/ecosystem|singularity|network|hub/.test(s)) return add("This site is one member of the Singularity 2.0 ecosystem — every site keeps its own thing, customized, all connected. Hub: "+d.hub,"ai");
    if(/what|who|about|help|do you do/.test(s)) return add("I'm the "+d.name+" 2.0 assistant. "+d.thing+" Tell me to make something and I build it right away — your order is the yes. Try: "+d.example,"ai");

@@ -91,3 +91,54 @@ HONEST LIMITS
 - Package-status capabilities are labeled package, not serving, until published/live.
 - ELF/Maker full sites live in their own repos; their Q&A databases ship here in qa/
   and ELF compartment wiring here is via qa/elf.json + Law Library compartment.
+
+CHECKER ROUND 2 FIXES (2026-12-21 independent checker reproduced 545/545, found:)
+1. NAME SCRUBBING IN REAL PIPELINE: scrubText now removes name sequences
+   (capitalized pairs/triples, "my name is X", "I am/I'm X", titles,
+   Dear/to/for/from + name; place/product phrases like New York kept).
+   Brain keywordsOf (Wikipedia/index path) is wired into the Round 2
+   scrubKeywords (call-time global in browser, require in Node, name-
+   stripping fallback if round2 failed to load); lowercase first-name +
+   adjacent surname dropped from keywords. Probes (John Smith, Sam,
+   Mary Ann Lee, Dr. Jane Doe, lowercase john smith) never outbound —
+   verified by capturing every fetch URL in replyAsync and both adapter
+   cloud bodies in tests/test-checker-round2.js.
+2. Q&A ORDERING: qa/qa-lookup.js lookupBeforeFallback — direct math and
+   direct build/draft orders first (typo bild counts, builds artifact),
+   then Q&A lookup, then generic what/about/who/help catch-alls and
+   engage/unknown fallbacks. Wired in app.js send() (skipped mid-thread
+   pending/awaiting), accessible.html ask form, all 41 compartment
+   brains, ecosystem/eco.js. Singularity own 31 questions: 23 reach Q&A,
+   8 direct-better (6 build artifacts, 12*8=96 math, draft letter) —
+   was 16/31 reaching Q&A. Typo variants privcy -> privacy Q&A,
+   bild gardn planer -> direct build. Exact-match stopword questions
+   ("what can you do") now hit; typo word-match strengthened.
+3. CLEAR-ALL: new "Clear ALL Singularity data on this device" control
+   (chat card, command palette, accessible edition) removes every
+   Singularity-owned key: history, brain state, metrics, Q&A patch keys
+   for all AIs, persisted capabilities, cloud daily counter, theme,
+   compartment memories (cmp-*); other sites' keys untouched.
+   "Clear session history" relabeled honestly (thread + metrics only).
+   Compartment Clear memory also clears its own Q&A patch.
+SECONDARY: ELF all 34 answers carry general-legal-information-only /
+not-a-licensed-lawyer disclaimer + Law Library and govinfo official
+source links (qa/elf.json + qa/elf.txt synced). On-miss Q&A generator
+fires on unknown too (was engage only); accessible edition loads/persists
+patch + export-patch button. Dispatcher UI preserves registry
+permissions (no overwrite) and allowPackage only behind an explicit
+"Run package locally (explicit)" second button. Service worker caches
+only HTTP 200 responses (errors never poison cache), precaches
+qa/qa-generator.js, cache singularity-v2-2.0.3. First-task metrics
+count completed ONLY on task success (tested artifact/math/draft/Q&A/
+real answer), never on engage/unknown/clarify/help/greeting replies.
+TESTS: tests/test-checker-round2.js 179/179 new regressions; full run
+253+67+88+26+111+179 = 724/724.
+ROLLBACK: git revert <this commit> (single commit on top of 3bff26c), or
+git checkout 3bff26c -- <paths> for a partial rollback; no data migration
+is involved (localStorage keys unchanged, only clear-all removes more).
+LIMITS: name scrubbing is pattern+common-first-name based — an unusual
+lowercase single name with no context can still appear in keywords;
+capitalized place names outside the small keep-list are removed from
+outbound text (privacy over recall, stated on purpose). Q&A coverage
+still broad likely questions, not literally every question. Cloud
+backend still NOT deployed. Phone verdict still owed.

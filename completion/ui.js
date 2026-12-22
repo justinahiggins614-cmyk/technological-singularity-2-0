@@ -66,10 +66,14 @@
   if (search && window.fetch) {
     fetch('completion/capabilities.json').then(function (r) { return r.json(); }).then(function (d) {
       var reg = C.makeRegistry(d.capabilities);
-      var dispatcher = R2 ? R2.createDispatcher({ storage: localStorage, entries: d.capabilities.map(function (c) {
-        return Object.assign({}, c, { kind: /generator/i.test(c.category) ? 'generator' : /calculat/i.test(c.name) ? 'calculator' : 'echo',
-          permissions: ['execute-local'] });
-      }) }) : null;
+      /* registry permissions are preserved exactly — never overwritten.
+         Granted set covers the registry's own read/build permissions
+         plus execute-local for locally built artifacts. */
+      var dispatcher = R2 ? R2.createDispatcher({ storage: localStorage,
+        permissions: ['read-public-index', 'build-local-artifact', 'execute-local'],
+        entries: d.capabilities.map(function (c) {
+          return Object.assign({}, c, { kind: /generator/i.test(c.category) ? 'generator' : /calculat/i.test(c.name) ? 'calculator' : 'echo' });
+        }) }) : null;
       $('capCount').textContent = d.counts.total + ' capabilities registered · ' + d.counts.live + ' live · ' + d.counts.package +
         ' package (labeled, not serving). Each carries input/output schema, permissions, version, tests, health.' +
         (dispatcher ? ' Dispatcher loaded ' + dispatcher.counts().total + ' (including persisted local registrations).' : '');
@@ -83,8 +87,25 @@
             btn.type = 'button'; btn.className = 'btn'; btn.textContent = 'Dispatch test';
             btn.setAttribute('aria-label', 'Dispatch capability ' + c.name);
             btn.addEventListener('click', function () {
-              var out = dispatcher.dispatch(c.id, { need: '12*8', seed: 'dispatch-test', count: 3 }, { allowPackage: true });
-              li.textContent = c.name + ' — dispatch: ' + out.state + (out.ok ? ' · ' + out.output.summary : ' · ' + out.error);
+              /* no allowPackage trivialization: package-only stays
+                 package-only unless the user explicitly chooses to run
+                 the package locally with the second, labeled button */
+              var out = dispatcher.dispatch(c.id, { need: '12*8', seed: 'dispatch-test', count: 3 });
+              li.textContent = c.name + ' — dispatch: ' + out.state + (out.ok ? ' · ' + out.output.summary : ' · ' + out.error) +
+                ' · permissions: ' + (c.permissions || []).join(', ');
+              if (!out.ok && out.state === 'package') {
+                var runBtn = document.createElement('button');
+                runBtn.type = 'button'; runBtn.className = 'btn';
+                runBtn.textContent = 'Run package locally (explicit)';
+                runBtn.setAttribute('aria-label', 'Explicitly run package-only capability ' + c.name + ' locally');
+                runBtn.addEventListener('click', function () {
+                  var out2 = dispatcher.dispatch(c.id, { need: '12*8', seed: 'dispatch-test', count: 3 }, { allowPackage: true });
+                  li.textContent = c.name + ' — explicit local package run: ' + out2.state +
+                    (out2.ok ? ' · ' + out2.output.summary : ' · ' + out2.error) +
+                    ' (package-only, not serving live)';
+                });
+                li.appendChild(document.createTextNode(' ')); li.appendChild(runBtn);
+              }
             });
             li.appendChild(document.createTextNode(' ')); li.appendChild(btn);
           }

@@ -2,12 +2,12 @@
    Round 2: deletes ONLY Singularity-owned caches (singularity-v2- prefix),
    offline fallback ONLY for navigation requests; JSON/assets fail honestly
    instead of silently serving HTML. */
-var CACHE = 'singularity-v2-2.0.2';
+var CACHE = 'singularity-v2-2.0.3';
 var PREFIX = 'singularity-v2-';
 var ASSETS = ['./', './index.html', './accessible.html', './brain.js', './app.js', './design-tokens.css', './design-system.css',
   './components.css', './animations.css', './responsive.css', './accessibility.css', './theme.js', './navigation.js',
   './visuals.css', './accessible.txt', './completion/core.js', './completion/ui.js', './completion/round2.js',
-  './qa/qa-lookup.js', './qa/singularity.json', './site-config.json', './manifest.webmanifest', './favicon.svg'];
+  './qa/qa-lookup.js', './qa/qa-generator.js', './qa/singularity.json', './site-config.json', './manifest.webmanifest', './favicon.svg'];
 self.addEventListener('install', function (e) {
   e.waitUntil(caches.open(CACHE).then(function (c) { return c.addAll(ASSETS); }).then(function () { return self.skipWaiting(); }));
 });
@@ -24,8 +24,12 @@ self.addEventListener('fetch', function (e) {
   e.respondWith(caches.match(e.request).then(function (hit) {
     if (hit) return hit;
     return fetch(e.request).then(function (res) {
-      var copy = res.clone();
-      caches.open(CACHE).then(function (c) { c.put(e.request, copy); });
+      /* never cache errors: only successful (200) responses are stored,
+         so a 404/500 can never poison the offline cache */
+      if (res && res.ok && res.status === 200) {
+        var copy = res.clone();
+        caches.open(CACHE).then(function (c) { c.put(e.request, copy); });
+      }
       return res;
     }).catch(function () {
       if (e.request.mode === 'navigate') return caches.match('./index.html');

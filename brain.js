@@ -138,7 +138,7 @@
   ];
 
 
-  var PRIVACY_LINE = 'Privacy: your questions and answers stay on this device (localStorage in this browser only, which is NOT encrypted — anyone with access to this browser profile can read it; clear history wipes it) — never sent to a server, no analytics or tracking, and other users cannot see them. The only thing that ever leaves this device is a public lookup using topic keywords only (no identity, no full question) to check the public database index and Wikipedia.';
+  var PRIVACY_LINE = 'Privacy: your questions and answers stay on this device (localStorage in this browser only, which is NOT encrypted — anyone with access to this browser profile can read it; Clear session history wipes the thread; Clear ALL wipes every Singularity key on this device) — never sent to a server, no analytics or tracking, and other users cannot see them. The only thing that ever leaves this device is a public lookup using topic keywords only (no identity, no full question) to check the public database index and Wikipedia.';
   var URLS = {
     searchIndex: 'https://justinahiggins614-cmyk.github.io/jah-databases/api/v1/search-db-index.json',
     apiCounts: 'https://justinahiggins614-cmyk.github.io/jah-databases/api.json',
@@ -160,9 +160,41 @@
     ['Fluidic logic', 'Logic gates using flowing liquid/gas — works where electronics cannot (radiation, extreme heat, explosive atmospheres)', 'Extremely slow and bulky; only for special environments, never general computing']
   ];
   var STOP = {a:1,an:1,the:1,me:1,please:1,package:1,substitute:1,substitutes:1,alternative:1,alternatives:1,replacement:1,for:1,of:1,to:1,my:1,database:1,databse:1,website:1,site:1,app:1,how:1,do:1,does:1,did:1,can:1,could:1,should:1,what:1,when:1,where:1,why:1,who:1,which:1,is:1,are:1,was:1,were:1,i:1,you:1,it:1,and:1,or:1,in:1,on:1,with:1,about:1};
+  /* Outbound keywords go through the Round 2 scrubber (names, emails,
+     phones, addresses, dates, numbers removed) — wired into the real
+     Wikipedia/index pipeline, checker round 2. In the browser round2.js
+     loads after brain.js, so resolve at call time; in Node require it.
+     Fallback below still strips name sequences if round2 failed to load,
+     so a name never leaves because of a load-order accident. */
+  var round2Cache = null, round2Tried = false;
+  function round2() {
+    if (global.SingularityRound2) return global.SingularityRound2;
+    if (!round2Tried) {
+      round2Tried = true;
+      try { if (typeof require !== 'undefined') round2Cache = require('./completion/round2.js'); } catch (e) { round2Cache = null; }
+    }
+    return round2Cache;
+  }
+  function scrubTextFallback(text) {
+    var s = String(text || '');
+    s = s.replace(/[A-Za-z0-9._%+-]+\x40[A-Za-z0-9.-]+\.[A-Za-z]{2,}/g, '[email removed]');
+    s = s.replace(/\b(my name is|name is|call me)\s+[A-Za-z][a-z]+(?:\s+(?!(?:and|about|from|in|on|at|the)\b)[A-Za-z][a-z]+){0,2}/gi, '$1 [name removed]');
+    s = s.replace(/\b[A-Z][a-z]+(?:\s+[A-Z][a-z]+){1,2}\b/g, '[name removed]');
+    s = s.replace(/\b(Dear|dear|to|for|from|with)\s+[A-Z][a-z]+(?:\s+[A-Z][a-z]+){0,2}/g, '$1 [name removed]');
+    return s;
+  }
+  function scrubText(text) {
+    var R = round2();
+    return R && R.scrubText ? R.scrubText(text) : scrubTextFallback(text);
+  }
   function keywordsOf(need) {
-    return words(need).map(function (w) { return w.replace(/s$/, ''); })
-      .filter(function (w) { return w.length >= 3 && !STOP[w] && !/\d/.test(w) && !/^(landlord|tenant|neighbor|address|street|phone|email|name|wife|husband|mother|father|son|daughter)$/.test(w); });
+    var R = round2();
+    var kws = R && R.scrubKeywords ? R.scrubKeywords(need)
+      : words(scrubTextFallback(need).replace(/\[.*?removed\]/g, ' ')).map(function (w) { return w.replace(/s$/, ''); });
+    return kws.filter(function (w) {
+      return w.length >= 3 && !STOP[w] && !/\d/.test(w) &&
+        !/^(landlord|tenant|neighbor|address|street|phone|email|name|wife|husband|mother|father|son|daughter)$/.test(w);
+    });
   }
   function fetchWithTimeout(fetchFn, url, ms) {
     return new Promise(function (resolve, reject) {
@@ -806,7 +838,7 @@
     function snapshot() {
       return { turns: state.turns, topic: state.topic, name: state.name, mood: state.mood,
                facts: JSON.parse(JSON.stringify(state.facts)), lastQ: state.lastQ,
-               pendingBuild: state.pendingBuild ? state.pendingBuild.need : null,
+               pendingBuild: state.pendingBuild ? state.pendingBuild.need : null, awaiting: state.awaiting || null,
                lastNeed: state.lastNeed, topicHistory: state.topicHistory.slice(),
                history: state.history.slice(-40) };
     }
@@ -1081,9 +1113,9 @@
         var what = t.match(/(database|website|app|generator)/)[1];
         return out('Yes. What should the ' + what + ' cover — what subject, records, or job? Example: "make a database of North Carolina laws" and I build it straight away, your order is the yes.', 'clarify');
       }
-      if (/^(buld|biuld|buid|mak|creat|genrate)\b/.test(t) || /\bwebsit\b|\bwebste\b/.test(t)) {
+      if (/^(bild|buld|biuld|buid|mak|creat|genrate)\b/.test(t) || /\bwebsit\b|\bwebste\b/.test(t)) {
         var typoNeed = /websit|webste|site/.test(t) ? 'website' :
-          (t.replace(/^(buld|biuld|buid|mak|creat|genrate)( me)?( an?| the)? /, '').trim() || 'package');
+          (t.replace(/^(bild|buld|biuld|buid|mak|creat|genrate)( me)?( an?| the)? /, '').trim() || 'package');
         state.topic = typoNeed;
         var typoArt = buildArtifact(typoNeed);
         return out('Understood through the typos — building a ' + typoNeed + ' package now, your order is the yes. Local artifact below, downloadable from the pipeline panel; not deployed until published and verified live.', 'artifact', { artifact: typoArt });
@@ -1550,8 +1582,8 @@
 
   var api = { createBrain: createBrain, DEFS: DEFS, lev: lev, fuzzyHas: fuzzyHas, fuzzyDef: fuzzyDef,
               version: '2.0.1', PRIVACY_LINE: PRIVACY_LINE, URLS: URLS,
-              SEMICONDUCTOR_SUBSTITUTES: SEMICONDUCTOR_SUBSTITUTES, SUBJECT_PROFILE: SUBJECT_PROFILE, subjectRouteNote: subjectRouteNote, shapeMathAnswer: shapeMathAnswer, keywordsOf: keywordsOf,
-              matchDatabases: matchDatabases, directAnswer: directAnswer, _resetIndexCache: function () { indexCache = null; }, author: 'Anonymous of Peace', definitions: Object.keys(DEFS) };
+              SEMICONDUCTOR_SUBSTITUTES: SEMICONDUCTOR_SUBSTITUTES, SUBJECT_PROFILE: SUBJECT_PROFILE, subjectRouteNote: subjectRouteNote, shapeMathAnswer: shapeMathAnswer,
+              matchDatabases: matchDatabases, directAnswer: directAnswer, scrubText: scrubText, keywordsOf: keywordsOf, _resetIndexCache: function () { indexCache = null; }, author: 'Anonymous of Peace', definitions: Object.keys(DEFS) };
   if (typeof module !== 'undefined' && module.exports) module.exports = api;
   global.SingularityBrain = api;
 })(typeof window !== 'undefined' ? window : globalThis);

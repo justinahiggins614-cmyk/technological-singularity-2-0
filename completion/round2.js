@@ -14,8 +14,40 @@
   function escapeHtml(s){return String(s==null?'':s).replace(/[&<>"']/g,function(c){return{'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c];});}
   function nowIso(opts){return (opts&&opts.now?opts.now():new Date()).toISOString();}
 
-  /* ---------- 7. privacy scrubbing ---------- */
+  /* ---------- 7. privacy scrubbing (checker round 2: names really removed
+     in the real outbound pipeline, not just in this helper) ---------- */
   var STOP={a:1,an:1,the:1,me:1,my:1,i:1,you:1,it:1,is:1,are:1,what:1,how:1,do:1,does:1,can:1,please:1,for:1,of:1,to:1,in:1,on:1,with:1,about:1,and:1,or:1,make:1,build:1,create:1,give:1,tell:1,show:1,find:1};
+  /* Common first names: dropped from outbound keywords even when typed
+     lowercase, together with an adjacent surname token ("john smith
+     garden" -> garden). Tradeoff, stated honestly: a topic that is also
+     a common first name will not be sent as a keyword. */
+  var FIRST_NAMES={};
+  ('john mary james robert michael william david richard joseph thomas charles patricia jennifer linda elizabeth barbara susan jessica sarah karen nancy lisa betty margaret sandra ashley kimberly emily michelle amanda melissa deborah stephanie rebecca laura sharon cynthia kathleen amy angela shirley anna brenda pamela nicole helen samantha katherine christine debra rachel carolyn janet virginia maria heather diane julie joyce victoria kelly christina lauren joan evelyn olivia judith andrea hannah megan cheryl jacqueline martha madison teresa gloria sara janice julia judy theresa rose daniel matthew anthony donald paul steven andrew kenneth joshua kevin brian george timothy ronald edward jeffrey ryan jacob gary nicholas eric jonathan stephen larry justin scott frank brandon benjamin samuel gregory alexander patrick jack dennis jerry tyler aaron jose nathan adam henry douglas zachary kyle noah ethan jeremy walter christian keith roger terry austin sean gerald carl harold jordan bryan billy bruce albert gabriel logan alan juan wayne roy ralph randy eugene vincent russell elijah louis bobby philip johnny sam alex chris mike dave steve tom bob jim joe ben dan tim sue ann kate liz meg peggy jane emma sophia isabella mia evelyn harper camila gianna abigail ella ava mila aria scarlett chloe penelope layla nora zoey riley lily eleanor hannah lillian addison aubrey ellie stella aurora natalie leah savannah brooklyn bella claire skylar lucy paisley everly anna caroline emilia kennedy samantha maya kinsley naomi aaliyah elena sarah ariana allison gabriella alice maddison sadie hailey eva emersyn quinn nevaeh piper serenity everly aubrey').split(' ').forEach(function(n){FIRST_NAMES[n]=1;});
+  var NAME_TOKEN="(?:[A-Z][a-z]+(?:[-'][A-Z][a-z]+)?|Mc[A-Z][a-z]+|Mac[A-Z][a-z]+)";
+  /* Capitalized phrases that are places/products, not people: kept. */
+  var KEEP_PHRASES=['New York','North Carolina','South Carolina','United States','United Kingdom','Los Angeles','San Francisco','Las Vegas','Signature Math','Law Library','Garden Planner','Tip Calculator'];
+  function scrubNames(s){
+    var kept=[];
+    KEEP_PHRASES.forEach(function(p,i){
+      s=s.replace(new RegExp('\\b'+p.replace(/ /g,'\\s+')+'\\b','g'),function(){kept.push(p);return '\u0001'+(kept.length-1)+'\u0002';});
+    });
+    /* "my name is John Smith" / lowercase "my name is john smith and..." */
+    s=s.replace(/\b(my name is|name is|call me|this is)\s+[A-Za-z][a-z]+(?:\s+(?!(?:and|about|from|in|on|at|the|please)\b)[A-Za-z][a-z]+){0,2}/gi,'$1 [name removed]');
+    /* "I am John Smith" / "I'm john" (capitalized, or a known first name) */
+    s=s.replace(new RegExp("\\b(i am|i'm|im)\\s+"+NAME_TOKEN+"(?:\\s+"+NAME_TOKEN+"){0,2}",'g'),'$1 [name removed]');
+    s=s.replace(/\b(i am|i'm|im)\s+([a-z]+)(?:\s+([a-z]+))?/gi,function(m0,p1,w1,w2){
+      if(!FIRST_NAMES[w1.toLowerCase()])return m0;
+      return p1+' [name removed]'+(w2&&!/^(and|about|from|in|on|at|the)$/i.test(w2)?'':' '+(w2||''));
+    });
+    /* titles: Mr./Mrs./Ms./Dr. + name(s) */
+    s=s.replace(new RegExp('\\b(Mr|Mrs|Ms|Miss|Dr|Prof)\\.?\\s+'+NAME_TOKEN+'(?:\\s+'+NAME_TOKEN+'){0,2}','g'),'[name removed]');
+    /* "Dear Sam", "letter to Sam", "for John Smith", "from Mary" */
+    s=s.replace(new RegExp('\\b(Dear|dear|to|for|from|with|ask|tell|email|call)\\s+'+NAME_TOKEN+'(?:\\s+'+NAME_TOKEN+'){0,2}','g'),'$1 [name removed]');
+    /* capitalized name sequences anywhere: John Smith, Mary Ann Lee */
+    s=s.replace(new RegExp('\\b'+NAME_TOKEN+'(?:\\s+'+NAME_TOKEN+'){1,2}\\b','g'),'[name removed]');
+    kept.forEach(function(p,i){s=s.split('\u0001'+i+'\u0002').join(p);});
+    return s;
+  }
   function scrubText(text){
     var s=String(text||'');
     s=s.replace(/[A-Za-z0-9._%+-]+@[A-Za-z0-9.-]+\.[A-Za-z]{2,}/g,'[email removed]');
@@ -24,18 +56,30 @@
     s=s.replace(/\b\d{4}-\d{2}-\d{2}\b/g,'[date removed]');
     s=s.replace(/\b(?:january|february|march|april|may|june|july|august|september|october|november|december)\s+\d{1,2}(?:st|nd|rd|th)?(?:,?\s*\d{4})?/gi,'[date removed]');
     s=s.replace(/\b\d{1,2}\/\d{1,2}\/\d{2,4}\b/g,'[date removed]');
+    s=scrubNames(s);
     s=s.replace(/\b\d{5}(?:-\d{4})?\b/g,'[number removed]');
     s=s.replace(/\b\d{4,}\b/g,'[number removed]');
     return s;
   }
+  function stemWord(w){
+    if(/ies$/.test(w)&&w.length>4)return w.replace(/ies$/,'y');
+    if(/oes$/.test(w))return w.replace(/oes$/,'o');
+    if(/(sses|xes|zes|ches|shes)$/.test(w))return w.replace(/es$/,'');
+    return w.replace(/s$/,'');
+  }
   function scrubKeywords(text){
     var s=scrubText(text);
-    /* drop capitalized name sequences (not sentence-initial single word kept lowercase check) */
-    s=s.replace(/\b[A-Z][a-z]+\s+[A-Z][a-z]+(?:\s+[A-Z][a-z]+)?\b/g,' ');
-    var words=s.toLowerCase().replace(/\[.*?removed\]/g,' ').split(/[^a-z]+/).filter(function(w){
-      return w.length>=3&&!STOP[w]&&!/^(landlord|tenant|neighbor|address|street|phone|email|name|wife|husband|mother|father|son|daughter|removed)$/.test(w);
-    });
-    var seen={},out=[];words.forEach(function(w){var k=w.replace(/s$/,'');if(!seen[k]){seen[k]=1;out.push(k);}});
+    var tokens=s.toLowerCase().replace(/\[.*?removed\]/g,' ').split(/[^a-z]+/).filter(Boolean);
+    var words=[];
+    for(var i=0;i<tokens.length;i++){
+      var w=tokens[i];
+      if(FIRST_NAMES[w]){ /* drop first name + adjacent surname token */
+        if(i+1<tokens.length&&!STOP[tokens[i+1]]&&tokens[i+1].length>=3)i++;
+        continue;
+      }
+      if(w.length>=3&&!STOP[w]&&!/^(landlord|tenant|neighbor|address|street|phone|email|name|wife|husband|mother|father|son|daughter|removed|his|her|their)$/.test(w))words.push(w);
+    }
+    var seen={},out=[];words.forEach(function(w){var k=stemWord(w);if(!seen[k]){seen[k]=1;out.push(k);}});
     return out.slice(0,8);
   }
   var OUTBOUND=[
@@ -656,14 +700,63 @@
     return{steps:steps,ok:steps.every(function(s){return s.ok;}),package:pkg,zip:zip,deployed:false};
   }
 
+  /* ---------- clear ALL local data (checker round 2) ----------
+     "Clear session history" only ever cleared history+brain+metrics.
+     Clear-all removes EVERY Singularity-owned key on this device:
+     history, brain state, metrics, QA patch keys for all AIs,
+     persisted capabilities, cloud daily counter, theme, and every
+     compartment memory (cmp-*). Other sites'/projects' keys on the
+     same origin are left untouched. */
+  var LOCAL_KEY_PREFIXES=['sing2-','singularity-v2-','cmp-'];
+  var LOCAL_DATA_KEYS=['singularity-v2-history','sing2-brain-state-v2','sing2-first-task-metrics-v1',
+    'sing2-capabilities-v2','sing2-cloud-limit','singularity-v2-theme'];
+  function storageKeys(storage){
+    var keys=[];
+    if(!storage)return keys;
+    if(typeof storage.length==='number'&&typeof storage.key==='function'){
+      for(var i=0;i<storage.length;i++){var k=storage.key(i);if(k)keys.push(k);}
+    }else if(storage._m){keys=Object.keys(storage._m);}
+    return keys;
+  }
+  function isLocalDataKey(k){
+    return LOCAL_DATA_KEYS.indexOf(k)>=0||LOCAL_KEY_PREFIXES.some(function(p){return k.indexOf(p)===0;});
+  }
+  function clearAllLocalData(storage){
+    var removed=[];
+    storageKeys(storage).forEach(function(k){
+      if(isLocalDataKey(k)){try{storage.removeItem(k);removed.push(k);}catch(e){}}
+    });
+    /* known keys that may exist but not enumerate in some shims */
+    LOCAL_DATA_KEYS.forEach(function(k){
+      if(removed.indexOf(k)<0){try{if(storage&&storage.getItem(k)!=null){storage.removeItem(k);removed.push(k);}}catch(e){}}
+    });
+    return{ok:true,removed:removed.sort(),count:removed.length,
+      scope:'history, brain state, metrics, Q&A patch keys (all AIs), persisted capabilities, cloud daily counter, theme, compartment memories (cmp-*)',
+      note:'Only Singularity-owned keys (sing2-*, singularity-v2-*, cmp-*) on this device/browser profile were removed. Other sites and other devices are untouched. localStorage was never encrypted.'};
+  }
+  /* ---------- first-task metrics: completed ONLY on task success ---------- */
+  var TASK_SUCCESS_KINDS={artifact:1,math:1,draft:1,qa:1,'qa-generated':1,answer:1,summary:1,translate:1,creative:1};
+  function isTaskSuccess(res){
+    if(!res||res.ok===false)return false;
+    if(res.kind==='artifact'){
+      /* built artifact counts only when its purpose tests passed, when known */
+      if(res.artifact&&res.artifact.status&&typeof res.artifact.status.tested==='boolean')
+        return res.artifact.status.tested===true;
+      return true;
+    }
+    return !!TASK_SUCCESS_KINDS[res.kind];
+  }
+
   var api={slug:slug,hash:hash,escapeHtml:escapeHtml,scrubText:scrubText,scrubKeywords:scrubKeywords,
+    clearAllLocalData:clearAllLocalData,isLocalDataKey:isLocalDataKey,LOCAL_DATA_KEYS:LOCAL_DATA_KEYS,
+    LOCAL_KEY_PREFIXES:LOCAL_KEY_PREFIXES,isTaskSuccess:isTaskSuccess,
     OUTBOUND:OUTBOUND,treatUntrusted:treatUntrusted,validateSchema:validateSchema,
     memStorage:memStorage,createDispatcher:createDispatcher,createGeneratorCap:createGeneratorCap,
     recursivePermanent:recursivePermanent,crc32:crc32,zipStore:zipStore,unzipStore:unzipStore,
     classify:classify,buildSubjectPackage:buildSubjectPackage,runArtifactTests:runArtifactTests,
     loadPackageApi:loadPackageApi,packageZip:packageZip,createAdapter2:createAdapter2,
     workspaceOp:workspaceOp,lifecycle:lifecycle,SAMPLE_RECORDS:SAMPLE_RECORDS,STORE_KEY:STORE_KEY,
-    PRIVACY_STATEMENT:'Stored on this device in localStorage, which is NOT encrypted — anyone with access to this browser profile can read it. Clear history wipes it. Outbound requests are listed in the Round 2 report; only scrubbed topic keywords ever leave for public lookups.'};
+    PRIVACY_STATEMENT:'Stored on this device in localStorage, which is NOT encrypted — anyone with access to this browser profile can read it. Clear session history wipes the thread; Clear ALL wipes every Singularity key (history, brain, metrics, Q&A patches, persisted capabilities, cloud counter, compartment memories). Outbound requests are listed in the Round 2 report; only scrubbed topic keywords ever leave for public lookups.'};
   if(typeof module!=='undefined'&&module.exports)module.exports=api;
   root.SingularityRound2=api;
 })(typeof window!=='undefined'?window:globalThis);

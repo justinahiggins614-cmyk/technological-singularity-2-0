@@ -19,11 +19,21 @@
     var stem=function(w){return w.replace(/s$/,'');};
     if(stem(a)===stem(b))return 0.95;
     var tol=a.length>=8?2:a.length>=4?1:0;
-    if(tol&&Math.abs(a.length-b.length)<=tol&&lev(a,b)<=tol)return 0.8;
+    if(tol&&Math.abs(a.length-b.length)<=tol&&lev(a,b)<=tol)return 0.9;
+    /* typo'd long word sharing a solid prefix: privcy ~ private/privacy,
+       gardn ~ garden is lev-1 above; this covers dropped-letter forms */
+    if(a.length>=5&&b.length>=5){
+      var p=0;while(p<Math.min(a.length,b.length)&&a[p]===b[p])p++;
+      if(p>=4&&lev(a,b)<=3)return 0.85;
+    }
     return 0;
   }
   function scoreEntry(entry,query){
     var q=norm(query),qt=tokens(query);
+    /* exact/variant match counts even when every word is a stopword
+       ("what can you do" has no topic tokens but is a real own-question) */
+    var exactForms=[entry.question].concat(entry.variants||[]);
+    for(var i=0;i<exactForms.length;i++)if(norm(exactForms[i])===q&&q)return 1;
     if(!qt.length)return 0;
     var forms=[{t:entry.question,w:1}]
       .concat((entry.variants||[]).map(function(v){return{t:v,w:0.98};}))
@@ -59,7 +69,35 @@
     });
     return best&&best.score>=threshold?best:null;
   }
-  var api={lookup:lookup,scoreEntry:scoreEntry,norm:norm,tokens:tokens,lev:lev};
+  /* Routing (checker round 2): Q&A lookup runs BEFORE generic
+     what/about/who/help catch-alls and engage/unknown fallbacks.
+     Direct math and direct build/draft orders still run first — they
+     do the work instead of describing it. Typo build verbs count. */
+  function isDirectMathOrBuild(query){
+    var q=String(query||'').trim(),t=norm(q);
+    if(!t)return false;
+    /* math: bare expression, percent-of, conversion, solve */
+    var rawT=q.toLowerCase();
+    if(/^[0-9\s+\-*/().%x^]+$/.test(rawT)&&/\d/.test(rawT)&&/[+\-*/x^%]/.test(rawT))return true;
+    if(/\d\s*%\s*of\s*\d/.test(rawT))return true;
+    if(/^(what is|whats|calculate|compute|solve|how much is)\s+[0-9]/.test(t))return true;
+    if(/\bconvert\b.*\d|\d\s*(km|miles?|kg|lb|lbs|celsius|fahrenheit|meters?|feet|liters?|gallons?)\s+(to|in)\b/.test(t))return true;
+    if(/\bsolve\b.*[=x]/.test(t)&&/\d/.test(t))return true;
+    /* direct build order (incl. typo verbs bild/buld/mak/creat) */
+    if(/^(make|build|create|generate|design|bild|buld|biuld|buid|mak|creat|genrate)\b/.test(t)&&
+       !/^(make|build|create) (it|that) (better|simpler)/.test(t))return true;
+    if(/\bi need an?\b.*\b(tool|calculat|checklist|converter|timer|tracker|planner)\b/.test(t))return true;
+    /* direct draft/write work */
+    if(/^(draft|write|compose)\b.*\b(letter|email|plan|list)\b/.test(t))return true;
+    return false;
+  }
+  function lookupBeforeFallback(entries,query){
+    if(isDirectMathOrBuild(query))return{direct:true,hit:null};
+    var hit=lookup(entries,query);
+    return{direct:false,hit:hit};
+  }
+  var api={lookup:lookup,scoreEntry:scoreEntry,norm:norm,tokens:tokens,lev:lev,
+    isDirectMathOrBuild:isDirectMathOrBuild,lookupBeforeFallback:lookupBeforeFallback};
   if(typeof module!=='undefined'&&module.exports)module.exports=api;
   root.QALookup=api;
 })(typeof window!=='undefined'?window:globalThis);

@@ -109,7 +109,7 @@
         bump();
         var f = opts.fetchImpl || (typeof fetch !== 'undefined' ? fetch : null);
         if (!f) return Promise.resolve({ ok: true, via: 'local-fallback', text: localReply(text), note: 'offline; local brain answered' });
-        return f(endpoint, { method: 'POST', headers: { 'content-type': 'application/json' }, body: JSON.stringify({ message: text }) })
+        return f(endpoint, { method: 'POST', headers: { 'content-type': 'application/json' }, body: JSON.stringify({ message: (root.SingularityRound2 && root.SingularityRound2.scrubText) ? root.SingularityRound2.scrubText(text) : String(text).replace(/[A-Za-z0-9._%+-]+@[A-Za-z0-9.-]+\.[A-Za-z]{2,}/g, '[email removed]').replace(/\b(my name is|name is|call me)\s+[A-Za-z][a-z]+(?:\s+(?!(?:and|about|from|in|on|at|the)\b)[A-Za-z][a-z]+){0,2}/gi, '$1 [name removed]').replace(/\b[A-Z][a-z]+(?:\s+[A-Z][a-z]+){1,2}\b/g, '[name removed]') }) })
           .then(function (r) { if (r.status === 429) return { ok: false, via: 'cloud', limited: true, text: 'Daily cloud limit reached, resets tomorrow, local brain still working.', fallback: localReply(text) }; return r.json(); })
           .then(function (d) { return d && d.text ? { ok: true, via: 'cloud', text: d.text } : d; })
           .catch(function () { return { ok: true, via: 'local-fallback', text: localReply(text), note: 'cloud unreachable; local brain answered' }; });
