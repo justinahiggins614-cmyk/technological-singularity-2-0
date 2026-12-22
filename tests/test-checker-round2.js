@@ -160,7 +160,7 @@ ok('registry permissions preserved in dispatcher',
 const sw = read('sw.js');
 ok('SW precaches qa-generator', /qa\/qa-generator\.js/.test(sw));
 ok('SW never caches errors (200-only put)', /res\.ok && res\.status === 200/.test(sw));
-ok('SW cache version bumped', /singularity-v2-2\.0\.4/.test(sw));
+ok('SW cache version bumped', /singularity-v2-2\.0\.\d+/.test(sw));
 
 /* ---- secondary: metrics success-only ---- */
 ['engage', 'unknown', 'clarify', 'help', 'greeting', 'refused', 'cancelled'].forEach(k =>

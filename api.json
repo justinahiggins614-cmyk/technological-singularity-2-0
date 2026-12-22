@@ -44,7 +44,7 @@
     "registry_entries": 150,
     "registry_unique_slugs": 145,
     "registry_note": "150 entries = 145 unique slugs; 5 package entries duplicate live compartments (batch1); 45 live / 105 package",
-    "live": 43,
+    "live": 45,
     "package": 105,
     "final_report": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/completion/FINAL-REPORT.txt",
     "signature_seed": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/completion/SIGNATURE-SEED.txt",
