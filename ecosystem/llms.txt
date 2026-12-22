@@ -6,7 +6,7 @@ Master Singularity classic: https://justinahiggins614-cmyk.github.io/technologic
 Registry: https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/ecosystem/ecosystem.json
 API: https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/ecosystem/api.json
 Accessible: https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/ecosystem/accessible.txt
-43 members live: 37 customized 2.0 homes here + 6 existing 2.0 linked direct.
+43 members live: 37 customized 2.0 homes here + 6 existing 2.0 linked direct. Container registry: 150 entries, 145 unique slugs, 45 live (43 ecosystem + Signature Generator + Signature AI) / 105 package.
 Sections: Universal Generators, Apps, Tools, Labs, Websites, Databases, AI Databases, AI Models, Calculators, Patents / Specs.
 ELF 2.0 is the featured legal-only compartment. Classic sites untouched.
 Catalog referenced (verified snapshot 2026-12-21): 88,336 databases / 92,247 websites / 15,215,211 records; per-database pages shard-pending, not labeled serving.

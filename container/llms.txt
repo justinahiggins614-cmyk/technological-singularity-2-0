@@ -1,6 +1,6 @@
 # Singularity 2.0 Container
 By Anonymous of Peace. Free to use.
-State: LIVE — rollout 2026-12-21. 43 live, 105 built deploying in rollout waves.
+State: LIVE — rollout 2026-12-21. 45 live (43 ecosystem members + Signature Generator + Signature AI), 105 built deploying in rollout waves.
 Front door: https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/container/
 Registry: registry/index.json (sharded, 5,000/shard, capacity 92,247, lazy-loaded)
 Schema: registry.schema.json

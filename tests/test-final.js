@@ -12,9 +12,9 @@ t('F4 no privacy absolutes',!idx.includes('questions never leave')&&!idx.include
 t('F7 distinct qa',idx.includes('701 distinct'));
 t('F9 freeToUse',rd('site-config.json').includes('"freeToUse": true')&&!rd('site-config.json').includes('freeForever'));
 t('completion index',fs.existsSync('completion/index.html'));
-t('F5 canonical note',rd('ecosystem/index.html').includes('Canonical count: 43'));
+t('F5 canonical note',rd('ecosystem/index.html').includes('Canonical ecosystem count: 43'));
 t('F6 llama note current snapshot',rd('ecosystem/index.html').includes('Llama flagship page now carries the current snapshot counts (88,336')&&!rd('ecosystem/index.html').includes('older snapshot'));
-t('F3 unique api',JSON.parse(rd('api.json')).counts?.registry_unique_slugs===143||rd('api.json').includes('"registry_unique_slugs": 143'));
+t('F3 unique api',JSON.parse(rd('api.json')).counts?.registry_unique_slugs===145||rd('api.json').includes('"registry_unique_slugs": 145'));
 const spec=rd('completion/SIGNATURE-SEED.txt');
 for(const seed of ['signature-seed-v1','cat','garden planner','ELF','Singularity 2.0']){
  const h=crypto.createHash('sha256').update('Anonymous of Peace|'+seed).digest('hex');

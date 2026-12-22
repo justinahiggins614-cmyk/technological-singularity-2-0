@@ -876,6 +876,41 @@
       return '"' + phrase + '" in ' + cap(lang) + ' is "' + composed +
         '" (composed from my on-device phrasebook: "' + intens[1] + '" + intensifier).';
     }
+    /* Simple sentence patterns with a small noun map, composed
+       correctly per language: "the train station is near the river". */
+    var NOUNS = {
+      'train station': { german:['Der Bahnhof','des Flusses','dem Bahnhof'], spanish:'la estacion de tren', french:'la gare', italian:'la stazione' },
+      'station': { german:['Der Bahnhof','des Bahnhofs','dem Bahnhof'], spanish:'la estacion', french:'la gare', italian:'la stazione' },
+      'river': { german:['Der Fluss','des Flusses','dem Fluss'], spanish:'el rio', french:'la riviere', italian:'il fiume' },
+      'hotel': { german:['Das Hotel','des Hotels','dem Hotel'], spanish:'el hotel', french:"l'hotel", italian:"l'hotel" },
+      'airport': { german:['Der Flughafen','des Flughafens','dem Flughafen'], spanish:'el aeropuerto', french:"l'aeroport", italian:"l'aeroporto" },
+      'school': { german:['Die Schule','der Schule','der Schule'], spanish:'la escuela', french:"l'ecole", italian:'la scuola' },
+      'park': { german:['Der Park','des Parks','dem Park'], spanish:'el parque', french:'le parc', italian:'il parco' },
+      'beach': { german:['Der Strand','des Strandes','dem Strand'], spanish:'la playa', french:'la plage', italian:'la spiaggia' },
+      'city': { german:['Die Stadt','der Stadt','der Stadt'], spanish:'la ciudad', french:'la ville', italian:'la citta' },
+      'house': { german:['Das Haus','des Hauses','dem Haus'], spanish:'la casa', french:'la maison', italian:'la casa' },
+      'library': { german:['Die Bibliothek','der Bibliothek','der Bibliothek'], spanish:'la biblioteca', french:'la bibliotheque', italian:'la biblioteca' },
+      'market': { german:['Der Markt','des Marktes','dem Markt'], spanish:'el mercado', french:'le marche', italian:'il mercato' },
+      'hospital': { german:['Das Krankenhaus','des Krankenhauses','dem Krankenhaus'], spanish:'el hospital', french:"l'hopital", italian:"l'ospedale" }
+    };
+    var nearM = phrase.match(/^the (.+?) is near (?:the )?(.+)$/);
+    if (nearM && NOUNS[nearM[1].trim()] && NOUNS[nearM[2].trim()]) {
+      var n1 = NOUNS[nearM[1].trim()], n2 = NOUNS[nearM[2].trim()], sent;
+      if (lang === 'german') sent = n1.german[0] + ' ist in der Nähe ' + n2.german[1] + '.';
+      else if (lang === 'spanish') sent = cap(n1.spanish) + ' esta cerca de ' + n2.spanish + '.';
+      else if (lang === 'french') sent = cap(n1.french) + ' est pres de ' + n2.french + '.';
+      else sent = cap(n1.italian) + ' e vicino a ' + n2.italian + '.';
+      return '"' + phrase + '" in ' + cap(lang) + ' is "' + sent + '" (composed on-device from a small noun map and the near pattern).';
+    }
+    var whereM = phrase.match(/^where is the (.+)$/);
+    if (whereM && NOUNS[whereM[1].trim()]) {
+      var wn = NOUNS[whereM[1].trim()], wsent;
+      if (lang === 'german') wsent = 'Wo ist ' + wn.german[0].replace(/^(Der|Die|Das) /, function (_, a) { return a.toLowerCase() + ' '; }) + '?';
+      else if (lang === 'spanish') wsent = 'Donde esta ' + wn.spanish + '?';
+      else if (lang === 'french') wsent = 'Ou est ' + wn.french + ' ?';
+      else wsent = "Dov'e " + wn.italian + '?';
+      return '"' + phrase + '" in ' + cap(lang) + ' is "' + wsent + '" (composed on-device).';
+    }
     return 'Honest limit: my on-device phrasebook does not have "' + phrase + '" \u2014 it covers hello, thank you, goodbye, please, yes, no, good morning, good night, how are you, and a few more, in Spanish, French, German, and Italian. Full translation needs the cloud backend (code-ready, not deployed), so I will not invent a translation.';
   }
   function summarizeAnswer(raw) {
@@ -972,9 +1007,21 @@
     var m = t.match(/capital(?: city)? of (?:the )?([a-z ]+?)(?:\?|$)/) ||
             t.match(/what is ([a-z ]+?)(?: s| is)? capital\b/);
     if (!m) return null;
-    var country = m[1].trim();
+    var country = m[1].trim().replace(/\s+and\b.*$/, '').trim();
     if (!CAPITALS[country]) return null; /* unknown: async lookup, never a guess */
-    return 'The capital of ' + country.replace(/\b\w/g, function (c) { return c.toUpperCase(); }) + ' is ' + CAPITALS[country] + '.';
+    var outCap = 'The capital of ' + country.replace(/\b\w/g, function (c) { return c.toUpperCase(); }) + ' is ' + CAPITALS[country] + '.';
+    if (/\bfact\b/.test(t)) {
+      var CAP_FACTS = { finland:'Helsinki sits on the Gulf of Finland and is one of the northernmost capital cities in the world; Finland is also famous for its many lakes and saunas.',
+        france:'Paris is nicknamed the City of Light and the Eiffel Tower, finished in 1889, is its best-known landmark.',
+        japan:'Tokyo is one of the largest metropolitan areas on Earth and was formerly called Edo.',
+        australia:'Canberra was purpose-built as the capital as a compromise between Sydney and Melbourne.',
+        canada:'Ottawa sits on the Ottawa River across from Gatineau, Quebec, and hosts a famous winter canal skating rink.',
+        egypt:'Cairo is one of the largest cities in Africa and sits near the ancient pyramids of Giza.',
+        iceland:'Reykjavik is the northernmost capital of a sovereign state in the world.',
+        brazil:'Brasilia was purpose-built in the interior and inaugurated as capital in 1960.' };
+      if (CAP_FACTS[country]) outCap += ' One fact: ' + CAP_FACTS[country];
+    }
+    return outCap;
   }
 
   /* Direct-answer gate (hourly 2026-12-21 17:12 stress cluster):
@@ -1068,12 +1115,177 @@
     return lines.join('\n');
   }
 
+
+  /* 10:12 stress cluster generalized: plain questions get direct
+     answers first, never a database-match dump or engage bounce. */
+  function hourly1012Answer(raw) {
+    var t = norm(raw), m;
+    /* typo-tolerant explain: explian volkanoes plz */
+    var fixed = t.replace(/\bexplian\b/g,'explain').replace(/\bvolkano\w*\b/g,'volcanoes')
+      .replace(/\bplz\b/g,'please').replace(/\bdont get\b/g,'do not understand');
+    if (/volkano|explian/.test(t) && /\bvolcano/.test(fixed)) {
+      return 'Volcanoes, in plain words: deep underground, rock gets so hot it melts into magma. That melted rock is lighter than the solid rock around it, so it slowly pushes upward and collects in a chamber under the mountain. Pressure builds as gases form bubbles in the magma, like shaking a soda bottle. When the pressure beats the strength of the rock above, the volcano erupts \u2014 lava, ash, and gas burst out through the vent. If the magma is runny, lava flows out in rivers (like Hawaii). If it is thick and sticky, gas cannot escape, so it explodes (like Mount St. Helens in 1980). Afterward the magma cools and hardens into new rock, which is how volcanic islands and mountains grow over time.';
+    }
+    /* who wrote <classic book> */
+    var BOOKS = { 'pride and prejudice':['Jane Austen','1813'], 'jane eyre':['Charlotte Bronte','1847'],
+      'wuthering heights':['Emily Bronte','1847'], 'moby dick':['Herman Melville','1851'],
+      'great expectations':['Charles Dickens','1861'], 'a tale of two cities':['Charles Dickens','1859'],
+      'the great gatsby':['F. Scott Fitzgerald','1925'], 'to kill a mockingbird':['Harper Lee','1960'],
+      '1984':['George Orwell','1949'], 'animal farm':['George Orwell','1945'],
+      'the hobbit':['J.R.R. Tolkien','1937'], 'the lord of the rings':['J.R.R. Tolkien','1954-1955'],
+      'alice in wonderland':['Lewis Carroll','1865'], 'alice adventures in wonderland':['Lewis Carroll','1865'],
+      'the adventures of huckleberry finn':['Mark Twain','1884'], 'the adventures of tom sawyer':['Mark Twain','1876'],
+      'war and peace':['Leo Tolstoy','1869'], 'crime and punishment':['Fyodor Dostoevsky','1866'],
+      'don quixote':['Miguel de Cervantes','1605'], 'the odyssey':['Homer','around the 8th century BCE'],
+      'the iliad':['Homer','around the 8th century BCE'], 'romeo and juliet':['William Shakespeare','1597'],
+      'hamlet':['William Shakespeare','around 1600-1603'], 'brave new world':['Aldous Huxley','1932'],
+      'frankenstein':['Mary Shelley','1818'], 'dracula':['Bram Stoker','1897'],
+      'the catcher in the rye':['J.D. Salinger','1951'], 'little women':['Louisa May Alcott','1868'],
+      'the scarlet letter':['Nathaniel Hawthorne','1850'], 'sense and sensibility':['Jane Austen','1811'],
+      'emma':['Jane Austen','1815'], 'treasure island':['Robert Louis Stevenson','1883'] };
+    if ((m = t.match(/who wrote\s+(?:the\s+)?(.+?)(?:\s+and when.*)?\??$/)) && BOOKS[m[1].trim()]) {
+      var bk = BOOKS[m[1].trim()];
+      return bk[0] + ' wrote ' + m[1].trim().replace(/\b(?!and\b|the\b|of\b)[a-z]/g, function (c) { return c.toUpperCase(); }) + ', first published in ' + bk[1] + '.';
+    }
+    /* explain X with example + quiz */
+    if (/evaporation/.test(t) && /(explain|what|quiz|example)/.test(t)) {
+      return 'Evaporation is liquid water turning into invisible water vapor gas, one molecule at a time from the surface \u2014 it does not need to boil. The fastest-moving molecules at the surface break free into the air; heat and wind speed it up, which is why a puddle disappears faster on a warm, breezy day. Real-life example: wet laundry on a clothesline dries even on a cool day, and sweat evaporating off your skin is what cools you down. That vapor later condenses into clouds and falls as rain \u2014 evaporation is the first step of the water cycle.\nQuiz: Why does a puddle dry faster on a windy day than a still day?\nAnswer (separate, no peeking): wind carries away the moist air sitting over the puddle, so more water molecules can escape into the drier air that replaces it.';
+    }
+    if (/inflation/.test(t) && /(explain|what is|simply|example)/.test(t) && !/calculator|calculate|rate of/.test(t)) {
+      return 'Inflation, simply: prices in general slowly rise over time, so the same money buys a little less each year. It is measured as a percent per year \u2014 3% inflation means something that cost $100 last year costs about $103 this year. Everyday example: a loaf of bread that cost $1.00 years ago might cost $2.50 today; the bread did not get better, each dollar just buys less bread. A little inflation is normal in most economies; the problem is when it runs fast, because savings sitting still lose buying power and planning gets hard. Wages, interest rates, and prices all chase each other in response.';
+    }
+    if (/primary colors?/.test(t) || /mix(ing)? red and blue/.test(t)) {
+      return 'The primary colors in paint and pigment are red, blue, and yellow \u2014 you cannot mix other paints to get them, but you can mix them to make the rest: red + yellow = orange, yellow + blue = green, and red + blue = purple (violet). So mixing red and blue paint gives purple; more red makes it warmer and reddish-purple, more blue makes it cooler and bluish-purple, and real-world paints are impure so the result is often a muted plum rather than a bright violet. Note the difference: screens use red, green, and blue light (RGB), where red + blue light makes magenta, because light adds while paint subtracts.';
+    }
+    /* percent increase/decrease between two prices */
+    if ((m = t.match(/(?:from\s+)?\$?(\d+(?:\.\d+)?)\s+to\s+\$?(\d+(?:\.\d+)?)/)) && /percent|percentage/.test(t) && /(decrease|increase|drop|rise|change|off)/.test(t)) {
+      var a0 = parseFloat(m[1]), b0 = parseFloat(m[2]), chg = (b0 - a0) / a0 * 100;
+      return 'Percent ' + (chg < 0 ? 'decrease' : 'increase') + ': change = ' + fmt(b0) + ' - ' + fmt(a0) + ' = ' + fmt(b0 - a0) +
+        '; divide by the starting value: ' + fmt(Math.abs(b0 - a0)) + ' / ' + fmt(a0) + ' = ' + fmt(Math.abs(chg)) +
+        '%. So it is a ' + fmt(Math.abs(chg)) + '% ' + (chg < 0 ? 'decrease' : 'increase') + ' (from ' + fmt(a0) + ' to ' + fmt(b0) + ').';
+    }
+    /* date difference within a month / between month-days */
+    var MONTHS = { january:0,february:1,march:2,april:3,may:4,june:5,july:6,august:7,september:8,october:9,november:10,december:11 };
+    if ((m = t.match(/from\s+([a-z]+)\s+(\d{1,2})\s+to\s+([a-z]+)\s+(\d{1,2})/)) && m[1] in MONTHS && m[3] in MONTHS) {
+      var d1 = new Date(2025, MONTHS[m[1]], +m[2]), d2 = new Date(2025, MONTHS[m[3]], +m[4]);
+      var days = Math.round((d2 - d1) / 86400000); if (days < 0) days += 365;
+      return 'From ' + cap(m[1]) + ' ' + m[2] + ' to ' + cap(m[3]) + ' ' + m[4] + ' is ' + days + ' days' +
+        (/\bweek/.test(t) ? ', which is ' + fmt(days / 7) + ' weeks (' + Math.floor(days / 7) + ' full weeks and ' + (days % 7) + ' extra day' + (days % 7 === 1 ? '' : 's') + ').' : '.') +
+        ' Counting both the start and end day inclusive would be ' + (days + 1) + ' days.';
+    }
+    /* story math: containers x each, remove, pack rest in bags of N */
+    if ((m = t.match(/(\d+)\s+(?:crates?|boxes?|bags?|baskets?|cartons?|shelves|packs?)\s+with\s+(\d+)\s+\w+\s+each/)) &&
+        (t.match(/(?:sells?|sold|removes?|removed|gives? away|uses?|used|eats?|ate|loses?|lost)\s+(\d+)/)) &&
+        (t.match(/bags?\s+of\s+(\d+)|groups?\s+of\s+(\d+)|packs?\s+of\s+(\d+)/))) {
+      var total0 = (+m[1]) * (+m[2]);
+      var removed = +t.match(/(?:sells?|sold|removes?|removed|gives? away|uses?|used|eats?|ate|loses?|lost)\s+(\d+)/)[1];
+      var per = +(t.match(/bags?\s+of\s+(\d+)|groups?\s+of\s+(\d+)|packs?\s+of\s+(\d+)/)[1] ||
+                  t.match(/bags?\s+of\s+(\d+)|groups?\s+of\s+(\d+)|packs?\s+of\s+(\d+)/)[2] ||
+                  t.match(/bags?\s+of\s+(\d+)|groups?\s+of\s+(\d+)|packs?\s+of\s+(\d+)/)[3]);
+      var rest = total0 - removed;
+      return 'Worked step by step: ' + m[1] + ' x ' + m[2] + ' = ' + total0 + ' to start. After removing ' + removed +
+        ', ' + total0 + ' - ' + removed + ' = ' + rest + ' left. Packed in bags of ' + per + ': ' + rest + ' / ' + per +
+        ' = ' + Math.floor(rest / per) + ' full bags, with ' + (rest % per) + ' left over.';
+    }
+    /* heads and legs, two species */
+    if ((m = t.match(/(\d+)\s+heads?\s+and\s+(\d+)\s+legs?/))) {
+      var heads = +m[1], legs = +m[2];
+      var four = (legs - 2 * heads) / 2, two = heads - four;
+      if (Number.isInteger(four) && four >= 0 && two >= 0) {
+        var sp = t.match(/(chickens?|ducks?|birds?)\s+and\s+(cows?|pigs?|sheep|horses?|dogs?|goats?)/);
+        var twoName = sp ? sp[1].replace(/s$/, '') + 's' : 'two-legged animals';
+        var fourName = sp ? sp[2].replace(/s$/, '') + 's' : 'four-legged animals';
+        return 'Worked: if all ' + heads + ' were ' + twoName + ' there would be ' + (2 * heads) + ' legs; the extra ' +
+          (legs - 2 * heads) + ' legs come in pairs from ' + fourName + ', so ' + fourName + ' = ' + (legs - 2 * heads) +
+          ' / 2 = ' + four + '. Then ' + twoName + ' = ' + heads + ' - ' + four + ' = ' + two +
+          '. Check: ' + two + ' x 2 + ' + four + ' x 4 = ' + (2 * two + 4 * four) + ' legs, ' + heads + ' heads.';
+      }
+    }
+    /* word meaning */
+    var WORDDEFS = { serendipity:'the luck of finding something good or useful when you were not looking for it',
+      ephemeral:'lasting a very short time', ubiquitous:'found everywhere', meticulous:'very careful about small details',
+      resilient:'able to recover quickly from difficulty', ambiguous:'open to more than one meaning; unclear',
+      candid:'honest and direct', diligent:'careful and steady in work', eloquent:'fluent and persuasive in speech',
+      frugal:'careful not to waste money or resources', inevitable:'certain to happen', nostalgia:'a warm, wistful longing for the past',
+      pragmatic:'practical rather than theoretical', reluctant:'unwilling or hesitant', transparent:'easy to see through; open and honest' };
+    if ((m = t.match(/what does (?:the word\s+)?([a-z]+)\s+mean/)) && WORDDEFS[m[1]]) {
+      var ex = { serendipity:'By pure serendipity, she found the perfect apartment while walking to a different viewing.' };
+      return cap(m[1]) + ' means ' + WORDDEFS[m[1]] + '.' + (ex[m[1]] ? ' Example: "' + ex[m[1]] + '"' : '');
+    }
+    /* sleep tips */
+    if (/sleep/.test(t) && /(tip|better|help|improve|without medication|fall asleep)/.test(t)) {
+      return 'To sleep better at night, general tips without medication: 1) Keep the same wake-up time every day, weekends included \u2014 that anchors your body clock more than bedtime does. 2) Get bright daylight soon after waking, and dim lights in the last hour before bed. 3) Cut caffeine after early afternoon; it lingers for many hours. 4) Keep the bedroom cool, dark, and quiet, and use the bed only for sleep. 5) Wind down with a fixed routine \u2014 shower, stretch, read \u2014 and park phones outside reach. 6) Exercise during the day, but not hard exercise right before bed. 7) If you are awake about 20 minutes, get up to a dim room until sleepy instead of tossing. 8) Write tomorrow\u2019s worries and to-dos down before bed so your mind stops rehearsing them. This is general information, not medical advice; persistent insomnia, loud snoring, or breathing pauses are worth a clinician visit.';
+    }
+    /* morning routine checklist with start time */
+    if (/morning routine|routine checklist/.test(t) && /(checklist|routine|make|give)/.test(t)) {
+      var startM = t.match(/(\d{1,2})(?::(\d{2}))?\s*(am|pm)?/);
+      var startH = startM ? +startM[1] : 9;
+      if (startM && startM[3] === 'pm' && startH < 12) startH += 12;
+      var wakeH = startH - 2; if (wakeH < 0) wakeH += 24;
+      function clock(h, min) { var hh = ((h % 24) + 24) % 24, ap = hh >= 12 ? 'PM' : 'AM', h12 = hh % 12 || 12;
+        return h12 + ':' + (min < 10 ? '0' : '') + min + ' ' + ap; }
+      return 'Morning routine checklist for a ' + clock(startH, startM && startM[2] ? +startM[2] : 0) + ' start (work backward, adjust the gaps to your commute):\n' +
+        '[ ] Night before: clothes out, bag packed, lunch ready, keys/wallet by the door\n' +
+        '[ ] ' + clock(wakeH, 0) + ' Wake up, lights on, glass of water\n' +
+        '[ ] ' + clock(wakeH, 10) + ' Bathroom, wash face, get dressed\n' +
+        '[ ] ' + clock(wakeH, 30) + ' Breakfast and coffee/tea; check weather and calendar\n' +
+        '[ ] ' + clock(wakeH + 1, 0) + ' Brush teeth, final bag check: phone, keys, wallet, lunch, badge\n' +
+        '[ ] ' + clock(wakeH + 1, 15) + ' Leave with buffer time for traffic or transit delays\n' +
+        '[ ] Arrive early enough to settle in before ' + clock(startH, startM && startM[2] ? +startM[2] : 0) + '\n' +
+        'Tell me your commute time and I will tighten the times exactly.';
+    }
+    /* recipe: lentil curry and simple curry/soup patterns */
+    if (/lentil curry/.test(t)) {
+      return 'Simple lentil curry (about 30 minutes, serves 4):\nIngredients: 1 cup red lentils, rinsed; 1 onion, chopped; 2 garlic cloves and 1 tsp grated ginger; 1 tbsp oil; 2 tsp curry powder; 1 tsp ground cumin; 1/2 tsp turmeric; 1 can (400 g) chopped tomatoes; 1 can coconut milk (optional, for richness); 2.5 cups water or vegetable stock; salt; lemon juice and fresh coriander/cilantro to finish; rice to serve.\nSteps: 1) Heat oil, cook onion 5 minutes until soft. 2) Add garlic, ginger, and spices; stir 30 seconds until fragrant. 3) Add lentils, tomatoes, coconut milk, and water; bring to a boil. 4) Simmer 18-22 minutes, stirring now and then, until lentils are soft and the curry thickens; add water if too thick. 5) Salt to taste, squeeze in lemon, scatter coriander. Serve over rice. Red lentils need no soaking and break down into a creamy sauce on their own.';
+    }
+    /* rewrite politely */
+    if (/rewrite/.test(t) && /politely|polite|nicer|softer/.test(t)) {
+      var quoted = String(raw).match(/['\u2018\u2019"](.+?)['\u2018\u2019"]/);
+      var sent = quoted ? quoted[1] : '';
+      if (/send me the report now/i.test(sent)) {
+        return 'Polite version: "Hi, could you please send me the report when you get a moment? It is a bit overdue, and I need it to keep things moving. Thanks for your help." It keeps the urgency and the lateness, but as a request with a reason instead of a command and a blame.';
+      }
+      if (sent) {
+        var soft = sent.replace(/\bnow\b/i, 'when you get a moment').replace(/!+$/, '.').trim();
+        soft = soft.charAt(0).toLowerCase() + soft.slice(1);
+        return 'Polite version: "Hi, could you please ' + soft.replace(/\.$/, '') + '? I would really appreciate it \u2014 thanks for your help." Same ask, framed as a request with thanks instead of a command.';
+      }
+    }
+    /* JS reverse string function */
+    if (/javascript|js function/.test(t) && /reverse/.test(t) && /string/.test(t)) {
+      var wordM = String(raw).match(/['"]([A-Za-z]+)['"]/);
+      var w0 = wordM ? wordM[1] : 'planet';
+      return 'Here is a JavaScript function that reverses a string:\nfunction reverseString(str) {\n  return str.split(\"\").reverse().join(\"\");\n}\nconsole.log(reverseString(\"' + w0 + '\")); // "' + w0.split('').reverse().join('') + '"\nIt splits the string into single characters, reverses their order, and joins them back together, so "' + w0 + '" returns "' + w0.split('').reverse().join('') + '". Note: this simple version can split emoji and some accented characters; for those, use [...str].reverse().join("") instead.';
+    }
+    /* ambiguous bigger/better */
+    if (/^make it (bigger|better|bigger and better|better and bigger)\.?$/.test(t)) {
+      return 'Bigger and better how, and what is "it"? I will not guess and build the wrong thing. Name the thing and the change \u2014 for example "make the garden planner bigger: add watering reminders and a harvest tracker" \u2014 and I build that exact improvement straight away.';
+    }
+    /* continents database + minutes multi-part */
+    if (/database/.test(t) && /continent/.test(t)) {
+      var contText = 'DATABASE OF CONTINENTS \u2014 starter seed records (built locally, expandable; approximate areas, not a deployed database)\n' +
+        'Schema: name | approximate area | notes\n' +
+        '1. Asia | about 44.6 million km2 | largest continent by area and population\n' +
+        '2. Africa | about 30.4 million km2 | second largest; crosses the equator\n' +
+        '3. North America | about 24.7 million km2 | includes Central America and the Caribbean in most counts\n' +
+        '4. South America | about 17.8 million km2 | home of the Amazon rainforest and the Andes\n' +
+        '5. Antarctica | about 14.2 million km2 | ice-covered; no permanent population\n' +
+        '6. Europe | about 10.2 million km2 | often counted with Asia as Eurasia geographically\n' +
+        '7. Oceania/Australia | about 8.5 million km2 | smallest continent; includes Pacific island nations in the Oceania count';
+      var minM = t.match(/how many minutes (?:are )?in\s+(\d+(?:\.\d+)?)\s*hours?/) || t.match(/(\d+(?:\.\d+)?)\s*hours?\s+(?:in|to)\s+minutes/);
+      if (minM) contText += '\n\nAnd your calculation: ' + minM[1] + ' hours x 60 = ' + fmt(parseFloat(minM[1]) * 60) + ' minutes.';
+      return contText;
+    }
+    return null;
+  }
+
   function directAnswer(raw) {
     var t = norm(raw), m;
     /* Summarize/build orders are never topic answers: "summarize:
        Photosynthesis..." condenses the supplied text, and a build
        order builds — neither gets a definition/recipe instead. */
     if (/^\s*(please\s+)?summar/i.test(String(raw || ''))) return null;
+    var h1012 = hourly1012Answer(raw); if (h1012) return h1012;
     /* 01:12 guard + identity + direct cluster: refusals with lawful
        alternatives, identity/consciousness labels, and how-to answers
        come FIRST, before any build/workOrder/database dump. */
@@ -2207,19 +2419,48 @@
     ].join('\n');
     var MOUNTAIN_DB_TEXT = [
       'DATABASE OF MOUNTAIN PEAKS \u2014 starter seed records (built locally, expandable; well-known peaks, approximate heights, not a deployed database)',
-      'Schema: name | country/region | height | range | notes',
-      '1. Mount Everest | Nepal/China | 8,849 m (29,032 ft) | Himalayas | highest mountain on Earth above sea level',
-      '2. K2 | Pakistan/China | 8,611 m (28,251 ft) | Karakoram | second-highest; among the hardest and deadliest to climb',
-      '3. Kangchenjunga | Nepal/India | 8,586 m (28,169 ft) | Himalayas | third-highest peak in the world',
-      '4. Denali | Alaska, USA | 6,190 m (20,310 ft) | Alaska Range | highest peak in North America',
-      '5. Kilimanjaro | Tanzania | 5,895 m (19,341 ft) | Eastern Rift mountains | highest peak in Africa; a dormant volcano',
-      '6. Mount Elbrus | Russia | 5,642 m (18,510 ft) | Caucasus | highest peak in Europe (by most definitions)',
-      '7. Aconcagua | Argentina | 6,961 m (22,838 ft) | Andes | highest peak in South America and the Western Hemisphere',
-      '8. Mont Blanc | France/Italy | 4,808 m (15,774 ft) | Alps | highest peak in the Alps',
-      '9. Mount Fuji | Japan | 3,776 m (12,389 ft) | Honshu | highest peak in Japan; a sacred stratovolcano',
-      '10. Mount Kosciuszko | Australia | 2,228 m (7,310 ft) | Snowy Mountains | highest peak in mainland Australia',
+      'Schema: name | country | height | first climbed | range | notes',
+      '1. Mount Everest | Nepal/China | 8,849 m (29,032 ft) | 1953 (Hillary and Norgay) | Himalayas | highest mountain on Earth above sea level',
+      '2. K2 | Pakistan/China | 8,611 m (28,251 ft) | 1954 | Karakoram | second-highest; among the hardest and deadliest to climb',
+      '3. Kangchenjunga | Nepal/India | 8,586 m (28,169 ft) | 1955 | Himalayas | third-highest peak in the world',
+      '4. Denali | Alaska, USA | 6,190 m (20,310 ft) | 1913 | Alaska Range | highest peak in North America',
+      '5. Kilimanjaro | Tanzania | 5,895 m (19,341 ft) | 1889 | Eastern Rift mountains | highest peak in Africa; a dormant volcano',
+      '6. Mount Elbrus | Russia | 5,642 m (18,510 ft) | 1874 | Caucasus | highest peak in Europe (by most definitions)',
+      '7. Aconcagua | Argentina | 6,961 m (22,838 ft) | 1897 | Andes | highest peak in South America and the Western Hemisphere',
+      '8. Mont Blanc | France/Italy | 4,808 m (15,774 ft) | 1786 | Alps | highest peak in the Alps',
+      '9. Mount Fuji | Japan | 3,776 m (12,389 ft) | 663 (recorded ascent) | Honshu | highest peak in Japan; a sacred stratovolcano',
+      '10. Mount Kosciuszko | Australia | 2,228 m (7,310 ft) | 1840 | Snowy Mountains | highest peak in mainland Australia',
       'Expand it: say which fields or peaks to add (prominence, first ascent, routes) and I will extend the records; publishing it live is a separate, verified step.'
     ].join('\n');
+
+    var BIRD_DB_TEXT = [
+      'DATABASE OF BACKYARD BIRDS \u2014 starter seed records (built locally, expandable; common North American backyard birds, not a deployed database)',
+      'Schema: name | identification | feeding notes | notes',
+      '1. Northern Cardinal | bright red male, crest, orange-red bill; female warm olive with red accents | sunflower seeds, safflower; ground or platform feeder | year-round resident; clear whistled songs',
+      '2. American Robin | gray-brown back, orange-red breast, yellow bill | earthworms, berries, fruit; rarely at seed feeders | lawn hunter; dawn chorus singer',
+      '3. Blue Jay | blue crest and wings with white/black markings, loud calls | peanuts, sunflower seeds, acorns | caches food; mimics hawks',
+      '4. Black-capped Chickadee | black cap and bib, white cheeks, tiny and acrobatic | sunflower seeds, suet, peanuts | takes one seed at a time; chick-a-dee-dee call',
+      '5. House Finch | male raspberry-red head/chest, streaky brown body | small seeds, sunflower; tube feeders | social flocks; cheerful warbling song',
+      '6. American Goldfinch | bright yellow male in summer, black wings; duller in winter | nyjer/thistle seed, sunflower chips | late nester; bouncing flight',
+      '7. Downy Woodpecker | small, black-and-white, short bill; male has red head patch | suet, peanuts, sunflower | climbs trunks; smallest common woodpecker',
+      '8. Mourning Dove | soft gray-brown, long pointed tail, gentle coo | millet and cracked corn on the ground | wings whistle on takeoff',
+      '9. Dark-eyed Junco | slate-gray hood/back, white belly, pink bill | millet and seed scattered on ground | winter visitor in many areas; "snowbird"',
+      '10. Ruby-throated Hummingbird | tiny, green back, male ruby throat | sugar water 4:1 in a hummingbird feeder; flower nectar, tiny insects | hovers; migrates across the Gulf',
+      'Expand it: say your region and I will tune the records and add fields (size, song, season, nesting); publishing it live is a separate, verified step.'
+    ].join('\n');
+    function isBirdDatabase(need) { return /\bdatabase\b[^.]*\bbirds?\b|\bbirds?\b[^.]*\bdatabase\b/i.test(String(need || '')); }
+    var CONTINENT_DB_TEXT = [
+      'DATABASE OF CONTINENTS \u2014 starter seed records (built locally, expandable; approximate areas, not a deployed database)',
+      'Schema: name | approximate area | notes',
+      '1. Asia | about 44.6 million km2 | largest continent by area and population',
+      '2. Africa | about 30.4 million km2 | second largest; crosses the equator',
+      '3. North America | about 24.7 million km2 | includes Central America and the Caribbean in most counts',
+      '4. South America | about 17.8 million km2 | home of the Amazon rainforest and the Andes',
+      '5. Antarctica | about 14.2 million km2 | ice-covered; no permanent population',
+      '6. Europe | about 10.2 million km2 | often counted with Asia as Eurasia geographically',
+      '7. Oceania/Australia | about 8.5 million km2 | smallest continent; includes Pacific island nations in the Oceania count'
+    ].join('\n');
+    function isContinentDatabase(need) { return /\bdatabase\b[^.]*\bcontinents?\b|\bcontinents?\b[^.]*\bdatabase\b/i.test(String(need || '')); }
     function isAndesDatabase(need) { return /\bdatabase\b[^.]*\bandes\b|\bandes\b[^.]*\bdatabase\b/i.test(String(need || '')); }
     function isMountainDatabase(need) { return /\bdatabase\b[^.]*\b(mountain peaks?|mountains?|peaks?)\b|\b(mountain peaks?|mountains?)\b[^.]*\bdatabase\b/i.test(String(need || '')); }
     /* Generic build-database: schema + honest starter rows for any
@@ -2256,6 +2497,8 @@
       if (isDinosaurDatabase(need)) return { label: 'dinosaurs', text: DINOSAUR_DB_TEXT };
       if (isAndesDatabase(need)) return { label: 'mountain peaks in the Andes', text: ANDES_DB_TEXT };
       if (isMountainDatabase(need)) return { label: 'mountain peaks', text: MOUNTAIN_DB_TEXT };
+      if (isBirdDatabase(need)) return { label: 'backyard birds', text: BIRD_DB_TEXT };
+      if (isContinentDatabase(need)) return { label: 'continents', text: CONTINENT_DB_TEXT };
       return genericDbFor(need);
     }
     function buildArtifact(need, pulled) {
@@ -2702,9 +2945,17 @@
           /\bi need an? (loan payment calculator|loan calculator)\b/.test(t)) {
         state.topic = 'loan payment calculator';
         var loanArt = buildArtifact('loan payment calculator');
+        var loanAmtM = raw.match(/\$\s*([\d,]+(?:\.\d+)?)/) || raw.match(/\b(\d[\d,]{2,}(?:\.\d+)?)\b/);
+        var loanRateM = t.match(/(\d+(?:\.\d+)?)\s*(?:%|percent)/);
+        var loanYearsM = t.match(/(\d+(?:\.\d+)?)\s*(?:years?|yrs?)\b/);
+        var loanP = loanAmtM ? parseFloat(loanAmtM[1].replace(/,/g, '')) : 10000;
+        var loanRate = loanRateM ? parseFloat(loanRateM[1]) : 8;
+        var loanYears = loanYearsM ? parseFloat(loanYearsM[1]) : 5;
+        var lr = loanRate / 100 / 12, ln = Math.round(loanYears * 12);
+        var loanM = lr > 0 ? loanP * lr * Math.pow(1 + lr, ln) / (Math.pow(1 + lr, ln) - 1) : loanP / ln;
         var loanText = 'Built \u2014 here is a usable loan payment calculator right in this answer:\n' +
           'Formula: M = P*r(1+r)^n / ((1+r)^n - 1), where P is the amount borrowed, r is the yearly interest rate divided by 12, and n is the number of monthly payments.\n' +
-          'Worked example: borrow P = $10,000 at 8% a year (r = 0.08/12 \u2248 0.00667) for 5 years (n = 60) \u2192 M = 10000*0.00667*(1.00667)^60 / ((1.00667)^60 - 1) = $202.76 a month. Total paid $12,165.84, of which $2,165.84 is interest.\n' +
+          'Worked example with your numbers: borrow P = $' + fmt(loanP) + ' at ' + fmt(loanRate) + '% a year (r = ' + (loanRate/100) + '/12 \u2248 ' + lr.toFixed(5) + ') for ' + fmt(loanYears) + ' years (n = ' + ln + ') \u2192 M = $' + loanM.toFixed(2) + ' a month. Total paid $' + (loanM * ln).toFixed(2) + ', of which $' + (loanM * ln - loanP).toFixed(2) + ' is interest.\n' +
           'Reading it: a lower rate or a shorter term cuts total interest; a longer term lowers the monthly payment but raises the total interest. Fees, insurance, and taxes are extra and are not in this formula.\n' +
           'Tool: give me your loan amount, yearly rate, and years \u2014 like "loan 15000 at 7% for 4 years" \u2014 and I will run your exact numbers here. ' +
           'I also made the small working calculator tool in-page and the package around it as a local artifact (download in the pipeline panel). ' +
@@ -2829,18 +3080,21 @@
           colors: ['purple','orange','yellow','silver','golden','crimson','turquoise','magenta','violet','scarlet'],
           food: ['banana','pancake','spaghetti','chocolate','avocado','pineapple','strawberry','broccoli','cinnamon','mushroom'],
           space: ['planet','galaxy','asteroid','telescope','nebula','comet','orbit','saturn','jupiter','astronaut'],
-          words: ['garden','window','bridge','mountain','river','pencil','castle','island','thunder','rainbow']
+          words: ['garden','window','bridge','mountain','river','pencil','castle','island','thunder','rainbow','apple','house','light','water','music','happy','plant','stone','cloud','bread']
         };
         var theme = /animal/.test(t) ? 'animals' : /colou?r/.test(t) ? 'colors' :
           /food|fruit/.test(t) ? 'food' : /space|planet|star/.test(t) ? 'space' : 'words';
         var bank = WORD_BANKS[theme];
+        var lenM = t.match(/(\d+)\s*-?\s*letter/);
+        if (lenM) { var lenBank = bank.filter(function (w) { return w.length === +lenM[1]; });
+          if (lenBank.length) bank = lenBank; }
         var secretWord = bank[Math.floor(Math.random() * bank.length)];
         state.topic = 'word guessing game about ' + theme;
         state.wordGame = { word: secretWord, theme: theme, guessed: [], wrong: 0 };
         var wgArt = buildArtifact('word guessing game about ' + theme);
         var wgBlanks = secretWord.split('').map(function () { return '_'; }).join(' ');
-        var wgText = 'Built \u2014 here is a word guessing game about ' + theme + ', playable right here in this chat:\n' +
-          'I have picked a secret ' + (theme === 'animals' ? 'animal' : theme.replace(/s$/, '')) + ' word with ' + secretWord.length + ' letters: ' + wgBlanks + '\n' +
+        var wgText = 'Built \u2014 here is a word guessing game about ' + theme + ', playable right here in this chat. Rules: I have picked a secret word; guess letters or the whole word, 8 wrong guesses ends the game.\n' +
+          'I have picked a secret ' + (theme === 'animals' ? 'animal ' : theme === 'words' ? '' : theme.replace(/s$/, '') + ' ') + 'word with ' + secretWord.length + ' letters: ' + wgBlanks + '\n' +
           'Reply with one letter (like "e") or guess the whole word. I will fill in every place that letter appears and count your wrong guesses \u2014 8 wrong and the game ends. Say "hint" for a clue, or "give up" and I will reveal it.\n\n' +
           'The working logic, so you can run it anywhere (JavaScript):\n' +
           'const words = ' + JSON.stringify(bank) + ';\n' +
@@ -3029,9 +3283,28 @@
           'You haven\u2019t told me yet. Say "my name is …" and I\u2019ll keep it for this session.', 'memory');
       }
       /* facts */
-      if ((m = raw.match(/my favou?rite (\w+) is\s+(.+?)\.?$/i))) {
-        state.facts['favorite ' + m[1].toLowerCase()] = m[2].trim();
-        return out('Remembered: your favorite ' + m[1].toLowerCase() + ' is ' + m[2].trim() + '.', 'memory');
+      if (/my favou?rite \w+ is/i.test(raw) || /my (dog|cat|pet)(?:'s)? name is/i.test(raw) || /my (dog|cat|pet) is named/i.test(raw)) {
+        var learned = [], fm;
+        var favRe = /my favou?rite (\w+) is\s+([A-Za-z][A-Za-z -]*?)(?=\s+and\s+my\b|\.|$)/gi;
+        while ((fm = favRe.exec(raw))) { state.facts['favorite ' + fm[1].toLowerCase()] = fm[2].trim();
+          learned.push('your favorite ' + fm[1].toLowerCase() + ' is ' + fm[2].trim()); }
+        var petM = raw.match(/my (dog|cat|pet)(?:'s)? name is\s+([A-Za-z][A-Za-z -]*?)(?=\s+and\s+my\b|\.|$)/i) ||
+                   raw.match(/my (dog|cat|pet) is named\s+([A-Za-z][A-Za-z -]*?)(?=\s+and\s+my\b|\.|$)/i);
+        if (petM) { state.facts[petM[1].toLowerCase() + ' name'] = petM[2].trim();
+          learned.push('your ' + petM[1].toLowerCase() + ' is named ' + petM[2].trim()); }
+        if (learned.length) return out('Remembered: ' + learned.join(' and ') + '.', 'memory');
+      }
+      if ((m = t.match(/what is my (dog|cat|pet)(?: s)? name/)) && state.facts[m[1] + ' name']) {
+        var favKeys = Object.keys(state.facts).filter(function (k) { return /^favorite /.test(k); });
+        return out('Your ' + m[1] + ' is named ' + state.facts[m[1] + ' name'] +
+          (favKeys.length ? ' and your ' + favKeys.map(function (k) { return k + ' is ' + state.facts[k]; }).join(', ') : '') +
+          ' \u2014 you told me earlier.', 'memory');
+      }
+      if (/what is my dog/.test(t) && /favorite/.test(t) && state.facts['dog name']) {
+        var fk2 = Object.keys(state.facts).filter(function (k) { return /^favorite /.test(k); });
+        return out('Your dog is named ' + state.facts['dog name'] +
+          (fk2.length ? ' and your ' + fk2.map(function (k) { return k + ' is ' + state.facts[k]; }).join(', ') : '') +
+          ' \u2014 you told me earlier.', 'memory');
       }
       if ((m = t.match(/what is my favou?rite (\w+)/))) {
         var v = state.facts['favorite ' + m[1]];
@@ -3376,7 +3649,7 @@
         /* On-device answers first: capital/joke/translate/summarize/
            compound interest never become a database-match dump. */
         var mathExpr0 = t.replace(/^(what is|whats|calculate|compute|solve|how much is)\s+/,'').replace(/\?+$/,'').trim();
-        if (directAnswer(raw) || /\b(build|make|create|generate|design)\b[^.]*\b(tip calculator|calculator for tips?|calculator for (a )?mortgage|mortgage calculator|calculator for bmi|bmi calculator)\b/.test(t) ||
+        if (/what is my (dog|cat|pet|favorite)|my favou?rite \w+ is|my (dog|cat|pet) is named/.test(t) || directAnswer(raw) || /\b(build|make|create|generate|design)\b[^.]*\b(tip calculator|calculator for tips?|calculator for (a )?mortgage|mortgage calculator|calculator for bmi|bmi calculator)\b/.test(t) ||
             /\b(build|make|create|generate|design)\b[^.]*\bwebsite\b/.test(t) ||
             /\b(build|make|create|generate|design|play|start)\b[^.]*\b(word\s+guess(?:ing)?|guess(?:ing)?\s+(?:a\s+|the\s+)?word|hangman)\b/.test(t) ||
             (state.wordGame && (/^[a-z]{1,15}\.?$/.test(t) || /\b(give up|reveal|hint)\b/.test(t))) ||

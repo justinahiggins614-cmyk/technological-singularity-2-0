@@ -11,7 +11,7 @@ Snapshot (verified 2026-12-21): 88,336 databases, 92,247 websites, 15,215,211 re
 - Signature Seed (HTML): https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/completion/signature-seed.html
 - Completion report: https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/completion/REPORT.txt
 - Round 2 report: https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/completion/ROUND2-REPORT.txt
-- Capability registry (148 entries, 143 unique slugs, 43 live / 105 package): https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/completion/capabilities.json
+- Capability registry (150 entries, 145 unique slugs, 45 live / 105 package): https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/completion/capabilities.json
 - Database audit: https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/completion/audit.json
 - Accessible: https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/completion/accessible.html
 - Plain text: https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/completion/accessible.txt

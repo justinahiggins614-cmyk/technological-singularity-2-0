@@ -18,8 +18,9 @@
   "catalog_records_referenced": 15215211
  },
  "registry": {
-  "total": 148,
-  "live": 43,
+  "total": 150,
+  "unique_slugs": 145,
+  "live": 45,
   "package": 105
  },
  "registry_duplicate_ids": [],

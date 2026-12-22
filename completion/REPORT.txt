@@ -4,8 +4,8 @@ Outside review taken where it works; identity, navy/blue/gold, chat-first,
 classics untouched. Signature Math — deterministic, proven by executed tests. It either works or it doesn't. Test it. No claim of consciousness or self-awareness is made.
 
 WHAT WAS BUILT (this phase)
-1. Shared capability registry: completion/capabilities.json — 148 capabilities
-   (43 live / 105 package, labeled not serving), each with input/output
+1. Shared capability registry: completion/capabilities.json — 150 capabilities
+   (45 live / 105 package, labeled not serving), each with input/output
    schema, permissions, version, tests, health, provenance.
    Schema: completion/capability.schema.json. Search on the front page.
 2. Workspace demos: Research/File/Database/Generator/App each show sample
