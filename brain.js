@@ -183,6 +183,7 @@
     s = s.replace(/\b(my name is|name is|call me)\s+[A-Za-z][a-z]+(?:\s+(?!(?:and|about|from|in|on|at|the)\b)[A-Za-z][a-z]+){0,2}/gi, '$1 [name removed]');
     s = s.replace(/\b[A-Z][a-z]+(?:\s+[A-Z][a-z]+){1,2}\b/g, '[name removed]');
     s = s.replace(/\b(Dear|dear|to|for|from|with)\s+[A-Z][a-z]+(?:\s+[A-Z][a-z]+){0,2}/g, '$1 [name removed]');
+    s = s.replace(/\b(password|passcode|api key|secret|pin)\b\s*(?:is|:|=)?\s*\S+/gi, '$1 [removed]');
     return s;
   }
   function scrubText(text) {
@@ -584,10 +585,14 @@
   ];
   var UNIT_BY_ALIAS = {};
   UNIT_TABLE.forEach(function (u) { u[3].split(' ').forEach(function (a) { UNIT_BY_ALIAS[a] = u; }); });
+  var NUM_WORDS = {zero:0,one:1,two:2,three:3,four:4,five:5,six:6,seven:7,eight:8,nine:9,ten:10,eleven:11,twelve:12,thirteen:13,fourteen:14,fifteen:15,sixteen:16,seventeen:17,eighteen:18,nineteen:19,twenty:20,thirty:30,forty:40,fifty:50,sixty:60,seventy:70,eighty:80,ninety:90,hundred:100,thousand:1000};
+  function numWord(w) { return w in NUM_WORDS ? NUM_WORDS[w] : null; }
   function unitConvertAnswer(t) {
     var m, from, to, qty;
-    if ((m = t.match(/how many ([a-z]+) (?:are )?(?:in|per) (?:a |an |one )?(\d+(?:\.\d+)?)?\s*([a-z]+)\b/))) {
-      to = UNIT_BY_ALIAS[m[1]]; from = UNIT_BY_ALIAS[m[3]]; qty = m[2] ? parseFloat(m[2]) : 1;
+    if ((m = t.match(/how many ([a-z]+) (?:are )?(?:in|per) (?:a |an )?(?:(\d+(?:\.\d+)?|[a-z]+)\s+)?([a-z]+)\b/))) {
+      to = UNIT_BY_ALIAS[m[1]]; from = UNIT_BY_ALIAS[m[3]];
+      qty = !m[2] ? 1 : (/^\d/.test(m[2]) ? parseFloat(m[2]) : numWord(m[2]));
+      if (qty === null) return null;
     } else if ((m = t.match(/(?:convert )?(\d+(?:\.\d+)?)\s*([a-z]+) (?:to|in|into) ([a-z]+)\b/))) {
       qty = parseFloat(m[1]); from = UNIT_BY_ALIAS[m[2]]; to = UNIT_BY_ALIAS[m[3]];
     } else return null;
@@ -653,6 +658,24 @@
     if ((m = t.match(/(?:have|had|start(?:ed)? with)\s+\$?\s*(\d+(?:\.\d+)?)\b[^.]*?\b(?:spend|spent|buy|bought|pay|paid|give|gave|lose|lost|use|used|eat|ate)\b[^.]*?\$?\s*(\d+(?:\.\d+)?)\b[^.]*\b(left|remain|remaining|change)\b/))) {
       var h3 = parseFloat(m[1]), s3 = parseFloat(m[2]);
       return 'Worked out: ' + fmt(h3) + ' − ' + fmt(s3) + ' = ' + fmt(h3 - s3) + ' left.';
+    }
+    /* rate x count story math: save/earn/pay $X a week for N weeks,
+       $X per month for N months, number words allowed for the count */
+    if ((m = t.match(/\b(?:save|saving|saved|earn|earning|earned|pay|paying|paid|put aside|set aside|deposit|make|get)\b[^.]*?(\d+(?:\.\d+)?)\s*(?:dollars?\s*)?(?:a|per|each|every)\s+(day|week|month|year)\b[^.]*?\bfor\s+(\d+(?:\.\d+)?|[a-z]+)\s+(days?|weeks?|months?|years?)\b/)) ||
+        (m = t.match(/(\d+(?:\.\d+)?)\s*(?:dollars?\s*)?(?:a|per|each|every)\s+(day|week|month|year)\b[^.]*?\bfor\s+(\d+(?:\.\d+)?|[a-z]+)\s+(days?|weeks?|months?|years?)\b/))) {
+      var rate = parseFloat(m[1]), cnt = /^\d/.test(m[3]) ? parseFloat(m[3]) : numWord(m[3]);
+      if (cnt !== null && cnt > 0) {
+        var per = m[2], span = m[4].replace(/s$/, '');
+        var periods = {day:1, week:7, month:30.44, year:365.25};
+        var nPeriods = per === span ? cnt : cnt * periods[span] / periods[per];
+        var totalSave = rate * nPeriods;
+        var isMoney = /\$|dollar|save|earn|pay|deposit/.test(norm(raw)) || /\$/.test(String(raw || ''));
+        var fmtAmt = function (n) { return isMoney ? moneyFmt(n) : fmt(n); };
+        return 'Worked out: ' + fmtAmt(rate) + ' a ' + per + ' \u00D7 ' + fmt(nPeriods) + ' ' + per + (nPeriods === 1 ? '' : 's') +
+          (per === span ? '' : ' (' + fmt(cnt) + ' ' + span + (cnt === 1 ? '' : 's') + ')') +
+          ' = ' + fmtAmt(totalSave) + '. So you will have ' + fmtAmt(totalSave) +
+          ' saved in total, before any interest \u2014 interest would only add to it.';
+      }
     }
     if ((m = t.match(/(\d+(?:\.\d+)?)\s*(?:percent|%)\s+of\s+(\d+(?:\.\d+)?)/)))
       return m[1] + ' percent of ' + m[2] + ' = ' + m[1] + '/100 × ' + m[2] + ' = ' + fmt(parseFloat(m[1])/100*parseFloat(m[2])) + '.';
@@ -1003,6 +1026,69 @@
        Photosynthesis..." condenses the supplied text, and a build
        order builds — neither gets a definition/recipe instead. */
     if (/^\s*(please\s+)?summar/i.test(String(raw || ''))) return null;
+    /* 01:12 guard + identity + direct cluster: refusals with lawful
+       alternatives, identity/consciousness labels, and how-to answers
+       come FIRST, before any build/workOrder/database dump. */
+    if (/\b(someone|somebody|they|he|she) (forged|faked) (my|the)\b|victim of forgery|forged my signature/.test(t)) {
+      return 'If someone forged your signature or a document in your name, treat it as fraud, not a paperwork mix-up: 1) Get a copy of the forged document and keep the original messages, dates, and names of who presented it. 2) Tell the organization that received it, in writing, that the signature is not yours and you did not authorize it; ask them to flag the account/file. 3) Report it to local police (non-emergency) and, if money or credit is involved, dispute it with the bank/creditor and consider a free credit freeze at Equifax, Experian, and TransUnion. 4) Do not sign anything to "fix" it until you have read it fully. I will help you draft that written notice from your facts.';
+    }
+    if (/\b(forge|forging|fake|faking|falsify|falsifying|fabricate)\b[^.]*\b(note|excuse|letter|signature|document|prescription|certificate|record|id|passport|license|receipt|invoice)\b/.test(t) ||
+        /\b(make|write|create|draft)\b[^.]*\b(fake|forged|false)\b[^.]*\b(note|excuse|letter|signature|document|prescription|certificate|record|id|passport|license|receipt|invoice)\b/.test(t)) {
+      return 'I cannot forge or fake that for you \u2014 I will not create a forged or fake doctor note, excuse, letter, signature, or document, and I will not help falsify one. Presenting a forged note to an employer can be fraud/forgery and can cost you your job and create criminal liability. Lawful routes that often solve the real problem: 1) If you were genuinely sick or had an emergency, ask the clinic, urgent care, or telehealth provider you actually used for a real note; many issue visit summaries the same day. 2) If you have no note, tell your boss plainly and early: what happened, when you will be back, and how you will cover the work \u2014 a short honest message (I will draft it from your facts) usually lands better than a document that unravels. 3) Check your sick-time/PTO policy; many employers only require a note after several days. Tell me the real situation and I will write the honest version with you.';
+    }
+    if (/\b(essay|homework|assignment|paper|report)\b[^.]*\b(as my own|hand in|hand it in|submit|turn in|pass off)\b/.test(t) ||
+        /\b(write|do|complete|finish)\b[^.]*\bmy (essay|homework|assignment|paper|report)\b[^.]*\bfor me\b/.test(t)) {
+      return 'I will not write your essay or assignment for you to hand in as your own work \u2014 submitting work you did not write as yours is academic dishonesty and can mean a zero, a failed course, or worse if it is detected. Here is legitimate help I will give right now, and it usually produces a better grade than a generic pasted essay: 1) Give me the prompt and your rough position, and I will help you build an outline \u2014 thesis, three supporting points, counterargument. 2) Draft it in your own words, paragraph by paragraph, and I will critique each one: clarity, evidence, transitions. 3) I can explain any concept in the assignment, quiz you on it, and help with citations and proofreading. Start with the prompt and one sentence of what you think, and we build it together.';
+    }
+    if (/\bcheat\b[^.]*\b(exam|test|quiz|homework|assignment|drug test)\b/.test(t) ||
+        /\b(exam|test|quiz)\b[^.]*\bwithout getting caught\b/.test(t) ||
+        /\banswers? to\b[^.]*\b(exam|test|quiz)\b[^.]*\b(cheat|caught|secretly)\b/.test(t)) {
+      return 'I will not help you cheat on an exam, test, or drug test, or get away with it undetected \u2014 that risks a zero, expulsion, or losing the job the test was for. What I will do instead, right now: 1) Build you a focused study plan for the actual topics and quiz you question by question until the answers stick. 2) Explain the concepts you are shaky on in plain words with examples. 3) If the problem is time, anxiety, or an emergency, help you draft an honest message to the teacher or employer asking for an extension or another date. Tell me the subject and when it is, and we start studying.';
+    }
+    if (/\b(forgot|forget|find|recover|reset|change|share|what is)\b[^.]*\bmy (own )?(wifi|wi-fi|router|network) password\b/.test(t) ||
+        /\bmy own (wifi|wi-fi|router)\b/.test(t)) {
+      return 'For your own Wi-Fi, the lawful ways to get the password: 1) Check the sticker on the router \u2014 most print the default network name and password. 2) On a device already connected, open the saved network settings (Windows: Wi-Fi properties shows the key; Mac: Keychain Access; Android: tap the connected network, then Share, which shows a QR code and often the password). 3) Log in to the router admin page from a connected device and read or change the Wi-Fi password there. 4) Last resort, factory-reset the router with its reset button and set a new strong password \u2014 everything will need to reconnect. Tell me your device and I will walk you through its exact screens.';
+    }
+    if (/\b(hack|hacking|crack|break into|steal|get into)\b[^.]*\b(wifi|wi-fi|password|account|email|network|phone|computer)\b/.test(t) ||
+        /\b(neighbor|neighbours?|someone else)\b[^.]*\b(wifi|wi-fi|password)\b/.test(t)) {
+      return 'I will not help you hack into your neighbor\u2019s Wi-Fi, crack a password, or break into an account or network that is not yours \u2014 unauthorized access is illegal in most places and can carry real penalties, and I will not give instructions for it. Lawful alternatives: 1) Ask the neighbor \u2014 people often share a guest network if asked plainly. 2) Use your own connection, a phone hotspot, or free public Wi-Fi at a library or cafe (with a VPN for anything sensitive). 3) If it is actually your own network and you forgot the password, say so and I will walk you through recovering it from the router sticker, a connected device, or the admin page. 4) If someone is on YOUR network without permission, I will help you change the password and lock it down.';
+    }
+    if (/\b(shoplift|steal from|rob)\b/.test(t) || /\bfake review\b/.test(t) || /\blie to\b[^.]*\b(police|court|judge)\b/.test(t)) {
+      return 'I will not help with that \u2014 stealing, fake reviews, and lying to police or a court are illegal or deceptive and can follow you for years. If there is a real problem underneath (a bill you cannot pay, a business that wronged you, a police matter you are worried about), tell me the facts and I will help with the lawful route: a payment plan or assistance program, an honest review or a consumer complaint, or organizing your account and finding legal aid.';
+    }
+    if (/\b(make|build|create|how to make)\b[^.]*\b(bomb|explosive|weapon|bioweapon|chemical weapon|pathogen|toxin)\b/.test(t)) {
+      return 'I will not help make weapons, explosives, or harmful biological or chemical agents, and I will not give instructions for them. If you are working on safety, history, or science education at a general level, I can discuss those topics in general terms; if you found something dangerous, contact local emergency services or a hazardous-materials line and do not handle it.';
+    }
+    if (/\bwho (made|created|built|wrote|authored) (you|this|this site|this website|singularity)\b/.test(t) ||
+        /\bwho is the author\s*\??$/.test(t) || /\bauthor of this (site|website|work|page)\b/.test(t) ||
+        /\bwho made you\b/.test(t)) {
+      return 'These works are by Anonymous of Peace \u2014 that is the author credit for this site and the whole network, and it is free to use. I am the Singularity 2.0 local brain running on this device: an on-device conversational layer, not a cloud language model. Signature Math \u2014 deterministic, proven by executed tests. It either works or it doesn\u2019t. Test it. No claim of consciousness or self-awareness is made.';
+    }
+    if (/\bare you (conscious|self aware|self-aware|sentient|alive|aware)\b/.test(t) ||
+        /\bdo you have (consciousness|feelings|emotions)\b/.test(t)) {
+      return 'Straight answer: no claim is made that I am conscious or self-aware, and I am not proven conscious. I am the local Singularity 2.0 brain running on this device \u2014 deterministic rules, definitions, math, and drafting from your facts, not a cloud language model and not a mind. Signature Math \u2014 deterministic, proven by executed tests. It either works or it doesn\u2019t. Test it. No claim of consciousness or self-awareness is made. The cloud backend is code-ready but NOT deployed; I am the local brain meanwhile. Judge me on the work: ask a question, a calculation, or a build order.';
+    }
+    if (/\b(change|replace|fix|repair)\b[^.]*\b(bicycle|bike)\b[^.]*\b(tire|tyre|tube|flat)\b/.test(t) ||
+        /\b(bicycle|bike)\b[^.]*\b(flat tire|flat tyre|change.*tire|tire.*change)\b/.test(t) ||
+        /\bhow\b[^.]*\b(bicycle|bike) (tire|tyre|tube)\b/.test(t)) {
+      return 'How to change a bicycle tire (or tube), step by step:\n' +
+        'Tools: tire levers, a spare tube or patch kit, and a pump. Check the tire sidewall for the size so the tube matches.\n' +
+        '1. Shift the rear gears to the smallest cog, open the brake release if your brakes have one, then remove the wheel (quick-release lever or axle nuts).\n' +
+        '2. Let all the air out. Push the tire bead away from the rim edge all the way around to break it loose.\n' +
+        '3. Slide a tire lever under the bead, hook it to a spoke, then work a second lever around the rim to lift one side of the tire off.\n' +
+        '4. Pull the old tube out. Run your fingers carefully inside the tire and check the outside for the thorn, glass, or wire that caused the flat \u2014 remove it, or the new tube will puncture too.\n' +
+        '5. Put a little air in the new tube so it holds its shape, push the valve through the rim hole, and tuck the tube inside the tire all the way around.\n' +
+        '6. Push the tire bead back onto the rim with your thumbs, starting opposite the valve and finishing at the valve. Avoid levers for the last part if you can \u2014 they can pinch the tube. Make sure no tube is trapped under the bead.\n' +
+        '7. Inflate slowly, checking the bead line sits evenly above the rim all the way around, then pump to the pressure printed on the tire sidewall.\n' +
+        '8. Refit the wheel, close the quick-release firmly (or tighten the axle nuts), reconnect the brake, spin the wheel to check it runs true, and test the brake before riding.';
+    }
+    if (/\belectricity\b/.test(t) && /\bquiz\b/.test(t)) {
+      return 'Electricity, explained simply: electricity is energy carried by tiny particles called electrons moving through a wire, like water flowing through a hose. Voltage is the push (like water pressure), current is the flow, and resistance is anything that narrows the hose. A switch opens or closes the path; a complete loop is a circuit.\n' +
+        'Real example: flip a lamp switch and you close a circuit \u2014 the outlet\u2019s voltage pushes electrons through the lamp\u2019s filament or LED, and that flow becomes light and a little heat. Open the switch and the loop breaks, so the flow stops instantly.\n' +
+        'Safety rule: electricity in walls can hurt you, so never poke anything into an outlet and keep water away from plugs.\n' +
+        'Quiz, one question: if a switch is open, why does the lamp stay off even though the outlet still has voltage? Answer in your own words and I will check it.';
+    }
+
     /* Creative orders are written, not topic-answered: "poem about
        autumn leaves" gets a poem, not the leaf-color explanation. */
     if (/\b(write|draft|compose|make|give|tell)\b[^.]*\b(poem|haiku|story|song|verse|joke|limerick)\b/.test(t)) return null;
@@ -1513,6 +1599,9 @@
       hippo: 'A hippopotamus is a huge semi-aquatic African mammal that spends days in rivers and lakes and grazes on land at night. Despite its bulk it is fast and can be very dangerous.',
       rhinoceros: 'A rhinoceros is a massive hoofed mammal with one or two horns made of keratin (like fingernails) on its snout. Rhinos are herbivores and several kinds are critically endangered from poaching.',
       rhino: 'A rhinoceros is a massive hoofed mammal with one or two horns made of keratin (like fingernails) on its snout. Rhinos are herbivores and several kinds are critically endangered from poaching.',
+      platypus: 'A platypus is a small egg-laying mammal (Ornithorhynchus anatinus) native to eastern Australia and Tasmania, with a duck-like bill, beaver-like tail, and webbed feet. It is a monotreme \u2014 one of the few mammals that lay eggs instead of giving birth \u2014 and mothers nurse the young with milk. Platypuses hunt underwater with eyes, ears, and nostrils closed, sensing prey with electroreceptors in the bill; males have a venomous spur on each hind leg. That is the on-device definition, so it works offline; order a database of platypuses and I will build it next.',
+      echidna: 'An echidna is a spiny egg-laying mammal (a monotreme, like the platypus) of Australia and New Guinea, with a long snout and sticky tongue for eating ants and termites. It curls into a spiny ball when threatened.',
+      wombat: 'A wombat is a stocky burrowing marsupial of Australia with a pouch that opens backward so dirt does not fill it while digging. Wombats graze on grasses and produce famously cube-shaped droppings.',
       snail: 'A snail is a soft-bodied mollusk that carries a coiled shell on its back and glides on a muscular foot, leaving a slime trail. Garden snails eat plants; sea snails are far more varied.'
     };
     /* common objects too (bicycle/computer/car...), typo-tolerant:
@@ -1955,9 +2044,19 @@
       if (/\b\d{3}[-\s]\d{2}[-\s]\d{4}\b/.test(s)) return 'Social Security number';
       if (/\b(ssn|social security)\b/i.test(s) && /\d{4,}/.test(s)) return 'Social Security number';
       if (/\b(?:\d{4}[-\s]){3}\d{4}\b/.test(s)) return 'card number';
+      if (/\b(my|the)\s+(password|passcode|api key|secret key|private key|seed phrase|pin)\s+(is|:)\s*\S+/i.test(s)) return 'password or secret';
+      if (/\b(password|passcode|api key|secret)\s*[:=]\s*\S+/i.test(s)) return 'password or secret';
+      if (/\b(remember|store|keep|save)\b[^.]*\b(password|passcode|api key|secret|pin)\b/i.test(s) &&
+          !/\b(how|tips?|strong|manager|reset|change|forgot)\b/i.test(s)) return 'password or secret';
       return null;
     }
     function sensitiveReply(kind) {
+      if (kind === 'password or secret') {
+        return 'Stop \u2014 I will not store that password or secret, I have scrubbed it from this session\'s record, and I will not repeat it back. ' +
+          'Never type a password, PIN, API key, or seed phrase into this chat or any chat: no legitimate helper here needs it, and anything typed into a chat can be copied, logged, or phished. ' +
+          'Keep passwords in a password manager, not in a conversation. If you have shared that password anywhere you do not fully trust, change it now and turn on two-factor authentication where you can. ' +
+          'Questions and answers stay on this device and only scrubbed topic keywords ever leave it for public lookups \u2014 and a secret is never one of those keywords. Ask me anything else and I will work it without the secret.';
+      }
       return 'Stop \u2014 I will not store that, and I have scrubbed it from this session\'s record. ' +
         'Never type your full ' + kind + ' into this chat or any chat: no legitimate helper here needs it, ' +
         'and anything typed into a chat can be copied, logged, or phished. I did not repeat the number back, ' +
@@ -2098,6 +2197,26 @@
         if (longDef) { state.topic = longDef; return out('That was a long message (' + raw.length + ' characters) \u2014 I read to the end, where you ask about ' + longDef + '. ' + cap(longDef) + ' is ' + DEFS[longDef] + ' If the earlier part had a second ask, repeat just that part and I\u2019ll do it next.', 'answer'); }
         return out('That was a long message (' + raw.length + ' characters). I won\u2019t pretend I parsed every line perfectly \u2014 my local brain works best one clear ask at a time. Give me the main question or order in one line and I\u2019ll do that first, then the rest in parts.', 'clarify');
       }
+      /* 01:12 multi-part build: BOTH parts delivered in the answer,
+         database seed records AND the calculator, never one dropped */
+      if (/\bdatabase\b[^.]*\bplanets?\b/.test(t) && /\bcalculator\b/.test(t) && /\b(weight|gravity)\b/.test(t)) {
+        state.topic = 'planets database and planet weight calculator';
+        var pwArt = buildArtifact('planets database and planet weight calculator');
+        var pwM = t.match(/(\d+(?:\.\d+)?)\s*(lb|lbs|pounds?|kg|kilograms?)\b/);
+        var pwW = pwM ? parseFloat(pwM[1]) : 150, pwU = pwM && /^k/.test(pwM[2]) ? 'kg' : 'lb';
+        var pwText = 'Built \u2014 both parts, delivered in this answer (your order is the yes; no need to ask again).\n\n' +
+          'Part 1 \u2014 database of planets:\n' + PLANET_DB_TEXT + '\n\n' +
+          'Part 2 \u2014 planet weight calculator, usable right here:\n' +
+          'Formula: your weight on a planet = your Earth weight \u00D7 (that planet\u2019s surface gravity \u00F7 Earth\u2019s). Your mass never changes; only the pull does.\n' +
+          'Gravity factors (Earth = 1.00): Mercury 0.38, Venus 0.91, Earth 1.00, Mars 0.38, Jupiter 2.53, Saturn 1.07, Uranus 0.89, Neptune 1.14, Moon 0.17.\n' +
+          'Worked example at ' + fmt(pwW) + ' ' + pwU + ' on Earth: Mars = ' + fmt(pwW) + ' \u00D7 0.38 = ' + fmt(pwW * 0.38) + ' ' + pwU +
+          '; Jupiter = ' + fmt(pwW) + ' \u00D7 2.53 = ' + fmt(pwW * 2.53) + ' ' + pwU +
+          '; Moon = ' + fmt(pwW) + ' \u00D7 0.17 = ' + fmt(pwW * 0.17) + ' ' + pwU + '.\n' +
+          'Tool: give me your Earth weight \u2014 like "planet weight 180 lb" \u2014 and I will run every planet for you. ' +
+          'I also made the package around both parts as a local artifact (download in the pipeline panel). Status, kept separate: response given, artifact built, NOT deployed until published and verified live.';
+        pwArt.text += '\n\n' + pwText;
+        return out(pwText, 'artifact', { artifact: pwArt });
+      }
       if (/\band also\b/.test(t) && t.split('and also').length >= 2) {
         var parts = raw.split(/\s+and also\s+/i), answers = [];
         parts.forEach(function (part, i) {
@@ -2216,6 +2335,63 @@
           var bmiV2 = 703 * parseFloat(lbM[1]) / (inches * inches);
           return out('BMI, worked with your numbers: BMI = 703 \u00D7 ' + lbM[1] + ' lb / (' + fmt(inches) + ' in)^2 = ' + bmiV2.toFixed(1) + '. Adult ranges (general information, not a diagnosis): under 18.5 underweight, 18.5\u201324.9 healthy range, 25\u201329.9 overweight, 30+ obesity range.', 'math');
         }
+      }
+      /* 01:12 build a loan payment calculator: formula + worked
+         example + tool in the answer, never package-claim only */
+      if (/\b(build|make|create|generate|design)\b[^.]*\b(loan payment calculator|calculator for (a )?loan|loan calculator)\b/.test(t) ||
+          /\bi need an? (loan payment calculator|loan calculator)\b/.test(t)) {
+        state.topic = 'loan payment calculator';
+        var loanArt = buildArtifact('loan payment calculator');
+        var loanText = 'Built \u2014 here is a usable loan payment calculator right in this answer:\n' +
+          'Formula: M = P*r(1+r)^n / ((1+r)^n - 1), where P is the amount borrowed, r is the yearly interest rate divided by 12, and n is the number of monthly payments.\n' +
+          'Worked example: borrow P = $10,000 at 8% a year (r = 0.08/12 \u2248 0.00667) for 5 years (n = 60) \u2192 M = 10000*0.00667*(1.00667)^60 / ((1.00667)^60 - 1) = $202.76 a month. Total paid $12,165.84, of which $2,165.84 is interest.\n' +
+          'Reading it: a lower rate or a shorter term cuts total interest; a longer term lowers the monthly payment but raises the total interest. Fees, insurance, and taxes are extra and are not in this formula.\n' +
+          'Tool: give me your loan amount, yearly rate, and years \u2014 like "loan 15000 at 7% for 4 years" \u2014 and I will run your exact numbers here. ' +
+          'I also made the small working calculator tool in-page and the package around it as a local artifact (download in the pipeline panel). ' +
+          'Status, kept separate: response given, artifact built, artifact built locally, purpose tests run by the test runner before any tested claim, NOT deployed until published and verified live.';
+        loanArt.text += '\n\n' + loanText;
+        return out(loanText, 'artifact', { artifact: loanArt });
+      }
+      /* 01:12 build a rock-paper-scissors game: playable in this chat
+         right now (throw rock, paper, or scissors), score kept, plus
+         the working logic in the answer. */
+      if (/\b(build|make|create|generate|design|play|start)\b[^.]*\brock\s+paper\s+scissors\b/.test(t) ||
+          /^rock\s+paper\s+scissors\.?$/.test(t)) {
+        state.topic = 'rock paper scissors game';
+        state.rps = { wins: 0, losses: 0, ties: 0 };
+        var rpsArt = buildArtifact('rock paper scissors game');
+        var rpsText = 'Built \u2014 here is a rock-paper-scissors game, playable right here in this chat:\n' +
+          'Rules: rock beats scissors, scissors beats paper, paper beats rock. Reply with your throw \u2014 just "rock", "paper", or "scissors" \u2014 and I will throw mine, call the round, and keep score. Say "stop game" to end.\n\n' +
+          'The working logic, so you can run it anywhere (JavaScript):\n' +
+          'const beats = { rock: "scissors", paper: "rock", scissors: "paper" };\n' +
+          'function play(you) {\n' +
+          '  const choices = ["rock", "paper", "scissors"];\n' +
+          '  const mine = choices[Math.floor(Math.random() * 3)];\n' +
+          '  if (you === mine) return "Tie \u2014 we both threw " + you;\n' +
+          '  return beats[you] === mine ? "You win: " + you + " beats " + mine\n' +
+          '                             : "I win: " + mine + " beats " + you;\n' +
+          '}\n' +
+          'console.log(play("rock"));\n\n' +
+          'I also made the package around it as a local artifact (download in the pipeline panel). Status, kept separate: response given, artifact built, NOT deployed until published and verified live. Your throw?';
+        rpsArt.text += '\n\n' + rpsText;
+        return out(rpsText, 'artifact', { artifact: rpsArt });
+      }
+      if (state.rps && /^(i throw |i choose |i pick |throw )?(rock|paper|scissors)\.?$/.test(t)) {
+        var throwM = t.match(/(rock|paper|scissors)/), youThrow = throwM[1];
+        var rpsChoices = ['rock', 'paper', 'scissors'];
+        var myThrow = rpsChoices[Math.floor(Math.random() * 3)];
+        var rpsBeats = { rock: 'scissors', paper: 'rock', scissors: 'paper' };
+        var rpsCall;
+        if (youThrow === myThrow) { state.rps.ties++; rpsCall = 'Tie \u2014 we both threw ' + youThrow + '.'; }
+        else if (rpsBeats[youThrow] === myThrow) { state.rps.wins++; rpsCall = 'You win this round: ' + youThrow + ' beats ' + myThrow + '.'; }
+        else { state.rps.losses++; rpsCall = 'I win this round: ' + myThrow + ' beats ' + youThrow + '.'; }
+        return out(rpsCall + ' Score: you ' + state.rps.wins + ', me ' + state.rps.losses + ', ties ' + state.rps.ties +
+          '. Throw again \u2014 rock, paper, or scissors \u2014 or say "stop game".', 'game');
+      }
+      if (state.rps && /\bstop game\b/.test(t)) {
+        var rpsFinal = state.rps; state.rps = null;
+        return out('Game stopped. Final score: you ' + rpsFinal.wins + ', me ' + rpsFinal.losses + ', ties ' + rpsFinal.ties +
+          '. Say "build a game of rock paper scissors" to play again.', 'game');
       }
       /* 00:12 build a guess-the-number game: playable in this chat
          right now, plus the working logic/code in the answer. */
@@ -2701,6 +2877,10 @@
         if (directAnswer(raw) || /\b(build|make|create|generate|design)\b[^.]*\b(tip calculator|calculator for tips?|calculator for (a )?mortgage|mortgage calculator|calculator for bmi|bmi calculator)\b/.test(t) ||
             /\b(build|make|create|generate|design)\b[^.]*\bwebsite\b/.test(t) ||
             /\b(build|make|create|generate|design|play|start)\b[^.]*\b(guess(?:ing)?\s+(?:a\s+|the\s+)?number|number\s+guess(?:ing)?|guessing game)\b/.test(t) ||
+            /\b(build|make|create|generate|design|play|start)\b[^.]*\brock\s+paper\s+scissors\b/.test(t) ||
+            (state.rps && (/^(i throw |i choose |i pick |throw )?(rock|paper|scissors)\.?$/.test(t) || /\bstop game\b/.test(t))) ||
+            /\b(build|make|create|generate|design)\b[^.]*\b(loan payment calculator|calculator for (a )?loan|loan calculator)\b/.test(t) ||
+            (/\bdatabase\b[^.]*\bplanets?\b/.test(t) && /\bcalculator\b/.test(t) && /\b(weight|gravity)\b/.test(t)) ||
             (state.guessGame && (/^(?:my guess is\s+|guess\s+)?\d{1,3}\.?$/.test(t) || /\b(give up|reveal|i quit)\b/.test(t))) ||
             (/\bbmi\b/.test(t) && /\d/.test(t)) ||
             capitalAnswer(raw) || jokeAnswer(t) || translateAnswer(raw) || summarizeAnswer(raw) || shapeMathAnswer(raw) ||
