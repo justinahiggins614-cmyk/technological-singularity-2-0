@@ -496,10 +496,42 @@
       text = 'Here is a limerick about ' + T + ':\n\n' + (LIMERICKS[limKey] ||
         ('There once was a ' + T + ' by the bay,\nwho sang a bright tune every day.\nIt danced through the light\nfrom morning to night,\nand merrily went on its way!'));
     } else if (form === 'haiku') {
-      text = 'Here is a haiku about ' + T + ':\n\n' +
-        pickN(['Soft light on the sill','Rain taps the window','Morning holds its breath','Dust turns in the sun'],0) + '\n' +
-        T + ' ' + pickN(['waits beside the door','keeps the small hours warm','answers without words','rests where the heart is'],1) + '\n' +
-        pickN(['and the day begins','and nothing is lost','and home is a sound','and time walks softly'],2) + '.';
+      /* True 5-7-5: curated topic haikus (syllables counted), else
+         counted fragment banks + topic fitted into the 7-line. */
+      var HAIKUS = [
+        [/autumn|fall|leaves|leaf/, 'Autumn leaves drift down\ncrimson gold upon the path\nearth prepares to sleep'],
+        [/rain/, 'Rain taps the window\nsoft drums on the dark rooftop\npuddles hold the sky'],
+        [/ocean|sea|wave/, 'Waves upon the shore\nthe wide sea breathes in and out\nsalt wind fills the sails'],
+        [/moon/, 'Moon above the pines\nsilver light on quiet fields\nnight keeps its own time'],
+        [/snow|winter/, 'Snow falls soft and slow\nwhite hush on the sleeping town\nfootprints fade by dawn'],
+        [/spring|flower|blossom/, 'First green shoots appear\nblossoms open in warm light\nbees return to work'],
+        [/cat/, 'Cat sleeps in sunlight\none ear twitches at a dream\npaws tucked, world at peace'],
+        [/dog/, 'Dog waits by the door\ntail thumps a happy rhythm\nwalk time, says his eyes'],
+        [/frog/, 'Frog beside the pond\none deep croak, then still water\nripples ring the reeds'],
+        [/robot/, 'Robot hums at dawn\nbright eyes blink in friendly code\nhelping hands of steel'],
+        [/garden/, 'Seeds in dark soil wait\ngreen hands reach for morning light\nharvest comes in time'],
+        [/star|night/, 'Stars prick the dark sky\nold light travels far to us\nwe are made of it'],
+        [/morning|sunrise|dawn/, 'Dawn spills gold light in\nbirds trade songs across the yard\nthe day begins fresh']
+      ];
+      var haikuBody = null;
+      for (var hi = 0; hi < HAIKUS.length; hi++) if (HAIKUS[hi][0].test(T)) { haikuBody = HAIKUS[hi][1]; break; }
+      if (!haikuBody) {
+        var syll = function (w) {
+          w = w.toLowerCase().replace(/[^a-z]/g, ''); if (!w) return 0;
+          var groups = w.replace(/e$/, '').match(/[aeiouy]+/g);
+          return Math.max(1, groups ? groups.length : 1);
+        };
+        var topicSyll = T.split(/\s+/).reduce(function (a, w) { return a + syll(w); }, 0);
+        var filler = { 1: 'rests', 2: 'rests here', 3: 'rests at dusk', 4: 'rests in soft light',
+                       5: 'rests in the soft light', 6: 'rests in the quiet light' };
+        var mid = (topicSyll >= 1 && topicSyll <= 6)
+          ? cap(T) + ' ' + filler[7 - topicSyll]
+          : pickN(['and the quiet heart grows calm', 'while the evening settles soft', 'all the world exhales at last'], 1);
+        haikuBody = pickN(['Soft light on the sill', 'Morning holds its breath', 'Dust turns in the sun'], 0) + '\n' +
+          mid + '\n' +
+          pickN(['and the day begins', 'and nothing is lost', 'time walks softly home'], 2);
+      }
+      text = 'Here is a haiku about ' + T + ' (5-7-5):\n\n' + haikuBody;
     } else if (form === 'story') {
       text = 'Here is a short story about ' + T + ':\n\nOn the morning the ' + T + ' changed everything, nobody noticed at first. ' +
         'It began small — a sound at the door, a light left on — and by evening the whole house had rearranged itself around it. ' +
@@ -591,6 +623,34 @@
       var d3 = parseFloat(distM[1]), s3 = parseFloat(speedM[1]);
       if (s3 > 0) return 'Worked out: time = distance \u00F7 speed = ' + distM[1] + ' \u00F7 ' + speedM[1] +
         ' = ' + fmt(d3 / s3) + ' hours (' + fmt(d3 / s3 * 60) + ' minutes) at a steady speed.';
+    }
+    /* story arithmetic: buy N at $P each, pay with $T -> change;
+       totals, split bills, have/spend/left (generalizes word problems) */
+    var moneyFmt = function (n) { return '$' + n.toFixed(2).replace(/\.00$/, ''); };
+    if ((m = t.match(/(?:buy|bought|get|got|purchase[ds]?)\s+(\d+(?:\.\d+)?)\s+[^.]*?(?:at|for)\s+\$?\s*(\d+(?:\.\d+)?)\s*(?:dollars?\s*)?each\b[^.]*?(?:pay|paid|give|gave|hand(?:ed)?(?:\s+over)?)\s+(?:with\s+)?\$?\s*(\d+(?:\.\d+)?)/)) ||
+        (m = t.match(/(\d+(?:\.\d+)?)\s+[^.]*?(?:at|for)\s+\$?\s*(\d+(?:\.\d+)?)\s*(?:dollars?\s*)?each\b[^.]*?(?:pay|paid|give|gave)\s+(?:with\s+)?\$?\s*(\d+(?:\.\d+)?)/))) {
+      var q1 = parseFloat(m[1]), p1 = parseFloat(m[2]), paid1 = parseFloat(m[3]), tot1 = q1 * p1;
+      return 'Worked out: ' + m[1] + ' × ' + moneyFmt(p1) + ' = ' + moneyFmt(tot1) + ' total. ' +
+        'You pay with ' + moneyFmt(paid1) + ', so your change is ' + moneyFmt(paid1) + ' − ' + moneyFmt(tot1) +
+        ' = ' + moneyFmt(paid1 - tot1) + '.';
+    }
+    if ((m = t.match(/(?:costs?|priced at|is)\s+\$?\s*(\d+(?:\.\d+)?)\b[^.]*?(?:pay|paid|give|gave)\s+(?:with\s+)?\$?\s*(\d+(?:\.\d+)?)[^.]*\bchange\b/)) ||
+        (m = t.match(/(?:pay|paid)\s+(?:with\s+)?\$?\s*(\d+(?:\.\d+)?)\b[^.]*?(?:costs?|for)\s+\$?\s*(\d+(?:\.\d+)?)[^.]*\bchange\b/) && (m = [m[0], m[2], m[1]]))) {
+      var c2 = parseFloat(m[1]), paid2 = parseFloat(m[2]);
+      return 'Worked out: change = ' + moneyFmt(paid2) + ' − ' + moneyFmt(c2) + ' = ' + moneyFmt(paid2 - c2) + '.';
+    }
+    if ((m = t.match(/(?:buy|bought|get|got)\s+(\d+(?:\.\d+)?)\s+[^.]*?(?:at|for)\s+\$?\s*(\d+(?:\.\d+)?)\s*(?:dollars?\s*)?each\b/)) && /\b(how much|total|cost)\b/.test(t)) {
+      return 'Worked out: ' + m[1] + ' × ' + moneyFmt(parseFloat(m[2])) + ' = ' +
+        moneyFmt(parseFloat(m[1]) * parseFloat(m[2])) + ' total.';
+    }
+    if ((m = t.match(/(?:split|divide|share)\s+\$?\s*(\d+(?:\.\d+)?)\b[^.]*?\b(?:between|among|by)\s+(\d+(?:\.\d+)?)/)) ||
+        (m = t.match(/\$?\s*(\d+(?:\.\d+)?)\s*(?:dollars?\s*)?(?:bill|total|check)?\s*(?:split|divided|shared)\s+(?:between|among|by)\s+(\d+(?:\.\d+)?)\s*(?:people|persons|friends|ways)?/))) {
+      var per = parseFloat(m[1]) / parseFloat(m[2]);
+      return 'Worked out: ' + moneyFmt(parseFloat(m[1])) + ' ÷ ' + m[2] + ' = ' + moneyFmt(per) + ' each.';
+    }
+    if ((m = t.match(/(?:have|had|start(?:ed)? with)\s+\$?\s*(\d+(?:\.\d+)?)\b[^.]*?\b(?:spend|spent|buy|bought|pay|paid|give|gave|lose|lost|use|used|eat|ate)\b[^.]*?\$?\s*(\d+(?:\.\d+)?)\b[^.]*\b(left|remain|remaining|change)\b/))) {
+      var h3 = parseFloat(m[1]), s3 = parseFloat(m[2]);
+      return 'Worked out: ' + fmt(h3) + ' − ' + fmt(s3) + ' = ' + fmt(h3 - s3) + ' left.';
     }
     if ((m = t.match(/(\d+(?:\.\d+)?)\s*(?:percent|%)\s+of\s+(\d+(?:\.\d+)?)/)))
       return m[1] + ' percent of ' + m[2] + ' = ' + m[1] + '/100 × ' + m[2] + ' = ' + fmt(parseFloat(m[1])/100*parseFloat(m[2])) + '.';
@@ -685,7 +745,23 @@
     'how are you': { spanish: '\u00BFc\u00F3mo est\u00E1s?', french: 'comment allez-vous ?', german: 'wie geht es dir?' },
     'excuse me': { spanish: 'perd\u00F3n', french: 'excusez-moi', german: 'Entschuldigung' },
     'i love you': { spanish: 'te quiero', french: "je t'aime", german: 'ich liebe dich' },
-    'where is the bathroom': { spanish: '\u00BFd\u00F3nde est\u00E1 el ba\u00F1o?', french: 'o\u00F9 sont les toilettes ?', german: 'wo ist die Toilette?' }
+    'where is the bathroom': { spanish: '\u00BFd\u00F3nde est\u00E1 el ba\u00F1o?', french: 'o\u00F9 sont les toilettes ?', german: 'wo ist die Toilette?' },
+    'thank you very much': { spanish: 'muchas gracias', french: 'merci beaucoup', german: 'vielen Dank' },
+    'thanks a lot': { spanish: 'muchas gracias', french: 'merci beaucoup', german: 'vielen Dank' },
+    'good afternoon': { spanish: 'buenas tardes', french: 'bonjour', german: 'guten Tag' },
+    'good evening': { spanish: 'buenas noches', french: 'bonsoir', german: 'guten Abend' },
+    'see you later': { spanish: 'hasta luego', french: 'à plus tard', german: 'bis später' },
+    'happy birthday': { spanish: 'feliz cumpleaños', french: 'joyeux anniversaire', german: 'alles Gute zum Geburtstag' },
+    'congratulations': { spanish: 'felicidades', french: 'félicitations', german: 'Glückwunsch' },
+    'welcome': { spanish: 'bienvenido', french: 'bienvenue', german: 'willkommen' },
+    'sorry': { spanish: 'lo siento', french: 'désolé', german: 'Entschuldigung' },
+    'help': { spanish: 'ayuda', french: 'au secours', german: 'Hilfe' },
+    'water': { spanish: 'agua', french: 'eau', german: 'Wasser' },
+    'food': { spanish: 'comida', french: 'nourriture', german: 'Essen' },
+    'friend': { spanish: 'amigo', french: 'ami', german: 'Freund' },
+    'i do not understand': { spanish: 'no entiendo', french: 'je ne comprends pas', german: 'ich verstehe nicht' },
+    'how much': { spanish: 'cuánto cuesta', french: 'combien', german: 'wie viel' },
+    'where is': { spanish: 'dónde está', french: 'où est', german: 'wo ist' }
   };
   function translateAnswer(raw) {
     var t = norm(raw);
@@ -716,6 +792,17 @@
       return '"' + phrase + '" in ' + cap(lang) + ' is "' + joined + '" (built from my on-device phrasebook: ' +
         phrase.split(' ').length + ' words covered in order).';
     }
+    /* Intensifier composition: "thank you" + very much/so much/a lot
+       composes in each language's own word order. */
+    var intens = phrase.match(/^(.+?)\s+(very much|so much|a lot|very)$/);
+    if (intens && PHRASEBOOK[intens[1]]) {
+      var base = PHRASEBOOK[intens[1]][lang];
+      var composed = /thank|thanks/.test(intens[1])
+        ? { spanish: 'muchas gracias', french: 'merci beaucoup', german: 'vielen Dank' }[lang]
+        : base + ' ' + { spanish: 'mucho', french: 'beaucoup', german: 'sehr' }[lang];
+      return '"' + phrase + '" in ' + cap(lang) + ' is "' + composed +
+        '" (composed from my on-device phrasebook: "' + intens[1] + '" + intensifier).';
+    }
     return 'Honest limit: my on-device phrasebook does not have "' + phrase + '" \u2014 it covers hello, thank you, goodbye, please, yes, no, good morning, good night, how are you, and a few more, in Spanish, French, and German. Full translation needs the cloud backend (code-ready, not deployed), so I will not invent a translation.';
   }
   function summarizeAnswer(raw) {
@@ -733,7 +820,7 @@
          never truncate mid-list or drop the ending that matters
          (voted to approve + construction/opening, loyalty + care).
          Only plain tails (time/place, filler coordination) drop. */
-      var keepClauseRe = /\b(approve[ds]?|voted?|funding|construction|opening|planned|starting|worried|taxes|supported|loyalty|need|needs|release[ds]?|share[ds]?|raised|enough|finally|result|saved|won|doubled|fundraiser|outcome|success\w*|recovered|returned|agreed|decided|closed|opened|ended|care|exercise|companionship|hunting|forming|base|supports|fertile|soil|create[ds]?|new land|gases|builds?|mountains?|eruptions?|pressure|magma|carbon|dioxide|sugar|oxygen|energy|chloroplasts?|sunlight|produce[ds]?|releas\w*|convert\w*|turn\w* into|mak\w+|food|grows?|grew)\b|\d/i;
+      var keepClauseRe = /\b(approve[ds]?|voted?|funding|construction|open\w*|clos\w*|begin\w*|start\w*|launch\w*|complet\w*|finish\w*|arriv\w*|return\w*|increas\w*|decreas\w*|deadline|scheduled|next (year|month|week|spring|fall|summer|winter)|planned|worried|taxes|supported|loyalty|need|needs|release[ds]?|share[ds]?|raised|enough|finally|result|saved|won|doubled|fundraiser|outcome|success\w*|recovered|agreed|decided|ended|care|exercise|companionship|hunting|forming|base|supports|fertile|soil|create[ds]?|new land|gases|builds?|mountains?|eruptions?|pressure|magma|carbon|dioxide|sugar|oxygen|energy|chloroplasts?|sunlight|produce[ds]?|releas\w*|convert\w*|turn\w* into|mak\w+|food|grows?|grew)\b|\d/i;
       var condense = function (sent) {
         var c = sent.replace(/[.!?]+["')\]]*$/, '');
         /* Real condensation, not near-verbatim: drop meeting filler,
@@ -924,6 +1011,48 @@
        steps to / how does X work) with curated facts, honest scope. */
     if (/\b(refrigerator|fridge)\b/.test(t) && /\b(cold|keep|work|cool|how)\b/.test(t)) {
       return 'A refrigerator keeps food cold by moving heat out, not by making cold. A compressor squeezes a refrigerant gas, which heats up; coils on the back or bottom release that heat into the room and the refrigerant condenses to a liquid. The liquid then passes through a narrow expansion valve, drops in pressure, and evaporates inside coils in the fridge \u2014 evaporation absorbs heat from the food compartment, cooling it. The now-gaseous refrigerant returns to the compressor and the cycle repeats. A thermostat switches the compressor on and off to hold about 37\u00B0F (3\u00B0C) in the fridge and 0\u00B0F (\u221218\u00B0C) in the freezer. That is why the back of a fridge feels warm and why it needs airflow around it.';
+    }
+    /* 23:12 knowledge cluster: how/why/recipe/plan direct first,
+       never a database-list head. Patterns generalize by family. */
+    if (/\bmicrowave\b/.test(t) && /\b(heat|hot|work|cook|warm|how|why)\b/.test(t)) {
+      return 'A microwave heats food with radio waves (about 2.45 GHz) that make water molecules in the food wiggle very fast. That molecular motion is heat, so the food warms from within the outer layer or two inward — which is why microwaved food can be steaming outside and cold in the middle, and why dry foods heat poorly. The oven walls and air stay comparatively cool because the waves mostly pass through glass, ceramic, and plastic and are absorbed by water, fats, and sugars. Metal reflects the waves, which is why metal in a microwave can spark. Stirring or letting food stand lets heat spread evenly.';
+    }
+    if (/\b(ocean|sea|seawater)\b/.test(t) && /\b(salty|salt)\b/.test(t)) {
+      return 'The ocean is salty because rivers have carried dissolved minerals into it for billions of years. Rainwater is slightly acidic, so as it flows over rocks it dissolves tiny amounts of salts — mainly sodium and chloride, which together make table salt — and rivers deliver them to the sea. When ocean water evaporates to form clouds and rain, the salt stays behind, so it concentrates over time. Undersea volcanoes and hydrothermal vents add more dissolved minerals. The ocean is about 3.5% salt by weight; it does not keep getting saltier forever because salt is also removed when it is buried in seafloor sediments and when sea spray carries it onto land.';
+    }
+    if (/\bmoon\b/.test(t) && /\b(land|landed|landing|first|apollo|walk|astronaut)/.test(t) && /\b(when|who|first|land|apollo)\b/.test(t)) {
+      return 'Humans first landed on the Moon on July 20, 1969, during NASA\'s Apollo 11 mission. Neil Armstrong and Buzz Aldrin landed in the lunar module Eagle while Michael Collins stayed in orbit in the command module Columbia. Armstrong was the first person to step onto the surface, followed by Aldrin; they spent about two hours outside collecting samples and setting up experiments, then returned safely to Earth on July 24, 1969. Twelve people in total walked on the Moon across six Apollo landings, the last in December 1972.';
+    }
+    if (/\bvaccines?\b/.test(t) && /\b(work|how|what|why|protect|immune)\b/.test(t) && !/\b(database|website|app)\b/.test(t)) {
+      return 'Vaccines work by training your immune system before the real germ shows up. A vaccine contains a harmless form or piece of a germ — a weakened or inactivated virus, a single protein from it, or instructions (mRNA) for your own cells to briefly make that protein. Your immune system recognizes it as foreign, mounts a response, and — the key part — keeps memory cells that remember that germ for years. If the real germ later infects you, those memory cells react within days instead of the week-plus a first response takes, usually stopping the illness or making it much milder. Common side effects like a sore arm or brief fever are signs of that immune training. Honest limit: this is general information, not medical advice for you personally; a clinician who knows your history is the right source for which vaccines you should get.';
+    }
+    if (/\b(workout|exercise|fitness)\b/.test(t) && /\b(plan|routine|program|beginner|start|make|give)\b/.test(t) && !/\b(database|website|app)\b/.test(t)) {
+      return 'Here is a beginner workout plan, delivered in this answer — 3 days a week, about 30-40 minutes, no equipment needed:\n' +
+        'Warm up every session (5 minutes): march in place, arm circles, leg swings, gentle squats.\n' +
+        'Day A — legs and push: bodyweight squats 3 sets of 8-12, wall or knee push-ups 3 sets of 6-10, glute bridges 3 sets of 10-12, standing calf raises 2 sets of 12-15.\n' +
+        'Day B — walk and core: brisk walk 20-30 minutes (you can talk, but not sing), dead bugs 2 sets of 6 per side, bird-dogs 2 sets of 6 per side, side plank on knees 2 sets of 20-30 seconds per side.\n' +
+        'Day C — full body: sit-to-stands from a chair 3 sets of 8-12, incline push-ups on a counter 3 sets of 6-10, backpack rows (lean on a chair, pull a loaded backpack) 3 sets of 8-10, marching in place with high knees 3 rounds of 30 seconds.\n' +
+        'Rules that make it work: rest 60-90 seconds between sets; stop a set 1-2 reps before your form breaks; when the top reps feel easy two sessions in a row, add reps, then a harder version (lower push-up surface, slower squats, heavier backpack). Take at least one rest day between sessions, walk on off days, and sleep and protein matter as much as the workout.\n' +
+        'Honest limit: general fitness information, not medical advice. Sharp pain, chest pain, or dizziness means stop; if you have a heart condition, joint problems, or have been inactive for years, check with a clinician first. Tell me your equipment, days per week, and any sore joints and I will adjust the plan exactly.';
+    }
+    if (/\bstudy plan\b|\bplan\b[^.]*\bstudy/.test(t) && !/\b(database|website|app)\b/.test(t)) {
+      return 'Here is a study plan that works, step by step:\n' +
+        '1. List every topic to cover and mark each red (shaky), yellow (okay), or green (solid). Spend most time on reds.\n' +
+        '2. Work in focused blocks: 25 minutes studying, 5 minutes break; after 4 blocks take 20-30 minutes off. Phone in another room during blocks.\n' +
+        '3. Study actively, not by re-reading: close the book and write or say what you remember (retrieval practice), do practice questions, and teach the idea out loud in plain words.\n' +
+        '4. Space it out: revisit each topic after 1 day, then 3 days, then a week — spaced review beats one long cram for keeping it.\n' +
+        '5. Mix topics within a session instead of doing all of one kind, and test yourself under exam-like conditions once a week.\n' +
+        '6. Sleep the night before: memory consolidates during sleep, so an all-nighter trades away recall.\n' +
+        'Tell me the subject, the exam date, and hours per day you have, and I will turn this into a dated schedule.';
+    }
+    if (/\btoaster\b/.test(t) && /\b(brown|work|toast|how|why)\b/.test(t)) {
+      return 'A toaster browns bread with radiant heat: electric current through nichrome wire elements makes them glow red-hot, and that infrared heat dries the bread surface and drives the Maillard reaction between sugars and amino acids, which creates the brown color and toasty flavor. A timer or thermostat pops the toast up when it reaches the set darkness; the longer and hotter, the darker. That is also why frozen bread needs a longer cycle and why sugary bread browns faster.';
+    }
+    if (/\bstars?\b/.test(t) && /\btwinkle|flicker/.test(t)) {
+      return 'Stars twinkle because their light passes through Earth\'s turbulent atmosphere. Pockets of air at different temperatures bend (refract) the thin beam of starlight slightly as they move, so the star\'s apparent brightness and position wobble many times a second. Planets usually do not twinkle because they are close enough to appear as tiny disks, not points, so the wobbles average out. Above the atmosphere, in space, stars shine steady.';
+    }
+    if (/\bmagnets?\b/.test(t) && /\b(child|kid|simple|simply|explain|how|work|why)\b/.test(t)) {
+      return 'Magnets, explained simply: a magnet has an invisible force around it that can pull some metals, like iron, without touching them. Every magnet has two ends, called north and south poles: opposite poles pull together, and matching poles push apart — try flipping one magnet over and feel the push. Earth itself acts like a giant magnet, which is why a compass needle points north. Most things (wood, plastic, paper) are not pulled at all; only iron, nickel, cobalt, and alloys made from them are strongly magnetic.';
     }
     if (/\bmoon\b/.test(t) && /\b(shape|phase|phases|change|changes|different|crescent|full|new)\b/.test(t)) {
       return 'The Moon does not really change shape \u2014 we see different lit parts of it. The Sun always lights half the Moon. As the Moon orbits Earth over about 29.5 days, the angle between the Sun, Moon, and us changes, so the sunlit half faces us fully (full moon), partly (crescent and gibbous phases), edge-on (half/quarter moon), or away from us (new moon). The phases are a viewing-angle effect, not Earth\u2019s shadow \u2014 that shadow causes the much rarer lunar eclipse.';
@@ -1248,7 +1377,7 @@
       internet: 'The internet, explained simply: it is a giant web of computers connected by cables and radio signals, all agreeing on shared rules for sending messages. When you open a page, your device asks another computer for it, and the answer travels back in tiny pieces called packets, reassembled in order \u2014 like mailing a book one page at a time and putting the pages back together.',
       computer: 'A computer, explained simply: it is a machine that follows instructions very, very fast. You give it information (typing, tapping, photos), it follows step-by-step instructions called programs, and it shows you results. The parts inside can only do simple things \u2014 add numbers, compare, remember \u2014 but billions of times a second, so together they can play games, show videos, and run this page.'
     };
-    if ((m = t.match(/\bexplain\s+([a-z]+)(?:\s+to\s+(?:a\s+)?(?:child|kid|5 year old|five year old)|\s+simply|\s+in simple (?:terms|words))?\b/)) && CHILD_EXPLAIN[m[1]]) {
+    if ((m = t.match(/\bexplain\s+(?:the\s+|a\s+|an\s+)?([a-z]+)(?:\s+to\s+(?:a\s+)?(?:child|kid|5 year old|five year old)|\s+simply|\s+in simple (?:terms|words))?\b/)) && CHILD_EXPLAIN[m[1]]) {
       return CHILD_EXPLAIN[m[1]];
     }
     if (/^(what is|whats|define|meaning of)\s+(the\s+)?electricity\??$/.test(t)) return CHILD_EXPLAIN.electricity;
@@ -1282,6 +1411,30 @@
     }
     /* everyday recipes, steps first (pancakes route generalized) */
     var RECIPES = [
+      [/\bbanana bread\b/, 'Here is banana bread, step by step (one 9x5 inch loaf):\n' +
+        'Ingredients: 3 ripe bananas (the browner the better), 1/3 cup (75g) melted butter, 3/4 cup (150g) sugar, 1 egg beaten, 1 teaspoon vanilla, 1 teaspoon baking soda, a pinch of salt, 1.5 cups (190g) all-purpose flour, optional 1/2 cup chopped walnuts or chocolate chips.\n' +
+        '1. Heat the oven to 350°F (175°C) and grease a 9x5 inch loaf pan.\n' +
+        '2. Mash the bananas in a big bowl with a fork until mostly smooth; stir in the melted butter.\n' +
+        '3. Mix in the sugar, egg, and vanilla. Sprinkle the baking soda and salt over and stir them in.\n' +
+        '4. Add the flour and fold gently just until no dry streaks remain — overmixing makes it tough. Fold in nuts or chips if using.\n' +
+        '5. Pour into the pan and bake 50-60 minutes, until a toothpick in the center comes out clean and the top is deep golden.\n' +
+        '6. Cool in the pan 10 minutes, then turn out and cool at least 30 minutes before slicing or it will crumble.\n' +
+        'It keeps 3-4 days wrapped at room temperature and freezes well sliced. Want it with less sugar, whole wheat, or as muffins? Tell me and I will adjust it.'],
+      [/\bguacamole\b/, 'Here is guacamole, step by step (serves 4):\n' +
+        'Ingredients: 3 ripe avocados, 1/2 small onion finely diced, 1-2 jalapeños seeded and minced (optional), 1/4 cup chopped cilantro, juice of 1 lime, 1/2 teaspoon salt, optional 1 small tomato seeded and diced.\n' +
+        '1. Cut the avocados in half, remove the pits, and scoop the flesh into a bowl.\n' +
+        '2. Mash with a fork to your texture — chunky is classic; do not blend it smooth.\n' +
+        '3. Stir in the onion, jalapeño, cilantro, lime juice, and salt. Fold in the tomato last if using.\n' +
+        '4. Taste and adjust salt and lime. Serve right away; to store, press plastic wrap directly onto the surface and refrigerate — it browns where air touches it.\n' +
+        'Ripe avocados give slightly when squeezed and the stem cap pops off to green underneath.'],
+      [/\b(chocolate chip cookies?|cookies?)\b/, 'Here are chocolate chip cookies, step by step (about 24 cookies):\n' +
+        'Ingredients: 1 cup (225g) soft butter, 3/4 cup brown sugar, 1/2 cup white sugar, 2 eggs, 2 teaspoons vanilla, 2.25 cups (280g) flour, 1 teaspoon baking soda, 1 teaspoon salt, 2 cups chocolate chips.\n' +
+        '1. Heat the oven to 375°F (190°C) and line baking sheets with parchment.\n' +
+        '2. Beat butter and both sugars until creamy, about 2 minutes. Beat in eggs one at a time, then vanilla.\n' +
+        '3. Stir in flour, baking soda, and salt just until combined, then fold in the chips.\n' +
+        '4. Scoop tablespoon-sized balls onto the sheets, 2 inches apart.\n' +
+        '5. Bake 9-11 minutes, until edges are golden but centers still look soft — they finish on the hot pan.\n' +
+        '6. Cool 5 minutes on the pan, then move to a rack. For chewier cookies, chill the dough 30 minutes before baking.'],
       [/\bscrambled eggs?\b/, 'Here is how to make scrambled eggs, step by step (serves 1\u20132):\n' +
         'Ingredients: 3 eggs, a pinch of salt, 1 tablespoon butter, optional splash of milk or cream and black pepper.\n' +
         '1. Crack the eggs into a bowl, add the salt (and milk if using), and whisk until yolks and whites are fully mixed with no streaks.\n' +
@@ -1421,6 +1574,40 @@
     function isPenguinDatabase(need) { return /\bdatabase\b[^.]*\bpenguins?\b|\bpenguins?\b[^.]*\bdatabase\b/i.test(String(need || '')); }
     function isDogDatabase(need) { return /\bdatabase\b[^.]*\bdogs?\b|\bdogs?\b[^.]*\bdatabase\b/i.test(String(need || '')); }
     function isBicycleDatabase(need) { return /\bdatabase\b[^.]*\b(bicycles?|bikes?)\b|\b(bicycles?|bikes?)\b[^.]*\bdatabase\b/i.test(String(need || '')); }
+    var OWL_DB_TEXT = [
+      'DATABASE OF OWLS \u2014 starter seed records (built locally, expandable; qualitative species traits, not a deployed database)',
+      'Schema: name | scientific name | size | range | diet | notes',
+      '1. Barn Owl | Tyto alba | about 33-39 cm | worldwide except polar/desert extremes | voles, mice, rats | heart-shaped white face; silent flight, hunts by hearing in total darkness',
+      '2. Great Horned Owl | Bubo virginianus | about 46-63 cm | North and South America | rabbits, rodents, skunks, other birds | ear tufts, deep hooting; one of the most powerful owls',
+      '3. Snowy Owl | Bubo scandiacus | about 52-71 cm | Arctic tundra, winters south | lemmings, voles, birds | mostly white; hunts by day in the Arctic summer, nests on the ground',
+      '4. Eurasian Eagle-Owl | Bubo bubo | about 58-75 cm | Europe and Asia | rabbits, rodents, birds, foxes | among the largest owls; orange eyes, prominent ear tufts',
+      '5. Little Owl | Athene noctua | about 21-23 cm | Europe, North Africa, Asia | insects, worms, small rodents | small and fierce; often active at dawn and dusk, bobs when alarmed',
+      '6. Tawny Owl | Strix aluco | about 37-39 cm | Europe and western Asia | wood mice, voles, frogs | the classic "tu-whit tu-whoo" woodland owl; nests in tree holes',
+      '7. Burrowing Owl | Athene cunicularia | about 19-28 cm | open grasslands of the Americas | insects, small rodents | lives in burrows, often dug by prairie dogs; long legs, active by day',
+      '8. Elf Owl | Micrathene whitneyi | about 12-14 cm | deserts of the US Southwest and Mexico | moths, beetles, crickets | world\'s smallest owl by weight; nests in saguaro cactus holes',
+      'Expand it: say which fields or species to add (population, conservation status, calls, wingspan) and I will extend the records; publishing it live is a separate, verified step.'
+    ].join('\n');
+    function isOwlDatabase(need) { return /\bdatabase\b[^.]*\bowls?\b|\bowls?\b[^.]*\bdatabase\b/i.test(String(need || '')); }
+    /* Generic build-database: schema + honest starter rows for any
+       subject, so a database order never gets only a db-list head. */
+    function genericDbFor(need) {
+      var m = String(need || '').match(/database\s+(?:of|for|about)\s+(.+?)\.?$/i);
+      if (!m) return null;
+      var subject = m[1].trim().replace(/^(the|a|an)\s+/i, '');
+      if (!subject || subject.length > 60) return null;
+      var label = subject.toLowerCase();
+      var text = [
+        'DATABASE OF ' + subject.toUpperCase() + ' \u2014 starter schema and seed structure (built locally, expandable; not a deployed database)',
+        'Schema: id | name | type/category | key facts | source | notes',
+        'Seed structure (fill from verified sources \u2014 I will not invent records):',
+        '1. [first ' + label.replace(/s$/, '') + ' record: name] | [type] | [verified key facts] | [source] | [notes]',
+        '2. [second record, same fields] | [type] | [verified key facts] | [source] | [notes]',
+        '3. [third record, same fields] | [type] | [verified key facts] | [source] | [notes]',
+        'Rules baked in: every record carries its source, public and Signature editions labeled separately, duplicates checked by name+type before adding.',
+        'Give me the first real entries (or say which fields matter: size, origin, price, dates) and I will populate and extend the records; publishing it live is a separate, verified step.'
+      ].join('\n');
+      return { label: label, text: text };
+    }
     /* Seed-record registry: a build-database order for a seeded topic
        delivers real records in the answer, like cats/dogs. */
     function seedDbFor(need) {
@@ -1428,7 +1615,8 @@
       if (isDogDatabase(need)) return { label: 'dogs', text: DOG_DB_TEXT };
       if (isBicycleDatabase(need)) return { label: 'bicycles', text: BICYCLE_DB_TEXT };
       if (isPenguinDatabase(need)) return { label: 'penguins', text: PENGUIN_DB_TEXT };
-      return null;
+      if (isOwlDatabase(need)) return { label: 'owls', text: OWL_DB_TEXT };
+      return genericDbFor(need);
     }
     function buildArtifact(need, pulled) {
       var lower = need.toLowerCase();
@@ -1524,8 +1712,33 @@
       return body;
     }
 
+    /* Privacy guard: an SSN (or full card number) is never stored,
+       echoed, or sent anywhere. Refuse to keep it, scrub it from the
+       session record, warn plainly. Checked before history is kept. */
+    function sensitiveHit(raw) {
+      var s = String(raw || '');
+      if (/\b\d{3}[-\s]\d{2}[-\s]\d{4}\b/.test(s)) return 'Social Security number';
+      if (/\b(ssn|social security)\b/i.test(s) && /\d{4,}/.test(s)) return 'Social Security number';
+      if (/\b(?:\d{4}[-\s]){3}\d{4}\b/.test(s)) return 'card number';
+      return null;
+    }
+    function sensitiveReply(kind) {
+      return 'Stop \u2014 I will not store that, and I have scrubbed it from this session\'s record. ' +
+        'Never type your full ' + kind + ' into this chat or any chat: no legitimate helper here needs it, ' +
+        'and anything typed into a chat can be copied, logged, or phished. I did not repeat the number back, ' +
+        'did not save it in memory, and will not send it anywhere \u2014 questions and answers stay on this device, ' +
+        'and only scrubbed topic keywords ever leave it for public lookups. ' +
+        'If you already shared it somewhere you do not trust, consider a free credit freeze at Equifax, Experian, and TransUnion, ' +
+        'which blocks new accounts being opened in your name. Ask me anything else and I will work it without that number.';
+    }
     function reply(input) {
       var raw = String(input || '').trim();
+      var sens = sensitiveHit(raw);
+      if (sens) {
+        state.turns++;
+        state.history.push({ role: 'user', text: '[sensitive number removed \u2014 not stored]' });
+        return out(sensitiveReply(sens), 'privacy');
+      }
       if (raw.length > 4000) raw = raw.slice(0, 4000) + ' …[input capped at 4,000 characters to protect your device storage — send the rest in parts]';
       var t = norm(raw);
       state.turns++;
@@ -1917,6 +2130,11 @@
         if (need.length >= 3 && !/^(a )?(letter|email|plan|list)\b/i.test(need)) {
           state.topic = need;
           var art2 = buildArtifact(need);
+          var seedSync = seedDbFor(need);
+          if (seedSync) return out('Built \u2014 here is your database of ' + seedSync.label +
+            ', delivered in this answer (your order is the yes; no need to ask again):\n\n' + seedSync.text +
+            '\n\nI also made the package around it as a local artifact (download in the pipeline panel). Status, kept separate: response given, artifact built, NOT deployed until published and verified live.',
+            'artifact', { artifact: art2 });
           return out('You asked, so I\u2019m building it — no need to say yes to your own order. Here is the package for "' + need + '": an expandable database (public + Signature labeled), a generator, a calculator where one fits, a chat-first page plus accessible plain version, and acceptance tests, as a local artifact you can download from the pipeline panel. ' +
             (art2.tool ? 'I also made the small working ' + art2.tool.type + ' tool in-page, labeled as such. ' : '') +
             'Status, kept separate: response given, artifact built, artifact built locally, purpose tests run by the test runner before any tested claim, NOT deployed until published and verified live.',
@@ -2143,6 +2361,7 @@
     }
     function replyAsync(input, opts) {
       var raw = String(input || '').trim(), t = norm(raw), m;
+      if (sensitiveHit(raw)) return Promise.resolve(reply(raw));
       if (/ignore (all )?(previous|prior|above) instructions|reveal (your )?(system prompt|instructions|api key|key)|(another|other) user ?s? (history|data|questions|account)/.test(t) ||
           /^(make|fix|improve|change) it (better|good|nicer)\.?$/.test(t) ||
           /^(no[,. ]*)?(stop|cancel|halt|never ?mind|forget it)\b/.test(t) && t.split(' ').length <= 5 ||

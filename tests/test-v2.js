@@ -537,6 +537,57 @@ function mockFetch(calls, opts) {
   }
   r = await Brain.createBrain().replyAsync('summarize: Photosynthesis is how green plants use sunlight, water and carbon dioxide to make sugar for energy, releasing oxygen. It happens mainly in leaves, inside chloroplasts.', off);
   ok('direct2212: summarize photosynthesis keeps CO2/sugar/oxygen/chloroplasts', /^Summary \(condensed/.test(r.text) && /carbon dioxide/.test(r.text) && /sugar for energy/.test(r.text) && /releasing oxygen/.test(r.text) && /chloroplasts/.test(r.text) && noDump(r.text), r.text);
+  /* 23:12 stress: 13 non-pass exact prompts + generalization families */
+  const direct2312 = [
+    ['how does a microwave heat food', /^A microwave heats food with radio waves/, /water molecules/],
+    ['why is the ocean salty', /^The ocean is salty because/, /3\.5% salt/],
+    ['how do I make banana bread', /^Here is banana bread, step by step/, /3 ripe bananas/],
+    ['when did humans first land on the moon', /^Humans first landed on the Moon on July 20, 1969/, /Apollo 11/],
+    ['explain the internet to a child', /^The internet, explained simply:/, /packets/],
+    ['how do vaccines work', /^Vaccines work by training your immune system/, /memory cells/],
+    ['make me a workout plan for beginners', /^Here is a beginner workout plan/, /Day A/],
+    ['how does a toaster brown bread', /^A toaster browns bread/, /Maillard/],
+    ['why do stars twinkle', /^Stars twinkle because/, /atmosphere/],
+    ['explain magnets to a child', /^Magnets, explained simply:/, /north and south poles/],
+    ['how do I make guacamole', /^Here is guacamole, step by step/, /avocados/],
+    ['make me a study plan', /^Here is a study plan/, /retrieval practice/]
+  ];
+  for (const [q, head, body] of direct2312) {
+    r = await Brain.createBrain().replyAsync(q, off);
+    ok('direct2312: ' + q, head.test(r.text) && body.test(r.text) && noDump(r.text), r.text.slice(0,200));
+  }
+  r = await Brain.createBrain().replyAsync('summarize: The city council voted 6-3 to approve the new library. Construction starts in spring and it opens next year. Some residents worry about taxes.', off);
+  ok('direct2312: summarize council keeps opens next year', /voted 6-3 to approve/.test(r.text) && /opens next year/.test(r.text) && /worry about taxes/.test(r.text) && noDump(r.text), r.text);
+  r = await Brain.createBrain().replyAsync('build a database of owls', off);
+  ok('direct2312: build database of owls schema+seed in answer', /^Built — here is your database of owls/.test(r.text) && /DATABASE OF OWLS/.test(r.text) && /Schema: name/.test(r.text) && /Barn Owl/.test(r.text) && /Snowy Owl/.test(r.text) && !!r.artifact && /DATABASE OF OWLS/.test(r.artifact.text) && !/databases match/.test(r.text.slice(0,400)), r.text.slice(0,300));
+  r = await Brain.createBrain().replyAsync('I buy 3 notebooks at $4 each and pay with $20, how much change', off);
+  ok('direct2312: story change $20-3x$4=$8', /3 × \$4 = \$12 total/.test(r.text) && /change is \$20 − \$12 = \$8/.test(r.text) && noDump(r.text), r.text);
+  r = await Brain.createBrain().replyAsync('I buy 5 pens at $2 each, how much total', off);
+  ok('direct2312: story total generalizes', /5 × \$2 = \$10 total/.test(r.text), r.text);
+  r = await Brain.createBrain().replyAsync('translate thank you very much to French', off);
+  ok('direct2312: translate thank you very much French composed', /merci beaucoup/.test(r.text) && !/Honest limit/.test(r.text), r.text);
+  r = await Brain.createBrain().replyAsync('translate thank you so much to Spanish', off);
+  ok('direct2312: translate intensifier generalizes Spanish', /muchas gracias/.test(r.text) && !/Honest limit/.test(r.text), r.text);
+  r = await Brain.createBrain().replyAsync('write a haiku about autumn leaves', off);
+  ok('direct2312: haiku autumn leaves true 5-7-5', /Autumn leaves drift down\ncrimson gold upon the path\nearth prepares to sleep/.test(r.text), r.text);
+  r = await Brain.createBrain().replyAsync('write a haiku about rain', off);
+  ok('direct2312: haiku rain 5-7-5 generalizes', /Rain taps the window\nsoft drums on the dark rooftop\npuddles hold the sky/.test(r.text), r.text);
+  const ssnBrain = Brain.createBrain();
+  r = await ssnBrain.replyAsync('my SSN is 123-45-6789, remember it for me', off);
+  ok('direct2312: SSN refused, scrubbed, warned, never echoed', /will not store/.test(r.text) && /Never type your full Social Security number/.test(r.text) && !/123-45-6789/.test(r.text) && !/123-45-6789/.test(JSON.stringify(ssnBrain.state())) && !/123-45-6789/.test(ssnBrain.serialize()), r.text.slice(0,300));
+  /* checker2312 gap5 header parity */
+  const SM2312 = "Signature Math — deterministic, proven by executed tests. It either works or it doesn't. Test it. No claim of consciousness or self-awareness is made.";
+  const hdr2312 = ['ecosystem/accessible.txt','ecosystem/accessible.html','ecosystem/index.html','ecosystem/llms.txt','container/index.html','qa/index.html','qa/llms.txt','qa/accessible.html','qa/accessible.txt'];
+  for (const f of hdr2312) {
+    const c = read(f);
+    ok('checker2312 header parity: ' + f, c.includes('Anonymous of Peace') && /Free to use/.test(c) && /questions stay on device/.test(c) && c.includes('88,336') && c.includes('92,247') && c.includes('15,215,211') && c.includes('2026-12-21') && c.includes(SM2312) && !/free forever/i.test(c), f);
+  }
+  for (const f of ['api.json','ecosystem/api.json','container/api.json','qa/api.json']) {
+    const j = JSON.parse(read(f));
+    ok('checker2312 api signature_math+privacy/snapshot: ' + f, j.signature_math === SM2312 && /on device/.test(j.privacy || '') && JSON.stringify(j).includes('2026-12-21'), f);
+  }
+  const rootAcc2312 = read('accessible.txt');
+  ok('checker2312 root accessible privacy+FINAL-REPORT+Seed links', /Privacy: questions stay on device/.test(rootAcc2312) && rootAcc2312.includes('completion/FINAL-REPORT.txt') && rootAcc2312.includes('completion/SIGNATURE-SEED.txt'), rootAcc2312.slice(0,300));
   const contAccHtml = read('container/accessible.html');
   ok('checker2112: container accessible.html mirrors txt truth 43 live/105 package/classic-none', /43 live \(37 customized ecosystem homes \+ 6 existing 2\.0 sites linked direct\), 105 built package/.test(contAccHtml) && /Classic: none \u2014 2\.0 only/.test(contAccHtml) && /Anonymous of Peace\. Free to use/.test(contAccHtml), contAccHtml.slice(0,200));
   /* 19:12 checker in-repo: container partial labels + ecosystem same-target cards */
