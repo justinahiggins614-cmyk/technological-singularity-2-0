@@ -36,6 +36,34 @@ var CONV=[[ /([\d.]+)\s*(km|kilometers?)\s*(?:to|in)\s*(miles?|mi)\b/,function(v
 [/([\d.]+)\s*(meters?|m)\s*(?:to|in)\s*(feet|ft)\b/,function(v){return[v*3.28084,'feet'];}],
 [/([\d.]+)\s*(feet|ft)\s*(?:to|in)\s*(meters?|m)\b/,function(v){return[v*0.3048,'meters'];}]];
 function fmt(n){return String(Math.round(n*10000)/10000);}
+
+function kindFor(title){var t=String(title).toLowerCase();
+ if(/tip|bill split|split.*bill/.test(t))return 'tip-calculator';
+ if(/\bbmi\b|body mass/.test(t))return 'bmi-calculator';
+ if(/percent/.test(t))return 'percent-calculator';
+ if(/word count/.test(t))return 'word-counter';
+ if(/checklist|packing|planner|to-?do|list/.test(t))return 'checklist';
+ if(/calculator|calculate/.test(t))return 'calculator';
+ return 'notes-organizer';}
+function appJsFor(kind){var body={
+ 'tip-calculator':"var n=q.match(/[\\d.]+/g)||[];var bill=+n[0]||0,pct=n[1]==null?20:+n[1],people=Math.max(1,parseInt(n[2])||1);var tip=bill*pct/100,total=bill+tip;return 'Tip $'+tip.toFixed(2)+' | Total $'+total.toFixed(2)+' | Per person $'+(total/people).toFixed(2);",
+ 'bmi-calculator':"var n=q.match(/[\\d.]+/g)||[];var kg=+n[0]||0,m=+n[1]||0;if(!kg||!m)return 'Enter weight kg and height m, e.g. 70 1.75';var bmi=kg/(m*m);return 'BMI '+bmi.toFixed(1);",
+ 'percent-calculator':"var n=q.match(/[\\d.]+/g)||[];var pct=+n[0]||0,of=+n[1]||0;return pct+'% of '+of+' = '+(pct/100*of);",
+ 'word-counter':"var w=q.trim()?q.trim().split(/\\s+/):[];return w.length+' words, '+q.length+' characters';",
+ 'checklist':"var items=q.split(/[,\\n]/).map(function(x){return x.trim();}).filter(Boolean);if(!items.length)return 'Enter items separated by commas';return items.map(function(x,i){return (i+1)+'. [ ] '+x;}).join(' | ')+' ('+items.length+' items)';",
+ 'calculator':"if(!/^[\\d\\s+\\-*/().%]+$/.test(q))return 'Enter arithmetic, e.g. 12*8+4';try{return q+' = '+Function('\"use strict\";return('+q+')')();}catch(e){return 'Could not calculate that';}",
+ 'notes-organizer':"var lines=q.split(/[,\\n]/).map(function(x){return x.trim();}).filter(Boolean);if(!lines.length)return 'Enter notes separated by commas';return lines.length+' notes: '+lines.join(' | ');"
+ }[kind]||"return q;";
+ return 'function compute(q){q=String(q||"");'+body+'}\nif(typeof document!=="undefined"){document.getElementById("go").addEventListener("click",function(){document.getElementById("out").textContent=compute(document.getElementById("q").value);});}\nif(typeof module!=="undefined"&&module.exports)module.exports={compute:compute};';}
+function purposeCases(kind){return {
+ 'tip-calculator':[['100 20 4','Per person $30.00'],['50 10 2','Total $55.00']],
+ 'bmi-calculator':[['70 1.75','BMI 22.9']],
+ 'percent-calculator':[['20 150','= 30']],
+ 'word-counter':[['one two three','3 words']],
+ 'checklist':[['tent, water, food','3 items']],
+ 'calculator':[['12*8+4','= 100']],
+ 'notes-organizer':[['alpha, beta','2 notes']]
+ }[kind]||[];}
 function testArtifact(files){ /* execute real checks on generated files */
  var checks=[],html=(files.filter(function(f){return f.name==='index.html';})[0]||{}).content||'';
  function chk(name,ok,detail){checks.push({name:name,pass:!!ok,detail:detail||''});}
@@ -48,8 +76,17 @@ function testArtifact(files){ /* execute real checks on generated files */
  chk('accessible.txt present',files.some(function(f){return f.name==='accessible.txt';}));
  var js=(files.filter(function(f){return f.name==='app.js';})[0]||{}).content||'';
  if(js){try{new Function(js);chk('app.js parses',true);}catch(e){chk('app.js parses',false,e.message);}}
+ var spec=(files.filter(function(f){return f.name==='SPEC.txt';})[0]||{}).content||'';
+ var kind=(spec.match(/Kind:\s*(\S+)/)||[])[1]||'';
+ if(kind&&js){try{var compute=new Function(js+';return compute;')();
+  purposeCases(kind).forEach(function(c){var got=String(compute(c[0]));chk('purpose '+kind+' "'+c[0]+'"',got.indexOf(c[1])>-1,got);});
+ }catch(e){chk('purpose executes',false,e.message);}}
+ else if(kind){chk('purpose app.js present',false);}
  return {checks:checks,pass:checks.every(function(c){return c.pass;}),passed:checks.filter(function(c){return c.pass;}).length,total:checks.length};}
 function repairArtifact(files,report){ /* fix known failures, return new files */
+ var spec=(files.filter(function(f){return f.name==='SPEC.txt';})[0]||{}).content||'';
+ var kind=(spec.match(/Kind:\s*(\S+)/)||[])[1]||'notes-organizer';
+ files=files.map(function(f){return f.name==='app.js'?{name:f.name,content:appJsFor(kind)}:f;});
  return files.map(function(f){if(f.name!=='index.html')return f;var h=f.content;
   if(!/^<!DOCTYPE html>/i.test(h))h='<!DOCTYPE html>\n'+h;
   if(!/name="viewport"/.test(h))h=h.replace(/<head>/i,'<head><meta name="viewport" content="width=device-width, initial-scale=1">');
@@ -58,11 +95,11 @@ function repairArtifact(files,report){ /* fix known failures, return new files *
   return {name:f.name,content:h};});}
 function buildProject(need,cfg){var title=String(need||'project').replace(/\s+/g,' ').trim(),name=slug(title);
  var html='<!DOCTYPE html>\n<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">\n<title>'+esc(title)+'</title><style>body{font-family:system-ui;margin:0;background:#07102b;color:#eef2ff}main{max-width:860px;margin:auto;padding:24px}.card{background:#101c42;border:1px solid #2b3f7d;border-radius:16px;padding:18px}button{background:#f5c542;border:0;border-radius:10px;padding:10px 16px;font-weight:700}input{padding:10px;border-radius:10px;width:70%}</style></head>\n<body><main aria-label="'+esc(title)+'"><h1>'+esc(title)+'</h1><p>Built by '+(cfg.name||'Master AI')+' ('+(cfg.subject||'general')+'). Free to use. By Anonymous of Peace.</p><section class="card"><label>Try it <input id="q" placeholder="Type here"></label> <button id="go" type="button">Run</button><p id="out" aria-live="polite"></p></section></main><script src="app.js"><\/script></body></html>';
- var js='document.getElementById("go").addEventListener("click",function(){var q=document.getElementById("q").value;document.getElementById("out").textContent=q?("Working: "+q):"Type something first.";});';
+ var kind=kindFor(title);var js=appJsFor(kind);var _old='document.getElementById("go").addEventListener("click",function(){var q=document.getElementById("q").value;document.getElementById("out").textContent=q?("Working: "+q):"Type something first.";});';
  var files=[{name:'index.html',content:html},{name:'app.js',content:js},
   {name:'README.txt',content:title+'\nBy Anonymous of Peace. Free to use.\nOpen index.html. Status: generated + purpose-tested locally; NOT deployed until published and verified live.\nSeed: '+(cfg.seed||'signature-seed-v1')+'\n'},
   {name:'accessible.txt',content:title+'\nPlain accessible version. Open index.html for the interactive version.\n'},
-  {name:'SPEC.txt',content:'Need: '+title+'\nSubject: '+(cfg.subject||'general')+'\nTests: see test report in chat/ZIP manifest.\n'}];
+  {name:'SPEC.txt',content:'Need: '+title+'\nKind: '+kind+'\nSubject: '+(cfg.subject||'general')+'\nTests: see test report in chat/ZIP manifest.\n'}];
  var report=testArtifact(files);if(!report.pass){files=repairArtifact(files,report);report=testArtifact(files);}
  files.push({name:'TEST-REPORT.txt',content:report.checks.map(function(c){return (c.pass?'PASS':'FAIL')+' '+c.name+(c.detail?' — '+c.detail:'');}).join('\n')+'\n'+report.passed+'/'+report.total+'\n'});
  var zip=zipStore(files);
