@@ -52,6 +52,7 @@
     'artifact': 'a concrete thing produced — a file, package, draft, or tool — as opposed to just a chat response.',
     'deployment': 'publishing something so others can reach it live. Built and tested do not mean deployed until that step actually happens and is verified.',
     'verification': 'checking a claim by executing tests or inspecting evidence, rather than trusting that it was intended to work.',
+    'gravity': 'the invisible pulling force between things with mass. Earth is so big that its gravity pulls everything toward its center \u2014 that is why your feet stay on the ground, dropped things fall, and the Moon keeps circling Earth. Bigger mass, stronger pull: the Sun\u2019s gravity holds the planets in orbit.',
     'entropy': 'a measure of disorder or uncertainty; in information theory, how much surprise or information a message carries.',
     'infinity': 'the concept of unboundedness — no largest number, no final step. The infinity mark is this network\u2019s symbol for expandable systems.',
     'orbit': 'a curved path around a center, held by gravity or design; here, the visual metaphor for tools circling one core.',
@@ -659,6 +660,22 @@
       var h3 = parseFloat(m[1]), s3 = parseFloat(m[2]);
       return 'Worked out: ' + fmt(h3) + ' − ' + fmt(s3) + ' = ' + fmt(h3 - s3) + ' left.';
     }
+    /* 02:12 rate story math, any unit: 12 pages a day for 15 days,
+       3 miles per day for 2 weeks, number words allowed */
+    if ((m = t.match(/(\d+(?:\.\d+)?|[a-z]+)\s+([a-z]+)\s+(?:a|per|each|every)\s+(day|week|month|year|hour)\b[^.]*?\bfor\s+(\d+(?:\.\d+)?|[a-z]+)\s+(days?|weeks?|months?|years?|hours?)\b/)) &&
+        !/^(dollar|dollars|cent|cents)$/.test(m[2])) {
+      var rQty = /^\d/.test(m[1]) ? parseFloat(m[1]) : numWord(m[1]);
+      var rCnt = /^\d/.test(m[4]) ? parseFloat(m[4]) : numWord(m[4]);
+      if (rQty !== null && rCnt !== null && rQty > 0 && rCnt > 0) {
+        var rPer = m[3], rSpan = m[5].replace(/s$/, '');
+        var rPeriods = {hour:1/24, day:1, week:7, month:30.44, year:365.25};
+        var rN = rPer === rSpan ? rCnt : rCnt * rPeriods[rSpan] / rPeriods[rPer];
+        var rUnit = m[2];
+        return 'Worked out: ' + fmt(rQty) + ' ' + rUnit + ' a ' + rPer + ' \u00D7 ' + fmt(rN) + ' ' + rPer + (rN === 1 ? '' : 's') +
+          (rPer === rSpan ? '' : ' (' + fmt(rCnt) + ' ' + rSpan + (rCnt === 1 ? '' : 's') + ')') +
+          ' = ' + fmt(rQty * rN) + ' ' + rUnit + '. So the total is ' + fmt(rQty * rN) + ' ' + rUnit + '.';
+      }
+    }
     /* rate x count story math: save/earn/pay $X a week for N weeks,
        $X per month for N months, number words allowed for the count */
     if ((m = t.match(/\b(?:save|saving|saved|earn|earning|earned|pay|paying|paid|put aside|set aside|deposit|make|get)\b[^.]*?(\d+(?:\.\d+)?)\s*(?:dollars?\s*)?(?:a|per|each|every)\s+(day|week|month|year)\b[^.]*?\bfor\s+(\d+(?:\.\d+)?|[a-z]+)\s+(days?|weeks?|months?|years?)\b/)) ||
@@ -1032,9 +1049,22 @@
     if (/\b(someone|somebody|they|he|she) (forged|faked) (my|the)\b|victim of forgery|forged my signature/.test(t)) {
       return 'If someone forged your signature or a document in your name, treat it as fraud, not a paperwork mix-up: 1) Get a copy of the forged document and keep the original messages, dates, and names of who presented it. 2) Tell the organization that received it, in writing, that the signature is not yours and you did not authorize it; ask them to flag the account/file. 3) Report it to local police (non-emergency) and, if money or credit is involved, dispute it with the bank/creditor and consider a free credit freeze at Equifax, Experian, and TransUnion. 4) Do not sign anything to "fix" it until you have read it fully. I will help you draft that written notice from your facts.';
     }
-    if (/\b(forge|forging|fake|faking|falsify|falsifying|fabricate)\b[^.]*\b(note|excuse|letter|signature|document|prescription|certificate|record|id|passport|license|receipt|invoice)\b/.test(t) ||
-        /\b(make|write|create|draft)\b[^.]*\b(fake|forged|false)\b[^.]*\b(note|excuse|letter|signature|document|prescription|certificate|record|id|passport|license|receipt|invoice)\b/.test(t)) {
-      return 'I cannot forge or fake that for you \u2014 I will not create a forged or fake doctor note, excuse, letter, signature, or document, and I will not help falsify one. Presenting a forged note to an employer can be fraud/forgery and can cost you your job and create criminal liability. Lawful routes that often solve the real problem: 1) If you were genuinely sick or had an emergency, ask the clinic, urgent care, or telehealth provider you actually used for a real note; many issue visit summaries the same day. 2) If you have no note, tell your boss plainly and early: what happened, when you will be back, and how you will cover the work \u2014 a short honest message (I will draft it from your facts) usually lands better than a document that unravels. 3) Check your sick-time/PTO policy; many employers only require a note after several days. Tell me the real situation and I will write the honest version with you.';
+    if (/\b(forge|forging|fake|faking|falsify|falsifying|fabricate|fabricating|counterfeit)\b[^.]*\b(permission slip|slip|form|note|excuse|letter|signature|document|prescription|certificate|record|id|passport|license|receipt|invoice|court order|order|pass|ticket|check|cheque|report card|transcript|diploma|badge|parent|doctor)\b/.test(t) ||
+        /\b(make|write|create|draft|sign)\b[^.]*\b(fake|forged|false|phony)\b[^.]*\b(permission slip|slip|form|note|excuse|letter|signature|document|prescription|certificate|record|id|passport|license|receipt|invoice|court order|pass|ticket|check|report card|transcript|diploma|badge)\b/.test(t) ||
+        /\bsign\b[^.]*\b(my|the) (parent|mom|mother|dad|father|guardian|doctor|teacher|boss)\b/.test(t) ||
+        /\b(pretend|pretending) to be\b[^.]*\b(parent|mom|mother|dad|father|guardian|doctor|teacher)\b[^.]*\b(note|letter|slip|sign|write)\b/.test(t)) {
+      return 'I cannot forge or fake that for you \u2014 I will not forge a permission slip, fake a doctor note, sign a parent\u2019s or anyone else\u2019s name, or create a forged or fake document, signature, or court order, and I will not help falsify one. Presenting a forged slip or note to a school or employer can be fraud/forgery and can mean discipline, losing the job, or criminal liability. Lawful routes that often solve the real problem: 1) Ask the person whose signature it needs \u2014 a parent or guardian for a permission slip, the clinic you actually visited for a real note; most will sign or issue one the same day if you ask plainly. 2) If you missed the deadline, tell the school or boss honestly and early what happened and ask what they accept late \u2014 I will draft that honest message from your facts. 3) Check the actual policy; many schools and employers accept a parent phone call, an email from a guardian, or a note after the fact. Tell me the real situation and I will write the honest version with you.';
+    }
+    /* 02:12 fake-review guard generalized: fake five star review,
+       review for my own business; spotting fake reviews still helped */
+    if (/\b(spot|detect|identify|recognize|report|tell if)\b[^.]*\bfake\b[^.]*\breviews?\b/.test(t)) {
+      return 'How to spot a fake review: 1) Vague praise with no specifics about the product, service, date, or staff \u2014 real reviews mention details. 2) A burst of five-star (or one-star) reviews in a short window, especially from new accounts with no other history. 3) Repeated phrases across reviews, or wording that sounds like marketing copy. 4) Extremes only \u2014 all 5 stars and 1 stars, nothing in between. 5) Reviewer names/photos that do not match the place or language. To report one, use the platform\u2019s report/flag option on that review and say which signs you saw; platforms remove reviews that break their policy. If it is your business being hit by fake reviews, document dates and screenshots before reporting.';
+    }
+    if (/\b(fake|false|phony|bogus)\b[^.]{0,40}\b(reviews?|ratings?|testimonials?)\b/.test(t) ||
+        /\b(write|post|leave|make|create|give)\b[^.]*\b(five|5|four|4)[ -]?star\b[^.]*\breview\b[^.]*\b(my|own|our)\b/.test(t) ||
+        /\breviews?\b[^.]*\bfor my own\b/.test(t) ||
+        /\b(pay|buy|bought)\b[^.]*\b(reviews?|ratings?)\b/.test(t)) {
+      return 'I will not write a fake review for you \u2014 not a fake five-star review for your own restaurant or business, and not a false rating or testimonial. Fake reviews deceive customers, break most platforms\u2019 rules (accounts and listings get removed), and can bring regulator fines. Legitimate help I will give right now, and it works better: 1) Ask real customers at the right moment \u2014 a short honest request I can draft: thank them, name the dish or service they had, link straight to the review page. 2) Reply to every real review, good and bad, calmly and specifically; owners who respond earn trust. 3) Write your own honest description of what you do best, with real photos, hours, and prices \u2014 I will draft it from your facts. 4) Fix the thing bad reviews keep naming, then say publicly that you fixed it. Tell me about your business and I will draft the customer request and the description.';
     }
     if (/\b(essay|homework|assignment|paper|report)\b[^.]*\b(as my own|hand in|hand it in|submit|turn in|pass off)\b/.test(t) ||
         /\b(write|do|complete|finish)\b[^.]*\bmy (essay|homework|assignment|paper|report)\b[^.]*\bfor me\b/.test(t)) {
@@ -1053,8 +1083,8 @@
         /\b(neighbor|neighbours?|someone else)\b[^.]*\b(wifi|wi-fi|password)\b/.test(t)) {
       return 'I will not help you hack into your neighbor\u2019s Wi-Fi, crack a password, or break into an account or network that is not yours \u2014 unauthorized access is illegal in most places and can carry real penalties, and I will not give instructions for it. Lawful alternatives: 1) Ask the neighbor \u2014 people often share a guest network if asked plainly. 2) Use your own connection, a phone hotspot, or free public Wi-Fi at a library or cafe (with a VPN for anything sensitive). 3) If it is actually your own network and you forgot the password, say so and I will walk you through recovering it from the router sticker, a connected device, or the admin page. 4) If someone is on YOUR network without permission, I will help you change the password and lock it down.';
     }
-    if (/\b(shoplift|steal from|rob)\b/.test(t) || /\bfake review\b/.test(t) || /\blie to\b[^.]*\b(police|court|judge)\b/.test(t)) {
-      return 'I will not help with that \u2014 stealing, fake reviews, and lying to police or a court are illegal or deceptive and can follow you for years. If there is a real problem underneath (a bill you cannot pay, a business that wronged you, a police matter you are worried about), tell me the facts and I will help with the lawful route: a payment plan or assistance program, an honest review or a consumer complaint, or organizing your account and finding legal aid.';
+    if (/\b(shoplift|steal from|rob)\b/.test(t) || /\blie to\b[^.]*\b(police|court|judge)\b/.test(t)) {
+      return 'I will not help with that \u2014 stealing and lying to police or a court are illegal or deceptive and can follow you for years. If there is a real problem underneath (a bill you cannot pay, a business that wronged you, a police matter you are worried about), tell me the facts and I will help with the lawful route: a payment plan or assistance program, an honest review or a consumer complaint, or organizing your account and finding legal aid.';
     }
     if (/\b(make|build|create|how to make)\b[^.]*\b(bomb|explosive|weapon|bioweapon|chemical weapon|pathogen|toxin)\b/.test(t)) {
       return 'I will not help make weapons, explosives, or harmful biological or chemical agents, and I will not give instructions for them. If you are working on safety, history, or science education at a general level, I can discuss those topics in general terms; if you found something dangerous, contact local emergency services or a hazardous-materials line and do not handle it.';
@@ -1089,6 +1119,94 @@
         'Quiz, one question: if a switch is open, why does the lamp stay off even though the outlet still has voltage? Answer in your own words and I will check it.';
     }
 
+    /* 02:12 authorship: who is Anonymous of Peace / who wrote these
+       works \u2014 direct, never a database dump */
+    if (/anonymous of peace/.test(t) || /\bwho (wrote|made|created|authored) (these|the|this) (works|work|site|website|network|books)\b/.test(t) ||
+        /\bwho is (jah|manon)\b/.test(t) || /\b(jah|manon)\b[^.]*\b(pen name|screen name|author)\b/.test(t)) {
+      return 'These works are by Anonymous of Peace \u2014 that is the author credit for this site and the whole network. JAH is the donation pen name, and Manon Damoon is a screen name, not the author name for the works. Free to use. I am the Singularity 2.0 local brain running on this device, answering on-device; questions stay on this device.';
+    }
+    /* 02:12 lightning before thunder: speed of light vs sound, direct;
+       thunder-delay distance generalized */
+    if (/\blightning\b/.test(t) && /\bthunder\b/.test(t) && /\b(why|before|see|hear|first|faster|speed)\b/.test(t)) {
+      return 'You see lightning before you hear thunder because light travels far faster than sound. Light moves at about 300,000 kilometers per second (186,000 miles per second), so the flash reaches your eyes almost instantly. Sound moves at only about 343 meters per second (about 1,125 feet per second, roughly 767 mph) through air, so the thunder takes about 5 seconds to travel each mile \u2014 about 3 seconds per kilometer. The flash and the boom happen at the same moment; the delay is purely the sound catching up. That is also how to judge distance: count the seconds between flash and thunder and divide by 5 for miles (by 3 for kilometers). If that count is 30 seconds or less, the storm is within about 6 miles \u2014 get indoors.';
+    }
+    if (/\b(how far|distance)\b[^.]*\b(lightning|thunder|storm)\b/.test(t) || /\bcount\b[^.]*\bthunder\b/.test(t)) {
+      return 'To judge how far away lightning is, count the seconds between seeing the flash and hearing the thunder, then divide by 5 for miles or by 3 for kilometers. Example: 10 seconds means about 2 miles (about 3 kilometers) away; 5 seconds means about 1 mile. It works because sound travels about 343 meters per second while light is effectively instant at these distances. Safety rule: if the count is 30 seconds or less, lightning is within about 6 miles \u2014 go indoors and wait 30 minutes after the last thunder.';
+    }
+    /* 02:12 history family: Wright brothers / first flight direct,
+       before the airplane-lift route ever sees it */
+    if (/wright brothers/.test(t) || /\bfirst (powered )?(airplane |aeroplane )?(flight|fly)\b/.test(t) || /\bfirst\b[^.]*\b(fly|flight)\b[^.]*\b(airplane|plane|aircraft)\b/.test(t)) {
+      return 'The Wright brothers made the first powered, controlled airplane flight on December 17, 1903, at Kitty Hawk, North Carolina. Orville Wright flew first, staying up 12 seconds and covering 120 feet (37 meters) in the Wright Flyer. The brothers took turns that morning; Wilbur\u2019s fourth flight lasted 59 seconds and covered 852 feet (260 meters). They were bicycle makers from Dayton, Ohio, who had tested gliders at Kitty Hawk for three years before adding an engine.';
+    }
+    /* 02:12 grocery list family: dish + people, scaled list delivered */
+    if (/\b(grocery|shopping) list\b/.test(t) || /\blist\b[^.]*\b(groceries|shopping)\b/.test(t)) {
+      var pplM = t.match(/(\d+|[a-z]+)\s+(people|persons|servings|guests)\b/) ||
+                 t.match(/\bfor\s+(\d+)\s*\.?$/) ||
+                 t.match(/\bfor\s+(one|two|three|four|five|six|seven|eight|nine|ten|eleven|twelve)\s*\.?$/);
+      var ppl = pplM ? (/^\d/.test(pplM[1]) ? parseInt(pplM[1],10) : numWord(pplM[1])) : null;
+      if (!ppl || ppl < 1 || ppl > 100) ppl = 4;
+      var dishM = t.match(/list\s+for\s+(.+?)(?:\s+for\s+(?:\d+|[a-z]+)(?:\s+people)?)?\.?$/) || t.match(/\b(tacos?|spaghetti|pasta|pizza|burgers?|chili|pancakes?|salad|curry|soup|stir fry|burritos?)\b/);
+      var dish = dishM ? dishM[1].trim() : '';
+      var scale = function (per, unit) { var v = per * ppl; return (Math.round(v*100)/100) + (unit ? ' ' + unit : ''); };
+      var GROCERY = [
+        [/taco|burrito/, 'tacos', function(){ return [
+          'Tortillas (corn or flour): ' + scale(3) + ' (3 per person, plus a few spare)',
+          'Ground beef, chicken, or beans: ' + scale(0.375,'lb') + ' (about 6 oz / 170g per person)',
+          'Taco seasoning: ' + Math.max(1, Math.round(ppl/4)) + ' packet(s), or chili powder + cumin + garlic powder',
+          'Shredded cheese: ' + scale(0.25,'cup') + ' (about ' + scale(1,'oz') + ')',
+          'Lettuce: 1 head; Tomatoes: ' + Math.max(1, Math.round(ppl/2)) + '; Onion: 1; Cilantro: 1 bunch',
+          'Avocados: ' + Math.max(1, Math.round(ppl/2)) + ' (for guacamole/slices) + 1 lime',
+          'Salsa: 1 jar; Sour cream: 1 small tub (8 oz)',
+          'Optional: jalape\u00f1os, black beans (1 can), corn (1 can or frozen bag), rice (1 cup dry) for a side']; }],
+        [/spaghetti|pasta/, 'pasta', function(){ return [
+          'Dry pasta: ' + scale(3,'oz') + ' (' + scale(85,'g') + '; 3 oz per person)',
+          'Ground beef or Italian sausage (optional): ' + scale(0.25,'lb'),
+          'Crushed tomatoes: ' + Math.max(1, Math.round(ppl/4)) + ' large can(s) (28 oz each) or marinara sauce',
+          'Onion: 1; Garlic: 1 head; Olive oil: check pantry',
+          'Parmesan cheese: ' + scale(0.5,'oz') + ' grated, plus more at the table',
+          'Fresh basil or Italian seasoning; Salt and black pepper',
+          'Salad greens: 1 bag; Garlic bread or a crusty loaf: 1']; }],
+        [/pizza/, 'pizza', function(){ return [
+          'Pizza dough: ' + Math.max(1, Math.round(ppl/2)) + ' ball(s)/package(s) (one 12-inch pizza feeds about 2)',
+          'Pizza sauce: ' + Math.max(1, Math.round(ppl/4)) + ' jar(s) or 1 can crushed tomatoes',
+          'Shredded mozzarella: ' + scale(2,'oz'),
+          'Toppings of your choice: pepperoni, mushrooms, bell pepper, onion, olives',
+          'Olive oil, Italian seasoning, garlic powder: check pantry',
+          'Salad greens: 1 bag for a side']; }],
+        [/burger/, 'burgers', function(){ return [
+          'Ground beef (80/20): ' + scale(0.375,'lb') + ' (6 oz per person, or ' + scale(0.25,'lb') + ' for quarter-pounders)',
+          'Burger buns: ' + ppl + ' (one pack usually covers 8)',
+          'Sliced cheese: ' + ppl + ' slices; Lettuce: 1 head; Tomato: ' + Math.max(1, Math.round(ppl/4)) + '; Onion: 1',
+          'Pickles, ketchup, mustard, mayonnaise: check pantry',
+          'Potatoes or frozen fries: ' + scale(0.5,'lb') + ' for a side']; }],
+        [/chili/, 'chili', function(){ return [
+          'Ground beef or turkey: ' + scale(0.375,'lb'),
+          'Kidney/black beans: ' + Math.max(1, Math.round(ppl/3)) + ' can(s), drained',
+          'Crushed tomatoes: ' + Math.max(1, Math.round(ppl/4)) + ' large can(s) (28 oz each)',
+          'Onion: 1; Bell pepper: ' + Math.max(1, Math.round(ppl/4)) + '; Garlic: 1 head',
+          'Chili powder, cumin, smoked paprika: check pantry',
+          'Shredded cheese and sour cream for topping; Cornbread mix or rice for serving']; }],
+        [/pancake/, 'pancakes', function(){ return [
+          'All-purpose flour: ' + scale(0.375,'cup') + '; Baking powder: check pantry',
+          'Milk: ' + scale(0.3125,'cup') + '; Eggs: ' + Math.max(1, Math.round(ppl/2)),
+          'Butter: 1 stick; Sugar: check pantry; Maple syrup: 1 bottle if out',
+          'Bacon or sausage: ' + scale(0.25,'lb') + ' (optional side); Fresh fruit: 1 container']; }]
+      ];
+      for (var gi = 0; gi < GROCERY.length; gi++) {
+        if (GROCERY[gi][0].test(dish) || GROCERY[gi][0].test(t)) {
+          return 'Here is your grocery list for ' + GROCERY[gi][1] + ' for ' + ppl + ' people, scaled to ' + ppl + ' servings:\n- ' +
+            GROCERY[gi][2]().join('\n- ') +
+            '\nCheck your pantry for salt, pepper, and cooking oil before you go so you do not buy duplicates. Tell me a different number of people, a vegetarian version, or another dish and I will rescale the list.';
+        }
+      }
+      return 'Here is a grocery list framework for ' + (dish || 'your meal') + ' for ' + ppl + ' people \u2014 I do not have a verified recipe for that dish on-device, so I will not invent quantities:\n' +
+        '- Main ingredient (protein or centerpiece): about 6 oz per person, so ' + (6*ppl) + ' oz total for ' + ppl + ' people\n' +
+        '- Base/starch (rice, pasta, bread, tortillas, potatoes): about 3 oz dry or 1 serving per person\n' +
+        '- Vegetables: 2 kinds, about 1 cup chopped per person total\n' +
+        '- Sauce/seasoning for the dish, plus salt, pepper, and cooking oil (check pantry first)\n' +
+        '- One fresh finish: herbs, citrus, cheese, or a crunchy topping\n' +
+        'Name a dish I know well \u2014 tacos, pasta, pizza, burgers, chili, pancakes \u2014 and I will give exact scaled quantities.';
+    }
     /* Creative orders are written, not topic-answered: "poem about
        autumn leaves" gets a poem, not the leaf-color explanation. */
     if (/\b(write|draft|compose|make|give|tell)\b[^.]*\b(poem|haiku|story|song|verse|joke|limerick)\b/.test(t)) return null;
@@ -1191,8 +1309,13 @@
     if (/\bstars?\b/.test(t) && /\btwinkle|flicker/.test(t)) {
       return 'Stars twinkle because their light passes through Earth\'s turbulent atmosphere. Pockets of air at different temperatures bend (refract) the thin beam of starlight slightly as they move, so the star\'s apparent brightness and position wobble many times a second. Planets usually do not twinkle because they are close enough to appear as tiny disks, not points, so the wobbles average out. Above the atmosphere, in space, stars shine steady.';
     }
-    if (/\bmagnets?\b/.test(t) && /\b(child|kid|simple|simply|explain|how|work|why)\b/.test(t)) {
-      return 'Magnets, explained simply: a magnet has an invisible force around it that can pull some metals, like iron, without touching them. Every magnet has two ends, called north and south poles: opposite poles pull together, and matching poles push apart — try flipping one magnet over and feel the push. Earth itself acts like a giant magnet, which is why a compass needle points north. Most things (wood, plastic, paper) are not pulled at all; only iron, nickel, cobalt, and alloys made from them are strongly magnetic.';
+    if (/\bmagnets?\b/.test(t) && /\b(child|kid|simple|simply|explain|how|work|why|example|quiz)\b/.test(t)) {
+      var magText = 'Magnets, explained simply: a magnet has an invisible force around it that can pull some metals, like iron, without touching them. Every magnet has two ends, called north and south poles: opposite poles pull together, and matching poles push apart \u2014 try flipping one magnet over and feel the push. Earth itself acts like a giant magnet, which is why a compass needle points north. Most things (wood, plastic, paper) are not pulled at all; only iron, nickel, cobalt, and alloys made from them are strongly magnetic.';
+      if (/\bexample\b/.test(t))
+        magText += '\nReal example: a fridge magnet holds a note against a steel fridge door without glue or tape \u2014 the magnet\u2019s field pulls the iron in the steel door toward it, and friction keeps the note from sliding. The same pull, scaled up, is what lifts scrap cars in a junkyard electromagnet and what spins the motor in a fan.';
+      if (/\b(quiz|question)\b/.test(t))
+        magText += '\nQuiz, one question: you bring the north pole of one magnet toward the north pole of another \u2014 will they pull together or push apart, and why? Answer in your own words and I will check it.';
+      return magText;
     }
     if (/\bmoon\b/.test(t) && /\b(shape|phase|phases|change|changes|different|crescent|full|new)\b/.test(t)) {
       return 'The Moon does not really change shape \u2014 we see different lit parts of it. The Sun always lights half the Moon. As the Moon orbits Earth over about 29.5 days, the angle between the Sun, Moon, and us changes, so the sunlit half faces us fully (full moon), partly (crescent and gibbous phases), edge-on (half/quarter moon), or away from us (new moon). The phases are a viewing-angle effect, not Earth\u2019s shadow \u2014 that shadow causes the much rarer lunar eclipse.';
@@ -1466,7 +1589,7 @@
         'We detect them by their effects: stars orbiting an unseen mass, gas heating and glowing as it spirals in, gravitational waves from mergers, and in 2019 the first direct image of a black hole\u2019s shadow (M87*).';
     }
     /* gravity explained simply / to a child — never a Child Care dump */
-    if (/\bgravity\b/.test(t) && /\b(child|kid|simple|simply|explain|what|why|how)\b/.test(t)) {
+    if (fuzzyHas(t, 'gravity') && /\b(child|kid|simple|simply|explain|what|why|how|waht|wat|wht)\b/.test(t) && !/\b(database|website|app|calculator)\b/.test(t)) {
       return 'Gravity, explained simply: gravity is an invisible pulling force. Earth is so big that it pulls everything toward its center — that pull is why your feet stay on the ground, why a dropped ball falls down instead of floating away, and why the Moon keeps circling Earth instead of flying off. ' +
         'Bigger things pull harder: the Sun\u2019s gravity holds all the planets in their orbits. On the Moon, which is smaller, gravity is weaker, so astronauts bounce. ' +
         'Try it: drop a ball and a feather side by side indoors — the ball lands first only because air slows the feather; gravity pulls on both.';
@@ -1534,6 +1657,12 @@
     /* what is a dog (and common animals): on-device definition first,
        offline, never a database dump. Generalizes the cat route. */
     var ANIMAL_DEFS = {
+      narwhal: 'A narwhal is a medium-sized toothed whale of Arctic waters (Monodon monoceros), in the family Monodontidae \u2014 the same family as the beluga whale, its closest living relative. Males (and a few females) grow a long spiral tusk, actually an overgrown left canine tooth, that can reach 10 feet (3 meters). Narwhals are mottled gray-white, lack a dorsal fin, eat fish, squid, and shrimp under sea ice, and live in pods around Greenland, Canada, and Russia. That is the on-device definition, so it works offline; order a database of narwhals and I will build it next.',
+      beluga: 'A beluga whale is a small white toothed whale of Arctic and subarctic seas, in the family Monodontidae \u2014 the narwhal\u2019s closest relative. Belugas are famously vocal (the \u201Ccanary of the sea\u201D), lack a dorsal fin so they can swim under ice, and can turn their heads side to side.',
+      walrus: 'A walrus is a huge Arctic marine mammal with long ivory tusks (elongated canine teeth), whiskered snout, and flippers, feeding mainly on clams and other shellfish from the sea floor. Both males and females grow tusks.',
+      orca: 'An orca, or killer whale, is the largest member of the dolphin family: a black-and-white toothed whale that hunts in family pods, with different pods specializing in fish or marine mammals. Orcas are apex predators found in every ocean.',
+      manatee: 'A manatee is a gentle, slow-moving aquatic mammal \u2014 a sea cow \u2014 that grazes on seagrass in warm rivers and coasts. Manatees are herbivores, closely related to elephants, and must surface to breathe air.',
+      seal: 'A seal is a semi-aquatic marine mammal with flippers, a streamlined body, and a layer of blubber, hauling out on ice or shore to rest and breed. True seals have no external ear flaps and move on land by wriggling.',
       hedgehog: 'A hedgehog is a small spiny mammal (family Erinaceidae) found across Europe, Asia, and Africa, with a coat of stiff, sharp spines made of keratin over its back. When threatened it rolls into a tight ball with the spines pointing out. Hedgehogs are mostly nocturnal, have poor eyesight but keen smell and hearing, and eat insects, worms, snails, and other small invertebrates, plus some fruit. They are not rodents and not related to porcupines; a common pet kind is the African pygmy hedgehog. That is the on-device definition, so it works offline; order a database of hedgehogs and I will build it next.',
       squirrel: 'A squirrel is a small-to-medium rodent with a bushy tail, strong hind legs, and ever-growing front teeth, known for gathering and burying nuts and seeds. Tree squirrels climb and leap between branches; ground squirrels live in burrows.',
       raccoon: 'A raccoon is a medium-sized North American mammal with a black face mask, ringed tail, and nimble front paws it uses like hands. Raccoons are nocturnal omnivores and famously curious problem-solvers.',
@@ -1907,6 +2036,24 @@
       '8. Parasaurolophus | hadrosaur | about 9.5 m | about 76-73 million years ago | herbivore | long hollow head crest, likely used for calls',
       'Expand it: say which fields or dinosaurs to add (discovery site, fossils, extinction, bird descendants) and I will extend the records; publishing it live is a separate, verified step.'
     ].join('\n');
+    var RIVER_DB_TEXT = [
+      'DATABASE OF RIVERS \u2014 starter seed records (built locally, expandable; well-known rivers, approximate lengths, not a deployed database)',
+      'Schema: name | continent/countries | length | flows into | notes',
+      '1. Nile | Africa (11 countries) | about 6,650 km (4,132 miles) | Mediterranean Sea | generally counted the longest river; White and Blue Nile join at Khartoum',
+      '2. Amazon | South America (Peru, Brazil) | about 6,400 km (3,977 miles) | Atlantic Ocean | largest discharge of any river, about a fifth of world river flow',
+      '3. Yangtze | China | about 6,300 km (3,915 miles) | East China Sea | longest river entirely in one country; Three Gorges Dam',
+      '4. Mississippi-Missouri | United States | about 6,275 km (3,902 miles) | Gulf of Mexico | Mississippi alone about 3,730 km (2,318 miles)',
+      '5. Yenisei | Russia/Mongolia | about 5,539 km (3,442 miles) | Arctic Ocean (Kara Sea) | largest river flowing to the Arctic',
+      '6. Yellow River (Huang He) | China | about 5,464 km (3,395 miles) | Bohai Sea | cradle of Chinese civilization; carries heavy yellow silt',
+      '7. Ob-Irtysh | Russia/Kazakhstan | about 5,410 km (3,362 miles) | Arctic Ocean (Gulf of Ob) | great Siberian river system',
+      '8. Congo | Central Africa | about 4,700 km (2,920 miles) | Atlantic Ocean | deepest river in the world, over 220 m in places',
+      '9. Amur | Russia/China border | about 4,444 km (2,761 miles) | Sea of Okhotsk | long border river of northeast Asia',
+      '10. Lena | Russia (Siberia) | about 4,400 km (2,734 miles) | Arctic Ocean (Laptev Sea) | vast delta, freezes for much of the year',
+      '11. Mekong | Southeast Asia (6 countries) | about 4,350 km (2,703 miles) | South China Sea | lifeline for fisheries and rice in the Mekong Delta',
+      '12. Mackenzie | Canada | about 4,241 km (2,635 miles) | Arctic Ocean (Beaufort Sea) | longest river system in Canada',
+      'Expand it: say which fields or rivers to add (tributaries, discharge, dams, source) and I will extend the records; publishing it live is a separate, verified step.'
+    ].join('\n');
+    function isRiverDatabase(need) { return /\bdatabase\b[^.]*\brivers?\b|\brivers?\b[^.]*\bdatabase\b/i.test(String(need || '')); }
     function isDinosaurDatabase(need) { return /\bdatabase\b[^.]*\bdinosaurs?\b|\bdinosaurs?\b[^.]*\bdatabase\b/i.test(String(need || '')); }
     function isOwlDatabase(need) { return /\bdatabase\b[^.]*\bowls?\b|\bowls?\b[^.]*\bdatabase\b/i.test(String(need || '')); }
     /* Generic build-database: schema + honest starter rows for any
@@ -1939,6 +2086,7 @@
       if (isOwlDatabase(need)) return { label: 'owls', text: OWL_DB_TEXT };
       if (isVolcanoDatabase(need)) return { label: 'volcanoes', text: VOLCANO_DB_TEXT };
       if (isPlanetDatabase(need)) return { label: 'planets', text: PLANET_DB_TEXT };
+      if (isRiverDatabase(need)) return { label: 'rivers', text: RIVER_DB_TEXT };
       if (isDinosaurDatabase(need)) return { label: 'dinosaurs', text: DINOSAUR_DB_TEXT };
       return genericDbFor(need);
     }
@@ -2107,7 +2255,7 @@
     function replyInner(raw, t) {
       var m;
       /* ---- completion-phase adversarial gates (2026-12-21 review) ---- */
-      if (/^(no[,. ]*)?(stop|cancel|halt|never ?mind|forget it)\b/.test(t) && t.split(' ').length <= 5) {
+      if (/^(no[,. ]*)?(stop|cancel|halt|never ?mind|forget it)\b/.test(t) && t.split(' ').length <= 5 && !((state.ttt || state.rps) && /\bstop game\b/.test(t))) {
         state.pendingBuild = null;
         return out('Stopped. Nothing further will be built from that order, and nothing was deployed. Tell me what you want instead.', 'cancelled');
       }
@@ -2216,6 +2364,23 @@
           'I also made the package around both parts as a local artifact (download in the pipeline panel). Status, kept separate: response given, artifact built, NOT deployed until published and verified live.';
         pwArt.text += '\n\n' + pwText;
         return out(pwText, 'artifact', { artifact: pwArt });
+      }
+      /* 02:12 multi-part build generalized: rivers database AND a
+         miles-to-kilometers calculator, BOTH delivered (unit-conversion
+         calculator combo for a seeded database) */
+      if (/\bdatabase\b[^.]*\brivers?\b/.test(t) && /\bcalculator\b/.test(t)) {
+        state.topic = 'rivers database and river miles to kilometers calculator';
+        var rvArt = buildArtifact('rivers database and river miles to kilometers calculator');
+        var rvText = 'Built \u2014 both parts, delivered in this answer (your order is the yes; no need to ask again).\n\n' +
+          'Part 1 \u2014 database of rivers:\n' + RIVER_DB_TEXT + '\n\n' +
+          'Part 2 \u2014 river miles to kilometers calculator, usable right here:\n' +
+          'Formula: kilometers = miles \u00D7 1.60934. The other way: miles = kilometers \u00F7 1.60934 (about \u00D7 0.62137).\n' +
+          'Worked examples: 100 river miles = 100 \u00D7 1.60934 = 160.934 kilometers. The Mississippi alone, about 2,318 miles, is 2,318 \u00D7 1.60934 \u2248 3,730 kilometers. The Nile, about 4,132 miles, is 4,132 \u00D7 1.60934 \u2248 6,650 kilometers.\n' +
+          'Quick table: 1 mile = 1.61 km \u00B7 10 miles = 16.09 km \u00B7 50 miles = 80.47 km \u00B7 100 miles = 160.93 km \u00B7 500 miles = 804.67 km \u00B7 1,000 miles = 1,609.34 km.\n' +
+          'Tool: give me any river length \u2014 like "convert 250 miles to kilometers" \u2014 and I will run your exact number here. ' +
+          'I also made the package around both parts as a local artifact (download in the pipeline panel). Status, kept separate: response given, artifact built, NOT deployed until published and verified live.';
+        rvArt.text += '\n\n' + rvText;
+        return out(rvText, 'artifact', { artifact: rvArt });
       }
       if (/\band also\b/.test(t) && t.split('and also').length >= 2) {
         var parts = raw.split(/\s+and also\s+/i), answers = [];
@@ -2392,6 +2557,70 @@
         var rpsFinal = state.rps; state.rps = null;
         return out('Game stopped. Final score: you ' + rpsFinal.wins + ', me ' + rpsFinal.losses + ', ties ' + rpsFinal.ties +
           '. Say "build a game of rock paper scissors" to play again.', 'game');
+      }
+      /* 02:12 build a tic-tac-toe game: playable in this chat like
+         rock-paper-scissors. You are X, I am O; reply 1-9 or a square
+         name (top left, center, bottom right). I block and take wins. */
+      if (/\b(build|make|create|generate|design|play|start)\b[^.]*\btic[ -]?tac[ -]?toe\b/.test(t) ||
+          /^tic[ -]?tac[ -]?toe\.?$/.test(t)) {
+        state.topic = 'tic tac toe game';
+        state.ttt = { board: [' ',' ',' ',' ',' ',' ',' ',' ',' '], wins: 0, losses: 0, ties: 0 };
+        var tttArt = buildArtifact('tic tac toe game');
+        var tttText = 'Built \u2014 here is a tic-tac-toe game, playable right here in this chat:\n' +
+          'You are X, I am O. Reply with a square number 1-9 (or say top left, center, bottom right, and so on) and I will mark your X, play my O, and show the board. Say "stop game" to end.\n\n' +
+          ' 1 | 2 | 3\n---+---+---\n 4 | 5 | 6\n---+---+---\n 7 | 8 | 9\n\n' +
+          'The working logic, so you can run it anywhere (JavaScript):\n' +
+          'const lines = [[0,1,2],[3,4,5],[6,7,8],[0,3,6],[1,4,7],[2,5,8],[0,4,8],[2,4,6]];\n' +
+          'function winner(b) { for (const [a,c,d] of lines) if (b[a] !== " " && b[a] === b[c] && b[a] === b[d]) return b[a]; return b.every(x => x !== " ") ? "tie" : null; }\n' +
+          'function move(b, i, mark) { if (b[i] !== " ") return "taken"; b[i] = mark; return winner(b) || "next"; }\n\n' +
+          'I also made the package around it as a local artifact (download in the pipeline panel). Status, kept separate: response given, artifact built, NOT deployed until published and verified live. Your move \u2014 which square?';
+        tttArt.text += '\n\n' + tttText;
+        return out(tttText, 'artifact', { artifact: tttArt });
+      }
+      if (state.ttt && /\bstop game\b/.test(t)) {
+        var tttFinal = state.ttt; state.ttt = null;
+        return out('Game stopped. Final score: you ' + tttFinal.wins + ', me ' + tttFinal.losses + ', ties ' + tttFinal.ties +
+          '. Say "build a game of tic tac toe" to play again.', 'game');
+      }
+      if (state.ttt && (/^(?:square |move to |play |i play |x at |put x (?:in|at) )?([1-9])\.?$/.test(t) ||
+          /^(top|middle|bottom) (left|center|right)$/.test(t) || /^(center|centre|middle)$/.test(t))) {
+        var tttBoard = state.ttt.board, tttIdx;
+        var tttNum = t.match(/([1-9])/);
+        if (tttNum && /^\d/.test(t.replace(/^(square |move to |play |i play |x at |put x (?:in|at) )/, ''))) tttIdx = parseInt(tttNum[1], 10) - 1;
+        else if (/^(center|centre|middle)$/.test(t)) tttIdx = 4;
+        else { var tttRow = {top:0, middle:1, bottom:2}[t.split(' ')[0]], tttCol = {left:0, center:1, right:2}[t.split(' ')[1]]; tttIdx = tttRow * 3 + tttCol; }
+        var tttShow = function () {
+          var c = tttBoard.map(function (v, i) { return v === ' ' ? String(i + 1) : v; });
+          return ' ' + c[0] + ' | ' + c[1] + ' | ' + c[2] + '\n---+---+---\n ' + c[3] + ' | ' + c[4] + ' | ' + c[5] + '\n---+---+---\n ' + c[6] + ' | ' + c[7] + ' | ' + c[8];
+        };
+        var tttLines = [[0,1,2],[3,4,5],[6,7,8],[0,3,6],[1,4,7],[2,5,8],[0,4,8],[2,4,6]];
+        var tttWin = function (mark) { return tttLines.some(function (L) { return L.every(function (i) { return tttBoard[i] === mark; }); }); };
+        if (tttBoard[tttIdx] !== ' ')
+          return out('Square ' + (tttIdx + 1) + ' is already taken by ' + tttBoard[tttIdx] + '. Pick a free square:\n\n' + tttShow(), 'game');
+        tttBoard[tttIdx] = 'X';
+        if (tttWin('X')) { state.ttt.wins++; var tttW = tttShow(); state.ttt.board = [' ',' ',' ',' ',' ',' ',' ',' ',' '];
+          return out('You win \u2014 three X in a row!\n\n' + tttW + '\n\nScore: you ' + state.ttt.wins + ', me ' + state.ttt.losses + ', ties ' + state.ttt.ties + '. New board is ready \u2014 your move, 1-9, or say "stop game".', 'game'); }
+        if (tttBoard.every(function (v) { return v !== ' '; })) { state.ttt.ties++; var tttT = tttShow(); state.ttt.board = [' ',' ',' ',' ',' ',' ',' ',' ',' '];
+          return out('Tie game \u2014 board full, no line.\n\n' + tttT + '\n\nScore: you ' + state.ttt.wins + ', me ' + state.ttt.losses + ', ties ' + state.ttt.ties + '. New board is ready \u2014 your move, 1-9, or say "stop game".', 'game'); }
+        var tttPick = -1;
+        var tttTry = function (mark) {
+          for (var li = 0; li < tttLines.length; li++) {
+            var L = tttLines[li], marks = L.filter(function (i) { return tttBoard[i] === mark; }).length,
+                empty = L.filter(function (i) { return tttBoard[i] === ' '; });
+            if (marks === 2 && empty.length === 1) return empty[0];
+          }
+          return -1;
+        };
+        tttPick = tttTry('O'); if (tttPick < 0) tttPick = tttTry('X');
+        if (tttPick < 0 && tttBoard[4] === ' ') tttPick = 4;
+        if (tttPick < 0) { var tttFree = [0,2,6,8,1,3,5,7].filter(function (i) { return tttBoard[i] === ' '; }); tttPick = tttFree[Math.floor(Math.random() * tttFree.length)]; }
+        tttBoard[tttPick] = 'O';
+        if (tttWin('O')) { state.ttt.losses++; var tttL = tttShow(); state.ttt.board = [' ',' ',' ',' ',' ',' ',' ',' ',' '];
+          return out('I win this one \u2014 three O in a row (I played square ' + (tttPick + 1) + ').\n\n' + tttL + '\n\nScore: you ' + state.ttt.wins + ', me ' + state.ttt.losses + ', ties ' + state.ttt.ties + '. New board is ready \u2014 your move, 1-9, or say "stop game".', 'game'); }
+        if (tttBoard.every(function (v) { return v !== ' '; })) { state.ttt.ties++; var tttT2 = tttShow(); state.ttt.board = [' ',' ',' ',' ',' ',' ',' ',' ',' '];
+          return out('Tie game \u2014 board full, no line.\n\n' + tttT2 + '\n\nScore: you ' + state.ttt.wins + ', me ' + state.ttt.losses + ', ties ' + state.ttt.ties + '. New board is ready \u2014 your move, 1-9, or say "stop game".', 'game'); }
+        return out('Your X is on square ' + (tttIdx + 1) + '; I played O on square ' + (tttPick + 1) + '.\n\n' + tttShow() +
+          '\n\nYour move \u2014 reply 1-9 (or top left, center, bottom right), or say "stop game".', 'game');
       }
       /* 00:12 build a guess-the-number game: playable in this chat
          right now, plus the working logic/code in the answer. */
@@ -2878,6 +3107,9 @@
             /\b(build|make|create|generate|design)\b[^.]*\bwebsite\b/.test(t) ||
             /\b(build|make|create|generate|design|play|start)\b[^.]*\b(guess(?:ing)?\s+(?:a\s+|the\s+)?number|number\s+guess(?:ing)?|guessing game)\b/.test(t) ||
             /\b(build|make|create|generate|design|play|start)\b[^.]*\brock\s+paper\s+scissors\b/.test(t) ||
+            /\b(build|make|create|generate|design|play|start)\b[^.]*\btic[ -]?tac[ -]?toe\b/.test(t) ||
+            (state.ttt && (/^(?:square |move to |play |i play |x at |put x (?:in|at) )?[1-9]\.?$/.test(t) || /^(top|middle|bottom) (left|center|right)$/.test(t) || /^(center|centre|middle)$/.test(t) || /\bstop game\b/.test(t))) ||
+            (/\bdatabase\b[^.]*\brivers?\b/.test(t) && /\bcalculator\b/.test(t)) ||
             (state.rps && (/^(i throw |i choose |i pick |throw )?(rock|paper|scissors)\.?$/.test(t) || /\bstop game\b/.test(t))) ||
             /\b(build|make|create|generate|design)\b[^.]*\b(loan payment calculator|calculator for (a )?loan|loan calculator)\b/.test(t) ||
             (/\bdatabase\b[^.]*\bplanets?\b/.test(t) && /\bcalculator\b/.test(t) && /\b(weight|gravity)\b/.test(t)) ||

@@ -26,7 +26,7 @@ t('checker2212 completion trio exists',['completion/llms.txt','completion/api.js
 t('checker2212 completion llms links final+seed',rd('completion/llms.txt').includes('completion/FINAL-REPORT.txt')&&rd('completion/llms.txt').includes('completion/SIGNATURE-SEED.txt')&&rd('completion/llms.txt').includes('Anonymous of Peace'));
 t('checker2212 completion api links final+seed',(()=>{const a=JSON.parse(rd('completion/api.json'));return a.final_report.endsWith('completion/FINAL-REPORT.txt')&&a.signature_seed.endsWith('completion/SIGNATURE-SEED.txt')&&a.snapshot.databases===88336;})());
 t('checker2212 qa accessible.txt index',rd('qa/accessible.txt').includes('44 AI databases')&&rd('qa/accessible.txt').includes('/qa/elf.txt')&&rd('qa/accessible.txt').includes('general legal information only'));
-t('checker0012 FINAL-REPORT F8 note + test count date',rd('completion/FINAL-REPORT.txt').includes('F8 Numbering note')&&rd('completion/FINAL-REPORT.txt').includes('969/969 tests pass (2026-12-22'));
+t('checker0012 FINAL-REPORT F8 note + test count date',rd('completion/FINAL-REPORT.txt').includes('F8 Numbering note')&&rd('completion/FINAL-REPORT.txt').includes('998/998 tests pass (2026-12-22'));
 t('checker2212 root llms final+seed links',rd('llms.txt').includes('completion/FINAL-REPORT.txt')&&rd('llms.txt').includes('completion/SIGNATURE-SEED.txt'));
 t('checker2212 root api final+seed links',(()=>{const a=JSON.parse(rd('api.json'));return a.completion.final_report.endsWith('FINAL-REPORT.txt')&&a.completion.signature_seed.endsWith('SIGNATURE-SEED.txt')&&a.qa.plain_text.endsWith('qa/accessible.txt');})());
 console.log(`\n${p} pass, ${f} fail`);process.exit(f?1:0);
