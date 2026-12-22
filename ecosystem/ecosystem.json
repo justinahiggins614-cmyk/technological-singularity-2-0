@@ -8,6 +8,8 @@
  "counts": {
   "members": 43,
   "live": 43,
+  "registry_live": 45,
+  "registry_note": "43 ecosystem members live; container registry 150 entries/145 unique, 45 live (43 members + Signature Generator + Signature AI), 105 package",
   "customized_homes_here": 37,
   "existing_2_0_linked_direct": 6,
   "catalog_databases_referenced": 88336,
