@@ -32,6 +32,7 @@
      null until Cloudflare deploy), WebLLM on-device on explicit enable,
      Ollama local on explicit check, deterministic solver fallback.
      No LLM label until a model actually responds. */
+  var abilities = window.SingularityAbilities ? window.SingularityAbilities.createRouter({}) : null;
   var llmCfg = window.SINGULARITY_LLM_CONFIG || { backendUrl: null };
   var llm = window.SignatureLLM ? window.SignatureLLM.createEngine(llmCfg) : null;
   window.__llm = llm;
@@ -285,7 +286,8 @@
         if (route.hit) qaPreHit = route.hit;
       }
     } catch (e) {}
-    var solverPath = function () { return masterIntent(v)
+    var abilityPromise = abilities ? abilities.answer(v).catch(function(){return null;}) : Promise.resolve(null);
+    var solverPath = function () { return abilityPromise.then(function(ab){ return ab || (masterIntent(v)
       ? Promise.resolve(masterReply(v))
       : qaPreHit
       ? Promise.resolve({ text: qaPreHit.entry.answer +
@@ -293,10 +295,10 @@
             '\n\nFollow-ups I can answer: ' + qaPreHit.entry.followups.join(' · ') : '') +
           '\n\nSource: Singularity Q&A database (' + qaPreHit.entry.id + '), ' + qaPreHit.entry.provenance,
           kind: 'qa', artifact: null })
-      : (adapter ? adapter.reply(v, localPath) : localPath()); };
+      : (adapter ? adapter.reply(v, localPath) : localPath())); }); };
     var mode0 = llmMode();
     var viaAdapter = (llm && mode0 !== 'local' && mode0 !== 'hybrid' &&
-        window.SignatureLLM.routeKind(v) === 'llm' && !masterIntent(v) && !qaPreHit)
+        window.SignatureLLM.routeKind(v) === 'llm' && !masterIntent(v) && !qaPreHit && !(window.SingularityAbilities && window.SingularityAbilities.intent(v)))
       ? llm.answer(v, { mode: mode0 === 'auto' ? 'auto' : mode0,
           history: loadHistory().map(function (x) {
             return { role: x.role === 'user' ? 'user' : 'assistant', content: x.text }; }),
@@ -324,6 +326,9 @@
         });
       }
       /* Q&A database lookup before generic fallback */
+      if ((!qaEntries || !window.QALookup) && abilities && (res.kind === 'engage' || res.kind === 'unknown')) {
+        return abilities.fallback(v).then(function(ab){ return ab || res; });
+      }
       if (qaEntries && window.QALookup && (res.kind === 'engage' || res.kind === 'unknown')) {
         var hit = window.QALookup.lookup(qaEntries, v);
         if (hit) {
@@ -332,6 +337,8 @@
               '\n\nSource: Singularity Q&A database (' + hit.entry.id + '), ' + hit.entry.provenance,
             kind: 'qa', artifact: null };
           log('Q&A database hit: ' + hit.entry.id + ' score ' + hit.score.toFixed(2));
+        } else if (abilities && (res.kind === 'engage' || res.kind === 'unknown')) {
+          return abilities.fallback(v).then(function(ab){ return ab || res; });
         } /* miss: honest fallback stands; no self-patch per question */
       }
       return res;

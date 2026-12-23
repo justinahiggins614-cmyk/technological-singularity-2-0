@@ -1,0 +1,177 @@
+/* Singularity 2.0 ability router — main chat uses ALL website abilities.
+   Backend behind the solver: ecosystem (43 members), container registry
+   (150 entries), Q&A databases (44 compartments, fetched on demand),
+   databases/generators/calculators/AI models/patents/tools/workspaces.
+   Answers-only: routing/searching never rewrites Singularity.
+   Privacy: only public index files fetched; question stays on device.
+   By Anonymous of Peace. Free to use. */
+(function (global) {
+  'use strict';
+  var BASE = 'https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/';
+  var STOP = { the:1,a:1,an:1,to:1,for:1,of:1,me:1,my:1,i:1,please:1,can:1,you:1,what:1,which:1,show:1,open:1,use:1,find:1,list:1,give:1,get:1,do:1,does:1,is:1,are:1,in:1,on:1,with:1,and:1,or:1 };
+  function norm(s){return String(s||'').toLowerCase().replace(/[^a-z0-9 ]+/g,' ').replace(/\s+/g,' ').trim();}
+  function words(s){return norm(s).split(' ').filter(function(w){return w.length>1&&!STOP[w];});}
+
+  /* Explicit ability intent only — spec/math/essay/build/legal direct
+     orders keep their existing solver lanes and are never hijacked. */
+  function intent(v){
+    var t = norm(v);
+    if (/\b(speck|spec|specification|essay|article|speech)\b/.test(t)) return null;
+    if (/\ball options\b|\boptions page\b/.test(t)) return 'options';
+    if (/^(help|what can you do|abilities|all abilities|what abilities|menu|options)\b/.test(t)) return 'help';
+    if (/\bspell ?check\b|\bcorrect (the )?spelling\b/.test(t)) return 'spellcheck';
+    if (/\b(ecosystem|container|registry|compartments?|all (the )?(sites|websites|tools|generators|calculators|databases|ai models|programs))\b/.test(t)) return 'registry';
+    if (/^(open|use|show|go to|take me to|launch)\b/.test(t)) return 'open';
+    if (/\b(which|what|find|search|list|show)\b[^.]*\b(generators?|calculators?|databases?|ai models?|patents?|spec catalog|tools?|websites?|sites?|programs?|apps?|labs?)\b/.test(t)) return 'registry';
+    if (/\b(search|find|look up|lookup)\b[^.]*\b(databases?|records?|catalog)\b/.test(t)) return 'databases';
+    if (/\b(q ?a|q&a|questions? database|long answers?)\b/.test(t)) return 'qa';
+    if (/\b(workspaces?|tools page|all options|options page)\b/.test(t)) return 'options';
+    return null;
+  }
+
+  function score(qw, e){
+    var hay = norm([e.name,e.slug,e.category,e.section,e.thing,e.tool,(e.keywords||[]).join(' '),(e.tasks||[]).join(' ')].join(' '));
+    var s = 0;
+    qw.forEach(function(w){
+      if (norm(e.name).indexOf(w) !== -1) s += 5;
+      else if (hay.indexOf(w) !== -1) s += 2;
+    });
+    return s;
+  }
+  function search(entries, query, limit){
+    var qw = words(query);
+    return entries.map(function(e){return {entry:e,score:score(qw,e)};})
+      .filter(function(r){return r.score>0;})
+      .sort(function(a,b){return (b.score+(b.entry.status==='live'?3:0))-(a.score+(a.entry.status==='live'?3:0))||String(a.entry.name).localeCompare(String(b.entry.name));})
+      .slice(0, limit||5);
+  }
+  function entryUrl(e){ return e.open_url || e.two || e.classic_url || e.classic || null; }
+  function fmtEntry(e){
+    var u = entryUrl(e);
+    var live = (e.status === 'live');
+    return '- ' + e.name + ' [' + (e.section||e.category||'ability') + ' · ' + (live?'LIVE':'package-only, not live yet') + ']' +
+      (e.thing ? '\n  ' + e.thing : '') + (e.tool ? '\n  Tool: ' + e.tool : '') +
+      (u && live ? '\n  Open: ' + u : '\n  No live link claimed until published and verified.');
+  }
+
+  var FIX = { teh:'the', quik:'quick', recieve:'receive', adress:'address', seperate:'separate', occured:'occurred', definately:'definitely', goverment:'government', enviroment:'environment', calender:'calendar', libary:'library', writen:'written', langauge:'language', speach:'speech', grammer:'grammar', truely:'truly', untill:'until', withing:'within', freind:'friend', beleive:'believe', acheive:'achieve', existance:'existence', independant:'independent', neccessary:'necessary', occassion:'occasion', posession:'possession', publically:'publicly', refering:'referring', rember:'remember', rythm:'rhythm', succesful:'successful', tommorow:'tomorrow', vaccum:'vacuum', wierd:'weird' };
+  function spellcheck(v){
+    var m = String(v).match(/spell ?check[:\s]+(.+)$/i) || String(v).match(/correct (?:the )?spelling[:\s]+(.+)$/i);
+    var text = m ? m[1].trim() : '';
+    if (!text) return 'Paste the text after “spell check:” and I will correct it here in chat. Specialist: Signature Spell Check in the ecosystem.';
+    var changed = [];
+    var out = text.replace(/[A-Za-z']+/g, function(w){
+      var fix = FIX[w.toLowerCase()];
+      if (fix) { changed.push(w + ' → ' + fix); return /^[A-Z]/.test(w) ? fix[0].toUpperCase()+fix.slice(1) : fix; }
+      return w;
+    });
+    return 'Corrected:\n' + out + (changed.length ? '\n\nFixed: ' + changed.join(', ') + '.' : '\n\nNo common misspellings found by the on-device checker.') +
+      '\nSpecialist for a full pass: ' + BASE + 'ecosystem/signature-spell-check/';
+  }
+
+  function helpText(){
+    return 'One chat, every website ability behind it. Ask in plain words:\n' +
+      '• Spec: “Make cup speck” — full specification\n' +
+      '• Calculate: “15% of 240”, “Triangles times circle”, conversions, formulas\n' +
+      '• Write: essay, article, speech, paragraph, letter, plan, checklist\n' +
+      '• Build: “Build me a tip calculator app” — artifact + tests + ZIP (MasterAI)\n' +
+      '• Research: “Research X with sources” — citations (Required-Fixes core)\n' +
+      '• Databases: “Search databases for volcanoes” — 88,336-database public index, pulled matches\n' +
+      '• Ecosystem: “Open the dictionary”, “Use the cookbook”, “Show me the ecosystem” — 43 members\n' +
+      '• Container: “Which generator can make a website”, “What calculators do you have” — 150-entry registry, live vs package labeled\n' +
+      '• Q&A: long answers from 44 compartment databases, fetched on demand\n' +
+      '• Legal: brief help here, then ELF 2.0 specialist route (never auto-send)\n' +
+      '• LLM: Auto/Local/WebLLM/Ollama/Cloud modes above — real model only when one actually responds, solver fallback labeled\n' +
+      '• Tools/workspaces: “Show all options”\n' +
+      'Answers-only: your questions never rewrite Singularity.';
+  }
+
+  function createRouter(opts){
+    opts = opts || {};
+    var fetchFn = opts.fetchFn || (typeof fetch !== 'undefined' ? fetch : null);
+    var cache = {};
+    function getJson(path){
+      if (cache[path]) return cache[path];
+      if (!fetchFn) return Promise.reject(new Error('no fetch'));
+      cache[path] = fetchFn(path).then(function(r){ if(!r.ok) throw new Error(r.status); return r.json(); });
+      return cache[path];
+    }
+    function loadAll(){
+      return Promise.all([
+        getJson('ecosystem/ecosystem.json').catch(function(){return null;}),
+        getJson('container/master-index.json').catch(function(){return null;})
+      ]).then(function(r){
+        var eco = r[0], cont = r[1];
+        var entries = [];
+        if (cont && cont.entries) entries = entries.concat(cont.entries);
+        if (eco && eco.sites) eco.sites.forEach(function(s){
+          if (!entries.some(function(e){return e.slug===s.slug;})) entries.push(s);
+        });
+        return { eco: eco, cont: cont, entries: entries };
+      });
+    }
+    /* Q&A on demand: fetch one compartment file, search its long answers. */
+    function qaSearch(slug, query){
+      return getJson('qa/' + slug + '.json').then(function(d){
+        var entries = d.entries || [];
+        var qw = words(query);
+        var hits = entries.map(function(e){
+          var hay = norm((e.question||'') + ' ' + (e.keywords||[]).join(' '));
+          var s = 0; qw.forEach(function(w){ if (hay.indexOf(w)!==-1) s++; });
+          return {entry:e,score:s};
+        }).filter(function(r){return r.score>0;}).sort(function(a,b){return b.score-a.score;});
+        return hits.length ? hits[0].entry : null;
+      }).catch(function(){ return null; });
+    }
+    function answer(v){
+      var kind = intent(v);
+      if (!kind) return Promise.resolve(null);
+      if (kind === 'help') return Promise.resolve({text:helpText(),kind:'help',artifact:null,engineLabel:'Engine: Ability router — all website abilities behind one chat'});
+      if (kind === 'spellcheck') return Promise.resolve({text:spellcheck(v),kind:'answer',artifact:null,engineLabel:'Engine: Spell-check ability (on-device) + ecosystem specialist'});
+      if (kind === 'options') return Promise.resolve({text:'All Options page — workspaces (Research/File/Database/Generator/App), tools, network, registry, Q&A, history:\n' + BASE + 'options.html\nOr stay here: this chat can use those abilities directly — name the task.',kind:'answer',artifact:null,engineLabel:'Engine: Ability router — options/workspaces'});
+      return loadAll().then(function(all){
+        var t = norm(v);
+        var cat = null;
+        if (/generator/.test(t)) cat = /universal generators|generators/.test(t) ? null : 'Generator';
+        if (/calculator/.test(t)) cat = 'Calculator';
+        if (/\bai models?\b/.test(t)) cat = 'AI Models';
+        if (/patent|spec catalog/.test(t)) cat = 'Patents / Specs';
+        var pool = all.entries;
+        if (cat) pool = pool.filter(function(e){return (e.section||'')===cat || (e.category||'')===cat || (cat==='Generator' && /generator/i.test(e.section+' '+e.category));});
+        var hits = search(pool, v, 12);
+        if (cat) hits.sort(function(a,b){return ((b.entry.status==='live')-(a.entry.status==='live'))||b.score-a.score;});
+        hits = hits.slice(0,5);
+        if (!hits.length && cat) hits = pool.slice(0,5).map(function(e){return {entry:e,score:0};});
+        if (!hits.length) hits = search(all.entries, v, 5);
+        var counts = all.cont && all.cont.counts ? all.cont.counts : {};
+        var head;
+        if (/ecosystem/.test(t)) head = 'Ecosystem — 43 members live, each its own thing, all reachable from this chat. Hub: ' + BASE + 'ecosystem/';
+        else if (/container|registry/.test(t)) head = 'Container registry — ' + (counts.registry_entries||150) + ' entries, ' + (counts.live||45) + ' live, ' + (counts.package||105) + ' package-only (labeled, no dead links). Container: ' + BASE + 'container/';
+        else if (kind === 'databases' || /search databases/.test(t)) head = 'Databases — 88,336 in the public catalog index (db pages shard-pending; front doors live). Closest compartments pulled for you:';
+        else head = 'Pulled from the backend registry (' + all.entries.length + ' abilities known) — best matches for your task:';
+        var text = head + (hits.length ? '\n\n' + hits.map(function(h){return fmtEntry(h.entry);}).join('\n') :
+          '\n\nNo registry match — tell me the task in other words and I will route it, or order a build and I make it.') +
+          '\n\nStay in chat: ask the task itself (spec / calculate / essay / build / research) and I use the backend here; links are for the specialist page.';
+        return {text:text,kind:'answer',artifact:null,engineLabel:'Engine: Ability router — ecosystem + container registry pulled on-device; live vs package labeled'};
+      });
+    }
+    /* Fallback for engage/unknown: try registry + Q&A compartments. */
+    function fallback(v){
+      return loadAll().then(function(all){
+        var hits = search(all.entries, v, 3).filter(function(h){return h.score>=4;});
+        if (!hits.length) return null;
+        var slug = hits[0].entry.slug;
+        return qaSearch(slug, v).then(function(qa){
+          var text = (qa ? qa.answer + '\n\nSource: Q&A database (' + qa.id + '), ' + (qa.provenance||'compartment long answer') + '\n\n' : '') +
+            'Backend ability that fits:\n' + hits.map(function(h){return fmtEntry(h.entry);}).join('\n');
+          return {text:text,kind:qa?'qa':'answer',artifact:null,engineLabel:'Engine: Ability router fallback — registry + Q&A compartment pulled on demand'};
+        });
+      }).catch(function(){ return null; });
+    }
+    return { answer: answer, fallback: fallback, loadAll: loadAll, qaSearch: qaSearch };
+  }
+
+  var api = { intent: intent, search: search, spellcheck: spellcheck, helpText: helpText, createRouter: createRouter, BASE: BASE };
+  if (typeof module !== 'undefined' && module.exports) module.exports = api;
+  global.SingularityAbilities = api;
+})(typeof window !== 'undefined' ? window : globalThis);
