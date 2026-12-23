@@ -185,6 +185,18 @@
     } else addMsg('bot', res.text, false, res.engineLabel);
     stage('stageResponse', true);
     var gate=$('gateRow'); if (gate) gate.style.display = res.kind === 'proposal' ? 'flex' : 'none';
+    if (res.artifact && /speck/i.test(res.artifact.title||'')) {
+      try {
+        var regKey='sing2-construction-registry-v1';
+        var reg=JSON.parse(localStorage.getItem(regKey)||'[]');
+        var idm=(res.text.match(/JAH-SPECK-[A-Z0-9-]+/)||[])[0]||('JAH-SPECK-'+Date.now());
+        if(!reg.some(function(x){return x.id===idm;})){
+          reg.unshift({id:idm,title:res.artifact.title,status:'generated',saved:new Date().toISOString(),exportText:res.artifact.text.slice(0,20000)});
+          localStorage.setItem(regKey,JSON.stringify(reg.slice(0,50)));
+        }
+        log('speck filed in local construction registry: '+idm+' (export in artifact package)');
+      } catch(e) {}
+    }
     if (res.artifact) {
       lastArtifact = res.artifact;
       stage('stageArtifact', true);

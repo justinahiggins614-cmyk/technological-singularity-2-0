@@ -395,7 +395,20 @@
   function specAnswer(raw){
     var subject=specSubject(raw); var core=specAnswerCore(raw);
     if(!core||!subject) return core;
-    return core+'\n\nFILES, PATENTS AND SPECKS — where this lives in the network (originals, open and use):\n'+
+    var hash=0; for(var i=0;i<core.length;i++){hash=((hash<<5)-hash+core.charCodeAt(i))|0;}
+    var speckId='JAH-SPECK-'+subject.toUpperCase().replace(/[^A-Z0-9]+/g,'-').slice(0,24)+'-'+(hash>>>0).toString(16).toUpperCase().padStart(8,'0');
+    var patent='\n\nPATENT VERSION — PATENT-SUBMISSION-READY SECTIONS (draft — ready to file after inventor/attorney review; not filed, no patent granted or promised):\n'+
+    'Title: '+subject.replace(/\b\w/g,function(c){return c.toUpperCase();})+'\n'+
+    'Abstract: A '+subject+' as specified above, with stated purpose, measurements, materials, manufacture, tests, safety limits, sizes and variants, organized for reproducible construction and verification.\n'+
+    'Field: The present disclosure relates to a '+subject+' and methods of making and testing it.\n'+
+    'Background: Existing options vary in size, material, safety and repairability; this speck fixes measurable defaults, honest limits, and acceptance tests so units can be compared and reproduced.\n'+
+    'Summary: The '+subject+' comprises the components, dimensions, materials and features in sections 1-14 above, manufactured by the stated build directions and verified by the stated tests.\n'+
+    'Drawings (description): Fig. 1 overall view with principal dimensions; Fig. 2 side/section view showing internal structure and fits; Fig. 3 exploded components/bill of materials; Fig. 4 circuit/block diagram where applicable (or "no circuits" note); Fig. 5 size-variant comparison. Drawings to be rendered from section 11 measurements before filing.\n'+
+    'Detailed description: Sections 1-14 above are the detailed description (purpose, measurements, materials, circuits where applicable, manufacture, sizes, build directions, tests, safety, variants).\n'+
+    'Claims (draft):\n1. A '+subject+' comprising the components and dimensions specified herein, configured to perform its stated purpose at its rated capacity.\n2. The '+subject+' of claim 1, wherein materials and finishes are as specified and replaceable wear parts are provided.\n3. The '+subject+' of claim 1, sized in Small/Standard/Large variants with recorded dimensions per size.\n4. A method of manufacturing the '+subject+' of claim 1 by the build directions specified herein.\n5. A method of testing the '+subject+' of claim 1 by the acceptance tests specified herein, with honest failure limits recorded.\n'+
+    'SINGULARITY VERSION: the full specification above (sections 1-14) is the Singularity version; the patent version is this section. Both filed together under one ID.\n'+
+    'Registry filing: ID '+speckId+' · content hash (FNV-style, local) '+(hash>>>0).toString(16)+' · status: generated/saved locally, registered in this device construction registry on delivery, exportable in the artifact package · Construction Engine: https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/construction-engine/';
+    return core+patent+'\n\nFILES, PATENTS AND SPECKS — where this lives in the network (originals, open and use):\n'+
     '- Patent catalog (public patents, search by subject): https://justinahiggins614-cmyk.github.io/cyber-patent-catalog/\n'+
     '- Spec catalog (Signature specks/specs, draft-ready-to-file): https://justinahiggins614-cmyk.github.io/signature-one-archive/\n'+
     '- Wiki Leaks dossiers (speck governance/IDs): https://justinahiggins614-cmyk.github.io/jah-n-wiki-leaks/\n'+
