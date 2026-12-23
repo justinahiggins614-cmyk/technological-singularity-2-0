@@ -1,0 +1,34 @@
+{
+  "seed": "signature-seed-v1",
+  "calculator": {
+    "id": "art-tip-calculator-9def8e48ff",
+    "status": "verified",
+    "history": [
+      "generated",
+      "saved",
+      "registered",
+      "tested",
+      "reconstructed",
+      "verified"
+    ],
+    "tests": [
+      "100 bill 20% 4 people:PASS",
+      "50 bill 20% 2 people:PASS"
+    ],
+    "files": [
+      "calc.js sha256:30cab75212ea",
+      "index.html sha256:cf91767e18f4"
+    ]
+  },
+  "reconstructed": true,
+  "discoveredForReuse": [
+    "Tip Calculator"
+  ],
+  "planner": {
+    "id": "art-dinner-planner-c348fc1530",
+    "parentId": "art-tip-calculator-9def8e48ff",
+    "status": "registered"
+  },
+  "registryExportImport": "2 artifacts",
+  "deployed": "NOT claimed — no live URL yet, honest label"
+}

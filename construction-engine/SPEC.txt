@@ -1,0 +1,86 @@
+UNIVERSAL CONSTRUCTION AND MEMORY ENGINE (UCME) — SPEC v1
+By Anonymous of Peace. Free to use. 2026-12-23.
+Built from Justin's pasted Full Systems Review: take what works, trust Muse more.
+
+THE IDEA IN PLAIN WORDS
+Every useful build becomes a building block for the next build. Singularity
+understands the request, searches what already exists, reuses it, constructs
+what is missing, tests it for real, saves the complete record, registers it so
+future builds can find it, and can rebuild it later and prove the rebuild
+matches. Not every conversation changes the system: only an explicit build
+that passes tests gets promoted. Questions never rewrite Singularity.
+
+TWO LAYERS, NEVER MIXED
+1. Identity layer: the Signature. 12x12 grid, 144 bits, 13 ones, 131 zeros,
+   Signature Seed v1 = SHA-256('Anonymous of Peace|signature-seed-v1|' +
+   bitstring), 32 deterministic conversions. This is the common root
+   identity and integrity reference. One seed, many products: every artifact
+   also gets its own artifactId, version and file hashes.
+2. Construction layer: the rules and software that use that identity —
+   understanding, discovery, skills, generators, templates, tests, registry,
+   reconstruction. The digest alone does not generate a website; this layer
+   does, seeded and stamped by layer 1. Data generation (seed -> binary/hex/
+   base64) is not technology generation (seed + construction -> product).
+
+SEVEN RESPONSIBILITIES
+Understand -> Discover -> Reuse -> Construct -> Preserve -> Verify -> Expand.
+Apex lifecycle inside Construct/Verify: Understand, Discover, Invent,
+Mathematics, Architect, Generate, Integrate, Execute, Test, Challenge,
+Repair, Verify, Register, Expand. Verification is never automatic.
+
+ARTIFACT RECORD (one per build, schema: artifact-record.schema.json)
+artifactId, name, kind, seedRef (signature-seed-v1), parentId, original
+request, resolved requirements, selected skills, generator name+version,
+config, source files (path + content + SHA-256 + bytes), data files,
+dependencies, build instructions, executed test results, relationships,
+status + full status history with evidence, deployment, created/modified
+dates, authorship Anonymous of Peace, free to use.
+
+SEVEN LIFECYCLE STATES, GUARDED IN CODE
+generated -> saved -> registered -> reconstructed -> tested -> verified ->
+deployed. Guards executed in engine.js: tested requires a passing executed
+test; verified requires reconstructed (hashes match) + passing tests;
+deployed requires verified + a real live URL; no backward moves (rollback is
+a new version). Generated is not saved. Saved is not registered. Registered
+is not tested. Tested is not deployed. Counts are catalog claims until
+records can be enumerated, retrieved, validated and tested.
+
+RECONSTRUCTION, TWO WAYS
+A. From source: restore stored files, verify SHA-256 per file.
+B. From knowledge: regenerate from spec/config with the named generator,
+   verify hashes match the original. Tampering is detected by hash mismatch
+   (proven in tests). Config-only rebuild does not recover later hand edits;
+   the record's source files + version history cover that.
+
+PERSISTENCE, HONEST MAP
+Browser localStorage: settings, conversations, small records (NOT encrypted —
+labeled). IndexedDB: larger files, ELF evidence originals. JSON: configs,
+records, manifests. TXT/spec: readable instructions. ZIP: complete generated
+packages. Static JSON: catalog indexes. Hosted backend: queued, not deployed
+(Cloudflare token paste is Justin's tap). UCME registry exports/imports JSON
+so artifacts survive beyond one browser session; the universal hosted
+repository is the next step, not claimed done.
+
+INTEGRATION
+Solver = master interface (understand, route, coordinate). Ecosystem
+compartments = specialization, each with profile, knowledge, Q&A, generator,
+calculator, spec, accessible version. Container = discovery + live/package
+labels. Maker = construction (real ZIP + config export/import). Skills Store
+= capability library, router picks top skills; downloading a skill config is
+not installing it into the master AI — registration in UCME is what makes a
+capability reusable. JAH Databases = accumulated knowledge; db/ pages
+shard-pending labeled, catalog size is not operational availability.
+
+PROTOTYPE PROOF (executed 2026-12-23, this package)
+node test.js -> 15/15 PASS. node demo.js -> Tip Calculator built, saved,
+registered, executed tests PASS (100/20%/4 = tip 20 total 120 per 30;
+50/20%/2 = 10/60/30), reconstructed from config with matching SHA-256,
+verified, discovered and reused by a Dinner Planner child artifact,
+registry export/import roundtrip 2 artifacts. Deployed NOT claimed.
+
+ROADMAP AFTER THIS
+1. Publish this page live (fresh go after execution-risk flag).
+2. Wire Solver/Maker builds to emit UCME records automatically.
+3. Hosted universal repository on the Cloudflare backend when deployed.
+4. Cross-compartment build/test dispatcher; version + rollback UI.
+5. Enumerate/retrieve/validate catalog records against counts.

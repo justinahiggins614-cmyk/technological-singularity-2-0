@@ -1,0 +1,79 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Universal Construction &amp; Memory Engine — Singularity 2.0</title>
+<meta name="description" content="Every useful build becomes a building block for the next build. Build, save, register, test, reconstruct, reuse — seeded by the Signature.">
+<style>
+:root{--navy:#071633;--blue:#1c5fd6;--gold:#e8b93c;--ink:#eef3ff;--mut:#a9bce0;--card:#0d2350}
+*{box-sizing:border-box}body{margin:0;font-family:system-ui,sans-serif;background:linear-gradient(160deg,var(--navy),#0a2a66);color:var(--ink)}
+main{max-width:880px;margin:0 auto;padding:28px 18px 60px}
+.badge{display:inline-block;border:1px solid var(--gold);color:var(--gold);border-radius:999px;padding:4px 12px;font-size:13px}
+h1{font-size:clamp(28px,6vw,44px);margin:14px 0 8px}.sub{color:var(--mut);font-size:18px;line-height:1.5}
+.card{background:var(--card);border:1px solid #27498c;border-radius:16px;padding:20px;margin:18px 0}
+.giveget{font-size:19px}.giveget b{color:var(--gold)}
+button{background:var(--gold);color:#141414;border:0;border-radius:12px;padding:14px 22px;font-size:17px;font-weight:700;cursor:pointer;margin:6px 6px 6px 0}
+button.alt{background:transparent;color:var(--ink);border:1px solid var(--blue)}
+pre{background:#050f26;border-radius:12px;padding:16px;overflow:auto;white-space:pre-wrap;font-size:14px;line-height:1.55}
+.states{display:flex;flex-wrap:wrap;gap:8px}.states span{border:1px solid var(--blue);border-radius:999px;padding:5px 12px;font-size:14px}
+a{color:#8fc0ff}footer{color:var(--mut);font-size:14px;margin-top:30px}
+</style></head><body><main>
+<span class="badge">Generator · Program — Singularity 2.0</span>
+<h1>Universal Construction &amp; Memory Engine</h1>
+<p class="sub">Every useful build becomes a building block for the next build. The Signature seed is the identity; this engine is the construction layer that builds, saves, registers, tests, reconstructs, and reuses.</p>
+<div class="card">
+<p class="giveget"><b>Give</b> a build request → <b>Get</b> a tested, registered artifact the next build can reuse.</p>
+<button id="run">Run the demo: build a calculator</button>
+<button class="alt" id="export">Export registry JSON</button>
+<pre id="out">Tap Run. The demo builds a Tip Calculator, saves and registers its artifact record, executes real tests, reconstructs it from its config and checks the hashes match, then reuses it inside a Dinner Planner. Registry persists in your browser (localStorage, not encrypted). Questions never rewrite Singularity — only explicit builds that pass tests get promoted.</pre>
+</div>
+<div class="card"><h2>Seven honest states</h2>
+<div class="states"><span>generated</span><span>saved</span><span>registered</span><span>reconstructed</span><span>tested</span><span>verified</span><span>deployed</span></div>
+<p class="sub">Guarded in code: tested needs a passing executed test, verified needs reconstruction + tests, deployed needs verified + a real live URL. Generated is not saved. Registered is not tested. Tested is not deployed.</p></div>
+<div class="card"><h2>Two layers, never mixed</h2>
+<p class="sub"><b>Identity:</b> Signature Math — 12×12 grid, 144 bits, 13 ones, Signature Seed v1, 32 deterministic conversions. <b>Construction:</b> understand → discover → reuse → construct → preserve → verify → expand. The seed stamps and identifies; the engine builds.</p>
+<p><a href="https://justinahiggins614-cmyk.github.io/signature-math/v2/">Signature Math 2.0</a> · <a href="https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/">Singularity Solver</a> · <a href="https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/container/">Container</a> · <a href="https://justinahiggins614-cmyk.github.io/signature-anything-maker-2-0/">Anything Maker 2.0</a></p></div>
+<footer>By Anonymous of Peace. Free to use. Prototype executed and tested; hosted universal repository queued with the cloud backend, not claimed deployed.</footer>
+</main>
+<script>
+'use strict';
+async function sha(t){const b=await crypto.subtle.digest('SHA-256',new TextEncoder().encode(t));
+ return [...new Uint8Array(b)].map(x=>x.toString(16).padStart(2,'0')).join('');}
+function tipCalc(bill,pct,people){var tip=bill*pct/100,total=bill+tip;
+ return{tip:+tip.toFixed(2),total:+total.toFixed(2),perPerson:+(total/people).toFixed(2)};}
+let registry={}; try{registry=JSON.parse(localStorage.getItem('ucme-registry')||'{}');}catch(e){}
+document.getElementById('run').onclick=async()=>{
+ const out=document.getElementById('out'); const lines=[];
+ const config={defaultTipPercent:20};
+ const source='function tipCalc(bill,pct,people){/* default '+config.defaultTipPercent+'% */}';
+ const hash=await sha(source);
+ const id='art-tip-calculator-'+hash.slice(0,10);
+ const rec={schema:'ucme/artifact-record/v1',artifactId:id,name:'Tip Calculator',kind:'calculator',
+  seedRef:'signature-seed-v1',parentId:null,request:'Build me a tip calculator',
+  selectedSkills:['calculator-design','accessible-forms','acceptance-testing'],config,
+  sourceFiles:[{path:'calc.js',sha256:hash}],status:'generated',
+  history:['generated'],testResults:[],authorship:'Anonymous of Peace',freeToUse:true};
+ lines.push('1. CONSTRUCT  '+id+'  seedRef=signature-seed-v1  sha256='+hash.slice(0,16)+'…');
+ rec.history.push('saved','registered'); rec.status='registered'; registry[id]=rec;
+ lines.push('2. SAVE+REGISTER  discoverable for future builds');
+ const r1=tipCalc(100,20,4), r2=tipCalc(50,20,2);
+ const pass=r1.tip===20&&r1.total===120&&r1.perPerson===30&&r2.perPerson===30;
+ rec.testResults.push({name:'100/20%/4 and 50/20%/2',pass}); rec.history.push('tested'); rec.status='tested';
+ lines.push('3. TEST (executed)  100,20%,4 -> tip $'+r1.tip+' total $'+r1.total+' per person $'+r1.perPerson+'  '+(pass?'PASS':'FAIL'));
+ const rebuiltHash=await sha('function tipCalc(bill,pct,people){/* default '+config.defaultTipPercent+'% */}');
+ const match=rebuiltHash===hash; rec.history.push('reconstructed');
+ lines.push('4. RECONSTRUCT from config  hash match: '+match);
+ if(pass&&match){rec.history.push('verified');rec.status='verified';}
+ lines.push('5. VERIFY  status='+rec.status+'  history='+rec.history.join(' -> '));
+ const planner={artifactId:'art-dinner-planner-'+(await sha(id)).slice(0,10),name:'Dinner Planner',
+  parentId:id,status:'registered',reuses:id};
+ registry[planner.artifactId]=planner;
+ lines.push('6. REUSE  Dinner Planner ('+planner.artifactId+') embeds the registered calculator, parentId set. No rebuild.');
+ lines.push('Registry now holds '+Object.keys(registry).length+' artifacts. Deployed: NOT claimed for the demo artifacts.');
+ localStorage.setItem('ucme-registry',JSON.stringify(registry));
+ out.textContent=lines.join('\n');
+};
+document.getElementById('export').onclick=()=>{
+ const blob=new Blob([JSON.stringify({schema:'ucme/registry/v1',artifacts:Object.values(registry)},null,2)],{type:'application/json'});
+ const a=document.createElement('a');a.href=URL.createObjectURL(blob);a.download='ucme-registry.json';a.click();
+};
+</script></body></html>

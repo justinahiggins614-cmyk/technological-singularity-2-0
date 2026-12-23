@@ -1,0 +1,11 @@
+Universal Construction and Memory Engine. By Anonymous of Peace. Free to use.
+Give a build request. Get a tested, registered artifact the next build can reuse.
+Identity layer: Signature Math, 12 by 12 grid, 144 bits, 13 ones, Signature Seed v1.
+Construction layer: understand, discover, reuse, construct, preserve, verify, expand.
+Seven states: generated, saved, registered, reconstructed, tested, verified, deployed.
+Demo: builds a Tip Calculator, saves and registers it, executes tests
+(100 dollars, 20 percent, 4 people = tip 20, total 120, per person 30),
+reconstructs it from config with matching SHA-256 hashes, verifies it, then
+reuses it inside a Dinner Planner. Registry exports as JSON.
+Questions never rewrite Singularity. Only explicit builds that pass tests are promoted.
+Full spec: SPEC.txt alongside this page.
