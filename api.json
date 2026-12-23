@@ -8,13 +8,13 @@
   "llms": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/llms.txt",
   "subject_profile": {
     "subject": "general builder and ecosystem coordinator",
-    "rule": "Local deterministic brain (not an LLM today; cloud code-ready not deployed), subject focused; off-subject brief help + route to ecosystem specialist, never dead-end",
-    "brain": "local today; cloud LLM queued Cloudflare"
+    "rule": "All-in-one solver first + LLM-able: exact solver for spec/math/build/research; real LLM (cloud adapter not deployed / WebLLM on-device enable / Ollama local) for open-ended when live, else deterministic fallback labelled",
+    "brain": "LLM-able engine wired; no cloud model deployed yet"
   },
   "privacy": "questions on device only; public keyword lookups only; no analytics",
   "ecosystem": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/ecosystem/",
   "free_label": "Free to use",
-  "signature_math": "Signature Math — deterministic, proven by executed tests. It either works or it doesn't. Test it. No claim of consciousness or self-awareness is made.",
+  "signature_math": "Signature Math \u2014 deterministic, proven by executed tests. It either works or it doesn't. Test it. No claim of consciousness or self-awareness is made.",
   "updated": "2026-12-22",
   "snapshot": {
     "date": "2026-12-21",
@@ -53,5 +53,19 @@
     "api": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/completion/api.json",
     "accessible": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/completion/accessible.html",
     "plain_text": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/completion/accessible.txt"
+  },
+  "llm_engine": {
+    "file": "llm-engine.js",
+    "identical_signature_backup": "llm-engine-signature-backup.js",
+    "routes": {
+      "cloud": "adapter ready, backendUrl null = NOT deployed (owner Cloudflare token tap pending); SSE streaming; 429 daily-limit message; key server-side only",
+      "webllm": "on-device LLM via WebGPU, explicit user enable + model download (Llama-3.2-1B-Instruct-q4f16_1-MLC default), streaming",
+      "ollama": "local LLM localhost:11434, explicit check, NDJSON streaming",
+      "solver": "deterministic brain/tools/Q&A/research fallback, exact work first"
+    },
+    "routing": "spec/math/build/research -> solver/research; open-ended -> live LLM if one actually responds, else solver labelled",
+    "honest": "no LLM claim until a model returns text; status chip shows each route",
+    "context": "last 12 turns, SSN/card/password patterns scrubbed before any model call",
+    "answers_only": "user questions never rewrite Singularity"
   }
 }

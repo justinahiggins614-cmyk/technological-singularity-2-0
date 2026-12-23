@@ -7,7 +7,7 @@ var PREFIX = 'singularity-v2-';
 var ASSETS = ['./', './index.html', './accessible.html', './brain.js', './app.js', './design-tokens.css', './design-system.css',
   './components.css', './animations.css', './responsive.css', './accessibility.css', './theme.js', './navigation.js',
   './visuals.css', './accessible.txt', './completion/core.js', './completion/ui.js', './completion/round2.js',
-  './qa/qa-lookup.js', './qa/qa-generator.js', './qa/singularity.json', './site-config.json', './manifest.webmanifest', './favicon.svg'];
+  './llm-engine.js', './qa/qa-lookup.js', './qa/qa-generator.js', './qa/singularity.json', './site-config.json', './manifest.webmanifest', './favicon.svg'];
 self.addEventListener('install', function (e) {
   e.waitUntil(caches.open(CACHE).then(function (c) { return c.addAll(ASSETS); }).then(function () { return self.skipWaiting(); }));
 });

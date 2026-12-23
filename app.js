@@ -25,6 +25,20 @@
      keep everything else. Cloud/WebGPU/Ollama code-ready, not deployed. */
   var masterAI = window.MasterAI ? window.MasterAI.createMasterAI({ name: 'Singularity Master AI', subject: 'ecosystem', seed: 'signature-seed-v1' }) : null;
   var fixesCore = window.SignatureCore ? new window.SignatureCore.Brain({}) : null; window.__fixesCore = fixesCore;
+  /* LLM engine (identical Signature core): cloud adapter ready (backendUrl
+     null until Cloudflare deploy), WebLLM on-device on explicit enable,
+     Ollama local on explicit check, deterministic solver fallback.
+     No LLM label until a model actually responds. */
+  var llmCfg = window.SINGULARITY_LLM_CONFIG || { backendUrl: null };
+  var llm = window.SignatureLLM ? window.SignatureLLM.createEngine(llmCfg) : null;
+  window.__llm = llm;
+  function llmMode() { var el = $('modelSelect'); return el ? el.value : 'auto'; }
+  function renderLlmStatus() {
+    var chip = $('llmStatusChip'); if (!chip || !llm) return;
+    var st = llm.status();
+    chip.textContent = 'LLM routes — cloud: ' + st.cloud + ' · WebLLM: ' + st.webllm +
+      ' · Ollama: ' + st.ollama + (st.llmLive ? ' · LIVE' : ' · solver fallback');
+  }
   function masterIntent(v) {
     var t = String(v).toLowerCase();
     if (!masterAI) return false;
@@ -270,7 +284,7 @@
         if (route.hit) qaPreHit = route.hit;
       }
     } catch (e) {}
-    var viaAdapter = masterIntent(v)
+    var solverPath = function () { return masterIntent(v)
       ? Promise.resolve(masterReply(v))
       : qaPreHit
       ? Promise.resolve({ text: qaPreHit.entry.answer +
@@ -278,7 +292,25 @@
             '\n\nFollow-ups I can answer: ' + qaPreHit.entry.followups.join(' · ') : '') +
           '\n\nSource: Singularity Q&A database (' + qaPreHit.entry.id + '), ' + qaPreHit.entry.provenance,
           kind: 'qa', artifact: null })
-      : (adapter ? adapter.reply(v, localPath) : localPath());
+      : (adapter ? adapter.reply(v, localPath) : localPath()); };
+    var mode0 = llmMode();
+    var viaAdapter = (llm && mode0 !== 'local' && mode0 !== 'hybrid' &&
+        window.SignatureLLM.routeKind(v) === 'llm' && !masterIntent(v) && !qaPreHit)
+      ? llm.answer(v, { mode: mode0 === 'auto' ? 'auto' : mode0,
+          history: loadHistory().map(function (x) {
+            return { role: x.role === 'user' ? 'user' : 'assistant', content: x.text }; }),
+          onToken: function (delta, full) { working.textContent = full;
+            $('chatLog').scrollTop = $('chatLog').scrollHeight; },
+          fallback: function () { return solverPath(); } })
+        .then(function (r) {
+          renderLlmStatus();
+          if (r.llm) return { text: r.text, kind: 'llm', artifact: null,
+            engineLabel: 'Engine: ' + r.layer + ' (' + (r.model || 'model') +
+              ') · Verification: PARTIAL — real LLM response, check facts' };
+          if (r.llmNote) log(r.llmNote);
+          return r;
+        })
+      : solverPath();
     if (qaPreHit) log('Q&A database hit before generic fallback: ' + qaPreHit.entry.id +
       ' score ' + qaPreHit.score.toFixed(2));
     viaAdapter.then(function (res) {
@@ -343,12 +375,21 @@
   });
   $('modelSelect').addEventListener('change', function () {
     var mode = $('modelSelect').value;
-    if (adapter) adapter.setMode(mode);
+    if (adapter) adapter.setMode(mode === 'cloud' ? 'cloud' : mode === 'hybrid' ? 'hybrid' : 'local');
+    if (llm && mode === 'ollama') llm.probeOllama().then(renderLlmStatus);
+    if (llm && mode === 'cloud') llm.probeCloud().then(renderLlmStatus);
+    renderLlmStatus();
     log('model mode: ' + mode + (mode === 'cloud'
       ? ' — cloud backend NOT deployed; you will get the honest not-deployed message plus local rule brain answer'
       : mode === 'hybrid' ? ' — hybrid: local rule brain now, cloud only after owner deploy (daily limit, resets tomorrow)'
       : ' — local rule brain on this device (not a cloud LLM)'));
-    addMsg('bot', mode === 'cloud'
+    addMsg('bot', mode === 'auto'
+      ? 'Auto: exact solver first for spec/math/build/research; a real LLM (cloud when deployed, WebLLM if you enable it, Ollama if running locally) answers open-ended questions. If no LLM is live, the solver answers and says so — never a fake LLM claim.'
+      : mode === 'webllm'
+      ? 'WebLLM mode: tap “Enable on-device LLM” to download the model into this browser (large, needs WebGPU). Until it loads and answers, the solver fallback answers, labelled.'
+      : mode === 'ollama'
+      ? 'Ollama mode: checking localhost:11434 on your machine. If Ollama is running with a model, it answers locally; otherwise the solver fallback answers, labelled.'
+      : mode === 'cloud'
       ? 'Cloud mode selected. Honest label: the cloud backend is code-ready, not deployed — owner deploy is the remaining tap. Until then I answer with the local rule brain and say so.'
       : mode === 'hybrid'
       ? 'Hybrid mode: local rule brain answers now; cloud joins only after the owner deploy, with a daily limit that resets tomorrow.'
@@ -665,6 +706,23 @@
       recordTaskCompletion(res);
     });
   });
+  var llmBtn = $('llmEnableBtn');
+  if (llmBtn) llmBtn.addEventListener('click', function () {
+    if (!llm) return;
+    llmBtn.disabled = true; llmBtn.textContent = 'Loading on-device LLM…';
+    llm.enableWebLLM(function (rep) {
+      var chip = $('llmStatusChip');
+      if (chip) chip.textContent = 'WebLLM loading: ' + (rep && rep.text ? rep.text : '');
+    }).then(function (st) {
+      renderLlmStatus();
+      llmBtn.disabled = st.webllm === 'live';
+      llmBtn.textContent = st.webllm === 'live' ? 'On-device LLM live' : 'Enable on-device LLM';
+      addMsg('bot', st.webllm === 'live'
+        ? 'On-device LLM is live in this browser (WebLLM/WebGPU). Ask an essay or explain question — it will answer and label itself.'
+        : 'On-device LLM not live: ' + st.webllm + '. Solver fallback still answers everything, labelled honestly.');
+    });
+  });
+  if (llm) { llm.probeCloud().then(renderLlmStatus); renderLlmStatus(); }
   renderMetrics();
   renderHistory(); updateStateChip();
   var prior = loadHistory();

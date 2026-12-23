@@ -1,8 +1,8 @@
 # Signature Singularity 2.0
 By Anonymous of Peace. Free to use.
 Chat-first secretary AI: You ask. It builds. Direct order builds immediately; asks first only for AI-suggested extras.
-Subject focus: general builder and ecosystem coordinator. Local deterministic pattern (not an LLM today; cloud code-ready not deployed) (checked files -> pulled data -> looked online -> reorganized -> delivered), subject-focused per site; off-subject routes to ecosystem specialist.
-Honest labels: local brain today, cloud LLM queued (Cloudflare, encrypted server-side key). Signature Math — deterministic, proven by executed tests. It either works or it doesn't. Test it. No claim of consciousness or self-awareness is made.
+Subject focus: general builder and ecosystem coordinator. All-in-one solver first + LLM-able (cloud adapter code-ready not deployed; WebLLM on-device on explicit enable; Ollama local; deterministic fallback labelled, no fake LLM claim) (checked files -> pulled data -> looked online -> reorganized -> delivered), subject-focused per site; off-subject routes to ecosystem specialist.
+Honest labels: LLM only where a model actually responded; cloud queued (Cloudflare, encrypted server-side key, owner token tap pending). Signature Math — deterministic, proven by executed tests. It either works or it doesn't. Test it. No claim of consciousness or self-awareness is made.
 Privacy: questions stay on device; only public lookups with topic keywords leave it. No analytics. Other users cannot see your questions.
 
 ## Links
@@ -36,3 +36,5 @@ ELF Q&A (plain text): https://justinahiggins614-cmyk.github.io/technological-sin
 Snapshot (verified 2026-12-21): 88,336 databases (main and live-shell match), 92,247 websites (main), 15,215,211 records (main).
 
 Required Fixes phases1-4 wired: required-fixes-core.js identical Singularity2+Signature AI, research citations, tool registry, builder Node honest, cloud not deployed.
+
+LLM engine (identical Signature core): llm-engine.js — cloud SSE / WebLLM WebGPU / Ollama NDJSON streaming, context scrubbed, solver fallback.

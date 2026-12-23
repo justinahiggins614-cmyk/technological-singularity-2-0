@@ -55,11 +55,16 @@
       <div style="display:flex;gap:10px;flex-wrap:wrap;align-items:center;margin-bottom:12px">
         <label for="modelSelect"><strong>Model</strong></label>
         <select id="modelSelect" style="width:auto">
-          <option value="local" selected>Local rule brain 2.0 — on this device, works offline (not a cloud LLM)</option>
+          <option value="auto" selected>Auto solver + LLM — exact solver first, real LLM when live (cloud/WebLLM/Ollama)</option>
+          <option value="local">Local rule brain 2.0 — on this device, works offline (not a cloud LLM)</option>
+          <option value="webllm">WebLLM on-device LLM — enable downloads model, needs WebGPU</option>
+          <option value="ollama">Ollama local LLM — your own machine, localhost:11434</option>
           <option value="hybrid">Hybrid — local now, cloud when deployed (daily limit, resets tomorrow)</option>
           <option value="cloud">Cloud backend — code-ready, NOT deployed (honest message + local fallback)</option>
         </select>
         <span class="chip" id="brainStateChip">topic: —</span>
+        <span class="chip" id="llmStatusChip">LLM: checking routes…</span>
+        <button class="btn" id="llmEnableBtn" type="button">Enable on-device LLM</button>
         <button class="btn" id="clearHistoryBtn" type="button">Clear session history</button>
         <button class="btn" id="clearAllBtn" type="button">Clear ALL Singularity data on this device</button>
       </div>
@@ -323,7 +328,7 @@
 <script src="completion/round2.js"></script>
 <script src="qa/qa-lookup.js"></script>
 <script src="qa/qa-generator.js"></script>
-<script src="master-ai.js"></script><script src="required-fixes-core.js"></script>
+<script src="master-ai.js"></script><script src="required-fixes-core.js"></script><script src="llm-engine.js"></script>
 <script src="app.js"></script>
 <script src="completion/core.js"></script>
 <script src="completion/ui.js"></script>

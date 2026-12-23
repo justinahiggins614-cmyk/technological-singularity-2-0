@@ -69,3 +69,5 @@ Singularity Q&A:
 https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/qa/singularity.json
 ELF Q&A (plain text):
 https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/qa/elf.txt
+
+LLM engine (identical Signature core): llm-engine.js — cloud SSE / WebLLM WebGPU / Ollama NDJSON streaming, context scrubbed, solver fallback.
