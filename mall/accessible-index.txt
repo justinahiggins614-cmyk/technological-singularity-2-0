@@ -1,0 +1,5 @@
+Accessible Index
+Give: the accessible index thing you need
+Get: the right one found, explained, or made in the Solver center
+Honest state: original db/ list is shard-pending/missing (404 today, data in main archive). This 2.0 service-first index page is built package-only and routes live through Singularity/Container until its shard publishes. ELF/Singularity look untouched.
+Solver: https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/
