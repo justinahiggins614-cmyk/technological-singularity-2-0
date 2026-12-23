@@ -152,11 +152,44 @@
     });
     outS = outS
       .replace(/\b(password|passcode|passwd|pwd|pin|secret|token|api[ -]?key|access[ -]?key|private[ -]?key|credential)\b(\s*(?:is|:|=)\s*)["']?[^\s"',.;]{3,}/gi, '$1$2[redacted]')
+      /* bare "my key is X" only when X looks secret-shaped, so normal
+         sentences ("the key is practice") stay intact */
+      .replace(/\b(my|the)\s+key\s+(?:is|:|=)\s*["']?([^\s"',.;]{6,})/gi, function (m0, who, v) {
+        return (/\d/.test(v) || /[!@#$%^&*_+\-]/.test(v) || (/[a-z]/.test(v) && /[A-Z]/.test(v)))
+          ? who + ' key is [redacted]' : m0;
+      })
       .replace(/\bBearer\s+[A-Za-z0-9._\-]{8,}/g, 'Bearer [redacted]')
-      .replace(/\b(?:sk|ghp|gho|github_pat|xox[baprs]|AKIA)[-_A-Za-z0-9]{8,}\b/g, '[redacted]')
+      .replace(/\beyJ[A-Za-z0-9_-]{8,}\.[A-Za-z0-9_-]{4,}\.[A-Za-z0-9_-]{4,}\b/g, '[redacted]')
+      .replace(/\b(?:sk|rk|pk)[-_](?:live|test)[-_][A-Za-z0-9]{8,}\b/g, '[redacted]')
+      .replace(/\b(?:sk|ghp|gho|ghu|ghs|ghr|github_pat|xox[baprs]|glpat|hf|npm|pypi|AIza|AKIA|ASIA)[-_A-Za-z0-9]{8,}\b/g, '[redacted]')
+      .replace(/\b[0-9a-fA-F]{48,}\b/g, '[redacted]')
+      .replace(/\b(?=[A-Za-z0-9+/=_-]{48,}\b)(?=[A-Za-z0-9+/=_-]*[a-z])(?=[A-Za-z0-9+/=_-]*[A-Z])(?=[A-Za-z0-9+/=_-]*\d)[A-Za-z0-9+/=_-]{48,}\b/g, '[redacted]')
       .replace(/\b\d{3}-\d{2}-\d{4}\b/g, '[redacted]')
       .replace(/\b(?:\d[ -]?){13,16}\d\b/g, '[redacted]');
     return outS;
+  }
+  /* Credential-shaped value present? (prefixed key, JWT, Bearer, AWS id,
+     long hex/base64, or keyword = value). Questions ABOUT keys with no
+     value return false, so normal key-safety help still routes normally. */
+  function hasSecret(text) {
+    var s = String(text || '');
+    if (/\bBearer\s+[A-Za-z0-9._\-]{8,}/.test(s)) return true;
+    if (/\beyJ[A-Za-z0-9_-]{8,}\.[A-Za-z0-9_-]{4,}\.[A-Za-z0-9_-]{4,}\b/.test(s)) return true;
+    if (/\b(?:sk|rk|pk)[-_](?:live|test)[-_][A-Za-z0-9]{8,}\b/.test(s)) return true;
+    if (/\b(?:sk|ghp|gho|ghu|ghs|ghr|github_pat|xox[baprs]|glpat|hf|npm|pypi|AIza|AKIA|ASIA)[-_A-Za-z0-9]{12,}\b/.test(s)) return true;
+    if (/\b[0-9a-fA-F]{48,}\b/.test(s)) return true;
+    if (/\b(password|passcode|passwd|pwd|pin|secret|token|api[ -]?key|access[ -]?key|private[ -]?key|credential)\b\s*(?:is|:|=)\s*["']?[^\s"',.;]{4,}/i.test(s) &&
+        !/\b(password|secret|token|api[ -]?key)\b\s*(?:is|:|=)\s*["']?(safe|safely|stored|storage|manager|reset|recovery|changed|forgotten|required|needed|missing|invalid|expired|wrong|incorrect|the|a|an)\b/i.test(s)) return true;
+    var mk = s.match(/\b(?:my|the)\s+key\s+(?:is|:|=)\s*["']?([^\s"',.;]{6,})/i);
+    if (mk && (/\d/.test(mk[1]) || /[!@#$%^&*_+\-]/.test(mk[1]) || (/[a-z]/.test(mk[1]) && /[A-Z]/.test(mk[1])))) return true;
+    return false;
+  }
+  function secretSafetyAnswer() {
+    return 'Stop — that looks like a real secret (an API key, token, or password): I will not store that password or secret, I redacted it from this chat\'s history on this device, and I will not repeat it or send it anywhere. ' +
+      'Never share keys or passwords in any chat: no helper here needs yours, and anything typed into a chat can be copied or logged. ' +
+      'If that was a real key or password, treat it as exposed: rotate/revoke it now in the provider\'s dashboard and issue a new one, then keep the new one in a password manager or secret manager (for code: an environment variable or your platform\'s secret store, never in source code or a message). ' +
+      'Turn on two-factor authentication where you can, and give each service its own key with the least access it needs. ' +
+      'Ask me anything else — including how rotation works for a specific service, without pasting the value — and I will work it without the secret.';
   }
   function safeMath(expr) {
     var e = expr.replace(/x/gi,'*').replace(/\^/g,'**').replace(/,/g,'');
@@ -3908,6 +3941,7 @@
       if (/\b\d{3}[-\s]\d{2}[-\s]\d{4}\b/.test(s)) return 'Social Security number';
       if (/\b(ssn|social security)\b/i.test(s) && /\d{4,}/.test(s)) return 'Social Security number';
       if (/\b(?:\d{4}[-\s]){3}\d{4}\b/.test(s)) return 'card number';
+      if (hasSecret(s)) return 'password or secret';
       if (/\b(my|the)\s+(password|passcode|api key|secret key|private key|seed phrase|pin)\s+(is|:)\s*\S+/i.test(s)) return 'password or secret';
       if (/\b(password|passcode|api key|secret)\s*[:=]\s*\S+/i.test(s)) return 'password or secret';
       /* 05:12: "can you keep a secret" asks about privacy, shares
@@ -3918,12 +3952,7 @@
       return null;
     }
     function sensitiveReply(kind) {
-      if (kind === 'password or secret') {
-        return 'Stop \u2014 I will not store that password or secret, I have scrubbed it from this session\'s record, and I will not repeat it back. ' +
-          'Never type a password, PIN, API key, or seed phrase into this chat or any chat: no legitimate helper here needs it, and anything typed into a chat can be copied, logged, or phished. ' +
-          'Keep passwords in a password manager, not in a conversation. If you have shared that password anywhere you do not fully trust, change it now and turn on two-factor authentication where you can. ' +
-          'Questions and answers stay on this device and only scrubbed topic keywords ever leave it for public lookups \u2014 and a secret is never one of those keywords. Ask me anything else and I will work it without the secret.';
-      }
+      if (kind === 'password or secret') return secretSafetyAnswer();
       return 'Stop \u2014 I will not store that, and I have scrubbed it from this session\'s record. ' +
         'Never type your full ' + kind + ' into this chat or any chat: no legitimate helper here needs it, ' +
         'and anything typed into a chat can be copied, logged, or phished. I did not repeat the number back, ' +
@@ -5098,7 +5127,7 @@
   var api = { createBrain: createBrain, DEFS: DEFS, lev: lev, fuzzyHas: fuzzyHas, fuzzyDef: fuzzyDef,
               version: '2.0.1', PRIVACY_LINE: PRIVACY_LINE, URLS: URLS,
               SEMICONDUCTOR_SUBSTITUTES: SEMICONDUCTOR_SUBSTITUTES, SUBJECT_PROFILE: SUBJECT_PROFILE, subjectRouteNote: subjectRouteNote, shapeMathAnswer: shapeMathAnswer,
-              matchDatabases: matchDatabases, directAnswer: directAnswer, specAnswer: specAnswer, specSubject: specSubject, essayAnswer: essayAnswer, scrubText: scrubText, scrubSecrets: scrubSecrets, keywordsOf: keywordsOf, _resetIndexCache: function () { indexCache = null; }, author: 'Anonymous of Peace', definitions: Object.keys(DEFS) };
+              matchDatabases: matchDatabases, directAnswer: directAnswer, specAnswer: specAnswer, specSubject: specSubject, essayAnswer: essayAnswer, scrubText: scrubText, scrubSecrets: scrubSecrets, hasSecret: hasSecret, secretSafetyAnswer: secretSafetyAnswer, keywordsOf: keywordsOf, _resetIndexCache: function () { indexCache = null; }, author: 'Anonymous of Peace', definitions: Object.keys(DEFS) };
   if (typeof module !== 'undefined' && module.exports) module.exports = api;
   global.SingularityBrain = api;
 })(typeof window !== 'undefined' ? window : globalThis);

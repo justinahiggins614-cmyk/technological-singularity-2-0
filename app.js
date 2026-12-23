@@ -86,20 +86,45 @@
     c.scrollTop = c.scrollHeight;
   }
   function stage(id, on) { var el=$(id); if (el) el.classList.toggle('done', !!on); }
-  function loadHistory() {
-    try { return JSON.parse(localStorage.getItem(HIST_KEY) || '[]'); } catch (e) { return []; }
+  /* Secret scrub BEFORE storage and BEFORE display (2026-12-23 fix):
+     the brain already scrubbed its own state, but this app history
+     stored the typed message verbatim. Every history path now goes
+     through the brain's generalized scrubber, and pre-existing stored
+     entries are cleaned on load. Normal prompts pass through intact. */
+  function scrubHist(text) {
+    var t = String(text == null ? '' : text);
+    try { if (window.SingularityBrain && window.SingularityBrain.scrubSecrets) return window.SingularityBrain.scrubSecrets(t, t); } catch (e) {}
+    return t.replace(/\b(password|passcode|secret|token|api[ -]?key)\b(\s*(?:is|:|=)\s*)\S+/gi, '$1$2[redacted]')
+            .replace(/\b(?:sk|ghp|github_pat|AKIA)[-_A-Za-z0-9]{8,}\b/g, '[redacted]');
   }
-  function saveHistory(h) { try { localStorage.setItem(HIST_KEY, JSON.stringify(h.slice(-40))); } catch (e) {} renderHistory(); }
+  function scrubEntries(h) {
+    return (Array.isArray(h) ? h : []).map(function (x) {
+      return { role: x && x.role === 'user' ? 'user' : 'bot', text: scrubHist(x && x.text) };
+    });
+  }
+  function loadHistory() {
+    var h;
+    try { h = JSON.parse(localStorage.getItem(HIST_KEY) || '[]'); } catch (e) { return []; }
+    var clean = scrubEntries(h);
+    /* rewrite storage if an older verbatim entry carried a secret */
+    try {
+      var raw = localStorage.getItem(HIST_KEY);
+      if (raw && raw !== JSON.stringify(clean.slice(-40))) localStorage.setItem(HIST_KEY, JSON.stringify(clean.slice(-40)));
+    } catch (e) {}
+    return clean;
+  }
+  function saveHistory(h) { try { localStorage.setItem(HIST_KEY, JSON.stringify(scrubEntries(h).slice(-40))); } catch (e) {} renderHistory(); }
   function renderHistory() {
     var h = loadHistory(), ul = $('historyList'); if (!ul) return;
     ul.innerHTML = h.length ? '' : '<li>No session history yet.</li>';
     h.slice(-10).forEach(function (x) {
       var li = document.createElement('li');
-      li.textContent = x.role + ': ' + String(x.text).slice(0, 120);
+      li.textContent = x.role + ': ' + scrubHist(x.text).slice(0, 120);
       ul.appendChild(li);
     });
   }
   function addMsg(role, text, skipHistory, engineLabel) {
+    if (role === 'user') text = scrubHist(text);
     var d = document.createElement('div');
     d.className = 'msg ' + (role === 'user' ? 'user' : 'bot');
     d.textContent = text;
@@ -110,7 +135,7 @@
       d.appendChild(lab);
     }
     var logEl = $('chatLog'); if (logEl) { logEl.appendChild(d); logEl.scrollTop = logEl.scrollHeight; }
-    if (!skipHistory) { var h = loadHistory(); h.push({ role: role, text: text }); saveHistory(h); }
+    if (!skipHistory) { var h = loadHistory(); h.push({ role: role, text: scrubHist(text) }); saveHistory(h); }
     return d;
   }
   function updateStateChip() {
@@ -173,18 +198,32 @@
   }
   function handleReply(res, replaceEl) {
     if (replaceEl) {
-      replaceEl.textContent = res.text;
+      replaceEl.textContent = scrubHist(res.text);
       if (res.engineLabel) {
         var lab2 = document.createElement('div');
         lab2.className = 'small muted engine-label';
         lab2.textContent = res.engineLabel;
         replaceEl.appendChild(lab2);
       }
-      var h = loadHistory(); h.push({ role: 'bot', text: res.text }); saveHistory(h);
+      var h = loadHistory(); h.push({ role: 'bot', text: scrubHist(res.text) }); saveHistory(h);
       var le=$('chatLog'); if (le) le.scrollTop = le.scrollHeight;
     } else addMsg('bot', res.text, false, res.engineLabel);
     stage('stageResponse', true);
     var gate=$('gateRow'); if (gate) gate.style.display = res.kind === 'proposal' ? 'flex' : 'none';
+    /* Artifact buttons (2026-12-23 fix): ANY artifact-claiming answer
+       enables Download/Copy/Zip. If a route returned the spec/package
+       as text without an artifact object, synthesize one from the
+       answer so the buttons can never stay dead after a build. */
+    if (!res.artifact && res.text && (/^(artifact|build|package)$/.test(res.kind || '') ||
+        /JAH-SPECK-|downloadable artifact|local artifact|artifact below/i.test(res.text))) {
+      res.artifact = { title: 'Singularity artifact', need: 'Singularity artifact', text: res.text };
+    }
+    if (res.artifact && !res.artifact.text) res.artifact.text = res.text || '';
+    if (res.artifact && res.artifact.text) {
+      lastArtifact = res.artifact;
+      setDisabled('downloadArtifactBtn', false); setDisabled('copyArtifactBtn', false);
+      showArtifactText(res.artifact.text);
+    }
     if (res.artifact && /speck/i.test(res.artifact.title||'')) {
       try {
         var regKey='sing2-construction-registry-v1';
@@ -197,26 +236,40 @@
         log('speck filed in local construction registry: '+idm+' (export in artifact package)');
       } catch(e) {}
     }
-    if (res.artifact) {
+    if (res.artifact && res.artifact.text) {
       lastArtifact = res.artifact;
       stage('stageArtifact', true);
       stage('stageTested', false); /* never on creation — runner decides */
       stage('stageDeployed', false);
       setDisabled('downloadArtifactBtn', false); setDisabled('copyArtifactBtn', false);
-      log('artifact built locally: ' + res.artifact.title + ' (tested: pending runner, deployed: no)');
+      showArtifactText(res.artifact.text);
+      log('artifact built locally: ' + (res.artifact.title || 'artifact') + ' (tested: pending runner, deployed: no) — Download/Copy enabled, preview shown');
       if (R2) {
-        lastPackage = R2.buildSubjectPackage(res.artifact.need || res.artifact.title, { runTests: false });
-        var report = R2.runArtifactTests(lastPackage);
-        lastZip = R2.packageZip(lastPackage);
-        res.artifact.status = lastPackage.status;
-        stage('stageTested', report.failed === 0 && report.passed > 0);
-        var zipBtn = $('downloadZipBtn'); if (zipBtn) zipBtn.disabled = false;
-        var ev = $('testEvidence');
-        if (ev) { ev.style.display = 'block'; ev.textContent =
-          'Artifact test runner — ' + report.passed + '/' + report.total + ' purpose tests passed at ' + report.timestamp +
-          '\n' + report.results.map(function (r) { return (r.pass ? 'PASS ' : 'FAIL ') + r.name; }).join('\n') +
-          '\nEvidence: ' + report.evidence + '\nDeployed: false (not published/live-verified). ZIP: ' + lastZip.filename + ' (' + lastZip.size + ' bytes).'; }
-        log('test runner: ' + report.passed + '/' + report.total + ' passed; tested=' + lastPackage.status.tested + '; deployed=false');
+        /* package/test/zip failures must never kill the reply or
+           re-disable the artifact buttons: fall back to a real ZIP
+           containing the artifact text itself. */
+        try {
+          lastPackage = R2.buildSubjectPackage(res.artifact.need || res.artifact.title, { runTests: false });
+          var report = R2.runArtifactTests(lastPackage);
+          lastZip = R2.packageZip(lastPackage);
+          res.artifact.status = lastPackage.status;
+          stage('stageTested', report.failed === 0 && report.passed > 0);
+          var ev = $('testEvidence');
+          if (ev) { ev.style.display = 'block'; ev.textContent =
+            'Artifact test runner — ' + report.passed + '/' + report.total + ' purpose tests passed at ' + report.timestamp +
+            '\n' + report.results.map(function (r) { return (r.pass ? 'PASS ' : 'FAIL ') + r.name; }).join('\n') +
+            '\nEvidence: ' + report.evidence + '\nDeployed: false (not published/live-verified). ZIP: ' + lastZip.filename + ' (' + lastZip.size + ' bytes).'; }
+          log('test runner: ' + report.passed + '/' + report.total + ' passed; tested=' + lastPackage.status.tested + '; deployed=false');
+        } catch (pkgErr) {
+          log('package builder failed (' + pkgErr.message + ') — artifact download/copy still work; ZIP falls back to artifact text');
+          try {
+            var fbFiles = {}; fbFiles['artifact.txt'] = res.artifact.text;
+            fbFiles['README.txt'] = 'Singularity 2.0 artifact (local, not deployed). Package builder failed on this device, so this ZIP contains the full artifact text.';
+            var fbBytes = R2.zipStore(fbFiles);
+            lastZip = { filename: 'singularity-2-0-artifact.zip', bytes: fbBytes, size: fbBytes.length };
+          } catch (zipErr) { lastZip = null; log('ZIP fallback failed: ' + zipErr.message); }
+        }
+        if (lastZip) setDisabled('downloadZipBtn', false);
         log('answers-only: artifact delivered, not registered into Singularity');
       }
       if (res.artifact.tool) mountTool(res.artifact.tool);
@@ -261,8 +314,19 @@
     lastArtifact = null; lastPackage = null; lastZip = null;
     setDisabled('downloadArtifactBtn', true); setDisabled('copyArtifactBtn', true);
     var zb = $('downloadZipBtn'); if (zb) zb.disabled = true;
-    addMsg('user', v);
+    addMsg('user', v); /* scrubbed before display + history storage */
     try { var mm = loadMetrics(); mm.started += 1; localStorage.setItem(METRIC_KEY, JSON.stringify(mm)); } catch (e) {}
+    /* Secret-shaped prompt: answer with key-safety guidance here, before
+       any ability/master/LLM route can quote it or send keywords out.
+       The value was already redacted from display and history above. */
+    if (window.SingularityBrain && window.SingularityBrain.hasSecret && window.SingularityBrain.hasSecret(v)) {
+      var safeText = window.SingularityBrain.secretSafetyAnswer();
+      addMsg('bot', safeText, false, 'Engine: local safety guard — secret redacted from history, nothing sent anywhere');
+      stage('stageResponse', true);
+      log('secret-shaped prompt intercepted: redacted from history, guidance given, no routing/outbound');
+      updateStateChip();
+      return;
+    }
     // Working message: steps appear live (checked files -> pulled data ->
     // looked online -> reorganized -> delivered), then it is replaced by
     // the final answer. Nothing here leaves the device except public
@@ -313,7 +377,7 @@
         window.SignatureLLM.routeKind(v) === 'llm' && !masterIntent(v) && !qaPreHit && !(window.SingularityAbilities && window.SingularityAbilities.intent(v)))
       ? llm.answer(v, { mode: mode0 === 'auto' ? 'auto' : mode0,
           history: loadHistory().map(function (x) {
-            return { role: x.role === 'user' ? 'user' : 'assistant', content: x.text }; }),
+            return { role: x.role === 'user' ? 'user' : 'assistant', content: scrubHist(x.text) }; }),
           onToken: function (delta, full) { working.textContent = full;
             var le=$('chatLog'); if (le) le.scrollTop = le.scrollHeight; },
           fallback: function () { return solverPath(); } })
@@ -448,14 +512,22 @@
       return false;
     }
   }
+  function currentArtifactText() {
+    if (lastArtifact && lastArtifact.text) return lastArtifact.text;
+    var pre = $('artifactText');
+    return pre && pre.textContent ? pre.textContent : '';
+  }
   on('downloadArtifactBtn', 'click', function () {
-    if (lastArtifact) {
-      showArtifactText(lastArtifact.text);
-      if (download('singularity-2-0-artifact.txt', lastArtifact.text)) log('artifact downloaded');
-    }
+    var txt = currentArtifactText();
+    if (txt) {
+      showArtifactText(txt);
+      if (download('singularity-2-0-artifact.txt', txt)) log('artifact downloaded');
+    } else log('no artifact yet — ask for a speck, build, or package first');
   });
   on('copyArtifactBtn', 'click', function () {
-    if (!lastArtifact) return;
+    var txt0 = currentArtifactText();
+    if (!txt0) { log('no artifact yet — ask for a speck, build, or package first'); return; }
+    if (!lastArtifact) lastArtifact = { title: 'Singularity artifact', text: txt0 };
     showArtifactText(lastArtifact.text);
     function fallbackCopy() {
       var ta = document.createElement('textarea');
