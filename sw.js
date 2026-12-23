@@ -2,9 +2,9 @@
    Round 2: deletes ONLY Singularity-owned caches (singularity-v2- prefix),
    network-first for HTML/JS/JSON/CSS so hourly fixes reach returning phones, cache is offline fallback only; JSON/assets fail honestly
    instead of silently serving HTML. */
-var CACHE = 'singularity-v2-2.0.9';
+var CACHE = 'singularity-v2-2.0.10';
 var PREFIX = 'singularity-v2-';
-var ASSETS = ['./', './index.html', './accessible.html', './brain.js', './app.js', './design-tokens.css', './design-system.css',
+var ASSETS = ['./', './index.html', './options.html', './accessible.html', './brain.js', './app.js', './design-tokens.css', './design-system.css',
   './components.css', './animations.css', './responsive.css', './accessibility.css', './theme.js', './navigation.js',
   './visuals.css', './accessible.txt', './completion/core.js', './completion/ui.js', './completion/round2.js',
   './llm-engine.js', './qa/qa-lookup.js', './qa/qa-generator.js', './qa/singularity.json', './site-config.json', './manifest.webmanifest', './favicon.svg'];

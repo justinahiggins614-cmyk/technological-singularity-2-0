@@ -108,7 +108,7 @@ ok('author is Anonymous of Peace', Brain.author === 'Anonymous of Peace');
  .forEach(f => ok('package extra exists: ' + f, fs.existsSync(path.join(PKG, f))));
 
 /* ---------- UI ids / buttons / links ---------- */
-const html = read('index.html'), app = read('app.js');
+const html = read('index.html') + read('options.html'), app = read('app.js'); /* two pages */
 ['chatLog','chatInput','sendBtn','yesBtn','noBtn','gateRow','modelSelect','netDot','netLabel','paletteBtn',
  'themeBtn','orbitCanvas','statsBar','pipeline','stageResponse','stageArtifact','stageTested','stageDeployed',
  'consoleLog','downloadArtifactBtn','copyArtifactBtn','tab-research','tab-file','tab-database','tab-generator',

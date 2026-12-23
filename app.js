@@ -12,6 +12,9 @@
 (function () {
   'use strict';
   var $ = function (id) { return document.getElementById(id); };
+  /* two pages share app.js: solver (index.html, chat) + options.html (all options). Optional elements are guarded. */
+  function on(id, ev, fn) { var el = $(id); if (el) el.addEventListener(ev, fn); }
+  function setDisabled(id, v) { var el = $(id); if (el) el.disabled = v; }
   var R2 = window.SingularityRound2 || null;
   var BRAIN_KEY = 'sing2-brain-state-v2';
   var brain = window.SingularityBrain.createBrain();
@@ -77,17 +80,17 @@
   }
 
   function log(msg) {
-    var c = $('consoleLog');
+    var c = $('consoleLog'); if (!c) return;
     c.textContent += '\n[' + new Date().toLocaleTimeString() + '] ' + msg;
     c.scrollTop = c.scrollHeight;
   }
-  function stage(id, on) { $(id).classList.toggle('done', !!on); }
+  function stage(id, on) { var el=$(id); if (el) el.classList.toggle('done', !!on); }
   function loadHistory() {
     try { return JSON.parse(localStorage.getItem(HIST_KEY) || '[]'); } catch (e) { return []; }
   }
   function saveHistory(h) { try { localStorage.setItem(HIST_KEY, JSON.stringify(h.slice(-40))); } catch (e) {} renderHistory(); }
   function renderHistory() {
-    var h = loadHistory(), ul = $('historyList');
+    var h = loadHistory(), ul = $('historyList'); if (!ul) return;
     ul.innerHTML = h.length ? '' : '<li>No session history yet.</li>';
     h.slice(-10).forEach(function (x) {
       var li = document.createElement('li');
@@ -105,19 +108,18 @@
       lab.textContent = engineLabel;
       d.appendChild(lab);
     }
-    $('chatLog').appendChild(d);
-    $('chatLog').scrollTop = $('chatLog').scrollHeight;
+    var logEl = $('chatLog'); if (logEl) { logEl.appendChild(d); logEl.scrollTop = logEl.scrollHeight; }
     if (!skipHistory) { var h = loadHistory(); h.push({ role: role, text: text }); saveHistory(h); }
     return d;
   }
   function updateStateChip() {
     var s = brain.state();
-    $('brainStateChip').textContent = 'topic: ' + (s.topic || '—') +
+    var chipEl = $('brainStateChip'); if (!chipEl) return; chipEl.textContent = 'topic: ' + (s.topic || '—') +
       (s.name ? ' · name: ' + s.name : '') + (s.mood ? ' · mood: ' + s.mood : '') +
       (s.pendingBuild ? ' · awaiting yes: ' + s.pendingBuild : '');
   }
   function mountTool(tool) {
-    var mount = $('toolMount'); mount.innerHTML = '';
+    var mount = $('toolMount'); if (!mount) return; mount.innerHTML = '';
     if (!tool) return;
     var card = document.createElement('div'); card.className = 'card';
     var h = document.createElement('h4');
@@ -178,17 +180,16 @@
         replaceEl.appendChild(lab2);
       }
       var h = loadHistory(); h.push({ role: 'bot', text: res.text }); saveHistory(h);
-      $('chatLog').scrollTop = $('chatLog').scrollHeight;
+      var le=$('chatLog'); if (le) le.scrollTop = le.scrollHeight;
     } else addMsg('bot', res.text, false, res.engineLabel);
     stage('stageResponse', true);
-    $('gateRow').style.display = res.kind === 'proposal' ? 'flex' : 'none';
+    var gate=$('gateRow'); if (gate) gate.style.display = res.kind === 'proposal' ? 'flex' : 'none';
     if (res.artifact) {
       lastArtifact = res.artifact;
       stage('stageArtifact', true);
       stage('stageTested', false); /* never on creation — runner decides */
       stage('stageDeployed', false);
-      $('downloadArtifactBtn').disabled = false;
-      $('copyArtifactBtn').disabled = false;
+      setDisabled('downloadArtifactBtn', false); setDisabled('copyArtifactBtn', false);
       log('artifact built locally: ' + res.artifact.title + ' (tested: pending runner, deployed: no)');
       if (R2) {
         lastPackage = R2.buildSubjectPackage(res.artifact.need || res.artifact.title, { runTests: false });
@@ -245,7 +246,7 @@
     /* reset stale pipeline on every new request */
     ['stageResponse','stageArtifact','stageTested','stageDeployed'].forEach(function (id) { stage(id, false); });
     lastArtifact = null; lastPackage = null; lastZip = null;
-    $('downloadArtifactBtn').disabled = true; $('copyArtifactBtn').disabled = true;
+    setDisabled('downloadArtifactBtn', true); setDisabled('copyArtifactBtn', true);
     var zb = $('downloadZipBtn'); if (zb) zb.disabled = true;
     addMsg('user', v);
     try { var mm = loadMetrics(); mm.started += 1; localStorage.setItem(METRIC_KEY, JSON.stringify(mm)); } catch (e) {}
@@ -263,7 +264,7 @@
         var sp = document.createElement('span'); sp.textContent = x.detail;
         d.appendChild(b); d.appendChild(sp); return d.outerHTML;
       }).join('') + '</div>';
-      $('chatLog').scrollTop = $('chatLog').scrollHeight;
+      var le=$('chatLog'); if (le) le.scrollTop = le.scrollHeight;
       log('step: ' + st.label);
     } }); };
     /* Q&A database lookup BEFORE generic what/about/who/help catch-alls
@@ -300,7 +301,7 @@
           history: loadHistory().map(function (x) {
             return { role: x.role === 'user' ? 'user' : 'assistant', content: x.text }; }),
           onToken: function (delta, full) { working.textContent = full;
-            $('chatLog').scrollTop = $('chatLog').scrollHeight; },
+            var le=$('chatLog'); if (le) le.scrollTop = le.scrollHeight; },
           fallback: function () { return solverPath(); } })
         .then(function (r) {
           renderLlmStatus();
@@ -343,18 +344,18 @@
     });
   }
 
-  $('chatForm').addEventListener('submit', function (e) {
+  on('chatForm', 'submit', function (e) {
     e.preventDefault(); var v = $('chatInput').value; $('chatInput').value = ''; send(v);
   });
-  $('yesBtn').addEventListener('click', function () { send('yes'); });
-  $('noBtn').addEventListener('click', function () { send('no'); });
-  $('clearHistoryBtn').addEventListener('click', function () {
+  on('yesBtn', 'click', function () { send('yes'); });
+  on('noBtn', 'click', function () { send('no'); });
+  on('clearHistoryBtn', 'click', function () {
     /* session scope ONLY: history + brain thread + metrics.
        Q&A patches, persisted capabilities and the cloud counter stay —
        use Clear ALL for those. Labeled honestly. */
     try { localStorage.removeItem(HIST_KEY); localStorage.removeItem(BRAIN_KEY); localStorage.removeItem('sing2-first-task-metrics-v1'); } catch (e) {}
     brain = window.SingularityBrain.createBrain(); lastArtifact = null; lastPackage = null; lastZip = null;
-    $('chatLog').innerHTML = ''; renderHistory(); renderMetrics(); updateStateChip();
+    var cl=$('chatLog'); if (cl) cl.innerHTML = ''; renderHistory(); renderMetrics(); updateStateChip();
     log('session history cleared (history + brain thread + metrics only)');
     addMsg('bot', 'Session history cleared on this device (thread + metrics only; Q&A patches and saved capabilities stay). Use “Clear ALL Singularity data” to wipe everything. I\u2019m still here — what next?');
   });
@@ -367,13 +368,13 @@
     if (qaEntries) qaEntries = qaEntries.filter(function (e) { return !e.generated; });
     dispatcher = R2 ? R2.createDispatcher({ storage: localStorage, entries: [] }) : null;
     adapter = R2 ? R2.createAdapter2({ mode: adapter ? adapter.getMode() : 'local', endpoint: null, storage: localStorage }) : null;
-    $('chatLog').innerHTML = ''; renderHistory(); renderMetrics(); updateStateChip();
+    var cl=$('chatLog'); if (cl) cl.innerHTML = ''; renderHistory(); renderMetrics(); updateStateChip();
     log('clear ALL: removed ' + result.count + ' keys: ' + result.removed.join(', '));
     addMsg('bot', 'All Singularity data cleared on this device — removed ' + result.count +
       ' stored item(s): ' + result.scope + '. Other sites and other devices are untouched. ' +
       'localStorage was never encrypted. What next?');
   });
-  $('modelSelect').addEventListener('change', function () {
+  on('modelSelect', 'change', function () {
     var mode = $('modelSelect').value;
     if (adapter) adapter.setMode(mode === 'cloud' ? 'cloud' : mode === 'hybrid' ? 'hybrid' : 'local');
     if (llm && mode === 'ollama') llm.probeOllama().then(renderLlmStatus);
@@ -395,7 +396,7 @@
       ? 'Hybrid mode: local rule brain answers now; cloud joins only after the owner deploy, with a daily limit that resets tomorrow.'
       : 'Local mode: the on-device rule brain answers everything. It is not a cloud language model.');
   });
-  $('themeBtn').addEventListener('click', function () { log('theme: ' + window.SingularityTheme.toggle()); });
+  on('themeBtn', 'click', function () { log('theme: ' + window.SingularityTheme.toggle()); });
 
   function showArtifactText(text) {
     var pre = $('artifactText');
@@ -417,13 +418,13 @@
       return false;
     }
   }
-  $('downloadArtifactBtn').addEventListener('click', function () {
+  on('downloadArtifactBtn', 'click', function () {
     if (lastArtifact) {
       showArtifactText(lastArtifact.text);
       if (download('singularity-2-0-artifact.txt', lastArtifact.text)) log('artifact downloaded');
     }
   });
-  $('copyArtifactBtn').addEventListener('click', function () {
+  on('copyArtifactBtn', 'click', function () {
     if (!lastArtifact) return;
     showArtifactText(lastArtifact.text);
     function fallbackCopy() {
@@ -488,11 +489,11 @@
     });
   });
   document.querySelectorAll('[data-goto-tab]').forEach(function (a) {
-    a.addEventListener('click', function () { $(a.dataset.gotoTab).click(); });
+    a.addEventListener('click', function () { var t=$(a.dataset.gotoTab); if (t) t.click(); });
   });
 
   /* research */
-  $('researchBtn').addEventListener('click', function () {
+  on('researchBtn', 'click', function () {
     var q = $('researchInput').value.trim(); if (!q) return;
     $('researchOut').textContent = 'Checking files, pulling data, looking online (topic keywords only)…';
     brain.replyAsync('what is ' + q, { onStep: function (st) {
@@ -501,15 +502,15 @@
     log('research lookup: ' + q);
   });
   /* file */
-  $('fileText').addEventListener('input', function () {
+  on('fileText', 'input', function () {
     var v = $('fileText').value;
     $('fileStats').textContent = (v.trim() ? v.trim().split(/\s+/).length : 0) + ' words · ' + v.length + ' characters';
   });
-  $('fileDownloadBtn').addEventListener('click', function () { download('singularity-draft.txt', $('fileText').value); log('file downloaded'); });
-  $('fileToChatBtn').addEventListener('click', function () {
-    document.getElementById('chat').scrollIntoView();
-    $('chatInput').value = 'draft a letter about ' + ($('fileText').value.slice(0, 60) || 'my topic');
-    $('chatInput').focus();
+  on('fileDownloadBtn', 'click', function () { download('singularity-draft.txt', $('fileText').value); log('file downloaded'); });
+  on('fileToChatBtn', 'click', function () {
+    var q = 'draft a letter about ' + ($('fileText').value.slice(0, 60) || 'my topic');
+    if (!$('chat')) { location.href = 'index.html?q=' + encodeURIComponent(q) + '#chat'; return; }
+    document.getElementById('chat').scrollIntoView(); $('chatInput').value = q; $('chatInput').focus();
   });
   /* database demo */
   var RECORDS = [
@@ -520,7 +521,7 @@
     ['Local brain 2.0','AI model','Signature'],['Cloud backend (code-ready, not deployed)','AI model','Signature'],
     ['Command palette','interface','public'],['Bento layout','interface','public']
   ];
-  function renderDb(q) {
+  function renderDb(q) { if (!$('dbBody')) return;
     var rows = RECORDS.filter(function (r) { return !q || r.join(' ').toLowerCase().indexOf(q.toLowerCase()) !== -1; });
     var esc = R2 ? R2.escapeHtml : function (x) { return String(x); };
     $('dbBody').innerHTML = rows.map(function (r) {
@@ -529,19 +530,19 @@
     $('dbCount').textContent = rows.length + ' of ' + RECORDS.length + ' sample records (demo set; network snapshot above).';
   }
   renderDb('');
-  $('dbSearch').addEventListener('input', function () { renderDb($('dbSearch').value); });
+  on('dbSearch', 'input', function () { renderDb($('dbSearch').value); });
   /* generator — user order into chat, builds immediately (order is the yes) */
-  $('genProposeBtn').addEventListener('click', function () {
+  on('genProposeBtn', 'click', function () {
     var need = $('genNeed').value.trim(); if (!need) return;
-    $('genOut').textContent = 'Order sent to chat — building now, no second yes needed.';
-    document.getElementById('chat').scrollIntoView();
-    send('make me a ' + need);
+    $('genOut').textContent = 'Order sent to the solver — building now, no second yes needed.';
+    if (!$('chat')) { location.href = 'index.html?q=' + encodeURIComponent('make me a ' + need) + '#chat'; return; }
+    document.getElementById('chat').scrollIntoView(); send('make me a ' + need);
   });
   /* app tools */
-  $('calcBtn').addEventListener('click', function () {
+  on('calcBtn', 'click', function () {
     $('calcOut').textContent = brain.ask($('calcInput').value); log('calculator: ' + $('calcInput').value);
   });
-  $('checkAddBtn').addEventListener('click', function () {
+  on('checkAddBtn', 'click', function () {
     var v = $('checkInput').value.trim(); if (!v) return;
     var li = document.createElement('li');
     var cb = document.createElement('input'); cb.type = 'checkbox'; cb.style.width = 'auto';
@@ -551,9 +552,9 @@
 
   /* tool directory */
   var TOOLS = [
-    ['Secretary chat','You ask. It builds.','#chat','AI'],
+    ['All-in-One Solver','You ask. It builds. One chat solves it.','index.html#chat','AI'],
     ['Definitions','Typo-tolerant local definitions','#workspaces','Research','tab-research'],
-    ['Drafting','Letters, plans, lists from your facts','#chat','File'],
+    ['Drafting','Letters, plans, lists from your facts','index.html#chat','File'],
     ['Calculator','Math, percents, conversions','#workspaces','Math','tab-app'],
     ['Checklist tool','Small working in-page tool','#workspaces','App','tab-app'],
     ['Generator','Order → package artifact, built straight away','#workspaces','Generator','tab-generator'],
@@ -565,10 +566,10 @@
     ['Accessible version','No JavaScript, no login','accessible.html','Access'],
     ['Design system','Tokens, components, preview','design-preview.html','Developer'],
     ['PWA install','Manifest + service worker, v2 scope','#top','App'],
-    ['Local brain 2.0','On-device conversational engine','#chat','AI'],
+    ['Local brain 2.0','On-device conversational engine','index.html#chat','AI'],
     ['Cloud backend','Code-ready, NOT deployed','#status','AI']
   ];
-  function renderTools(q) {
+  function renderTools(q) { if (!$('toolGrid')) return;
     var rows = TOOLS.filter(function (r) { return !q || r.join(' ').toLowerCase().indexOf(q.toLowerCase()) !== -1; });
     var esc2 = R2 ? R2.escapeHtml : function (x) { return String(x); };
     $('toolGrid').innerHTML = rows.map(function (r) {
@@ -578,31 +579,32 @@
     $('toolCount').textContent = rows.length + ' of ' + TOOLS.length + ' tools/capabilities shown.';
   }
   renderTools('');
-  $('toolSearch').addEventListener('input', function () { renderTools($('toolSearch').value); });
+  on('toolSearch', 'input', function () { renderTools($('toolSearch').value); });
 
   /* online/offline — real browser state */
   function net() {
     var on = navigator.onLine;
-    $('netDot').className = 'dot' + (on ? '' : ' off');
-    $('netLabel').textContent = on ? 'Online' : 'Offline — local brain still works';
+    var nd=$('netDot'), nl=$('netLabel'); if (!nd || !nl) return; nd.className = 'dot' + (on ? '' : ' off');
+    nl.textContent = on ? 'Online' : 'Offline — local brain still works';
     log('network: ' + (on ? 'online' : 'offline'));
   }
   window.addEventListener('online', net); window.addEventListener('offline', net); net();
 
   /* command palette */
   var COMMANDS = [
-    ['Go to chat', function () { location.hash = '#chat'; $('chatInput').focus(); }],
-    ['Open generator workspace', function () { $('tab-generator').click(); location.hash = '#workspaces'; }],
-    ['Open calculator', function () { $('tab-app').click(); location.hash = '#workspaces'; }],
-    ['Open database workspace', function () { $('tab-database').click(); location.hash = '#workspaces'; }],
+    ['All-in-One Solver', function () { if ($('chat')) { location.hash = '#chat'; $('chatInput').focus(); } else location.href = 'index.html#chat'; }],
+    ['All Options', function () { location.href = 'options.html'; }],
+    ['Open generator workspace', function () { var t=$('tab-generator'); if (t) { t.click(); location.hash = '#workspaces'; } else location.href = 'options.html#workspaces'; }],
+    ['Open calculator', function () { var t=$('tab-app'); if (t) { t.click(); location.hash = '#workspaces'; } else location.href = 'options.html#workspaces'; }],
+    ['Open database workspace', function () { var t=$('tab-database'); if (t) { t.click(); location.hash = '#workspaces'; } else location.href = 'options.html#workspaces'; }],
     ['Toggle theme', function () { window.SingularityTheme.toggle(); }],
     ['Accessible plain version', function () { location.href = 'accessible.html'; }],
-    ['Clear session history', function () { $('clearHistoryBtn').click(); }],
+    ['Clear session history', function () { var b=$('clearHistoryBtn'); if (b) b.click(); else location.href='index.html#chat'; }],
     ['Clear ALL Singularity data on this device', function () { var b = $('clearAllBtn'); if (b) b.click(); }],
-    ['Ask: what can you do', function () { send('help'); }]
+    ['Ask: what can you do', function () { if ($('chat')) send('help'); else location.href='index.html?q=help#chat'; }]
   ];
   function renderPalette(q) {
-    $('paletteList').innerHTML = '';
+    if (!$('paletteList')) return; $('paletteList').innerHTML = '';
     COMMANDS.filter(function (c) { return !q || c[0].toLowerCase().indexOf(q.toLowerCase()) !== -1; })
       .forEach(function (c) {
         var b = document.createElement('button'); b.className = 'btn'; b.type = 'button'; b.textContent = c[0];
@@ -610,11 +612,11 @@
         $('paletteList').appendChild(b);
       });
   }
-  function openPalette() { $('palette').classList.add('open'); renderPalette(''); $('paletteInput').value = ''; $('paletteInput').focus(); }
-  function closePalette() { $('palette').classList.remove('open'); }
-  $('paletteBtn').addEventListener('click', openPalette);
-  $('paletteInput').addEventListener('input', function () { renderPalette($('paletteInput').value); });
-  $('palette').addEventListener('click', function (e) { if (e.target === $('palette')) closePalette(); });
+  function openPalette() { if (!$('palette')) return; $('palette').classList.add('open'); renderPalette(''); $('paletteInput').value = ''; $('paletteInput').focus(); }
+  function closePalette() { var p=$('palette'); if (p) p.classList.remove('open'); }
+  on('paletteBtn', 'click', openPalette);
+  on('paletteInput', 'input', function () { renderPalette($('paletteInput').value); });
+  on('palette', 'click', function (e) { if (e.target === $('palette')) closePalette(); });
   document.addEventListener('keydown', function (e) {
     if ((e.ctrlKey || e.metaKey) && e.key.toLowerCase() === 'k') { e.preventDefault(); openPalette(); }
     if (e.key === 'Escape') closePalette();
@@ -681,8 +683,9 @@
 
   document.querySelectorAll('[data-demo-ask]').forEach(function (btn) {
     btn.addEventListener('click', function () {
-      document.getElementById('chat').scrollIntoView();
-      send(btn.getAttribute('data-demo-ask'));
+      var q = btn.getAttribute('data-demo-ask');
+      if (!$('chat')) { location.href = 'index.html?q=' + encodeURIComponent(q) + '#chat'; return; }
+      document.getElementById('chat').scrollIntoView(); send(q);
     });
   });
   document.querySelectorAll('[data-challenge]').forEach(function (btn) {
@@ -725,6 +728,7 @@
   if (llm) { llm.probeCloud().then(renderLlmStatus); renderLlmStatus(); }
   renderMetrics();
   renderHistory(); updateStateChip();
+  if (!$('chat')) { log('options page ready — solver is on index.html'); return; }
   var prior = loadHistory();
   if (prior.length) {
     prior.slice(-20).forEach(function (x) { addMsg(x.role === 'user' ? 'user' : 'bot', x.text, true); });
@@ -733,4 +737,5 @@
   }
   if (!prior.length) addMsg('bot', 'Hello — I\u2019m the Singularity 2.0 all-in-one solver. One chat: ask for a cup speck, a calculation, an essay, an explanation, or a build, and you get a clear, polished answer first, with the databases, generators, calculators and Q&A working behind me as the backend. Local brain on this device, honest about its limits; your order is the yes. ' + window.SingularityBrain.PRIVACY_LINE);
   log('brain ready: ' + window.SingularityBrain.definitions.length + ' definitions, typo-tolerant');
+  try { var incoming = new URLSearchParams(location.search).get('q'); if (incoming) send(incoming); } catch (e) {}
 })();

@@ -74,7 +74,7 @@ ok('package deployed=false (no false success)', pkg.status.deployed === false);
   ok('catalog referenced labeled not serving', /shard-pending/.test(audit.catalog_referenced.note));
 
   /* UI / accessibility / privacy static checks */
-  const html = read('index.html');
+  const html = read('index.html') + read('options.html'); /* two pages */
   ok('database workspace populated in static HTML', (html.match(/<tr><td>/g) || []).length >= 12);
   ['research','file','database','generator','app'].forEach(k => ok('workspace demo + download: ' + k, html.includes('id="demo-' + k + '"') && html.includes('id="demoDl-' + k + '"')));
   ok('completion section + registry links', html.includes('id="completion"') && html.includes('completion/capabilities.json'));

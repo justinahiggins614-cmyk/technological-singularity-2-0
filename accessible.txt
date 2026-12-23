@@ -71,3 +71,5 @@ ELF Q&A (plain text):
 https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/qa/elf.txt
 
 LLM engine (identical Signature core): llm-engine.js — cloud SSE / WebLLM WebGPU / Ollama NDJSON streaming, context scrubbed, solver fallback.
+
+Two pages: All-in-One Solver https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/ and All Options https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/options.html (workspaces, tools, network, registry, Q&A, ecosystem, container; same 2.0 graphics).

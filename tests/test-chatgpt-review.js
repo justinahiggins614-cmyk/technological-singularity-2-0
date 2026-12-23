@@ -14,7 +14,7 @@ function check(name, cond) { if (cond) pass++; else { fail++; console.log('FAIL'
   check('clarify UNTESTED', clar.verification === 'UNTESTED');
   const build = await createBrain().replyAsync('make me a garden planner');
   check('build labeled', /Engine: /.test(build.engineLabel) && /PASS|PARTIAL/.test(build.verification));
-  const html = fs.readFileSync(__dirname + '/../index.html', 'utf8');
+  const html = fs.readFileSync(__dirname + '/../index.html', 'utf8') + fs.readFileSync(__dirname + '/../options.html', 'utf8'); /* two pages: solver + all options */
   check('Ask/Build/Calculate first use', />Ask</.test(html) && />Build</.test(html) && />Calculate</.test(html));
   check('verification legend', /PASS \/ PARTIAL \/ FAIL \/ UNTESTED/.test(html));
   const app = fs.readFileSync(__dirname + '/../app.js', 'utf8');

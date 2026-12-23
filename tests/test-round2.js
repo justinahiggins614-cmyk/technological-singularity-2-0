@@ -105,7 +105,7 @@ lc.steps.forEach(s=>ok('lifecycle: '+s.step,s.ok,s.detail));
 ok('lifecycle overall + deployed false',lc.ok&&lc.deployed===false);
 
 /* marketing first screen */
-const idx=read('index.html');
+const idx=read('index.html')+read('options.html'); /* two pages */
 ok('hero: What would you like to accomplish?',/What would you like to/.test(idx)&&/accomplish/.test(idx));
 ok('hero: research/ideas/calculations/creation + taglines',/research, ideas, calculations, and creation/.test(idx)&&/You ask\. It builds\. One conversation, endless possibilities\./.test(idx));
 ok('hero real demos above fold (data-demo-ask)',(idx.match(/data-demo-ask/g)||[]).length>=7); /* ChatGPT review 2026-12-22: first use simplified to Ask/Build/Calculate */

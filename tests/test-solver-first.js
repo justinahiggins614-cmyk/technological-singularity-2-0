@@ -6,9 +6,11 @@ let pass=0,fail=0;const ok=(n,c)=>{c?pass++:(fail++,console.log('FAIL',n))};
 const Brain=require('../brain.js');
 const idx=fs.readFileSync(path.join(__dirname,'..','index.html'),'utf8');
 const app=fs.readFileSync(path.join(__dirname,'..','app.js'),'utf8');
-ok('solver chat is first section in main',idx.indexOf('id="chat"')>idx.indexOf('<main')&&idx.indexOf('id="chat"')<idx.indexOf('class="hero"'));
+ok('solver chat is first section in main, separate page',idx.indexOf('id="chat"')>idx.indexOf('<main')&&!idx.includes('id="workspaces"')&&idx.includes('href="options.html"'));
+const opt=fs.readFileSync(path.join(__dirname,'..','options.html'),'utf8');
+ok('options page has all options as before',opt.includes('id="workspaces"')&&opt.includes('id="tools"')&&opt.includes('class="hero"')&&opt.includes('orbitCanvas')&&opt.includes('href="index.html#chat"'));
 ok('solver heading',/All-in-one solver/.test(idx)&&/Ask anything\. One chat solves it\./.test(idx));
-ok('backend behind solver labeled',/Backend behind the solver/.test(idx)&&/databases, generators, calculators, Q&amp;A and MasterAI work behind it/.test(idx));
+ok('backend behind solver labeled',/backend behind/.test(idx)&&/databases, generators, calculators, Q&amp;A and MasterAI work behind it/.test(idx)&&/Backend behind the solver|backend behind the solver/.test(opt));
 for(const q of ['Make cup speck','15% of 240','Write an essay about why libraries matter','Triangles times circle'])
   ok('solver chip: '+q,idx.includes('data-demo-ask="'+q+'"'));
 ok('placeholder one-chat',/cup speck, a calculation, an essay/.test(idx));

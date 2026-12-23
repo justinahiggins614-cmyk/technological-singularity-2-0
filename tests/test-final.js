@@ -7,7 +7,7 @@ t('F1 openHref held',cont.includes('e.status!=="live"')&&!cont.includes('e.plann
 const sw=rd('sw.js');
 t('F2 network-first',sw.includes('fresh?Promise.resolve(null)')&&/singularity-v2-2\.0\.\d+/.test(sw));
 t('F2 own caches only',sw.includes("k.indexOf(PREFIX) === 0"));
-const idx=rd('index.html');
+const idx=rd('index.html')+rd('options.html'); /* two pages */
 t('F4 no privacy absolutes',!idx.includes('questions never leave')&&!idx.includes('Never sent to a server'));
 t('F7 distinct qa',idx.includes('701 distinct'));
 t('F9 freeToUse',rd('site-config.json').includes('"freeToUse": true')&&!rd('site-config.json').includes('freeForever'));
