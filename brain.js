@@ -3814,7 +3814,7 @@
          Building Build nonsense): a verb is not a subject. Ask for the
          subject with cakewalk examples, never build the verb. */
       if (/^(build|make|create|generate|design|speck|spec|specification)\.?$/.test(t) || /^(make|build|create|generate|design)( me)?( a| an| the)? (speck|spec|specification)\.?$/.test(t)) {
-        return out('Build what? Give me the subject and I do it cakewalk — for example: "Make cup speck" (full specification presented, with files/patents/specks routes and a downloadable new speck package), "Build a tip calculator app", "Make a chair speck", or "Build a generator for recipes". One subject is all I need; your order is the yes.', 'clarify');
+        return out('Build what? Give me the subject and I do it cakewalk — for example: "Make a speck for [anything]" (full specification presented, with files/patents/specks routes and a downloadable new speck package), "Build a tip calculator app", or "Build a generator for recipes". One subject is all I need; your order is the yes.', 'clarify');
       }
       /* Speck order presents the full spec AND delivers the new speck
          package as a downloadable artifact. */

@@ -5,7 +5,7 @@ const ok=(n,c)=>{c?pass++:(fail++,console.log('FAIL',n))};
 const rd=f=>fs.readFileSync(path.join(__dirname,'..',f),'utf8');
 const idx=rd('index.html'),opt=rd('options.html'),app=rd('app.js'),sw=rd('sw.js');
 ok('solver page separate: chat, no workspaces/tools sections',idx.includes('id="chat"')&&!idx.includes('id="workspaces"')&&!idx.includes('id="toolGrid"'));
-ok('solver chips + polished placeholder',idx.includes('data-demo-ask="Make cup speck"')&&/cup speck, a calculation, an essay/.test(idx));
+ok('solver chips + polished placeholder',idx.includes('data-demo-ask="Make a speck"')&&/speck for anything, a calculation, an essay/.test(idx));
 ok('solver links options/ecosystem/container',idx.includes('href="options.html"')&&idx.includes('href="ecosystem/"')&&idx.includes('href="container/"'));
 ok('options page as before: hero/workspaces/tools/network/completion/history',opt.includes('class="hero"')&&opt.includes('id="workspaces"')&&opt.includes('id="tools"')&&opt.includes('id="network"')&&opt.includes('id="completion"')&&opt.includes('id="history"'));
 ok('options links back to solver',opt.includes('href="index.html#chat"'));

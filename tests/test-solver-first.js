@@ -11,9 +11,9 @@ const opt=fs.readFileSync(path.join(__dirname,'..','options.html'),'utf8');
 ok('options page has all options as before',opt.includes('id="workspaces"')&&opt.includes('id="tools"')&&opt.includes('class="hero"')&&opt.includes('orbitCanvas')&&opt.includes('href="index.html#chat"'));
 ok('solver heading',/All-in-one solver/.test(idx)&&/Ask anything\. One chat solves it\./.test(idx));
 ok('backend behind solver labeled',/backend behind/.test(idx)&&/databases, generators, calculators, Q&amp;A and MasterAI work behind it/.test(idx)&&/Backend behind the solver|backend behind the solver/.test(opt));
-for(const q of ['Make cup speck','15% of 240','Write an essay about why libraries matter','Triangles times circle'])
+for(const q of ['Make a speck','15% of 240','Write an essay about why libraries matter','Triangles times circle'])
   ok('solver chip: '+q,idx.includes('data-demo-ask="'+q+'"'));
-ok('placeholder one-chat',/cup speck, a calculation, an essay/.test(idx));
+ok('placeholder one-chat',/speck for anything, a calculation, an essay/.test(idx));
 ok('QA never hijacks direct solver orders',/solverDirect/.test(app)&&/!solverDirect && qaEntries/.test(app));
 ok('answers-only preserved',/ANSWERS-ONLY RULE/.test(app));
 const b=Brain.createBrain();

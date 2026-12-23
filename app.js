@@ -765,7 +765,7 @@
     addMsg('bot', 'Welcome back — restored ' + Math.min(prior.length, 20) + ' messages and my thread state from this device (localStorage, not encrypted). Review or clear history any time; continue where we left off, or start fresh.', true);
     log('restored conversation + brain state from localStorage');
   }
-  if (!prior.length) addMsg('bot', 'Hello — I\u2019m the Singularity 2.0 all-in-one solver. One chat: ask for a cup speck, a calculation, an essay, an explanation, or a build, and you get a clear, polished answer first, with the databases, generators, calculators and Q&A working behind me as the backend. Local brain on this device, honest about its limits; your order is the yes. ' + window.SingularityBrain.PRIVACY_LINE);
+  if (!prior.length) addMsg('bot', 'Hello — I\u2019m the Singularity 2.0 all-in-one solver. One chat: ask for a speck for anything, a calculation, an essay, an explanation, or a build, and you get a clear, polished answer first, with the databases, generators, calculators and Q&A working behind me as the backend. Local brain on this device, honest about its limits; your order is the yes. ' + window.SingularityBrain.PRIVACY_LINE);
   log('brain ready: ' + window.SingularityBrain.definitions.length + ' definitions, typo-tolerant');
   try { var incoming = new URLSearchParams(location.search).get('q'); if (incoming) send(incoming); } catch (e) {}
 })();

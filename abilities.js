@@ -71,7 +71,7 @@
 
   function helpText(){
     return 'One chat, every website ability behind it. Ask in plain words:\n' +
-      '• Spec: “Make cup speck” — full specification\n' +
+      '• Spec: “Make a speck for [anything]” — full specification\n' +
       '• Calculate: “15% of 240”, “Triangles times circle”, conversions, formulas\n' +
       '• Write: essay, article, speech, paragraph, letter, plan, checklist\n' +
       '• Build: “Build me a tip calculator app” — artifact + tests + ZIP (MasterAI)\n' +
