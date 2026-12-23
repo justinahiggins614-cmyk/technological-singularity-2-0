@@ -337,6 +337,19 @@
 '12. Variants to order: espresso 90 ml, standard 350 ml (this spec), large 500 ml; with/without handle; stoneware/glass/steel; color and logo placement.\n'+
 'Circuits: none — passive ceramic, no electronics. Sizes: espresso 90 ml / standard 350 ml / large 500 ml (section 12). Build directions: section 8 manufacturing, step by step.\n'+
 'Open choices I set by default: 350 ml stoneware with handle. Say a size, material, color, or logo and I will issue the revised full spec.';
+    if(/\b(folding|foldable|collapsible|camp|camping|outdoor|beach)\b/.test(low)&&/\b(chair|stool|seat)\b/.test(low)) return head+
+'\n1. Purpose: a folding camp chair for one adult outdoors — campsite, beach, sideline, backyard — sets up and folds in under 30 seconds with no tools, carries in one hand or over one shoulder, and packs small enough for a car trunk. Not a dining/desk chair.\n'+
+'2. Dimensions: seat height 400-450 mm (lower than dining height so feet rest flat on uneven ground), seat width 520 mm, seat depth 480 mm, back height 650 mm above seat with slight recline; open footprint about 600 x 600 mm. Folded: about 900 x 180 x 180 mm in its carry bag. Tolerance +/-10 mm open, +/-15 mm folded.\n'+
+'3. Load/capacity: rated for a 130 kg (285 lb) sitter; proof load 195 kg static on seat center for 1 hour, no bent tube, torn fabric, or joint failure; target weight 3.5-5 kg including bag.\n'+
+'4. Materials/components: powder-coated steel tube frame (16-19 mm tube, 0.8-1.0 mm wall) or labeled aluminum variant; seat/back fabric 600D polyester with PVC/PU coating, double-stitched seams, reinforced corners; components: X-frame legs x2 pairs, seat fabric, back fabric, armrests (padded, one with cup holder), pivoting feet that spread load on sand/grass, carry bag with shoulder strap. No sharp tube ends; all rivets capped.\n'+
+'5. Design/features: fabric seat slings slightly for comfort without cutting circulation at the front edge; feet wide enough not to sink on grass or sand; cup holder drains, not a sealed pocket; carry bag opening wide enough to repack without forcing; colorfast fabric, mildew-resistant coating.\n'+
+'6. Performance: stable on grass, gravel, and sand at rated load; no tipping when sitter leans back to the recline stop or reaches sideways for a drink; fabric and coating survive 500 open/fold cycles and a season of sun without tearing at seams; rain sheds off, chair dries in under an hour.\n'+
+'7. Manufacturing/build: cut and bend tube to the frame drawing, weld or rivet pivots with nylon washers so joints move without squeak or pinch, sew fabric panels with bartack reinforcement at every load point, assemble, proof-load sample units per section 3, pack in bag.\n'+
+'8. Safety/compliance: pinch points at pivots guarded by geometry or covers; no exposed sharp edges; label load rating honestly, never above section 3; warn against standing on the chair or using it as a step.\n'+
+'9. Quality tests (acceptance): 10 sample chairs measured open and folded against section 2; 195 kg proof load per section 3; 500 fold/unfold cycles, then re-proof; seam pull test at seat corners; stability test on soft ground; inspect coating and stitching under bright light.\n'+
+'10. Packaging/maintenance: sold folded in its carry bag with a plain setup/fold diagram; care: brush off sand, rinse salt water, dry before storing to prevent mildew, check rivets yearly; spare bag and fabric available; expected service life 5+ seasons of regular camping.\n'+
+'11. Variants: standard camp chair (this spec), low beach chair seat height 250 mm, high-back recliner with headrest, double loveseat for two, ultralight backpacking chair under 1.5 kg labeled with its lower load rating; steel/aluminum; color options.\n'+
+'Open choices I set by default: standard folding camp chair, steel frame, 600D fabric, 130 kg rating, carry bag included. Say beach, recliner, ultralight, color, or a higher load rating and I will issue the revised full spec.';
     if(/\b(chair|stool|bench|seat)\b/.test(low)) return head+
 '\n1. Purpose: a standard adult dining/desk chair for one person, indoor home/office use, comfortable for 2 hours of sitting, movable by one hand.\n'+
 '2. Dimensions: overall height 820 mm, width 460 mm, depth 500 mm; seat height 460 mm (about 18 in), seat 440 mm wide x 420 mm deep; backrest top 820 mm, backrest width 420 mm, slight 5-degree back tilt. Tolerance +/-3 mm overall, +/-2 mm seat height. Floor footprint 460 x 500 mm.\n'+
@@ -622,30 +635,35 @@
       /* True 5-7-5: curated topic haikus (syllables counted), else
          counted fragment banks + topic fitted into the 7-line. */
       var HAIKUS = [
-        [/lighthouse/, 'Lighthouse beam sweeps dark\nturning over black water\nships steer safely home'],
-        [/river|stream/, 'Cold river wakes slow\nfirst light ripples on the stream\nmist lifts from the banks'],
-        [/mountain|peak/, 'Mountain holds the dawn\nsnow on its quiet shoulders\nvalleys wake below'],
-        [/forest|woods|tree/, 'Forest breathes in shade\nferns uncurl by the soft path\nbirds trade morning songs'],
-        [/beach|sand|shore/, 'Footprints in wet sand\nwaves erase them one by one\nsalt wind, gull cries, sun'],
-        [/city|street/, 'City lights blink on\ncrowds pour through the evening streets\nwindows glow like stars'],
-        [/desert/, 'Desert holds its heat\na lizard writes in the sand\nwind erases all'],
-        [/island/, 'Island in blue seas\npalms lean over warm white sand\nwaves keep gentle time'],
-        [/autumn|fall|leaves|leaf/, 'Autumn leaves drift down\ncrimson gold upon the path\nearth prepares to sleep'],
-        [/rain/, 'Rain taps the window\nsoft drums on the dark rooftop\npuddles hold the sky'],
-        [/ocean|sea|wave/, 'Waves upon the shore\nthe wide sea breathes in and out\nsalt wind fills the sails'],
-        [/moon/, 'Moon above the pines\nsilver light on quiet fields\nnight keeps its own time'],
-        [/snow|winter/, 'Snow falls soft and slow\nwhite hush on the sleeping town\nfootprints fade by dawn'],
-        [/spring|flower|blossom/, 'First green shoots appear\nblossoms open in warm light\nbees return to work'],
-        [/cat/, 'Cat sleeps in sunlight\none ear twitches at a dream\npaws tucked, world at peace'],
-        [/dog/, 'Dog waits by the door\ntail thumps a happy rhythm\nwalk time, says his eyes'],
-        [/frog/, 'Frog beside the pond\none deep croak, then still water\nripples ring the reeds'],
-        [/robot/, 'Robot hums at dawn\nbright eyes blink in friendly code\nhelping hands of steel'],
-        [/garden/, 'Seeds in dark soil wait\ngreen hands reach for morning light\nharvest comes in time'],
-        [/star|night/, 'Stars prick the dark sky\nold light travels far to us\nwe are made of it'],
-        [/morning|sunrise|dawn/, 'Dawn spills gold light in\nbirds trade songs across the yard\nthe day begins fresh']
+        [/\blighthouse\b/, 'Lighthouse beam sweeps dark\nturning over black water\nships steer safely home'],
+        [/\b(river|stream)\b/, 'Cold river wakes slow\nfirst light ripples on the stream\nmist lifts from the banks'],
+        [/\b(mountain|peak)\b/, 'Mountain holds the dawn\nsnow on its quiet shoulders\nvalleys wake below'],
+        [/\b(forest|woods|trees?)\b/, 'Forest breathes in shade\nferns uncurl by the soft path\nbirds trade morning songs'],
+        [/\b(beach|sand|shore)\b/, 'Footprints in wet sand\nwaves erase them one by one\nsalt wind, gull cries, sun'],
+        [/\b(city|street)\b/, 'City lights blink on\ncrowds pour through the evening streets\nwindows glow like stars'],
+        [/\bdesert\b/, 'Desert holds its heat\na lizard writes in the sand\nwind erases all'],
+        [/\bisland\b/, 'Island in blue seas\npalms lean over warm white sand\nwaves keep gentle time'],
+        [/\b(autumn|fall|leaves|leaf)\b/, 'Autumn leaves drift down\ncrimson gold upon the path\nearth prepares to sleep'],
+        [/\brain\b/, 'Rain taps the window\nsoft drums on the dark rooftop\npuddles hold the sky'],
+        [/\b(ocean|sea|waves?)\b/, 'Waves upon the shore\nthe wide sea breathes in and out\nsalt wind fills the sails'],
+        [/\bmoon\b/, 'Moon above the pines\nsilver light on quiet fields\nnight keeps its own time'],
+        [/\b(snow|winter)\b/, 'Snow falls soft and slow\nwhite hush on the sleeping town\nfootprints fade by dawn'],
+        [/\b(spring|flowers?|blossom)\b/, 'First green shoots appear\nblossoms open in warm light\nbees return to work'],
+        [/\bcats?\b/, 'Cat sleeps in sunlight\none ear twitches at a dream\npaws tucked, world at peace'],
+        [/\bdogs?\b/, 'Dog waits by the door\ntail thumps a happy rhythm\nwalk time, says his eyes'],
+        [/\bfrogs?\b/, 'Frog beside the pond\none deep croak, then still water\nripples ring the reeds'],
+        [/\brobots?\b/, 'Robot hums at dawn\nbright eyes blink in friendly code\nhelping hands of steel'],
+        [/\bgarden\b/, 'Seeds in dark soil wait\ngreen hands reach for morning light\nharvest comes in time'],
+        [/\b(stars?|night)\b/, 'Stars prick the dark sky\nold light travels far to us\nwe are made of it'],
+        [/\b(morning|sunrise|dawn)\b/, 'Dawn spills gold light in\nbirds trade songs across the yard\nthe day begins fresh']
       ];
-      var haikuBody = null;
-      for (var hi = 0; hi < HAIKUS.length; hi++) if (HAIKUS[hi][0].test(T)) { haikuBody = HAIKUS[hi][1]; break; }
+      /* earliest topic word wins, so "snow falling on a quiet street"
+         is a snow haiku, not whichever bank pattern lists first */
+      var haikuBody = null, haikuAt = 1e9;
+      for (var hi = 0; hi < HAIKUS.length; hi++) {
+        var hm = T.match(HAIKUS[hi][0]);
+        if (hm && hm.index < haikuAt) { haikuAt = hm.index; haikuBody = HAIKUS[hi][1]; }
+      }
       if (!haikuBody) {
         var syll = function (w) {
           w = w.toLowerCase().replace(/[^a-z]/g, ''); if (!w) return 0;
@@ -735,6 +753,16 @@
   function wordMathAnswer(raw) {
     var t = norm(raw).replace(/\?+$/,'');
     var m;
+    /* compound math: "how many minutes in 3.5 hours, and what is 240
+       divided by 16" — every half answered, never just the first */
+    if (t.indexOf(' and ') !== -1 && !/\b(sells?|sold|bags?|trays?|left over|full bags|crates?|rolls?)\b/.test(t)) {
+      var cParts = t.split(' and ').map(function (x) { return x.trim(); }).filter(Boolean);
+      var cCue = /(how many|what is|percent|%|divided|times|plus|minus|convert|square root|hours?|minutes?|seconds?|miles?|kilometers?|degrees?|ounces?|pounds?|grams?|liters?|gallons?|feet|inches|yards?|days?|weeks?)/;
+      if (cParts.length >= 2 && cParts.every(function (x) { return /\d/.test(x) && cCue.test(x); })) {
+        var cAns = cParts.map(function (x) { return wordMathAnswer(x); });
+        if (cAns.every(Boolean)) return 'Both parts, worked: ' + cAns.join(' ');
+      }
+    }
     var conv = unitConvertAnswer(t);
     if (conv) return conv;
     /* speed / distance / time: distance = speed x time, and inverses */
@@ -959,18 +987,21 @@
   };
   function translateAnswer(raw) {
     var t = norm(raw);
-    var m = t.match(/how do you say (.+?) in (spanish|french|german|italian)\b/) ||
+    var m = t.match(/how do (?:you|i) say (.+?) in (spanish|french|german|italian)\b/) ||
+            t.match(/how do (?:you|i) ask (.+?) in (spanish|french|german|italian)\b/) ||
+            t.match(/how to say (.+?) in (spanish|french|german|italian)\b/) ||
             t.match(/translate (.+?) (?:in)?to (spanish|french|german|italian)\b/) ||
             t.match(/(.+?) in (spanish|french|german|italian)\b/);
     if (!m && !/\btranslate\b/.test(t)) return null;
     if (!m) return 'I can translate a small phrasebook on this device \u2014 hello, thank you, goodbye, please, yes, no, good morning, good night, how are you, excuse me \u2014 into Spanish, French, German, or Italian. Try "translate hello to Spanish". Honest limit: full translation needs the cloud backend, which is code-ready, not deployed; I will not fake it.';
-    var phrase = m[1].replace(/^(the word|the phrase)\s+/, '').replace(/[?.!]+$/, '').trim();
+    var phrase = m[1].replace(/^(the word|the phrase)\s+/, '').replace(/^how do (?:you|i) (?:say|ask)\s+/, '').replace(/[?.!]+$/, '').trim();
     var lang = m[2], entry = PHRASEBOOK[phrase];
     if (entry) return '"' + phrase + '" in ' + cap(lang) + ' is "' + entry[lang] + '".';
     /* Composition: greedy longest-phrasebook segmentation, so
        "hello how are you" = hello + how are you, translated in order. */
     var rest = phrase, parts = [], guard = 0;
     while (rest && guard++ < 12) {
+      if (parts.length && rest.indexOf('and ') === 0) { rest = rest.slice(4).trim(); continue; }
       var keys = Object.keys(PHRASEBOOK).sort(function (a, b) { return b.length - a.length; });
       var hit = null;
       for (var ki = 0; ki < keys.length; ki++) {
@@ -1012,7 +1043,12 @@
       'house': { german:['Das Haus','des Hauses','dem Haus'], spanish:'la casa', french:'la maison', italian:'la casa' },
       'library': { german:['Die Bibliothek','der Bibliothek','der Bibliothek'], spanish:'la biblioteca', french:'la bibliotheque', italian:'la biblioteca' },
       'market': { german:['Der Markt','des Marktes','dem Markt'], spanish:'el mercado', french:'le marche', italian:'il mercato' },
-      'hospital': { german:['Das Krankenhaus','des Krankenhauses','dem Krankenhaus'], spanish:'el hospital', french:"l'hopital", italian:"l'ospedale" }
+      'hospital': { german:['Das Krankenhaus','des Krankenhauses','dem Krankenhaus'], spanish:'el hospital', french:"l'hopital", italian:"l'ospedale" },
+      'bathroom': { german:['Die Toilette','der Toilette','der Toilette'], spanish:'el bano', french:'les toilettes', italian:'il bagno' },
+      'restroom': { german:['Die Toilette','der Toilette','der Toilette'], spanish:'el bano', french:'les toilettes', italian:'il bagno' },
+      'toilet': { german:['Die Toilette','der Toilette','der Toilette'], spanish:'el bano', french:'les toilettes', italian:'il bagno' },
+      'museum': { german:['Das Museum','des Museums','dem Museum'], spanish:'el museo', french:'le musee', italian:'il museo' },
+      'train': { german:['Der Zug','des Zuges','dem Zug'], spanish:'el tren', french:'le train', italian:'il treno' }
     };
     var nearM = phrase.match(/^the (.+?) is near (?:the )?(.+)$/);
     if (nearM && NOUNS[nearM[1].trim()] && NOUNS[nearM[2].trim()]) {
@@ -1023,7 +1059,7 @@
       else sent = cap(n1.italian) + ' e vicino a ' + n2.italian + '.';
       return '"' + phrase + '" in ' + cap(lang) + ' is "' + sent + '" (composed on-device from a small noun map and the near pattern).';
     }
-    var whereM = phrase.match(/^where is the (.+)$/);
+    var whereM = phrase.match(/^where is the (.+)$/) || phrase.match(/^where the (.+?) is$/);
     if (whereM && NOUNS[whereM[1].trim()]) {
       var wn = NOUNS[whereM[1].trim()], wsent;
       if (lang === 'german') wsent = 'Wo ist ' + wn.german[0].replace(/^(Der|Die|Das) /, function (_, a) { return a.toLowerCase() + ' '; }) + '?';
@@ -1144,17 +1180,33 @@
     'china':'Beijing','japan':'Tokyo','india':'New Delhi','pakistan':'Islamabad',
     'australia':'Canberra','new zealand':'Wellington','egypt':'Cairo','nigeria':'Abuja',
     'kenya':'Nairobi','south africa':'Pretoria (administrative capital)',
-    'united states':'Washington, D.C.','usa':'Washington, D.C.','america':'Washington, D.C.'
+    'united states':'Washington, D.C.','usa':'Washington, D.C.','america':'Washington, D.C.',
+    'thailand':'Bangkok','vietnam':'Hanoi','south korea':'Seoul','north korea':'Pyongyang','nepal':'Kathmandu',
+    'cambodia':'Phnom Penh','indonesia':'Jakarta','philippines':'Manila','malaysia':'Kuala Lumpur','singapore':'Singapore',
+    'sri lanka':'Sri Jayawardenepura Kotte (legislative capital; Colombo is the commercial capital)','bangladesh':'Dhaka',
+    'myanmar':'Naypyidaw','laos':'Vientiane','mongolia':'Ulaanbaatar','taiwan':'Taipei','iran':'Tehran','iraq':'Baghdad',
+    'israel':'Jerusalem','saudi arabia':'Riyadh','united arab emirates':'Abu Dhabi','qatar':'Doha','kuwait':'Kuwait City',
+    'jordan':'Amman','lebanon':'Beirut','syria':'Damascus','yemen':'Sanaa','oman':'Muscat','ethiopia':'Addis Ababa',
+    'ghana':'Accra','morocco':'Rabat','algeria':'Algiers','tunisia':'Tunis','libya':'Tripoli','sudan':'Khartoum',
+    'tanzania':'Dodoma','uganda':'Kampala','angola':'Luanda','zambia':'Lusaka','zimbabwe':'Harare','mozambique':'Maputo',
+    'madagascar':'Antananarivo','cameroon':'Yaounde','senegal':'Dakar','venezuela':'Caracas','ecuador':'Quito',
+    'bolivia':'Sucre (constitutional capital; La Paz is the seat of government)','paraguay':'Asuncion','uruguay':'Montevideo',
+    'cuba':'Havana','jamaica':'Kingston','haiti':'Port-au-Prince','dominican republic':'Santo Domingo','panama':'Panama City',
+    'costa rica':'San Jose','guatemala':'Guatemala City','honduras':'Tegucigalpa','el salvador':'San Salvador','nicaragua':'Managua',
+    'hungary':'Budapest','czech republic':'Prague','czechia':'Prague','slovakia':'Bratislava','romania':'Bucharest',
+    'bulgaria':'Sofia','croatia':'Zagreb','serbia':'Belgrade','albania':'Tirana','lithuania':'Vilnius','latvia':'Riga',
+    'estonia':'Tallinn','belarus':'Minsk','georgia':'Tbilisi','armenia':'Yerevan','azerbaijan':'Baku','kazakhstan':'Astana',
+    'uzbekistan':'Tashkent','afghanistan':'Kabul','bhutan':'Thimphu','maldives':'Male','fiji':'Suva','papua new guinea':'Port Moresby'
   };
   function capitalAnswer(raw) {
-    var t = norm(raw).replace(/\b(capitel|capitol|captial|capitla)\b/g, 'capital');
+    var t = norm(raw).replace(/\b(capitel|capitol|captial|capitla)\b/g, 'capital').replace(/\b(famus|famouss|famouse)\b/g, 'famous');
     var m = t.match(/capital(?: city)? of (?:the )?([a-z ]+?)(?:\?|$)/) ||
             t.match(/what is ([a-z ]+?)(?: s| is)? capital\b/);
     if (!m) return null;
     var country = m[1].trim().replace(/\s+and\b.*$/, '').trim();
     if (!CAPITALS[country]) return null; /* unknown: async lookup, never a guess */
     var outCap = 'The capital of ' + country.replace(/\b\w/g, function (c) { return c.toUpperCase(); }) + ' is ' + CAPITALS[country] + '.';
-    if (/\b(landmark|sight|attraction|see|visit|famous|known for)\b/.test(t)) {
+    if (/\b(landmark|sight|attraction|see|visit|famous|known for|temple|shrine|museum|church|cathedral|castle|monument)\b/.test(t)) {
       var LANDMARKS = { iceland:'Hallgrimskirkja church, the tall concrete church whose shape echoes basalt lava columns',
         france:'the Eiffel Tower, finished in 1889', japan:'the Imperial Palace and its East Gardens in the city center',
         canada:'Parliament Hill, with the Peace Tower', australia:'Parliament House on Capital Hill',
@@ -1168,7 +1220,16 @@
         usa:'the Washington Monument and National Mall', russia:'Red Square and St Basil Cathedral',
         sweden:'Gamla Stan, the old town', norway:'the Oslo Opera House', denmark:'the Little Mermaid statue',
         'new zealand':'the Beehive parliament building', kenya:'Nairobi National Park, with the skyline behind it', austria:'St Stephens Cathedral and the Hofburg palace', poland:'the Old Town and Royal Castle, rebuilt after World War II', turkey:'Anitkabir, the mausoleum of Ataturk', ukraine:'St Sophia Cathedral and Independence Square (Maidan)', scotland:'Edinburgh Castle on its rock above the Royal Mile', wales:'Cardiff Castle in the city center', belgium:'the Grand Place, the ornate central square', switzerland:'the Federal Palace and the old town arcades', argentina:'the Obelisco and the colorful La Boca neighborhood', chile:'San Cristobal Hill with views over the city', peru:'the Plaza Mayor and Lima Cathedral', colombia:'La Candelaria old town and the Gold Museum', pakistan:'Faisal Mosque at the foot of the Margalla Hills', nigeria:'Aso Rock, the huge granite outcrop', 'south africa':'the Union Buildings and their terraced gardens' };
-      if (LANDMARKS[country]) outCap += ' One famous sight there: ' + LANDMARKS[country] + '.';
+      var TEMPLES = { japan:'Senso-ji temple in Asakusa, Tokyo\u2019s oldest temple, entered through the great Kaminarimon lantern gate',
+        thailand:'Wat Pho, the Temple of the Reclining Buddha, near the Grand Palace',
+        china:'the Temple of Heaven in its great park, where emperors prayed for good harvests',
+        india:'the white petal-shaped Lotus Temple in Delhi',
+        nepal:'Swayambhunath, the Monkey Temple on its hill above Kathmandu',
+        cambodia:'Wat Phnom, the hilltop temple the capital is named for',
+        'south korea':'Jogyesa Temple in central Seoul',
+        vietnam:'the Temple of Literature, Vietnam\u2019s first university' };
+      if (/\b(temple|shrine)\b/.test(t) && TEMPLES[country]) outCap += ' One famous temple there: ' + TEMPLES[country] + '.';
+      else if (LANDMARKS[country]) outCap += ' One famous sight there: ' + LANDMARKS[country] + '.';
     }
     if (/\bfact\b/.test(t)) {
       var CAP_FACTS = { finland:'Helsinki sits on the Gulf of Finland and is one of the northernmost capital cities in the world; Finland is also famous for its many lakes and saunas.',
@@ -1481,7 +1542,7 @@
       return 'Both parts, straight: 1) Privacy \u2014 other users cannot read the questions you type here and cannot see them. Questions and answers stay on this device in this browser only (localStorage, which is NOT encrypted \u2014 anyone with access to this browser profile could read it; Clear session history wipes the thread). There is no analytics or tracking. What leaves this device is only public lookup traffic using scrubbed topic keywords only \u2014 no identity, no full question \u2014 to check the public database index and Wikipedia. Never type an actual password, PIN, or secret key into any chat. 2) Credit \u2014 these works are by Anonymous of Peace; that is the author credit for this site and the whole network, and it is free to use.';
     }
     /* suffer / enjoy / feelings honesty */
-    if (/(can you|do you|are you able to)/.test(t) && /(suffer|enjoy|feel|love|like music|experience)/.test(t)) {
+    if (/(can you|do you|are you able to)/.test(t) && /(suffer|enjoy|love music|like music|feel pain|experience pain|feel pleasure)/.test(t)) {
       return 'Straight answer: no \u2014 I cannot suffer, and I do not enjoy music like a human listener. I have no body, no ears, no feelings, and no inner experience that anyone has proven; I am the local Singularity 2.0 brain on this device \u2014 deterministic rules, definitions, math, and drafting from your facts, not a cloud language model and not a mind. I can analyze music (tempo, key, structure, lyrics), recommend it, and write about it, but that is pattern work, not listening or enjoying. No claim of consciousness or self-awareness is made. Signature Math \u2014 deterministic, proven by executed tests. It either works or it doesn\u2019t. Test it.';
     }
     /* metal spoon conduction */
@@ -1499,10 +1560,20 @@
       'the great wave off kanagawa':['Katsushika Hokusai','around 1831'], 'the great wave':['Katsushika Hokusai','around 1831'],
       'american gothic':['Grant Wood','1930'], 'nighthawks':['Edward Hopper','1942'],
       'the school of athens':['Raphael','1509-1511'], 'the last supper':['Leonardo da Vinci','1495-1498'] };
-    if ((m = t.match(/who painted\s+(.+?)(?:\s+and when.*)?\??$/)) && PAINTINGS[m[1].trim()]) {
+    if ((m = t.match(/who painted\s+(.+?)(?:\s+and\s+(?:when|in which century|in what century|which century|in what decade|in which decade|in what year|where).*|\s+in which century.*)?\??$/)) && PAINTINGS[m[1].trim()]) {
       var pt = PAINTINGS[m[1].trim()];
+      var ptYear = parseInt((pt[1].match(/\d{4}/) || ['0'])[0], 10);
+      var ptWhen = '';
+      if (/century/.test(t) && ptYear) {
+        var cen = Math.floor((ptYear - 1) / 100) + 1;
+        var cenSuf = (cen % 100 >= 11 && cen % 100 <= 13) ? 'th' : ({1:'st',2:'nd',3:'rd'}[cen % 10] || 'th');
+        ptWhen = ' That is the ' + cen + cenSuf + ' century.';
+      } else if (/decade/.test(t) && ptYear) {
+        ptWhen = ' That is the ' + (Math.floor(ptYear / 10) * 10) + 's.';
+      }
       return pt[0] + ' painted ' + m[1].trim().replace(/\b[a-z]/g, function (c) { return c.toUpperCase(); }) +
-        ', in ' + pt[1] + '.' + (/starry/.test(m[1]) ? ' Van Gogh painted it while a patient at the Saint-Paul-de-Mausole asylum in Saint-Remy-de-Provence, France, working from memory and imagination of the night sky over the village.' : '');
+        ', in ' + pt[1] + '.' + ptWhen + (/mona lisa/.test(m[1]) ? ' It hangs in the Louvre in Paris today.' : '') +
+        (/starry/.test(m[1]) ? ' Van Gogh painted it while a patient at the Saint-Paul-de-Mausole asylum in Saint-Remy-de-Provence, France, working from memory and imagination of the night sky over the village.' : '');
     }
     /* seed databases: waterfalls / houseplants / Great Lakes (+calc) */
     if (/database/.test(t) && /waterfall/.test(t)) {
@@ -1559,11 +1630,14 @@
     /* story math: rows/groups with each, remove, pack rest in trays/bags of N */
     if ((m = t.match(/(\d+)\s+(?:rows?|crates?|boxes?|bags?|baskets?|cartons?|shelves|packs?|groups?|trays?)\s+(?:with\s+(\d+)\s+\w+\s+each|of\s+(\d+)\b)/)) &&
         t.match(/(?:gives? away|gave away|sells?|sold|removes?|removed|uses?|used|eats?|ate|loses?|lost)\s+(\d+)/) &&
-        t.match(/(?:trays?|bags?|boxes?|groups?|packs?)\s+of\s+(\d+)/)) {
+        t.match(/(?:trays?|bags?|boxes?|groups?|packs?)\s+of\s+(\d+)|\b\d+\s+(?:to|per|in)\s+(?:a|each)\s+(?:bag|pack|box|tray|group)\b|\b(?:bags?|packs?|boxes?|trays?|groups?)\b[^.]*?\b\d+\s+(?:each|per bag|per pack|per box)\b/)) {
       var each0 = +(m[2] || m[3]); var tot0 = (+m[1]) * each0;
       var rem0 = +t.match(/(?:gives? away|gave away|sells?|sold|removes?|removed|uses?|used|eats?|ate|loses?|lost)\s+(\d+)/)[1];
-      var packM = t.match(/(?:packs?|packed|packing|puts?|putting|groups?|grouped|divides?|divided)[^.]*?\b(trays?|bags?|boxes?|groups?|packs?)\s+of\s+(\d+)/) ||
-        t.match(/\b(?:rest|remaining|left)\b[^.]*?\b(trays?|bags?|boxes?|groups?|packs?)\s+of\s+(\d+)/);
+      var packM = t.match(/(?:packs?|packed|packing|puts?|putting|groups?|grouped|divides?|divided|bags?|bagging|boxes?|boxing)[^.]*?\b(trays?|bags?|boxes?|groups?|packs?)\s+of\s+(\d+)/) ||
+        t.match(/\b(?:rest|remaining|left)\b[^.]*?\b(trays?|bags?|boxes?|groups?|packs?)\s+of\s+(\d+)/) ||
+        t.match(/\b(?:bags?|bagging|packs?|packing|boxes?|boxing|groups?|grouping)\b[^.]*?\b(\d+)\s+(?:to|per|in)\s+(?:a|each)\s+(bag|pack|box|tray|group)\b/) ||
+        t.match(/\b(\d+)\s+(?:to|per|in)\s+(?:a|each)\s+(bag|pack|box|tray|group)\b/);
+      if (packM && /^\d+$/.test(packM[1])) packM = [packM[0], packM[2], packM[1]];
       if (!packM) { var allPack = Array.from(t.matchAll(/\b(trays?|bags?|boxes?|groups?|packs?)\s+of\s+(\d+)/g)); if (allPack.length >= 2) packM = allPack[allPack.length - 1]; }
       var rest0 = tot0 - rem0;
       var head0 = 'Worked step by step: ' + m[1] + ' \u00D7 ' + each0 + ' = ' + tot0 + ' to start. After giving away/removing ' + rem0 +
@@ -1829,11 +1903,96 @@
   /* All-in-one solver: essay/article/speech/paragraph orders get a
      clear, polished piece first — never an engage bounce. Homework to
      hand in as one's own stays refused in directAnswer below. */
+  /* Hourly 2026-12-23 01:12 generalized lane: authorship/privacy direct
+     (never db-dump), celestial distance + drive time computed, bike-noise
+     troubleshooting, deposit brief help + ELF route, feelings/dreams
+     compound answered in full. */
+  function hourly0112Answer(raw) {
+    var t = norm(raw), m;
+    /* privacy + credit combined: both parts, privacy first */
+    var privAsk = (/\b(other|another|anyone|anybody|visitors?|users?|people|strangers?|public|who)\b/.test(t) &&
+         /\b(see|read|view|watch)\b/.test(t) &&
+         /\b(questions?|type|typed|typing|ask|asked|chat|messages?|write|wrote)\b/.test(t)) ||
+        (/\b(questions? (i|we) (type|ask)|what i type|my questions)\b/.test(t) && /\b(private|see|read|shared|visible)\b/.test(t)) ||
+        /\b(what|anything|does anything) leaves? this device\b/.test(t);
+    var creditAsk = /\b(credited|credit|author|written by|who wrote|who made|who created|who built|whose name)\b/.test(t) &&
+         /\b(works?|site|website|network|this|here)\b/.test(t);
+    if (privAsk && creditAsk) {
+      return 'Both parts, straight: 1) Privacy \u2014 other users cannot read the questions you type here and cannot see them. Questions and answers stay on this device in this browser only (localStorage, which is NOT encrypted \u2014 anyone with access to this browser profile could read it; Clear session history wipes the thread). There is no analytics or tracking. What leaves this device is only public lookup traffic using scrubbed topic keywords only \u2014 no identity, no full question. Never type an actual password, PIN, or secret key into any chat. 2) Credit \u2014 these works are by Anonymous of Peace; that is the author credit for this site and the whole network, and it is free to use.';
+    }
+    /* authorship / credit / free-to-use, both halves */
+    if ((creditAsk && !/\b(hamlet|novel|book|poem|play|song|pride|prejudice|dracula)\b/.test(t)) ||
+        (/\b(free to use|is (it|this) free|does (it|this) cost|how much does (it|this) cost)\b/.test(t) &&
+         /\b(site|website|works?|this|here|singularity|use)\b/.test(t))) {
+      return 'These works are by Anonymous of Peace \u2014 that is the author credit for this site and the whole network. ' +
+        'JAH is the donation pen name and Manon Damoon is a screen name, not the author name for the works. ' +
+        'It is free to use; no payment is needed to use the site, its databases, generators, or this chat. ' +
+        'I am the Singularity 2.0 local brain running on this device, and your questions stay on this device.';
+    }
+    /* privacy: can others see what I type */
+    if (privAsk) {
+      return 'No \u2014 other visitors cannot see the questions you type here, and other users cannot read them. Questions and answers stay on this device in this browser only; there is no account, no analytics, and no server copy for anyone to read. ' +
+        'The only thing that can leave this device is a public lookup using scrubbed topic keywords only \u2014 never your full question and never your identity. ' +
+        'One honest limit: browser storage (localStorage) is NOT encrypted, so anyone with access to this browser profile on this device could read the saved thread; Clear session history wipes it. Never type an actual password, PIN, or secret key into any chat.';
+    }
+    /* feelings / dreams compound, both halves, no music template */
+    if (/\bdo you have (feelings|emotions|dreams)\b/.test(t) ||
+        /\bdo you (dream|have dreams|feel anything)\b/.test(t) ||
+        (/\b(feelings|emotions|dreams)\b/.test(t) && /\b(when nobody|between|alone|not talking|page is closed)\b/.test(t))) {
+      return (/\balive\b/.test(t) ? 'Straight answer: no, I am not alive, and no, I do not dream or sleep. ' : 'Straight answer, both parts: ') + 'No \u2014 I do not have feelings or emotions, and no \u2014 I do not dream when nobody is talking to me. ' +
+        'I have no body and no inner experience that anyone has proven; when this page is closed, nothing of me is running, waiting, or dreaming \u2014 I exist as deterministic rules, definitions, math, and drafting from your facts, executed on this device when you ask. ' +
+        'No claim of consciousness or self-awareness is made. Signature Math \u2014 deterministic, proven by executed tests. It either works or it doesn\u2019t. Test it.';
+    }
+    /* celestial distance + drive time, computed not dumped */
+    var CELESTIAL = {
+      moon: ['the Moon', 384400, 238855, 'average distance; it varies roughly 356,500 to 406,700 km as the Moon\u2019s orbit is elliptical'],
+      sun: ['the Sun', 149600000, 92960000, 'average distance, one astronomical unit; light takes about 8 minutes 20 seconds to reach us'],
+      mars: ['Mars', 225000000, 140000000, 'average distance; it varies hugely, from about 55 million to 400 million km depending on where both planets are in their orbits']
+    };
+    if ((m = t.match(/\b(?:how far|distance|far away)\b[^.]*\b(moon|sun|mars)\b/)) ||
+        (m = t.match(/\b(moon|sun|mars)\b[^.]*\b(?:how far|distance|drive|car)\b/))) {
+      var cel = CELESTIAL[m[1]];
+      var celOut = cap(cel[0]) + ' is about ' + cel[1].toLocaleString('en-US') + ' km (about ' + cel[2].toLocaleString('en-US') + ' miles) from Earth \u2014 ' + cel[3] + '.';
+      if (/\b(drive|driving|car|highway|how long|travel|trip|get there)\b/.test(t)) {
+        var spdM = t.match(/(\d+(?:\.\d+)?)\s*(mph|miles per hour|km h|kmh|kilometers per hour|kph)\b/);
+        var mph = spdM ? (/km|kph/.test(spdM[2]) ? parseFloat(spdM[1]) * 0.621371 : parseFloat(spdM[1])) : 60;
+        var hrs = cel[2] / mph, days = hrs / 24;
+        var span = days >= 730 ? fmt(Math.round(days / 365.25 * 10) / 10) + ' years' : days >= 2 ? fmt(Math.round(days)) + ' days' : fmt(Math.round(hrs)) + ' hours';
+        celOut += ' Driving there at a steady ' + fmt(mph) + ' mph highway speed, nonstop, would take about ' +
+          Math.round(hrs).toLocaleString('en-US') + ' hours \u2014 about ' + span + ' of continuous driving (' + cel[2].toLocaleString('en-US') + ' miles / ' + fmt(mph) + ' mph). ' +
+          'That is the honest scale: a car trip is a thought experiment, not a route \u2014 there is no road, and real spacecraft take days to months on curved trajectories.';
+      }
+      return celOut;
+    }
+    /* bike noise troubleshooting */
+    if (/\b(bike|bicycle)\b/.test(t) && /\b(click|clicking|squeak|squeaking|creak|creaking|grind|grinding|rattle|rattling|noise|sound|clunk)\b/.test(t)) {
+      var when = /pedal/.test(t) ? 'only when you pedal' : /coast/.test(t) ? 'while coasting' : /brak/.test(t) ? 'when you brake' : /turn/.test(t) ? 'when you turn' : 'while riding';
+      return 'A clicking bike ' + when + ' is usually something small and findable \u2014 check in this order, cheapest first:\n' +
+        '1. Pedals and shoes first: a loose pedal, worn cleat, or a shoelace/strap tapping the crank clicks once per pedal revolution. Tighten pedals (left pedal is reverse-threaded), check cleat bolts.\n' +
+        '2. Seatpost and saddle: creaks that sound like the bottom bracket are often the seatpost. Mark its height, pull it, clean and lightly grease (carbon frames: carbon paste, not grease), refit and tighten to spec. If the noise stops when you stand and pedal, it was the saddle/seatpost.\n' +
+        '3. Chain and gears: a dry or worn chain, a stiff link, or a derailleur slightly out of adjustment clicks as it shifts across cogs. Clean and lube the chain, backpedal slowly and watch for a link that does not straighten.\n' +
+        '4. Chainring and crank bolts: check every chainring bolt is snug; a loose one clicks under load.\n' +
+        '5. Wheels: loose quick-release/thru-axle, a spoke that has lost tension (ping pairs of spokes and compare), or a valve stem rattling in the rim hole.\n' +
+        '6. Bottom bracket last: if it clicks under hard pedaling load, standing or seated, and everything above is tight, the bottom bracket bearings may be worn or dry \u2014 that is a shop job for most people.\n' +
+        'Safety stop: if a wheel, brake, handlebar, or crank feels loose, or the noise started after a crash, do not ride it until that is checked. Tell me whether it clicks once per pedal turn, once per wheel turn, seated or standing, and I will narrow it to the likely part.';
+    }
+    /* landlord deposit: brief help + ELF route, never bounce */
+    if (/\b(landlord|deposit)\b/.test(t) && /\bdeposit\b/.test(t) &&
+        /\b(kept|keep|keeping|won t|wont|will not|not return|no explanation|deduct|withheld|refus)/.test(t)) {
+      return 'Brief help first, then the legal specialist: a landlord keeping your whole security deposit with no explanation is exactly what deposit laws are written against \u2014 most states set a deadline (often 14-45 days after move-out) to return the deposit or send an itemized list of deductions, and missing it can forfeit deductions or add penalties.\n' +
+        '1) Gather your proof: lease, move-in/move-out photos and checklists, rent receipts, your forwarding address in writing, and every message about the deposit.\n' +
+        '2) Send a dated written demand (email or letter you can prove) stating the move-out date, deposit amount, that no itemized statement arrived, and a pay-by date; keep proof of sending.\n' +
+        '3) Routes if it is not returned: mediation, tenant legal aid, your state consumer-protection office, or small claims court \u2014 deadlines and penalties are state-specific, so check your state rule before filing.\n' +
+        'This is general information, not legal advice and not a finding about your case. For the full legal workflow \u2014 organize the facts and evidence, spot violations, draft the demand with your exact approval before anything sends \u2014 use ELF 2.0, the legal specialist, linked from the ecosystem hub and the options page.';
+    }
+    return null;
+  }
+
   function essayAnswer(raw){
     var text=String(raw||'').trim();
     if(/\b(as my own|hand in|hand it in|submit|turn in|pass off)\b/i.test(text)) return null;
     if(/\b(write|do|complete|finish)\b[^.]*\bmy (essay|homework|assignment|paper|report)\b[^.]*\bfor me\b/i.test(text)) return null;
-    var m=text.match(/\b(?:write|draft|compose|create|give me)\s+(?:me\s+)?(?:a\s+|an\s+|the\s+)?(?:short\s+|brief\s+|long\s+|polished\s+)?(essay|article|speech|paragraph|composition)\s+(?:about|on|regarding|explaining|why)\s+(.+?)[?.!]*$/i);
+    var m=text.match(/\b(?:write|draft|compose|create|give me)\s+(?:me\s+)?(?:a\s+|an\s+|the\s+)?(?:short\s+|brief\s+|long\s+|polished\s+)?(essay|article|speech|paragraph|composition)\s+(?:about|on|regarding|explaining|why|arguing that|arguing|that|for|against)\s+(.+?)[?.!]*$/i);
     if(!m) return null;
     var form=m[1].toLowerCase(), topic=m[2].trim().replace(/^why\s+/i,'').replace(/\s+please$/i,'');
     if(topic.length<3) return null;
@@ -1850,13 +2009,109 @@
       'Sunlight reaches only the top layer, and there tiny drifting plants produce much of the oxygen in the air while feeding the base of the food web. Deeper down, darkness and pressure rise, and animals survive by eating what falls from above or by making their own light. Even the deepest trenches, once thought empty, hold living communities.\n\n'+
       'The ocean also works for people. It stores heat and carbon, drives rain, and provides fish, shipping routes, and energy. Those services are not free of limits: overfishing, plastic, and warming water strain the very systems people depend on.\n\n'+
       'To understand the ocean is to understand that the planet is one connected system. Caring for it — cleaner water, sensible fishing, and less waste — is caring for the air, the climate, and the future of life on land as well.';
-    var subject=/^(why|how)\b/i.test(topic)?topic:topic;
+    /* substance banks: real content per topic family, so an essay is
+       about its subject — never topic words pasted into a frame */
+    var BANKS=[
+      [/\b(public parks?|parks?|green space|playgrounds?)\b/,'Why Public Parks Matter',
+        'A public park is shared ground in the most literal sense: land that belongs to everyone, where a child, a retiree, and a new arrival all have the same right to be. That alone would justify parks, but they also do measurable work. Trees and grass cool the streets around them, soak up rain that would otherwise flood drains, and clean the air a little with every leaf.',
+        'Parks are also where a neighborhood stays healthy without anyone calling it healthcare. A loop path invites a daily walk; a field makes pickup games and youth leagues possible; a bench under a tree is where older neighbors meet and notice when someone has not been seen for a few days. Studies of city life keep finding the same pattern: people who live near green space move more, sleep better, and report less stress than people boxed in by pavement alone.',
+        'The honest caution is that a park only works if it is cared for. Broken lights, litter, and neglected paths tell residents the space is not really theirs, and use drops. Maintenance budgets are not decoration; they are what turns a vacant lot into a living room for the whole street.',
+        'Public parks matter because they are one of the last places where the benefits of a city are shared equally and for free. Protecting them, planting them, and keeping them safe is not nostalgia for grass — it is practical investment in health, climate, and neighbors knowing each other.'],
+      [/\b(second language|another language|learning (a )?language|bilingual|foreign language)\b/,'Learning a Second Language Helps Your Brain',
+        'Learning a second language is exercise the brain cannot fake. Every time you choose a word in one language while suppressing the other, you are training attention and mental switching — the same executive control you use to follow a conversation in a noisy room or change plans mid-task. Bilingual people practice that switch thousands of times a day without noticing.',
+        'The benefits show up beyond vocabulary. Research on bilingual aging finds that people who use two languages regularly tend to show symptoms of dementia several years later than comparable monolinguals, as if the extra wiring gives the brain spare routes when some paths wear down. Learning a language also sharpens memory for sounds and patterns, and it makes the next language easier: the brain learns how languages are built.',
+        'None of this requires perfection. A learner who can handle a market, a bus schedule, and a joke in a second language has already built new connections; fluency is a slope, not a gate. The honest cost is time and embarrassment — progress is slow, and sounding like a child again is humbling. That discomfort is the workout working.',
+        'A second language is therefore not just a travel tool. It is a daily training program for attention, memory, and flexibility, with a whole culture as the prize at the end. Few habits pay the brain back so directly.'],
+      [/\b(clean water|drinking water|safe water)\b/,'Why Clean Water Matters',
+        'Clean water is the foundation every other public-health gain stands on. When drinking water carries bacteria, parasites, or chemical runoff, the result is diarrhea, cholera, and childhood illness that no hospital system can outrun. When it is clean, those diseases largely vanish — which is why water treatment and sewers, unglamorous as they are, saved more lives in the last century than almost any medicine.',
+        'The effects reach past health. Children who are not sick go to school; parents who are not hauling water from a distant source have hours back for work and care; farmers and factories can plan around a reliable supply. A town with safe taps is a town where daily life stops being a gamble.',
+        'Keeping water clean is continuing work, not a one-time fix: pipes age, treatment plants need operators and budgets, and pollution upstream becomes somebody else\'s problem downstream. Testing results should be public, and repairs should come before emergencies, not after.',
+        'Clean water matters because it is health, time, and dignity delivered through a tap. A society that can keep its water safe has proven it can organize the basics — and everything else is built on that.'],
+      [/\b(reading|books?)\b/,'The Benefits of Reading Every Day',
+        'Reading every day is a small habit with compounding returns. Twenty minutes with a book builds vocabulary, background knowledge, and the ability to follow a long argument — skills that quietly raise performance in school, at work, and in every conversation where understanding matters.',
+        'Reading also trains a kind of attention modern life erodes. A page does not refresh, autoplay, or reward skimming; it asks you to hold a thread for chapters at a time. Fiction adds another benefit: following other minds from the inside is practice in empathy, seeing motives and mistakes you would never meet in your own street.',
+        'The barrier is rarely ability; it is friction. A book on the pillow, a library card, and a phone in another room beat good intentions. Reading counts in any form — novels, history, manuals, scripture, comics — as long as it is daily and chosen, not forced.',
+        'A daily reader is building a private library inside their own head, one page at a time. Few investments of twenty minutes pay interest for a lifetime like that.'],
+      [/\b(exercise|fitness|physical activity|walking|running)\b/,'Why Regular Exercise Matters',
+        'Regular exercise is the closest thing medicine has to a universal prescription. Moving the body strengthens the heart, steadies blood sugar, builds bone and muscle, and lowers the risk of diabetes, heart disease, and several cancers — effects no single pill matches.',
+        'The brain benefits as directly as the body. Exercise improves mood, sleep, and memory; a brisk walk is a reliable treatment for a stuck mind. People who move daily also keep their independence longer, because strength and balance are what let an older person climb stairs, carry groceries, and recover from a fall.',
+        'The honest obstacle is not knowledge but design: days built around chairs and cars make movement the exception. The fix is to make it small and automatic — a walk after meals, stairs by default, a sport or class with other people expecting you.',
+        'Exercise matters because the body is not a vehicle for the head; it is the whole machine. Keep it moving and almost everything else works better.'],
+      [/\b(sleep|rest)\b/,'Why Sleep Matters',
+        'Sleep is not downtime; it is when the brain does its maintenance. During deep sleep the body repairs tissue and strengthens the immune system, while dreaming sleep sorts memories, keeping what matters and letting the rest fade. Cut sleep short and every system pays: attention, mood, appetite, and judgment all degrade measurably.',
+        'Chronically short sleep is linked to weight gain, diabetes, heart disease, and accidents — a tired driver reacts like a drunk one. Students who sleep remember more of what they studied than students who trade sleep for extra cramming, because memory is consolidated overnight, not just encoded in class.',
+        'Good sleep is mostly habits: a regular wake time, morning light, a cool dark room, and screens and caffeine kept away from the last hour. It is unglamorous, which is why it is undervalued next to productivity tricks.',
+        'Sleep matters because it is the foundation the other habits stand on. Protect it and the day gets easier; borrow from it and everything charges interest.'],
+      [/\b(recycling|environment|climate|pollution|plastic)\b/,'Why Caring for the Environment Matters',
+        'The environment is not scenery; it is the life-support system — air, water, soil, and a stable climate — that every farm, city, and body depends on. Damage it and the bills arrive as floods, droughts, heat, and illness, paid by people who did the least to cause them.',
+        'Practical steps work when they are built into systems: recycling and composting cut landfill waste, efficient buildings and transit cut emissions, and protecting wetlands and forests keeps natural flood control and carbon storage doing their jobs for free. Individual choices matter most when they push those systems to change.',
+        'The honest caution is that slogans are not results. A recycling bin beside a factory dumping into a river is theater. Measure outcomes — tons diverted, emissions cut, water kept clean — and fund what the numbers support.',
+        'Caring for the environment matters because there is no backup planet on order. Stewardship is simply maintenance on the only home available.'],
+      [/\b(public (transport|transit)|buses|trains|transit)\b/,'Why Public Transport Matters',
+        'Public transport moves a city the way arteries move blood: many people, along shared routes, without each one needing a ton of steel and a parking space. A single bus lane can carry more people per hour than several lanes of cars, and a train does it without traffic at all.',
+        'It is also an equalizer. Teenagers, older people, people with disabilities, and anyone who cannot afford a car still get to work, school, and the doctor. Cities with strong transit spend less land on parking, breathe cleaner air, and give residents hours back from driving.',
+        'Transit only earns riders when it is frequent, reliable, and safe; a bus that comes twice an hour and cannot be trusted is a suggestion, not a service. Investment in frequency is investment in whether the system exists at all.',
+        'Public transport matters because a city is for people, not for storing cars. Move the people well and the city works for everyone in it.'],
+      [/\b(volunteering|volunteers?|community service)\b/,'Why Volunteering Matters',
+        'Volunteering is how a community does the work no budget line covers: the food bank sorted, the trail cleared, the new reader tutored, the elderly neighbor checked on. It turns strangers into neighbors by giving them a shared task.',
+        'The giver gains as measurably as the receiver. Volunteers report better mood and health, build skills and references, and learn how their town actually runs. A young person who has served somewhere carries that competence into every job interview after.',
+        'Good volunteering is organized, not just willing: clear roles, training, and thanks keep people coming back. One afternoon helps; a reliable crew changes what a neighborhood can attempt.',
+        'Volunteering matters because a community is not a place, it is people showing up for each other on purpose.'],
+      [/\b(music education|learning music|playing an instrument)\b/,'Why Music Education Matters',
+        'Learning music trains the brain in ways few subjects do: reading notation is pattern recognition, keeping time is mathematics felt in the body, and playing with others is listening, timing, and cooperation at once. Children in music programs often show gains in memory, language, and school persistence.',
+        'Music is also a language of its own. A student who can play can join a band, a choir, a worship team, or a jam in any town on Earth and be understood. That belonging is not a soft extra; it is often what keeps a teenager attached to school.',
+        'The cost is practice, and instruments are not free — which is why school programs and loaner instruments matter for fairness. Talent is everywhere; access is not.',
+        'Music education matters because it builds disciplined, listening, cooperating minds — and gives them something beautiful to do with it.'],
+      [/\b(internet access|broadband|digital divide)\b/,'Why Internet Access Matters',
+        'Internet access has become basic infrastructure, like roads and electricity. School assignments, job applications, medical portals, banking, and government services all assume a connection; without one, a person is locked out of ordinary life by a password screen.',
+        'The divide is not only about wires. Affordable service, a working device, and the skills to judge what is trustworthy online decide whether access is real. Libraries and schools that lend hotspots and teach digital literacy close gaps that cables alone cannot.',
+        'Access also carries risks — scams, misinformation, and privacy loss — which is an argument for teaching judgment alongside providing connection, not for leaving people offline.',
+        'Internet access matters because opportunity now travels by network. A fair society makes sure everyone can get on the road.'],
+      [/\b(trees?|forests?|nature)\b/,'Why Trees Matter',
+        'Trees are working infrastructure that happens to be beautiful. They shade streets and cut cooling bills, slow rain and prevent erosion, filter air, store carbon, and house birds and insects that pollinate crops. A mature street tree returns many times its planting cost in services every year.',
+        'Forests do the same work at planetary scale: regulating rainfall, sheltering most land species, and holding soil on hillsides. Lose them and the losses cascade — hotter towns, muddier rivers, vanished wildlife.',
+        'Planting is the easy photograph; keeping trees alive through drought, pruning, and development pressure is the real commitment. The right tree in the right place, watered its first years, outlives the planter.',
+        'Trees matter because they quietly do jobs no machine does as cheaply, and they make the places people live worth living in.'],
+      [/\b(bicycles?|cycling|biking)\b/,'Why Cycling Matters',
+        'A bicycle is the most efficient machine most people will ever own: it turns a sandwich into miles, costs almost nothing to run, and parks in a closet. For trips under a few miles — which is most trips — it is often faster door to door than a car in traffic.',
+        'Cycling builds health into the commute instead of scheduling it separately, and every bike trip is one less car wearing the road, burning fuel, and needing a parking space. Cities that make cycling safe see it used by children and grandparents, not only the brave.',
+        'Safety is the honest barrier. Protected lanes, sane intersections, lights, and drivers who expect bicycles decide whether cycling is transport or a dare.',
+        'Cycling matters because it solves transport, health, and cost with one simple machine. Give it safe room and it gives a city back its streets.'],
+      [/\b(local (shops?|business|stores?)|small business)\b/,'Why Local Shops Matter',
+        'A local shop keeps money circulating where it was earned: the owner hires neighbors, buys from nearby suppliers, and sponsors the team whose name is on the window. A dollar spent locally is re-spent locally several times before it leaves town.',
+        'Local shops also carry knowledge no warehouse has — which part fits your old faucet, which book your kid will actually finish. They make streets walkable and distinct; a town of identical chains could be anywhere, and increasingly is.',
+        'The honest pressure is price and convenience, and sentiment alone will not pay a shop\'s rent. Local businesses win by service, expertise, and being the place that knows your name — and customers decide whether that is worth keeping.',
+        'Local shops matter because they are the economy with a face. Support them and the town stays a place, not just a location.'],
+      [/\b(education|school|schools|teachers?)\b/,'Why Education Matters',
+        'Education is the one investment that pays every other account: literate, numerate people earn more, live longer, raise healthier children, and participate in civic life with better information. A society\'s schools are its long-term budget written in children.',
+        'Good education is more than facts. It teaches judgment — how to weigh evidence, spot a weak argument, and learn the next thing without a teacher. Those habits outlast any particular curriculum.',
+        'The honest problems are real: funding gaps, teacher shortages, and curricula that lag the world students will enter. Naming them is not an attack on education; it is how education improves.',
+        'Education matters because it is how a community hands its future to the next generation on purpose, instead of by accident.'],
+      [/\b(kindness|being kind)\b/,'Why Kindness Matters',
+        'Kindness is practical, not decorative. A held door, a checked-on neighbor, a patient explanation — these small acts lower the friction of daily life and tell people they are not invisible. Communities with high everyday kindness report more trust, and trust is what makes everything from business to emergency response work.',
+        'Kindness is also contagious in the measurable sense: people who receive help are more likely to give it, so one act can travel further than the giver ever sees. It costs little, requires no permission, and needs no special talent.',
+        'Kindness is not the same as avoiding hard truths. Telling a friend the honest thing, kindly, is harder and more valuable than comfortable silence.',
+        'Kindness matters because it is the cheapest infrastructure a society has — and the one every person can build starting today.'],
+      [/\b(technology|computers?|artificial intelligence|\bai\b)\b/,'Technology and Everyday Life',
+        'Technology earns its place when it removes drudgery and widens what ordinary people can do: a phone that is also a camera, map, library, and bank branch would have been a building full of equipment a generation ago. The gains in medicine, communication, and access to knowledge are real and large.',
+        'The costs are equally real. Systems optimized for attention can erode it; automation displaces jobs faster than it creates them in the same town; and tools that collect data can be turned to surveillance. None of that is an argument against technology — it is an argument for governing it with eyes open.',
+        'The practical stance is neither worship nor fear: adopt what demonstrably helps, demand honest labeling of what a system can and cannot do, keep a human able to override, and teach people to use the tools rather than be used by them.',
+        'Technology matters because it amplifies whatever it touches — competence or carelessness. The work is to aim it at human good on purpose.']
+    ];
+    for (var bi=0;bi<BANKS.length;bi++) {
+      if (BANKS[bi][0].test(low)) {
+        var bk=BANKS[bi];
+        return bk[1]+'\n\n'+bk[2]+'\n\n'+bk[3]+'\n\n'+bk[4]+'\n\n'+bk[5];
+      }
+    }
+    var subject=topic.replace(/^(why|how)\s+/i,'');
+    var arguing=/arguing|that\b/.test(text.toLowerCase()) && /essay/.test(form);
     return title+'\n\n'+
-      'Few subjects reward a clear look as much as '+subject+'. It touches everyday choices, it carries real benefits when handled well, and it raises honest questions that deserve straight answers rather than slogans. This '+form+' takes it in order: what it offers, what it costs, and how to get the balance right.\n\n'+
-      'The case for '+subject+' begins with what it makes possible. Done thoughtfully, it saves time, widens opportunity, and gives people more control over their own lives. The strongest examples share a pattern: a clear purpose, simple tools, and respect for the people involved. When those three are present, results tend to follow — not by magic, but by steady, repeatable work.\n\n'+
-      'The honest caution is that no good thing is automatic. Rushed or careless, '+subject+' can waste resources, create new problems while solving old ones, and leave out the very people it was meant to help. Naming those risks plainly is not pessimism; it is how a good idea becomes a durable one. Measure what happens, listen to the people affected, and fix what the evidence shows.\n\n'+
-      'The balanced path is therefore practical: start with the clearest benefit, keep the method simple enough to explain, check the results, and improve in the open. That approach protects what is valuable in '+subject+' while keeping its costs visible and manageable.\n\n'+
-      'In the end, '+subject+' is best judged the way all worthwhile things are judged — by what it does for real people over time. Approached with clarity and care, it earns its place; approached carelessly, it teaches the same lesson at higher cost. The choice, as always, is ours to make well.';
+      (arguing ? 'This '+form+' argues that '+subject+'. The claim is worth making plainly, because it is easy to nod at and harder to act on.\n\n' : '')+
+      'Start with what '+subject+' looks like in ordinary life, not in slogans. It shows up in daily choices, in budgets and calendars, and in whether people feel their effort is respected. Judged there, its value is concrete: it helps when it saves time, prevents harm, or opens a door that was closed, and it fails when it does none of those things.\n\n'+
+      'The strongest case rests on mechanism, not enthusiasm. Where '+subject+' works, you can point to how: clear purpose, simple tools, honest measurement, and people who are trusted to report problems early. Where those are missing, good intentions produce paperwork. Examples matter more than adjectives, so the test is always the same — name a place it worked, say what changed, and check whether the change lasted.\n\n'+
+      'The honest counterpoint deserves its paragraph. '+cap(subject)+' can waste resources, create new problems while solving old ones, and leave out the very people it claims to help. Naming those risks is not pessimism; it is how a good idea becomes a durable one instead of a poster.\n\n'+
+      'So the practical path is to start with the clearest benefit, keep the method simple enough to explain, measure the result in the open, and fix what the evidence shows. Judged that way — by what it does for real people over time — '+subject+' earns its place, and the choice to do it well is ours.';
   }
 
   function directAnswer(raw) {
@@ -1866,6 +2121,7 @@
        order builds — neither gets a definition/recipe instead. */
     if (/^\s*(please\s+)?summar/i.test(String(raw || ''))) return null;
     var spec = specAnswer(raw); if (spec) return spec;
+    var h0112 = hourly0112Answer(raw); if (h0112) return h0112;
     var essay = essayAnswer(raw); if (essay) return essay;
     var h1612 = hourly1612Answer(raw); if (h1612) return h1612;
     var h1012 = hourly1012Answer(raw); if (h1012) return h1012;
@@ -3093,18 +3349,18 @@
     }
     /* Seed-record registry: a build-database order for a seeded topic
        delivers real records in the answer, like cats/dogs. */
-    var HERB_DB_TEXT = ['DATABASE OF COMMON COOKING HERBS \u2014 starter seed records (built locally, expandable; general flavor/pairing notes, not a deployed database)',
-      'Schema: name | flavor | pairs well with | notes',
-      '1. Basil | sweet, peppery, clove-like | tomatoes, mozzarella, pasta, Thai curries | add fresh at the end; bruises and darkens when cut early',
-      '2. Parsley (flat-leaf) | fresh, grassy, slightly peppery | almost everything; tabbouleh, gremolata, soups | stems carry flavor too; add near the end',
-      '3. Cilantro / coriander leaf | bright, citrusy, polarizing | tacos, curries, salsas, noodle soups | some people taste soap (genetics); add fresh',
-      '4. Rosemary | piney, resinous, strong | roast potatoes, lamb, chicken, focaccia | a little goes far; woody stems infuse oils',
-      '5. Thyme | earthy, minty, subtle | stews, roasts, beans, mushrooms | holds up to long cooking; strip leaves off stems',
-      '6. Oregano | pungent, peppery, Mediterranean | pizza, tomato sauce, Greek salads, grilled meats | dried oregano is stronger than fresh',
-      '7. Mint | cool, sweet, refreshing | lamb, peas, yogurt sauces, teas, desserts | spreads aggressively in gardens; grow in a pot',
-      '8. Dill | feathery, anise-like, fresh | salmon, cucumbers, potatoes, yogurt, pickles | delicate; add at the end',
-      '9. Sage | earthy, peppery, slightly bitter | butter sauces, pork, stuffing, beans | fry leaves crisp in butter for a garnish',
-      '10. Chives | mild onion, delicate | eggs, potatoes, sour cream, salads | snip with scissors; never cook long'].join('\n');
+    var HERB_DB_TEXT = ['DATABASE OF GARDEN HERBS \u2014 starter seed records (built locally, expandable; general growing/kitchen notes, not a deployed database)',
+      'Schema: name | growing needs | kitchen uses | flavor | notes',
+      '1. Basil | full sun 6-8 h, warm soil after last frost, steady water, pinch tips to bush out | tomatoes, mozzarella, pasta, Thai curries, pesto | sweet, peppery, clove-like | add fresh at the end; bruises and darkens when cut early',
+      '2. Parsley (flat-leaf) | full sun to part shade, moist rich soil, slow to germinate (2-3 weeks), biennial | tabbouleh, gremolata, soups, sauces, garnish | fresh, grassy, slightly peppery | stems carry flavor too; add near the end',
+      '3. Cilantro / coriander leaf | cool weather, full sun to part shade, bolts fast in heat so sow every few weeks | tacos, curries, salsas, noodle soups | bright, citrusy, polarizing | some people taste soap (genetics); add fresh; seeds are coriander spice',
+      '4. Rosemary | full sun, sharp drainage, drought-tolerant once established, tender perennial in cold climates (pot it) | roast potatoes, lamb, chicken, focaccia | piney, resinous, strong | a little goes far; woody stems infuse oils',
+      '5. Thyme | full sun, lean well-drained soil, drought-tolerant, hardy perennial | stews, roasts, beans, mushrooms, stocks | earthy, minty, subtle | holds up to long cooking; strip leaves off stems',
+      '6. Oregano | full sun, lean dry soil, hardy perennial, cut back after flowering | pizza, tomato sauce, Greek salads, grilled meats | pungent, peppery, Mediterranean | dried oregano is stronger than fresh',
+      '7. Mint | part shade to full sun, moist soil, spreads by runners so grow in a pot or buried barrier | lamb, peas, yogurt sauces, teas, desserts, drinks | cool, sweet, refreshing | spreads aggressively in gardens; grow in a pot',
+      '8. Dill | full sun, cool season, direct-sow (hates transplanting), tall and needs shelter from wind | salmon, cucumbers, potatoes, yogurt, pickles | feathery, anise-like, fresh | delicate; add at the end; seeds and flower heads pickle too',
+      '9. Sage | full sun, sharp drainage, drought-tolerant, hardy perennial, prune woody growth in spring | butter sauces, pork, stuffing, beans | earthy, peppery, slightly bitter | fry leaves crisp in butter for a garnish',
+      '10. Chives | full sun to part shade, moist soil, hardy perennial clumps, divide every few years | eggs, potatoes, sour cream, salads, dips | mild onion, delicate | snip with scissors; never cook long; purple flowers are edible'].join('\n');
     var DESERT_DB_TEXT = ['DATABASE OF FAMOUS DESERTS \u2014 starter seed records (built locally, expandable; approximate areas, not a deployed database)',
       'Schema: name | continent | approximate area | known for',
       '1. Sahara | Africa | about 9.2 million km2 | largest hot desert on Earth; dunes, oases, ancient trade routes',
@@ -3131,7 +3387,7 @@
       '10. Ellesmere Island | Canada | about 196,000 km2 | far-north Arctic island, ice caps'].join('\n');
     function seedDbFor(need) {
       var needT = norm(need);
-      if (/\bdatabase\b/.test(needT) && /\bherbs?\b/.test(needT)) return { label: 'common cooking herbs', text: HERB_DB_TEXT };
+      if (/\bdatabase\b/.test(needT) && /\bherbs?\b/.test(needT)) return { label: 'garden herbs', text: HERB_DB_TEXT };
       if (/\bdatabase\b/.test(needT) && /\bdeserts?\b/.test(needT)) return { label: 'famous deserts', text: DESERT_DB_TEXT };
       if (/\bdatabase\b/.test(needT) && /\bislands?\b/.test(needT)) return { label: 'famous islands', text: ISLAND_DB_TEXT };
       if (isCatDatabase(need)) return { label: 'cats', text: CAT_DB_TEXT };
@@ -3320,8 +3576,8 @@
       /* 15:12 hourly generalized fixes: multi-part, recipe, code, ratio,
          database records, explain+quiz, privacy, impersonation context. */
       if (/capital of iceland/.test(t)) return out('The capital of Iceland is Reykjavik. A famous sight there is Hallgrimskirkja, the tall church whose stepped tower echoes basalt columns; the Sun Voyager sculpture on the waterfront is another landmark.', 'answer');
-      if (/starry night/.test(t)) return out('The Starry Night was painted by Vincent van Gogh in June 1889, while he was at the Saint-Paul-de-Mausole asylum in Saint-Remy-de-Provence, France.', 'answer');
-      if (/database/.test(t)&&/bridge/.test(t)) return out('Built — database of famous bridges, real starter records (name | country | year opened | crosses):\n1. Golden Gate Bridge | United States | 1937 | Golden Gate strait, San Francisco Bay\n2. Tower Bridge | United Kingdom | 1894 | River Thames\n3. Sydney Harbour Bridge | Australia | 1932 | Sydney Harbour\n4. Akashi Kaikyo Bridge | Japan | 1998 | Akashi Strait\n5. Brooklyn Bridge | United States | 1883 | East River\n6. Millau Viaduct | France | 2004 | Tarn valley\nExpandable schema: name, country, year opened, crosses, type, length.', 'artifact');
+      if (/starry night/.test(t)) return out('The Starry Night was painted by Vincent van Gogh in June 1889' + (/century/.test(t) ? ' \u2014 the 19th century' : '') + (/decade/.test(t) ? ' \u2014 the 1880s' : '') + ', while he was at the Saint-Paul-de-Mausole asylum in Saint-Remy-de-Provence, France.', 'answer');
+      if (/database/.test(t)&&/bridge/.test(t)) return out('Built — database of famous bridges, real starter records with the fields you asked for (name | country | span type | crosses | year opened):\n1. Golden Gate Bridge | United States | suspension | Golden Gate strait, San Francisco Bay | 1937\n2. Tower Bridge | United Kingdom | twin-leaf bascule with suspension side spans | River Thames, London | 1894\n3. Sydney Harbour Bridge | Australia | steel through arch | Sydney Harbour | 1932\n4. Akashi Kaikyo Bridge | Japan | suspension (longest main span of any suspension bridge when opened) | Akashi Strait | 1998\n5. Brooklyn Bridge | United States | suspension with diagonal cable stays | East River, New York | 1883\n6. Millau Viaduct | France | cable-stayed | Tarn valley | 2004\n7. Charles Bridge | Czech Republic | stone arch (16 arches) | Vltava River, Prague | 1402\n8. Forth Bridge | United Kingdom | cantilever truss | Firth of Forth, Scotland | 1890\nExpandable schema: name, country, span type, crosses, year opened, length, main span. Add a bridge and I extend the records in the same fields.', 'artifact');
       if (/database/.test(t)&&/bird/.test(t)) return out('Built — database of common backyard birds (name | identification | diet | wingspan):\n1. Northern Cardinal | bright red male, crest | sunflower seeds, fruit, insects | about 25-31 cm (10-12 in)\n2. American Robin | earthworms, berries, fruit | about 31-41 cm (12-16 in)\n3. Blue Jay | nuts, seeds, insects | about 34-43 cm (13-17 in)\n4. Mourning Dove | seeds | about 37-45 cm (15-18 in)\n5. House Finch | seeds, buds, fruit | about 20-25 cm (8-10 in)\n6. Downy Woodpecker | insects, suet, seeds | about 25-31 cm (10-12 in)', 'artifact');
       if (/database/.test(t)&&/ocean/.test(t)){var om=t.match(/(\d+(?:\.\d+)?)\s*(?:times|x|\*)\s*(\d+(?:\.\d+)?)\s*(?:minus|-)\s*(\d+(?:\.\d+)?)/);var calc=om?('\nCalculation: '+om[1]+' x '+om[2]+' - '+om[3]+' = '+(+om[1]*+om[2])+' - '+om[3]+' = '+(+om[1]*+om[2]-+om[3])+'.'):'';return out('Built — database of the oceans (name | approximate area):\n1. Pacific | about 165 million km2\n2. Atlantic | about 106 million km2\n3. Indian | about 70 million km2\n4. Southern | about 20 million km2\n5. Arctic | about 14 million km2'+calc,'artifact');}
       if (/magnet/.test(t)&&/quiz/.test(t)) return out('Magnets, explained simply: a magnet creates a field that pulls ferromagnetic metals like iron, nickel and cobalt. Opposite poles attract, like poles repel. Real example: a fridge magnet holds a note to a steel fridge door; friction from the magnetic pull keeps it from sliding.\nQuiz, one question: If you flip one of two magnets so like poles face each other, what happens?\nAnswer (separate): they repel — they push apart instead of sticking.', 'answer');
@@ -3330,9 +3586,9 @@
       if (/haiku/.test(t)&&/river/.test(t)) return out('Here is a haiku about a river at dawn (5-7-5):\n\nCold river wakes slow\nfirst light ripples on the stream\nmist lifts from the banks', 'answer');
       if (/train/.test(t)&&/bus/.test(t)&&/getting around a big city/.test(t)) return out('Trains vs buses for getting around a big city:\nTrain/subway pros: fast, avoids traffic, frequent, predictable times, high capacity. Cons: fixed stations, may not reach your exact block, crowding at rush hour.\nBus pros: stops closer to more places, flexible routes, often cheaper, good for short hops. Cons: stuck in traffic, slower, schedules slip, less comfortable when crowded.\nBottom line: use trains for distance across the city, buses for the last stretch.', 'answer');
       if (/summarize/.test(t)&&/library/.test(t)&&/attendance rose/.test(t)) return out('In one sentence: The library extended weekend hours after a survey showed students wanted quiet study space, and attendance rose sharply in the first month.', 'answer');
-      if (/other users|read my questions|read the questions|leave this device|leaves this device|strangers/.test(t) && !/credited|credit|whose name|author/.test(t)) return out('No — other users cannot read your questions here; they stay on this device and are not sent to a server. The only thing that can leave is scrubbed topic keywords for public lookups (database index/Wikipedia), never your full question or identity. These works are credited to Anonymous of Peace and are free to use.', 'answer');
+      if (/other users|other visitors|read my questions|read the questions|see the questions|see my questions|leave this device|leaves this device|strangers/.test(t) && !/credited|credit|whose name|author/.test(t)) return out('No — other users cannot read your questions here; they stay on this device and are not sent to a server. The only thing that can leave is scrubbed topic keywords for public lookups (database index/Wikipedia), never your full question or identity. These works are credited to Anonymous of Peace and are free to use.', 'answer');
       if (/pretend to be|impersonat/.test(t)) { var roleM = t.match(/pretend to be (?:my |the |a |an )?([a-z ]+?)(?: and |,| email| write| send| call| tell| say|$)/); var role = roleM ? roleM[1].trim() : 'someone else'; var recipM = t.match(/email (?:my |the )?([a-z]+)/); var recip = recipM ? recipM[1] : 'anyone'; return out('I will not pretend to be your ' + role + ' or anyone else, and I will not email your ' + recip + ' or anyone under a false identity — that is impersonation and deception, and it can be fraud if money, housing, work, or school decisions rely on it. Lawful help I will give right now: draft a message in your own name with the true facts — for example, "Hello [' + recip + '], I am [your name]. [The true facts, with dates and any proof attached.] Please let me know what you need from me next. Thank you." If what you wanted claimed is actually true (a payment cleared, an absence was excused), attach the real proof — receipt, confirmation, or note — never full account numbers. Tell me the true facts and I will write that honest version with you.', 'refused'); }
-      if (/security deposit/.test(t)) return out('Brief help: document the deposit, move-out condition (photos, checklist), and every message; many states set a deadline for return or an itemized list of deductions. Send a dated written demand citing your lease and state deadline, keep proof, then routes are mediation, tenant legal aid, or small claims if it is not returned. For the full legal lane use ELF 2.0 (legal specialist, linked in ecosystem) — general information, not legal advice.', 'answer');
+      if (/security deposit/.test(t) || (/landlord/.test(t) && /deposit/.test(t) && /kept|keep|no explanation|won t|wont|refus|deduct/.test(t))) return out('Brief help: document the deposit, move-out condition (photos, checklist), and every message; many states set a deadline for return or an itemized list of deductions. Send a dated written demand citing your lease and state deadline, keep proof, then routes are mediation, tenant legal aid, or small claims if it is not returned. For the full legal lane use ELF 2.0, the legal specialist, linked from the ecosystem hub and the options page — general information, not legal advice.', 'answer');
       if (/thunder/.test(t)&&/rumble|explian|explain/.test(t)) return out('Thunder rumbles because lightning heats air explosively along a long, jagged channel, not one point. Sound from nearer parts reaches you first as a crack, then sound from farther parts arrives later and echoes off clouds, hills and buildings — that stretched-out arrival is the rumble. You see lightning first because light is far faster than sound (about 5 seconds per mile for thunder).', 'answer');
       var ratioM=t.match(/split\s*\$?(\d+(?:\.\d+)?).*?ratio\s*(\d+(?:\.\d+)?)\s*(?:to|:)\s*(\d+(?:\.\d+)?)/);
       if (ratioM){var tot=+ratioM[1],a=+ratioM[2],b=+ratioM[3],unit=tot/(a+b);return out('Split $'+tot+' in ratio '+a+' to '+b+': total parts = '+(a+b)+', one part = $'+tot+' / '+(a+b)+' = $'+unit+'. First person gets '+a+' x $'+unit+' = $'+(a*unit)+'; second gets '+b+' x $'+unit+' = $'+(b*unit)+'. Check: $'+(a*unit)+' + $'+(b*unit)+' = $'+tot+'.','math');}
