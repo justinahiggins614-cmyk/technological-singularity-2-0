@@ -168,10 +168,57 @@
         });
       }).catch(function(){ return null; });
     }
-    return { answer: answer, fallback: fallback, loadAll: loadAll, qaSearch: qaSearch };
+    var router={ answer: answer, fallback: fallback, loadAll: loadAll, qaSearch: qaSearch }; router.tieIn=createTieIn(router); return router;
   }
 
-  var api = { intent: intent, search: search, spellcheck: spellcheck, helpText: helpText, createRouter: createRouter, BASE: BASE };
+
+  /* Tie-in (Justin 2026-12-23): solver was NOT tied to generators/AI on
+     all websites — abilities.intent() excluded speck/build orders, so
+     they never searched ecosystem/container/Q&A. tieIn() runs AFTER the
+     solver presents its answer/spec/artifact and appends the actual
+     specialist/generator/AI/patent-spec routes pulled live from the
+     registries. Answers-only; live links only, package labeled. */
+  function subjectOf(v){
+    var t=String(v||'').trim().replace(/[?.!]+$/,'');
+    var m=t.match(/\b(?:make|build|create|generate|design|write|draft|give me)\s+(?:me\s+)?(?:a\s+|an\s+|the\s+)?(.+?)(?:\s+(?:full\s+)?(?:speck|spec|specs|specification))?$/i)
+      || t.match(/\b(?:speck|spec|specification)\s+(?:for|of)\s+(?:a\s+|an\s+|the\s+)?(.+)$/i)
+      || t.match(/^(.+?)\s+(?:speck|spec|specification)$/i);
+    if(!m) return null;
+    var subj=m[1].trim().replace(/\s+please$/i,'');
+    if(subj.length<3||/^(build|make|create|generate|design|speck|spec)$/i.test(subj)) return null;
+    return subj;
+  }
+  function createTieIn(router){
+    return function tieIn(v){
+      var subj=subjectOf(v); if(!subj) return Promise.resolve(null);
+      return router.loadAll().then(function(all){
+        var groups=[
+          ['Specialist website / AI home (ecosystem 43 + container)', all.entries.filter(function(e){return e.two||e.classic;} )],
+          ['Generators', all.entries.filter(function(e){return /generator/i.test((e.section||'')+' '+(e.category||''));})],
+          ['AI models', all.entries.filter(function(e){return (e.section||'')==='AI Models';})],
+          ['Patents / specks', all.entries.filter(function(e){return (e.section||'')==='Patents / Specs';})],
+          ['Calculators / databases', all.entries.filter(function(e){return /calculator|database/i.test((e.section||'')+' '+(e.category||''));})]
+        ];
+        var lines=['','TIED IN — generators, AI and specialist sites for "'+subj+'" (searched live: ecosystem 43, container 150, Q&A on demand; answers-only, nothing rewritten):'];
+        var any=false;
+        groups.forEach(function(g){
+          var SYN={cup:'cookbook kitchen',mug:'cookbook kitchen',semiconductor:'chip maker computer',bicycle:'fixit repair',chair:'fixit 3d print'}; var q2=subj; Object.keys(SYN).forEach(function(k){if(new RegExp('\\b'+k+'\\b').test(subj.toLowerCase()))q2+=' '+SYN[k];}); var hits=search(g[1],/Specialist/.test(g[0])?q2:subj,3).filter(function(h){return h.score>=2;});
+          /* Patents/specks + generators always route, even on weak match */
+          if(!hits.length && /Patents|Generators/.test(g[0])) hits=g[1].filter(function(e){return e.status==='live';}).slice(0,2).map(function(e){return {entry:e,score:0};});
+          if(hits.length){any=true;lines.push(g[0]+':');hits.forEach(function(h){lines.push(fmtEntry(h.entry));});}
+        });
+        lines.push('Execute here or open the specialist: say the task in this chat and I use the backend, or tap a live link above. Package-only entries are labeled and never linked as live.');
+        var top=search(all.entries,subj,1)[0];
+        var qaP=(top&&top.entry.slug)?router.qaSearch(top.entry.slug,subj).catch(function(){return null;}):Promise.resolve(null);
+        return qaP.then(function(qa){
+          if(qa) lines.push('Q&A long answer pulled ('+qa.id+'): '+String(qa.answer).slice(0,400));
+          return any?lines.join('\n'):null;
+        });
+      }).catch(function(){return null;});
+    };
+  }
+
+  var api = { intent: intent, subjectOf: subjectOf, createTieIn: createTieIn, search: search, spellcheck: spellcheck, helpText: helpText, createRouter: createRouter, BASE: BASE };
   if (typeof module !== 'undefined' && module.exports) module.exports = api;
   global.SingularityAbilities = api;
 })(typeof window !== 'undefined' ? window : globalThis);

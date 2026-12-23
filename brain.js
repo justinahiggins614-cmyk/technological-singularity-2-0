@@ -315,10 +315,10 @@
       || text.match(/^(.+?)\s+(?:full\s+)?(?:speck|spec|specs|specification|specifications)$/i);
     if(!m) return null;
     var subject=m[1].trim().replace(/^(?:a|an|the)\s+/i,'').replace(/\s+please$/i,'');
-    if(subject.length<2||/^(?:it|that|this)$/i.test(subject)) return null;
+    if(subject.length<2||/^(?:it|that|this|make|build|create|generate|design|write|draft|speck|spec|specs|specification)$/i.test(subject)) return null;
     return subject;
   }
-  function specAnswer(raw){
+  function specAnswerCore(raw){
     var subject=specSubject(raw); if(!subject) return null;
     var low=subject.toLowerCase(), title=subject.replace(/\b\w/g,function(c){return c.toUpperCase();});
     var head='FULL SPECIFICATION — '+title+'\n("speck" read as spec; your order is the yes, so here is the complete spec, not a database list. Defaults below are stated assumptions — tell me any change and I revise the spec.)\n';
@@ -335,6 +335,7 @@
 '10. Quality tests (acceptance): capacity measured 350 +/-15 ml usable; leak test filled 24 h, no seep; handle pull test 5 kg for 1 minute, no crack; drop test is NOT required to survive concrete — honest limit: ceramic breaks if dropped; glaze inspected under bright light, no pinholes/crazing; 10 sample cups per batch measured against section 3.\n'+
 '11. Packaging/maintenance: individual padded box or 4-pack with dividers; care: wash before first use, avoid sudden cold-to-boiling shock, retire if chipped/cracked.\n'+
 '12. Variants to order: espresso 90 ml, standard 350 ml (this spec), large 500 ml; with/without handle; stoneware/glass/steel; color and logo placement.\n'+
+'Circuits: none — passive ceramic, no electronics. Sizes: espresso 90 ml / standard 350 ml / large 500 ml (section 12). Build directions: section 8 manufacturing, step by step.\n'+
 'Open choices I set by default: 350 ml stoneware with handle. Say a size, material, color, or logo and I will issue the revised full spec.';
     if(/\b(chair|stool|bench|seat)\b/.test(low)) return head+
 '\n1. Purpose: a standard adult dining/desk chair for one person, indoor home/office use, comfortable for 2 hours of sitting, movable by one hand.\n'+
@@ -362,18 +363,45 @@
 '9. Safety/honesty: no fake cloud/AI claims, no invented user data, delete asks once or offers undo, destructive clear-all is separate from clear-session.\n'+
 '10. Variants: notes-only, task-only, shared/family (needs accounts — labeled, not default), desktop-wide layout; each variant states what changes.\n'+
 'Open choices I set by default: personal organizer, on-device only, phone-first. Tell me the users, main job, and any must-have feature and I will re-issue the full spec tightened to them.';
+    if(/semiconductor/.test(low)&&/substitut|alternative|replacement/.test(low)) return head+
+'\n1. Purpose: do the semiconductor job — switching and amplifying signals — without a semiconductor, for a named use (power switching, audio/RF amplification, memory, sensing, or logic). Honest headline: no drop-in substitute for a modern chip exists; each option below replaces one part of the job with a real limit.\n'+
+'2. Options (real, with limits):\n'+SEMICONDUCTOR_SUBSTITUTES.map(function(o,i){return '   '+(i+1)+'. '+o[0]+' — replaces: '+o[1]+'. Limit: '+o[2]+'.';}).join('\n')+'\n'+
+'3. Selection rule: pick by job, not hype — relays/tubes for power and RF, MRAM/spintronics for memory, photonics for links, organics for flexible sensing, fluidics where electronics cannot survive. Density/speed/cost of silicon logic is not matched by any of them today.\n'+
+'4. Build spec for the chosen option: state voltage/current or signal levels, switching speed needed, size/heat budget, lifetime/cycles, and interface to the rest of the system before building; prototype one stage, measure it, then scale.\n'+
+'5. Tests (acceptance): switching/amplification measured against the stated levels, heat and power measured, lifetime cycles counted, failure mode recorded honestly; never claim chip equivalence the measurements do not show.\n'+
+'6. Variants: one speck per option above on request — say "vacuum tube speck", "relay logic speck", or "photonic computing speck" and that full spec is issued.\n'+
+'Open choice I set by default: none — tell me the job (switch, amplify, remember, sense, compute) and I issue the build spec for the best-fit option.';
     return head+
-'\n1. Purpose: what the '+subject+' is for, who uses it, and where (home, work, outdoors, travel).\n'+
-'2. Size/capacity: overall dimensions, weight, and capacity/load stated in metric and imperial, with tolerances; sized for its main job, not oversized.\n'+
-'3. Materials/components: main material chosen for strength, safety, cost, and repair; every component listed with quantity; no toxic or unsafe material where it contacts people/food/skin.\n'+
-'4. Design/features: shape, grip/controls, moving parts, finish, colors; every feature must serve the purpose in section 1.\n'+
-'5. Performance: what it must do, how fast/strong/long, operating temperature/environment limits stated honestly.\n'+
-'6. Manufacturing/build: step-by-step build order, tools needed, joining/fastening method, finishing; a skilled maker can build it from this spec alone.\n'+
-'7. Safety/compliance: sharp edges, heat, electrical, load, and child-safety risks addressed; applicable standards for the market named before sale.\n'+
-'8. Quality tests (acceptance): dimensions measured, function tested under load/use, durability cycles, failure limits stated honestly; batch samples checked.\n'+
-'9. Packaging/maintenance: packing protection, care/cleaning, spare parts, repair path, expected service life.\n'+
-'10. Variants: small/standard/large and material options, each labeled with what changes.\n'+
-'Default acceptance numbers until you change them: dimensions within +/-2 mm or +/-1% (whichever is larger), rated load/capacity proof-tested at 1.5x rating, 10 sample units measured, failure limit stated honestly. Tell me size, material, use, or budget and I will revise the full spec with exact numbers for the '+subject+'.';
+'\n1. Purpose (default, revisable): one standard '+subject+' for one user, everyday indoor/outdoor use as applicable, built to do its main job reliably, safely, and repairably — not a display model. If your use differs, say it and this spec is re-issued for that use.\n'+
+'2. Size/capacity (default envelope): sized to the human hand/body and its main job; overall dimensions, weight, and rated capacity/load are recorded on the build sheet in metric and imperial before manufacture, tolerance +/-2 mm or +/-1% (whichever larger), rated load proof-tested at 1.5x rating. No dimension is claimed until measured on the first article.\n'+
+'3. Materials/components (bill of materials): main body material chosen for strength, safety, cost, and repair (wood/metal/food-safe polymer/ceramic as the job requires); every component listed with quantity, fastener type, and finish; no toxic material where it contacts people, food, or skin; replaceable wear parts named.\n'+
+'4. Design/features: shape follows purpose; grip/controls reachable one-handed where applicable; moving parts guarded; all exposed edges eased (no sharp edge); finish durable and cleanable; color/marking does not flake into use.\n'+
+'5. Performance: does its main job at rated capacity repeatedly without loosening, leaking, overheating, or breaking; operating environment and honest failure limit stated on the label.\n'+
+'6. Manufacturing/build: measure and mark, cut/form parts to the build sheet, join with the named fasteners/joints (no staples/glue as primary structure where load matters), assemble, finish, cure/dry fully, inspect every unit; a skilled maker can build it from this spec plus the recorded build-sheet dimensions.\n'+
+'7. Safety/compliance: sharp-edge, heat, electrical, load, stability, and child-safety risks checked; applicable standards for the market named before any sale; never label a rating above the proof test.\n'+
+'8. Quality tests (acceptance): 10 sample units measured against section 2; function tested at rated capacity; 1.5x proof load where load applies; durability cycles for moving/wear parts; failure limit recorded honestly.\n'+
+'9. Packaging/maintenance: padded protection for fragile edges, care/cleaning instructions, spare wear parts, repair path, expected service life stated.\n'+
+'10. Variants: small/standard/large and material options, each labeled with exactly what changes; a variant is a new revision of this spec, not a silent change.\n'+
+'11. Measurements: record length/width/height, weight, capacity/load, and every critical fit dimension in mm and inches on the build sheet; measure first article, then 10 samples; tolerance +/-2 mm or +/-1%.\n'+
+'12. Circuits/electronics (where applicable): if the '+subject+' uses power/signals, specify supply voltage/current, circuit blocks (input, control, output, protection), wire/connector ratings, fuse/overcurrent protection, grounding/isolation, and test points; if it has no electronics, state "no circuits — passive/mechanical" honestly, never invent a circuit.\n'+
+'13. Sizes: Small / Standard / Large table on the build sheet — each size states overall dimensions, capacity/load, weight, and what parts change; Standard is this spec until a size is ordered.\n'+
+'14. Build directions: 1) gather materials/tools from section 3, 2) measure/mark, 3) cut/form, 4) dry-fit and check section 11 measurements, 5) join/wire per sections 6/12, 6) finish, 7) run section 8 tests, 8) label rating/variant, 9) pack per section 9.\n'+
+'Open choices I set by default: standard size, one user, repairable materials. Tell me size, material, use, or budget and I revise this full spec with exact numbers for the '+subject+'.';
+  }
+  /* Present the speck WITH its network routes (Justin 2026-12-23: look in
+     files, patents and specks, and make new ones). Sync text gives the
+     original routes; the app async tie-in searches ecosystem/container/
+     Q&A live and appends the actual matches. Answers-only. */
+  function specAnswer(raw){
+    var subject=specSubject(raw); var core=specAnswerCore(raw);
+    if(!core||!subject) return core;
+    return core+'\n\nFILES, PATENTS AND SPECKS — where this lives in the network (originals, open and use):\n'+
+    '- Patent catalog (public patents, search by subject): https://justinahiggins614-cmyk.github.io/cyber-patent-catalog/\n'+
+    '- Spec catalog (Signature specks/specs, draft-ready-to-file): https://justinahiggins614-cmyk.github.io/signature-one-archive/\n'+
+    '- Wiki Leaks dossiers (speck governance/IDs): https://justinahiggins614-cmyk.github.io/jah-n-wiki-leaks/\n'+
+    '- Generators (make a new one from this speck): https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/ecosystem/signature-boundless-generators/ and Anything Maker https://justinahiggins614-cmyk.github.io/signature-anything-maker-2-0/\n'+
+    '- AI that answers on it: Signature AI https://justinahiggins614-cmyk.github.io/signature-math/v2/ai/ · Ecosystem homes https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/ecosystem/ · Container registry https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/container/\n'+
+    'New speck package: this full spec is delivered as a downloadable artifact below (pipeline panel) — generated, not deployed, until published and verified live.';
   }
 
   /* Shape math: "Triangles times circle" gets real math + a working tool,
@@ -3512,6 +3540,23 @@
             return out(expr + ' is undefined (division by zero or invalid) — no invented answer.', 'math');
           } catch (e) { return out('I could not parse "' + expr + '" as a complete expression — check the parentheses and I will run the whole thing, never a fragment.', 'math'); }
         }
+      }
+      /* Bare build verb (phone screenshot 2026-12-23: "Build" became
+         Building Build nonsense): a verb is not a subject. Ask for the
+         subject with cakewalk examples, never build the verb. */
+      if (/^(build|make|create|generate|design|speck|spec|specification)\.?$/.test(t) || /^(make|build|create|generate|design)( me)?( a| an| the)? (speck|spec|specification)\.?$/.test(t)) {
+        return out('Build what? Give me the subject and I do it cakewalk — for example: "Make cup speck" (full specification presented, with files/patents/specks routes and a downloadable new speck package), "Build a tip calculator app", "Make a chair speck", or "Build a generator for recipes". One subject is all I need; your order is the yes.', 'clarify');
+      }
+      /* Speck order presents the full spec AND delivers the new speck
+         package as a downloadable artifact. */
+      var specSubj = specSubject(raw);
+      if (specSubj) {
+        var specText2 = specAnswer(raw);
+        var specArt = buildArtifact(specSubj + ' speck');
+        specArt.title = specSubj + ' speck';
+        specArt.text = specText2 + '\n\n--- PACKAGE ---\n' + specArt.text;
+        state.topic = specSubj;
+        return out(specText2, 'artifact', { artifact: specArt });
       }
       /* direct-answer cluster first: answer before any database dump */
       var direct = directAnswer(raw);

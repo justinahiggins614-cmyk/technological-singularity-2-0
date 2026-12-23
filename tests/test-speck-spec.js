@@ -32,5 +32,13 @@ ok('app spec bypasses generic build',/speck\|spec/.test(app));
     const rr=await Brain.createBrain().replyAsync(q,{fetchFn:()=>Promise.reject(new Error('offline'))});
     ok('async '+q,/FULL SPECIFICATION/.test(rr.text)&&rr.text.length>2000);
   }
+  const bare=Brain.createBrain().reply('Build');
+  ok('bare Build clarifies, never Building Build',/Build what/.test(bare.text)&&!/Building Build/.test(bare.text));
+  const cupArt=Brain.createBrain().reply('Make cup speck');
+  ok('cup speck artifact package',!!cupArt.artifact&&/350 ml/.test(cupArt.artifact.text));
+  ok('cup speck patents/specks routes',/cyber-patent-catalog/.test(cupArt.text)&&/signature-one-archive/.test(cupArt.text));
+  const semi=Brain.createBrain().reply('Make semiconductor substitute speck');
+  ok('semiconductor substitute speck presented',/FULL SPECIFICATION/.test(semi.text)&&/Vacuum tubes/.test(semi.text)&&/no drop-in/.test(semi.text)&&!!semi.artifact);
   console.log(`speck-spec: ${pass} pass, ${fail} fail`);process.exit(fail?1:0);
 })();
+/* 2026-12-23 phone screenshot: bare Build / speck presentation / tie-in */

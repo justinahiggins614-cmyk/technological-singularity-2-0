@@ -317,6 +317,17 @@
     if (qaPreHit) log('Q&A database hit before generic fallback: ' + qaPreHit.entry.id +
       ' score ' + qaPreHit.score.toFixed(2));
     viaAdapter.then(function (res) {
+      /* Tie solver to generators/AI/patents/specks on all websites:
+         speck/build orders present first, then actual registry routes
+         are searched and appended (answers-only). */
+      if (abilities && abilities.tieIn && window.SingularityAbilities && window.SingularityAbilities.subjectOf(v) && /\b(speck|spec|specification|build|make|create|generate|design)\b/i.test(v)) {
+        return abilities.tieIn(v).then(function (tie) {
+          if (tie) { res.text += '\n' + tie; if (res.artifact) res.artifact.text += '\n' + tie; }
+          return res;
+        }).catch(function () { return res; });
+      }
+      return res;
+    }).then(function (res) {
       if (!res.text && res.fallbackText) res.text = res.fallbackText;
       if (res.via) log('adapter via: ' + res.via + (res.note ? ' — ' + res.note : ''));
       if (res.ok === false && adapter && adapter.getMode() === 'cloud') {
