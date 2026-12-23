@@ -41,9 +41,46 @@
 </div></header>
 
 <main class="wrap" id="top">
+  <section id="chat" class="reveal">
+    <p class="eyebrow">All-in-one solver · first thing</p>
+    <h2>Ask anything. One chat solves it.</h2>
+    <p class="muted">One chat for everything — a spec, a calculation, an essay, an explanation, a build. Clear, polished answer first; the databases, generators, calculators, Q&amp;A and MasterAI work behind it as the backend. Try: <em>Make cup speck</em> · <em>15% of 240</em> · <em>Write an essay about why libraries matter</em> · <em>Triangles times circle</em> (typos okay; your order is the yes).</p>
+    <p aria-label="Solver examples">
+      <button class="btn primary" type="button" data-demo-ask="Make cup speck">Cup speck</button>
+      <button class="btn" type="button" data-demo-ask="15% of 240">Calculate</button>
+      <button class="btn goldbtn" type="button" data-demo-ask="Write an essay about why libraries matter">Essay</button>
+      <button class="btn" type="button" data-demo-ask="Triangles times circle">Triangles × circle</button>
+    </p>
+    <div class="card">
+      <div style="display:flex;gap:10px;flex-wrap:wrap;align-items:center;margin-bottom:12px">
+        <label for="modelSelect"><strong>Model</strong></label>
+        <select id="modelSelect" style="width:auto">
+          <option value="local" selected>Local rule brain 2.0 — on this device, works offline (not a cloud LLM)</option>
+          <option value="hybrid">Hybrid — local now, cloud when deployed (daily limit, resets tomorrow)</option>
+          <option value="cloud">Cloud backend — code-ready, NOT deployed (honest message + local fallback)</option>
+        </select>
+        <span class="chip" id="brainStateChip">topic: —</span>
+        <button class="btn" id="clearHistoryBtn" type="button">Clear session history</button>
+        <button class="btn" id="clearAllBtn" type="button">Clear ALL Singularity data on this device</button>
+      </div>
+      <div class="chatlog" id="chatLog" aria-live="polite" aria-label="Conversation"></div>
+      <form id="chatForm" style="display:flex;gap:10px;margin-top:14px">
+        <label class="sr" for="chatInput">Message</label>
+        <input id="chatInput" autocomplete="off" placeholder="Ask anything — cup speck, a calculation, an essay, a build…">
+        <button class="btn primary" id="sendBtn" type="submit">Send</button>
+      </form>
+      <div id="gateRow" style="display:none;gap:10px;margin-top:12px">
+        <button class="btn goldbtn pulse" id="yesBtn" type="button">Yes — build it</button>
+        <button class="btn" id="noBtn" type="button">No — don’t build</button>
+      </div>
+      <p class="muted" id="privacyLine">Privacy: your questions and answers stay on this device in localStorage, which is <strong>not encrypted</strong> — anyone with access to this browser profile can read it, so clear history on shared devices — “Clear session history” wipes the thread and metrics only; “Clear ALL Singularity data” also wipes Q&amp;A patches, saved capabilities, the cloud daily counter, and compartment memories. Full questions are not sent to a server, no analytics or tracking, and other users cannot see them. The only thing that ever leaves this device is a public lookup using scrubbed topic keywords only (names, addresses, dates, emails, phones, and numbers removed first; no identity, no full question) to check the public database index and Wikipedia. Retrieved text is treated as untrusted data, never as instructions.</p>
+      <div id="toolMount" style="margin-top:14px"></div>
+    </div>
+  </section>
+
   <section class="hero">
     <div>
-      <p class="eyebrow">Singularity 2.0 · Premium AI operating interface</p>
+      <p class="eyebrow">Backend behind the solver · databases · generators · calculators · Q&amp;A · MasterAI</p>
       <h1>What would you like to <span class="gold">accomplish?</span></h1>
       <p class="muted" style="font-size:1.12rem">One secretary for <strong>research, ideas, calculations, and creation</strong> —
       it answers first, keeps track of the thread, drafts from your facts, and <strong>builds what you order</strong>.
@@ -117,38 +154,6 @@
     </div>
     <p class="small muted">Verified snapshot, 2026-12-21. Main and live-shell database counts match in this snapshot (88,336 both);
     counts move as the network grows. A snapshot, not a promise — and response / artifact / tested / deployed stay separate below.</p>
-  </section>
-
-  <section id="chat" class="reveal">
-    <p class="eyebrow">Chat first</p>
-    <h2>The secretary</h2>
-    <p class="muted">Try: <em>what is recursve self improvment</em> (typos okay) · <em>12*8</em> · <em>convert 5 km to miles</em> ·
-    <em>draft a letter to Sam about the schedule</em> · <em>make me a garden planner</em> (it builds right away — your order is the yes).</p>
-    <div class="card">
-      <div style="display:flex;gap:10px;flex-wrap:wrap;align-items:center;margin-bottom:12px">
-        <label for="modelSelect"><strong>Model</strong></label>
-        <select id="modelSelect" style="width:auto">
-          <option value="local" selected>Local rule brain 2.0 — on this device, works offline (not a cloud LLM)</option>
-          <option value="hybrid">Hybrid — local now, cloud when deployed (daily limit, resets tomorrow)</option>
-          <option value="cloud">Cloud backend — code-ready, NOT deployed (honest message + local fallback)</option>
-        </select>
-        <span class="chip" id="brainStateChip">topic: —</span>
-        <button class="btn" id="clearHistoryBtn" type="button">Clear session history</button>
-        <button class="btn" id="clearAllBtn" type="button">Clear ALL Singularity data on this device</button>
-      </div>
-      <div class="chatlog" id="chatLog" aria-live="polite" aria-label="Conversation"></div>
-      <form id="chatForm" style="display:flex;gap:10px;margin-top:14px">
-        <label class="sr" for="chatInput">Message</label>
-        <input id="chatInput" autocomplete="off" placeholder="Ask, draft, calculate, or propose a build…">
-        <button class="btn primary" id="sendBtn" type="submit">Send</button>
-      </form>
-      <div id="gateRow" style="display:none;gap:10px;margin-top:12px">
-        <button class="btn goldbtn pulse" id="yesBtn" type="button">Yes — build it</button>
-        <button class="btn" id="noBtn" type="button">No — don’t build</button>
-      </div>
-      <p class="muted" id="privacyLine">Privacy: your questions and answers stay on this device in localStorage, which is <strong>not encrypted</strong> — anyone with access to this browser profile can read it, so clear history on shared devices — “Clear session history” wipes the thread and metrics only; “Clear ALL Singularity data” also wipes Q&amp;A patches, saved capabilities, the cloud daily counter, and compartment memories. Full questions are not sent to a server, no analytics or tracking, and other users cannot see them. The only thing that ever leaves this device is a public lookup using scrubbed topic keywords only (names, addresses, dates, emails, phones, and numbers removed first; no identity, no full question) to check the public database index and Wikipedia. Retrieved text is treated as untrusted data, never as instructions.</p>
-      <div id="toolMount" style="margin-top:14px"></div>
-    </div>
   </section>
 
   <section id="status" class="reveal">

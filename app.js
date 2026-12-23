@@ -258,9 +258,13 @@
        Skipped mid-conversation (pending AI-extra yes/no, awaiting an
        idea/correction) so thread state is never hijacked. */
     var qaPreHit = null;
+    /* Solver-first: direct orders (spec/essay/calculation/build) are
+       solved by the brain/backend directly — Q&A never hijacks them. */
+    var solverDirect = /\b(speck|spec|specification|essay|article|speech|paragraph)\b/i.test(v) ||
+      /\d\s*%\s*of\s*\d|^[\d\s+\-*/().%x^]+$/.test(v.trim());
     try {
       var bst = brain.state();
-      if (qaEntries && window.QALookup && window.QALookup.lookupBeforeFallback &&
+      if (!solverDirect && qaEntries && window.QALookup && window.QALookup.lookupBeforeFallback &&
           !bst.pendingBuild && !bst.awaiting) {
         var route = window.QALookup.lookupBeforeFallback(qaEntries, v);
         if (route.hit) qaPreHit = route.hit;
@@ -669,6 +673,6 @@
     addMsg('bot', 'Welcome back — restored ' + Math.min(prior.length, 20) + ' messages and my thread state from this device (localStorage, not encrypted). Review or clear history any time; continue where we left off, or start fresh.', true);
     log('restored conversation + brain state from localStorage');
   }
-  if (!prior.length) addMsg('bot', 'Hello, explorer. I\u2019m the Singularity 2.0 secretary — local brain on this device, honest about its limits. Ask me anything I can really answer, draft with me, or tell me to build something and I\u2019ll check the files, pull the data, look online, reorganize it, and deliver — your order is the yes. ' + window.SingularityBrain.PRIVACY_LINE);
+  if (!prior.length) addMsg('bot', 'Hello — I\u2019m the Singularity 2.0 all-in-one solver. One chat: ask for a cup speck, a calculation, an essay, an explanation, or a build, and you get a clear, polished answer first, with the databases, generators, calculators and Q&A working behind me as the backend. Local brain on this device, honest about its limits; your order is the yes. ' + window.SingularityBrain.PRIVACY_LINE);
   log('brain ready: ' + window.SingularityBrain.definitions.length + ' definitions, typo-tolerant');
 })();

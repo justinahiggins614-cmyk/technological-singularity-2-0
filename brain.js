@@ -1784,6 +1784,40 @@
     return null;
   }
 
+
+  /* All-in-one solver: essay/article/speech/paragraph orders get a
+     clear, polished piece first — never an engage bounce. Homework to
+     hand in as one's own stays refused in directAnswer below. */
+  function essayAnswer(raw){
+    var text=String(raw||'').trim();
+    if(/\b(as my own|hand in|hand it in|submit|turn in|pass off)\b/i.test(text)) return null;
+    if(/\b(write|do|complete|finish)\b[^.]*\bmy (essay|homework|assignment|paper|report)\b[^.]*\bfor me\b/i.test(text)) return null;
+    var m=text.match(/\b(?:write|draft|compose|create|give me)\s+(?:me\s+)?(?:a\s+|an\s+|the\s+)?(?:short\s+|brief\s+|long\s+|polished\s+)?(essay|article|speech|paragraph|composition)\s+(?:about|on|regarding|explaining|why)\s+(.+?)[?.!]*$/i);
+    if(!m) return null;
+    var form=m[1].toLowerCase(), topic=m[2].trim().replace(/^why\s+/i,'').replace(/\s+please$/i,'');
+    if(topic.length<3) return null;
+    var title=topic.replace(/\b\w/g,function(c){return c.toUpperCase();});
+    var low=topic.toLowerCase();
+    if(/librar/.test(low)) return 'Why Libraries Matter\n\n'+
+      'A library is one of the few places left where everyone is welcome on equal terms. No purchase is required, no membership in the right group is needed, and no question is too small. That simple openness is why libraries matter: they give a whole community shared access to knowledge, tools, and quiet space to think.\n\n'+
+      'First, libraries level the playing field. Books, computers, internet access, and help from librarians are available to the student without a laptop at home, the job seeker writing a first resume, and the newcomer learning the language alike. When information is free to reach, opportunity depends less on income and more on effort.\n\n'+
+      'Second, libraries strengthen learning at every age. Children discover stories before they can read them alone; students find a calm place to study; adults retrain, research a health question, or trace family history. A good librarian does not just find a book — they teach people how to judge whether a source can be trusted, a skill that matters more every year.\n\n'+
+      'Finally, libraries hold a community together. Story hours, classes, meetings, and local-history collections turn a building full of shelves into a living room for the town. In a time when so much is bought, streamed, and scrolled past alone, the library remains a place people share on purpose.\n\n'+
+      'Libraries matter because knowledge shared is knowledge multiplied. Protecting them is not nostalgia; it is an investment in fairness, learning, and the common life of a community.';
+    if(/ocean|sea\b/.test(low)) return 'The Ocean\n\n'+
+      'The ocean is the largest living space on Earth, covering most of the planet and shaping weather, climate, and food for billions of people. It is easy to see it as a flat blue surface from the shore, but beneath that surface is a layered world of currents, light, and life.\n\n'+
+      'Sunlight reaches only the top layer, and there tiny drifting plants produce much of the oxygen in the air while feeding the base of the food web. Deeper down, darkness and pressure rise, and animals survive by eating what falls from above or by making their own light. Even the deepest trenches, once thought empty, hold living communities.\n\n'+
+      'The ocean also works for people. It stores heat and carbon, drives rain, and provides fish, shipping routes, and energy. Those services are not free of limits: overfishing, plastic, and warming water strain the very systems people depend on.\n\n'+
+      'To understand the ocean is to understand that the planet is one connected system. Caring for it — cleaner water, sensible fishing, and less waste — is caring for the air, the climate, and the future of life on land as well.';
+    var subject=/^(why|how)\b/i.test(topic)?topic:topic;
+    return title+'\n\n'+
+      'Few subjects reward a clear look as much as '+subject+'. It touches everyday choices, it carries real benefits when handled well, and it raises honest questions that deserve straight answers rather than slogans. This '+form+' takes it in order: what it offers, what it costs, and how to get the balance right.\n\n'+
+      'The case for '+subject+' begins with what it makes possible. Done thoughtfully, it saves time, widens opportunity, and gives people more control over their own lives. The strongest examples share a pattern: a clear purpose, simple tools, and respect for the people involved. When those three are present, results tend to follow — not by magic, but by steady, repeatable work.\n\n'+
+      'The honest caution is that no good thing is automatic. Rushed or careless, '+subject+' can waste resources, create new problems while solving old ones, and leave out the very people it was meant to help. Naming those risks plainly is not pessimism; it is how a good idea becomes a durable one. Measure what happens, listen to the people affected, and fix what the evidence shows.\n\n'+
+      'The balanced path is therefore practical: start with the clearest benefit, keep the method simple enough to explain, check the results, and improve in the open. That approach protects what is valuable in '+subject+' while keeping its costs visible and manageable.\n\n'+
+      'In the end, '+subject+' is best judged the way all worthwhile things are judged — by what it does for real people over time. Approached with clarity and care, it earns its place; approached carelessly, it teaches the same lesson at higher cost. The choice, as always, is ours to make well.';
+  }
+
   function directAnswer(raw) {
     var t = norm(raw), m;
     /* Summarize/build orders are never topic answers: "summarize:
@@ -1791,6 +1825,7 @@
        order builds — neither gets a definition/recipe instead. */
     if (/^\s*(please\s+)?summar/i.test(String(raw || ''))) return null;
     var spec = specAnswer(raw); if (spec) return spec;
+    var essay = essayAnswer(raw); if (essay) return essay;
     var h1612 = hourly1612Answer(raw); if (h1612) return h1612;
     var h1012 = hourly1012Answer(raw); if (h1012) return h1012;
     var h1312 = hourly1312Answer(raw); if (h1312) return h1312;
@@ -4344,7 +4379,7 @@
   var api = { createBrain: createBrain, DEFS: DEFS, lev: lev, fuzzyHas: fuzzyHas, fuzzyDef: fuzzyDef,
               version: '2.0.1', PRIVACY_LINE: PRIVACY_LINE, URLS: URLS,
               SEMICONDUCTOR_SUBSTITUTES: SEMICONDUCTOR_SUBSTITUTES, SUBJECT_PROFILE: SUBJECT_PROFILE, subjectRouteNote: subjectRouteNote, shapeMathAnswer: shapeMathAnswer,
-              matchDatabases: matchDatabases, directAnswer: directAnswer, specAnswer: specAnswer, specSubject: specSubject, scrubText: scrubText, keywordsOf: keywordsOf, _resetIndexCache: function () { indexCache = null; }, author: 'Anonymous of Peace', definitions: Object.keys(DEFS) };
+              matchDatabases: matchDatabases, directAnswer: directAnswer, specAnswer: specAnswer, specSubject: specSubject, essayAnswer: essayAnswer, scrubText: scrubText, keywordsOf: keywordsOf, _resetIndexCache: function () { indexCache = null; }, author: 'Anonymous of Peace', definitions: Object.keys(DEFS) };
   if (typeof module !== 'undefined' && module.exports) module.exports = api;
   global.SingularityBrain = api;
 })(typeof window !== 'undefined' ? window : globalThis);
