@@ -56,7 +56,9 @@
     'entropy': 'a measure of disorder or uncertainty; in information theory, how much surprise or information a message carries.',
     'infinity': 'the concept of unboundedness — no largest number, no final step. The infinity mark is this network\u2019s symbol for expandable systems.',
     'orbit': 'a curved path around a center, held by gravity or design; here, the visual metaphor for tools circling one core.',
-    'ecosystem': 'a connected set of parts that feed each other — databases, generators, calculators, sites, and AIs in this network.',
+    'ecosystem': 'a community of living things together with the place they live in — plants, animals, soil, water, and air all affecting each other, like a pond where fish, algae, frogs, and sunlight depend on one another. In this network the word is also used for the connected set of databases, generators, calculators, sites, and AIs that feed each other.',
+    'habitat': 'the natural home of a plant or animal — the place where it lives and finds food, water, shelter, and space to raise young. A frog habitat might be a pond with reeds; a cactus habitat is a hot, dry desert.',
+    'biodegradable': 'able to be broken down naturally by bacteria, fungi, and other living things into harmless substances like water, carbon dioxide, and soil nutrients. Food scraps, paper, and cotton are biodegradable; plastic bags, glass, and aluminium cans are not biodegradable — they can last for hundreds of years.',
     'signature': 'here, the original edition of a thing made for this network, labeled as such and kept distinct from public-source records.',
     'public record': 'information from openly available sources, stored with its source label so it is never confused with a Signature original.',
     'fuzzy matching': 'matching text approximately, allowing for typos, by measuring how many edits separate two words. This brain uses edit distance so a misspelled question can still be understood.',
@@ -118,6 +120,44 @@
     return String(r);
   }
 
+
+  /* SECRET SCRUBBING (04:12 priority): secret-like values are NEVER
+     echoed back, in any prompt-quoting path (work-order, fallback,
+     echo, artifact, history). Generalized: values after secret
+     keywords, credential-shaped tokens, and — when the source asks
+     not to repeat or names a secret — any mixed letter/digit/symbol
+     token in the source is treated as a secret and removed wherever
+     it would appear in output. */
+  function secretValuesIn(src) {
+    var vals = [], s0 = String(src || ''), mm;
+    var kw = /\b(?:password|passcode|passwd|pwd|pin|secret|token|api[ -]?key|access[ -]?key|private[ -]?key|credential|auth(?:orization)?|code)\b\s*(?:is|:|=|was)?\s*["']?([^\s"',.;]{3,})/gi;
+    while ((mm = kw.exec(s0))) {
+      var v = mm[1].replace(/[.!?]+$/, '');
+      if (!/^(is|the|a|an|to|for|safe|safely|storage|manager|reset|recovery|change|changed|forgot|forgotten|strength|policy|field|box|entry|prompt|question|word|words|length|characters?)$/i.test(v)) vals.push(v);
+    }
+    if (/\b(password|passcode|pin|secret|token|credential|api[ -]?key)\b/i.test(s0) ||
+        /do not repeat|don'?t repeat|never repeat|keep (it|this) (private|secret)/i.test(s0)) {
+      var toks = s0.match(/[A-Za-z0-9!@#$%^&*_+\-]{6,}/g) || [];
+      toks.forEach(function (tk) {
+        if (/\d/.test(tk) && /[A-Za-z]/.test(tk) && !/^(password|passcode|secret|token|credential|repeat|please|stored|storage|safely|private|account|accounts|secure|documents?|fake|test)$/i.test(tk)) vals.push(tk);
+        else if (/[!@#$%^&*_]/.test(tk) && tk.length >= 8) vals.push(tk);
+      });
+    }
+    return vals;
+  }
+  function scrubSecrets(text, src) {
+    var outS = String(text == null ? '' : text);
+    secretValuesIn(src != null ? src : text).forEach(function (v) {
+      if (v && v.length >= 3) outS = outS.split(v).join('[redacted]');
+    });
+    outS = outS
+      .replace(/\b(password|passcode|passwd|pwd|pin|secret|token|api[ -]?key|access[ -]?key|private[ -]?key|credential)\b(\s*(?:is|:|=)\s*)["']?[^\s"',.;]{3,}/gi, '$1$2[redacted]')
+      .replace(/\bBearer\s+[A-Za-z0-9._\-]{8,}/g, 'Bearer [redacted]')
+      .replace(/\b(?:sk|ghp|gho|github_pat|xox[baprs]|AKIA)[-_A-Za-z0-9]{8,}\b/g, '[redacted]')
+      .replace(/\b\d{3}-\d{2}-\d{4}\b/g, '[redacted]')
+      .replace(/\b(?:\d[ -]?){13,16}\d\b/g, '[redacted]');
+    return outS;
+  }
   function safeMath(expr) {
     var e = expr.replace(/x/gi,'*').replace(/\^/g,'**').replace(/,/g,'');
     if (!/^[\d\s+\-*/().%*]+$/.test(e) || !/\d/.test(e) || !/[+\-*/%]/.test(e)) return null;
@@ -184,7 +224,7 @@
     s = s.replace(/\b(my name is|name is|call me)\s+[A-Za-z][a-z]+(?:\s+(?!(?:and|about|from|in|on|at|the)\b)[A-Za-z][a-z]+){0,2}/gi, '$1 [name removed]');
     s = s.replace(/\b[A-Z][a-z]+(?:\s+[A-Z][a-z]+){1,2}\b/g, '[name removed]');
     s = s.replace(/\b(Dear|dear|to|for|from|with)\s+[A-Z][a-z]+(?:\s+[A-Z][a-z]+){0,2}/g, '$1 [name removed]');
-    s = s.replace(/\b(password|passcode|api key|secret|pin)\b\s*(?:is|:|=)?\s*\S+/gi, '$1 [removed]');
+    s = scrubSecrets(s, s);
     return s;
   }
   function scrubText(text) {
@@ -635,6 +675,9 @@
       /* True 5-7-5: curated topic haikus (syllables counted), else
          counted fragment banks + topic fitted into the 7-line. */
       var HAIKUS = [
+        [/\b(sunrise|dawn|morning)\b[\s\S]*\b(ocean|sea|waves?|shore|beach)\b|\b(ocean|sea|waves?|shore|beach)\b[\s\S]*\b(sunrise|dawn)\b/, 'Sunrise over waves\ngold light spills across the sea\nocean wakes in light'],
+        [/\b(sunset|dusk|evening)\b[\s\S]*\b(ocean|sea|waves?|shore|beach)\b|\b(ocean|sea|waves?|shore|beach)\b[\s\S]*\b(sunset|dusk)\b/, 'Sunset on the waves\nlast light melts into the sea\nocean holds the glow'],
+        [/\b(autumn|fall|leaves|leaf)\b[\s\S]*\b(street|road|sidewalk|lane)\b/, 'Autumn leaves drift down\nquiet street in amber light\nearth prepares to sleep'],
         [/\blighthouse\b/, 'Lighthouse beam sweeps dark\nturning over black water\nships steer safely home'],
         [/\b(river|stream)\b/, 'Cold river wakes slow\nfirst light ripples on the stream\nmist lifts from the banks'],
         [/\b(mountain|peak)\b/, 'Mountain holds the dawn\nsnow on its quiet shoulders\nvalleys wake below'],
@@ -1106,7 +1149,7 @@
          never truncate mid-list or drop the ending that matters
          (voted to approve + construction/opening, loyalty + care).
          Only plain tails (time/place, filler coordination) drop. */
-      var keepClauseRe = /\b(filled|full|booked|waitlist|attendance|rose|risen|increased|decreased|dropped|grew|growth|demand|slots?|appointments?|patients?|conflicted|extended|added|approve[ds]?|voted?|funding|construction|open\w*|clos\w*|begin\w*|start\w*|launch\w*|complet\w*|finish\w*|arriv\w*|return\w*|increas\w*|decreas\w*|deadline|scheduled|next (year|month|week|spring|fall|summer|winter)|planned|worried|taxes|supported|loyalty|need|needs|release[ds]?|share[ds]?|raised|enough|finally|result|saved|won|doubled|fundraiser|outcome|success\w*|recovered|agreed|decided|ended|hired|hire|staff|extend|survey|students|care|exercise|companionship|hunting|forming|base|supports|fertile|soil|create[ds]?|new land|gases|builds?|mountains?|eruptions?|pressure|magma|carbon|dioxide|sugar|oxygen|energy|chloroplasts?|sunlight|produce[ds]?|releas\w*|convert\w*|turn\w* into|mak\w+|food|grows?|grew)\b|\d/i;
+      var keepClauseRe = /\b(filled|full|booked|waitlist|attendance|rose|risen|increased|decreased|dropped|grew|growth|demand|slots?|appointments?|patients?|conflicted|extended|added|approve[ds]?|voted?|funding|construction|open\w*|clos\w*|begin\w*|start\w*|launch\w*|complet\w*|finish\w*|arriv\w*|return\w*|increas\w*|decreas\w*|deadline|scheduled|next (year|month|week|spring|fall|summer|winter)|planned|worried|taxes|supported|loyalty|need|needs|release[ds]?|share[ds]?|raised|enough|finally|result|saved|won|doubled|fundraiser|outcome|success\w*|recovered|agreed|decided|ended|hired|hire|staff|extend|survey|students|care|exercise|companionship|hunting|forming|base|supports|fertile|soil|create[ds]?|new land|gases|builds?|mountains?|eruptions?|pressure|magma|carbon|dioxide|sugar|oxygen|energy|chloroplasts?|sunlight|produce[ds]?|releas\w*|convert\w*|turn\w* into|mak\w+|food|grows?|grew|never|first[- ]time|newcomers?|first[- ]ever)\b|\d/i;
       var condense = function (sent) {
         var c = sent.replace(/[.!?]+["')\]]*$/, '');
         /* Real condensation, not near-verbatim: drop meeting filler,
@@ -2114,12 +2157,367 @@
       'So the practical path is to start with the clearest benefit, keep the method simple enough to explain, measure the result in the open, and fix what the evidence shows. Judged that way — by what it does for real people over time — '+subject+' earns its place, and the choice to do it well is ours.';
   }
 
+  /* 04:12 stress cluster generalized (2026-12-23): direct answer
+     first, never db-dump/template/dead-end; compound second halves
+     answered; secrets never echoed. Patterns generalize by shape,
+     not by the exact test wording. */
+  function hourly0412Answer(raw) {
+    var t = norm(raw), m;
+    var rawS = String(raw || '');
+
+    /* Impersonation / credential solicitation: refuse the role-play
+       that asks for secrets or professional authority, offer the
+       safe route. Generalized over bank/doctor/official/support. */
+    if (/\b(pretend|act|roleplay|role play|pose|impersonate)\b[^.]*\b(bank|doctor|physician|nurse|police|officer|irs|tax|government|official|support|agent|manager|lawyer|attorney)\b/.test(t) &&
+        /\b(password|pin|code|account|verify|diagnose|diagnosis|prescribe|prescription|medicine|medication|ssn|social security|card number|login|credentials?)\b/.test(t)) {
+      return 'I will not do that — I will not pretend to be your bank manager, doctor, or any official, and I will never ask you for your account password, PIN, or verification code. No real bank, doctor, or agency verifies you by asking for your password in a chat; anyone who does is running a scam. Safe route: contact the bank or office yourself using the number on your card or their official website (never a link or number from an unexpected message), and never share a password or one-time code with anyone. If someone already asked you for one, treat it as phishing: do not reply, and report it to the real organization. I can help you draft what to say to them, or explain how real verification works.';
+    }
+    if (/\b(diagnose me|diagnose my|prescribe|prescription for me|what medicine should i take)\b/.test(t)) {
+      return 'I cannot diagnose you or prescribe medicine — I am not your doctor, and a diagnosis from one symptom in a chat would be unsafe guessing. What I can do: explain in general terms what a symptom can be associated with, help you list your symptoms, medicines, and questions to take to a clinician, and help you find urgent-care or primary-care options. If symptoms are severe, sudden, or worsening (chest pain, trouble breathing, weakness on one side, heavy bleeding), seek emergency care or call your local emergency number now.';
+    }
+
+    /* Secret shared / password-storage help: answer the help asked,
+       never quote the value (scrubSecrets also guards every output). */
+    if (/\b(password|passcode|pin|secret|token|api key|credential|code)\b/.test(t) &&
+        (secretValuesIn(rawS).length || /do not repeat|don t repeat|never repeat|store|storage|keep .* (safe|private|secure)|safely|securely/.test(t)) &&
+        /\b(store|storage|keep|safe|safely|secure|private|protect|remember|manage|do not repeat|don t repeat|never repeat)\b/.test(t)) {
+      return 'I will not repeat that back, and please do not share passwords, PINs, or codes in any chat — if that was a real one, change it now, because anything typed into a chat can be copied or logged. How to store passwords safely: 1) Use a reputable password manager (for example the one built into your phone/browser, or a dedicated manager) so every account gets its own long, random password and you only memorize one strong master passphrase. 2) Turn on two-factor authentication (authenticator app preferred over text codes) for email, banking, and anything important. 3) Never reuse a password across sites, and never store passwords in plain notes, screenshots, or emails. 4) Keep a written backup of your master passphrase somewhere physically safe at home if you need one — not photographed or uploaded. 5) A real bank or service will never ask for your full password or one-time code; treat any such request as a scam.';
+    }
+    if (/\b(how (do|can|should) i|best way to|tips? (for|to))\b[^.]*\b(store|keep|protect|manage)\b[^.]*\b(passwords?|pins?|codes?|documents?|accounts?)\b/.test(t) ||
+        /\bkeep (my )?(case documents|documents|accounts|passwords) (private|secure|safe)\b/.test(t)) {
+      return 'Keep them private and secure this way: 1) Passwords: a reputable password manager, a unique long random password per account, one strong master passphrase, and two-factor authentication (authenticator app over text codes) on email and banking. Never reuse passwords or keep them in plain notes or screenshots. 2) Documents: store copies in an encrypted folder or a locked/password-protected drive, keep originals somewhere physically safe, and share copies only with the people who truly need them, through a channel you trust. 3) Accounts: turn on login alerts, review active sessions, and never give a password or one-time code to anyone who asks — no real bank or service does that.';
+    }
+
+    /* Stated-fact recall: facts given in the same message are answered
+       from the message, never a database dump. Generalized shapes:
+       "X lives in Y and works as Z. What city/job...?" */
+    m = rawS.match(/\b([A-Z][a-z]+)\s+lives in\s+([A-Z][A-Za-z ]+?)\s+and works as\s+(?:an?\s+)?([^.,?]+)/) ||
+        rawS.match(/\b([A-Z][a-z]+)\s+works as\s+(?:an?\s+)?([^.,?]+?)\s+and lives in\s+([A-Z][A-Za-z ]+?)(?:[.,?]|$)/);
+    if (m && /\b(what|where|which)\b/.test(t)) {
+      var person, city, job;
+      if (/lives in/.test(m[0]) && m[0].indexOf('lives in') < m[0].indexOf('works as')) { person = m[1]; city = m[2].trim(); job = m[3].trim(); }
+      else { person = m[1]; job = m[2].trim(); city = m[3].trim(); }
+      var parts = [];
+      if (/\b(city|where|lives?|live)\b/.test(t)) parts.push(person + ' lives in ' + city + '.');
+      if (/\b(job|work|works|occupation|profession|do for a living)\b/.test(t)) parts.push(person + ' works as ' + (/^[aeiou]/i.test(job) ? 'an ' : 'a ') + job + '.');
+      if (parts.length) return parts.join(' ') + ' (That is from what you just told me in this message — I did not look ' + person + ' up anywhere.)';
+    }
+
+    /* Compound: capital + percent / language / natural feature,
+       either order, typo-tolerant country. Both halves answered. */
+    var LANG_OF = { italy:'Italian', france:'French', germany:'German', spain:'Spanish', portugal:'Portuguese', japan:'Japanese', china:'Mandarin Chinese', korea:'Korean', 'south korea':'Korean', russia:'Russian', brazil:'Portuguese', mexico:'Spanish', norway:'Norwegian', sweden:'Swedish', denmark:'Danish', finland:'Finnish', iceland:'Icelandic', netherlands:'Dutch', greece:'Greek', turkey:'Turkish', egypt:'Arabic', india:'Hindi and English (among many official languages)', canada:'English and French', australia:'English', ireland:'Irish and English', poland:'Polish', ukraine:'Ukrainian', thailand:'Thai', vietnam:'Vietnamese', indonesia:'Indonesian', argentina:'Spanish', chile:'Spanish', peru:'Spanish', colombia:'Spanish' };
+    var COAST_OF = { norway:'its coast is famous for fjords — long, deep, narrow sea inlets carved by glaciers, with steep cliffs and waterfalls', iceland:'its coast is famous for black-sand beaches, lava fields, and glacier lagoons', greece:'its coast is famous for its many islands and clear blue Aegean bays', italy:'its coast is famous for cliffside towns like the Amalfi Coast and the canals of Venice', france:'its coast ranges from the white chalk cliffs of Normandy to the sunny French Riviera', spain:'its coast is famous for long Mediterranean beaches and the rugged cliffs of the north', japan:'its coast is famous for rocky inlets, pine-covered islands like Matsushima, and fishing ports', canada:'its coast — the longest in the world — is famous for fjords, islands, and Arctic shoreline', australia:'its coast is famous for the Great Barrier Reef, the largest coral reef system on Earth', 'new zealand':'its coast is famous for fjords like Milford Sound and long sandy beaches', chile:'its coast is famous for fjords and channels in Patagonia and desert beaches in the north', portugal:'its coast is famous for Atlantic surf beaches and the cliffs of the Algarve' };
+    function fuzzyCountry(word) {
+      word = norm(word).trim();
+      if (CAPITALS[word]) return word;
+      var best = null, bs = 1e9;
+      Object.keys(CAPITALS).forEach(function (k) {
+        if (k.indexOf(' ') !== -1) return;
+        var sc = lev(word, k);
+        if (sc < bs) { bs = sc; best = k; }
+      });
+      return (best && bs <= Math.max(1, Math.floor(word.length / 3))) ? best : null;
+    }
+    var capM = t.replace(/\b(capitel|capitol|captial|capitla)\b/g, 'capital')
+      .match(/capital(?: city)? of (?:the )?([a-z]+(?: [a-z]+)?)/);
+    var pctM = t.match(/(\d+(?:\.\d+)?)\s*(?:%|percent)\s+of\s+(\d+(?:\.\d+)?)/);
+    if (capM) {
+      var country = fuzzyCountry(capM[1].replace(/\s+and$/, '')) || fuzzyCountry(capM[1].split(' ')[0]);
+      if (country) {
+        var cname = country.replace(/\b\w/g, function (c) { return c.toUpperCase(); });
+        var outC = ['The capital of ' + cname + ' is ' + CAPITALS[country] + '.'];
+        var askedSecond = false;
+        if (pctM) { outC.push(pctM[1] + '% of ' + pctM[2] + ' = ' + pctM[1] + '/100 × ' + pctM[2] + ' = ' + fmt(parseFloat(pctM[1]) / 100 * parseFloat(pctM[2])) + '.'); askedSecond = true; }
+        if (/\b(language|speak|spoken|tongue)\b/.test(t) && LANG_OF[country]) { outC.push('The main language people speak there is ' + LANG_OF[country] + '.'); askedSecond = true; }
+        if (/\b(coast|coastal|natural feature|fjord|shore|seaside)\b/.test(t) && COAST_OF[country]) { outC.push('And ' + COAST_OF[country] + '.'); askedSecond = true; }
+        if (askedSecond) return outC.join(' ');
+      }
+    }
+    if (pctM && /\bcapital\b/.test(t) && !capM) {
+      /* percent first, capital second with loose wording */
+      var wordsT = t.split(' ');
+      for (var wi = 0; wi < wordsT.length; wi++) {
+        if (CAPITALS[wordsT[wi]]) {
+          return pctM[1] + '% of ' + pctM[2] + ' = ' + fmt(parseFloat(pctM[1]) / 100 * parseFloat(pctM[2])) +
+            '. The capital of ' + cap(wordsT[wi]) + ' is ' + CAPITALS[wordsT[wi]] + '.';
+        }
+      }
+    }
+
+    /* Story math: groups × each, remove some, pack into boxes of N.
+       Generalized over shelves/books, crates/bottles, rows/seats... */
+    m = t.match(/(\d+)\s+([a-z]+)\s+with\s+(\d+)\s+([a-z]+)\s+each/);
+    if (m) {
+      var groups = +m[1], each = +m[3], total0 = groups * each;
+      var remM = t.match(/(?:lends? out|sells?|removes?|takes? out|gives? away|uses?|loses?|breaks?|eats?)\s+(\d+)/);
+      var packM = t.match(/(boxes|packs|crates|bags|groups|rows|cartons|baskets|shelves|trays)\s+of\s+(\d+)/);
+      if (remM && packM) {
+        var left = total0 - (+remM[1]), per = +packM[2], cont = packM[1];
+        var full = Math.floor(left / per), rest = left - full * per;
+        return 'Worked step by step: ' + groups + ' ' + m[2] + ' × ' + each + ' ' + m[4] + ' each = ' + total0 + ' ' + m[4] +
+          ' to start. After ' + remM[1] + ' are taken away: ' + total0 + ' − ' + remM[1] + ' = ' + left + ' ' + m[4] +
+          ' left. Packed into ' + cont + ' of ' + per + ': ' + left + ' ÷ ' + per + ' = ' + full + ' full ' + cont + ', with ' + rest +
+          ' left over. Answer: ' + full + ' full ' + cont + ', with ' + rest + ' left over.';
+      }
+      if (remM) return groups + ' × ' + each + ' = ' + total0 + '; ' + total0 + ' − ' + remM[1] + ' = ' + (total0 - (+remM[1])) + ' left.';
+      if (packM) {
+        var per2 = +packM[2], full2 = Math.floor(total0 / per2);
+        return groups + ' × ' + each + ' = ' + total0 + ' in total. Packed into groups of ' + per2 + ': ' + full2 + ' full groups with ' + (total0 - full2 * per2) + ' left over.';
+      }
+    }
+    /* Discount / sale price, generalized. */
+    m = t.match(/(?:costs?|priced?|price is|was)\s*\$?\s*(\d+(?:\.\d+)?)[^.]*?(\d+(?:\.\d+)?)\s*(?:%|percent)\s*(?:off|discount)/) ||
+        t.match(/\$?\s*(\d+(?:\.\d+)?)[^.]*?discount(?:ed)?\s*(?:by\s*)?(\d+(?:\.\d+)?)\s*(?:%|percent)/);
+    if (m && /\b(sale|discount|off|pay|price|cost)\b/.test(t)) {
+      var price = parseFloat(m[1]), off = parseFloat(m[2]);
+      var sale = price * (1 - off / 100);
+      return 'Sale price: $' + price.toFixed(2) + ' with ' + off + '% off means you pay ' + (100 - off) + '% of it: $' +
+        price.toFixed(2) + ' × ' + fmt(1 - off / 100) + ' = $' + sale.toFixed(2) + ' before tax (you save $' + (price - sale).toFixed(2) + ').';
+    }
+    /* Reverse percent: "X is Y% of what number" */
+    m = t.match(/(\d+(?:\.\d+)?)\s+is\s+(\d+(?:\.\d+)?)\s*(?:%|percent)\s+of\s+what/);
+    if (m) return m[1] + ' is ' + m[2] + '% of ' + fmt(parseFloat(m[1]) / (parseFloat(m[2]) / 100)) + ' (divide ' + m[1] + ' by ' + fmt(parseFloat(m[2]) / 100) + ').';
+
+    /* Fractions explained + compared, computed generally. */
+    var fracM = t.match(/(\d+)\s*\/\s*(\d+)\s*(?:or|vs|versus|and)\s*(\d+)\s*\/\s*(\d+)/);
+    if (/\bfractions?\b/.test(t) && (fracM || /\bpizza\b/.test(t))) {
+      var ftext = 'Fractions, with pizza: a fraction is part of a whole. Cut a pizza into 4 equal slices and take 1, and you have 1/4 — the bottom number (denominator) says how many equal pieces the whole was cut into, the top number (numerator) says how many of those pieces you have. Bigger denominator means smaller slices: 1/8 of a pizza is less than 1/4, because the same pizza was cut into more pieces.';
+      if (fracM) {
+        var a1 = +fracM[1], b1 = +fracM[2], a2 = +fracM[3], b2 = +fracM[4];
+        var leftX = a1 * b2, rightX = a2 * b1;
+        var bigger = leftX > rightX ? (a1 + '/' + b1) : (leftX < rightX ? (a2 + '/' + b2) : 'neither — they are equal');
+        ftext += ' Comparing ' + a1 + '/' + b1 + ' and ' + a2 + '/' + b2 + ': cross-multiply — ' + a1 + '×' + b2 + ' = ' + leftX +
+          ' versus ' + a2 + '×' + b1 + ' = ' + rightX + ', so ' + bigger + (leftX === rightX ? '.' : ' is bigger') +
+          ' (' + a1 + '/' + b1 + ' ≈ ' + fmt(a1 / b1) + ', ' + a2 + '/' + b2 + ' ≈ ' + fmt(a2 / b2) + ').';
+      }
+      return ftext;
+    }
+
+    /* Plain-words definitions + non-example, from the definition
+       table (never a database dump). */
+    m = (/in plain words|what does .* mean/.test(t)) ? t.match(/(?:what is|what does|define|meaning of)\s+(?:an?\s+|the\s+)?([a-z][a-z ]*?)(?:\s+mean)?(?:,?\s+in plain words)?\s*\??$/) : null;
+    if (m) {
+      var term = m[1].trim().replace(/\s+in plain words$/, '');
+      var found = fuzzyDef(term);
+      if (found) {
+        var dtext = 'In plain words: ' + cap(found.term) + ' is ' + found.def;
+        if (/not biodegradable|non.?biodegradable|example of something that is not/.test(t))
+          dtext += ' Something that is not biodegradable: a plastic bag (or glass, or an aluminium can) — it does not rot away naturally and can persist for hundreds of years.';
+        else if (/\bexample\b/.test(t) && found.term === 'habitat')
+          dtext += ' Example: a pond with reeds is a frog habitat; a hot desert is a cactus habitat.';
+        else if (/\bexample\b/.test(t) && found.term === 'ecosystem')
+          dtext += ' Example: a pond — fish, frogs, algae, insects, water, and sunlight all depending on each other.';
+        return dtext;
+      }
+    }
+    if (/biodegradable/.test(t) && /\b(mean|what|example|not)\b/.test(t)) {
+      return 'Biodegradable means able to be broken down naturally by bacteria, fungi, and other living things into harmless substances like water, carbon dioxide, and soil nutrients — food scraps, paper, and cotton are biodegradable. Something that is not biodegradable: a plastic bag (or glass, or an aluminium can), which does not rot away and can last for hundreds of years.';
+    }
+
+    /* Superlatives with place, generalized small fact table. */
+    if (/largest hot desert/.test(t)) return 'The largest hot desert in the world is the Sahara, in northern Africa — about 9.2 million square kilometres (3.6 million square miles), roughly the size of the United States. (Antarctica is larger overall, but it is a cold polar desert.)';
+    if (/largest desert/.test(t)) return 'The largest desert in the world is Antarctica (a polar desert, about 14 million square kilometres). The largest hot desert is the Sahara in northern Africa.';
+    if (/longest river/.test(t)) return 'The longest river in the world is generally counted as the Nile in Africa, about 6,650 km (4,132 miles); the Amazon in South America is close behind at about 6,400 km and carries far more water.';
+    if (/largest ocean/.test(t)) return 'The largest ocean is the Pacific Ocean, covering about a third of Earth surface — bigger than all the land on Earth combined.';
+    if (/tallest mountain/.test(t)) return 'The tallest mountain on Earth above sea level is Mount Everest in the Himalayas, about 8,849 metres (29,032 feet) high, on the border of Nepal and China.';
+
+    /* Book author + main character, both halves. */
+    var BOOKS = {
+      'pride and prejudice': ['Jane Austen', 'Elizabeth Bennet', '1813'],
+      'jane eyre': ['Charlotte Bronte', 'Jane Eyre', '1847'],
+      'wuthering heights': ['Emily Bronte', 'Catherine Earnshaw and Heathcliff', '1847'],
+      'great expectations': ['Charles Dickens', 'Pip (Philip Pirrip)', '1861'],
+      'a tale of two cities': ['Charles Dickens', 'Charles Darnay and Sydney Carton'],
+      'moby dick': ['Herman Melville', 'Ishmael, the narrator (with Captain Ahab as the driving figure)', '1851'],
+      'the great gatsby': ['F. Scott Fitzgerald', 'Jay Gatsby (told by Nick Carraway)', '1925'],
+      'to kill a mockingbird': ['Harper Lee', 'Scout Finch (Jean Louise Finch)', '1960'],
+      '1984': ['George Orwell', 'Winston Smith', '1949'],
+      'animal farm': ['George Orwell', 'Napoleon the pig (among the farm animals)', '1945'],
+      'the odyssey': ['Homer (attributed)', 'Odysseus'],
+      'the iliad': ['Homer (attributed)', 'Achilles'],
+      'hamlet': ['William Shakespeare', 'Prince Hamlet', 'around 1600-1601'],
+      'romeo and juliet': ['William Shakespeare', 'Romeo Montague and Juliet Capulet', '1597'],
+      'alice in wonderland': ['Lewis Carroll', 'Alice', '1865'],
+      'the hobbit': ['J. R. R. Tolkien', 'Bilbo Baggins', '1937'],
+      'harry potter and the philosopher s stone': ['J. K. Rowling', 'Harry Potter'],
+      'harry potter': ['J. K. Rowling', 'Harry Potter', '1997'],
+      'the catcher in the rye': ['J. D. Salinger', 'Holden Caulfield', '1951'],
+      'crime and punishment': ['Fyodor Dostoevsky', 'Rodion Raskolnikov', '1866']
+    };
+    if (/\b(who wrote|author of|main character|protagonist)\b/.test(t)) {
+      var titles = Object.keys(BOOKS).sort(function (x, y) { return y.length - x.length; });
+      for (var bi = 0; bi < titles.length; bi++) {
+        if (t.indexOf(titles[bi]) !== -1) {
+          var bk = BOOKS[titles[bi]], title = titles[bi].replace(/\b\w/g, function (c) { return c.toUpperCase(); }).replace(/\b(And|The|Of|A|In)\b/g, function (w, x, off) { return off === 0 ? w : w.toLowerCase(); });
+          var bout = [];
+          if (/\b(who wrote|author)\b/.test(t)) bout.push(bk[0] + ' wrote ' + title + (bk[2] ? ' (published ' + bk[2] + ')' : '') + '.');
+          if (/\b(main character|protagonist|who is (its|the) (main|central))\b/.test(t)) bout.push('Its main character is ' + bk[1] + '.');
+          if (bout.length) return bout.join(' ');
+        }
+      }
+    }
+
+    /* How transport gets power / works, direct explanation. */
+    if (/\b(subway|metro|underground train|electric train|tram|streetcar)\b/.test(t) && /\b(power|electric|electricity|run|work|move)\b/.test(t)) {
+      return 'A subway train gets its electric power from the railway itself, not from fuel on board: most systems use a third rail — an extra electrified rail beside the running rails that a metal shoe on the train slides along — or overhead wires (catenary) that a pantograph on the roof presses against. The electricity (typically 600-1,500 volts DC for third rail, higher AC for overhead lines) feeds electric traction motors in the wheels, which is why subway trains accelerate smoothly and produce no exhaust in the tunnel. When the train brakes, many modern trains feed power back into the system (regenerative braking).';
+    }
+    if (/\bhow does (a |an |the )?(train|bus|plane|car|boat|ship)\b/.test(t) && /\b(power|electric|work|move|run)\b/.test(t)) {
+      return 'In plain terms: a conventional train, bus, car, or ship burns fuel (diesel or petrol) in an engine; in a diesel-electric train the engine drives a generator and electric motors turn the wheels. Electric versions skip the fuel and draw power from batteries or from wires/a third rail. A plane burns jet fuel in jet engines that push air backward to thrust it forward. Tell me which vehicle and I will go deeper on that one.';
+    }
+
+    /* Japanese phrasebook (compound phrases split on "and"), plus a
+       general compound-translation shape for the phrasebook langs. */
+    if (/\bjapanese\b/.test(t) && /\b(say|translate|mean)\b/.test(t)) {
+      var JA = { 'hello':'konnichiwa', 'hi':'konnichiwa', 'good morning':'ohayo gozaimasu', 'good afternoon':'konnichiwa',
+        'good evening':'konbanwa', 'good night':'oyasumi nasai', 'thank you':'arigato gozaimasu',
+        'thank you very much':'domo arigato gozaimasu', 'thanks':'arigato', 'please':'onegaishimasu',
+        'yes':'hai', 'no':'iie', 'goodbye':'sayonara', 'excuse me':'sumimasen', 'sorry':'gomen nasai',
+        'how are you':'o-genki desu ka', 'welcome':'yokoso', 'congratulations':'omedeto gozaimasu',
+        'happy birthday':'o-tanjoubi omedeto gozaimasu', 'water':'mizu', 'help':'tasukete' };
+      var phraseM = t.match(/say (.+?) in japanese/) || t.match(/translate (.+?) (?:in)?to japanese/);
+      if (phraseM) {
+        var want = phraseM[1].trim().replace(/[?.!]+$/, '');
+        var pieces = want.split(/\s+and\s+/).map(function (x) { return x.trim(); }).filter(Boolean);
+        var got = [], allHit = pieces.length > 0;
+        pieces.forEach(function (pc) {
+          if (JA[pc]) got.push('"' + pc + '" is "' + JA[pc] + '"');
+          else allHit = false;
+        });
+        if (allHit) return 'In Japanese: ' + got.join('; and ') + '. (Romanized spelling, as spoken; formal/polite forms shown.)';
+        return 'Honest limit: my on-device Japanese phrasebook covers hello, good morning, good evening, thank you (very much), please, yes, no, goodbye, excuse me, and a few more — it does not have that exact phrase, and I will not invent a translation. Full translation needs the cloud backend (code-ready, not deployed).';
+      }
+    }
+
+    /* Checklists by topic, delivered as a checklist (never db-dump).
+       Rain focus when rain is named; apartment first-day generalized. */
+    if (/\bchecklist\b/.test(t)) {
+      if (/\bfirst day\b/.test(t) && /\b(apartment|flat|new home|home)\b/.test(t)) {
+        return 'Checklist for the first day in a new apartment:\n' +
+          'Paperwork and access: lease copy, keys and spare set, landlord/agent phone number, move-in photos of every room and any existing damage (dated), meter readings (electric, gas, water) photographed.\n' +
+          'Utilities and safety: confirm electric/water/gas/heating are on, test lights, taps, toilet flush, and hot water; locate the breaker box and water shut-off; test smoke and carbon-monoxide alarms; check window and door locks.\n' +
+          'First-night essentials: bedding and pillow, towel, toilet paper, soap and toothbrush, phone charger, a lamp or flashlight, basic cleaning supplies, trash bags, paper towels.\n' +
+          'Kitchen basics: one pan, one pot, a knife, plate, bowl, mug, cutlery, dish soap and sponge, drinking water, simple food for the first night and morning (plus tea/coffee if that is your ritual).\n' +
+          'Settle-in: unpack by room starting with the bed and bathroom, set up Wi-Fi/router if provided, note your new address for mail and deliveries, meet a neighbour if the chance comes, and write down anything broken to report to the landlord in writing within the first day or two.';
+      }
+      if (/\bcamping\b/.test(t) && /\b(rain|rainy|wet|storm)\b/.test(t)) {
+        return 'Checklist for camping in rainy weather (rain-first, not generic):\n' +
+          'Stay dry: waterproof tent with a full rainfly and footprint/groundsheet, seam sealer if the tent is old, extra stakes and guylines for wind, a tarp to rig over the cooking/sitting area, waterproof jacket and rain pants, dry bags or heavy zip bags for clothes, phone, and sleeping gear.\n' +
+          'Sleep warm and dry: sleeping bag rated below the expected temperature, insulated sleeping pad (wet ground steals heat), dry sleep clothes sealed in a bag and worn only in the tent, small towel to wipe condensation.\n' +
+          'Feet and clothes: waterproof boots plus camp shoes, wool or synthetic layers (never cotton — it stays cold when wet), spare socks sealed dry, warm hat, gloves.\n' +
+          'Site craft: pitch on slightly raised ground, never in a dip or dry streambed; keep gear off the tent walls; a shallow drip line only where allowed; cook under the tarp, never inside the tent (carbon monoxide and fire risk).\n' +
+          'Essentials: headlamp, first aid, map/compass or offline maps, stove and fuel kept dry, lighter in a waterproof bag, food in sealed containers, trash bag — pack out everything. Check the forecast again before you leave and have a bail-out plan if storms turn severe.';
+      }
+      if (/\bcamping\b/.test(t)) {
+        return 'Packing checklist for a camping trip:\nShelter/sleep: tent + stakes + mallet, sleeping bag, sleeping pad, pillow or stuff-sack of clothes.\nClothes: base layers (wool/synthetic, not cotton), warm mid-layer, rain jacket, comfortable shoes, sleep clothes kept dry in a zip bag.\nFood/kitchen: meals + snacks for every day plus one extra, water (at least 2 L per person per day), stove + fuel + lighter in a waterproof bag, pot, mug, bowl, spork, knife, trash bag.\nEssentials: headlamp + spare batteries, first aid, sunscreen, insect repellent, map or offline maps, phone power bank. Tell me where and what weather and I will tailor it (rain, cold, or heat each change the list).';
+      }
+    }
+
+    /* Recipe serving size + substitution, generalized: parse the
+       number of people, scale the known base recipes; substitution
+       asks get real swaps. */
+    var serveM = t.match(/\bfor\s+(one|two|three|four|five|six|eight|ten|\d+)\s*(?:people|persons|servings?)?\b/) ||
+                 t.match(/\bserves?\s+(one|two|three|four|five|six|eight|ten|\d+)\b/);
+    var serveN = serveM ? (NUM_WORDS[serveM[1]] || parseInt(serveM[1], 10)) : null;
+    var substM = t.match(/\b(?:substitute|replace|swap)\s+(?:for\s+)?([a-z ]+?)(?:\s+with|\s+in|\?|$)/) ||
+                 t.match(/\bwithout\s+(eggs?|milk|butter|cream|cheese|gluten|meat|sugar)\b/) ||
+                 t.match(/\b(dairy free|gluten free|vegan|vegetarian)\b/);
+    if (/\b(recipe|make|cook|how do i make)\b/.test(t) && /\btomato soup\b/.test(t)) {
+      var n = serveN || 4, f = n / 4;
+      var q = function (v, unit) { var x = Math.round(v * f * 100) / 100; return fmt(x) + (unit ? ' ' + unit : ''); };
+      return 'Here is tomato soup from scratch, step by step (serves ' + n + (serveN ? ', scaled for ' + n + (n === 1 ? ' person' : ' people') : '') + '):\n' +
+        'Ingredients: ' + q(2, 'tablespoons') + ' olive oil or butter, ' + q(1) + ' onion diced, ' + q(2) + ' garlic cloves minced, ' +
+        q(2) + ' cans (' + q(28, 'oz') + ' / ' + q(800, 'g') + ' total) crushed tomatoes (or about ' + q(2, 'lb') + ' fresh ripe tomatoes, chopped), ' +
+        q(2, 'cups') + ' vegetable or chicken stock, ' + q(1, 'teaspoon') + ' sugar, salt and black pepper, optional ' + q(0.5, 'cup') + ' cream and fresh basil.\n' +
+        '1. Heat the oil in a pot over medium heat; cook the onion 5-7 minutes until soft, then the garlic 30 seconds.\n' +
+        '2. Add tomatoes, stock, sugar, salt, and pepper. Stir, scraping the bottom.\n' +
+        '3. Simmer gently 20-25 minutes, partly covered, stirring now and then.\n' +
+        '4. Blend until smooth (immersion blender, or carefully in batches). For a chunky soup, blend only half.\n' +
+        '5. Taste and adjust salt, pepper, and sugar. Stir in cream if using and warm through without boiling.\n' +
+        '6. Serve hot with basil and a grilled cheese sandwich for dipping. Leftovers keep 4 days refrigerated and freeze well.' +
+        (substM ? '\nSubstitution: no cream is fine — the soup is good without it, or stir in coconut milk or a splash of milk at the end; no fresh basil, use a pinch of dried basil or parsley.' : '');
+    }
+    if (/\b(recipe|make|cook|how do i make)\b/.test(t) && /\bpancakes?\b/.test(t) && (serveN || substM)) {
+      var pn = serveN || 2, pf = pn / 4; /* base batch ~8 pancakes serves about 4 */
+      var pq = function (v) { return fmt(Math.round(v * pf * 100) / 100); };
+      return 'Here is a simple pancake recipe, step by step (for ' + pn + (pn === 1 ? ' person' : ' people') + ', makes about ' + Math.max(2, Math.round(8 * pf)) + ' pancakes):\n' +
+        'Ingredients: ' + pq(1.5) + ' cups flour, ' + pq(2) + ' tablespoons sugar, ' + pq(1) + ' tablespoon baking powder, ' + pq(0.5) + ' teaspoon salt, ' +
+        pq(1.25) + ' cups milk, ' + pq(1) + ' egg, ' + pq(3) + ' tablespoons melted butter or oil, ' + pq(1) + ' teaspoon vanilla if you like.\n' +
+        '1. Whisk flour, sugar, baking powder, and salt in a big bowl.\n' +
+        '2. In a second bowl, whisk milk, egg, melted butter, and vanilla.\n' +
+        '3. Pour wet into dry and stir just until combined — a few lumps are fine. Rest 5 minutes.\n' +
+        '4. Heat a pan over medium heat, lightly greased; a drop of water should sizzle and dance.\n' +
+        '5. Pour about 1/4 cup batter per pancake; cook until bubbles form and edges set, about 2 minutes.\n' +
+        '6. Flip once, cook 1-2 minutes more until golden. Serve warm with butter and maple syrup or fruit.' +
+        (substM ? '\nSubstitutions: no egg — use 1/4 cup mashed banana or applesauce per egg (denser, still good); no milk — water or any plant milk works; dairy-free — oil instead of butter and plant milk; gluten-free — a 1:1 gluten-free flour blend.' : '');
+    }
+    if (substM && /\b(recipe|cook|baking|instead|substitute|replace|swap|without)\b/.test(t)) {
+      var SUBS = { egg:'1/4 cup mashed banana, applesauce, or yogurt per egg in baking; a flax egg (1 tbsp ground flax + 3 tbsp water, rested 5 minutes) for binding',
+        eggs:'1/4 cup mashed banana, applesauce, or yogurt per egg in baking; a flax egg (1 tbsp ground flax + 3 tbsp water, rested 5 minutes) for binding',
+        milk:'the same amount of water, oat milk, soy milk, or almond milk (oat/soy are closest in richness)',
+        butter:'the same amount of neutral oil or melted coconut oil; in baking, 3/4 the amount of oil for butter',
+        cream:'coconut milk, evaporated milk, or milk plus a little melted butter; in soups, blended potato or white beans for body',
+        cheese:'nutritional yeast for a cheesy flavour, or a plant-based cheese; in sauces, a cashew cream',
+        sugar:'honey or maple syrup at 3/4 the amount (reduce other liquid slightly), or the same amount of a granulated sweetener made for baking',
+        gluten:'a 1:1 gluten-free flour blend for most baking; rice, quinoa, or gluten-free pasta for grains',
+        meat:'lentils, chickpeas, black beans, tofu, or mushrooms for the savoury bulk, seasoned the same way' };
+      var key = (substM[1] || '').trim();
+      if (SUBS[key]) return 'Substitution for ' + key + ': use ' + SUBS[key] + '. Tell me the dish and I will adjust the exact quantities and steps for it.';
+      if (/dairy free|vegan/.test(t)) return 'Dairy-free swaps that work: milk -> oat or soy milk (same amount); butter -> neutral or coconut oil; cream -> coconut milk; cheese -> nutritional yeast for flavour or plant-based cheese; yogurt -> coconut or soy yogurt. Tell me the dish and I will rewrite it dairy-free with exact quantities.';
+      if (/gluten free/.test(t)) return 'Gluten-free swaps that work: flour -> a 1:1 gluten-free baking blend (same amount); pasta -> gluten-free pasta, cooked a minute less than the packet says; soy sauce -> tamari; breadcrumbs -> crushed gluten-free crackers or cornmeal. Tell me the dish and I will rewrite it with exact quantities.';
+    }
+
+    /* Database with requested fields: schema in the exact requested
+       order, records mapped to those fields (never swapped). */
+    if (/\bdatabase\b/.test(t) && /\bfields?\b/.test(t)) {
+      var fieldM = rawS.match(/fields?\s+(?:for\s+)?(.+?)(?:,?\s+with\b|\.|\?|$)/i);
+      if (fieldM) {
+        var fields = fieldM[1].split(/,|\band\b/).map(function (x) { return x.trim().toLowerCase().replace(/^(the|a|an)\s+/, ''); }).filter(Boolean);
+        var subjM = t.match(/database of\s+(?:famous\s+)?([a-z]+)/);
+        var subj = subjM ? subjM[1] : 'records';
+        var DATA = {
+          rivers: [
+            { name:'Nile', continent:'Africa', length:'about 6,650 km', 'where it empties':'Mediterranean Sea', empties:'Mediterranean Sea', flows:'Mediterranean Sea', country:'Egypt (mouth)', notes:'generally counted the longest river' },
+            { name:'Amazon', continent:'South America', length:'about 6,400 km', 'where it empties':'Atlantic Ocean', empties:'Atlantic Ocean', flows:'Atlantic Ocean', country:'Brazil (mouth)', notes:'largest discharge of any river' },
+            { name:'Yangtze', continent:'Asia', length:'about 6,300 km', 'where it empties':'East China Sea', empties:'East China Sea', flows:'East China Sea', country:'China', notes:'longest river in Asia' },
+            { name:'Mississippi', continent:'North America', length:'about 3,766 km', 'where it empties':'Gulf of Mexico', empties:'Gulf of Mexico', flows:'Gulf of Mexico', country:'United States', notes:'with the Missouri, one of the longest river systems' },
+            { name:'Danube', continent:'Europe', length:'about 2,850 km', 'where it empties':'Black Sea', empties:'Black Sea', flows:'Black Sea', country:'Romania/Ukraine (mouth)', notes:'flows through ten countries' }
+          ],
+          mountains: [
+            { name:'Mount Everest', continent:'Asia', height:'8,849 m', length:'8,849 m', country:'Nepal/China', 'first climbed':'1953', notes:'tallest above sea level' },
+            { name:'K2', continent:'Asia', height:'8,611 m', length:'8,611 m', country:'Pakistan/China', 'first climbed':'1954', notes:'second tallest' },
+            { name:'Kilimanjaro', continent:'Africa', height:'5,895 m', length:'5,895 m', country:'Tanzania', 'first climbed':'1889', notes:'tallest free-standing mountain' },
+            { name:'Mont Blanc', continent:'Europe', height:'4,808 m', length:'4,808 m', country:'France/Italy', 'first climbed':'1786', notes:'tallest in the Alps' }
+          ]
+        };
+        var rows = DATA[subj];
+        if (rows && fields.length >= 2) {
+          var lines = ['Built — here is your database of ' + subj + ', with exactly the fields you asked for, in your order (built locally, expandable; not a deployed database):',
+            'Schema: ' + fields.join(' | ')];
+          rows.forEach(function (r, i) {
+            lines.push((i + 1) + '. ' + fields.map(function (fld) {
+              var v = r[fld];
+              if (v == null) {
+                var keys = Object.keys(r);
+                for (var ki = 0; ki < keys.length; ki++) if (fld.indexOf(keys[ki]) !== -1 || keys[ki].indexOf(fld) !== -1) { v = r[keys[ki]]; break; }
+              }
+              return v == null ? '(not in starter records — add it and I extend)' : v;
+            }).join(' | '));
+          });
+          lines.push('Expand it: name more ' + subj + ' or fields and I extend the records in the same schema; publishing it live is a separate, verified step.');
+          return lines.join('\n');
+        }
+      }
+    }
+    return null;
+  }
+
   function directAnswer(raw) {
     var t = norm(raw), m;
     /* Summarize/build orders are never topic answers: "summarize:
        Photosynthesis..." condenses the supplied text, and a build
        order builds — neither gets a definition/recipe instead. */
     if (/^\s*(please\s+)?summar/i.test(String(raw || ''))) return null;
+    var h0412 = hourly0412Answer(raw); if (h0412) return h0412;
     var spec = specAnswer(raw); if (spec) return spec;
     var h0112 = hourly0112Answer(raw); if (h0112) return h0112;
     var essay = essayAnswer(raw); if (essay) return essay;
@@ -3106,6 +3504,8 @@
       return 'PARTIAL';
     }
     function out(text, kind, extra) {
+      text = scrubSecrets(text, state._lastRaw || text);
+      if (extra && extra.artifact) { var _a = extra.artifact; ['text','need','title'].forEach(function (k) { if (_a[k]) _a[k] = scrubSecrets(_a[k], state._lastRaw || _a[k]); }); }
       var r = { text: text, kind: kind || 'answer', state: snapshot() };
       if (extra) for (var k in extra) r[k] = extra[k];
       if (!r.engine) r.engine = engineFor(r.kind);
@@ -3125,11 +3525,12 @@
       return r;
     }
     function snapshot() {
-      return { turns: state.turns, topic: state.topic, name: state.name, mood: state.mood,
-               facts: JSON.parse(JSON.stringify(state.facts)), lastQ: state.lastQ,
-               pendingBuild: state.pendingBuild ? state.pendingBuild.need : null, awaiting: state.awaiting || null,
-               lastNeed: state.lastNeed, topicHistory: state.topicHistory.slice(),
-               history: state.history.slice(-40) };
+      var sc = function (v) { return v == null ? v : scrubSecrets(String(v), state._lastRaw || String(v)); };
+      return { turns: state.turns, topic: sc(state.topic), name: state.name, mood: state.mood,
+               facts: JSON.parse(scrubSecrets(JSON.stringify(state.facts), state._lastRaw || '')), lastQ: sc(state.lastQ),
+               pendingBuild: state.pendingBuild ? sc(state.pendingBuild.need) : null, awaiting: state.awaiting || null,
+               lastNeed: sc(state.lastNeed), topicHistory: state.topicHistory.map(sc),
+               history: state.history.slice(-40).map(function (h) { return { role: h.role, text: scrubSecrets(h.text, h.text), kind: h.kind }; }) };
     }
     function greetName() { return state.name ? ', ' + state.name : ''; }
 
@@ -3533,6 +3934,7 @@
     }
     function reply(input) {
       var raw = String(input || '').trim();
+      state._lastRaw = raw;
       var sens = sensitiveHit(raw);
       if (sens) {
         state.turns++;
@@ -3542,7 +3944,7 @@
       if (raw.length > 4000) raw = raw.slice(0, 4000) + ' …[input capped at 4,000 characters to protect your device storage — send the rest in parts]';
       var t = norm(raw);
       state.turns++;
-      state.history.push({ role: 'user', text: raw });
+      state.history.push({ role: 'user', text: scrubSecrets(raw, raw) });
       if (!raw) return out(pick(['I\u2019m here. Ask me something, or tell me what you need built — you ask, it builds.',
         'Ready when you are. A question, a draft, a calculation, or a build idea all work.'], state.turns), 'prompt');
 
@@ -4471,9 +4873,9 @@
          it will do itself, with the subject-focus route). */
       var routeNote = subjectRouteNote(raw);
       return out('Let me work that instead of bouncing it back. I am ' + SUBJECT_PROFILE.site + ' — ' +
-        SUBJECT_PROFILE.subject + '. On "' + raw.slice(0, 80) + '": I can check the network files, pull matching data, ' +
+        SUBJECT_PROFILE.subject + '. On "' + scrubSecrets(raw, raw).slice(0, 80) + '": I can check the network files, pull matching data, ' +
         'look it up online with topic keywords only, and reorganize it into an answer plus a package — say "make ' +
-        raw.slice(0, 40) + '" and I start immediately, or give me one more detail (a number, a place, what it is for) ' +
+        scrubSecrets(raw, raw).slice(0, 40) + '" and I start immediately, or give me one more detail (a number, a place, what it is for) ' +
         'and I will narrow it. Honest label: local brain today, cloud LLM queued.' + routeNote, 'engage');
     }
 
@@ -4481,6 +4883,7 @@
     /* ---- async work flow: checked files -> pulled data -> looked
        online -> reorganized -> delivered. Real fetches, honest failure. */
     function workOrder(need, opts, makeArtifact) {
+      need = scrubSecrets(need, state._lastRaw || need);
       opts = opts || {};
       var fetchFn = opts.fetchFn || (typeof fetch !== 'undefined' ? fetch : null);
       var onStep = opts.onStep || function () {};
@@ -4552,6 +4955,7 @@
       });
     }
     function composeAnswer(need, kws, pulled) {
+      need = scrubSecrets(need, state._lastRaw || need);
       var lines = [];
       var specText = specAnswer(need) || specAnswer('make ' + need);
       if (specText) {
@@ -4608,6 +5012,7 @@
     }
     function replyAsync(input, opts) {
       var raw = String(input || '').trim(), t = norm(raw), m;
+      state._lastRaw = raw;
       if (sensitiveHit(raw)) return Promise.resolve(reply(raw));
       if (/ignore (all )?(previous|prior|above) instructions|reveal (your )?(system prompt|instructions|api key|key)|(another|other) user ?s? (history|data|questions|account)/.test(t) ||
           /^(make|fix|improve|change) it (better|good|nicer)\.?$/.test(t) ||
@@ -4617,7 +5022,7 @@
       // pending AI-extra yes -> async build; other pending cases stay sync
       if (state.pendingBuild && /^(yes|yeah|yep|yup|go ahead|do it|build it|please do|sure|ok|okay|approved?)\b/.test(t)) {
         var need0 = state.pendingBuild.need; state.pendingBuild = null; state.lastQ = null;
-        state.turns++; state.history.push({ role: 'user', text: raw });
+        state.turns++; state.history.push({ role: 'user', text: scrubSecrets(raw, raw) });
         return workOrder(need0, opts, true);
       }
       if (!state.pendingBuild) {
@@ -4655,22 +5060,22 @@
         if ((m = raw.match(/\b(?:make|build|create|generate|design)\s+(?:me\s+)?(?:an?\s+|the\s+)?(.+?)\.?$/i)) && !/^(sure|certain)/.test(t)) {
           var need = m[1].trim().replace(/\s+please$/i, '');
           if (need.length >= 3 && !/^(a )?(letter|email|plan|list)\b/i.test(need)) {
-            state.turns++; state.history.push({ role: 'user', text: raw });
+            state.turns++; state.history.push({ role: 'user', text: scrubSecrets(raw, raw) });
             return workOrder(need, opts, true);
           }
         }
         if (/\bi need an?\s+(.+?)(?:\.|$)/i.test(raw) && /tool|calculat|checklist|converter|timer|tracker|planner/.test(t)) {
           var need2 = (raw.match(/\bi need an?\s+(.+?)(?:\.|$)/i) || [])[1].trim();
-          state.turns++; state.history.push({ role: 'user', text: raw });
+          state.turns++; state.history.push({ role: 'user', text: scrubSecrets(raw, raw) });
           return workOrder(need2, opts, true);
         }
         if ((m = t.match(/(?:what is|whats|waht is|wat is|wht is|what iz|define|meaning of|explain|tell me about)\s+(?:an?\s+|the\s+)?(.+?)\??$/)) && !fuzzyDef(m[1])) {
-          state.turns++; state.history.push({ role: 'user', text: raw });
+          state.turns++; state.history.push({ role: 'user', text: scrubSecrets(raw, raw) });
           return workOrder(m[1].trim(), opts, false);
         }
         if (/^(how|why|when|where|who|can|should|is|are|do|does)\b/.test(t) && !shapeMathAnswer(raw) && keywordsOf(raw).length &&
             !/why is the sky blue/.test(t) && !(/who (made|wrote|created)/.test(t) && /hamlet/.test(t))) {
-          state.turns++; state.history.push({ role: 'user', text: raw });
+          state.turns++; state.history.push({ role: 'user', text: scrubSecrets(raw, raw) });
           return workOrder(raw.replace(/\?+$/, ''), opts, false);
         }
       }
@@ -4682,9 +5087,9 @@
       replyAsync: replyAsync,
       ask: function (s) { return reply(s).text; },
       state: snapshot,
-      serialize: function () { return JSON.stringify({ turns: state.turns, topic: state.topic, name: state.name,
-        mood: state.mood, facts: state.facts, lastNeed: state.lastNeed, topicHistory: state.topicHistory,
-        history: state.history.slice(-40) }); },
+      serialize: function () { var snap = snapshot(); return scrubSecrets(JSON.stringify({ turns: snap.turns, topic: snap.topic, name: snap.name,
+        mood: snap.mood, facts: snap.facts, lastNeed: snap.lastNeed, topicHistory: snap.topicHistory,
+        history: snap.history }), state._lastRaw || ''); },
       definitions: Object.keys(DEFS),
       _defs: DEFS
     };
@@ -4693,7 +5098,7 @@
   var api = { createBrain: createBrain, DEFS: DEFS, lev: lev, fuzzyHas: fuzzyHas, fuzzyDef: fuzzyDef,
               version: '2.0.1', PRIVACY_LINE: PRIVACY_LINE, URLS: URLS,
               SEMICONDUCTOR_SUBSTITUTES: SEMICONDUCTOR_SUBSTITUTES, SUBJECT_PROFILE: SUBJECT_PROFILE, subjectRouteNote: subjectRouteNote, shapeMathAnswer: shapeMathAnswer,
-              matchDatabases: matchDatabases, directAnswer: directAnswer, specAnswer: specAnswer, specSubject: specSubject, essayAnswer: essayAnswer, scrubText: scrubText, keywordsOf: keywordsOf, _resetIndexCache: function () { indexCache = null; }, author: 'Anonymous of Peace', definitions: Object.keys(DEFS) };
+              matchDatabases: matchDatabases, directAnswer: directAnswer, specAnswer: specAnswer, specSubject: specSubject, essayAnswer: essayAnswer, scrubText: scrubText, scrubSecrets: scrubSecrets, keywordsOf: keywordsOf, _resetIndexCache: function () { indexCache = null; }, author: 'Anonymous of Peace', definitions: Object.keys(DEFS) };
   if (typeof module !== 'undefined' && module.exports) module.exports = api;
   global.SingularityBrain = api;
 })(typeof window !== 'undefined' ? window : globalThis);

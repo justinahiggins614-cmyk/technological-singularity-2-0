@@ -49,6 +49,8 @@ Design preview:
 https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/design-preview.html
 Ecosystem hub:
 https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/ecosystem/
+Singularity Mall (every link back to its original, paragraph each):
+https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/mall/
 Container:
 https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/container/
 AI-readable index:
