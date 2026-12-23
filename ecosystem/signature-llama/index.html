@@ -7,11 +7,30 @@ header{padding:28px 18px;background:linear-gradient(135deg,#0a1f44,#123a7a)}h1{m
 .steps{display:grid;grid-template-columns:repeat(auto-fit,minmax(160px,1fr));gap:10px}.step{background:#0a1c3d;border-radius:12px;padding:12px}.step b{color:var(--a);font-size:22px}
 button,a.btn{background:var(--a);color:#061224;border:0;border-radius:999px;padding:10px 16px;font-weight:700;text-decoration:none;display:inline-block;margin:4px;cursor:pointer}
 input{width:100%;padding:13px;border-radius:12px;border:1px solid #1e4a8a;background:#081a36;color:#fff;font-size:16px}
-#log div{margin:8px 0;padding:10px;border-radius:10px;background:#081a36;white-space:pre-wrap}footer{text-align:center;padding:24px;color:#9db8dd}canvas{width:100%;height:180px}</style></head><body>
+#log div{margin:8px 0;padding:10px;border-radius:10px;background:#081a36;white-space:pre-wrap}footer{text-align:center;padding:24px;color:#9db8dd}canvas{width:100%;height:180px}.svc{border:2px solid var(--a);background:linear-gradient(135deg,#0c2148,#081a36)}
+.svc .badge{display:inline-block;background:var(--a);color:#061224;font-weight:800;border-radius:999px;padding:5px 14px;font-size:13px;letter-spacing:.04em;text-transform:uppercase}
+.svc h2{font-size:clamp(22px,5vw,32px);margin:10px 0 6px}.svc .gg{font-size:18px;line-height:1.5}
+.svc .gg b{color:var(--a)}.svc .row{display:flex;gap:8px;flex-wrap:wrap;margin-top:12px}
+.svc .row input{flex:1;min-width:200px}.svc .doit{font-size:17px;padding:13px 26px}
+.svc .chip{background:transparent;color:#eaf4ff;border:1px solid #1e4a8a}
+.svc .behind{color:#9db8dd;font-size:14px}</style></head><body>
 <header><div class="wrap"><div class="accent" style="font-size:34px">🦙</div><h1>Signature Llama: The Fully Cyber Utilizable AI <span class="accent">2.0</span></h1>
 <p>Signature Llama — the chat engine that runs on every site in the network.</p><p><b>Free to use.</b> You ask. It builds.</p>
 <a class="btn" href="https://justinahiggins614-cmyk.github.io/signature-llama/">Classic site</a><a class="btn" href="https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/ecosystem/">Ecosystem hub</a><a class="btn" href="https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/">Singularity 2.0</a><a class="btn" href="accessible.txt">Accessible plain version</a></div></header>
 <main class="wrap">
+<!--SERVICE-FIRST--><section class="card svc" aria-label="Service">
+<span class="badge">AI</span>
+<h2>Ask the AI — Signature Llama: The Fully Cyber Utilizable AI</h2>
+<p class="gg"><b>Give</b> a prompt &rarr; <b>Get</b> a chat answer from the engine.</p>
+<div class="row"><input id="svc-q" placeholder="Ask anything…" aria-label="Ask the AI" onkeydown="if(event.key==='Enter')svcDo()">
+<button class="doit" onclick="svcDo()">Ask the AI</button></div>
+<p><button class="chip" onclick="ask('what can you do')">what can you do</button><button class="chip" onclick="ask('explain binary simply')">explain binary simply</button><button class="chip" onclick="ask('make a haiku about circuits')">make a haiku about circuits</button></p>
+<p class="behind">Self-explanatory: type it, tap Ask the AI, get the result below. Chat, database and generator sit behind this service. Free to use, by Anonymous of Peace.</p>
+<script>function svcDo(){var v=document.getElementById('svc-q').value.trim();if(!v)return;ask(v);document.getElementById('svc-q').value='';var l=document.getElementById('log');if(l)l.scrollIntoView({behavior:'smooth',block:'center'});}</script>
+</section><!--/SERVICE-FIRST-->
+
+
+
 <section class="card"><h2>Chat engine — subject AI chat</h2>
 <div id="log"><div>Hello — I look after Signature Llama: The Fully Cyber Utilizable AI only. Ask, or give a direct order and I build it right away. Chat stays on this device. Cloud AI has a daily limit that refreshes tomorrow; I keep working meanwhile.</div></div>
 <input id="q" placeholder="Ask or order..." aria-label="Ask or order" onkeydown="if(event.key==='Enter')ask()"><p><button onclick="ask('how many tokens is this sentence')">how many tokens is this sentence</button><button onclick="ask('build a prompt for a poem')">build a prompt for a poem</button><button onclick="ask('how do you work')">how do you work</button></p>

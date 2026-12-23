@@ -7,11 +7,30 @@ header{padding:28px 18px;background:linear-gradient(135deg,#0a1f44,#123a7a)}h1{m
 .steps{display:grid;grid-template-columns:repeat(auto-fit,minmax(160px,1fr));gap:10px}.step{background:#0a1c3d;border-radius:12px;padding:12px}.step b{color:var(--a);font-size:22px}
 button,a.btn{background:var(--a);color:#061224;border:0;border-radius:999px;padding:10px 16px;font-weight:700;text-decoration:none;display:inline-block;margin:4px;cursor:pointer}
 input{width:100%;padding:13px;border-radius:12px;border:1px solid #1e4a8a;background:#081a36;color:#fff;font-size:16px}
-#log div{margin:8px 0;padding:10px;border-radius:10px;background:#081a36;white-space:pre-wrap}footer{text-align:center;padding:24px;color:#9db8dd}canvas{width:100%;height:180px}</style></head><body>
+#log div{margin:8px 0;padding:10px;border-radius:10px;background:#081a36;white-space:pre-wrap}footer{text-align:center;padding:24px;color:#9db8dd}canvas{width:100%;height:180px}.svc{border:2px solid var(--a);background:linear-gradient(135deg,#0c2148,#081a36)}
+.svc .badge{display:inline-block;background:var(--a);color:#061224;font-weight:800;border-radius:999px;padding:5px 14px;font-size:13px;letter-spacing:.04em;text-transform:uppercase}
+.svc h2{font-size:clamp(22px,5vw,32px);margin:10px 0 6px}.svc .gg{font-size:18px;line-height:1.5}
+.svc .gg b{color:var(--a)}.svc .row{display:flex;gap:8px;flex-wrap:wrap;margin-top:12px}
+.svc .row input{flex:1;min-width:200px}.svc .doit{font-size:17px;padding:13px 26px}
+.svc .chip{background:transparent;color:#eaf4ff;border:1px solid #1e4a8a}
+.svc .behind{color:#9db8dd;font-size:14px}</style></head><body>
 <header><div class="wrap"><div class="accent" style="font-size:34px">🤖</div><h1>The Signature AI to Robot Matcher <span class="accent">2.0</span></h1>
 <p>Match an AI to a robot body — the right brain for the right machine.</p><p><b>Free to use.</b> You ask. It builds.</p>
 <a class="btn" href="https://justinahiggins614-cmyk.github.io/signature-ai-robot-matcher/">Classic site</a><a class="btn" href="https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/ecosystem/">Ecosystem hub</a><a class="btn" href="https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/">Singularity 2.0</a><a class="btn" href="accessible.txt">Accessible plain version</a></div></header>
 <main class="wrap">
+<!--SERVICE-FIRST--><section class="card svc" aria-label="Service">
+<span class="badge">AI / Spec</span>
+<h2>Match the robot — The Signature AI to Robot Matcher</h2>
+<p class="gg"><b>Give</b> an AI and a task &rarr; <b>Get</b> the robot body that matches.</p>
+<div class="row"><input id="svc-q" placeholder="e.g. robot for warehouse lifting" aria-label="Match the robot" onkeydown="if(event.key==='Enter')svcDo()">
+<button class="doit" onclick="svcDo()">Match the robot</button></div>
+<p><button class="chip" onclick="ask('robot for warehouse lifting')">robot for warehouse lifting</button><button class="chip" onclick="ask('match AI to a drone')">match AI to a drone</button><button class="chip" onclick="ask('make a robot match spec')">make a robot match spec</button></p>
+<p class="behind">Self-explanatory: type it, tap Match the robot, get the result below. Chat, database and generator sit behind this service. Free to use, by Anonymous of Peace.</p>
+<script>function svcDo(){var v=document.getElementById('svc-q').value.trim();if(!v)return;ask(v);document.getElementById('svc-q').value='';var l=document.getElementById('log');if(l)l.scrollIntoView({behavior:'smooth',block:'center'});}</script>
+</section><!--/SERVICE-FIRST-->
+
+
+
 <section class="card"><h2>Robot matcher — subject AI chat</h2>
 <div id="log"><div>Hello — I look after The Signature AI to Robot Matcher only. Ask, or give a direct order and I build it right away. Chat stays on this device. Cloud AI has a daily limit that refreshes tomorrow; I keep working meanwhile.</div></div>
 <input id="q" placeholder="Ask or order..." aria-label="Ask or order" onkeydown="if(event.key==='Enter')ask()"><p><button onclick="ask('match a robot for warehouse lifting')">match a robot for warehouse lifting</button><button onclick="ask('what sensors for navigation')">what sensors for navigation</button><button onclick="ask('match brain to body')">match brain to body</button></p>

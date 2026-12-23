@@ -293,7 +293,14 @@
    "compartment": "cmp-eco-signature-math",
    "classic_untouched": true,
    "price": "Free to use",
-   "section": "Calculators"
+   "section": "Calculators",
+   "service": {
+    "type": "Calculator / AI",
+    "give": "an equation or numbers",
+    "get": "the solved steps and answer",
+    "do_it": "Solve it",
+    "offer": "Give an equation or numbers \u2192 Get the solved steps and answer."
+   }
   },
   {
    "id": "batch1-signature-math",
@@ -337,7 +344,14 @@
    "compartment": "cmp-batch1-signature-math",
    "classic_untouched": true,
    "price": "Free to use",
-   "section": "Calculators"
+   "section": "Calculators",
+   "service": {
+    "type": "Calculator / AI",
+    "give": "an equation or numbers",
+    "get": "the solved steps and answer",
+    "do_it": "Solve it",
+    "offer": "Give an equation or numbers \u2192 Get the solved steps and answer."
+   }
   },
   {
    "id": "eco-jah-calculator",
@@ -382,7 +396,14 @@
    "compartment": "cmp-eco-jah-calculator",
    "classic_untouched": true,
    "price": "Free to use",
-   "section": "Calculators"
+   "section": "Calculators",
+   "service": {
+    "type": "Calculator / Program",
+    "give": "numbers and what to work out",
+    "get": "the calculation, done",
+    "do_it": "Calculate",
+    "offer": "Give numbers and what to work out \u2192 Get the calculation, done."
+   }
   },
   {
    "id": "batch1-jah-calculator",
@@ -427,7 +448,14 @@
    "compartment": "cmp-batch1-jah-calculator",
    "classic_untouched": true,
    "price": "Free to use",
-   "section": "Calculators"
+   "section": "Calculators",
+   "service": {
+    "type": "Calculator / Program",
+    "give": "numbers and what to work out",
+    "get": "the calculation, done",
+    "do_it": "Calculate",
+    "offer": "Give numbers and what to work out \u2192 Get the calculation, done."
+   }
   },
   {
    "id": "eco-jah-dictionary",
@@ -470,7 +498,14 @@
    "compartment": "cmp-eco-jah-dictionary",
    "classic_untouched": true,
    "price": "Free to use",
-   "section": "Databases"
+   "section": "Databases",
+   "service": {
+    "type": "Information",
+    "give": "a word",
+    "get": "its definition, pronunciation and synonyms",
+    "do_it": "Look it up",
+    "offer": "Give a word \u2192 Get its definition, pronunciation and synonyms."
+   }
   },
   {
    "id": "batch1-jah-dictionary",
@@ -513,7 +548,14 @@
    "compartment": "cmp-batch1-jah-dictionary",
    "classic_untouched": true,
    "price": "Free to use",
-   "section": "Databases"
+   "section": "Databases",
+   "service": {
+    "type": "Information",
+    "give": "a word",
+    "get": "its definition, pronunciation and synonyms",
+    "do_it": "Look it up",
+    "offer": "Give a word \u2192 Get its definition, pronunciation and synonyms."
+   }
   },
   {
    "id": "eco-jah-wiki",
@@ -557,7 +599,14 @@
    "compartment": "cmp-eco-jah-wiki",
    "classic_untouched": true,
    "price": "Free to use",
-   "section": "Databases"
+   "section": "Databases",
+   "service": {
+    "type": "Information",
+    "give": "a topic",
+    "get": "an encyclopedia article on it",
+    "do_it": "Find the article",
+    "offer": "Give a topic \u2192 Get an encyclopedia article on it."
+   }
   },
   {
    "id": "batch1-jah-wiki",
@@ -601,7 +650,14 @@
    "compartment": "cmp-batch1-jah-wiki",
    "classic_untouched": true,
    "price": "Free to use",
-   "section": "Databases"
+   "section": "Databases",
+   "service": {
+    "type": "Information",
+    "give": "a topic",
+    "get": "an encyclopedia article on it",
+    "do_it": "Find the article",
+    "offer": "Give a topic \u2192 Get an encyclopedia article on it."
+   }
   },
   {
    "id": "eco-jah-n-wiki-leaks",
@@ -650,7 +706,14 @@
    "compartment": "cmp-eco-jah-n-wiki-leaks",
    "classic_untouched": true,
    "price": "Free to use",
-   "section": "Patents / Specs"
+   "section": "Patents / Specs",
+   "service": {
+    "type": "Information / Spec",
+    "give": "an ID or topic",
+    "get": "the dossier file for it",
+    "do_it": "Pull the file",
+    "offer": "Give an ID or topic \u2192 Get the dossier file for it."
+   }
   },
   {
    "id": "batch1-jah-n-wiki-leaks",
@@ -699,7 +762,14 @@
    "compartment": "cmp-batch1-jah-n-wiki-leaks",
    "classic_untouched": true,
    "price": "Free to use",
-   "section": "Patents / Specs"
+   "section": "Patents / Specs",
+   "service": {
+    "type": "Information / Spec",
+    "give": "an ID or topic",
+    "get": "the dossier file for it",
+    "do_it": "Pull the file",
+    "offer": "Give an ID or topic \u2192 Get the dossier file for it."
+   }
   },
   {
    "id": "eco-signature-llama",
@@ -737,7 +807,14 @@
    "compartment": "cmp-eco-signature-llama",
    "classic_untouched": true,
    "price": "Free to use",
-   "section": "AI Models"
+   "section": "AI Models",
+   "service": {
+    "type": "AI",
+    "give": "a prompt",
+    "get": "a chat answer from the engine",
+    "do_it": "Ask the AI",
+    "offer": "Give a prompt \u2192 Get a chat answer from the engine."
+   }
   },
   {
    "id": "eco-jah-ai-models",
@@ -777,7 +854,14 @@
    "compartment": "cmp-eco-jah-ai-models",
    "classic_untouched": true,
    "price": "Free to use",
-   "section": "AI Models"
+   "section": "AI Models",
+   "service": {
+    "type": "Information",
+    "give": "a task or AI name",
+    "get": "the right AI and its link",
+    "do_it": "Find the AI",
+    "offer": "Give a task or AI name \u2192 Get the right AI and its link."
+   }
   },
   {
    "id": "eco-cyber-patent-catalog",
@@ -822,7 +906,14 @@
    "compartment": "cmp-eco-cyber-patent-catalog",
    "classic_untouched": true,
    "price": "Free to use",
-   "section": "Patents / Specs"
+   "section": "Patents / Specs",
+   "service": {
+    "type": "Information",
+    "give": "a keyword",
+    "get": "real public patent records",
+    "do_it": "Search patents",
+    "offer": "Give a keyword \u2192 Get real public patent records."
+   }
   },
   {
    "id": "eco-signature-one-archive",
@@ -872,7 +963,14 @@
    "compartment": "cmp-eco-signature-one-archive",
    "classic_untouched": true,
    "price": "Free to use",
-   "section": "Patents / Specs"
+   "section": "Patents / Specs",
+   "service": {
+    "type": "Spec",
+    "give": "a topic",
+    "get": "a JAH-SPEC draft, ready to file",
+    "do_it": "Draft the spec",
+    "offer": "Give a topic \u2192 Get a JAH-SPEC draft, ready to file."
+   }
   },
   {
    "id": "eco-jah-computer-systems",
@@ -910,7 +1008,14 @@
    "compartment": "cmp-eco-jah-computer-systems",
    "classic_untouched": true,
    "price": "Free to use",
-   "section": "Databases"
+   "section": "Databases",
+   "service": {
+    "type": "Information / Spec",
+    "give": "your need and budget",
+    "get": "a PC build spec that fits",
+    "do_it": "Spec my PC",
+    "offer": "Give your need and budget \u2192 Get a PC build spec that fits."
+   }
   },
   {
    "id": "eco-signature-books",
@@ -946,7 +1051,14 @@
    "compartment": "cmp-eco-signature-books",
    "classic_untouched": true,
    "price": "Free to use",
-   "section": "Apps"
+   "section": "Apps",
+   "service": {
+    "type": "Information",
+    "give": "a title or topic",
+    "get": "the book record to read",
+    "do_it": "Find the book",
+    "offer": "Give a title or topic \u2192 Get the book record to read."
+   }
   },
   {
    "id": "eco-signature-comics",
@@ -983,7 +1095,14 @@
    "compartment": "cmp-eco-signature-comics",
    "classic_untouched": true,
    "price": "Free to use",
-   "section": "Apps"
+   "section": "Apps",
+   "service": {
+    "type": "Store / Information",
+    "give": "a title or hero",
+    "get": "the comic to showcase \u2014 free to use",
+    "do_it": "Find the comic",
+    "offer": "Give a title or hero \u2192 Get the comic to showcase \u2014 free to use."
+   }
   },
   {
    "id": "eco-signature-newspapers",
@@ -1026,7 +1145,14 @@
    "compartment": "cmp-eco-signature-newspapers",
    "classic_untouched": true,
    "price": "Free to use",
-   "section": "Apps"
+   "section": "Apps",
+   "service": {
+    "type": "Information",
+    "give": "a date or topic",
+    "get": "the archived edition",
+    "do_it": "Find the edition",
+    "offer": "Give a date or topic \u2192 Get the archived edition."
+   }
   },
   {
    "id": "eco-signature-backend",
@@ -1067,7 +1193,14 @@
    "compartment": "cmp-eco-signature-backend",
    "classic_untouched": true,
    "price": "Free to use",
-   "section": "AI Models"
+   "section": "AI Models",
+   "service": {
+    "type": "Generator / AI",
+    "give": "the AI parts you want",
+    "get": "a combined AI spec, built",
+    "do_it": "Build the AI",
+    "offer": "Give the AI parts you want \u2192 Get a combined AI spec, built."
+   }
   },
   {
    "id": "eco-signature-boundless-generators",
@@ -1104,7 +1237,14 @@
    "compartment": "cmp-eco-signature-boundless-generators",
    "classic_untouched": true,
    "price": "Free to use",
-   "section": "Universal Generators"
+   "section": "Universal Generators",
+   "service": {
+    "type": "Generator",
+    "give": "a seed or type",
+    "get": "generated outputs",
+    "do_it": "Generate",
+    "offer": "Give a seed or type \u2192 Get generated outputs."
+   }
   },
   {
    "id": "eco-signature-ai-mixlab",
@@ -1137,7 +1277,14 @@
    "compartment": "cmp-eco-signature-ai-mixlab",
    "classic_untouched": true,
    "price": "Free to use",
-   "section": "Labs"
+   "section": "Labs",
+   "service": {
+    "type": "AI / Lab",
+    "give": "a combination to try",
+    "get": "the experiment result",
+    "do_it": "Run the experiment",
+    "offer": "Give a combination to try \u2192 Get the experiment result."
+   }
   },
   {
    "id": "eco-signature-ai-olypics",
@@ -1174,7 +1321,14 @@
    "compartment": "cmp-eco-signature-ai-olypics",
    "classic_untouched": true,
    "price": "Free to use",
-   "section": "AI Models"
+   "section": "AI Models",
+   "service": {
+    "type": "Program / AI",
+    "give": "a task",
+    "get": "AI benchmark results and medals",
+    "do_it": "Run the benchmark",
+    "offer": "Give a task \u2192 Get AI benchmark results and medals."
+   }
   },
   {
    "id": "eco-signature-chip-maker",
@@ -1214,7 +1368,14 @@
    "compartment": "cmp-eco-signature-chip-maker",
    "classic_untouched": true,
    "price": "Free to use",
-   "section": "Databases"
+   "section": "Databases",
+   "service": {
+    "type": "Spec / Generator",
+    "give": "what the chip must do",
+    "get": "a chip spec and reference",
+    "do_it": "Spec the chip",
+    "offer": "Give what the chip must do \u2192 Get a chip spec and reference."
+   }
   },
   {
    "id": "eco-signature-app-archive",
@@ -1252,7 +1413,14 @@
    "compartment": "cmp-eco-signature-app-archive",
    "classic_untouched": true,
    "price": "Free to use",
-   "section": "Databases"
+   "section": "Databases",
+   "service": {
+    "type": "Information / Program",
+    "give": "what the app must do",
+    "get": "the app record that fits",
+    "do_it": "Find the app",
+    "offer": "Give what the app must do \u2192 Get the app record that fits."
+   }
   },
   {
    "id": "eco-signature-ai-robot-matcher",
@@ -1287,7 +1455,14 @@
    "compartment": "cmp-eco-signature-ai-robot-matcher",
    "classic_untouched": true,
    "price": "Free to use",
-   "section": "AI Models"
+   "section": "AI Models",
+   "service": {
+    "type": "AI / Spec",
+    "give": "an AI and a task",
+    "get": "the robot body that matches",
+    "do_it": "Match the robot",
+    "offer": "Give an AI and a task \u2192 Get the robot body that matches."
+   }
   },
   {
    "id": "eco-signature-experiment-solver",
@@ -1324,7 +1499,14 @@
    "compartment": "cmp-eco-signature-experiment-solver",
    "classic_untouched": true,
    "price": "Free to use",
-   "section": "Labs"
+   "section": "Labs",
+   "service": {
+    "type": "Program / AI",
+    "give": "an experiment idea",
+    "get": "a design to simulate and solve it",
+    "do_it": "Solve the experiment",
+    "offer": "Give an experiment idea \u2192 Get a design to simulate and solve it."
+   }
   },
   {
    "id": "eco-signature-ai-image-video-maker",
@@ -1364,7 +1546,14 @@
    "compartment": "cmp-eco-signature-ai-image-video-maker",
    "classic_untouched": true,
    "price": "Free to use",
-   "section": "Apps"
+   "section": "Apps",
+   "service": {
+    "type": "Generator",
+    "give": "a prompt",
+    "get": "image / video creative",
+    "do_it": "Make the media",
+    "offer": "Give a prompt \u2192 Get image / video creative."
+   }
   },
   {
    "id": "eco-signature-ai-song-maker",
@@ -1405,7 +1594,14 @@
    "compartment": "cmp-eco-signature-ai-song-maker",
    "classic_untouched": true,
    "price": "Free to use",
-   "section": "Apps"
+   "section": "Apps",
+   "service": {
+    "type": "Generator",
+    "give": "a style or prompt",
+    "get": "a song or beat",
+    "do_it": "Make the song",
+    "offer": "Give a style or prompt \u2192 Get a song or beat."
+   }
   },
   {
    "id": "eco-signature-fixit",
@@ -1446,7 +1642,14 @@
    "compartment": "cmp-eco-signature-fixit",
    "classic_untouched": true,
    "price": "Free to use",
-   "section": "Calculators"
+   "section": "Calculators",
+   "service": {
+    "type": "AI / Information",
+    "give": "the symptom",
+    "get": "step-by-step fix steps",
+    "do_it": "Fix it",
+    "offer": "Give the symptom \u2192 Get step-by-step fix steps."
+   }
   },
   {
    "id": "eco-signature-university",
@@ -1488,7 +1691,14 @@
    "compartment": "cmp-eco-signature-university",
    "classic_untouched": true,
    "price": "Free to use",
-   "section": "Labs"
+   "section": "Labs",
+   "service": {
+    "type": "Information / Program",
+    "give": "a subject",
+    "get": "a course and lesson plan",
+    "do_it": "Start the lesson",
+    "offer": "Give a subject \u2192 Get a course and lesson plan."
+   }
   },
   {
    "id": "eco-signature-earth",
@@ -1525,7 +1735,14 @@
    "compartment": "cmp-eco-signature-earth",
    "classic_untouched": true,
    "price": "Free to use",
-   "section": "Websites"
+   "section": "Websites",
+   "service": {
+    "type": "Information",
+    "give": "a place",
+    "get": "planet map and catalog data",
+    "do_it": "Look it up",
+    "offer": "Give a place \u2192 Get planet map and catalog data."
+   }
   },
   {
    "id": "eco-signature-flight-school",
@@ -1563,7 +1780,14 @@
    "compartment": "cmp-eco-signature-flight-school",
    "classic_untouched": true,
    "price": "Free to use",
-   "section": "Websites"
+   "section": "Websites",
+   "service": {
+    "type": "Program",
+    "give": "your level",
+    "get": "a flight lesson / simulator step",
+    "do_it": "Start flying",
+    "offer": "Give your level \u2192 Get a flight lesson / simulator step."
+   }
   },
   {
    "id": "eco-signature-game-store",
@@ -1603,7 +1827,14 @@
    "compartment": "cmp-eco-signature-game-store",
    "classic_untouched": true,
    "price": "Free to use",
-   "section": "Apps"
+   "section": "Apps",
+   "service": {
+    "type": "Store / Program",
+    "give": "a game you want",
+    "get": "the playable / catalog game",
+    "do_it": "Find the game",
+    "offer": "Give a game you want \u2192 Get the playable / catalog game."
+   }
   },
   {
    "id": "eco-signature-website-creator",
@@ -1644,7 +1875,14 @@
    "compartment": "cmp-eco-signature-website-creator",
    "classic_untouched": true,
    "price": "Free to use",
-   "section": "Universal Generators"
+   "section": "Universal Generators",
+   "service": {
+    "type": "Generator / Program",
+    "give": "your website idea",
+    "get": "a website, built",
+    "do_it": "Build the website",
+    "offer": "Give your website idea \u2192 Get a website, built."
+   }
   },
   {
    "id": "eco-signature-antivirus",
@@ -1680,7 +1918,14 @@
    "compartment": "cmp-eco-signature-antivirus",
    "classic_untouched": true,
    "price": "Free to use",
-   "section": "Tools"
+   "section": "Tools",
+   "service": {
+    "type": "Program / Information",
+    "give": "a threat or file worry",
+    "get": "a defensive check and catalog",
+    "do_it": "Check it",
+    "offer": "Give a threat or file worry \u2192 Get a defensive check and catalog."
+   }
   },
   {
    "id": "eco-signature-os-updater",
@@ -1715,7 +1960,14 @@
    "compartment": "cmp-eco-signature-os-updater",
    "classic_untouched": true,
    "price": "Free to use",
-   "section": "Tools"
+   "section": "Tools",
+   "service": {
+    "type": "Program",
+    "give": "your OS",
+    "get": "upgrade pack information",
+    "do_it": "Check the upgrade",
+    "offer": "Give your OS \u2192 Get upgrade pack information."
+   }
   },
   {
    "id": "eco-signature-space-mapping",
@@ -1756,7 +2008,14 @@
    "compartment": "cmp-eco-signature-space-mapping",
    "classic_untouched": true,
    "price": "Free to use",
-   "section": "Websites"
+   "section": "Websites",
+   "service": {
+    "type": "Information / Generator",
+    "give": "an object in space",
+    "get": "star / planet map data",
+    "do_it": "Map it",
+    "offer": "Give an object in space \u2192 Get star / planet map data."
+   }
   },
   {
    "id": "eco-signature-cookbook",
@@ -1795,7 +2054,14 @@
    "compartment": "cmp-eco-signature-cookbook",
    "classic_untouched": true,
    "price": "Free to use",
-   "section": "Apps"
+   "section": "Apps",
+   "service": {
+    "type": "Information / Generator",
+    "give": "an ingredient or dish",
+    "get": "a recipe to cook",
+    "do_it": "Find the recipe",
+    "offer": "Give an ingredient or dish \u2192 Get a recipe to cook."
+   }
   },
   {
    "id": "eco-signature-spell-check",
@@ -1836,7 +2102,14 @@
    "compartment": "cmp-eco-signature-spell-check",
    "classic_untouched": true,
    "price": "Free to use",
-   "section": "Calculators"
+   "section": "Calculators",
+   "service": {
+    "type": "Program",
+    "give": "pasted text",
+    "get": "the corrected text",
+    "do_it": "Check the spelling",
+    "offer": "Give pasted text \u2192 Get the corrected text."
+   }
   },
   {
    "id": "eco-signature-image-grid-measure",
@@ -1872,7 +2145,14 @@
    "compartment": "cmp-eco-signature-image-grid-measure",
    "classic_untouched": true,
    "price": "Free to use",
-   "section": "Calculators"
+   "section": "Calculators",
+   "service": {
+    "type": "Program",
+    "give": "an image to measure",
+    "get": "grid and measurements",
+    "do_it": "Measure it",
+    "offer": "Give an image to measure \u2192 Get grid and measurements."
+   }
   },
   {
    "id": "eco-signature-cyber-mega-mall",
@@ -1912,7 +2192,14 @@
    "compartment": "cmp-eco-signature-cyber-mega-mall",
    "classic_untouched": true,
    "price": "Free to use",
-   "section": "Apps"
+   "section": "Apps",
+   "service": {
+    "type": "Store",
+    "give": "what you need",
+    "get": "the store / mall map",
+    "do_it": "Find the store",
+    "offer": "Give what you need \u2192 Get the store / mall map."
+   }
   },
   {
    "id": "eco-signature-3d-print",
@@ -1952,7 +2239,14 @@
    "compartment": "cmp-eco-signature-3d-print",
    "classic_untouched": true,
    "price": "Free to use",
-   "section": "Apps"
+   "section": "Apps",
+   "service": {
+    "type": "Store / Spec",
+    "give": "the object you want",
+    "get": "a printable spec and catalog entry",
+    "do_it": "Spec the print",
+    "offer": "Give the object you want \u2192 Get a printable spec and catalog entry."
+   }
   },
   {
    "id": "eco-signature-llama-2",

@@ -30,7 +30,19 @@
    "status": "live",
    "generated": true,
    "flagship": false,
-   "price": "Free to use"
+   "price": "Free to use",
+   "service": {
+    "type": "Calculator / AI",
+    "give": "an equation or numbers",
+    "get": "the solved steps and answer",
+    "do_it": "Solve it",
+    "examples": [
+     "solve x^2-5x+6=0",
+     "what is 17*24",
+     "make a fractions practice set"
+    ],
+    "offer": "Give an equation or numbers \u2192 Get the solved steps and answer."
+   }
   },
   {
    "n": 2,
@@ -44,7 +56,19 @@
    "status": "live",
    "generated": true,
    "flagship": false,
-   "price": "Free to use"
+   "price": "Free to use",
+   "service": {
+    "type": "Calculator / Program",
+    "give": "numbers and what to work out",
+    "get": "the calculation, done",
+    "do_it": "Calculate",
+    "examples": [
+     "15% of 240",
+     "what is 128*46",
+     "make a tip calculator"
+    ],
+    "offer": "Give numbers and what to work out \u2192 Get the calculation, done."
+   }
   },
   {
    "n": 3,
@@ -58,7 +82,19 @@
    "status": "live",
    "generated": true,
    "flagship": false,
-   "price": "Free to use"
+   "price": "Free to use",
+   "service": {
+    "type": "Information",
+    "give": "a word",
+    "get": "its definition, pronunciation and synonyms",
+    "do_it": "Look it up",
+    "examples": [
+     "define serendipity",
+     "what does boundless mean",
+     "make a word list about space"
+    ],
+    "offer": "Give a word \u2192 Get its definition, pronunciation and synonyms."
+   }
   },
   {
    "n": 4,
@@ -72,7 +108,19 @@
    "status": "live",
    "generated": true,
    "flagship": false,
-   "price": "Free to use"
+   "price": "Free to use",
+   "service": {
+    "type": "Information",
+    "give": "a topic",
+    "get": "an encyclopedia article on it",
+    "do_it": "Find the article",
+    "examples": [
+     "article about the Moon",
+     "what is the ecosystem",
+     "make an article outline about oceans"
+    ],
+    "offer": "Give a topic \u2192 Get an encyclopedia article on it."
+   }
   },
   {
    "n": 5,
@@ -86,7 +134,19 @@
    "status": "live",
    "generated": true,
    "flagship": false,
-   "price": "Free to use"
+   "price": "Free to use",
+   "service": {
+    "type": "Information / Spec",
+    "give": "an ID or topic",
+    "get": "the dossier file for it",
+    "do_it": "Pull the file",
+    "examples": [
+     "dossier on patent governance",
+     "what is JAH-SPEC",
+     "make a dossier index"
+    ],
+    "offer": "Give an ID or topic \u2192 Get the dossier file for it."
+   }
   },
   {
    "n": 6,
@@ -100,7 +160,19 @@
    "status": "live",
    "generated": true,
    "flagship": false,
-   "price": "Free to use"
+   "price": "Free to use",
+   "service": {
+    "type": "AI",
+    "give": "a prompt",
+    "get": "a chat answer from the engine",
+    "do_it": "Ask the AI",
+    "examples": [
+     "what can you do",
+     "explain binary simply",
+     "make a haiku about circuits"
+    ],
+    "offer": "Give a prompt \u2192 Get a chat answer from the engine."
+   }
   },
   {
    "n": 7,
@@ -114,7 +186,19 @@
    "status": "live",
    "generated": true,
    "flagship": false,
-   "price": "Free to use"
+   "price": "Free to use",
+   "service": {
+    "type": "Information",
+    "give": "a task or AI name",
+    "get": "the right AI and its link",
+    "do_it": "Find the AI",
+    "examples": [
+     "which AI writes songs",
+     "list AI models",
+     "make an AI shortlist for coding"
+    ],
+    "offer": "Give a task or AI name \u2192 Get the right AI and its link."
+   }
   },
   {
    "n": 8,
@@ -128,7 +212,19 @@
    "status": "live",
    "generated": true,
    "flagship": false,
-   "price": "Free to use"
+   "price": "Free to use",
+   "service": {
+    "type": "Information",
+    "give": "a keyword",
+    "get": "real public patent records",
+    "do_it": "Search patents",
+    "examples": [
+     "patents about batteries",
+     "search patent catalog",
+     "make a patent shortlist"
+    ],
+    "offer": "Give a keyword \u2192 Get real public patent records."
+   }
   },
   {
    "n": 9,
@@ -142,7 +238,19 @@
    "status": "live",
    "generated": true,
    "flagship": false,
-   "price": "Free to use"
+   "price": "Free to use",
+   "service": {
+    "type": "Spec",
+    "give": "a topic",
+    "get": "a JAH-SPEC draft, ready to file",
+    "do_it": "Draft the spec",
+    "examples": [
+     "make a cup speck",
+     "spec for a solar charger",
+     "what is a JAH-SPEC draft"
+    ],
+    "offer": "Give a topic \u2192 Get a JAH-SPEC draft, ready to file."
+   }
   },
   {
    "n": 10,
@@ -156,7 +264,19 @@
    "status": "live",
    "generated": true,
    "flagship": false,
-   "price": "Free to use"
+   "price": "Free to use",
+   "service": {
+    "type": "Information / Spec",
+    "give": "your need and budget",
+    "get": "a PC build spec that fits",
+    "do_it": "Spec my PC",
+    "examples": [
+     "gaming PC under 1000",
+     "make a PC build spec",
+     "what parts for video editing"
+    ],
+    "offer": "Give your need and budget \u2192 Get a PC build spec that fits."
+   }
   },
   {
    "n": 11,
@@ -170,7 +290,19 @@
    "status": "live",
    "generated": true,
    "flagship": false,
-   "price": "Free to use"
+   "price": "Free to use",
+   "service": {
+    "type": "Information",
+    "give": "a title or topic",
+    "get": "the book record to read",
+    "do_it": "Find the book",
+    "examples": [
+     "books about astronomy",
+     "find a book about history",
+     "make a reading list"
+    ],
+    "offer": "Give a title or topic \u2192 Get the book record to read."
+   }
   },
   {
    "n": 12,
@@ -184,7 +316,19 @@
    "status": "live",
    "generated": true,
    "flagship": false,
-   "price": "Free to use"
+   "price": "Free to use",
+   "service": {
+    "type": "Store / Information",
+    "give": "a title or hero",
+    "get": "the comic to showcase \u2014 free to use",
+    "do_it": "Find the comic",
+    "examples": [
+     "comics about space heroes",
+     "show comic catalog",
+     "make a comic reading list"
+    ],
+    "offer": "Give a title or hero \u2192 Get the comic to showcase \u2014 free to use."
+   }
   },
   {
    "n": 13,
@@ -198,7 +342,19 @@
    "status": "live",
    "generated": true,
    "flagship": false,
-   "price": "Free to use"
+   "price": "Free to use",
+   "service": {
+    "type": "Information",
+    "give": "a date or topic",
+    "get": "the archived edition",
+    "do_it": "Find the edition",
+    "examples": [
+     "news about the network",
+     "show newspaper archive",
+     "make an edition index"
+    ],
+    "offer": "Give a date or topic \u2192 Get the archived edition."
+   }
   },
   {
    "n": 14,
@@ -212,7 +368,19 @@
    "status": "live",
    "generated": true,
    "flagship": false,
-   "price": "Free to use"
+   "price": "Free to use",
+   "service": {
+    "type": "Generator / AI",
+    "give": "the AI parts you want",
+    "get": "a combined AI spec, built",
+    "do_it": "Build the AI",
+    "examples": [
+     "make a writer plus coder AI",
+     "combine chat and generator",
+     "what parts can I mix"
+    ],
+    "offer": "Give the AI parts you want \u2192 Get a combined AI spec, built."
+   }
   },
   {
    "n": 15,
@@ -226,7 +394,19 @@
    "status": "live",
    "generated": true,
    "flagship": false,
-   "price": "Free to use"
+   "price": "Free to use",
+   "service": {
+    "type": "Generator",
+    "give": "a seed or type",
+    "get": "generated outputs",
+    "do_it": "Generate",
+    "examples": [
+     "generate 10 ideas",
+     "make a generator pack",
+     "what can this generate"
+    ],
+    "offer": "Give a seed or type \u2192 Get generated outputs."
+   }
   },
   {
    "n": 16,
@@ -240,7 +420,19 @@
    "status": "live",
    "generated": true,
    "flagship": false,
-   "price": "Free to use"
+   "price": "Free to use",
+   "service": {
+    "type": "AI / Lab",
+    "give": "a combination to try",
+    "get": "the experiment result",
+    "do_it": "Run the experiment",
+    "examples": [
+     "test chat plus image AI",
+     "make a mix experiment",
+     "what happens if I combine AIs"
+    ],
+    "offer": "Give a combination to try \u2192 Get the experiment result."
+   }
   },
   {
    "n": 17,
@@ -254,7 +446,19 @@
    "status": "live",
    "generated": true,
    "flagship": false,
-   "price": "Free to use"
+   "price": "Free to use",
+   "service": {
+    "type": "Program / AI",
+    "give": "a task",
+    "get": "AI benchmark results and medals",
+    "do_it": "Run the benchmark",
+    "examples": [
+     "benchmark math AIs",
+     "who won the AI Olympics",
+     "make a benchmark scorecard"
+    ],
+    "offer": "Give a task \u2192 Get AI benchmark results and medals."
+   }
   },
   {
    "n": 18,
@@ -268,7 +472,19 @@
    "status": "live",
    "generated": true,
    "flagship": false,
-   "price": "Free to use"
+   "price": "Free to use",
+   "service": {
+    "type": "Spec / Generator",
+    "give": "what the chip must do",
+    "get": "a chip spec and reference",
+    "do_it": "Spec the chip",
+    "examples": [
+     "make a sensor chip speck",
+     "chip for low power",
+     "what chips are in the archive"
+    ],
+    "offer": "Give what the chip must do \u2192 Get a chip spec and reference."
+   }
   },
   {
    "n": 19,
@@ -282,7 +498,19 @@
    "status": "live",
    "generated": true,
    "flagship": false,
-   "price": "Free to use"
+   "price": "Free to use",
+   "service": {
+    "type": "Information / Program",
+    "give": "what the app must do",
+    "get": "the app record that fits",
+    "do_it": "Find the app",
+    "examples": [
+     "app for notes",
+     "find a calculator app",
+     "make an app shortlist"
+    ],
+    "offer": "Give what the app must do \u2192 Get the app record that fits."
+   }
   },
   {
    "n": 20,
@@ -296,7 +524,19 @@
    "status": "live",
    "generated": true,
    "flagship": false,
-   "price": "Free to use"
+   "price": "Free to use",
+   "service": {
+    "type": "AI / Spec",
+    "give": "an AI and a task",
+    "get": "the robot body that matches",
+    "do_it": "Match the robot",
+    "examples": [
+     "robot for warehouse lifting",
+     "match AI to a drone",
+     "make a robot match spec"
+    ],
+    "offer": "Give an AI and a task \u2192 Get the robot body that matches."
+   }
   },
   {
    "n": 21,
@@ -310,7 +550,19 @@
    "status": "live",
    "generated": true,
    "flagship": false,
-   "price": "Free to use"
+   "price": "Free to use",
+   "service": {
+    "type": "Program / AI",
+    "give": "an experiment idea",
+    "get": "a design to simulate and solve it",
+    "do_it": "Solve the experiment",
+    "examples": [
+     "pendulum experiment design",
+     "make an experiment plan",
+     "how do I test gravity"
+    ],
+    "offer": "Give an experiment idea \u2192 Get a design to simulate and solve it."
+   }
   },
   {
    "n": 22,
@@ -324,7 +576,19 @@
    "status": "live",
    "generated": true,
    "flagship": false,
-   "price": "Free to use"
+   "price": "Free to use",
+   "service": {
+    "type": "Generator",
+    "give": "a prompt",
+    "get": "image / video creative",
+    "do_it": "Make the media",
+    "examples": [
+     "make a poster of a futuristic city",
+     "make a logo idea",
+     "what media can you make"
+    ],
+    "offer": "Give a prompt \u2192 Get image / video creative."
+   }
   },
   {
    "n": 23,
@@ -338,7 +602,19 @@
    "status": "live",
    "generated": true,
    "flagship": false,
-   "price": "Free to use"
+   "price": "Free to use",
+   "service": {
+    "type": "Generator",
+    "give": "a style or prompt",
+    "get": "a song or beat",
+    "do_it": "Make the song",
+    "examples": [
+     "make a chill beat",
+     "make a song about the road",
+     "what styles can you make"
+    ],
+    "offer": "Give a style or prompt \u2192 Get a song or beat."
+   }
   },
   {
    "n": 24,
@@ -352,7 +628,19 @@
    "status": "live",
    "generated": true,
    "flagship": false,
-   "price": "Free to use"
+   "price": "Free to use",
+   "service": {
+    "type": "AI / Information",
+    "give": "the symptom",
+    "get": "step-by-step fix steps",
+    "do_it": "Fix it",
+    "examples": [
+     "faucet drips all night",
+     "phone battery drains fast",
+     "make a repair checklist"
+    ],
+    "offer": "Give the symptom \u2192 Get step-by-step fix steps."
+   }
   },
   {
    "n": 25,
@@ -366,7 +654,19 @@
    "status": "live",
    "generated": true,
    "flagship": false,
-   "price": "Free to use"
+   "price": "Free to use",
+   "service": {
+    "type": "Information / Program",
+    "give": "a subject",
+    "get": "a course and lesson plan",
+    "do_it": "Start the lesson",
+    "examples": [
+     "teach me fractions",
+     "lesson on electricity",
+     "make a study plan"
+    ],
+    "offer": "Give a subject \u2192 Get a course and lesson plan."
+   }
   },
   {
    "n": 26,
@@ -380,7 +680,19 @@
    "status": "live",
    "generated": true,
    "flagship": false,
-   "price": "Free to use"
+   "price": "Free to use",
+   "service": {
+    "type": "Information",
+    "give": "a place",
+    "get": "planet map and catalog data",
+    "do_it": "Look it up",
+    "examples": [
+     "data about oceans",
+     "what is Signature Earth",
+     "make a place report"
+    ],
+    "offer": "Give a place \u2192 Get planet map and catalog data."
+   }
   },
   {
    "n": 27,
@@ -394,7 +706,19 @@
    "status": "live",
    "generated": true,
    "flagship": false,
-   "price": "Free to use"
+   "price": "Free to use",
+   "service": {
+    "type": "Program",
+    "give": "your level",
+    "get": "a flight lesson / simulator step",
+    "do_it": "Start flying",
+    "examples": [
+     "beginner flight lesson",
+     "how do planes turn",
+     "make a flight checklist"
+    ],
+    "offer": "Give your level \u2192 Get a flight lesson / simulator step."
+   }
   },
   {
    "n": 28,
@@ -408,7 +732,19 @@
    "status": "live",
    "generated": true,
    "flagship": false,
-   "price": "Free to use"
+   "price": "Free to use",
+   "service": {
+    "type": "Store / Program",
+    "give": "a game you want",
+    "get": "the playable / catalog game",
+    "do_it": "Find the game",
+    "examples": [
+     "puzzle game",
+     "show game catalog",
+     "make a game shortlist"
+    ],
+    "offer": "Give a game you want \u2192 Get the playable / catalog game."
+   }
   },
   {
    "n": 29,
@@ -422,7 +758,19 @@
    "status": "live",
    "generated": true,
    "flagship": false,
-   "price": "Free to use"
+   "price": "Free to use",
+   "service": {
+    "type": "Generator / Program",
+    "give": "your website idea",
+    "get": "a website, built",
+    "do_it": "Build the website",
+    "examples": [
+     "make a website for a bakery",
+     "make a portfolio site",
+     "what sites can you build"
+    ],
+    "offer": "Give your website idea \u2192 Get a website, built."
+   }
   },
   {
    "n": 30,
@@ -436,7 +784,19 @@
    "status": "live",
    "generated": true,
    "flagship": false,
-   "price": "Free to use"
+   "price": "Free to use",
+   "service": {
+    "type": "Program / Information",
+    "give": "a threat or file worry",
+    "get": "a defensive check and catalog",
+    "do_it": "Check it",
+    "examples": [
+     "suspicious email link",
+     "how do I stay safe online",
+     "make a safety checklist"
+    ],
+    "offer": "Give a threat or file worry \u2192 Get a defensive check and catalog."
+   }
   },
   {
    "n": 31,
@@ -450,7 +810,19 @@
    "status": "live",
    "generated": true,
    "flagship": false,
-   "price": "Free to use"
+   "price": "Free to use",
+   "service": {
+    "type": "Program",
+    "give": "your OS",
+    "get": "upgrade pack information",
+    "do_it": "Check the upgrade",
+    "examples": [
+     "upgrade my OS",
+     "what is the latest pack",
+     "make an upgrade checklist"
+    ],
+    "offer": "Give your OS \u2192 Get upgrade pack information."
+   }
   },
   {
    "n": 32,
@@ -464,7 +836,19 @@
    "status": "live",
    "generated": true,
    "flagship": false,
-   "price": "Free to use"
+   "price": "Free to use",
+   "service": {
+    "type": "Information / Generator",
+    "give": "an object in space",
+    "get": "star / planet map data",
+    "do_it": "Map it",
+    "examples": [
+     "map the planets",
+     "data about Mars",
+     "make a star map"
+    ],
+    "offer": "Give an object in space \u2192 Get star / planet map data."
+   }
   },
   {
    "n": 33,
@@ -478,7 +862,19 @@
    "status": "live",
    "generated": true,
    "flagship": false,
-   "price": "Free to use"
+   "price": "Free to use",
+   "service": {
+    "type": "Information / Generator",
+    "give": "an ingredient or dish",
+    "get": "a recipe to cook",
+    "do_it": "Find the recipe",
+    "examples": [
+     "recipe with chicken and rice",
+     "make a dinner plan",
+     "what can I cook with eggs"
+    ],
+    "offer": "Give an ingredient or dish \u2192 Get a recipe to cook."
+   }
   },
   {
    "n": 34,
@@ -492,7 +888,19 @@
    "status": "live",
    "generated": true,
    "flagship": false,
-   "price": "Free to use"
+   "price": "Free to use",
+   "service": {
+    "type": "Program",
+    "give": "pasted text",
+    "get": "the corrected text",
+    "do_it": "Check the spelling",
+    "examples": [
+     "check teh quik brown fox",
+     "spell check my paragraph",
+     "make a spelling practice set"
+    ],
+    "offer": "Give pasted text \u2192 Get the corrected text."
+   }
   },
   {
    "n": 35,
@@ -506,7 +914,19 @@
    "status": "live",
    "generated": true,
    "flagship": false,
-   "price": "Free to use"
+   "price": "Free to use",
+   "service": {
+    "type": "Program",
+    "give": "an image to measure",
+    "get": "grid and measurements",
+    "do_it": "Measure it",
+    "examples": [
+     "measure this image",
+     "how does grid measure work",
+     "make a measurement report"
+    ],
+    "offer": "Give an image to measure \u2192 Get grid and measurements."
+   }
   },
   {
    "n": 36,
@@ -520,7 +940,19 @@
    "status": "live",
    "generated": true,
    "flagship": false,
-   "price": "Free to use"
+   "price": "Free to use",
+   "service": {
+    "type": "Store",
+    "give": "what you need",
+    "get": "the store / mall map",
+    "do_it": "Find the store",
+    "examples": [
+     "store for electronics",
+     "show mall map",
+     "make a shopping list"
+    ],
+    "offer": "Give what you need \u2192 Get the store / mall map."
+   }
   },
   {
    "n": 37,
@@ -534,7 +966,19 @@
    "status": "live",
    "generated": true,
    "flagship": false,
-   "price": "Free to use"
+   "price": "Free to use",
+   "service": {
+    "type": "Store / Spec",
+    "give": "the object you want",
+    "get": "a printable spec and catalog entry",
+    "do_it": "Spec the print",
+    "examples": [
+     "make a phone stand speck",
+     "printable cup holder",
+     "what can I print"
+    ],
+    "offer": "Give the object you want \u2192 Get a printable spec and catalog entry."
+   }
   },
   {
    "n": 38,
@@ -543,7 +987,8 @@
    "category": "AI",
    "thing": "Signature Llama 2.0 \u2014 the 2.0 chat engine, already its own 2.0 site.",
    "tool": "Chat engine 2.0",
-   "classic": null, "classic_note": "No classic — 2.0 only",
+   "classic": null,
+   "classic_note": "No classic \u2014 2.0 only",
    "two": "https://justinahiggins614-cmyk.github.io/signature-llama-2/",
    "status": "live",
    "generated": false,
@@ -557,7 +1002,8 @@
    "category": "AI",
    "thing": "The Signature AI \u2014 Project 2 flagship, The Signature AI 2.0.",
    "tool": "Flagship AI",
-   "classic": null, "classic_note": "No classic — 2.0 only",
+   "classic": null,
+   "classic_note": "No classic \u2014 2.0 only",
    "two": "https://justinahiggins614-cmyk.github.io/signature-the-ai/",
    "status": "live",
    "generated": false,
@@ -601,7 +1047,8 @@
    "category": "Flagship",
    "thing": "The standalone website builder and Muse's website standard \u2014 design system, templates, 3,440 build skills, router pulls what a build needs.",
    "tool": "Website builder",
-   "classic": null, "classic_note": "No classic — 2.0 only",
+   "classic": null,
+   "classic_note": "No classic \u2014 2.0 only",
    "two": "https://justinahiggins614-cmyk.github.io/signature-anything-maker-2-0/",
    "status": "live",
    "generated": false,
@@ -615,7 +1062,8 @@
    "category": "Flagship",
    "thing": "All state and federal laws indexed from official sources, plus the 484-type Violation Catalog ELF scans rants against.",
    "tool": "Law library",
-   "classic": null, "classic_note": "No classic — 2.0 only",
+   "classic": null,
+   "classic_note": "No classic \u2014 2.0 only",
    "two": "https://justinahiggins614-cmyk.github.io/signature-law-library/",
    "status": "live",
    "generated": false,
