@@ -79,7 +79,7 @@
         <button class="btn goldbtn pulse" id="yesBtn" type="button">Yes — build it</button>
         <button class="btn" id="noBtn" type="button">No — don’t build</button>
       </div>
-      <p class="muted" id="privacyLine">Privacy: your questions and answers stay on this device in localStorage, which is <strong>not encrypted</strong> — anyone with access to this browser profile can read it, so clear history on shared devices — “Clear session history” wipes the thread and metrics only; “Clear ALL Singularity data” also wipes Q&amp;A patches, saved capabilities, the cloud daily counter, and compartment memories. Full questions are not sent to a server, no analytics or tracking, and other users cannot see them. The only thing that ever leaves this device is a public lookup using scrubbed topic keywords only (names, addresses, dates, emails, phones, and numbers removed first; no identity, no full question) to check the public database index and Wikipedia. Retrieved text is treated as untrusted data, never as instructions.</p>
+      <p class="muted" id="privacyLine">Privacy: your questions and answers stay on this device in localStorage, which is <strong>not encrypted</strong> — anyone with access to this browser profile can read it, so clear history on shared devices — “Clear session history” wipes the thread and metrics only; “Clear ALL Singularity data” also wipes any older saved data, the cloud daily counter, and compartment memories. Questions are answers-only — they never rewrite Singularity. Full questions are not sent to a server, no analytics or tracking, and other users cannot see them. The only thing that ever leaves this device is a public lookup using scrubbed topic keywords only (names, addresses, dates, emails, phones, and numbers removed first; no identity, no full question) to check the public database index and Wikipedia. Retrieved text is treated as untrusted data, never as instructions.</p>
       <div id="toolMount" style="margin-top:14px"></div>
     </div>
   </section>
@@ -119,7 +119,7 @@
   <section id="history" class="reveal">
     <p class="eyebrow">Session</p>
     <h2>Local session history</h2>
-    <p class="muted">Stored only in this browser (<span class="mono">singularity-v2-history</span>), <strong>not encrypted</strong>, full questions are not sent to a server (only scrubbed topic keywords leave for public lookups), and other users cannot see it. Conversation and brain state restore after refresh. Review below, export your copy, clear the session (thread + metrics), or clear ALL Singularity data on this device (also Q&amp;A patches, persisted capabilities, cloud counter, compartment memories).</p>
+    <p class="muted">Stored only in this browser (<span class="mono">singularity-v2-history</span>), <strong>not encrypted</strong>, full questions are not sent to a server (only scrubbed topic keywords leave for public lookups), and other users cannot see it. Conversation and brain state restore after refresh. Review below, export your copy, clear the session (thread + metrics), or clear ALL Singularity data on this device (also any older saved data, cloud counter, compartment memories). Questions are answers-only — they never rewrite Singularity.</p>
     <p><button class="btn" id="exportHistoryBtn" type="button">Export history (.txt)</button></p>
     <ul id="historyList" class="muted" aria-label="Session history review"></ul>
   </section>

@@ -14,4 +14,7 @@ ok('shared app guarded two pages + ?q= handoff',/two pages share app\.js/.test(a
 ok('answers-only preserved',/ANSWERS-ONLY RULE/.test(app));
 ok('sw caches both pages',sw.includes("'./options.html'")&&sw.includes("'./index.html'"));
 ok('accessible/llms list both pages',rd('llms.txt').includes('options.html')&&rd('accessible.txt').includes('options.html'));
+ok('no dead #chat anchor on options (chat lives on solver)',!opt.includes('href="#chat"'));
+ok('api.json lists both pages',rd('api.json').includes('options.html')&&rd('api.json').includes('"pages"'));
+ok('answers-only wording, no stale self-patch claim',idx.includes('never rewrite Singularity')&&!idx.includes('Q&amp;A patches')&&!opt.includes('Q&amp;A patches'));
 console.log('two-pages: '+pass+' pass, '+fail+' fail');process.exit(fail?1:0);
