@@ -2,12 +2,12 @@
    Round 2: deletes ONLY Singularity-owned caches (singularity-v2- prefix),
    network-first for HTML/JS/JSON/CSS so hourly fixes reach returning phones, cache is offline fallback only; JSON/assets fail honestly
    instead of silently serving HTML. */
-var CACHE = 'singularity-v2-2.0.16';
+var CACHE = 'singularity-v2-2.0.17';
 var PREFIX = 'singularity-v2-';
 var ASSETS = ['./', './index.html', './options.html', './accessible.html', './brain.js', './app.js', './design-tokens.css', './design-system.css',
   './components.css', './animations.css', './responsive.css', './accessibility.css', './theme.js', './navigation.js',
   './visuals.css', './accessible.txt', './completion/core.js', './completion/ui.js', './completion/round2.js',
-  './llm-engine.js', './abilities.js', './qa/qa-lookup.js', './qa/qa-generator.js', './qa/singularity.json', './site-config.json', './manifest.webmanifest', './favicon.svg'];
+  './llm-engine.js', './abilities.js', './qa/qa-lookup.js', './qa/qa-generator.js', './qa/singularity.json', './site-config.json', './manifest.webmanifest', './favicon.svg', './jobs/', './jobs/index.html', './jobs/job.html', './jobs/jobs-core.js', './jobs/accessible.html', './jobs/accessible.txt'];
 self.addEventListener('install', function (e) {
   e.waitUntil(caches.open(CACHE).then(function (c) { return c.addAll(ASSETS); }).then(function () { return self.skipWaiting(); }));
 });

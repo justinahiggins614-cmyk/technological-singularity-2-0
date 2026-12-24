@@ -1,0 +1,114 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Jobs Universe — every job gets a website | Singularity 2.0</title>
+<meta name="description" content="Give a job, task, field, or organization need. Get its website, calculator, generator, AI help, and organization network. 1,858 job websites across 18 fields, plus a universal generator for any new need.">
+<style>
+:root{--bg:#07142e;--card:#0d2148;--line:#2a4a8a;--gold:#f5c451;--blue:#8fc1ff;--text:#eef3ff;--muted:#b9c8e8}
+*{box-sizing:border-box}body{margin:0;font-family:system-ui,-apple-system,Segoe UI,Roboto,sans-serif;background:radial-gradient(900px 500px at 80% -10%,#14356e,var(--bg));color:var(--text)}
+main{max-width:960px;margin:auto;padding:22px 16px 70px}a{color:var(--blue)}
+.badge{color:var(--gold);font-weight:800;letter-spacing:.08em;font-size:13px}
+h1{font-size:clamp(28px,6vw,44px);line-height:1.08;margin:8px 0}h2{color:var(--gold);margin-top:34px}
+.lede{font-size:18px;color:var(--muted);max-width:44em}.card{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:18px;margin:14px 0}
+.giveget{display:grid;grid-template-columns:1fr 1fr;gap:12px}@media(max-width:640px){.giveget{grid-template-columns:1fr}}
+.giveget div{background:#0a1c3d;border:1px solid var(--line);border-radius:14px;padding:14px}
+input,select,textarea{width:100%;font-size:17px;padding:13px;border-radius:12px;border:1px solid var(--line);background:#081a38;color:var(--text);margin:6px 0}
+button,.btn{display:inline-block;background:var(--gold);color:#1a1400;border:0;font-weight:800;font-size:16px;padding:13px 18px;border-radius:12px;cursor:pointer;text-decoration:none;margin:4px 4px 4px 0}
+.btn.alt{background:#16305e;color:var(--text);border:1px solid var(--line)}
+.chips{display:flex;flex-wrap:wrap;gap:8px}.chip{background:#16305e;border:1px solid var(--line);color:var(--text);padding:9px 13px;border-radius:999px;font-size:14px;font-weight:600}
+.chip[aria-pressed="true"]{background:var(--gold);color:#1a1400}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(240px,1fr));gap:12px}
+.job{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:14px}.job a{font-weight:800;font-size:17px;text-decoration:none}
+.muted{color:var(--muted)}.small{font-size:14px}pre{white-space:pre-wrap;background:#081a38;border:1px solid var(--line);border-radius:12px;padding:14px;max-height:420px;overflow:auto}
+nav.top{display:flex;flex-wrap:wrap;gap:14px;padding:14px 16px;border-bottom:1px solid var(--line)}nav.top a{text-decoration:none;font-weight:700}
+</style></head><body>
+<nav class="top"><a href="../">Singularity Solver</a><a href="../options.html">All Options</a><a href="../mall/">Mall</a><a href="../ecosystem/">Ecosystem</a><a href="fields/">All Fields</a><a href="accessible.html">Plain accessible</a></nav>
+<main>
+<p class="badge">2.0 SERVICE · JOBS UNIVERSE · WAVE 1 LIVE</p>
+<h1>Every job gets a website.</h1>
+<div class="giveget">
+<div><b>Give:</b> a job, task, field, or organization need — “electrician”, “ML engineer”, “start a bakery team”, anything.</div>
+<div><b>Get:</b> its own website with tasks, a real calculator, a document generator, AI help, and the organization network it works with. Not listed? The universal generator makes it on the spot.</div>
+</div>
+<p class="lede" id="counts">Loading the directory…</p>
+
+<section class="card" aria-label="Search jobs">
+<label for="q"><b>Search 1,858 job websites</b></label>
+<input id="q" type="search" placeholder="Try: frontend, nurse, welder, bakery, AI agent, organization…" autocomplete="off">
+<div class="chips" id="fieldChips" role="group" aria-label="Filter by field"></div>
+<p class="small muted" id="resultCount" aria-live="polite"></p>
+<div class="grid" id="results"></div>
+<p><button id="moreBtn" type="button">Show more</button> <button id="randomBtn" class="btn alt" type="button">Surprise me — random job</button> <a class="btn alt" href="fields/">Browse all fields (no search needed)</a></p>
+</section>
+
+<section class="card" aria-label="New job or need generator">
+<h2 style="margin-top:0">New job or need not listed? Make it now.</h2>
+<p class="muted">The universal generator builds the complete job website spec on the spot — tasks, tools, calculator, generator outputs, organization network — downloadable and filed with a deterministic JAH-JOB id. This is how gaps get filled boundlessly, and hourly coverage adds new jobs to the directory permanently.</p>
+<label>Job / need title<input id="needTitle" placeholder="e.g. Drone Roof Inspector"></label>
+<label>Field (optional)<select id="needField"><option value="">Auto-detect from title/need</option></select></label>
+<label>What is needed?<textarea id="needText" rows="3" placeholder="Who it helps, what done looks like, any constraints…"></textarea></label>
+<p><button id="makeNeedBtn" type="button">Generate this job website</button>
+<button id="needDownload" class="btn alt" type="button" disabled>Download spec (.txt)</button>
+<button id="needCopy" class="btn alt" type="button" disabled>Copy spec</button>
+<a id="needOpen" class="btn alt" href="#" hidden>Open its job page →</a></p>
+<pre id="needOut" hidden></pre>
+</section>
+
+<section class="card">
+<h2 style="margin-top:0">Build an organization</h2>
+<p class="muted">Pick any job page and use its Organization Builder: it networks the jobs that work together into a team, in hire order, with a downloadable 30-day plan. Start with one of these centers:</p>
+<p>
+<a class="btn alt" href="job.html?id=operations-manager">Operations Manager</a>
+<a class="btn alt" href="job.html?id=engineering-manager">Engineering Manager</a>
+<a class="btn alt" href="job.html?id=general-contractor">General Contractor</a>
+<a class="btn alt" href="job.html?id=registered-nurse">Registered Nurse</a>
+<a class="btn alt" href="job.html?id=restaurant-manager">Restaurant Manager</a>
+<a class="btn alt" href="job.html?id=ai-engineer">AI Engineer</a>
+</p>
+</section>
+
+<p class="small muted">Honest label: wave 1 is a template-derived directory (structured family templates + explicit role lists) with a dynamic service page per job. Tasks/tools are starting points to tailor. No salary or employment statistics are claimed. Check licensing/credential requirements where required. The full complete-set per job — database pair, generator, AI, patent/spec — is the hourly queue, checked hourly until all possible jobs are covered.</p>
+<p class="small muted">Free to use. By Anonymous of Peace. Questions stay on your device; AI help routes to the Singularity solver with job context.</p>
+<p class="small">Plain links: <a href="accessible.txt">accessible.txt</a> · <a href="fields/">fields index</a> · <a href="../">Solver</a> · <a href="../mall/">Mall</a></p>
+</main>
+<script src="jobs-data.js"></script><script src="jobs-core.js"></script>
+<script>
+(function(){
+var D=window.JOBS_DATA,C=window.JobsCore,field='',shown=60,current=[];
+var counts=document.getElementById('counts');
+counts.textContent=D.total.toLocaleString()+' job websites across '+D.fields.length+' fields — software in depth ('+(D.counts['Software & IT']||0)+'), healthcare, engineering, trades, business, law, education, media, creator/AI-era and more. Each one a working service page.';
+var chips=document.getElementById('fieldChips');
+function chip(label,val){var b=document.createElement('button');b.type='button';b.className='chip';b.textContent=label;b.setAttribute('aria-pressed',val===field?'true':'false');
+b.onclick=function(){field=val;shown=60;Array.prototype.forEach.call(chips.children,function(x){x.setAttribute('aria-pressed','false')});b.setAttribute('aria-pressed','true');render();};chips.appendChild(b);}
+chip('All fields','');D.fields.forEach(function(f){chip(f+' ('+D.counts[f]+')',f);});
+var sel=document.getElementById('needField');D.fields.forEach(function(f){var o=document.createElement('option');o.value=f;o.textContent=f;sel.appendChild(o);});
+function esc(s){return s.replace(/&/g,'&amp;').replace(/</g,'&lt;');}
+function render(){
+ current=C.search(D,document.getElementById('q').value,field);
+ document.getElementById('resultCount').textContent=current.length.toLocaleString()+' job websites match'+(field?' in '+field:'')+'. Showing '+Math.min(shown,current.length)+'.';
+ document.getElementById('results').innerHTML=current.slice(0,shown).map(function(j){
+  return '<div class="job"><a href="job.html?id='+j.id+'">'+esc(j.title)+'</a><div class="small muted">'+esc(j.field)+' · '+esc(j.family)+'</div><div class="small">Calculator · Generator · AI help · Org network</div></div>';}).join('')
+  || '<p>No match in the directory yet — use the generator below and make it now. It files the new job for hourly coverage.</p>';
+ document.getElementById('moreBtn').disabled=shown>=current.length;
+}
+document.getElementById('q').addEventListener('input',function(){shown=60;render();});
+document.getElementById('moreBtn').onclick=function(){shown+=60;render();};
+document.getElementById('randomBtn').onclick=function(){var j=D.jobs[Math.floor(Math.random()*D.jobs.length)];location.href='job.html?id='+j.id;};
+render();
+var lastNeed=null;
+function download(name,text){var a=document.createElement('a');a.href=URL.createObjectURL(new Blob([text],{type:'text/plain'}));a.download=name;document.body.appendChild(a);a.click();a.remove();}
+document.getElementById('makeNeedBtn').onclick=function(){
+ var title=document.getElementById('needTitle').value.trim()||'New Job';
+ var need=document.getElementById('needText').value.trim();
+ lastNeed=C.makeNeed(D,title,sel.value,need);
+ var out=document.getElementById('needOut');out.hidden=false;out.textContent=lastNeed.text;
+ document.getElementById('needDownload').disabled=false;document.getElementById('needCopy').disabled=false;
+ var open=document.getElementById('needOpen');open.hidden=false;
+ open.href='job.html?need='+encodeURIComponent(title)+'&field='+encodeURIComponent(lastNeed.job.field)+'&about='+encodeURIComponent(need);
+ try{var filed=JSON.parse(localStorage.getItem('jah-jobs-filed')||'[]');filed.push({id:lastNeed.filedId,title:title,field:lastNeed.job.field,need:need,at:new Date().toISOString()});localStorage.setItem('jah-jobs-filed',JSON.stringify(filed.slice(-200)));}catch(e){}
+};
+document.getElementById('needDownload').onclick=function(){if(lastNeed)download(lastNeed.job.id+'-job-website-spec.txt',lastNeed.text);};
+document.getElementById('needCopy').onclick=function(){if(!lastNeed)return;var t=lastNeed.text;
+ if(navigator.clipboard&&navigator.clipboard.writeText)navigator.clipboard.writeText(t).then(function(){alert('Copied.');},function(){prompt('Copy the spec:',t);});
+ else prompt('Copy the spec:',t);};
+})();
+</script></body></html>

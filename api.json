@@ -15,7 +15,7 @@
   "ecosystem": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/ecosystem/",
   "mall": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/mall/",
   "free_label": "Free to use",
-  "signature_math": "Signature Math — deterministic, proven by executed tests. It either works or it doesn't. Test it. No claim of consciousness or self-awareness is made.",
+  "signature_math": "Signature Math \u2014 deterministic, proven by executed tests. It either works or it doesn't. Test it. No claim of consciousness or self-awareness is made.",
   "updated": "2026-12-22",
   "snapshot": {
     "date": "2026-12-21",
@@ -73,5 +73,17 @@
     "solver": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/",
     "options": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/options.html",
     "note": "Separate All-in-One Solver page (one chat: spec/calculation/essay/build, polished answer first, backend behind) + All Options page as before (workspaces/tools/network/registry/Q&A/ecosystem/container), same navy/blue/gold 2.0 graphics, cross-linked"
+  },
+  "jobs": {
+    "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/jobs/",
+    "fields": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/jobs/fields/",
+    "job_page_pattern": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/jobs/job.html?id=JOB-ID",
+    "accessible": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/jobs/accessible.html",
+    "plain_text": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/jobs/accessible.txt",
+    "wave": 1,
+    "job_websites": 1858,
+    "fields_count": 18,
+    "software_jobs": 387,
+    "note": "Template-derived directory + dynamic service page per job (calculator/generator/AI/org builder) + universal new-need generator. Complete-set per job in hourly queue, not claimed done."
   }
 }

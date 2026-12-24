@@ -11,6 +11,7 @@ Privacy: questions stay on device; only public lookups with topic keywords leave
 - Plain text: https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/accessible.txt
 - API: https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/api.json
 - Ecosystem hub (live): https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/ecosystem/
+- Jobs Universe (live wave 1: 1,858 job websites across 18 fields, software in depth; each job page has tasks, calculator, generator, AI help, works-with network, organization builder; universal generator makes any new job/need on the spot; complete-set per job in hourly queue): https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/jobs/ — fields: https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/jobs/fields/ — job page pattern: https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/jobs/job.html?id=JOB-ID
 - Singularity Mall (live, every link back to its original with a paragraph each): https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/mall/
 - ELF 2.0 (legal-only): https://justinahiggins614-cmyk.github.io/signature-case-advocate/v2/
 - Anything Maker 2.0: https://justinahiggins614-cmyk.github.io/signature-anything-maker-2-0/

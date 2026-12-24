@@ -1,0 +1,103 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Job website — Singularity Jobs Universe</title>
+<style>
+:root{--bg:#07142e;--card:#0d2148;--line:#2a4a8a;--gold:#f5c451;--blue:#8fc1ff;--text:#eef3ff;--muted:#b9c8e8}
+*{box-sizing:border-box}body{margin:0;font-family:system-ui,-apple-system,Segoe UI,Roboto,sans-serif;background:radial-gradient(900px 500px at 80% -10%,#14356e,var(--bg));color:var(--text)}
+main{max-width:920px;margin:auto;padding:22px 16px 70px}a{color:var(--blue)}
+.badge{color:var(--gold);font-weight:800;letter-spacing:.08em;font-size:13px}
+h1{font-size:clamp(28px,6vw,42px);line-height:1.1;margin:8px 0}h2{color:var(--gold);margin:6px 0 10px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:18px;margin:14px 0}
+.giveget{display:grid;grid-template-columns:1fr 1fr;gap:12px}@media(max-width:640px){.giveget{grid-template-columns:1fr}}
+.giveget div{background:#0a1c3d;border:1px solid var(--line);border-radius:14px;padding:14px}
+input,textarea{width:100%;font-size:17px;padding:12px;border-radius:12px;border:1px solid var(--line);background:#081a38;color:var(--text);margin:5px 0}
+label{display:block;margin:8px 0}.calcgrid{display:grid;grid-template-columns:repeat(auto-fit,minmax(170px,1fr));gap:10px}
+button,.btn{display:inline-block;background:var(--gold);color:#1a1400;border:0;font-weight:800;font-size:16px;padding:12px 17px;border-radius:12px;cursor:pointer;text-decoration:none;margin:4px 4px 4px 0}
+.btn.alt,button.alt{background:#16305e;color:var(--text);border:1px solid var(--line)}
+.muted{color:var(--muted)}.small{font-size:14px}.total{font-size:24px;font-weight:900;color:var(--gold)}
+pre{white-space:pre-wrap;background:#081a38;border:1px solid var(--line);border-radius:12px;padding:14px;max-height:460px;overflow:auto}
+nav.top{display:flex;flex-wrap:wrap;gap:14px;padding:14px 16px;border-bottom:1px solid var(--line)}nav.top a{text-decoration:none;font-weight:700}
+li{margin:6px 0}.works a{font-weight:700}
+</style></head><body>
+<nav class="top"><a href="./">Jobs Universe</a><a href="fields/">All Fields</a><a href="../">Singularity Solver</a><a href="../options.html">All Options</a><a href="../mall/">Mall</a><a href="accessible.html">Plain accessible</a></nav>
+<main id="main"><p>Loading this job website…</p></main>
+<script src="jobs-data.js"></script><script src="jobs-core.js"></script>
+<script>
+(function(){
+var D=window.JOBS_DATA,C=window.JobsCore,main=document.getElementById('main');
+var p=new URLSearchParams(location.search),job=null,generated=false;
+if(p.get('need')){job=C.makeNeed(D,p.get('need'),p.get('field')||'',p.get('about')||'').job;generated=true;}
+else job=C.byId(D,p.get('id')||'');
+function esc(s){return String(s).replace(/&/g,'&amp;').replace(/</g,'&lt;');}
+if(!job){
+ var guess=(p.get('id')||'new job').replace(/-/g,' ');
+ main.innerHTML='<p class="badge">NOT IN DIRECTORY YET</p><h1>Make “'+esc(guess)+'” now</h1>'+
+ '<p class="muted">This job is not in the wave-1 directory. The universal generator builds its full website spec on the spot, and hourly coverage adds it permanently.</p>'+
+ '<p><a class="btn" href="job.html?need='+encodeURIComponent(guess)+'">Generate this job website</a> <a class="btn alt" href="./">Back to Jobs Universe</a></p>';
+ return;
+}
+document.title=job.title+' — job website | Singularity Jobs Universe';
+var calc=C.CALCS[job.calc]||C.CALCS.rate;
+var works=(job.works||[]).map(function(id){var j=C.byId(D,id);return j?'<li class="works"><a href="job.html?id='+id+'">'+esc(j.title)+'</a> <span class="muted">— '+esc(j.org||j.family)+'</span></li>':'';}).join('');
+main.innerHTML=
+'<p class="badge">2.0 JOB WEBSITE · '+esc(job.field.toUpperCase())+' · '+esc(job.family.toUpperCase())+(generated?' · GENERATED ON THE SPOT':'')+'</p>'+
+'<h1>'+esc(job.title)+'</h1>'+
+'<div class="giveget"><div><b>Give:</b> your goal, numbers, or organization need for this job.</div>'+
+'<div><b>Get:</b> tasks checklist, a working calculator, downloadable documents, AI help, and the team this job networks with.</div></div>'+
+
+'<section class="card"><h2>What this job does</h2><p class="muted">Organization role: '+esc(job.org)+'</p><ul>'+
+job.tasks.map(function(t){return '<li>'+esc(t)+'</li>';}).join('')+'</ul>'+
+'<p><b>Tools:</b> '+esc(job.tools.join(' · '))+'</p>'+
+'<p><b>Deliverables:</b> '+esc(job.outputs.join(' · '))+'</p>'+
+'<label>Your goal for this job<input id="goal" placeholder="e.g. First paying customer this month"></label>'+
+'<p><button id="genChecklist" type="button">Generate checklist</button>'+
+'<button id="genSpec" class="alt" type="button">Generate job spec sheet</button></p><pre id="genOut" hidden></pre>'+
+'<p><button id="genDownload" class="alt" type="button" disabled>Download (.txt)</button>'+
+'<button id="genCopy" class="alt" type="button" disabled>Copy</button></p></section>'+
+
+'<section class="card"><h2>'+esc(calc.label)+'</h2><p class="muted">Real math, your numbers. Nothing is sent anywhere.</p>'+
+'<div class="calcgrid">'+calc.fields.map(function(f){return '<label>'+esc(f[1])+'<input data-k="'+f[0]+'" type="number" step="any" value="'+f[2]+'"></label>';}).join('')+'</div>'+
+'<p><button id="calcBtn" type="button">Calculate</button></p><div id="calcOut" aria-live="polite"></div></section>'+
+
+'<section class="card"><h2>AI help for this job</h2>'+
+'<label>Ask anything about being / hiring / organizing a '+esc(job.title)+'<textarea id="ask" rows="3" placeholder="e.g. Make a first-week plan and a price list"></textarea></label>'+
+'<p><button id="askBtn" type="button">Ask Singularity</button> '+
+'<a class="btn alt" href="../?q='+encodeURIComponent('Make a '+job.title+' speck')+'">Make the full speck</a></p>'+
+'<p class="small muted">Routes to the all-in-one solver with this job as context. Answers-only; your question stays on your device until you send it there.</p></section>'+
+
+'<section class="card"><h2>Works with — organization network</h2><ul>'+works+'</ul>'+
+'<label>Organization size (people)<input id="orgSize" type="number" min="1" max="50" value="5"></label>'+
+'<p><button id="orgBtn" type="button">Build organization plan</button>'+
+'<button id="orgDownload" class="alt" type="button" disabled>Download org plan (.txt)</button>'+
+'<button id="orgCopy" class="alt" type="button" disabled>Copy org plan</button></p>'+
+'<pre id="orgOut" hidden></pre></section>'+
+
+'<p class="small muted">Honest label: template-derived starting point to tailor — family tasks/tools/outputs, no salary or employment statistics. Check licensing/credential requirements where required. Full complete-set for this job (database pair, generator, AI, patent/spec) is in the hourly coverage queue.</p>'+
+'<p class="small muted">Free to use. By Anonymous of Peace. Filed: '+C.hashId(job.id)+' · <a href="./">All jobs</a> · <a href="fields/">All fields</a> · <a href="accessible.txt">Plain text index</a></p>';
+
+function download(name,text){var a=document.createElement('a');a.href=URL.createObjectURL(new Blob([text],{type:'text/plain'}));a.download=name;document.body.appendChild(a);a.click();a.remove();}
+function copyText(t){if(navigator.clipboard&&navigator.clipboard.writeText)navigator.clipboard.writeText(t).then(function(){alert('Copied.');},function(){prompt('Copy:',t);});else prompt('Copy:',t);}
+var lastGen='',lastOrg='';
+function showGen(t){lastGen=t;var o=document.getElementById('genOut');o.hidden=false;o.textContent=t;
+ document.getElementById('genDownload').disabled=false;document.getElementById('genCopy').disabled=false;}
+document.getElementById('genChecklist').onclick=function(){showGen(C.checklist(job,document.getElementById('goal').value.trim()));};
+document.getElementById('genSpec').onclick=function(){showGen(C.specSheet(D,job));};
+document.getElementById('genDownload').onclick=function(){if(lastGen)download(job.id+'.txt',lastGen);};
+document.getElementById('genCopy').onclick=function(){if(lastGen)copyText(lastGen);};
+function runCalc(){var v={};Array.prototype.forEach.call(document.querySelectorAll('[data-k]'),function(i){v[i.getAttribute('data-k')]=i.value;});
+ var r=C.calc(job.calc,v);
+ document.getElementById('calcOut').innerHTML=r.lines.map(function(l){return '<div>'+esc(l)+'</div>';}).join('')+
+ '<div class="total">'+esc(r.totalLabel)+': '+(/hour|units|needed/i.test(r.totalLabel)?(Math.round(r.total*100)/100):C.money(r.total))+'</div>'+
+ '<div class="muted">'+esc(r.extra||'')+'</div>';}
+document.getElementById('calcBtn').onclick=runCalc;runCalc();
+document.getElementById('askBtn').onclick=function(){
+ var q=document.getElementById('ask').value.trim()||('Help me with the job: '+job.title+'. Tasks: '+job.tasks.join('; ')+'. Give a clear plan, checklist and prices to consider.');
+ location.href='../?q='+encodeURIComponent('['+job.title+' · '+job.field+'] '+q);};
+document.getElementById('orgBtn').onclick=function(){
+ var r=C.orgPlan(D,job,document.getElementById('orgSize').value);lastOrg=r.text;
+ var o=document.getElementById('orgOut');o.hidden=false;o.textContent=r.text;
+ document.getElementById('orgDownload').disabled=false;document.getElementById('orgCopy').disabled=false;};
+document.getElementById('orgDownload').onclick=function(){if(lastOrg)download(job.id+'-organization-plan.txt',lastOrg);};
+document.getElementById('orgCopy').onclick=function(){if(lastOrg)copyText(lastOrg);};
+})();
+</script></body></html>

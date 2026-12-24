@@ -17,6 +17,7 @@
   function intent(v){
     var t = norm(v);
     if (/\b(speck|spec|specification|essay|article|speech)\b/.test(t)) return null;
+    if (/\b(jobs?|careers?|occupations?|professions?|hiring|hire|organization builder|build (an? )?(organization|team|company)|jobs universe)\b/.test(t)) return 'jobs';
     if (/\ball options\b|\boptions page\b/.test(t)) return 'options';
     if (/^(help|what can you do|abilities|all abilities|what abilities|menu|options)\b/.test(t)) return 'help';
     if (/\bspell ?check\b|\bcorrect (the )?spelling\b/.test(t)) return 'spellcheck';
@@ -82,6 +83,7 @@
       '• Q&A: long answers from 44 compartment databases, fetched on demand\n' +
       '• Legal: brief help here, then ELF 2.0 specialist route (never auto-send)\n' +
       '• LLM: Auto/Local/WebLLM/Ollama/Cloud modes above — real model only when one actually responds, solver fallback labeled\n' +
+      '• Jobs: “Show me jobs”, “I need to hire”, “Build an organization” — Jobs Universe, 1,858 job websites with calculator/generator/AI/org network\n' +
       '• Tools/workspaces: “Show all options”\n' +
       'Answers-only: your questions never rewrite Singularity.';
   }
@@ -128,6 +130,7 @@
       if (!kind) return Promise.resolve(null);
       if (kind === 'help') return Promise.resolve({text:helpText(),kind:'help',artifact:null,engineLabel:'Engine: Ability router — all website abilities behind one chat'});
       if (kind === 'spellcheck') return Promise.resolve({text:spellcheck(v),kind:'answer',artifact:null,engineLabel:'Engine: Spell-check ability (on-device) + ecosystem specialist'});
+      if (kind === 'jobs') return Promise.resolve({text:'Jobs Universe — every job gets a website: 1,858 job pages across 18 fields (software in depth), each with tasks, a real calculator, a document generator, AI help, and an organization builder that networks the jobs that work together. Not listed? The universal generator makes any new job/need on the spot.\n' + BASE + 'jobs/\nBrowse fields: ' + BASE + 'jobs/fields/\nOr name the job here — e.g. “electrician quote”, “hire a frontend engineer”, “build a bakery team” — and I will route you to its page.',kind:'answer',artifact:null,engineLabel:'Engine: Ability router — Jobs Universe (wave 1 live, complete-set per job in hourly queue)'});
       if (kind === 'options') return Promise.resolve({text:'All Options page — workspaces (Research/File/Database/Generator/App), tools, network, registry, Q&A, history:\n' + BASE + 'options.html\nOr stay here: this chat can use those abilities directly — name the task.',kind:'answer',artifact:null,engineLabel:'Engine: Ability router — options/workspaces'});
       return loadAll().then(function(all){
         var t = norm(v);
