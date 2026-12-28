@@ -1,0 +1,10 @@
+const fs=require('fs');let p=0,f=0;const t=(n,c)=>{c?p++:(f++,console.log('FAIL',n))};
+const page=fs.readFileSync('links/master.html','utf8'),txt=fs.readFileSync('links/master.txt','utf8'),api=JSON.parse(fs.readFileSync('api.json','utf8')),ab=fs.readFileSync('abilities.js','utf8');
+t('paragraph verbatim',page.includes('information reduced to its smallest honest unit: one')&&txt.includes('expandable toward infinity inside the domain'));
+t('sections',["Labs Links:","Book Links","Math Links:","Law Links:","Merica-L Boundless Seed Ecosystem Links:","The Technological Singularity Links:","The Technological Singularity Mall Links:"].every(x=>page.includes(x)&&txt.includes(x)));
+t('accessible missed',page.includes('v2/generator/accessible.html')&&page.includes('v2/ai/accessible.html'));
+t('api',api.master_links.unique_checked===45&&api.master_links.already_present===41);
+t('router',ab.includes('master-links')&&ab.includes('links/master.html'));
+t('index',fs.readFileSync('links/index.html','utf8').includes('master.html'));
+t('llms',fs.readFileSync('llms.txt','utf8').includes('master_links'));
+console.log(`master-links ${p}/${p+f} pass`);process.exit(f?1:0);
