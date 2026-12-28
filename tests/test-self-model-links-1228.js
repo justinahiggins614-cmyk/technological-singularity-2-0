@@ -9,7 +9,7 @@ ok(pub.systems.length===45&&pub.science_standard.length===10&&pub.components.len
 ok(pub.infinite_possibilities.combinatorial_total===19200,'possibilities 19200');
 ok(/No claim of consciousness/.test(read('self-model/index.html')),'honest label');
 ok(json('databases/data/self-model.json').records.length===45&&json('databases/data/self-model-signature.json').records.length===45,'db pair 45 each');
-const reg=json('capabilities/capabilities.json');ok(reg.capabilities.length===946,'registry 946');
+const reg=json('capabilities/capabilities.json');ok(reg.capabilities.length===949,'registry 949');
 for(const id of ['ai-self-model','database-self-model','self-model-possibilities-generator','self-model-calibration-calculator'])ok(reg.capabilities.some(c=>c.id===id),'registry '+id);
 const Registry=require(path.join(R,'capabilities/registry.js'));const cs=Registry.checksum(reg);
 ok(cs.total===30&&cs.all_done,'checksum 30/30 '+cs.remaining.join(';'));
@@ -20,9 +20,9 @@ ok(json('links/front-doors.json').total_unique_urls===4577377,'front doors count
 for(const f of ['LINKS-LIBRARY.txt.gz','links-library.json.gz','links-database-public.jsonl.gz','links-database-signature.jsonl.gz'])ok(fs.statSync(path.join(R,'links/downloads',f)).size>1000000,'download '+f);
 const ab=read('abilities.js');ok(/return 'selfmodel'/.test(ab)&&/self-model/.test(ab)&&/4,577,377/.test(ab),'solver route selfmodel+links');
 ok(/AI Self-Model Body/.test(read('brain/index.html'))&&/904/.test(read('brain/index.html')),'brain node+counts');
-ok(json('brain/brain-data.json').counts.capabilities===946&&json('brain/brain-data.json').counts.total_databases===4123&&json('brain/brain-data.json').counts.links===4577377,'brain-data sync');
-ok(/data-countup="904"/.test(read('index.html'))&&/data-countup="4123"/.test(read('index.html'))&&/453<\/b>Maker entries covering 264/.test(read('index.html')),'homepage sync 904/4123/453-264');
-ok(json('api.json').ai_self_model.systems===45&&json('api.json').databases_hub.total===4123&&json('api.json').links_library.unique_urls===4577377,'api self-model/links/4123');
+ok(json('brain/brain-data.json').counts.capabilities===949&&json('brain/brain-data.json').counts.total_databases===4855&&json('brain/brain-data.json').counts.links===4577377,'brain-data sync');
+ok(/data-countup="904"/.test(read('index.html'))&&/data-countup="4855"/.test(read('index.html'))&&/453<\/b>Maker entries covering 264/.test(read('index.html')),'homepage sync 904/4855/453-264');
+ok(json('api.json').ai_self_model.systems===45&&json('api.json').databases_hub.total===4855&&json('api.json').links_library.unique_urls===4577377,'api self-model/links/4855');
 ok(json('capabilities/wiring/wiring-manifest.json').counts.capabilities===384,'wiring 384 backfilled');
 ok(/NOT done until patch \+ links \+ preserve/.test(read('capabilities/wiring/APPLIED-CHECKLIST.txt')),'patch gate checklist');
 ok(read('sw.js').includes('2.0.30')&&read('sw.js').includes('self-model'),'SW 2.0.25');

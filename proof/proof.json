@@ -1,13 +1,13 @@
 {
  "updated": "2026-12-28",
- "registry": 946,
+ "registry": 949,
  "links": {
   "total": 329,
   "live": 321,
   "missing": 1,
   "shard_pending": 7
  },
- "databases": 4123,
+ "databases": 4855,
  "verify": {
   "ok": true,
   "length": 144,

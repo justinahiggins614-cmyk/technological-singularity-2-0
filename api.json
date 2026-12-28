@@ -110,7 +110,7 @@
   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/databases/",
   "section_databases": 1163,
   "per_service_databases": 2560,
-  "total": 4123,
+  "total": 4855,
   "database_ai": "own AI per database, local/static; cloud NOT deployed",
   "versions": "original + 2.0 explorer each",
   "phone_app": "separate identity per database/section/service",
@@ -146,7 +146,7 @@
  "capability_registry": {
   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/capabilities/",
   "json": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/capabilities/capabilities.json",
-  "capabilities": 946,
+  "capabilities": 949,
   "imports": "Maker 453 entries / 264 website types + 72 profession ELFs + 9 Signature network"
  },
  "links_visual_wave": {
@@ -161,9 +161,9 @@
  "ai_brain_weekly": {
   "date": "2026-12-28",
   "pulse": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/brain/#weekly",
-  "registry": 946,
+  "registry": 949,
   "checksum": "30/30",
-  "databases": 4123,
+  "databases": 4855,
   "honest": "cloud NOT deployed; backups/checker live 2026-12-28"
  },
  "boundless_upgrades": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/upgrades/",
@@ -246,9 +246,9 @@
   "honest": "Fact scope arithmetic/dates/comparisons/claim-vs-source; unsupported=GAP. Browser subset labeled."
  },
  "counts_sync": {
-  "capabilities": 946,
+  "capabilities": 949,
   "checksum": "30/30",
-  "databases": 4123,
+  "databases": 4855,
   "section_databases": 1163,
   "jobs_occupations": 1858,
   "jobs_pages": 1860,
@@ -303,7 +303,7 @@
   "databases_generators": {
    "name": "Databases & Generators",
    "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/databases-generators/",
-   "databases": 4123,
+   "databases": 4855,
    "generators": 8
   },
   "links": {
@@ -324,7 +324,7 @@
  },
  "databases_generators": {
   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/databases-generators/",
-  "databases": 4123
+  "databases": 4855
  },
  "all_things_separation": {
   "rule": "Linked, not same. Every thing separate catalog/count/lane/page.",
@@ -357,8 +357,8 @@
    }
   },
   "audit_entries": 102,
-  "registry": 946,
-  "databases": 4123
+  "registry": 949,
+  "databases": 4855
  },
  "merica_l_activation": {
   "rule": "Enter Signature into any AI model then say GRID AND MAKE BINARY-1",
@@ -699,7 +699,7 @@
  },
  "proof_center": {
   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/proof/",
-  "registry": 946,
+  "registry": 949,
   "checklist": "9/21 PASS honest",
   "link_health": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/links/health.html",
   "capability_api": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/capabilities/api.json",
@@ -709,9 +709,9 @@
  },
  "live_wave_2026_12_28": {
   "registry_before": 925,
-  "registry_after": 946,
+  "registry_after": 949,
   "databases_before": 1959,
-  "databases_after": 4123,
+  "databases_after": 4855,
   "sections": {
    "civ-future-tech": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/civ-future-tech/",
    "ai-additions": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/ai-additions/",
@@ -723,7 +723,8 @@
   },
   "forms": "normal+2.0+phone+accessible; per item normal database pair + separate 2.0 pair + DB AI + database website; generator independent linked own forms",
   "grand_list_items_before": 141,
-  "grand_list_items_after": 277,
-  "cloud": "NOT deployed, ready-for-tap where named"
+  "grand_list_items_after": 435,
+  "cloud": "NOT deployed, ready-for-tap where named",
+  "visual_templates": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/visual-templates/"
  }
 }

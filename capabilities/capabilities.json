@@ -34,7 +34,7 @@
   "original_and_2_0": true,
   "phone_app": true,
   "note": "jobs_total = 1,858 directory + computer-chip-maker + nothing-maker product pages",
-  "databases_total": 1163,
+  "databases_total": 2295,
   "per_service_databases": 2560,
   "database_ai": true,
   "database_2_0": true,
@@ -115,7 +115,7 @@
    "Links"
   ],
   "legal_laws_total": 23,
-  "databases_generators_total": 4123,
+  "databases_generators_total": 4855,
   "all_things_separation": [
    "Labs",
    "Programs / Code",
@@ -18875,6 +18875,63 @@
    "upgrade": "Backend spec-ready, NOT deployed where cloud named.",
    "version": "live-wave-2026-12-28",
    "provenance": "Justin Dec 28 voice: expand all numbers, everything live, hard rule forms, master AI linked"
+  },
+  {
+   "id": "visual-templates-website",
+   "name": "Visual Templates website",
+   "category": "website-type",
+   "description": "Visual templates twice Set A+B, template-picker auto-select utilized on create, normal+2.0+phone+database forms",
+   "inputs": "text",
+   "outputs": "answer/artifact",
+   "invocation": {
+    "type": "link",
+    "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/visual-templates/"
+   },
+   "dependencies": [],
+   "test": "tests/test-live-wave-1228.js",
+   "status": "live",
+   "runtime": "static",
+   "upgrade": "Backend spec-ready, NOT deployed where cloud named.",
+   "version": "live-wave-2026-12-28",
+   "provenance": "Justin Dec 28 design upgrade + template-picker"
+  },
+  {
+   "id": "visual-templates-databases",
+   "name": "Visual Templates databases",
+   "category": "website-type",
+   "description": "Visual templates twice Set A+B, template-picker auto-select utilized on create, normal+2.0+phone+database forms",
+   "inputs": "text",
+   "outputs": "answer/artifact",
+   "invocation": {
+    "type": "link",
+    "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/visual-templates/"
+   },
+   "dependencies": [],
+   "test": "tests/test-live-wave-1228.js",
+   "status": "live",
+   "runtime": "static",
+   "upgrade": "Backend spec-ready, NOT deployed where cloud named.",
+   "version": "live-wave-2026-12-28",
+   "provenance": "Justin Dec 28 design upgrade + template-picker"
+  },
+  {
+   "id": "visual-templates-generator",
+   "name": "Visual Templates generator",
+   "category": "generator",
+   "description": "Visual templates twice Set A+B, template-picker auto-select utilized on create, normal+2.0+phone+database forms",
+   "inputs": "text",
+   "outputs": "answer/artifact",
+   "invocation": {
+    "type": "link",
+    "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/visual-templates/"
+   },
+   "dependencies": [],
+   "test": "tests/test-live-wave-1228.js",
+   "status": "live",
+   "runtime": "static",
+   "upgrade": "Backend spec-ready, NOT deployed where cloud named.",
+   "version": "live-wave-2026-12-28",
+   "provenance": "Justin Dec 28 design upgrade + template-picker"
   }
  ]
 }

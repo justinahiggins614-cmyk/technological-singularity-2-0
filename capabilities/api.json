@@ -23,8 +23,8 @@
   "package": 100,
   "pending": 2,
   "scope_note": "919 was pre-proof registry; now 925. Container 150 = compartment registry scope. Ecosystem 43 = member homes scope. Different scopes, labeled, not conflicting.",
-  "capabilities": 946,
-  "databases": 4123
+  "capabilities": 949,
+  "databases": 4855
  },
  "capabilities": [
   {
@@ -8539,6 +8539,33 @@
    "status": "live",
    "offline": true,
    "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/grand-list/generator.html",
+   "test_report": "tests/test-live-wave-1228.js"
+  },
+  {
+   "id": "visual-templates-website",
+   "name": "Visual Templates website",
+   "category": "website-type",
+   "status": "live",
+   "offline": true,
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/visual-templates/",
+   "test_report": "tests/test-live-wave-1228.js"
+  },
+  {
+   "id": "visual-templates-databases",
+   "name": "Visual Templates databases",
+   "category": "website-type",
+   "status": "live",
+   "offline": true,
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/visual-templates/",
+   "test_report": "tests/test-live-wave-1228.js"
+  },
+  {
+   "id": "visual-templates-generator",
+   "name": "Visual Templates generator",
+   "category": "generator",
+   "status": "live",
+   "offline": true,
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/visual-templates/",
    "test_report": "tests/test-live-wave-1228.js"
   }
  ]

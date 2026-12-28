@@ -805,7 +805,7 @@
     ['volume','milliliters',1,'milliliter milliliters ml'], ['volume','liters',1000,'liter liters litre litres'],
     ['volume','teaspoons',4.92892159,'teaspoon teaspoons tsp'], ['volume','tablespoons',14.7867648,'tablespoon tablespoons tbsp'],
     ['volume','cups',236.5882365,'cup cups'], ['volume','pints',473.176473,'pint pints'],
-    ['volume','quarts',946.352946,'quart quarts qt'], ['volume','gallons',3785.411784,'gallon gallons gal']
+    ['volume','quarts',949.352949,'quart quarts qt'], ['volume','gallons',3785.411784,'gallon gallons gal']
   ];
   var UNIT_BY_ALIAS = {};
   UNIT_TABLE.forEach(function (u) { u[3].split(' ').forEach(function (a) { UNIT_BY_ALIAS[a] = u; }); });

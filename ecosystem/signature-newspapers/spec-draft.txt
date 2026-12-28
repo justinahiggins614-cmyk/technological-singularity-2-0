@@ -1,5 +1,5 @@
 SPEC DRAFT — The Signature Global Newspaper Archive 2.0 Compartment
-ID: JAH-SPEC-594644
+ID: JAH-SPEC-594944
 Status: Draft — not filed. This is not a granted patent and no filing is claimed.
 By: Anonymous of Peace
 

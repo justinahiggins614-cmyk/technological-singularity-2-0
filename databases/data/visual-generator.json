@@ -1,0 +1,208 @@
+{
+ "name": "Visual Templates Generator Database (normal)",
+ "author": "Anonymous of Peace",
+ "free": "Free to use. No payment needed.",
+ "updated": "2026-12-28",
+ "honest": "Expandable; generator independent linked; utilized on create via master router defaults; cloud NOT deployed where named.",
+ "database": "visual-generator",
+ "edition": "public",
+ "form": "normal",
+ "expandable": true,
+ "generator": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/visual-templates/generator.html",
+ "section": "visual-templates",
+ "group": "generator",
+ "records": [
+  {
+   "id": "GEN-TPL-VT-aurora-glass-set-a",
+   "title": "Generator template: Aurora Glass Set A",
+   "category": "visual template set A",
+   "summary": "Template-picker auto-selects this on create by subject/domain keywords.",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/visual-templates/generator.html",
+   "source": "independent generator"
+  },
+  {
+   "id": "GEN-TPL-VT-starfield-bento-set-a",
+   "title": "Generator template: Starfield Bento Set A",
+   "category": "visual template set A",
+   "summary": "Template-picker auto-selects this on create by subject/domain keywords.",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/visual-templates/generator.html",
+   "source": "independent generator"
+  },
+  {
+   "id": "GEN-TPL-VT-neon-grid-set-a",
+   "title": "Generator template: Neon Grid Set A",
+   "category": "visual template set A",
+   "summary": "Template-picker auto-selects this on create by subject/domain keywords.",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/visual-templates/generator.html",
+   "source": "independent generator"
+  },
+  {
+   "id": "GEN-TPL-VT-golden-orbit-set-a",
+   "title": "Generator template: Golden Orbit Set A",
+   "category": "visual template set A",
+   "summary": "Template-picker auto-selects this on create by subject/domain keywords.",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/visual-templates/generator.html",
+   "source": "independent generator"
+  },
+  {
+   "id": "GEN-TPL-VT-deep-sea-glass-set-a",
+   "title": "Generator template: Deep Sea Glass Set A",
+   "category": "visual template set A",
+   "summary": "Template-picker auto-selects this on create by subject/domain keywords.",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/visual-templates/generator.html",
+   "source": "independent generator"
+  },
+  {
+   "id": "GEN-TPL-VT-solar-flare-set-a",
+   "title": "Generator template: Solar Flare Set A",
+   "category": "visual template set A",
+   "summary": "Template-picker auto-selects this on create by subject/domain keywords.",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/visual-templates/generator.html",
+   "source": "independent generator"
+  },
+  {
+   "id": "GEN-TPL-VT-crystal-prism-set-a",
+   "title": "Generator template: Crystal Prism Set A",
+   "category": "visual template set A",
+   "summary": "Template-picker auto-selects this on create by subject/domain keywords.",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/visual-templates/generator.html",
+   "source": "independent generator"
+  },
+  {
+   "id": "GEN-TPL-VT-midnight-ledger-set-a",
+   "title": "Generator template: Midnight Ledger Set A",
+   "category": "visual template set A",
+   "summary": "Template-picker auto-selects this on create by subject/domain keywords.",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/visual-templates/generator.html",
+   "source": "independent generator"
+  },
+  {
+   "id": "GEN-TPL-VT-emerald-circuit-set-a",
+   "title": "Generator template: Emerald Circuit Set A",
+   "category": "visual template set A",
+   "summary": "Template-picker auto-selects this on create by subject/domain keywords.",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/visual-templates/generator.html",
+   "source": "independent generator"
+  },
+  {
+   "id": "GEN-TPL-VT-violet-nebula-set-a",
+   "title": "Generator template: Violet Nebula Set A",
+   "category": "visual template set A",
+   "summary": "Template-picker auto-selects this on create by subject/domain keywords.",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/visual-templates/generator.html",
+   "source": "independent generator"
+  },
+  {
+   "id": "GEN-TPL-VT-arctic-pulse-set-a",
+   "title": "Generator template: Arctic Pulse Set A",
+   "category": "visual template set A",
+   "summary": "Template-picker auto-selects this on create by subject/domain keywords.",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/visual-templates/generator.html",
+   "source": "independent generator"
+  },
+  {
+   "id": "GEN-TPL-VT-ember-forge-set-a",
+   "title": "Generator template: Ember Forge Set A",
+   "category": "visual template set A",
+   "summary": "Template-picker auto-selects this on create by subject/domain keywords.",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/visual-templates/generator.html",
+   "source": "independent generator"
+  },
+  {
+   "id": "GEN-TPL-VT-aurora-glass-set-b",
+   "title": "Generator template: Aurora Glass Set B",
+   "category": "visual template set B",
+   "summary": "Template-picker auto-selects this on create by subject/domain keywords.",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/visual-templates/generator.html",
+   "source": "independent generator"
+  },
+  {
+   "id": "GEN-TPL-VT-starfield-bento-set-b",
+   "title": "Generator template: Starfield Bento Set B",
+   "category": "visual template set B",
+   "summary": "Template-picker auto-selects this on create by subject/domain keywords.",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/visual-templates/generator.html",
+   "source": "independent generator"
+  },
+  {
+   "id": "GEN-TPL-VT-neon-grid-set-b",
+   "title": "Generator template: Neon Grid Set B",
+   "category": "visual template set B",
+   "summary": "Template-picker auto-selects this on create by subject/domain keywords.",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/visual-templates/generator.html",
+   "source": "independent generator"
+  },
+  {
+   "id": "GEN-TPL-VT-golden-orbit-set-b",
+   "title": "Generator template: Golden Orbit Set B",
+   "category": "visual template set B",
+   "summary": "Template-picker auto-selects this on create by subject/domain keywords.",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/visual-templates/generator.html",
+   "source": "independent generator"
+  },
+  {
+   "id": "GEN-TPL-VT-deep-sea-glass-set-b",
+   "title": "Generator template: Deep Sea Glass Set B",
+   "category": "visual template set B",
+   "summary": "Template-picker auto-selects this on create by subject/domain keywords.",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/visual-templates/generator.html",
+   "source": "independent generator"
+  },
+  {
+   "id": "GEN-TPL-VT-solar-flare-set-b",
+   "title": "Generator template: Solar Flare Set B",
+   "category": "visual template set B",
+   "summary": "Template-picker auto-selects this on create by subject/domain keywords.",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/visual-templates/generator.html",
+   "source": "independent generator"
+  },
+  {
+   "id": "GEN-TPL-VT-crystal-prism-set-b",
+   "title": "Generator template: Crystal Prism Set B",
+   "category": "visual template set B",
+   "summary": "Template-picker auto-selects this on create by subject/domain keywords.",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/visual-templates/generator.html",
+   "source": "independent generator"
+  },
+  {
+   "id": "GEN-TPL-VT-midnight-ledger-set-b",
+   "title": "Generator template: Midnight Ledger Set B",
+   "category": "visual template set B",
+   "summary": "Template-picker auto-selects this on create by subject/domain keywords.",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/visual-templates/generator.html",
+   "source": "independent generator"
+  },
+  {
+   "id": "GEN-TPL-VT-emerald-circuit-set-b",
+   "title": "Generator template: Emerald Circuit Set B",
+   "category": "visual template set B",
+   "summary": "Template-picker auto-selects this on create by subject/domain keywords.",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/visual-templates/generator.html",
+   "source": "independent generator"
+  },
+  {
+   "id": "GEN-TPL-VT-violet-nebula-set-b",
+   "title": "Generator template: Violet Nebula Set B",
+   "category": "visual template set B",
+   "summary": "Template-picker auto-selects this on create by subject/domain keywords.",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/visual-templates/generator.html",
+   "source": "independent generator"
+  },
+  {
+   "id": "GEN-TPL-VT-arctic-pulse-set-b",
+   "title": "Generator template: Arctic Pulse Set B",
+   "category": "visual template set B",
+   "summary": "Template-picker auto-selects this on create by subject/domain keywords.",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/visual-templates/generator.html",
+   "source": "independent generator"
+  },
+  {
+   "id": "GEN-TPL-VT-ember-forge-set-b",
+   "title": "Generator template: Ember Forge Set B",
+   "category": "visual template set B",
+   "summary": "Template-picker auto-selects this on create by subject/domain keywords.",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/visual-templates/generator.html",
+   "source": "independent generator"
+  }
+ ]
+}

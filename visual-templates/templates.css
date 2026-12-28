@@ -1,0 +1,4 @@
+.tpl-aurora{background:radial-gradient(900px 500px at 80% -10%,#1d4ed866,transparent),radial-gradient(700px 420px at 0 110%,#f5c54240,transparent),#08122e}
+.tpl-card{transition:transform .18s,box-shadow .18s}.tpl-card:hover{transform:translateY(-3px);box-shadow:0 12px 32px #3b82f655}
+canvas.tpl-fx{position:fixed;inset:0;z-index:0;pointer-events:none}main{position:relative;z-index:1}
+@media(prefers-reduced-motion:reduce){*{transition:none!important;animation:none!important}}
