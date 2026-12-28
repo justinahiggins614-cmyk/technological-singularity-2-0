@@ -1375,5 +1375,13 @@
    "status": "LIVE",
    "description": "All sections categorized/alphabetized, definitions"
   }
- ]
+ ],
+ "registry_sync_2026_12_28": {
+  "all_links_registry_total": 270,
+  "live": 262,
+  "missing": 1,
+  "shard_pending": 7,
+  "updated": "2026-12-28",
+  "note": "Curated all-links registry (txt/json/csv synced, LIVE only 200-verified, never delete). Harvest 4,577,377 unique / 174,568 curated unchanged; pattern variants UNVERIFIED, miss-none NOT claimed."
+ }
 }
