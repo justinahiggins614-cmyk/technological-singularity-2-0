@@ -86,3 +86,5 @@ Counts synced 2026-12-28: registry 898, checksum 30/30, databases 1,945 (37 sect
 - All things separation, linked not same: Map https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/all-things/ · Labs https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/labs/ · Programs/Code https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/programs-code/ · Tools https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/tools/ · Patents/Specks https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/patents-specks/ (registry 919, databases 1,959)
 
 merica_l_activation: https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/links/merica-l.html (15 links, GRID AND MAKE BINARY-1)
+
+official_singularity_mall: https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/links/official.html (24 LIVE links, ChatGPT/public-AI compatible, Mall https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/mall/)

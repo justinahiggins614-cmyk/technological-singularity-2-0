@@ -1,0 +1,12 @@
+const fs=require('fs');let p=0,f=0;const t=(n,c)=>{c?p++:(f++,console.log('FAIL',n))};
+const page=fs.readFileSync('links/official.html','utf8'),txt=fs.readFileSync('links/official.txt','utf8'),api=JSON.parse(fs.readFileSync('api.json','utf8')),ab=fs.readFileSync('abilities.js','utf8');
+t('24 items',api.official_singularity_mall.items.length===24);t('24 live',api.official_singularity_mall.live===24);
+t('compatible note',page.includes('ChatGPT and public AI')&&txt.includes('ChatGPT'));
+t('honest state',page.includes('cloud brain is code-ready, not deployed')&&page.includes('No claim of consciousness'));
+t('router lane',ab.includes('official-mall')&&ab.includes('links/official.html'));
+t('links index',fs.readFileSync('links/index.html','utf8').includes('official.html'));
+t('mall',fs.readFileSync('mall/index.html','utf8').includes('links/official.html'));
+t('all-things',fs.readFileSync('all-things/index.html','utf8').includes('links/official.html'));
+t('llms',fs.readFileSync('llms.txt','utf8').includes('official_singularity_mall'));
+t('all urls in txt',api.official_singularity_mall.items.every(i=>txt.includes(i.url)&&page.includes(i.url)));
+console.log(`official-mall ${p}/${p+f} pass`);process.exit(f?1:0);
