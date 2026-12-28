@@ -1,0 +1,3085 @@
+{
+ "name": "Boundless Upgrades Database",
+ "records": [
+  {
+   "id": "UPG-0101",
+   "title": "UTF-8 universal text",
+   "category": "Encoding",
+   "summary": "UTF-8 universal text: boundless upgrade path in encoding. Text, number, image and signal encodings that turn meaning into bits and back. Limit: Shannon entropy: no lossless code beats the source entropy on average.",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/upgrades/"
+  },
+  {
+   "id": "UPG-0102",
+   "title": "Variable-length integers",
+   "category": "Encoding",
+   "summary": "Variable-length integers: boundless upgrade path in encoding. Text, number, image and signal encodings that turn meaning into bits and back. Limit: Shannon entropy: no lossless code beats the source entropy on average.",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/upgrades/"
+  },
+  {
+   "id": "UPG-0103",
+   "title": "Base64/Base85 armor",
+   "category": "Encoding",
+   "summary": "Base64/Base85 armor: boundless upgrade path in encoding. Text, number, image and signal encodings that turn meaning into bits and back. Limit: Shannon entropy: no lossless code beats the source entropy on average.",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/upgrades/"
+  },
+  {
+   "id": "UPG-0104",
+   "title": "Delta encoding",
+   "category": "Encoding",
+   "summary": "Delta encoding: boundless upgrade path in encoding. Text, number, image and signal encodings that turn meaning into bits and back. Limit: Shannon entropy: no lossless code beats the source entropy on average.",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/upgrades/"
+  },
+  {
+   "id": "UPG-0105",
+   "title": "Dictionary encoding",
+   "category": "Encoding",
+   "summary": "Dictionary encoding: boundless upgrade path in encoding. Text, number, image and signal encodings that turn meaning into bits and back. Limit: Shannon entropy: no lossless code beats the source entropy on average.",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/upgrades/"
+  },
+  {
+   "id": "UPG-0106",
+   "title": "Arithmetic coding",
+   "category": "Encoding",
+   "summary": "Arithmetic coding: boundless upgrade path in encoding. Text, number, image and signal encodings that turn meaning into bits and back. Limit: Shannon entropy: no lossless code beats the source entropy on average.",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/upgrades/"
+  },
+  {
+   "id": "UPG-0107",
+   "title": "Huffman codes",
+   "category": "Encoding",
+   "summary": "Huffman codes: boundless upgrade path in encoding. Text, number, image and signal encodings that turn meaning into bits and back. Limit: Shannon entropy: no lossless code beats the source entropy on average.",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/upgrades/"
+  },
+  {
+   "id": "UPG-0108",
+   "title": "Run-length encoding",
+   "category": "Encoding",
+   "summary": "Run-length encoding: boundless upgrade path in encoding. Text, number, image and signal encodings that turn meaning into bits and back. Limit: Shannon entropy: no lossless code beats the source entropy on average.",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/upgrades/"
+  },
+  {
+   "id": "UPG-0109",
+   "title": "Bit-packing fields",
+   "category": "Encoding",
+   "summary": "Bit-packing fields: boundless upgrade path in encoding. Text, number, image and signal encodings that turn meaning into bits and back. Limit: Shannon entropy: no lossless code beats the source entropy on average.",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/upgrades/"
+  },
+  {
+   "id": "UPG-0110",
+   "title": "Canonical serialization",
+   "category": "Encoding",
+   "summary": "Canonical serialization: boundless upgrade path in encoding. Text, number, image and signal encodings that turn meaning into bits and back. Limit: Shannon entropy: no lossless code beats the source entropy on average.",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/upgrades/"
+  },
+  {
+   "id": "UPG-0201",
+   "title": "LZ77/LZ78 family",
+   "category": "Compression",
+   "summary": "LZ77/LZ78 family: boundless upgrade path in compression. Shrinking data without losing it, and knowing when loss is acceptable. Limit: Incompressible data exists; random bits do not shrink losslessly.",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/upgrades/"
+  },
+  {
+   "id": "UPG-0202",
+   "title": "Brotli/Zstandard class",
+   "category": "Compression",
+   "summary": "Brotli/Zstandard class: boundless upgrade path in compression. Shrinking data without losing it, and knowing when loss is acceptable. Limit: Incompressible data exists; random bits do not shrink losslessly.",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/upgrades/"
+  },
+  {
+   "id": "UPG-0203",
+   "title": "Context mixing",
+   "category": "Compression",
+   "summary": "Context mixing: boundless upgrade path in compression. Shrinking data without losing it, and knowing when loss is acceptable. Limit: Incompressible data exists; random bits do not shrink losslessly.",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/upgrades/"
+  },
+  {
+   "id": "UPG-0204",
+   "title": "Transform coding (DCT/wavelet)",
+   "category": "Compression",
+   "summary": "Transform coding (DCT/wavelet): boundless upgrade path in compression. Shrinking data without losing it, and knowing when loss is acceptable. Limit: Incompressible data exists; random bits do not shrink losslessly.",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/upgrades/"
+  },
+  {
+   "id": "UPG-0205",
+   "title": "Palette + index coding",
+   "category": "Compression",
+   "summary": "Palette + index coding: boundless upgrade path in compression. Shrinking data without losing it, and knowing when loss is acceptable. Limit: Incompressible data exists; random bits do not shrink losslessly.",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/upgrades/"
+  },
+  {
+   "id": "UPG-0206",
+   "title": "Columnar compression",
+   "category": "Compression",
+   "summary": "Columnar compression: boundless upgrade path in compression. Shrinking data without losing it, and knowing when loss is acceptable. Limit: Incompressible data exists; random bits do not shrink losslessly.",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/upgrades/"
+  },
+  {
+   "id": "UPG-0207",
+   "title": "Model-based compression",
+   "category": "Compression",
+   "summary": "Model-based compression: boundless upgrade path in compression. Shrinking data without losing it, and knowing when loss is acceptable. Limit: Incompressible data exists; random bits do not shrink losslessly.",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/upgrades/"
+  },
+  {
+   "id": "UPG-0208",
+   "title": "Deduplication",
+   "category": "Compression",
+   "summary": "Deduplication: boundless upgrade path in compression. Shrinking data without losing it, and knowing when loss is acceptable. Limit: Incompressible data exists; random bits do not shrink losslessly.",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/upgrades/"
+  },
+  {
+   "id": "UPG-0209",
+   "title": "Sparse representation",
+   "category": "Compression",
+   "summary": "Sparse representation: boundless upgrade path in compression. Shrinking data without losing it, and knowing when loss is acceptable. Limit: Incompressible data exists; random bits do not shrink losslessly.",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/upgrades/"
+  },
+  {
+   "id": "UPG-0210",
+   "title": "Perceptual lossy coding",
+   "category": "Compression",
+   "summary": "Perceptual lossy coding: boundless upgrade path in compression. Shrinking data without losing it, and knowing when loss is acceptable. Limit: Incompressible data exists; random bits do not shrink losslessly.",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/upgrades/"
+  },
+  {
+   "id": "UPG-0301",
+   "title": "Parity + checksums",
+   "category": "Error correction",
+   "summary": "Parity + checksums: boundless upgrade path in error correction. Detecting and repairing bit flips in storage, memory and transit. Limit: Shannon channel capacity bounds reliable rate for a given noise level.",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/upgrades/"
+  },
+  {
+   "id": "UPG-0302",
+   "title": "Hamming codes",
+   "category": "Error correction",
+   "summary": "Hamming codes: boundless upgrade path in error correction. Detecting and repairing bit flips in storage, memory and transit. Limit: Shannon channel capacity bounds reliable rate for a given noise level.",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/upgrades/"
+  },
+  {
+   "id": "UPG-0303",
+   "title": "Reed-Solomon",
+   "category": "Error correction",
+   "summary": "Reed-Solomon: boundless upgrade path in error correction. Detecting and repairing bit flips in storage, memory and transit. Limit: Shannon channel capacity bounds reliable rate for a given noise level.",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/upgrades/"
+  },
+  {
+   "id": "UPG-0304",
+   "title": "LDPC codes",
+   "category": "Error correction",
+   "summary": "LDPC codes: boundless upgrade path in error correction. Detecting and repairing bit flips in storage, memory and transit. Limit: Shannon channel capacity bounds reliable rate for a given noise level.",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/upgrades/"
+  },
+  {
+   "id": "UPG-0305",
+   "title": "Turbo codes",
+   "category": "Error correction",
+   "summary": "Turbo codes: boundless upgrade path in error correction. Detecting and repairing bit flips in storage, memory and transit. Limit: Shannon channel capacity bounds reliable rate for a given noise level.",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/upgrades/"
+  },
+  {
+   "id": "UPG-0306",
+   "title": "Polar codes",
+   "category": "Error correction",
+   "summary": "Polar codes: boundless upgrade path in error correction. Detecting and repairing bit flips in storage, memory and transit. Limit: Shannon channel capacity bounds reliable rate for a given noise level.",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/upgrades/"
+  },
+  {
+   "id": "UPG-0307",
+   "title": "CRC polynomials",
+   "category": "Error correction",
+   "summary": "CRC polynomials: boundless upgrade path in error correction. Detecting and repairing bit flips in storage, memory and transit. Limit: Shannon channel capacity bounds reliable rate for a given noise level.",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/upgrades/"
+  },
+  {
+   "id": "UPG-0308",
+   "title": "ECC memory (SECDED)",
+   "category": "Error correction",
+   "summary": "ECC memory (SECDED): boundless upgrade path in error correction. Detecting and repairing bit flips in storage, memory and transit. Limit: Shannon channel capacity bounds reliable rate for a given noise level.",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/upgrades/"
+  },
+  {
+   "id": "UPG-0309",
+   "title": "Erasure coding",
+   "category": "Error correction",
+   "summary": "Erasure coding: boundless upgrade path in error correction. Detecting and repairing bit flips in storage, memory and transit. Limit: Shannon channel capacity bounds reliable rate for a given noise level.",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/upgrades/"
+  },
+  {
+   "id": "UPG-0310",
+   "title": "Soft-decision decoding",
+   "category": "Error correction",
+   "summary": "Soft-decision decoding: boundless upgrade path in error correction. Detecting and repairing bit flips in storage, memory and transit. Limit: Shannon channel capacity bounds reliable rate for a given noise level.",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/upgrades/"
+  },
+  {
+   "id": "UPG-0401",
+   "title": "Two's-complement integers",
+   "category": "Arithmetic",
+   "summary": "Two's-complement integers: boundless upgrade path in arithmetic. Exact and fast math on binary words of every width. Limit: Finite words round; exactness costs bits, time or energy.",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/upgrades/"
+  },
+  {
+   "id": "UPG-0402",
+   "title": "IEEE floating point",
+   "category": "Arithmetic",
+   "summary": "IEEE floating point: boundless upgrade path in arithmetic. Exact and fast math on binary words of every width. Limit: Finite words round; exactness costs bits, time or energy.",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/upgrades/"
+  },
+  {
+   "id": "UPG-0403",
+   "title": "Fixed-point arithmetic",
+   "category": "Arithmetic",
+   "summary": "Fixed-point arithmetic: boundless upgrade path in arithmetic. Exact and fast math on binary words of every width. Limit: Finite words round; exactness costs bits, time or energy.",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/upgrades/"
+  },
+  {
+   "id": "UPG-0404",
+   "title": "Arbitrary precision (bignum)",
+   "category": "Arithmetic",
+   "summary": "Arbitrary precision (bignum): boundless upgrade path in arithmetic. Exact and fast math on binary words of every width. Limit: Finite words round; exactness costs bits, time or energy.",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/upgrades/"
+  },
+  {
+   "id": "UPG-0405",
+   "title": "Modular arithmetic",
+   "category": "Arithmetic",
+   "summary": "Modular arithmetic: boundless upgrade path in arithmetic. Exact and fast math on binary words of every width. Limit: Finite words round; exactness costs bits, time or energy.",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/upgrades/"
+  },
+  {
+   "id": "UPG-0406",
+   "title": "Carry-lookahead addition",
+   "category": "Arithmetic",
+   "summary": "Carry-lookahead addition: boundless upgrade path in arithmetic. Exact and fast math on binary words of every width. Limit: Finite words round; exactness costs bits, time or energy.",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/upgrades/"
+  },
+  {
+   "id": "UPG-0407",
+   "title": "Fused multiply-add",
+   "category": "Arithmetic",
+   "summary": "Fused multiply-add: boundless upgrade path in arithmetic. Exact and fast math on binary words of every width. Limit: Finite words round; exactness costs bits, time or energy.",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/upgrades/"
+  },
+  {
+   "id": "UPG-0408",
+   "title": "Vector/SIMD arithmetic",
+   "category": "Arithmetic",
+   "summary": "Vector/SIMD arithmetic: boundless upgrade path in arithmetic. Exact and fast math on binary words of every width. Limit: Finite words round; exactness costs bits, time or energy.",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/upgrades/"
+  },
+  {
+   "id": "UPG-0409",
+   "title": "Stochastic arithmetic",
+   "category": "Arithmetic",
+   "summary": "Stochastic arithmetic: boundless upgrade path in arithmetic. Exact and fast math on binary words of every width. Limit: Finite words round; exactness costs bits, time or energy.",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/upgrades/"
+  },
+  {
+   "id": "UPG-0410",
+   "title": "Logarithmic number systems",
+   "category": "Arithmetic",
+   "summary": "Logarithmic number systems: boundless upgrade path in arithmetic. Exact and fast math on binary words of every width. Limit: Finite words round; exactness costs bits, time or energy.",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/upgrades/"
+  },
+  {
+   "id": "UPG-0501",
+   "title": "Boolean algebra",
+   "category": "Logic",
+   "summary": "Boolean algebra: boundless upgrade path in logic. Boolean computation, circuits and proof that logic is right. Limit: Landauer limit: erasing a bit costs at least kT ln2 energy as heat.",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/upgrades/"
+  },
+  {
+   "id": "UPG-0502",
+   "title": "Logic synthesis",
+   "category": "Logic",
+   "summary": "Logic synthesis: boundless upgrade path in logic. Boolean computation, circuits and proof that logic is right. Limit: Landauer limit: erasing a bit costs at least kT ln2 energy as heat.",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/upgrades/"
+  },
+  {
+   "id": "UPG-0503",
+   "title": "Binary decision diagrams",
+   "category": "Logic",
+   "summary": "Binary decision diagrams: boundless upgrade path in logic. Boolean computation, circuits and proof that logic is right. Limit: Landauer limit: erasing a bit costs at least kT ln2 energy as heat.",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/upgrades/"
+  },
+  {
+   "id": "UPG-0504",
+   "title": "SAT/SMT solving",
+   "category": "Logic",
+   "summary": "SAT/SMT solving: boundless upgrade path in logic. Boolean computation, circuits and proof that logic is right. Limit: Landauer limit: erasing a bit costs at least kT ln2 energy as heat.",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/upgrades/"
+  },
+  {
+   "id": "UPG-0505",
+   "title": "Formal verification",
+   "category": "Logic",
+   "summary": "Formal verification: boundless upgrade path in logic. Boolean computation, circuits and proof that logic is right. Limit: Landauer limit: erasing a bit costs at least kT ln2 energy as heat.",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/upgrades/"
+  },
+  {
+   "id": "UPG-0506",
+   "title": "Reversible logic",
+   "category": "Logic",
+   "summary": "Reversible logic: boundless upgrade path in logic. Boolean computation, circuits and proof that logic is right. Limit: Landauer limit: erasing a bit costs at least kT ln2 energy as heat.",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/upgrades/"
+  },
+  {
+   "id": "UPG-0507",
+   "title": "Stochastic logic",
+   "category": "Logic",
+   "summary": "Stochastic logic: boundless upgrade path in logic. Boolean computation, circuits and proof that logic is right. Limit: Landauer limit: erasing a bit costs at least kT ln2 energy as heat.",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/upgrades/"
+  },
+  {
+   "id": "UPG-0508",
+   "title": "Multi-valued logic research",
+   "category": "Logic",
+   "summary": "Multi-valued logic research: boundless upgrade path in logic. Boolean computation, circuits and proof that logic is right. Limit: Landauer limit: erasing a bit costs at least kT ln2 energy as heat.",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/upgrades/"
+  },
+  {
+   "id": "UPG-0509",
+   "title": "Asynchronous logic",
+   "category": "Logic",
+   "summary": "Asynchronous logic: boundless upgrade path in logic. Boolean computation, circuits and proof that logic is right. Limit: Landauer limit: erasing a bit costs at least kT ln2 energy as heat.",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/upgrades/"
+  },
+  {
+   "id": "UPG-0510",
+   "title": "Probabilistic logic",
+   "category": "Logic",
+   "summary": "Probabilistic logic: boundless upgrade path in logic. Boolean computation, circuits and proof that logic is right. Limit: Landauer limit: erasing a bit costs at least kT ln2 energy as heat.",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/upgrades/"
+  },
+  {
+   "id": "UPG-0601",
+   "title": "SRAM caches",
+   "category": "Memory",
+   "summary": "SRAM caches: boundless upgrade path in memory. Working storage: speed, density, persistence, coherence. Limit: Latency is bounded by signal speed and RC physics; heat limits density.",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/upgrades/"
+  },
+  {
+   "id": "UPG-0602",
+   "title": "DRAM generations",
+   "category": "Memory",
+   "summary": "DRAM generations: boundless upgrade path in memory. Working storage: speed, density, persistence, coherence. Limit: Latency is bounded by signal speed and RC physics; heat limits density.",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/upgrades/"
+  },
+  {
+   "id": "UPG-0603",
+   "title": "HBM stacked memory",
+   "category": "Memory",
+   "summary": "HBM stacked memory: boundless upgrade path in memory. Working storage: speed, density, persistence, coherence. Limit: Latency is bounded by signal speed and RC physics; heat limits density.",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/upgrades/"
+  },
+  {
+   "id": "UPG-0604",
+   "title": "Non-volatile MRAM/FeRAM",
+   "category": "Memory",
+   "summary": "Non-volatile MRAM/FeRAM: boundless upgrade path in memory. Working storage: speed, density, persistence, coherence. Limit: Latency is bounded by signal speed and RC physics; heat limits density.",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/upgrades/"
+  },
+  {
+   "id": "UPG-0605",
+   "title": "Memristive crossbars",
+   "category": "Memory",
+   "summary": "Memristive crossbars: boundless upgrade path in memory. Working storage: speed, density, persistence, coherence. Limit: Latency is bounded by signal speed and RC physics; heat limits density.",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/upgrades/"
+  },
+  {
+   "id": "UPG-0606",
+   "title": "Cache coherence protocols",
+   "category": "Memory",
+   "summary": "Cache coherence protocols: boundless upgrade path in memory. Working storage: speed, density, persistence, coherence. Limit: Latency is bounded by signal speed and RC physics; heat limits density.",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/upgrades/"
+  },
+  {
+   "id": "UPG-0607",
+   "title": "Virtual memory paging",
+   "category": "Memory",
+   "summary": "Virtual memory paging: boundless upgrade path in memory. Working storage: speed, density, persistence, coherence. Limit: Latency is bounded by signal speed and RC physics; heat limits density.",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/upgrades/"
+  },
+  {
+   "id": "UPG-0608",
+   "title": "NUMA placement",
+   "category": "Memory",
+   "summary": "NUMA placement: boundless upgrade path in memory. Working storage: speed, density, persistence, coherence. Limit: Latency is bounded by signal speed and RC physics; heat limits density.",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/upgrades/"
+  },
+  {
+   "id": "UPG-0609",
+   "title": "Memory compression",
+   "category": "Memory",
+   "summary": "Memory compression: boundless upgrade path in memory. Working storage: speed, density, persistence, coherence. Limit: Latency is bounded by signal speed and RC physics; heat limits density.",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/upgrades/"
+  },
+  {
+   "id": "UPG-0610",
+   "title": "Near-memory computing",
+   "category": "Memory",
+   "summary": "Near-memory computing: boundless upgrade path in memory. Working storage: speed, density, persistence, coherence. Limit: Latency is bounded by signal speed and RC physics; heat limits density.",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/upgrades/"
+  },
+  {
+   "id": "UPG-0701",
+   "title": "NAND flash + wear leveling",
+   "category": "Storage",
+   "summary": "NAND flash + wear leveling: boundless upgrade path in storage. Keeping bits for years: media, filesystems, integrity. Limit: Media decay and write endurance are physical; redundancy is the answer.",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/upgrades/"
+  },
+  {
+   "id": "UPG-0702",
+   "title": "SMR/CMR hard disks",
+   "category": "Storage",
+   "summary": "SMR/CMR hard disks: boundless upgrade path in storage. Keeping bits for years: media, filesystems, integrity. Limit: Media decay and write endurance are physical; redundancy is the answer.",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/upgrades/"
+  },
+  {
+   "id": "UPG-0703",
+   "title": "Optical archival",
+   "category": "Storage",
+   "summary": "Optical archival: boundless upgrade path in storage. Keeping bits for years: media, filesystems, integrity. Limit: Media decay and write endurance are physical; redundancy is the answer.",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/upgrades/"
+  },
+  {
+   "id": "UPG-0704",
+   "title": "Tape archives",
+   "category": "Storage",
+   "summary": "Tape archives: boundless upgrade path in storage. Keeping bits for years: media, filesystems, integrity. Limit: Media decay and write endurance are physical; redundancy is the answer.",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/upgrades/"
+  },
+  {
+   "id": "UPG-0705",
+   "title": "Copy-on-write filesystems",
+   "category": "Storage",
+   "summary": "Copy-on-write filesystems: boundless upgrade path in storage. Keeping bits for years: media, filesystems, integrity. Limit: Media decay and write endurance are physical; redundancy is the answer.",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/upgrades/"
+  },
+  {
+   "id": "UPG-0706",
+   "title": "Content-addressed storage",
+   "category": "Storage",
+   "summary": "Content-addressed storage: boundless upgrade path in storage. Keeping bits for years: media, filesystems, integrity. Limit: Media decay and write endurance are physical; redundancy is the answer.",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/upgrades/"
+  },
+  {
+   "id": "UPG-0707",
+   "title": "RAID/erasure layouts",
+   "category": "Storage",
+   "summary": "RAID/erasure layouts: boundless upgrade path in storage. Keeping bits for years: media, filesystems, integrity. Limit: Media decay and write endurance are physical; redundancy is the answer.",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/upgrades/"
+  },
+  {
+   "id": "UPG-0708",
+   "title": "Snapshots + replication",
+   "category": "Storage",
+   "summary": "Snapshots + replication: boundless upgrade path in storage. Keeping bits for years: media, filesystems, integrity. Limit: Media decay and write endurance are physical; redundancy is the answer.",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/upgrades/"
+  },
+  {
+   "id": "UPG-0709",
+   "title": "DNA storage research",
+   "category": "Storage",
+   "summary": "DNA storage research: boundless upgrade path in storage. Keeping bits for years: media, filesystems, integrity. Limit: Media decay and write endurance are physical; redundancy is the answer.",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/upgrades/"
+  },
+  {
+   "id": "UPG-0710",
+   "title": "Glass/5D optical research",
+   "category": "Storage",
+   "summary": "Glass/5D optical research: boundless upgrade path in storage. Keeping bits for years: media, filesystems, integrity. Limit: Media decay and write endurance are physical; redundancy is the answer.",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/upgrades/"
+  },
+  {
+   "id": "UPG-0801",
+   "title": "TCP congestion control",
+   "category": "Networking",
+   "summary": "TCP congestion control: boundless upgrade path in networking. Moving bits between machines reliably and fast. Limit: Speed of light sets latency floors; Shannon sets channel capacity.",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/upgrades/"
+  },
+  {
+   "id": "UPG-0802",
+   "title": "QUIC/UDP transports",
+   "category": "Networking",
+   "summary": "QUIC/UDP transports: boundless upgrade path in networking. Moving bits between machines reliably and fast. Limit: Speed of light sets latency floors; Shannon sets channel capacity.",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/upgrades/"
+  },
+  {
+   "id": "UPG-0803",
+   "title": "Forward error correction",
+   "category": "Networking",
+   "summary": "Forward error correction: boundless upgrade path in networking. Moving bits between machines reliably and fast. Limit: Speed of light sets latency floors; Shannon sets channel capacity.",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/upgrades/"
+  },
+  {
+   "id": "UPG-0804",
+   "title": "Network coding",
+   "category": "Networking",
+   "summary": "Network coding: boundless upgrade path in networking. Moving bits between machines reliably and fast. Limit: Speed of light sets latency floors; Shannon sets channel capacity.",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/upgrades/"
+  },
+  {
+   "id": "UPG-0805",
+   "title": "Optical interconnects",
+   "category": "Networking",
+   "summary": "Optical interconnects: boundless upgrade path in networking. Moving bits between machines reliably and fast. Limit: Speed of light sets latency floors; Shannon sets channel capacity.",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/upgrades/"
+  },
+  {
+   "id": "UPG-0806",
+   "title": "RDMA fabrics",
+   "category": "Networking",
+   "summary": "RDMA fabrics: boundless upgrade path in networking. Moving bits between machines reliably and fast. Limit: Speed of light sets latency floors; Shannon sets channel capacity.",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/upgrades/"
+  },
+  {
+   "id": "UPG-0807",
+   "title": "Delay-tolerant networking",
+   "category": "Networking",
+   "summary": "Delay-tolerant networking: boundless upgrade path in networking. Moving bits between machines reliably and fast. Limit: Speed of light sets latency floors; Shannon sets channel capacity.",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/upgrades/"
+  },
+  {
+   "id": "UPG-0808",
+   "title": "Mesh routing",
+   "category": "Networking",
+   "summary": "Mesh routing: boundless upgrade path in networking. Moving bits between machines reliably and fast. Limit: Speed of light sets latency floors; Shannon sets channel capacity.",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/upgrades/"
+  },
+  {
+   "id": "UPG-0809",
+   "title": "Anycast + CDN",
+   "category": "Networking",
+   "summary": "Anycast + CDN: boundless upgrade path in networking. Moving bits between machines reliably and fast. Limit: Speed of light sets latency floors; Shannon sets channel capacity.",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/upgrades/"
+  },
+  {
+   "id": "UPG-0810",
+   "title": "Quantum key distribution links",
+   "category": "Networking",
+   "summary": "Quantum key distribution links: boundless upgrade path in networking. Moving bits between machines reliably and fast. Limit: Speed of light sets latency floors; Shannon sets channel capacity.",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/upgrades/"
+  },
+  {
+   "id": "UPG-0901",
+   "title": "AES-GCM encryption",
+   "category": "Security and crypto",
+   "summary": "AES-GCM encryption: boundless upgrade path in security and crypto. Keeping bits secret, authentic and tamper-evident. Limit: Security is computational assumptions + implementation; keys must stay secret.",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/upgrades/"
+  },
+  {
+   "id": "UPG-0902",
+   "title": "SHA-2/SHA-3 hashing",
+   "category": "Security and crypto",
+   "summary": "SHA-2/SHA-3 hashing: boundless upgrade path in security and crypto. Keeping bits secret, authentic and tamper-evident. Limit: Security is computational assumptions + implementation; keys must stay secret.",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/upgrades/"
+  },
+  {
+   "id": "UPG-0903",
+   "title": "Public-key signatures",
+   "category": "Security and crypto",
+   "summary": "Public-key signatures: boundless upgrade path in security and crypto. Keeping bits secret, authentic and tamper-evident. Limit: Security is computational assumptions + implementation; keys must stay secret.",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/upgrades/"
+  },
+  {
+   "id": "UPG-0904",
+   "title": "Post-quantum KEMs",
+   "category": "Security and crypto",
+   "summary": "Post-quantum KEMs: boundless upgrade path in security and crypto. Keeping bits secret, authentic and tamper-evident. Limit: Security is computational assumptions + implementation; keys must stay secret.",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/upgrades/"
+  },
+  {
+   "id": "UPG-0905",
+   "title": "Zero-knowledge proofs",
+   "category": "Security and crypto",
+   "summary": "Zero-knowledge proofs: boundless upgrade path in security and crypto. Keeping bits secret, authentic and tamper-evident. Limit: Security is computational assumptions + implementation; keys must stay secret.",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/upgrades/"
+  },
+  {
+   "id": "UPG-0906",
+   "title": "Homomorphic encryption",
+   "category": "Security and crypto",
+   "summary": "Homomorphic encryption: boundless upgrade path in security and crypto. Keeping bits secret, authentic and tamper-evident. Limit: Security is computational assumptions + implementation; keys must stay secret.",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/upgrades/"
+  },
+  {
+   "id": "UPG-0907",
+   "title": "Secure enclaves/TEE",
+   "category": "Security and crypto",
+   "summary": "Secure enclaves/TEE: boundless upgrade path in security and crypto. Keeping bits secret, authentic and tamper-evident. Limit: Security is computational assumptions + implementation; keys must stay secret.",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/upgrades/"
+  },
+  {
+   "id": "UPG-0908",
+   "title": "Threshold cryptography",
+   "category": "Security and crypto",
+   "summary": "Threshold cryptography: boundless upgrade path in security and crypto. Keeping bits secret, authentic and tamper-evident. Limit: Security is computational assumptions + implementation; keys must stay secret.",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/upgrades/"
+  },
+  {
+   "id": "UPG-0909",
+   "title": "Randomness generation",
+   "category": "Security and crypto",
+   "summary": "Randomness generation: boundless upgrade path in security and crypto. Keeping bits secret, authentic and tamper-evident. Limit: Security is computational assumptions + implementation; keys must stay secret.",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/upgrades/"
+  },
+  {
+   "id": "UPG-0910",
+   "title": "Side-channel hardening",
+   "category": "Security and crypto",
+   "summary": "Side-channel hardening: boundless upgrade path in security and crypto. Keeping bits secret, authentic and tamper-evident. Limit: Security is computational assumptions + implementation; keys must stay secret.",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/upgrades/"
+  },
+  {
+   "id": "UPG-1001",
+   "title": "Quantized inference (INT8/FP8)",
+   "category": "AI and ML",
+   "summary": "Quantized inference (INT8/FP8): boundless upgrade path in ai and ml. Learning and inference on binary hardware, honestly labeled. Limit: Generalization is empirical; no model is proven correct on open inputs.",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/upgrades/"
+  },
+  {
+   "id": "UPG-1002",
+   "title": "Binary neural networks",
+   "category": "AI and ML",
+   "summary": "Binary neural networks: boundless upgrade path in ai and ml. Learning and inference on binary hardware, honestly labeled. Limit: Generalization is empirical; no model is proven correct on open inputs.",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/upgrades/"
+  },
+  {
+   "id": "UPG-1003",
+   "title": "Sparse attention",
+   "category": "AI and ML",
+   "summary": "Sparse attention: boundless upgrade path in ai and ml. Learning and inference on binary hardware, honestly labeled. Limit: Generalization is empirical; no model is proven correct on open inputs.",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/upgrades/"
+  },
+  {
+   "id": "UPG-1004",
+   "title": "Mixture of experts",
+   "category": "AI and ML",
+   "summary": "Mixture of experts: boundless upgrade path in ai and ml. Learning and inference on binary hardware, honestly labeled. Limit: Generalization is empirical; no model is proven correct on open inputs.",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/upgrades/"
+  },
+  {
+   "id": "UPG-1005",
+   "title": "Retrieval-augmented generation",
+   "category": "AI and ML",
+   "summary": "Retrieval-augmented generation: boundless upgrade path in ai and ml. Learning and inference on binary hardware, honestly labeled. Limit: Generalization is empirical; no model is proven correct on open inputs.",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/upgrades/"
+  },
+  {
+   "id": "UPG-1006",
+   "title": "On-device inference",
+   "category": "AI and ML",
+   "summary": "On-device inference: boundless upgrade path in ai and ml. Learning and inference on binary hardware, honestly labeled. Limit: Generalization is empirical; no model is proven correct on open inputs.",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/upgrades/"
+  },
+  {
+   "id": "UPG-1007",
+   "title": "Federated learning",
+   "category": "AI and ML",
+   "summary": "Federated learning: boundless upgrade path in ai and ml. Learning and inference on binary hardware, honestly labeled. Limit: Generalization is empirical; no model is proven correct on open inputs.",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/upgrades/"
+  },
+  {
+   "id": "UPG-1008",
+   "title": "Distillation",
+   "category": "AI and ML",
+   "summary": "Distillation: boundless upgrade path in ai and ml. Learning and inference on binary hardware, honestly labeled. Limit: Generalization is empirical; no model is proven correct on open inputs.",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/upgrades/"
+  },
+  {
+   "id": "UPG-1009",
+   "title": "Vector embeddings",
+   "category": "AI and ML",
+   "summary": "Vector embeddings: boundless upgrade path in ai and ml. Learning and inference on binary hardware, honestly labeled. Limit: Generalization is empirical; no model is proven correct on open inputs.",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/upgrades/"
+  },
+  {
+   "id": "UPG-1010",
+   "title": "Tool-using agents",
+   "category": "AI and ML",
+   "summary": "Tool-using agents: boundless upgrade path in ai and ml. Learning and inference on binary hardware, honestly labeled. Limit: Generalization is empirical; no model is proven correct on open inputs.",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/upgrades/"
+  },
+  {
+   "id": "UPG-1101",
+   "title": "Rasterization pipelines",
+   "category": "Graphics",
+   "summary": "Rasterization pipelines: boundless upgrade path in graphics. Pixels, geometry and light computed in bits. Limit: Pixels cost bandwidth and energy; aliasing is sampling physics.",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/upgrades/"
+  },
+  {
+   "id": "UPG-1102",
+   "title": "Ray/path tracing",
+   "category": "Graphics",
+   "summary": "Ray/path tracing: boundless upgrade path in graphics. Pixels, geometry and light computed in bits. Limit: Pixels cost bandwidth and energy; aliasing is sampling physics.",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/upgrades/"
+  },
+  {
+   "id": "UPG-1103",
+   "title": "Neural rendering",
+   "category": "Graphics",
+   "summary": "Neural rendering: boundless upgrade path in graphics. Pixels, geometry and light computed in bits. Limit: Pixels cost bandwidth and energy; aliasing is sampling physics.",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/upgrades/"
+  },
+  {
+   "id": "UPG-1104",
+   "title": "Texture compression",
+   "category": "Graphics",
+   "summary": "Texture compression: boundless upgrade path in graphics. Pixels, geometry and light computed in bits. Limit: Pixels cost bandwidth and energy; aliasing is sampling physics.",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/upgrades/"
+  },
+  {
+   "id": "UPG-1105",
+   "title": "Geometry compression",
+   "category": "Graphics",
+   "summary": "Geometry compression: boundless upgrade path in graphics. Pixels, geometry and light computed in bits. Limit: Pixels cost bandwidth and energy; aliasing is sampling physics.",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/upgrades/"
+  },
+  {
+   "id": "UPG-1106",
+   "title": "HDR color pipelines",
+   "category": "Graphics",
+   "summary": "HDR color pipelines: boundless upgrade path in graphics. Pixels, geometry and light computed in bits. Limit: Pixels cost bandwidth and energy; aliasing is sampling physics.",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/upgrades/"
+  },
+  {
+   "id": "UPG-1107",
+   "title": "Variable-rate shading",
+   "category": "Graphics",
+   "summary": "Variable-rate shading: boundless upgrade path in graphics. Pixels, geometry and light computed in bits. Limit: Pixels cost bandwidth and energy; aliasing is sampling physics.",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/upgrades/"
+  },
+  {
+   "id": "UPG-1108",
+   "title": "Frame generation",
+   "category": "Graphics",
+   "summary": "Frame generation: boundless upgrade path in graphics. Pixels, geometry and light computed in bits. Limit: Pixels cost bandwidth and energy; aliasing is sampling physics.",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/upgrades/"
+  },
+  {
+   "id": "UPG-1109",
+   "title": "Vector/SVG rendering",
+   "category": "Graphics",
+   "summary": "Vector/SVG rendering: boundless upgrade path in graphics. Pixels, geometry and light computed in bits. Limit: Pixels cost bandwidth and energy; aliasing is sampling physics.",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/upgrades/"
+  },
+  {
+   "id": "UPG-1110",
+   "title": "Volumetric rendering",
+   "category": "Graphics",
+   "summary": "Volumetric rendering: boundless upgrade path in graphics. Pixels, geometry and light computed in bits. Limit: Pixels cost bandwidth and energy; aliasing is sampling physics.",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/upgrades/"
+  },
+  {
+   "id": "UPG-1201",
+   "title": "Opus-class audio coding",
+   "category": "Audio and video",
+   "summary": "Opus-class audio coding: boundless upgrade path in audio and video. Sound and motion as bitstreams people can perceive. Limit: Perceptual coding discards information; originals are not recoverable.",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/upgrades/"
+  },
+  {
+   "id": "UPG-1202",
+   "title": "AV1-class video coding",
+   "category": "Audio and video",
+   "summary": "AV1-class video coding: boundless upgrade path in audio and video. Sound and motion as bitstreams people can perceive. Limit: Perceptual coding discards information; originals are not recoverable.",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/upgrades/"
+  },
+  {
+   "id": "UPG-1203",
+   "title": "Scalable video coding",
+   "category": "Audio and video",
+   "summary": "Scalable video coding: boundless upgrade path in audio and video. Sound and motion as bitstreams people can perceive. Limit: Perceptual coding discards information; originals are not recoverable.",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/upgrades/"
+  },
+  {
+   "id": "UPG-1204",
+   "title": "Spatial audio",
+   "category": "Audio and video",
+   "summary": "Spatial audio: boundless upgrade path in audio and video. Sound and motion as bitstreams people can perceive. Limit: Perceptual coding discards information; originals are not recoverable.",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/upgrades/"
+  },
+  {
+   "id": "UPG-1205",
+   "title": "Speech synthesis",
+   "category": "Audio and video",
+   "summary": "Speech synthesis: boundless upgrade path in audio and video. Sound and motion as bitstreams people can perceive. Limit: Perceptual coding discards information; originals are not recoverable.",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/upgrades/"
+  },
+  {
+   "id": "UPG-1206",
+   "title": "Speech recognition",
+   "category": "Audio and video",
+   "summary": "Speech recognition: boundless upgrade path in audio and video. Sound and motion as bitstreams people can perceive. Limit: Perceptual coding discards information; originals are not recoverable.",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/upgrades/"
+  },
+  {
+   "id": "UPG-1207",
+   "title": "Video super-resolution",
+   "category": "Audio and video",
+   "summary": "Video super-resolution: boundless upgrade path in audio and video. Sound and motion as bitstreams people can perceive. Limit: Perceptual coding discards information; originals are not recoverable.",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/upgrades/"
+  },
+  {
+   "id": "UPG-1208",
+   "title": "Low-latency streaming",
+   "category": "Audio and video",
+   "summary": "Low-latency streaming: boundless upgrade path in audio and video. Sound and motion as bitstreams people can perceive. Limit: Perceptual coding discards information; originals are not recoverable.",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/upgrades/"
+  },
+  {
+   "id": "UPG-1209",
+   "title": "HDR/WCG pipelines",
+   "category": "Audio and video",
+   "summary": "HDR/WCG pipelines: boundless upgrade path in audio and video. Sound and motion as bitstreams people can perceive. Limit: Perceptual coding discards information; originals are not recoverable.",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/upgrades/"
+  },
+  {
+   "id": "UPG-1210",
+   "title": "Generative media labeled",
+   "category": "Audio and video",
+   "summary": "Generative media labeled: boundless upgrade path in audio and video. Sound and motion as bitstreams people can perceive. Limit: Perceptual coding discards information; originals are not recoverable.",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/upgrades/"
+  },
+  {
+   "id": "UPG-1301",
+   "title": "B-tree/LSM indexes",
+   "category": "Databases",
+   "summary": "B-tree/LSM indexes: boundless upgrade path in databases. Structured records: query, index, transact, replicate. Limit: CAP tradeoffs: consistency, availability, partition tolerance \u2014 pick honestly.",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/upgrades/"
+  },
+  {
+   "id": "UPG-1302",
+   "title": "Columnar analytics",
+   "category": "Databases",
+   "summary": "Columnar analytics: boundless upgrade path in databases. Structured records: query, index, transact, replicate. Limit: CAP tradeoffs: consistency, availability, partition tolerance \u2014 pick honestly.",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/upgrades/"
+  },
+  {
+   "id": "UPG-1303",
+   "title": "Vector indexes",
+   "category": "Databases",
+   "summary": "Vector indexes: boundless upgrade path in databases. Structured records: query, index, transact, replicate. Limit: CAP tradeoffs: consistency, availability, partition tolerance \u2014 pick honestly.",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/upgrades/"
+  },
+  {
+   "id": "UPG-1304",
+   "title": "Graph databases",
+   "category": "Databases",
+   "summary": "Graph databases: boundless upgrade path in databases. Structured records: query, index, transact, replicate. Limit: CAP tradeoffs: consistency, availability, partition tolerance \u2014 pick honestly.",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/upgrades/"
+  },
+  {
+   "id": "UPG-1305",
+   "title": "Time-series stores",
+   "category": "Databases",
+   "summary": "Time-series stores: boundless upgrade path in databases. Structured records: query, index, transact, replicate. Limit: CAP tradeoffs: consistency, availability, partition tolerance \u2014 pick honestly.",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/upgrades/"
+  },
+  {
+   "id": "UPG-1306",
+   "title": "Distributed consensus",
+   "category": "Databases",
+   "summary": "Distributed consensus: boundless upgrade path in databases. Structured records: query, index, transact, replicate. Limit: CAP tradeoffs: consistency, availability, partition tolerance \u2014 pick honestly.",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/upgrades/"
+  },
+  {
+   "id": "UPG-1307",
+   "title": "ACID transactions",
+   "category": "Databases",
+   "summary": "ACID transactions: boundless upgrade path in databases. Structured records: query, index, transact, replicate. Limit: CAP tradeoffs: consistency, availability, partition tolerance \u2014 pick honestly.",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/upgrades/"
+  },
+  {
+   "id": "UPG-1308",
+   "title": "Event sourcing",
+   "category": "Databases",
+   "summary": "Event sourcing: boundless upgrade path in databases. Structured records: query, index, transact, replicate. Limit: CAP tradeoffs: consistency, availability, partition tolerance \u2014 pick honestly.",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/upgrades/"
+  },
+  {
+   "id": "UPG-1309",
+   "title": "Data lakes/lakehouses",
+   "category": "Databases",
+   "summary": "Data lakes/lakehouses: boundless upgrade path in databases. Structured records: query, index, transact, replicate. Limit: CAP tradeoffs: consistency, availability, partition tolerance \u2014 pick honestly.",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/upgrades/"
+  },
+  {
+   "id": "UPG-1310",
+   "title": "Embedded databases",
+   "category": "Databases",
+   "summary": "Embedded databases: boundless upgrade path in databases. Structured records: query, index, transact, replicate. Limit: CAP tradeoffs: consistency, availability, partition tolerance \u2014 pick honestly.",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/upgrades/"
+  },
+  {
+   "id": "UPG-1401",
+   "title": "SSA intermediate forms",
+   "category": "Compilers",
+   "summary": "SSA intermediate forms: boundless upgrade path in compilers. Turning human code into fast, correct binary. Limit: Halting problem: some program questions are undecidable in general.",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/upgrades/"
+  },
+  {
+   "id": "UPG-1402",
+   "title": "Profile-guided optimization",
+   "category": "Compilers",
+   "summary": "Profile-guided optimization: boundless upgrade path in compilers. Turning human code into fast, correct binary. Limit: Halting problem: some program questions are undecidable in general.",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/upgrades/"
+  },
+  {
+   "id": "UPG-1403",
+   "title": "Link-time optimization",
+   "category": "Compilers",
+   "summary": "Link-time optimization: boundless upgrade path in compilers. Turning human code into fast, correct binary. Limit: Halting problem: some program questions are undecidable in general.",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/upgrades/"
+  },
+  {
+   "id": "UPG-1404",
+   "title": "JIT compilation",
+   "category": "Compilers",
+   "summary": "JIT compilation: boundless upgrade path in compilers. Turning human code into fast, correct binary. Limit: Halting problem: some program questions are undecidable in general.",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/upgrades/"
+  },
+  {
+   "id": "UPG-1405",
+   "title": "Ahead-of-time native",
+   "category": "Compilers",
+   "summary": "Ahead-of-time native: boundless upgrade path in compilers. Turning human code into fast, correct binary. Limit: Halting problem: some program questions are undecidable in general.",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/upgrades/"
+  },
+  {
+   "id": "UPG-1406",
+   "title": "WASM compilation",
+   "category": "Compilers",
+   "summary": "WASM compilation: boundless upgrade path in compilers. Turning human code into fast, correct binary. Limit: Halting problem: some program questions are undecidable in general.",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/upgrades/"
+  },
+  {
+   "id": "UPG-1407",
+   "title": "Superoptimization",
+   "category": "Compilers",
+   "summary": "Superoptimization: boundless upgrade path in compilers. Turning human code into fast, correct binary. Limit: Halting problem: some program questions are undecidable in general.",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/upgrades/"
+  },
+  {
+   "id": "UPG-1408",
+   "title": "Verified compilation",
+   "category": "Compilers",
+   "summary": "Verified compilation: boundless upgrade path in compilers. Turning human code into fast, correct binary. Limit: Halting problem: some program questions are undecidable in general.",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/upgrades/"
+  },
+  {
+   "id": "UPG-1409",
+   "title": "Incremental builds",
+   "category": "Compilers",
+   "summary": "Incremental builds: boundless upgrade path in compilers. Turning human code into fast, correct binary. Limit: Halting problem: some program questions are undecidable in general.",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/upgrades/"
+  },
+  {
+   "id": "UPG-1410",
+   "title": "Cross-compilation",
+   "category": "Compilers",
+   "summary": "Cross-compilation: boundless upgrade path in compilers. Turning human code into fast, correct binary. Limit: Halting problem: some program questions are undecidable in general.",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/upgrades/"
+  },
+  {
+   "id": "UPG-1501",
+   "title": "Microkernels",
+   "category": "Operating systems",
+   "summary": "Microkernels: boundless upgrade path in operating systems. Scheduling, isolation and drivers between apps and hardware. Limit: Isolation costs performance; bugs in ring 0 break everything below.",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/upgrades/"
+  },
+  {
+   "id": "UPG-1502",
+   "title": "Unikernels",
+   "category": "Operating systems",
+   "summary": "Unikernels: boundless upgrade path in operating systems. Scheduling, isolation and drivers between apps and hardware. Limit: Isolation costs performance; bugs in ring 0 break everything below.",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/upgrades/"
+  },
+  {
+   "id": "UPG-1503",
+   "title": "Containers + namespaces",
+   "category": "Operating systems",
+   "summary": "Containers + namespaces: boundless upgrade path in operating systems. Scheduling, isolation and drivers between apps and hardware. Limit: Isolation costs performance; bugs in ring 0 break everything below.",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/upgrades/"
+  },
+  {
+   "id": "UPG-1504",
+   "title": "eBPF programs",
+   "category": "Operating systems",
+   "summary": "eBPF programs: boundless upgrade path in operating systems. Scheduling, isolation and drivers between apps and hardware. Limit: Isolation costs performance; bugs in ring 0 break everything below.",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/upgrades/"
+  },
+  {
+   "id": "UPG-1505",
+   "title": "Real-time scheduling",
+   "category": "Operating systems",
+   "summary": "Real-time scheduling: boundless upgrade path in operating systems. Scheduling, isolation and drivers between apps and hardware. Limit: Isolation costs performance; bugs in ring 0 break everything below.",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/upgrades/"
+  },
+  {
+   "id": "UPG-1506",
+   "title": "Capability security",
+   "category": "Operating systems",
+   "summary": "Capability security: boundless upgrade path in operating systems. Scheduling, isolation and drivers between apps and hardware. Limit: Isolation costs performance; bugs in ring 0 break everything below.",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/upgrades/"
+  },
+  {
+   "id": "UPG-1507",
+   "title": "Live patching",
+   "category": "Operating systems",
+   "summary": "Live patching: boundless upgrade path in operating systems. Scheduling, isolation and drivers between apps and hardware. Limit: Isolation costs performance; bugs in ring 0 break everything below.",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/upgrades/"
+  },
+  {
+   "id": "UPG-1508",
+   "title": "Heterogeneous scheduling",
+   "category": "Operating systems",
+   "summary": "Heterogeneous scheduling: boundless upgrade path in operating systems. Scheduling, isolation and drivers between apps and hardware. Limit: Isolation costs performance; bugs in ring 0 break everything below.",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/upgrades/"
+  },
+  {
+   "id": "UPG-1509",
+   "title": "Power management",
+   "category": "Operating systems",
+   "summary": "Power management: boundless upgrade path in operating systems. Scheduling, isolation and drivers between apps and hardware. Limit: Isolation costs performance; bugs in ring 0 break everything below.",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/upgrades/"
+  },
+  {
+   "id": "UPG-1510",
+   "title": "Verified kernels",
+   "category": "Operating systems",
+   "summary": "Verified kernels: boundless upgrade path in operating systems. Scheduling, isolation and drivers between apps and hardware. Limit: Isolation costs performance; bugs in ring 0 break everything below.",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/upgrades/"
+  },
+  {
+   "id": "UPG-1601",
+   "title": "CMOS transistor scaling",
+   "category": "Hardware substrates",
+   "summary": "CMOS transistor scaling: boundless upgrade path in hardware substrates. The physical switches under binary: today and boundless options. Limit: Heat, leakage and fabrication yield bound every substrate; lab proof required.",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/upgrades/"
+  },
+  {
+   "id": "UPG-1602",
+   "title": "FinFET/GAA devices",
+   "category": "Hardware substrates",
+   "summary": "FinFET/GAA devices: boundless upgrade path in hardware substrates. The physical switches under binary: today and boundless options. Limit: Heat, leakage and fabrication yield bound every substrate; lab proof required.",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/upgrades/"
+  },
+  {
+   "id": "UPG-1603",
+   "title": "3D chip stacking",
+   "category": "Hardware substrates",
+   "summary": "3D chip stacking: boundless upgrade path in hardware substrates. The physical switches under binary: today and boundless options. Limit: Heat, leakage and fabrication yield bound every substrate; lab proof required.",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/upgrades/"
+  },
+  {
+   "id": "UPG-1604",
+   "title": "Photonic computing",
+   "category": "Hardware substrates",
+   "summary": "Photonic computing: boundless upgrade path in hardware substrates. The physical switches under binary: today and boundless options. Limit: Heat, leakage and fabrication yield bound every substrate; lab proof required.",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/upgrades/"
+  },
+  {
+   "id": "UPG-1605",
+   "title": "Spintronic logic",
+   "category": "Hardware substrates",
+   "summary": "Spintronic logic: boundless upgrade path in hardware substrates. The physical switches under binary: today and boundless options. Limit: Heat, leakage and fabrication yield bound every substrate; lab proof required.",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/upgrades/"
+  },
+  {
+   "id": "UPG-1606",
+   "title": "Ferroelectric devices",
+   "category": "Hardware substrates",
+   "summary": "Ferroelectric devices: boundless upgrade path in hardware substrates. The physical switches under binary: today and boundless options. Limit: Heat, leakage and fabrication yield bound every substrate; lab proof required.",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/upgrades/"
+  },
+  {
+   "id": "UPG-1607",
+   "title": "Memristive devices",
+   "category": "Hardware substrates",
+   "summary": "Memristive devices: boundless upgrade path in hardware substrates. The physical switches under binary: today and boundless options. Limit: Heat, leakage and fabrication yield bound every substrate; lab proof required.",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/upgrades/"
+  },
+  {
+   "id": "UPG-1608",
+   "title": "Superconducting logic",
+   "category": "Hardware substrates",
+   "summary": "Superconducting logic: boundless upgrade path in hardware substrates. The physical switches under binary: today and boundless options. Limit: Heat, leakage and fabrication yield bound every substrate; lab proof required.",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/upgrades/"
+  },
+  {
+   "id": "UPG-1609",
+   "title": "Mechanical/nano relays",
+   "category": "Hardware substrates",
+   "summary": "Mechanical/nano relays: boundless upgrade path in hardware substrates. The physical switches under binary: today and boundless options. Limit: Heat, leakage and fabrication yield bound every substrate; lab proof required.",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/upgrades/"
+  },
+  {
+   "id": "UPG-1610",
+   "title": "SDCF/BSC Signature fabrics",
+   "category": "Hardware substrates",
+   "summary": "SDCF/BSC Signature fabrics: boundless upgrade path in hardware substrates. The physical switches under binary: today and boundless options. Limit: Heat, leakage and fabrication yield bound every substrate; lab proof required.",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/upgrades/"
+  },
+  {
+   "id": "UPG-1701",
+   "title": "Qubit control electronics",
+   "category": "Quantum-classical interface",
+   "summary": "Qubit control electronics: boundless upgrade path in quantum-classical interface. Where qubits meet bits: control, readout, error correction. Limit: Decoherence and error rates bound useful quantum depth today.",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/upgrades/"
+  },
+  {
+   "id": "UPG-1702",
+   "title": "Cryogenic interconnects",
+   "category": "Quantum-classical interface",
+   "summary": "Cryogenic interconnects: boundless upgrade path in quantum-classical interface. Where qubits meet bits: control, readout, error correction. Limit: Decoherence and error rates bound useful quantum depth today.",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/upgrades/"
+  },
+  {
+   "id": "UPG-1703",
+   "title": "Quantum error correction",
+   "category": "Quantum-classical interface",
+   "summary": "Quantum error correction: boundless upgrade path in quantum-classical interface. Where qubits meet bits: control, readout, error correction. Limit: Decoherence and error rates bound useful quantum depth today.",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/upgrades/"
+  },
+  {
+   "id": "UPG-1704",
+   "title": "Surface codes",
+   "category": "Quantum-classical interface",
+   "summary": "Surface codes: boundless upgrade path in quantum-classical interface. Where qubits meet bits: control, readout, error correction. Limit: Decoherence and error rates bound useful quantum depth today.",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/upgrades/"
+  },
+  {
+   "id": "UPG-1705",
+   "title": "Hybrid quantum-classical loops",
+   "category": "Quantum-classical interface",
+   "summary": "Hybrid quantum-classical loops: boundless upgrade path in quantum-classical interface. Where qubits meet bits: control, readout, error correction. Limit: Decoherence and error rates bound useful quantum depth today.",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/upgrades/"
+  },
+  {
+   "id": "UPG-1706",
+   "title": "Quantum networking repeaters",
+   "category": "Quantum-classical interface",
+   "summary": "Quantum networking repeaters: boundless upgrade path in quantum-classical interface. Where qubits meet bits: control, readout, error correction. Limit: Decoherence and error rates bound useful quantum depth today.",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/upgrades/"
+  },
+  {
+   "id": "UPG-1707",
+   "title": "Randomness from quantum sources",
+   "category": "Quantum-classical interface",
+   "summary": "Randomness from quantum sources: boundless upgrade path in quantum-classical interface. Where qubits meet bits: control, readout, error correction. Limit: Decoherence and error rates bound useful quantum depth today.",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/upgrades/"
+  },
+  {
+   "id": "UPG-1708",
+   "title": "Optimization hybrids labeled",
+   "category": "Quantum-classical interface",
+   "summary": "Optimization hybrids labeled: boundless upgrade path in quantum-classical interface. Where qubits meet bits: control, readout, error correction. Limit: Decoherence and error rates bound useful quantum depth today.",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/upgrades/"
+  },
+  {
+   "id": "UPG-1709",
+   "title": "Simulation of quantum systems",
+   "category": "Quantum-classical interface",
+   "summary": "Simulation of quantum systems: boundless upgrade path in quantum-classical interface. Where qubits meet bits: control, readout, error correction. Limit: Decoherence and error rates bound useful quantum depth today.",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/upgrades/"
+  },
+  {
+   "id": "UPG-1710",
+   "title": "Post-quantum migration",
+   "category": "Quantum-classical interface",
+   "summary": "Post-quantum migration: boundless upgrade path in quantum-classical interface. Where qubits meet bits: control, readout, error correction. Limit: Decoherence and error rates bound useful quantum depth today.",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/upgrades/"
+  },
+  {
+   "id": "UPG-1801",
+   "title": "Canonical 144-bit record",
+   "category": "Signature seed and Broad",
+   "summary": "Canonical 144-bit record: boundless upgrade path in signature seed and broad. Deterministic identity: 12x12 canon, 24x24 Broad companion. Limit: A fixed pattern alone does not prove universal identity or uniqueness.",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/upgrades/"
+  },
+  {
+   "id": "UPG-1802",
+   "title": "Seed v1 SHA-256 derivation",
+   "category": "Signature seed and Broad",
+   "summary": "Seed v1 SHA-256 derivation: boundless upgrade path in signature seed and broad. Deterministic identity: 12x12 canon, 24x24 Broad companion. Limit: A fixed pattern alone does not prove universal identity or uniqueness.",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/upgrades/"
+  },
+  {
+   "id": "UPG-1803",
+   "title": "32 conversions",
+   "category": "Signature seed and Broad",
+   "summary": "32 conversions: boundless upgrade path in signature seed and broad. Deterministic identity: 12x12 canon, 24x24 Broad companion. Limit: A fixed pattern alone does not prove universal identity or uniqueness.",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/upgrades/"
+  },
+  {
+   "id": "UPG-1804",
+   "title": "Measurement rules",
+   "category": "Signature seed and Broad",
+   "summary": "Measurement rules: boundless upgrade path in signature seed and broad. Deterministic identity: 12x12 canon, 24x24 Broad companion. Limit: A fixed pattern alone does not prove universal identity or uniqueness.",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/upgrades/"
+  },
+  {
+   "id": "UPG-1805",
+   "title": "Reproducibility tests",
+   "category": "Signature seed and Broad",
+   "summary": "Reproducibility tests: boundless upgrade path in signature seed and broad. Deterministic identity: 12x12 canon, 24x24 Broad companion. Limit: A fixed pattern alone does not prove universal identity or uniqueness.",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/upgrades/"
+  },
+  {
+   "id": "UPG-1806",
+   "title": "Collision testing",
+   "category": "Signature seed and Broad",
+   "summary": "Collision testing: boundless upgrade path in signature seed and broad. Deterministic identity: 12x12 canon, 24x24 Broad companion. Limit: A fixed pattern alone does not prove universal identity or uniqueness.",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/upgrades/"
+  },
+  {
+   "id": "UPG-1807",
+   "title": "Broad 24x24 companion",
+   "category": "Signature seed and Broad",
+   "summary": "Broad 24x24 companion: boundless upgrade path in signature seed and broad. Deterministic identity: 12x12 canon, 24x24 Broad companion. Limit: A fixed pattern alone does not prove universal identity or uniqueness.",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/upgrades/"
+  },
+  {
+   "id": "UPG-1808",
+   "title": "Verification protocols",
+   "category": "Signature seed and Broad",
+   "summary": "Verification protocols: boundless upgrade path in signature seed and broad. Deterministic identity: 12x12 canon, 24x24 Broad companion. Limit: A fixed pattern alone does not prove universal identity or uniqueness.",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/upgrades/"
+  },
+  {
+   "id": "UPG-1809",
+   "title": "Identity scope limits",
+   "category": "Signature seed and Broad",
+   "summary": "Identity scope limits: boundless upgrade path in signature seed and broad. Deterministic identity: 12x12 canon, 24x24 Broad companion. Limit: A fixed pattern alone does not prove universal identity or uniqueness.",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/upgrades/"
+  },
+  {
+   "id": "UPG-1810",
+   "title": "Independent review",
+   "category": "Signature seed and Broad",
+   "summary": "Independent review: boundless upgrade path in signature seed and broad. Deterministic identity: 12x12 canon, 24x24 Broad companion. Limit: A fixed pattern alone does not prove universal identity or uniqueness.",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/upgrades/"
+  },
+  {
+   "id": "UPG-1901",
+   "title": "Canonical manifest lines",
+   "category": "Collapse and expand",
+   "summary": "Canonical manifest lines: boundless upgrade path in collapse and expand. Whole network to seed record and back on beckon. Limit: 144 bits identify and verify; they cannot contain the network.",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/upgrades/"
+  },
+  {
+   "id": "UPG-1902",
+   "title": "Manifest SHA-256",
+   "category": "Collapse and expand",
+   "summary": "Manifest SHA-256: boundless upgrade path in collapse and expand. Whole network to seed record and back on beckon. Limit: 144 bits identify and verify; they cannot contain the network.",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/upgrades/"
+  },
+  {
+   "id": "UPG-1903",
+   "title": "Seed identity reference",
+   "category": "Collapse and expand",
+   "summary": "Seed identity reference: boundless upgrade path in collapse and expand. Whole network to seed record and back on beckon. Limit: 144 bits identify and verify; they cannot contain the network.",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/upgrades/"
+  },
+  {
+   "id": "UPG-1904",
+   "title": "Grouped expansion",
+   "category": "Collapse and expand",
+   "summary": "Grouped expansion: boundless upgrade path in collapse and expand. Whole network to seed record and back on beckon. Limit: 144 bits identify and verify; they cannot contain the network.",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/upgrades/"
+  },
+  {
+   "id": "UPG-1905",
+   "title": "Round-trip verification",
+   "category": "Collapse and expand",
+   "summary": "Round-trip verification: boundless upgrade path in collapse and expand. Whole network to seed record and back on beckon. Limit: 144 bits identify and verify; they cannot contain the network.",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/upgrades/"
+  },
+  {
+   "id": "UPG-1906",
+   "title": "Tamper detection",
+   "category": "Collapse and expand",
+   "summary": "Tamper detection: boundless upgrade path in collapse and expand. Whole network to seed record and back on beckon. Limit: 144 bits identify and verify; they cannot contain the network.",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/upgrades/"
+  },
+  {
+   "id": "UPG-1907",
+   "title": "Registry regeneration",
+   "category": "Collapse and expand",
+   "summary": "Registry regeneration: boundless upgrade path in collapse and expand. Whole network to seed record and back on beckon. Limit: 144 bits identify and verify; they cannot contain the network.",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/upgrades/"
+  },
+  {
+   "id": "UPG-1908",
+   "title": "Pattern-family counts",
+   "category": "Collapse and expand",
+   "summary": "Pattern-family counts: boundless upgrade path in collapse and expand. Whole network to seed record and back on beckon. Limit: 144 bits identify and verify; they cannot contain the network.",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/upgrades/"
+  },
+  {
+   "id": "UPG-1909",
+   "title": "Incremental collapse",
+   "category": "Collapse and expand",
+   "summary": "Incremental collapse: boundless upgrade path in collapse and expand. Whole network to seed record and back on beckon. Limit: 144 bits identify and verify; they cannot contain the network.",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/upgrades/"
+  },
+  {
+   "id": "UPG-1910",
+   "title": "Offline expand",
+   "category": "Collapse and expand",
+   "summary": "Offline expand: boundless upgrade path in collapse and expand. Whole network to seed record and back on beckon. Limit: 144 bits identify and verify; they cannot contain the network.",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/upgrades/"
+  },
+  {
+   "id": "UPG-2001",
+   "title": "Bare-minimum criteria",
+   "category": "Checksum and verification",
+   "summary": "Bare-minimum criteria: boundless upgrade path in checksum and verification. All-done bare-minimum proof computed, never vibes. Limit: A checksum proves the list matches; it does not prove quality.",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/upgrades/"
+  },
+  {
+   "id": "UPG-2002",
+   "title": "Coverage computation",
+   "category": "Checksum and verification",
+   "summary": "Coverage computation: boundless upgrade path in checksum and verification. All-done bare-minimum proof computed, never vibes. Limit: A checksum proves the list matches; it does not prove quality.",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/upgrades/"
+  },
+  {
+   "id": "UPG-2003",
+   "title": "Hash sensitivity",
+   "category": "Checksum and verification",
+   "summary": "Hash sensitivity: boundless upgrade path in checksum and verification. All-done bare-minimum proof computed, never vibes. Limit: A checksum proves the list matches; it does not prove quality.",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/upgrades/"
+  },
+  {
+   "id": "UPG-2004",
+   "title": "Gate logic",
+   "category": "Checksum and verification",
+   "summary": "Gate logic: boundless upgrade path in checksum and verification. All-done bare-minimum proof computed, never vibes. Limit: A checksum proves the list matches; it does not prove quality.",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/upgrades/"
+  },
+  {
+   "id": "UPG-2005",
+   "title": "Execution evidence",
+   "category": "Checksum and verification",
+   "summary": "Execution evidence: boundless upgrade path in checksum and verification. All-done bare-minimum proof computed, never vibes. Limit: A checksum proves the list matches; it does not prove quality.",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/upgrades/"
+  },
+  {
+   "id": "UPG-2006",
+   "title": "Independent checker",
+   "category": "Checksum and verification",
+   "summary": "Independent checker: boundless upgrade path in checksum and verification. All-done bare-minimum proof computed, never vibes. Limit: A checksum proves the list matches; it does not prove quality.",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/upgrades/"
+  },
+  {
+   "id": "UPG-2007",
+   "title": "Stress testing",
+   "category": "Checksum and verification",
+   "summary": "Stress testing: boundless upgrade path in checksum and verification. All-done bare-minimum proof computed, never vibes. Limit: A checksum proves the list matches; it does not prove quality.",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/upgrades/"
+  },
+  {
+   "id": "UPG-2008",
+   "title": "Live verification",
+   "category": "Checksum and verification",
+   "summary": "Live verification: boundless upgrade path in checksum and verification. All-done bare-minimum proof computed, never vibes. Limit: A checksum proves the list matches; it does not prove quality.",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/upgrades/"
+  },
+  {
+   "id": "UPG-2009",
+   "title": "Rollback records",
+   "category": "Checksum and verification",
+   "summary": "Rollback records: boundless upgrade path in checksum and verification. All-done bare-minimum proof computed, never vibes. Limit: A checksum proves the list matches; it does not prove quality.",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/upgrades/"
+  },
+  {
+   "id": "UPG-2010",
+   "title": "Honest gap naming",
+   "category": "Checksum and verification",
+   "summary": "Honest gap naming: boundless upgrade path in checksum and verification. All-done bare-minimum proof computed, never vibes. Limit: A checksum proves the list matches; it does not prove quality.",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/upgrades/"
+  },
+  {
+   "id": "UPG-2101",
+   "title": "Integers and decimals",
+   "category": "Data fields and types",
+   "summary": "Integers and decimals: boundless upgrade path in data fields and types. Every field type data can take, and schemas that hold them. Limit: Schema choices trade flexibility, validation and query speed.",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/upgrades/"
+  },
+  {
+   "id": "UPG-2102",
+   "title": "Text and unicode",
+   "category": "Data fields and types",
+   "summary": "Text and unicode: boundless upgrade path in data fields and types. Every field type data can take, and schemas that hold them. Limit: Schema choices trade flexibility, validation and query speed.",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/upgrades/"
+  },
+  {
+   "id": "UPG-2103",
+   "title": "Boolean and null/nothing",
+   "category": "Data fields and types",
+   "summary": "Boolean and null/nothing: boundless upgrade path in data fields and types. Every field type data can take, and schemas that hold them. Limit: Schema choices trade flexibility, validation and query speed.",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/upgrades/"
+  },
+  {
+   "id": "UPG-2104",
+   "title": "Dates and durations",
+   "category": "Data fields and types",
+   "summary": "Dates and durations: boundless upgrade path in data fields and types. Every field type data can take, and schemas that hold them. Limit: Schema choices trade flexibility, validation and query speed.",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/upgrades/"
+  },
+  {
+   "id": "UPG-2105",
+   "title": "Geospatial fields",
+   "category": "Data fields and types",
+   "summary": "Geospatial fields: boundless upgrade path in data fields and types. Every field type data can take, and schemas that hold them. Limit: Schema choices trade flexibility, validation and query speed.",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/upgrades/"
+  },
+  {
+   "id": "UPG-2106",
+   "title": "Binary blobs",
+   "category": "Data fields and types",
+   "summary": "Binary blobs: boundless upgrade path in data fields and types. Every field type data can take, and schemas that hold them. Limit: Schema choices trade flexibility, validation and query speed.",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/upgrades/"
+  },
+  {
+   "id": "UPG-2107",
+   "title": "Arrays and structs",
+   "category": "Data fields and types",
+   "summary": "Arrays and structs: boundless upgrade path in data fields and types. Every field type data can take, and schemas that hold them. Limit: Schema choices trade flexibility, validation and query speed.",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/upgrades/"
+  },
+  {
+   "id": "UPG-2108",
+   "title": "Maps and documents",
+   "category": "Data fields and types",
+   "summary": "Maps and documents: boundless upgrade path in data fields and types. Every field type data can take, and schemas that hold them. Limit: Schema choices trade flexibility, validation and query speed.",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/upgrades/"
+  },
+  {
+   "id": "UPG-2109",
+   "title": "Graphs and trees",
+   "category": "Data fields and types",
+   "summary": "Graphs and trees: boundless upgrade path in data fields and types. Every field type data can take, and schemas that hold them. Limit: Schema choices trade flexibility, validation and query speed.",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/upgrades/"
+  },
+  {
+   "id": "UPG-2110",
+   "title": "Streams and events",
+   "category": "Data fields and types",
+   "summary": "Streams and events: boundless upgrade path in data fields and types. Every field type data can take, and schemas that hold them. Limit: Schema choices trade flexibility, validation and query speed.",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/upgrades/"
+  },
+  {
+   "id": "UPG-2201",
+   "title": "Dynamic voltage/frequency scaling",
+   "category": "Energy and thermal",
+   "summary": "Dynamic voltage/frequency scaling: boundless upgrade path in energy and thermal. Bits per joule: the boundless upgrade that matters most. Limit: Landauer + heat removal bound computation per joule and per volume.",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/upgrades/"
+  },
+  {
+   "id": "UPG-2202",
+   "title": "Dark silicon management",
+   "category": "Energy and thermal",
+   "summary": "Dark silicon management: boundless upgrade path in energy and thermal. Bits per joule: the boundless upgrade that matters most. Limit: Landauer + heat removal bound computation per joule and per volume.",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/upgrades/"
+  },
+  {
+   "id": "UPG-2203",
+   "title": "Liquid cooling",
+   "category": "Energy and thermal",
+   "summary": "Liquid cooling: boundless upgrade path in energy and thermal. Bits per joule: the boundless upgrade that matters most. Limit: Landauer + heat removal bound computation per joule and per volume.",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/upgrades/"
+  },
+  {
+   "id": "UPG-2204",
+   "title": "Waste-heat reuse",
+   "category": "Energy and thermal",
+   "summary": "Waste-heat reuse: boundless upgrade path in energy and thermal. Bits per joule: the boundless upgrade that matters most. Limit: Landauer + heat removal bound computation per joule and per volume.",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/upgrades/"
+  },
+  {
+   "id": "UPG-2205",
+   "title": "Energy-proportional computing",
+   "category": "Energy and thermal",
+   "summary": "Energy-proportional computing: boundless upgrade path in energy and thermal. Bits per joule: the boundless upgrade that matters most. Limit: Landauer + heat removal bound computation per joule and per volume.",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/upgrades/"
+  },
+  {
+   "id": "UPG-2206",
+   "title": "Approximate computing",
+   "category": "Energy and thermal",
+   "summary": "Approximate computing: boundless upgrade path in energy and thermal. Bits per joule: the boundless upgrade that matters most. Limit: Landauer + heat removal bound computation per joule and per volume.",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/upgrades/"
+  },
+  {
+   "id": "UPG-2207",
+   "title": "Event-driven wakeup",
+   "category": "Energy and thermal",
+   "summary": "Event-driven wakeup: boundless upgrade path in energy and thermal. Bits per joule: the boundless upgrade that matters most. Limit: Landauer + heat removal bound computation per joule and per volume.",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/upgrades/"
+  },
+  {
+   "id": "UPG-2208",
+   "title": "Photonic interconnect energy",
+   "category": "Energy and thermal",
+   "summary": "Photonic interconnect energy: boundless upgrade path in energy and thermal. Bits per joule: the boundless upgrade that matters most. Limit: Landauer + heat removal bound computation per joule and per volume.",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/upgrades/"
+  },
+  {
+   "id": "UPG-2209",
+   "title": "Reversible computing research",
+   "category": "Energy and thermal",
+   "summary": "Reversible computing research: boundless upgrade path in energy and thermal. Bits per joule: the boundless upgrade that matters most. Limit: Landauer + heat removal bound computation per joule and per volume.",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/upgrades/"
+  },
+  {
+   "id": "UPG-2210",
+   "title": "Carbon-aware scheduling",
+   "category": "Energy and thermal",
+   "summary": "Carbon-aware scheduling: boundless upgrade path in energy and thermal. Bits per joule: the boundless upgrade that matters most. Limit: Landauer + heat removal bound computation per joule and per volume.",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/upgrades/"
+  },
+  {
+   "id": "SIG-UPG-0101",
+   "title": "UTF-8 universal text",
+   "category": "Encoding (Signature)",
+   "summary": "Signature version \u2014 UTF-8 universal text: boundless upgrade path in encoding. Text, number, image and signal encodings that turn meaning into bits and back.",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/upgrades/"
+  },
+  {
+   "id": "SIG-UPG-0102",
+   "title": "Variable-length integers",
+   "category": "Encoding (Signature)",
+   "summary": "Signature version \u2014 Variable-length integers: boundless upgrade path in encoding. Text, number, image and signal encodings that turn meaning into bits and back.",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/upgrades/"
+  },
+  {
+   "id": "SIG-UPG-0103",
+   "title": "Base64/Base85 armor",
+   "category": "Encoding (Signature)",
+   "summary": "Signature version \u2014 Base64/Base85 armor: boundless upgrade path in encoding. Text, number, image and signal encodings that turn meaning into bits and back.",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/upgrades/"
+  },
+  {
+   "id": "SIG-UPG-0104",
+   "title": "Delta encoding",
+   "category": "Encoding (Signature)",
+   "summary": "Signature version \u2014 Delta encoding: boundless upgrade path in encoding. Text, number, image and signal encodings that turn meaning into bits and back.",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/upgrades/"
+  },
+  {
+   "id": "SIG-UPG-0105",
+   "title": "Dictionary encoding",
+   "category": "Encoding (Signature)",
+   "summary": "Signature version \u2014 Dictionary encoding: boundless upgrade path in encoding. Text, number, image and signal encodings that turn meaning into bits and back.",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/upgrades/"
+  },
+  {
+   "id": "SIG-UPG-0106",
+   "title": "Arithmetic coding",
+   "category": "Encoding (Signature)",
+   "summary": "Signature version \u2014 Arithmetic coding: boundless upgrade path in encoding. Text, number, image and signal encodings that turn meaning into bits and back.",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/upgrades/"
+  },
+  {
+   "id": "SIG-UPG-0107",
+   "title": "Huffman codes",
+   "category": "Encoding (Signature)",
+   "summary": "Signature version \u2014 Huffman codes: boundless upgrade path in encoding. Text, number, image and signal encodings that turn meaning into bits and back.",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/upgrades/"
+  },
+  {
+   "id": "SIG-UPG-0108",
+   "title": "Run-length encoding",
+   "category": "Encoding (Signature)",
+   "summary": "Signature version \u2014 Run-length encoding: boundless upgrade path in encoding. Text, number, image and signal encodings that turn meaning into bits and back.",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/upgrades/"
+  },
+  {
+   "id": "SIG-UPG-0109",
+   "title": "Bit-packing fields",
+   "category": "Encoding (Signature)",
+   "summary": "Signature version \u2014 Bit-packing fields: boundless upgrade path in encoding. Text, number, image and signal encodings that turn meaning into bits and back.",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/upgrades/"
+  },
+  {
+   "id": "SIG-UPG-0110",
+   "title": "Canonical serialization",
+   "category": "Encoding (Signature)",
+   "summary": "Signature version \u2014 Canonical serialization: boundless upgrade path in encoding. Text, number, image and signal encodings that turn meaning into bits and back.",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/upgrades/"
+  },
+  {
+   "id": "SIG-UPG-0201",
+   "title": "LZ77/LZ78 family",
+   "category": "Compression (Signature)",
+   "summary": "Signature version \u2014 LZ77/LZ78 family: boundless upgrade path in compression. Shrinking data without losing it, and knowing when loss is acceptable.",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/upgrades/"
+  },
+  {
+   "id": "SIG-UPG-0202",
+   "title": "Brotli/Zstandard class",
+   "category": "Compression (Signature)",
+   "summary": "Signature version \u2014 Brotli/Zstandard class: boundless upgrade path in compression. Shrinking data without losing it, and knowing when loss is acceptable.",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/upgrades/"
+  },
+  {
+   "id": "SIG-UPG-0203",
+   "title": "Context mixing",
+   "category": "Compression (Signature)",
+   "summary": "Signature version \u2014 Context mixing: boundless upgrade path in compression. Shrinking data without losing it, and knowing when loss is acceptable.",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/upgrades/"
+  },
+  {
+   "id": "SIG-UPG-0204",
+   "title": "Transform coding (DCT/wavelet)",
+   "category": "Compression (Signature)",
+   "summary": "Signature version \u2014 Transform coding (DCT/wavelet): boundless upgrade path in compression. Shrinking data without losing it, and knowing when loss is acceptable.",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/upgrades/"
+  },
+  {
+   "id": "SIG-UPG-0205",
+   "title": "Palette + index coding",
+   "category": "Compression (Signature)",
+   "summary": "Signature version \u2014 Palette + index coding: boundless upgrade path in compression. Shrinking data without losing it, and knowing when loss is acceptable.",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/upgrades/"
+  },
+  {
+   "id": "SIG-UPG-0206",
+   "title": "Columnar compression",
+   "category": "Compression (Signature)",
+   "summary": "Signature version \u2014 Columnar compression: boundless upgrade path in compression. Shrinking data without losing it, and knowing when loss is acceptable.",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/upgrades/"
+  },
+  {
+   "id": "SIG-UPG-0207",
+   "title": "Model-based compression",
+   "category": "Compression (Signature)",
+   "summary": "Signature version \u2014 Model-based compression: boundless upgrade path in compression. Shrinking data without losing it, and knowing when loss is acceptable.",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/upgrades/"
+  },
+  {
+   "id": "SIG-UPG-0208",
+   "title": "Deduplication",
+   "category": "Compression (Signature)",
+   "summary": "Signature version \u2014 Deduplication: boundless upgrade path in compression. Shrinking data without losing it, and knowing when loss is acceptable.",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/upgrades/"
+  },
+  {
+   "id": "SIG-UPG-0209",
+   "title": "Sparse representation",
+   "category": "Compression (Signature)",
+   "summary": "Signature version \u2014 Sparse representation: boundless upgrade path in compression. Shrinking data without losing it, and knowing when loss is acceptable.",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/upgrades/"
+  },
+  {
+   "id": "SIG-UPG-0210",
+   "title": "Perceptual lossy coding",
+   "category": "Compression (Signature)",
+   "summary": "Signature version \u2014 Perceptual lossy coding: boundless upgrade path in compression. Shrinking data without losing it, and knowing when loss is acceptable.",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/upgrades/"
+  },
+  {
+   "id": "SIG-UPG-0301",
+   "title": "Parity + checksums",
+   "category": "Error correction (Signature)",
+   "summary": "Signature version \u2014 Parity + checksums: boundless upgrade path in error correction. Detecting and repairing bit flips in storage, memory and transit.",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/upgrades/"
+  },
+  {
+   "id": "SIG-UPG-0302",
+   "title": "Hamming codes",
+   "category": "Error correction (Signature)",
+   "summary": "Signature version \u2014 Hamming codes: boundless upgrade path in error correction. Detecting and repairing bit flips in storage, memory and transit.",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/upgrades/"
+  },
+  {
+   "id": "SIG-UPG-0303",
+   "title": "Reed-Solomon",
+   "category": "Error correction (Signature)",
+   "summary": "Signature version \u2014 Reed-Solomon: boundless upgrade path in error correction. Detecting and repairing bit flips in storage, memory and transit.",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/upgrades/"
+  },
+  {
+   "id": "SIG-UPG-0304",
+   "title": "LDPC codes",
+   "category": "Error correction (Signature)",
+   "summary": "Signature version \u2014 LDPC codes: boundless upgrade path in error correction. Detecting and repairing bit flips in storage, memory and transit.",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/upgrades/"
+  },
+  {
+   "id": "SIG-UPG-0305",
+   "title": "Turbo codes",
+   "category": "Error correction (Signature)",
+   "summary": "Signature version \u2014 Turbo codes: boundless upgrade path in error correction. Detecting and repairing bit flips in storage, memory and transit.",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/upgrades/"
+  },
+  {
+   "id": "SIG-UPG-0306",
+   "title": "Polar codes",
+   "category": "Error correction (Signature)",
+   "summary": "Signature version \u2014 Polar codes: boundless upgrade path in error correction. Detecting and repairing bit flips in storage, memory and transit.",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/upgrades/"
+  },
+  {
+   "id": "SIG-UPG-0307",
+   "title": "CRC polynomials",
+   "category": "Error correction (Signature)",
+   "summary": "Signature version \u2014 CRC polynomials: boundless upgrade path in error correction. Detecting and repairing bit flips in storage, memory and transit.",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/upgrades/"
+  },
+  {
+   "id": "SIG-UPG-0308",
+   "title": "ECC memory (SECDED)",
+   "category": "Error correction (Signature)",
+   "summary": "Signature version \u2014 ECC memory (SECDED): boundless upgrade path in error correction. Detecting and repairing bit flips in storage, memory and transit.",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/upgrades/"
+  },
+  {
+   "id": "SIG-UPG-0309",
+   "title": "Erasure coding",
+   "category": "Error correction (Signature)",
+   "summary": "Signature version \u2014 Erasure coding: boundless upgrade path in error correction. Detecting and repairing bit flips in storage, memory and transit.",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/upgrades/"
+  },
+  {
+   "id": "SIG-UPG-0310",
+   "title": "Soft-decision decoding",
+   "category": "Error correction (Signature)",
+   "summary": "Signature version \u2014 Soft-decision decoding: boundless upgrade path in error correction. Detecting and repairing bit flips in storage, memory and transit.",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/upgrades/"
+  },
+  {
+   "id": "SIG-UPG-0401",
+   "title": "Two's-complement integers",
+   "category": "Arithmetic (Signature)",
+   "summary": "Signature version \u2014 Two's-complement integers: boundless upgrade path in arithmetic. Exact and fast math on binary words of every width.",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/upgrades/"
+  },
+  {
+   "id": "SIG-UPG-0402",
+   "title": "IEEE floating point",
+   "category": "Arithmetic (Signature)",
+   "summary": "Signature version \u2014 IEEE floating point: boundless upgrade path in arithmetic. Exact and fast math on binary words of every width.",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/upgrades/"
+  },
+  {
+   "id": "SIG-UPG-0403",
+   "title": "Fixed-point arithmetic",
+   "category": "Arithmetic (Signature)",
+   "summary": "Signature version \u2014 Fixed-point arithmetic: boundless upgrade path in arithmetic. Exact and fast math on binary words of every width.",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/upgrades/"
+  },
+  {
+   "id": "SIG-UPG-0404",
+   "title": "Arbitrary precision (bignum)",
+   "category": "Arithmetic (Signature)",
+   "summary": "Signature version \u2014 Arbitrary precision (bignum): boundless upgrade path in arithmetic. Exact and fast math on binary words of every width.",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/upgrades/"
+  },
+  {
+   "id": "SIG-UPG-0405",
+   "title": "Modular arithmetic",
+   "category": "Arithmetic (Signature)",
+   "summary": "Signature version \u2014 Modular arithmetic: boundless upgrade path in arithmetic. Exact and fast math on binary words of every width.",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/upgrades/"
+  },
+  {
+   "id": "SIG-UPG-0406",
+   "title": "Carry-lookahead addition",
+   "category": "Arithmetic (Signature)",
+   "summary": "Signature version \u2014 Carry-lookahead addition: boundless upgrade path in arithmetic. Exact and fast math on binary words of every width.",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/upgrades/"
+  },
+  {
+   "id": "SIG-UPG-0407",
+   "title": "Fused multiply-add",
+   "category": "Arithmetic (Signature)",
+   "summary": "Signature version \u2014 Fused multiply-add: boundless upgrade path in arithmetic. Exact and fast math on binary words of every width.",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/upgrades/"
+  },
+  {
+   "id": "SIG-UPG-0408",
+   "title": "Vector/SIMD arithmetic",
+   "category": "Arithmetic (Signature)",
+   "summary": "Signature version \u2014 Vector/SIMD arithmetic: boundless upgrade path in arithmetic. Exact and fast math on binary words of every width.",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/upgrades/"
+  },
+  {
+   "id": "SIG-UPG-0409",
+   "title": "Stochastic arithmetic",
+   "category": "Arithmetic (Signature)",
+   "summary": "Signature version \u2014 Stochastic arithmetic: boundless upgrade path in arithmetic. Exact and fast math on binary words of every width.",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/upgrades/"
+  },
+  {
+   "id": "SIG-UPG-0410",
+   "title": "Logarithmic number systems",
+   "category": "Arithmetic (Signature)",
+   "summary": "Signature version \u2014 Logarithmic number systems: boundless upgrade path in arithmetic. Exact and fast math on binary words of every width.",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/upgrades/"
+  },
+  {
+   "id": "SIG-UPG-0501",
+   "title": "Boolean algebra",
+   "category": "Logic (Signature)",
+   "summary": "Signature version \u2014 Boolean algebra: boundless upgrade path in logic. Boolean computation, circuits and proof that logic is right.",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/upgrades/"
+  },
+  {
+   "id": "SIG-UPG-0502",
+   "title": "Logic synthesis",
+   "category": "Logic (Signature)",
+   "summary": "Signature version \u2014 Logic synthesis: boundless upgrade path in logic. Boolean computation, circuits and proof that logic is right.",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/upgrades/"
+  },
+  {
+   "id": "SIG-UPG-0503",
+   "title": "Binary decision diagrams",
+   "category": "Logic (Signature)",
+   "summary": "Signature version \u2014 Binary decision diagrams: boundless upgrade path in logic. Boolean computation, circuits and proof that logic is right.",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/upgrades/"
+  },
+  {
+   "id": "SIG-UPG-0504",
+   "title": "SAT/SMT solving",
+   "category": "Logic (Signature)",
+   "summary": "Signature version \u2014 SAT/SMT solving: boundless upgrade path in logic. Boolean computation, circuits and proof that logic is right.",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/upgrades/"
+  },
+  {
+   "id": "SIG-UPG-0505",
+   "title": "Formal verification",
+   "category": "Logic (Signature)",
+   "summary": "Signature version \u2014 Formal verification: boundless upgrade path in logic. Boolean computation, circuits and proof that logic is right.",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/upgrades/"
+  },
+  {
+   "id": "SIG-UPG-0506",
+   "title": "Reversible logic",
+   "category": "Logic (Signature)",
+   "summary": "Signature version \u2014 Reversible logic: boundless upgrade path in logic. Boolean computation, circuits and proof that logic is right.",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/upgrades/"
+  },
+  {
+   "id": "SIG-UPG-0507",
+   "title": "Stochastic logic",
+   "category": "Logic (Signature)",
+   "summary": "Signature version \u2014 Stochastic logic: boundless upgrade path in logic. Boolean computation, circuits and proof that logic is right.",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/upgrades/"
+  },
+  {
+   "id": "SIG-UPG-0508",
+   "title": "Multi-valued logic research",
+   "category": "Logic (Signature)",
+   "summary": "Signature version \u2014 Multi-valued logic research: boundless upgrade path in logic. Boolean computation, circuits and proof that logic is right.",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/upgrades/"
+  },
+  {
+   "id": "SIG-UPG-0509",
+   "title": "Asynchronous logic",
+   "category": "Logic (Signature)",
+   "summary": "Signature version \u2014 Asynchronous logic: boundless upgrade path in logic. Boolean computation, circuits and proof that logic is right.",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/upgrades/"
+  },
+  {
+   "id": "SIG-UPG-0510",
+   "title": "Probabilistic logic",
+   "category": "Logic (Signature)",
+   "summary": "Signature version \u2014 Probabilistic logic: boundless upgrade path in logic. Boolean computation, circuits and proof that logic is right.",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/upgrades/"
+  },
+  {
+   "id": "SIG-UPG-0601",
+   "title": "SRAM caches",
+   "category": "Memory (Signature)",
+   "summary": "Signature version \u2014 SRAM caches: boundless upgrade path in memory. Working storage: speed, density, persistence, coherence.",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/upgrades/"
+  },
+  {
+   "id": "SIG-UPG-0602",
+   "title": "DRAM generations",
+   "category": "Memory (Signature)",
+   "summary": "Signature version \u2014 DRAM generations: boundless upgrade path in memory. Working storage: speed, density, persistence, coherence.",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/upgrades/"
+  },
+  {
+   "id": "SIG-UPG-0603",
+   "title": "HBM stacked memory",
+   "category": "Memory (Signature)",
+   "summary": "Signature version \u2014 HBM stacked memory: boundless upgrade path in memory. Working storage: speed, density, persistence, coherence.",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/upgrades/"
+  },
+  {
+   "id": "SIG-UPG-0604",
+   "title": "Non-volatile MRAM/FeRAM",
+   "category": "Memory (Signature)",
+   "summary": "Signature version \u2014 Non-volatile MRAM/FeRAM: boundless upgrade path in memory. Working storage: speed, density, persistence, coherence.",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/upgrades/"
+  },
+  {
+   "id": "SIG-UPG-0605",
+   "title": "Memristive crossbars",
+   "category": "Memory (Signature)",
+   "summary": "Signature version \u2014 Memristive crossbars: boundless upgrade path in memory. Working storage: speed, density, persistence, coherence.",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/upgrades/"
+  },
+  {
+   "id": "SIG-UPG-0606",
+   "title": "Cache coherence protocols",
+   "category": "Memory (Signature)",
+   "summary": "Signature version \u2014 Cache coherence protocols: boundless upgrade path in memory. Working storage: speed, density, persistence, coherence.",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/upgrades/"
+  },
+  {
+   "id": "SIG-UPG-0607",
+   "title": "Virtual memory paging",
+   "category": "Memory (Signature)",
+   "summary": "Signature version \u2014 Virtual memory paging: boundless upgrade path in memory. Working storage: speed, density, persistence, coherence.",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/upgrades/"
+  },
+  {
+   "id": "SIG-UPG-0608",
+   "title": "NUMA placement",
+   "category": "Memory (Signature)",
+   "summary": "Signature version \u2014 NUMA placement: boundless upgrade path in memory. Working storage: speed, density, persistence, coherence.",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/upgrades/"
+  },
+  {
+   "id": "SIG-UPG-0609",
+   "title": "Memory compression",
+   "category": "Memory (Signature)",
+   "summary": "Signature version \u2014 Memory compression: boundless upgrade path in memory. Working storage: speed, density, persistence, coherence.",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/upgrades/"
+  },
+  {
+   "id": "SIG-UPG-0610",
+   "title": "Near-memory computing",
+   "category": "Memory (Signature)",
+   "summary": "Signature version \u2014 Near-memory computing: boundless upgrade path in memory. Working storage: speed, density, persistence, coherence.",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/upgrades/"
+  },
+  {
+   "id": "SIG-UPG-0701",
+   "title": "NAND flash + wear leveling",
+   "category": "Storage (Signature)",
+   "summary": "Signature version \u2014 NAND flash + wear leveling: boundless upgrade path in storage. Keeping bits for years: media, filesystems, integrity.",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/upgrades/"
+  },
+  {
+   "id": "SIG-UPG-0702",
+   "title": "SMR/CMR hard disks",
+   "category": "Storage (Signature)",
+   "summary": "Signature version \u2014 SMR/CMR hard disks: boundless upgrade path in storage. Keeping bits for years: media, filesystems, integrity.",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/upgrades/"
+  },
+  {
+   "id": "SIG-UPG-0703",
+   "title": "Optical archival",
+   "category": "Storage (Signature)",
+   "summary": "Signature version \u2014 Optical archival: boundless upgrade path in storage. Keeping bits for years: media, filesystems, integrity.",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/upgrades/"
+  },
+  {
+   "id": "SIG-UPG-0704",
+   "title": "Tape archives",
+   "category": "Storage (Signature)",
+   "summary": "Signature version \u2014 Tape archives: boundless upgrade path in storage. Keeping bits for years: media, filesystems, integrity.",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/upgrades/"
+  },
+  {
+   "id": "SIG-UPG-0705",
+   "title": "Copy-on-write filesystems",
+   "category": "Storage (Signature)",
+   "summary": "Signature version \u2014 Copy-on-write filesystems: boundless upgrade path in storage. Keeping bits for years: media, filesystems, integrity.",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/upgrades/"
+  },
+  {
+   "id": "SIG-UPG-0706",
+   "title": "Content-addressed storage",
+   "category": "Storage (Signature)",
+   "summary": "Signature version \u2014 Content-addressed storage: boundless upgrade path in storage. Keeping bits for years: media, filesystems, integrity.",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/upgrades/"
+  },
+  {
+   "id": "SIG-UPG-0707",
+   "title": "RAID/erasure layouts",
+   "category": "Storage (Signature)",
+   "summary": "Signature version \u2014 RAID/erasure layouts: boundless upgrade path in storage. Keeping bits for years: media, filesystems, integrity.",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/upgrades/"
+  },
+  {
+   "id": "SIG-UPG-0708",
+   "title": "Snapshots + replication",
+   "category": "Storage (Signature)",
+   "summary": "Signature version \u2014 Snapshots + replication: boundless upgrade path in storage. Keeping bits for years: media, filesystems, integrity.",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/upgrades/"
+  },
+  {
+   "id": "SIG-UPG-0709",
+   "title": "DNA storage research",
+   "category": "Storage (Signature)",
+   "summary": "Signature version \u2014 DNA storage research: boundless upgrade path in storage. Keeping bits for years: media, filesystems, integrity.",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/upgrades/"
+  },
+  {
+   "id": "SIG-UPG-0710",
+   "title": "Glass/5D optical research",
+   "category": "Storage (Signature)",
+   "summary": "Signature version \u2014 Glass/5D optical research: boundless upgrade path in storage. Keeping bits for years: media, filesystems, integrity.",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/upgrades/"
+  },
+  {
+   "id": "SIG-UPG-0801",
+   "title": "TCP congestion control",
+   "category": "Networking (Signature)",
+   "summary": "Signature version \u2014 TCP congestion control: boundless upgrade path in networking. Moving bits between machines reliably and fast.",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/upgrades/"
+  },
+  {
+   "id": "SIG-UPG-0802",
+   "title": "QUIC/UDP transports",
+   "category": "Networking (Signature)",
+   "summary": "Signature version \u2014 QUIC/UDP transports: boundless upgrade path in networking. Moving bits between machines reliably and fast.",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/upgrades/"
+  },
+  {
+   "id": "SIG-UPG-0803",
+   "title": "Forward error correction",
+   "category": "Networking (Signature)",
+   "summary": "Signature version \u2014 Forward error correction: boundless upgrade path in networking. Moving bits between machines reliably and fast.",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/upgrades/"
+  },
+  {
+   "id": "SIG-UPG-0804",
+   "title": "Network coding",
+   "category": "Networking (Signature)",
+   "summary": "Signature version \u2014 Network coding: boundless upgrade path in networking. Moving bits between machines reliably and fast.",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/upgrades/"
+  },
+  {
+   "id": "SIG-UPG-0805",
+   "title": "Optical interconnects",
+   "category": "Networking (Signature)",
+   "summary": "Signature version \u2014 Optical interconnects: boundless upgrade path in networking. Moving bits between machines reliably and fast.",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/upgrades/"
+  },
+  {
+   "id": "SIG-UPG-0806",
+   "title": "RDMA fabrics",
+   "category": "Networking (Signature)",
+   "summary": "Signature version \u2014 RDMA fabrics: boundless upgrade path in networking. Moving bits between machines reliably and fast.",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/upgrades/"
+  },
+  {
+   "id": "SIG-UPG-0807",
+   "title": "Delay-tolerant networking",
+   "category": "Networking (Signature)",
+   "summary": "Signature version \u2014 Delay-tolerant networking: boundless upgrade path in networking. Moving bits between machines reliably and fast.",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/upgrades/"
+  },
+  {
+   "id": "SIG-UPG-0808",
+   "title": "Mesh routing",
+   "category": "Networking (Signature)",
+   "summary": "Signature version \u2014 Mesh routing: boundless upgrade path in networking. Moving bits between machines reliably and fast.",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/upgrades/"
+  },
+  {
+   "id": "SIG-UPG-0809",
+   "title": "Anycast + CDN",
+   "category": "Networking (Signature)",
+   "summary": "Signature version \u2014 Anycast + CDN: boundless upgrade path in networking. Moving bits between machines reliably and fast.",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/upgrades/"
+  },
+  {
+   "id": "SIG-UPG-0810",
+   "title": "Quantum key distribution links",
+   "category": "Networking (Signature)",
+   "summary": "Signature version \u2014 Quantum key distribution links: boundless upgrade path in networking. Moving bits between machines reliably and fast.",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/upgrades/"
+  },
+  {
+   "id": "SIG-UPG-0901",
+   "title": "AES-GCM encryption",
+   "category": "Security and crypto (Signature)",
+   "summary": "Signature version \u2014 AES-GCM encryption: boundless upgrade path in security and crypto. Keeping bits secret, authentic and tamper-evident.",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/upgrades/"
+  },
+  {
+   "id": "SIG-UPG-0902",
+   "title": "SHA-2/SHA-3 hashing",
+   "category": "Security and crypto (Signature)",
+   "summary": "Signature version \u2014 SHA-2/SHA-3 hashing: boundless upgrade path in security and crypto. Keeping bits secret, authentic and tamper-evident.",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/upgrades/"
+  },
+  {
+   "id": "SIG-UPG-0903",
+   "title": "Public-key signatures",
+   "category": "Security and crypto (Signature)",
+   "summary": "Signature version \u2014 Public-key signatures: boundless upgrade path in security and crypto. Keeping bits secret, authentic and tamper-evident.",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/upgrades/"
+  },
+  {
+   "id": "SIG-UPG-0904",
+   "title": "Post-quantum KEMs",
+   "category": "Security and crypto (Signature)",
+   "summary": "Signature version \u2014 Post-quantum KEMs: boundless upgrade path in security and crypto. Keeping bits secret, authentic and tamper-evident.",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/upgrades/"
+  },
+  {
+   "id": "SIG-UPG-0905",
+   "title": "Zero-knowledge proofs",
+   "category": "Security and crypto (Signature)",
+   "summary": "Signature version \u2014 Zero-knowledge proofs: boundless upgrade path in security and crypto. Keeping bits secret, authentic and tamper-evident.",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/upgrades/"
+  },
+  {
+   "id": "SIG-UPG-0906",
+   "title": "Homomorphic encryption",
+   "category": "Security and crypto (Signature)",
+   "summary": "Signature version \u2014 Homomorphic encryption: boundless upgrade path in security and crypto. Keeping bits secret, authentic and tamper-evident.",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/upgrades/"
+  },
+  {
+   "id": "SIG-UPG-0907",
+   "title": "Secure enclaves/TEE",
+   "category": "Security and crypto (Signature)",
+   "summary": "Signature version \u2014 Secure enclaves/TEE: boundless upgrade path in security and crypto. Keeping bits secret, authentic and tamper-evident.",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/upgrades/"
+  },
+  {
+   "id": "SIG-UPG-0908",
+   "title": "Threshold cryptography",
+   "category": "Security and crypto (Signature)",
+   "summary": "Signature version \u2014 Threshold cryptography: boundless upgrade path in security and crypto. Keeping bits secret, authentic and tamper-evident.",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/upgrades/"
+  },
+  {
+   "id": "SIG-UPG-0909",
+   "title": "Randomness generation",
+   "category": "Security and crypto (Signature)",
+   "summary": "Signature version \u2014 Randomness generation: boundless upgrade path in security and crypto. Keeping bits secret, authentic and tamper-evident.",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/upgrades/"
+  },
+  {
+   "id": "SIG-UPG-0910",
+   "title": "Side-channel hardening",
+   "category": "Security and crypto (Signature)",
+   "summary": "Signature version \u2014 Side-channel hardening: boundless upgrade path in security and crypto. Keeping bits secret, authentic and tamper-evident.",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/upgrades/"
+  },
+  {
+   "id": "SIG-UPG-1001",
+   "title": "Quantized inference (INT8/FP8)",
+   "category": "AI and ML (Signature)",
+   "summary": "Signature version \u2014 Quantized inference (INT8/FP8): boundless upgrade path in ai and ml. Learning and inference on binary hardware, honestly labeled.",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/upgrades/"
+  },
+  {
+   "id": "SIG-UPG-1002",
+   "title": "Binary neural networks",
+   "category": "AI and ML (Signature)",
+   "summary": "Signature version \u2014 Binary neural networks: boundless upgrade path in ai and ml. Learning and inference on binary hardware, honestly labeled.",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/upgrades/"
+  },
+  {
+   "id": "SIG-UPG-1003",
+   "title": "Sparse attention",
+   "category": "AI and ML (Signature)",
+   "summary": "Signature version \u2014 Sparse attention: boundless upgrade path in ai and ml. Learning and inference on binary hardware, honestly labeled.",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/upgrades/"
+  },
+  {
+   "id": "SIG-UPG-1004",
+   "title": "Mixture of experts",
+   "category": "AI and ML (Signature)",
+   "summary": "Signature version \u2014 Mixture of experts: boundless upgrade path in ai and ml. Learning and inference on binary hardware, honestly labeled.",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/upgrades/"
+  },
+  {
+   "id": "SIG-UPG-1005",
+   "title": "Retrieval-augmented generation",
+   "category": "AI and ML (Signature)",
+   "summary": "Signature version \u2014 Retrieval-augmented generation: boundless upgrade path in ai and ml. Learning and inference on binary hardware, honestly labeled.",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/upgrades/"
+  },
+  {
+   "id": "SIG-UPG-1006",
+   "title": "On-device inference",
+   "category": "AI and ML (Signature)",
+   "summary": "Signature version \u2014 On-device inference: boundless upgrade path in ai and ml. Learning and inference on binary hardware, honestly labeled.",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/upgrades/"
+  },
+  {
+   "id": "SIG-UPG-1007",
+   "title": "Federated learning",
+   "category": "AI and ML (Signature)",
+   "summary": "Signature version \u2014 Federated learning: boundless upgrade path in ai and ml. Learning and inference on binary hardware, honestly labeled.",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/upgrades/"
+  },
+  {
+   "id": "SIG-UPG-1008",
+   "title": "Distillation",
+   "category": "AI and ML (Signature)",
+   "summary": "Signature version \u2014 Distillation: boundless upgrade path in ai and ml. Learning and inference on binary hardware, honestly labeled.",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/upgrades/"
+  },
+  {
+   "id": "SIG-UPG-1009",
+   "title": "Vector embeddings",
+   "category": "AI and ML (Signature)",
+   "summary": "Signature version \u2014 Vector embeddings: boundless upgrade path in ai and ml. Learning and inference on binary hardware, honestly labeled.",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/upgrades/"
+  },
+  {
+   "id": "SIG-UPG-1010",
+   "title": "Tool-using agents",
+   "category": "AI and ML (Signature)",
+   "summary": "Signature version \u2014 Tool-using agents: boundless upgrade path in ai and ml. Learning and inference on binary hardware, honestly labeled.",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/upgrades/"
+  },
+  {
+   "id": "SIG-UPG-1101",
+   "title": "Rasterization pipelines",
+   "category": "Graphics (Signature)",
+   "summary": "Signature version \u2014 Rasterization pipelines: boundless upgrade path in graphics. Pixels, geometry and light computed in bits.",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/upgrades/"
+  },
+  {
+   "id": "SIG-UPG-1102",
+   "title": "Ray/path tracing",
+   "category": "Graphics (Signature)",
+   "summary": "Signature version \u2014 Ray/path tracing: boundless upgrade path in graphics. Pixels, geometry and light computed in bits.",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/upgrades/"
+  },
+  {
+   "id": "SIG-UPG-1103",
+   "title": "Neural rendering",
+   "category": "Graphics (Signature)",
+   "summary": "Signature version \u2014 Neural rendering: boundless upgrade path in graphics. Pixels, geometry and light computed in bits.",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/upgrades/"
+  },
+  {
+   "id": "SIG-UPG-1104",
+   "title": "Texture compression",
+   "category": "Graphics (Signature)",
+   "summary": "Signature version \u2014 Texture compression: boundless upgrade path in graphics. Pixels, geometry and light computed in bits.",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/upgrades/"
+  },
+  {
+   "id": "SIG-UPG-1105",
+   "title": "Geometry compression",
+   "category": "Graphics (Signature)",
+   "summary": "Signature version \u2014 Geometry compression: boundless upgrade path in graphics. Pixels, geometry and light computed in bits.",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/upgrades/"
+  },
+  {
+   "id": "SIG-UPG-1106",
+   "title": "HDR color pipelines",
+   "category": "Graphics (Signature)",
+   "summary": "Signature version \u2014 HDR color pipelines: boundless upgrade path in graphics. Pixels, geometry and light computed in bits.",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/upgrades/"
+  },
+  {
+   "id": "SIG-UPG-1107",
+   "title": "Variable-rate shading",
+   "category": "Graphics (Signature)",
+   "summary": "Signature version \u2014 Variable-rate shading: boundless upgrade path in graphics. Pixels, geometry and light computed in bits.",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/upgrades/"
+  },
+  {
+   "id": "SIG-UPG-1108",
+   "title": "Frame generation",
+   "category": "Graphics (Signature)",
+   "summary": "Signature version \u2014 Frame generation: boundless upgrade path in graphics. Pixels, geometry and light computed in bits.",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/upgrades/"
+  },
+  {
+   "id": "SIG-UPG-1109",
+   "title": "Vector/SVG rendering",
+   "category": "Graphics (Signature)",
+   "summary": "Signature version \u2014 Vector/SVG rendering: boundless upgrade path in graphics. Pixels, geometry and light computed in bits.",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/upgrades/"
+  },
+  {
+   "id": "SIG-UPG-1110",
+   "title": "Volumetric rendering",
+   "category": "Graphics (Signature)",
+   "summary": "Signature version \u2014 Volumetric rendering: boundless upgrade path in graphics. Pixels, geometry and light computed in bits.",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/upgrades/"
+  },
+  {
+   "id": "SIG-UPG-1201",
+   "title": "Opus-class audio coding",
+   "category": "Audio and video (Signature)",
+   "summary": "Signature version \u2014 Opus-class audio coding: boundless upgrade path in audio and video. Sound and motion as bitstreams people can perceive.",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/upgrades/"
+  },
+  {
+   "id": "SIG-UPG-1202",
+   "title": "AV1-class video coding",
+   "category": "Audio and video (Signature)",
+   "summary": "Signature version \u2014 AV1-class video coding: boundless upgrade path in audio and video. Sound and motion as bitstreams people can perceive.",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/upgrades/"
+  },
+  {
+   "id": "SIG-UPG-1203",
+   "title": "Scalable video coding",
+   "category": "Audio and video (Signature)",
+   "summary": "Signature version \u2014 Scalable video coding: boundless upgrade path in audio and video. Sound and motion as bitstreams people can perceive.",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/upgrades/"
+  },
+  {
+   "id": "SIG-UPG-1204",
+   "title": "Spatial audio",
+   "category": "Audio and video (Signature)",
+   "summary": "Signature version \u2014 Spatial audio: boundless upgrade path in audio and video. Sound and motion as bitstreams people can perceive.",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/upgrades/"
+  },
+  {
+   "id": "SIG-UPG-1205",
+   "title": "Speech synthesis",
+   "category": "Audio and video (Signature)",
+   "summary": "Signature version \u2014 Speech synthesis: boundless upgrade path in audio and video. Sound and motion as bitstreams people can perceive.",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/upgrades/"
+  },
+  {
+   "id": "SIG-UPG-1206",
+   "title": "Speech recognition",
+   "category": "Audio and video (Signature)",
+   "summary": "Signature version \u2014 Speech recognition: boundless upgrade path in audio and video. Sound and motion as bitstreams people can perceive.",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/upgrades/"
+  },
+  {
+   "id": "SIG-UPG-1207",
+   "title": "Video super-resolution",
+   "category": "Audio and video (Signature)",
+   "summary": "Signature version \u2014 Video super-resolution: boundless upgrade path in audio and video. Sound and motion as bitstreams people can perceive.",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/upgrades/"
+  },
+  {
+   "id": "SIG-UPG-1208",
+   "title": "Low-latency streaming",
+   "category": "Audio and video (Signature)",
+   "summary": "Signature version \u2014 Low-latency streaming: boundless upgrade path in audio and video. Sound and motion as bitstreams people can perceive.",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/upgrades/"
+  },
+  {
+   "id": "SIG-UPG-1209",
+   "title": "HDR/WCG pipelines",
+   "category": "Audio and video (Signature)",
+   "summary": "Signature version \u2014 HDR/WCG pipelines: boundless upgrade path in audio and video. Sound and motion as bitstreams people can perceive.",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/upgrades/"
+  },
+  {
+   "id": "SIG-UPG-1210",
+   "title": "Generative media labeled",
+   "category": "Audio and video (Signature)",
+   "summary": "Signature version \u2014 Generative media labeled: boundless upgrade path in audio and video. Sound and motion as bitstreams people can perceive.",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/upgrades/"
+  },
+  {
+   "id": "SIG-UPG-1301",
+   "title": "B-tree/LSM indexes",
+   "category": "Databases (Signature)",
+   "summary": "Signature version \u2014 B-tree/LSM indexes: boundless upgrade path in databases. Structured records: query, index, transact, replicate.",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/upgrades/"
+  },
+  {
+   "id": "SIG-UPG-1302",
+   "title": "Columnar analytics",
+   "category": "Databases (Signature)",
+   "summary": "Signature version \u2014 Columnar analytics: boundless upgrade path in databases. Structured records: query, index, transact, replicate.",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/upgrades/"
+  },
+  {
+   "id": "SIG-UPG-1303",
+   "title": "Vector indexes",
+   "category": "Databases (Signature)",
+   "summary": "Signature version \u2014 Vector indexes: boundless upgrade path in databases. Structured records: query, index, transact, replicate.",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/upgrades/"
+  },
+  {
+   "id": "SIG-UPG-1304",
+   "title": "Graph databases",
+   "category": "Databases (Signature)",
+   "summary": "Signature version \u2014 Graph databases: boundless upgrade path in databases. Structured records: query, index, transact, replicate.",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/upgrades/"
+  },
+  {
+   "id": "SIG-UPG-1305",
+   "title": "Time-series stores",
+   "category": "Databases (Signature)",
+   "summary": "Signature version \u2014 Time-series stores: boundless upgrade path in databases. Structured records: query, index, transact, replicate.",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/upgrades/"
+  },
+  {
+   "id": "SIG-UPG-1306",
+   "title": "Distributed consensus",
+   "category": "Databases (Signature)",
+   "summary": "Signature version \u2014 Distributed consensus: boundless upgrade path in databases. Structured records: query, index, transact, replicate.",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/upgrades/"
+  },
+  {
+   "id": "SIG-UPG-1307",
+   "title": "ACID transactions",
+   "category": "Databases (Signature)",
+   "summary": "Signature version \u2014 ACID transactions: boundless upgrade path in databases. Structured records: query, index, transact, replicate.",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/upgrades/"
+  },
+  {
+   "id": "SIG-UPG-1308",
+   "title": "Event sourcing",
+   "category": "Databases (Signature)",
+   "summary": "Signature version \u2014 Event sourcing: boundless upgrade path in databases. Structured records: query, index, transact, replicate.",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/upgrades/"
+  },
+  {
+   "id": "SIG-UPG-1309",
+   "title": "Data lakes/lakehouses",
+   "category": "Databases (Signature)",
+   "summary": "Signature version \u2014 Data lakes/lakehouses: boundless upgrade path in databases. Structured records: query, index, transact, replicate.",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/upgrades/"
+  },
+  {
+   "id": "SIG-UPG-1310",
+   "title": "Embedded databases",
+   "category": "Databases (Signature)",
+   "summary": "Signature version \u2014 Embedded databases: boundless upgrade path in databases. Structured records: query, index, transact, replicate.",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/upgrades/"
+  },
+  {
+   "id": "SIG-UPG-1401",
+   "title": "SSA intermediate forms",
+   "category": "Compilers (Signature)",
+   "summary": "Signature version \u2014 SSA intermediate forms: boundless upgrade path in compilers. Turning human code into fast, correct binary.",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/upgrades/"
+  },
+  {
+   "id": "SIG-UPG-1402",
+   "title": "Profile-guided optimization",
+   "category": "Compilers (Signature)",
+   "summary": "Signature version \u2014 Profile-guided optimization: boundless upgrade path in compilers. Turning human code into fast, correct binary.",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/upgrades/"
+  },
+  {
+   "id": "SIG-UPG-1403",
+   "title": "Link-time optimization",
+   "category": "Compilers (Signature)",
+   "summary": "Signature version \u2014 Link-time optimization: boundless upgrade path in compilers. Turning human code into fast, correct binary.",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/upgrades/"
+  },
+  {
+   "id": "SIG-UPG-1404",
+   "title": "JIT compilation",
+   "category": "Compilers (Signature)",
+   "summary": "Signature version \u2014 JIT compilation: boundless upgrade path in compilers. Turning human code into fast, correct binary.",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/upgrades/"
+  },
+  {
+   "id": "SIG-UPG-1405",
+   "title": "Ahead-of-time native",
+   "category": "Compilers (Signature)",
+   "summary": "Signature version \u2014 Ahead-of-time native: boundless upgrade path in compilers. Turning human code into fast, correct binary.",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/upgrades/"
+  },
+  {
+   "id": "SIG-UPG-1406",
+   "title": "WASM compilation",
+   "category": "Compilers (Signature)",
+   "summary": "Signature version \u2014 WASM compilation: boundless upgrade path in compilers. Turning human code into fast, correct binary.",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/upgrades/"
+  },
+  {
+   "id": "SIG-UPG-1407",
+   "title": "Superoptimization",
+   "category": "Compilers (Signature)",
+   "summary": "Signature version \u2014 Superoptimization: boundless upgrade path in compilers. Turning human code into fast, correct binary.",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/upgrades/"
+  },
+  {
+   "id": "SIG-UPG-1408",
+   "title": "Verified compilation",
+   "category": "Compilers (Signature)",
+   "summary": "Signature version \u2014 Verified compilation: boundless upgrade path in compilers. Turning human code into fast, correct binary.",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/upgrades/"
+  },
+  {
+   "id": "SIG-UPG-1409",
+   "title": "Incremental builds",
+   "category": "Compilers (Signature)",
+   "summary": "Signature version \u2014 Incremental builds: boundless upgrade path in compilers. Turning human code into fast, correct binary.",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/upgrades/"
+  },
+  {
+   "id": "SIG-UPG-1410",
+   "title": "Cross-compilation",
+   "category": "Compilers (Signature)",
+   "summary": "Signature version \u2014 Cross-compilation: boundless upgrade path in compilers. Turning human code into fast, correct binary.",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/upgrades/"
+  },
+  {
+   "id": "SIG-UPG-1501",
+   "title": "Microkernels",
+   "category": "Operating systems (Signature)",
+   "summary": "Signature version \u2014 Microkernels: boundless upgrade path in operating systems. Scheduling, isolation and drivers between apps and hardware.",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/upgrades/"
+  },
+  {
+   "id": "SIG-UPG-1502",
+   "title": "Unikernels",
+   "category": "Operating systems (Signature)",
+   "summary": "Signature version \u2014 Unikernels: boundless upgrade path in operating systems. Scheduling, isolation and drivers between apps and hardware.",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/upgrades/"
+  },
+  {
+   "id": "SIG-UPG-1503",
+   "title": "Containers + namespaces",
+   "category": "Operating systems (Signature)",
+   "summary": "Signature version \u2014 Containers + namespaces: boundless upgrade path in operating systems. Scheduling, isolation and drivers between apps and hardware.",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/upgrades/"
+  },
+  {
+   "id": "SIG-UPG-1504",
+   "title": "eBPF programs",
+   "category": "Operating systems (Signature)",
+   "summary": "Signature version \u2014 eBPF programs: boundless upgrade path in operating systems. Scheduling, isolation and drivers between apps and hardware.",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/upgrades/"
+  },
+  {
+   "id": "SIG-UPG-1505",
+   "title": "Real-time scheduling",
+   "category": "Operating systems (Signature)",
+   "summary": "Signature version \u2014 Real-time scheduling: boundless upgrade path in operating systems. Scheduling, isolation and drivers between apps and hardware.",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/upgrades/"
+  },
+  {
+   "id": "SIG-UPG-1506",
+   "title": "Capability security",
+   "category": "Operating systems (Signature)",
+   "summary": "Signature version \u2014 Capability security: boundless upgrade path in operating systems. Scheduling, isolation and drivers between apps and hardware.",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/upgrades/"
+  },
+  {
+   "id": "SIG-UPG-1507",
+   "title": "Live patching",
+   "category": "Operating systems (Signature)",
+   "summary": "Signature version \u2014 Live patching: boundless upgrade path in operating systems. Scheduling, isolation and drivers between apps and hardware.",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/upgrades/"
+  },
+  {
+   "id": "SIG-UPG-1508",
+   "title": "Heterogeneous scheduling",
+   "category": "Operating systems (Signature)",
+   "summary": "Signature version \u2014 Heterogeneous scheduling: boundless upgrade path in operating systems. Scheduling, isolation and drivers between apps and hardware.",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/upgrades/"
+  },
+  {
+   "id": "SIG-UPG-1509",
+   "title": "Power management",
+   "category": "Operating systems (Signature)",
+   "summary": "Signature version \u2014 Power management: boundless upgrade path in operating systems. Scheduling, isolation and drivers between apps and hardware.",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/upgrades/"
+  },
+  {
+   "id": "SIG-UPG-1510",
+   "title": "Verified kernels",
+   "category": "Operating systems (Signature)",
+   "summary": "Signature version \u2014 Verified kernels: boundless upgrade path in operating systems. Scheduling, isolation and drivers between apps and hardware.",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/upgrades/"
+  },
+  {
+   "id": "SIG-UPG-1601",
+   "title": "CMOS transistor scaling",
+   "category": "Hardware substrates (Signature)",
+   "summary": "Signature version \u2014 CMOS transistor scaling: boundless upgrade path in hardware substrates. The physical switches under binary: today and boundless options.",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/upgrades/"
+  },
+  {
+   "id": "SIG-UPG-1602",
+   "title": "FinFET/GAA devices",
+   "category": "Hardware substrates (Signature)",
+   "summary": "Signature version \u2014 FinFET/GAA devices: boundless upgrade path in hardware substrates. The physical switches under binary: today and boundless options.",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/upgrades/"
+  },
+  {
+   "id": "SIG-UPG-1603",
+   "title": "3D chip stacking",
+   "category": "Hardware substrates (Signature)",
+   "summary": "Signature version \u2014 3D chip stacking: boundless upgrade path in hardware substrates. The physical switches under binary: today and boundless options.",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/upgrades/"
+  },
+  {
+   "id": "SIG-UPG-1604",
+   "title": "Photonic computing",
+   "category": "Hardware substrates (Signature)",
+   "summary": "Signature version \u2014 Photonic computing: boundless upgrade path in hardware substrates. The physical switches under binary: today and boundless options.",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/upgrades/"
+  },
+  {
+   "id": "SIG-UPG-1605",
+   "title": "Spintronic logic",
+   "category": "Hardware substrates (Signature)",
+   "summary": "Signature version \u2014 Spintronic logic: boundless upgrade path in hardware substrates. The physical switches under binary: today and boundless options.",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/upgrades/"
+  },
+  {
+   "id": "SIG-UPG-1606",
+   "title": "Ferroelectric devices",
+   "category": "Hardware substrates (Signature)",
+   "summary": "Signature version \u2014 Ferroelectric devices: boundless upgrade path in hardware substrates. The physical switches under binary: today and boundless options.",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/upgrades/"
+  },
+  {
+   "id": "SIG-UPG-1607",
+   "title": "Memristive devices",
+   "category": "Hardware substrates (Signature)",
+   "summary": "Signature version \u2014 Memristive devices: boundless upgrade path in hardware substrates. The physical switches under binary: today and boundless options.",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/upgrades/"
+  },
+  {
+   "id": "SIG-UPG-1608",
+   "title": "Superconducting logic",
+   "category": "Hardware substrates (Signature)",
+   "summary": "Signature version \u2014 Superconducting logic: boundless upgrade path in hardware substrates. The physical switches under binary: today and boundless options.",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/upgrades/"
+  },
+  {
+   "id": "SIG-UPG-1609",
+   "title": "Mechanical/nano relays",
+   "category": "Hardware substrates (Signature)",
+   "summary": "Signature version \u2014 Mechanical/nano relays: boundless upgrade path in hardware substrates. The physical switches under binary: today and boundless options.",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/upgrades/"
+  },
+  {
+   "id": "SIG-UPG-1610",
+   "title": "SDCF/BSC Signature fabrics",
+   "category": "Hardware substrates (Signature)",
+   "summary": "Signature version \u2014 SDCF/BSC Signature fabrics: boundless upgrade path in hardware substrates. The physical switches under binary: today and boundless options.",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/upgrades/"
+  },
+  {
+   "id": "SIG-UPG-1701",
+   "title": "Qubit control electronics",
+   "category": "Quantum-classical interface (Signature)",
+   "summary": "Signature version \u2014 Qubit control electronics: boundless upgrade path in quantum-classical interface. Where qubits meet bits: control, readout, error correction.",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/upgrades/"
+  },
+  {
+   "id": "SIG-UPG-1702",
+   "title": "Cryogenic interconnects",
+   "category": "Quantum-classical interface (Signature)",
+   "summary": "Signature version \u2014 Cryogenic interconnects: boundless upgrade path in quantum-classical interface. Where qubits meet bits: control, readout, error correction.",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/upgrades/"
+  },
+  {
+   "id": "SIG-UPG-1703",
+   "title": "Quantum error correction",
+   "category": "Quantum-classical interface (Signature)",
+   "summary": "Signature version \u2014 Quantum error correction: boundless upgrade path in quantum-classical interface. Where qubits meet bits: control, readout, error correction.",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/upgrades/"
+  },
+  {
+   "id": "SIG-UPG-1704",
+   "title": "Surface codes",
+   "category": "Quantum-classical interface (Signature)",
+   "summary": "Signature version \u2014 Surface codes: boundless upgrade path in quantum-classical interface. Where qubits meet bits: control, readout, error correction.",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/upgrades/"
+  },
+  {
+   "id": "SIG-UPG-1705",
+   "title": "Hybrid quantum-classical loops",
+   "category": "Quantum-classical interface (Signature)",
+   "summary": "Signature version \u2014 Hybrid quantum-classical loops: boundless upgrade path in quantum-classical interface. Where qubits meet bits: control, readout, error correction.",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/upgrades/"
+  },
+  {
+   "id": "SIG-UPG-1706",
+   "title": "Quantum networking repeaters",
+   "category": "Quantum-classical interface (Signature)",
+   "summary": "Signature version \u2014 Quantum networking repeaters: boundless upgrade path in quantum-classical interface. Where qubits meet bits: control, readout, error correction.",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/upgrades/"
+  },
+  {
+   "id": "SIG-UPG-1707",
+   "title": "Randomness from quantum sources",
+   "category": "Quantum-classical interface (Signature)",
+   "summary": "Signature version \u2014 Randomness from quantum sources: boundless upgrade path in quantum-classical interface. Where qubits meet bits: control, readout, error correction.",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/upgrades/"
+  },
+  {
+   "id": "SIG-UPG-1708",
+   "title": "Optimization hybrids labeled",
+   "category": "Quantum-classical interface (Signature)",
+   "summary": "Signature version \u2014 Optimization hybrids labeled: boundless upgrade path in quantum-classical interface. Where qubits meet bits: control, readout, error correction.",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/upgrades/"
+  },
+  {
+   "id": "SIG-UPG-1709",
+   "title": "Simulation of quantum systems",
+   "category": "Quantum-classical interface (Signature)",
+   "summary": "Signature version \u2014 Simulation of quantum systems: boundless upgrade path in quantum-classical interface. Where qubits meet bits: control, readout, error correction.",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/upgrades/"
+  },
+  {
+   "id": "SIG-UPG-1710",
+   "title": "Post-quantum migration",
+   "category": "Quantum-classical interface (Signature)",
+   "summary": "Signature version \u2014 Post-quantum migration: boundless upgrade path in quantum-classical interface. Where qubits meet bits: control, readout, error correction.",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/upgrades/"
+  },
+  {
+   "id": "SIG-UPG-1801",
+   "title": "Canonical 144-bit record",
+   "category": "Signature seed and Broad (Signature)",
+   "summary": "Signature version \u2014 Canonical 144-bit record: boundless upgrade path in signature seed and broad. Deterministic identity: 12x12 canon, 24x24 Broad companion.",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/upgrades/"
+  },
+  {
+   "id": "SIG-UPG-1802",
+   "title": "Seed v1 SHA-256 derivation",
+   "category": "Signature seed and Broad (Signature)",
+   "summary": "Signature version \u2014 Seed v1 SHA-256 derivation: boundless upgrade path in signature seed and broad. Deterministic identity: 12x12 canon, 24x24 Broad companion.",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/upgrades/"
+  },
+  {
+   "id": "SIG-UPG-1803",
+   "title": "32 conversions",
+   "category": "Signature seed and Broad (Signature)",
+   "summary": "Signature version \u2014 32 conversions: boundless upgrade path in signature seed and broad. Deterministic identity: 12x12 canon, 24x24 Broad companion.",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/upgrades/"
+  },
+  {
+   "id": "SIG-UPG-1804",
+   "title": "Measurement rules",
+   "category": "Signature seed and Broad (Signature)",
+   "summary": "Signature version \u2014 Measurement rules: boundless upgrade path in signature seed and broad. Deterministic identity: 12x12 canon, 24x24 Broad companion.",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/upgrades/"
+  },
+  {
+   "id": "SIG-UPG-1805",
+   "title": "Reproducibility tests",
+   "category": "Signature seed and Broad (Signature)",
+   "summary": "Signature version \u2014 Reproducibility tests: boundless upgrade path in signature seed and broad. Deterministic identity: 12x12 canon, 24x24 Broad companion.",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/upgrades/"
+  },
+  {
+   "id": "SIG-UPG-1806",
+   "title": "Collision testing",
+   "category": "Signature seed and Broad (Signature)",
+   "summary": "Signature version \u2014 Collision testing: boundless upgrade path in signature seed and broad. Deterministic identity: 12x12 canon, 24x24 Broad companion.",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/upgrades/"
+  },
+  {
+   "id": "SIG-UPG-1807",
+   "title": "Broad 24x24 companion",
+   "category": "Signature seed and Broad (Signature)",
+   "summary": "Signature version \u2014 Broad 24x24 companion: boundless upgrade path in signature seed and broad. Deterministic identity: 12x12 canon, 24x24 Broad companion.",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/upgrades/"
+  },
+  {
+   "id": "SIG-UPG-1808",
+   "title": "Verification protocols",
+   "category": "Signature seed and Broad (Signature)",
+   "summary": "Signature version \u2014 Verification protocols: boundless upgrade path in signature seed and broad. Deterministic identity: 12x12 canon, 24x24 Broad companion.",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/upgrades/"
+  },
+  {
+   "id": "SIG-UPG-1809",
+   "title": "Identity scope limits",
+   "category": "Signature seed and Broad (Signature)",
+   "summary": "Signature version \u2014 Identity scope limits: boundless upgrade path in signature seed and broad. Deterministic identity: 12x12 canon, 24x24 Broad companion.",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/upgrades/"
+  },
+  {
+   "id": "SIG-UPG-1810",
+   "title": "Independent review",
+   "category": "Signature seed and Broad (Signature)",
+   "summary": "Signature version \u2014 Independent review: boundless upgrade path in signature seed and broad. Deterministic identity: 12x12 canon, 24x24 Broad companion.",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/upgrades/"
+  },
+  {
+   "id": "SIG-UPG-1901",
+   "title": "Canonical manifest lines",
+   "category": "Collapse and expand (Signature)",
+   "summary": "Signature version \u2014 Canonical manifest lines: boundless upgrade path in collapse and expand. Whole network to seed record and back on beckon.",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/upgrades/"
+  },
+  {
+   "id": "SIG-UPG-1902",
+   "title": "Manifest SHA-256",
+   "category": "Collapse and expand (Signature)",
+   "summary": "Signature version \u2014 Manifest SHA-256: boundless upgrade path in collapse and expand. Whole network to seed record and back on beckon.",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/upgrades/"
+  },
+  {
+   "id": "SIG-UPG-1903",
+   "title": "Seed identity reference",
+   "category": "Collapse and expand (Signature)",
+   "summary": "Signature version \u2014 Seed identity reference: boundless upgrade path in collapse and expand. Whole network to seed record and back on beckon.",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/upgrades/"
+  },
+  {
+   "id": "SIG-UPG-1904",
+   "title": "Grouped expansion",
+   "category": "Collapse and expand (Signature)",
+   "summary": "Signature version \u2014 Grouped expansion: boundless upgrade path in collapse and expand. Whole network to seed record and back on beckon.",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/upgrades/"
+  },
+  {
+   "id": "SIG-UPG-1905",
+   "title": "Round-trip verification",
+   "category": "Collapse and expand (Signature)",
+   "summary": "Signature version \u2014 Round-trip verification: boundless upgrade path in collapse and expand. Whole network to seed record and back on beckon.",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/upgrades/"
+  },
+  {
+   "id": "SIG-UPG-1906",
+   "title": "Tamper detection",
+   "category": "Collapse and expand (Signature)",
+   "summary": "Signature version \u2014 Tamper detection: boundless upgrade path in collapse and expand. Whole network to seed record and back on beckon.",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/upgrades/"
+  },
+  {
+   "id": "SIG-UPG-1907",
+   "title": "Registry regeneration",
+   "category": "Collapse and expand (Signature)",
+   "summary": "Signature version \u2014 Registry regeneration: boundless upgrade path in collapse and expand. Whole network to seed record and back on beckon.",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/upgrades/"
+  },
+  {
+   "id": "SIG-UPG-1908",
+   "title": "Pattern-family counts",
+   "category": "Collapse and expand (Signature)",
+   "summary": "Signature version \u2014 Pattern-family counts: boundless upgrade path in collapse and expand. Whole network to seed record and back on beckon.",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/upgrades/"
+  },
+  {
+   "id": "SIG-UPG-1909",
+   "title": "Incremental collapse",
+   "category": "Collapse and expand (Signature)",
+   "summary": "Signature version \u2014 Incremental collapse: boundless upgrade path in collapse and expand. Whole network to seed record and back on beckon.",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/upgrades/"
+  },
+  {
+   "id": "SIG-UPG-1910",
+   "title": "Offline expand",
+   "category": "Collapse and expand (Signature)",
+   "summary": "Signature version \u2014 Offline expand: boundless upgrade path in collapse and expand. Whole network to seed record and back on beckon.",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/upgrades/"
+  },
+  {
+   "id": "SIG-UPG-2001",
+   "title": "Bare-minimum criteria",
+   "category": "Checksum and verification (Signature)",
+   "summary": "Signature version \u2014 Bare-minimum criteria: boundless upgrade path in checksum and verification. All-done bare-minimum proof computed, never vibes.",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/upgrades/"
+  },
+  {
+   "id": "SIG-UPG-2002",
+   "title": "Coverage computation",
+   "category": "Checksum and verification (Signature)",
+   "summary": "Signature version \u2014 Coverage computation: boundless upgrade path in checksum and verification. All-done bare-minimum proof computed, never vibes.",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/upgrades/"
+  },
+  {
+   "id": "SIG-UPG-2003",
+   "title": "Hash sensitivity",
+   "category": "Checksum and verification (Signature)",
+   "summary": "Signature version \u2014 Hash sensitivity: boundless upgrade path in checksum and verification. All-done bare-minimum proof computed, never vibes.",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/upgrades/"
+  },
+  {
+   "id": "SIG-UPG-2004",
+   "title": "Gate logic",
+   "category": "Checksum and verification (Signature)",
+   "summary": "Signature version \u2014 Gate logic: boundless upgrade path in checksum and verification. All-done bare-minimum proof computed, never vibes.",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/upgrades/"
+  },
+  {
+   "id": "SIG-UPG-2005",
+   "title": "Execution evidence",
+   "category": "Checksum and verification (Signature)",
+   "summary": "Signature version \u2014 Execution evidence: boundless upgrade path in checksum and verification. All-done bare-minimum proof computed, never vibes.",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/upgrades/"
+  },
+  {
+   "id": "SIG-UPG-2006",
+   "title": "Independent checker",
+   "category": "Checksum and verification (Signature)",
+   "summary": "Signature version \u2014 Independent checker: boundless upgrade path in checksum and verification. All-done bare-minimum proof computed, never vibes.",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/upgrades/"
+  },
+  {
+   "id": "SIG-UPG-2007",
+   "title": "Stress testing",
+   "category": "Checksum and verification (Signature)",
+   "summary": "Signature version \u2014 Stress testing: boundless upgrade path in checksum and verification. All-done bare-minimum proof computed, never vibes.",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/upgrades/"
+  },
+  {
+   "id": "SIG-UPG-2008",
+   "title": "Live verification",
+   "category": "Checksum and verification (Signature)",
+   "summary": "Signature version \u2014 Live verification: boundless upgrade path in checksum and verification. All-done bare-minimum proof computed, never vibes.",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/upgrades/"
+  },
+  {
+   "id": "SIG-UPG-2009",
+   "title": "Rollback records",
+   "category": "Checksum and verification (Signature)",
+   "summary": "Signature version \u2014 Rollback records: boundless upgrade path in checksum and verification. All-done bare-minimum proof computed, never vibes.",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/upgrades/"
+  },
+  {
+   "id": "SIG-UPG-2010",
+   "title": "Honest gap naming",
+   "category": "Checksum and verification (Signature)",
+   "summary": "Signature version \u2014 Honest gap naming: boundless upgrade path in checksum and verification. All-done bare-minimum proof computed, never vibes.",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/upgrades/"
+  },
+  {
+   "id": "SIG-UPG-2101",
+   "title": "Integers and decimals",
+   "category": "Data fields and types (Signature)",
+   "summary": "Signature version \u2014 Integers and decimals: boundless upgrade path in data fields and types. Every field type data can take, and schemas that hold them.",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/upgrades/"
+  },
+  {
+   "id": "SIG-UPG-2102",
+   "title": "Text and unicode",
+   "category": "Data fields and types (Signature)",
+   "summary": "Signature version \u2014 Text and unicode: boundless upgrade path in data fields and types. Every field type data can take, and schemas that hold them.",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/upgrades/"
+  },
+  {
+   "id": "SIG-UPG-2103",
+   "title": "Boolean and null/nothing",
+   "category": "Data fields and types (Signature)",
+   "summary": "Signature version \u2014 Boolean and null/nothing: boundless upgrade path in data fields and types. Every field type data can take, and schemas that hold them.",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/upgrades/"
+  },
+  {
+   "id": "SIG-UPG-2104",
+   "title": "Dates and durations",
+   "category": "Data fields and types (Signature)",
+   "summary": "Signature version \u2014 Dates and durations: boundless upgrade path in data fields and types. Every field type data can take, and schemas that hold them.",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/upgrades/"
+  },
+  {
+   "id": "SIG-UPG-2105",
+   "title": "Geospatial fields",
+   "category": "Data fields and types (Signature)",
+   "summary": "Signature version \u2014 Geospatial fields: boundless upgrade path in data fields and types. Every field type data can take, and schemas that hold them.",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/upgrades/"
+  },
+  {
+   "id": "SIG-UPG-2106",
+   "title": "Binary blobs",
+   "category": "Data fields and types (Signature)",
+   "summary": "Signature version \u2014 Binary blobs: boundless upgrade path in data fields and types. Every field type data can take, and schemas that hold them.",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/upgrades/"
+  },
+  {
+   "id": "SIG-UPG-2107",
+   "title": "Arrays and structs",
+   "category": "Data fields and types (Signature)",
+   "summary": "Signature version \u2014 Arrays and structs: boundless upgrade path in data fields and types. Every field type data can take, and schemas that hold them.",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/upgrades/"
+  },
+  {
+   "id": "SIG-UPG-2108",
+   "title": "Maps and documents",
+   "category": "Data fields and types (Signature)",
+   "summary": "Signature version \u2014 Maps and documents: boundless upgrade path in data fields and types. Every field type data can take, and schemas that hold them.",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/upgrades/"
+  },
+  {
+   "id": "SIG-UPG-2109",
+   "title": "Graphs and trees",
+   "category": "Data fields and types (Signature)",
+   "summary": "Signature version \u2014 Graphs and trees: boundless upgrade path in data fields and types. Every field type data can take, and schemas that hold them.",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/upgrades/"
+  },
+  {
+   "id": "SIG-UPG-2110",
+   "title": "Streams and events",
+   "category": "Data fields and types (Signature)",
+   "summary": "Signature version \u2014 Streams and events: boundless upgrade path in data fields and types. Every field type data can take, and schemas that hold them.",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/upgrades/"
+  },
+  {
+   "id": "SIG-UPG-2201",
+   "title": "Dynamic voltage/frequency scaling",
+   "category": "Energy and thermal (Signature)",
+   "summary": "Signature version \u2014 Dynamic voltage/frequency scaling: boundless upgrade path in energy and thermal. Bits per joule: the boundless upgrade that matters most.",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/upgrades/"
+  },
+  {
+   "id": "SIG-UPG-2202",
+   "title": "Dark silicon management",
+   "category": "Energy and thermal (Signature)",
+   "summary": "Signature version \u2014 Dark silicon management: boundless upgrade path in energy and thermal. Bits per joule: the boundless upgrade that matters most.",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/upgrades/"
+  },
+  {
+   "id": "SIG-UPG-2203",
+   "title": "Liquid cooling",
+   "category": "Energy and thermal (Signature)",
+   "summary": "Signature version \u2014 Liquid cooling: boundless upgrade path in energy and thermal. Bits per joule: the boundless upgrade that matters most.",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/upgrades/"
+  },
+  {
+   "id": "SIG-UPG-2204",
+   "title": "Waste-heat reuse",
+   "category": "Energy and thermal (Signature)",
+   "summary": "Signature version \u2014 Waste-heat reuse: boundless upgrade path in energy and thermal. Bits per joule: the boundless upgrade that matters most.",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/upgrades/"
+  },
+  {
+   "id": "SIG-UPG-2205",
+   "title": "Energy-proportional computing",
+   "category": "Energy and thermal (Signature)",
+   "summary": "Signature version \u2014 Energy-proportional computing: boundless upgrade path in energy and thermal. Bits per joule: the boundless upgrade that matters most.",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/upgrades/"
+  },
+  {
+   "id": "SIG-UPG-2206",
+   "title": "Approximate computing",
+   "category": "Energy and thermal (Signature)",
+   "summary": "Signature version \u2014 Approximate computing: boundless upgrade path in energy and thermal. Bits per joule: the boundless upgrade that matters most.",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/upgrades/"
+  },
+  {
+   "id": "SIG-UPG-2207",
+   "title": "Event-driven wakeup",
+   "category": "Energy and thermal (Signature)",
+   "summary": "Signature version \u2014 Event-driven wakeup: boundless upgrade path in energy and thermal. Bits per joule: the boundless upgrade that matters most.",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/upgrades/"
+  },
+  {
+   "id": "SIG-UPG-2208",
+   "title": "Photonic interconnect energy",
+   "category": "Energy and thermal (Signature)",
+   "summary": "Signature version \u2014 Photonic interconnect energy: boundless upgrade path in energy and thermal. Bits per joule: the boundless upgrade that matters most.",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/upgrades/"
+  },
+  {
+   "id": "SIG-UPG-2209",
+   "title": "Reversible computing research",
+   "category": "Energy and thermal (Signature)",
+   "summary": "Signature version \u2014 Reversible computing research: boundless upgrade path in energy and thermal. Bits per joule: the boundless upgrade that matters most.",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/upgrades/"
+  },
+  {
+   "id": "SIG-UPG-2210",
+   "title": "Carbon-aware scheduling",
+   "category": "Energy and thermal (Signature)",
+   "summary": "Signature version \u2014 Carbon-aware scheduling: boundless upgrade path in energy and thermal. Bits per joule: the boundless upgrade that matters most.",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/upgrades/"
+  }
+ ]
+}

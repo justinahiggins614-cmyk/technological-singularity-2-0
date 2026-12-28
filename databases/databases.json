@@ -1,8 +1,8 @@
 {
- "name": "Singularity Databases — every website own database",
+ "name": "Singularity Databases \u2014 every website own database",
  "author": "Anonymous of Peace",
  "free": "Free to use. No payment needed.",
- "updated": "2026-12-27",
+ "updated": "2026-12-28",
  "order": "Justin 2026-12-27 23:18 EST: each website own database, database own AI, 2.0 database, network all + Singularity AI, phone app linked.",
  "honest": "Static databases run now on Pages (records files + in-page database AI checking/pulling/reorganizing records). Cloud database AI / non-static API spec-ready, NOT deployed. Per-service/agent database = its own structured records file under data/jobs|agents/.",
  "singularity_ai": {
@@ -622,6 +622,46 @@
      "technologies",
      "software"
     ]
+   }
+  },
+  {
+   "id": "brain",
+   "name": "AI Brain Database",
+   "website": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/brain/",
+   "description": "Brain regions, memory graph, learning log, routing",
+   "records_file": "data/brain.json",
+   "records_count": 11,
+   "explorer_2_0": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/databases/database.html?db=brain",
+   "explorer_original": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/databases/database-original.html?db=brain",
+   "ai": {
+    "name": "AI Brain Database AI",
+    "route": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/databases/database.html?db=brain#ai",
+    "does": "Checks this database records, pulls matches, reorganizes, delivers. Local/static; cloud not deployed."
+   },
+   "phone_app": {
+    "name": "AI Brain Database",
+    "manifest": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/databases/manifest-brain.webmanifest",
+    "manifest_original": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/databases/manifest-brain-original.webmanifest"
+   }
+  },
+  {
+   "id": "boundless-upgrades",
+   "name": "Boundless Upgrades Database",
+   "website": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/upgrades/",
+   "description": "All boundless upgrades to most advanced binary possible, public + Signature pair",
+   "records_file": "data/boundless-upgrades.json",
+   "records_count": 440,
+   "explorer_2_0": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/databases/database.html?db=boundless-upgrades",
+   "explorer_original": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/databases/database-original.html?db=boundless-upgrades",
+   "ai": {
+    "name": "Boundless Upgrades Database AI",
+    "route": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/databases/database.html?db=boundless-upgrades#ai",
+    "does": "Checks this database records, pulls matches, reorganizes, delivers. Local/static; cloud not deployed."
+   },
+   "phone_app": {
+    "name": "Boundless Upgrades Database",
+    "manifest": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/databases/manifest-boundless-upgrades.webmanifest",
+    "manifest_original": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/databases/manifest-boundless-upgrades-original.webmanifest"
    }
   }
  ],

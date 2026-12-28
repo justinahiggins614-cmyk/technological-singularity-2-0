@@ -15,8 +15,8 @@
  "ecosystem": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/ecosystem/",
  "mall": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/mall/",
  "free_label": "Free to use",
- "signature_math": "Signature Math — deterministic, proven by executed tests. It either works or it doesn't. Test it. No claim of consciousness or self-awareness is made.",
- "updated": "2026-12-27",
+ "signature_math": "Signature Math \u2014 deterministic, proven by executed tests. It either works or it doesn't. Test it. No claim of consciousness or self-awareness is made.",
+ "updated": "2026-12-28",
  "snapshot": {
   "date": "2026-12-21",
   "databases_main": 88336,
@@ -156,5 +156,7 @@
   "checksum": "19/19 bare minimum",
   "sw": "2.0.20",
   "tests": "all 31 suites pass incl links-visual 55/55 databases 121/121 wave1 86/86 v2 480/480"
- }
+ },
+ "ai_brain": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/brain/",
+ "boundless_upgrades": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/upgrades/"
 }

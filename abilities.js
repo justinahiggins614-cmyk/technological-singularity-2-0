@@ -24,6 +24,8 @@
     if (/\b(agents?|bots?)\b/.test(t)) return 'agents';
     if (/\bactivation\b/.test(t)) return 'activation';
     if (/\b(links? library|all links|link database|links)\b/.test(t)) return 'links';
+    if (/\b(ai brain|brain)\b/.test(t)) return 'brain';
+    if (/\b(boundless upgrades?|most advanced binary|binary upgrades?|binary)\b/.test(t)) return 'upgrades';
     if (/\b(sectors?|industries|markets?|econom(y|ies))\b/.test(t)) return 'sectors';
     if (/\b(technologies|ways to use ai|ways to use websites)\b/.test(t)) return 'technologies';
     if (/\b(software atlas|code types|program types)\b/.test(t)) return 'software';
@@ -102,6 +104,7 @@
       '• Links: “Links” — 321,000-link library/database, organized, name+description every entry\n' +
       '• Sectors: “Sectors” — industries/markets/economies past/present/future\n' +
       '• Technologies/Software: “Technologies”, “Software atlas” — ways to use AI/websites, dogfooded demos\n' +
+      '• Brain/Upgrades: “Brain”, “Boundless upgrades”, “Binary” — AI brain memory graph + 220 upgrades to most advanced binary possible\n' +
       '• Tools/workspaces: “Show all options”\n' +
       'Answers-only: your questions never rewrite Singularity.';
   }
@@ -158,13 +161,15 @@
             kind: 'answer', artifact: null, engineLabel: 'Engine: Ability router — databases hub (capabilities used: databases-hub, database-ai, database-2-0-explorer)' };
         }).catch(function () { return { text: 'Databases hub: ' + BASE + 'databases/', kind: 'answer', artifact: null, engineLabel: 'Engine: Ability router — databases link' }; });
       }
-      if (kind === 'links' || kind === 'sectors' || kind === 'technologies' || kind === 'software') {
+      if (kind === 'links' || kind === 'sectors' || kind === 'technologies' || kind === 'software' || kind === 'brain' || kind === 'upgrades') {
         var pages = { links: ['Links Library — 321,000 unique URLs organized/categorized/alphabetized, name+description every entry, front doors searchable, full gz database downloads, honest status.', 'links/'],
           sectors: ['Sectors Atlas — whole sectors, industries, markets, economies past/present/future scenarios, universal maker.', 'sectors/'],
           technologies: ['Technologies Atlas — all technology families + every way to use AI and websites, dogfooded in-page demos.', 'technologies/'],
-          software: ['Software Atlas — software categories, program types, languages/paradigms/code types, runnable demos where possible.', 'software/'] };
+          software: ['Software Atlas — software categories, program types, languages/paradigms/code types, runnable demos where possible.', 'software/'],
+          brain: ['AI Brain — memory graph of real counts, six regions linked to real system parts, ask-the-brain routing to master Singularity AI, learning log on-device. Local brain now; cloud NOT deployed.', 'brain/'],
+          upgrades: ['Boundless Upgrades — 220 records across 22 fields, all types and data fields, upgrades to most advanced binary possible with honest Shannon/entropy/energy/heat limits, binary lab demo + universal maker.', 'upgrades/'] };
         return Promise.resolve({ text: pages[kind][0] + '\nOpen: ' + BASE + pages[kind][1] +
-          '\nOwn database + database AI: ' + BASE + 'databases/database.html?db=' + kind +
+          '\nOwn database + database AI: ' + BASE + 'databases/database.html?db=' + (kind==='upgrades'?'boundless-upgrades':kind) +
           '\nCapabilities used: ' + kind + '-atlas/links-library, database-' + kind,
           kind: 'answer', artifact: null, engineLabel: 'Engine: Ability router — ' + kind + ' atlas (registry-imported, networked)' });
       }

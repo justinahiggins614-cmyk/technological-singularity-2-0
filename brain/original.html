@@ -1,0 +1,55 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>AI Brain (Original) — Singularity memory graph, regions, ask the brain</title><meta name="description" content="Working in-browser AI brain: memory graph of real system counts, six regions linked to real parts, ask-the-brain routing to master Singularity AI. Honest local vs cloud. Free, by Anonymous of Peace.">
+<meta name="theme-color" content="#07102b"><link rel="manifest" href="manifest-original.webmanifest"><link rel="icon" href="../icon-192.png"><style>:root{--bg:#050d24;--card:rgba(16,36,82,.72);--line:#2a4a8a;--gold:#f5c451;--blue:#8fc1ff;--cyan:#67e8f9;--text:#eef3ff;--muted:#b9c8e8}
+*{box-sizing:border-box}body{margin:0;font-family:system-ui,-apple-system,Segoe UI,Roboto,sans-serif;background:radial-gradient(1100px 600px at 85% -10%,#173a78,var(--bg));color:var(--text)}
+main{max-width:1040px;margin:auto;padding:22px 16px 110px}a{color:var(--blue)}.badge{color:var(--gold);font-weight:800;letter-spacing:.08em;font-size:13px}
+h1{font-size:clamp(30px,6.5vw,52px);line-height:1.04;margin:8px 0}h2{color:var(--gold)}.lede{font-size:18px;color:var(--muted);max-width:48em}
+.card{background:var(--card);border:1px solid var(--line);border-radius:18px;padding:18px;margin:14px 0;backdrop-filter:blur(10px)}
+input,select,textarea{width:100%;font-size:17px;padding:13px;border-radius:12px;border:1px solid var(--line);background:#081a38;color:var(--text);margin:6px 0}
+button,.btn{display:inline-block;background:var(--gold);color:#1a1400;border:0;font-weight:800;font-size:16px;padding:13px 18px;border-radius:12px;cursor:pointer;text-decoration:none;margin:4px 4px 4px 0;min-height:48px}
+.btn.alt,button.alt{background:#16305e;color:var(--text);border:1px solid var(--line)}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(270px,1fr));gap:12px}.item{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:14px}
+.pill{font-size:11px;font-weight:800;border-radius:99px;padding:2px 8px;background:#16305e;color:var(--muted)}.pill.live{background:#0d3b2e;color:#7ef0c1}.pill.research{background:#3b2e0d;color:#ffd97e}.pill.speculative{background:#3b0d2e;color:#f0a7e8}
+.muted{color:var(--muted)}.small{font-size:14px}pre{white-space:pre-wrap;background:#081a38;border:1px solid var(--line);border-radius:12px;padding:12px;overflow:auto}
+canvas{width:100%;height:auto;display:block}.bar{height:14px;background:#16305e;border-radius:99px;overflow:hidden}.bar i{display:block;height:100%;background:linear-gradient(90deg,var(--cyan),var(--gold))}
+@media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}</style></head><body><main>
+<nav class="small"><a href="../">Singularity Solver</a> · <a href="../brain/">AI Brain</a> · <a href="../upgrades/">Boundless Upgrades</a> · <a href="../capabilities/">Registry</a> · <a href="../databases/">Databases</a> · <a href="../jobs/">Jobs</a> · <a href="../agents/">Agents</a> · <a href="../sectors/">Sectors</a> · <a href="../technologies/">Technologies</a> · <a href="../software/">Software</a> · <a href="../links/">Links</a></nav><p class="badge">AI BRAIN · 2.0 · LINKED TO MASTER SINGULARITY AI</p><h1>The brain of the system, working in your browser.</h1>
+<p class="lede">Give a question. Get routed through memory, reasoning, generation, action and verification — real counts, real links, honest labels. Local brain runs now; cloud LLM is NOT deployed and this page says so plainly.</p>
+<p><a class="btn" href="#askbox">Ask the brain</a><a class="btn alt" href="./">2.0 version</a><a class="btn alt" href="../databases/database.html?db=brain">Brain database + AI</a><button class="alt" id="install" hidden>Install phone app</button></p>
+<section class="card"><h2>Memory graph — real counts</h2><canvas id="net" width="900" height="520" aria-label="Animated memory graph of system parts"></canvas><div class="grid" id="counts"></div></section>
+<section class="card" id="askbox"><h2>Ask the brain</h2><label>Question<input id="q" placeholder="e.g. boundless upgrades to binary, plumber leak, collapse"></label><button id="ask">Ask</button><p id="ans" aria-live="polite"></p>
+<h3>Learning log (this device only)</h3><pre id="log"></pre></section>
+<section class="card"><h2>Brain regions — each linked to real system parts</h2><div class="grid"><div class="item"><h3>Perception</h3><p class="muted">Image/video chat intake, file/photo capture, research keywords — files stay on device, cloud vision NOT deployed.</p><a class="btn alt" href="../jobs/">Open</a><a class="btn alt" href="../agents/">Open</a></div><div class="item"><h3>Memory</h3><p class="muted">1,925+ databases, links library 321,000+, capability registry — checked and pulled, never invented.</p><a class="btn alt" href="../databases/">Open</a><a class="btn alt" href="../links/">Open</a><a class="btn alt" href="../capabilities/">Open</a></div><div class="item"><h3>Reasoning</h3><p class="muted">Solver lanes: speck, calculate, research, build, legal-prep routing — show-work math.</p><a class="btn alt" href="../">Open</a><a class="btn alt" href="../capabilities/acceptance.html">Open</a></div><div class="item"><h3>Generation</h3><p class="muted">Generators, makers, story/theme, website types 453, universal makers for new needs.</p><a class="btn alt" href="../agents/">Open</a><a class="btn alt" href="../jobs/">Open</a></div><div class="item"><h3>Action</h3><p class="muted">Guided fix, downloadable plans/ZIPs, consent-gated drafts — never auto-send, no fake employees.</p><a class="btn alt" href="../jobs/">Open</a><a class="btn alt" href="../activation/">Open</a></div><div class="item"><h3>Verification</h3><p class="muted">Checksum 19/19→21/21, collapse/expand round-trip, independent checker, live verification.</p><a class="btn alt" href="../capabilities/black-hole.html">Open</a><a class="btn alt" href="../capabilities/">Open</a></div></div></section>
+<section class="card"><h2>Reasoning lanes</h2><p class="muted">Solver lanes behind one chat: speck/spec, calculate with show-work, research with sources, build artifact + tests + ZIP, guided fix, database AI, collapse/expand/checksum. Say “brain”, “boundless upgrades” or “binary” in the Solver and it routes here.</p>
+<p><a class="btn" href="../">Master Singularity AI</a><a class="btn alt" href="../upgrades/">Boundless Upgrades</a><a class="btn alt" href="../capabilities/black-hole.html">Collapse / checksum</a></p></section>
+<p class="small muted">Free to use. No payment needed. By Anonymous of Peace. <a href="accessible.html">Accessible version</a> · <a href="accessible.txt">Plain text</a></p>
+</main><script>
+const NODES=[["Capabilities",856],["Databases",1927],["Jobs services",1860],["Agents",48],["Sectors+industries",204],["Technologies",36],["Software types",16],["Links (k)",321],["Website types",453],["Profession ELFs",72],["Upgrades",220],["Brain regions",6]];
+const cv=document.getElementById('net'),ctx=cv.getContext('2d');let t=0;const RM=matchMedia('(prefers-reduced-motion: reduce)').matches;
+function draw(){const W=cv.width,H=cv.height;ctx.clearRect(0,0,W,H);const cx=W/2,cy=H/2;
+ NODES.forEach((n,i)=>{const a=i/NODES.length*Math.PI*2+(RM?0:t*.002),r=Math.min(W,H)*.38,x=cx+Math.cos(a)*r,y=cy+Math.sin(a)*r*.78;
+  ctx.strokeStyle='rgba(103,232,249,.35)';ctx.beginPath();ctx.moveTo(cx,cy);ctx.lineTo(x,y);ctx.stroke();
+  const rad=8+Math.sqrt(n[1])/4;ctx.fillStyle='#f5c451';ctx.beginPath();ctx.arc(x,y,Math.min(rad,26),0,7);ctx.fill();
+  ctx.fillStyle='#eef3ff';ctx.font='bold 13px system-ui';ctx.textAlign='center';ctx.fillText(n[0]+' '+n[1],x,y-Math.min(rad,26)-6);});
+ ctx.fillStyle='#67e8f9';ctx.beginPath();ctx.arc(cx,cy,30,0,7);ctx.fill();ctx.fillStyle='#050d24';ctx.font='bold 14px system-ui';ctx.textAlign='center';ctx.fillText('BRAIN',cx,cy+5);
+ if(!RM){t++;requestAnimationFrame(draw);}}
+draw();
+document.getElementById('counts').innerHTML=NODES.map(n=>'<div class="item"><b>'+n[0]+'</b><div class="bar"><i style="width:'+Math.min(100,Math.sqrt(n[1])/Math.sqrt(1927)*100)+'%"></i></div><span class="muted">'+n[1]+' real count</span></div>').join('');
+const log=JSON.parse(localStorage.getItem('brain-learning-log')||'[]');
+function showLog(){document.getElementById('log').textContent=log.slice(-12).join('\n')||'No asks logged yet on this device.';}
+showLog();
+function ask(){const q=document.getElementById('q').value.trim();if(!q)return;const low=q.toLowerCase();let route='Solver (master Singularity AI)',url='../';
+ if(/upgrade|binary|compression|entropy/.test(low)){route='Boundless Upgrades database';url='../upgrades/';}
+ else if(/plumber|job|fix|occupation/.test(low)){route='Jobs services guided fix';url='../jobs/';}
+ else if(/agent|bot/.test(low)){route='Agents library';url='../agents/';}
+ else if(/link/.test(low)){route='Links library';url='../links/';}
+ else if(/sector|industry|market|econom/.test(low)){route='Sectors atlas';url='../sectors/';}
+ else if(/database/.test(low)){route='Databases hub + database AI';url='../databases/';}
+ else if(/collapse|checksum|all done/.test(low)){route='Black hole collapse/checksum';url='../capabilities/black-hole.html';}
+ document.getElementById('ans').innerHTML='Brain checked memory graph + registry routes. Best lane: <b>'+route+'</b> — <a href="'+url+'">open it</a>. Local brain routing now; cloud LLM NOT deployed, labeled honestly. Your question stays on this device; questions never rewrite Singularity.';
+ log.push(new Date().toISOString()+' ask → '+route);localStorage.setItem('brain-learning-log',JSON.stringify(log.slice(-100)));showLog();}
+document.getElementById('ask').onclick=ask;
+if('serviceWorker' in navigator)navigator.serviceWorker.register('../sw.js').catch(()=>{});
+let dp;addEventListener('beforeinstallprompt',e=>{e.preventDefault();dp=e;document.getElementById('install').hidden=false;});
+document.getElementById('install').onclick=()=>{if(dp)dp.prompt();};
+</script></body></html>

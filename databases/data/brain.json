@@ -1,0 +1,82 @@
+{
+ "name": "AI Brain Database",
+ "records": [
+  {
+   "id": "BRAIN-R1",
+   "title": "Perception region",
+   "category": "Brain regions",
+   "summary": "Image/video chat intake, file/photo capture, research keywords \u2014 files stay on device, cloud vision NOT deployed.",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/jobs/"
+  },
+  {
+   "id": "BRAIN-R2",
+   "title": "Memory region",
+   "category": "Brain regions",
+   "summary": "1,925+ databases, links library 321,000+, capability registry \u2014 checked and pulled, never invented.",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/databases/"
+  },
+  {
+   "id": "BRAIN-R3",
+   "title": "Reasoning region",
+   "category": "Brain regions",
+   "summary": "Solver lanes: speck, calculate, research, build, legal-prep routing \u2014 show-work math.",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/"
+  },
+  {
+   "id": "BRAIN-R4",
+   "title": "Generation region",
+   "category": "Brain regions",
+   "summary": "Generators, makers, story/theme, website types 453, universal makers for new needs.",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/agents/"
+  },
+  {
+   "id": "BRAIN-R5",
+   "title": "Action region",
+   "category": "Brain regions",
+   "summary": "Guided fix, downloadable plans/ZIPs, consent-gated drafts \u2014 never auto-send, no fake employees.",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/jobs/"
+  },
+  {
+   "id": "BRAIN-R6",
+   "title": "Verification region",
+   "category": "Brain regions",
+   "summary": "Checksum 19/19\u219221/21, collapse/expand round-trip, independent checker, live verification.",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/capabilities/black-hole.html"
+  },
+  {
+   "id": "BRAIN-1",
+   "title": "Memory graph",
+   "category": "Brain systems",
+   "summary": "Nodes are real system parts with real counts; edges are registry works-with links.",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/brain/"
+  },
+  {
+   "id": "BRAIN-2",
+   "title": "Learning log",
+   "category": "Brain systems",
+   "summary": "On-device log of asks and routes; questions never rewrite Singularity.",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/brain/"
+  },
+  {
+   "id": "BRAIN-3",
+   "title": "Ask the brain",
+   "category": "Brain systems",
+   "summary": "Chat routes to master Singularity AI lanes + local records; honest local vs cloud.",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/brain/"
+  },
+  {
+   "id": "BRAIN-4",
+   "title": "Boundless upgrades",
+   "category": "Brain systems",
+   "summary": "Database of upgrades to most advanced binary possible, all fields/types/data fields.",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/brain/"
+  },
+  {
+   "id": "BRAIN-5",
+   "title": "Honest limits",
+   "category": "Brain systems",
+   "summary": "Cloud LLM/vision/hosted runtime NOT deployed; local brain labeled plainly.",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/brain/"
+  }
+ ]
+}

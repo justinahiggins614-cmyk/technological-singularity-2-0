@@ -94,7 +94,13 @@
       have: function (m) { return (m.technologies_total || 0) + ' technologies, ' + (m.ways_ai_total || 0) + ' AI ways, ' + (m.ways_web_total || 0) + ' web ways, ' + (m.software_total || 0) + ' software types'; }, missing: 'technologies/ways/software atlas incomplete' },
     { id: 'visual-interactive', label: 'Visual + interactive (animated maps/charts/diagrams/icons on upgraded pages, reduced-motion safe)',
       need: function (m) { return m.visual_interactive === true; },
-      have: function () { return 'constellation, timeline, atlas maps, charts, guided visuals'; }, missing: 'visual wave missing' }
+      have: function () { return 'constellation, timeline, atlas maps, charts, guided visuals'; }, missing: 'visual wave missing' },
+    { id: 'ai-brain', label: 'AI Brain (memory graph real counts, six regions, ask-the-brain, learning log, original+2.0, own database+AI, separate apps)',
+      need: function (m) { return m.brain === true && (m.brain_regions || 0) >= 6; },
+      have: function (m) { return (m.brain_regions || 0) + ' brain regions linked to real parts'; }, missing: 'AI brain incomplete' },
+    { id: 'boundless-upgrades', label: 'Boundless Upgrades database (all fields/types/data fields, most advanced binary possible, honest limits, universal maker)',
+      need: function (m) { return (m.upgrades_total || 0) >= 200 && (m.upgrades_fields || 0) >= 20; },
+      have: function (m) { return (m.upgrades_total || 0) + ' upgrades, ' + (m.upgrades_fields || 0) + ' fields, ' + (m.upgrades_signature_pair || 0) + ' Signature pair'; }, missing: 'boundless upgrades below 200 records / 20 fields' }
   ];
   function checksum(reg) {
     var m = reg.meta || {};
