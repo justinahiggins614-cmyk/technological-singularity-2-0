@@ -248,10 +248,65 @@
     var text = specSheet(D, job) + '\n\nGENERATED ON THE SPOT\nThis job was not in the directory, so the universal generator made its full website spec now.\nFiled locally as ' + hashId(id + ':' + need) + '. Hourly coverage adds it to the directory permanently.\nSpeck route: ask Singularity "Make a ' + title + ' speck" for the full specification.';
     return { job: job, text: text, filedId: hashId(id + ':' + need) };
   }
+
+  /* Hourly queue #2/#3: specialty depth + task-level mini-services.
+     Specialties open through the universal generator (same guided shell)
+     until hourly coverage files them permanently — labeled generated. */
+  var SPECIALTY = [
+    [/nurse|nursing/i, ['ICU','ER','OR / perioperative','Oncology','Pediatrics','Home health','School','Telehealth']],
+    [/teacher|tutor|instructor/i, ['Early childhood','Elementary','Middle school','High school','Special education','ESL','Online','Test prep']],
+    [/electrician/i, ['Residential','Commercial','Industrial','Solar / EV charging','Low voltage','Service & repair']],
+    [/plumber|pipefitter/i, ['Residential service','Drain & sewer','Water heaters','New construction','Backflow','Gas piping (licensed)']],
+    [/engineer/i, ['Design','Field / site','Test & commissioning','Maintenance & reliability','Project delivery','Research']],
+    [/developer|programmer|software/i, ['Frontend','Backend','Mobile','APIs & integrations','DevOps / cloud','AI features','Accessibility']],
+    [/mechanic|technician/i, ['Diagnostics','Preventive maintenance','Repair & rebuild','Inspection','Emergency callout']],
+    [/farmer|grower|rancher/i, ['Soil & irrigation','Livestock','Equipment','Harvest & storage','Direct sales']],
+    [/attorney|lawyer|paralegal/i, ['Intake & evidence','Documents & filing','Negotiation support','Court preparation','Compliance']]
+  ];
+  var FIELD_SPECIALTY = {
+    'Healthcare':['Acute care','Outpatient','Home / community','Telehealth','Prevention'],
+    'Education':['In person','Online','Special needs','Adult learners','Assessment'],
+    'Trades & Construction':['Residential','Commercial','Industrial','Repair & maintenance','New build'],
+    'Software & IT':['Web','Mobile','Cloud','Data / AI','Security','Accessibility'],
+    'Engineering':['Design','Build','Test','Operate & maintain','Research'],
+    'Business, Finance & Operations':['Small business','Enterprise','Nonprofit','Freelance / gig','Compliance'],
+    'Manufacturing & Production':['Prototype','Small batch','Production line','Quality','Repair'],
+    'Transportation & Logistics':['Local','Long haul','Warehouse','Last mile','Fleet'],
+    'Agriculture, Food & Animals':['Small farm','Commercial','Direct-to-customer','Organic / regenerative','Processing']
+  };
+  function specialtiesFor(job){
+    var mods=null;
+    for(var i=0;i<SPECIALTY.length;i++) if(SPECIALTY[i][0].test(job.title)){ mods=SPECIALTY[i][1]; break; }
+    if(!mods) mods=FIELD_SPECIALTY[job.field]||['Beginner-friendly','Professional','Emergency / urgent','Online / remote','Business / organization'];
+    return mods.map(function(m){
+      var title=job.title+' — '+m;
+      return { title:title, modifier:m, generated:true,
+        href:'job.html?need='+encodeURIComponent(title)+'&field='+encodeURIComponent(job.field)+'&about='+encodeURIComponent('Specialty of '+job.title+': '+m+'. Same guided photo/video fix shell, calculator, generator, service network.') };
+    });
+  }
+  function taskPlan(D, job, index, goal){
+    var task=(job.tasks||[])[index]||(job.tasks||[])[0]||'Do the core work';
+    var L=[job.title+' — task mini-service: '+task,
+      serviceFor(job).headline,'Free to use. No fake employees. Goal: '+((goal||'').trim()||'finish this task safely and prove it'),'',
+      '1) SAFETY FIRST',safetyFor(job),'',
+      '2) TOOLS / INPUTS'];
+    (job.tools||[]).forEach(function(t){ L.push('  [ ] '+t); });
+    L.push('  [ ] Price/time check: '+(CALCS[job.calc]||CALCS.rate).label+' on this page, your real numbers','',
+      '3) DO IT IN CHECKABLE STEPS',
+      '  [ ] Define done for this task in one sentence; photo/video the starting state (stays on your device)',
+      '  [ ] '+task,
+      '  [ ] Work small; check after each sub-step; if reality differs from the plan, stop and re-describe the problem in the guided-fix box above',
+      '  [ ] Photo/video the result; note parts, costs, time','',
+      '4) VERIFY','  [ ] Test under normal use, twice','  [ ] Deliverables touched: '+(job.outputs||[]).join('; '),'',
+      '5) RECORD & ESCALATE','  [ ] Save this plan with before/after media and receipts · Filed: '+hashId(job.id+':task:'+index),
+      '  [ ] License/permit/emergency line crossed = stop, licensed professional or emergency services, bring this plan',
+      '','By Anonymous of Peace.');
+    return L.join('\n');
+  }
   var api = { expand: expand, byId: byId, search: search, CALCS: CALCS, calc: calc, money: money,
     hashId: hashId, checklist: checklist, orgPlan: orgPlan, specSheet: specSheet, makeNeed: makeNeed,
     serviceFor: serviceFor, safetyFor: safetyFor, symptomsFor: symptomsFor, guidedFix: guidedFix,
-    PRODUCTS: PRODUCTS, productById: productById };
+    PRODUCTS: PRODUCTS, productById: productById, specialtiesFor: specialtiesFor, taskPlan: taskPlan };
   g.JobsCore = api;
   if (typeof module !== 'undefined' && module.exports) module.exports = api;
 })(typeof window !== 'undefined' ? window : globalThis);

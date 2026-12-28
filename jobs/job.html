@@ -51,6 +51,8 @@ job.tasks.map(function(t){return '<li>'+esc(t)+'</li>';}).join('')+'</ul>'+
 '<p><b>Tools:</b> '+esc(job.tools.join(' · '))+'</p>'+
 '<p><b>Deliverables:</b> '+esc(job.outputs.join(' · '))+'</p>'+
 '<label>Your goal for this job<input id="goal" placeholder="e.g. First paying customer this month"></label>'+
+'<h3>Task mini-services — do one task now</h3><p>'+job.tasks.map(function(t,i){return '<button class="alt taskBtn" type="button" data-i="'+i+'">'+esc(t)+'</button>';}).join(' ')+'</p>'+
+'<h3>Specialties — same guided shell, generated on the spot</h3><p>'+C.specialtiesFor(job).map(function(sp){return '<a class="btn alt" href="'+sp.href+'">'+esc(sp.modifier)+'</a>';}).join(' ')+'</p>'+
 '<p><button id="genChecklist" type="button">Generate checklist</button>'+
 '<button id="genSpec" class="alt" type="button">Generate job spec sheet</button></p><pre id="genOut" hidden></pre>'+
 '<p><button id="genDownload" class="alt" type="button" disabled>Download (.txt)</button>'+
@@ -93,6 +95,7 @@ function copyText(t){if(navigator.clipboard&&navigator.clipboard.writeText)navig
 var lastGen='',lastOrg='';
 function showGen(t){lastGen=t;var o=document.getElementById('genOut');o.hidden=false;o.textContent=t;
  document.getElementById('genDownload').disabled=false;document.getElementById('genCopy').disabled=false;}
+Array.prototype.forEach.call(document.querySelectorAll('.taskBtn'),function(b){b.onclick=function(){showGen(C.taskPlan(D,job,parseInt(b.getAttribute('data-i'),10),document.getElementById('goal').value.trim()));};});
 document.getElementById('genChecklist').onclick=function(){showGen(C.checklist(job,document.getElementById('goal').value.trim()));};
 document.getElementById('genSpec').onclick=function(){showGen(C.specSheet(D,job));};
 document.getElementById('genDownload').onclick=function(){if(lastGen)download(job.id+'.txt',lastGen);};
