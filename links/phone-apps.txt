@@ -1,0 +1,398 @@
+PHONE APP LINKS — original + 2.0, linked not same
+Install: open section on phone, menu > Install app / Add to Home screen.
+
+Activation Database (Original) [app · original]
+https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/databases/manifest-activation-original.webmanifest
+
+Activation Database 2.0 [app · 2.0]
+https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/databases/manifest-activation.webmanifest
+
+Agents + Bots 2.0 [app · 2.0]
+https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/agents/manifest.webmanifest
+
+Agents + bots Database (Original) [app · original]
+https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/databases/manifest-agents-original.webmanifest
+
+Agents + bots Database 2.0 [app · 2.0]
+https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/databases/manifest-agents.webmanifest
+
+Agents + Bots Original [app · original]
+https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/agents/manifest-original.webmanifest
+
+AI Brain (Original) [app · original]
+https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/brain/manifest-original.webmanifest
+
+AI Brain 2.0 [app · 2.0]
+https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/brain/manifest.webmanifest
+
+AI Brain Database (Original) [app · original]
+https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/databases/manifest-brain-original.webmanifest
+
+AI Brain Database 2.0 [app · 2.0]
+https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/databases/manifest-brain.webmanifest
+
+AI Self-Model Body [app · 2.0]
+https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/self-model/manifest.webmanifest
+
+AI Self-Model Body [app · 2.0]
+https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/self-model/app/manifest.webmanifest
+
+AI Self-Model Body [app · original]
+https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/self-model/manifest-original.webmanifest
+
+AI Self-Model Database 2.0 [app · 2.0]
+https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/databases/manifest-self-model.webmanifest
+
+AI Self-Model Database Original [app · original]
+https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/databases/manifest-self-model-original.webmanifest
+
+AI Self-Model Signature Database 2.0 [app · 2.0]
+https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/databases/manifest-self-model-signature.webmanifest
+
+AI Self-Model Signature Database Original [app · original]
+https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/databases/manifest-self-model-signature-original.webmanifest
+
+Backup System Database 2.0 [app · 2.0]
+https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/databases/manifest-backups.webmanifest
+
+Backup System Database Original [app · original]
+https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/databases/manifest-backups-original.webmanifest
+
+Backup System Signature Database 2.0 [app · 2.0]
+https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/databases/manifest-backups-signature.webmanifest
+
+Backup System Signature Database Original [app · original]
+https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/databases/manifest-backups-signature-original.webmanifest
+
+Boundless Upgrades (Original) [app · original]
+https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/upgrades/manifest-original.webmanifest
+
+Boundless Upgrades 2.0 [app · 2.0]
+https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/upgrades/manifest.webmanifest
+
+Boundless Upgrades Database (Original) [app · original]
+https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/databases/manifest-boundless-upgrades-original.webmanifest
+
+Boundless Upgrades Database 2.0 [app · 2.0]
+https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/databases/manifest-boundless-upgrades.webmanifest
+
+Brain Research Library Database 2.0 [app · 2.0]
+https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/databases/manifest-brain-research-library.webmanifest
+
+Brain Research Library Database Original [app · original]
+https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/databases/manifest-brain-research-library-original.webmanifest
+
+Capabilities Database (Original) [app · original]
+https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/databases/manifest-capabilities-original.webmanifest
+
+Capabilities Database 2.0 [app · 2.0]
+https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/databases/manifest-capabilities.webmanifest
+
+Capability Registry 2.0 [app · 2.0]
+https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/capabilities/manifest.webmanifest
+
+Capability Registry Original [app · original]
+https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/capabilities/manifest-original.webmanifest
+
+Checker Fleet 2.0 [app · 2.0]
+https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/checker/manifest.webmanifest
+
+Checker Fleet 2.0 [app · 2.0]
+https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/checker/app/manifest.webmanifest
+
+Checker Fleet Database 2.0 [app · 2.0]
+https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/databases/manifest-checker.webmanifest
+
+Checker Fleet Database Original [app · original]
+https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/databases/manifest-checker-original.webmanifest
+
+Checker Fleet Original [app · original]
+https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/checker/manifest-original.webmanifest
+
+Checker Fleet Signature Database 2.0 [app · 2.0]
+https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/databases/manifest-checker-signature.webmanifest
+
+Checker Fleet Signature Database Original [app · original]
+https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/databases/manifest-checker-signature-original.webmanifest
+
+Completion Database (Original) [app · original]
+https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/databases/manifest-completion-original.webmanifest
+
+Completion Database 2.0 [app · 2.0]
+https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/databases/manifest-completion.webmanifest
+
+Construction Engine Database (Original) [app · original]
+https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/databases/manifest-construction-engine-original.webmanifest
+
+Construction Engine Database 2.0 [app · 2.0]
+https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/databases/manifest-construction-engine.webmanifest
+
+Container Database (Original) [app · original]
+https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/databases/manifest-container-original.webmanifest
+
+Container Database 2.0 [app · 2.0]
+https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/databases/manifest-container.webmanifest
+
+Cool Programs 2.0 [app · 2.0]
+https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/software/manifest-cool.webmanifest
+
+Cool Programs Database 2.0 [app · 2.0]
+https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/databases/manifest-cool-programs.webmanifest
+
+Cool Programs Database Original [app · original]
+https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/databases/manifest-cool-programs-original.webmanifest
+
+Cool Programs Original [app · original]
+https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/software/manifest-cool-original.webmanifest
+
+Databases Generators 2.0 [app · 2.0]
+https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/databases-generators/manifest.webmanifest
+
+Databases Generators Original [app · original]
+https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/databases-generators/manifest-original.webmanifest
+
+databases-generators Database 2.0 [app · 2.0]
+https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/databases/manifest-databases-generators.webmanifest
+
+databases-generators Database Original [app · original]
+https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/databases/manifest-databases-generators-original.webmanifest
+
+databases-generators-signature Database 2.0 [app · 2.0]
+https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/databases/manifest-databases-generators-signature.webmanifest
+
+databases-generators-signature Database Original [app · original]
+https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/databases/manifest-databases-generators-signature-original.webmanifest
+
+Ecosystem Database (Original) [app · original]
+https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/databases/manifest-ecosystem-original.webmanifest
+
+Ecosystem Database 2.0 [app · 2.0]
+https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/databases/manifest-ecosystem.webmanifest
+
+Future-Grade Technology 2.0 [app · 2.0]
+https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/technologies/manifest-future.webmanifest
+
+Future-Grade Technology Database 2.0 [app · 2.0]
+https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/databases/manifest-future-grade-technology.webmanifest
+
+Future-Grade Technology Database Original [app · original]
+https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/databases/manifest-future-grade-technology-original.webmanifest
+
+Future-Grade Technology Original [app · original]
+https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/technologies/manifest-future-original.webmanifest
+
+Jobs Services 2.0 [app · 2.0]
+https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/jobs/manifest.webmanifest
+
+Jobs services Database (Original) [app · original]
+https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/databases/manifest-jobs-original.webmanifest
+
+Jobs services Database 2.0 [app · 2.0]
+https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/databases/manifest-jobs.webmanifest
+
+Jobs Services Original [app · original]
+https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/jobs/manifest-original.webmanifest
+
+Laws Legal 2.0 [app · 2.0]
+https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/legal-laws/manifest.webmanifest
+
+Laws Legal Original [app · original]
+https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/legal-laws/manifest-original.webmanifest
+
+legal-laws Database 2.0 [app · 2.0]
+https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/databases/manifest-legal-laws.webmanifest
+
+legal-laws Database Original [app · original]
+https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/databases/manifest-legal-laws-original.webmanifest
+
+legal-laws-signature Database 2.0 [app · 2.0]
+https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/databases/manifest-legal-laws-signature.webmanifest
+
+legal-laws-signature Database Original [app · original]
+https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/databases/manifest-legal-laws-signature-original.webmanifest
+
+Lesson Archives [app · 2.0]
+https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/lessons/manifest.webmanifest
+
+Lesson Archives Database [app · 2.0]
+https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/databases/manifest-lessons.webmanifest
+
+Lesson Archives Database Original [app · original]
+https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/databases/manifest-lessons-original.webmanifest
+
+Lesson Archives Original [app · original]
+https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/lessons/manifest-original.webmanifest
+
+Links Database 2.0 [app · 2.0]
+https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/databases/manifest-links.webmanifest
+
+Links Database 2.0 [app · 2.0]
+https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/links/manifest-database.webmanifest
+
+Links Database Original [app · original]
+https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/databases/manifest-links-original.webmanifest
+
+Links Database Original [app · original]
+https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/links/manifest-database-original.webmanifest
+
+Links Library 2.0 [app · 2.0]
+https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/links/manifest.webmanifest
+
+Links Library Original [app · original]
+https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/links/manifest-original.webmanifest
+
+Mall Database (Original) [app · original]
+https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/databases/manifest-mall-original.webmanifest
+
+Mall Database 2.0 [app · 2.0]
+https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/databases/manifest-mall.webmanifest
+
+Nothing Database (Original) [app · original]
+https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/databases/manifest-nothing-original.webmanifest
+
+Nothing Database 2.0 [app · 2.0]
+https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/databases/manifest-nothing.webmanifest
+
+Options Database (Original) [app · original]
+https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/databases/manifest-options-original.webmanifest
+
+Options Database 2.0 [app · 2.0]
+https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/databases/manifest-options.webmanifest
+
+Q&A Database (Original) [app · original]
+https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/databases/manifest-qa-original.webmanifest
+
+Q&A Database 2.0 [app · 2.0]
+https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/databases/manifest-qa.webmanifest
+
+Sectors Atlas 2.0 [app · 2.0]
+https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/sectors/manifest.webmanifest
+
+Sectors Atlas Original [app · original]
+https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/sectors/manifest-original.webmanifest
+
+Sectors Database 2.0 [app · 2.0]
+https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/databases/manifest-sectors.webmanifest
+
+Sectors Database Original [app · original]
+https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/databases/manifest-sectors-original.webmanifest
+
+Shared Brain Vault Database 2.0 [app · 2.0]
+https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/databases/manifest-shared-brain-vault.webmanifest
+
+Shared Brain Vault Database Original [app · original]
+https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/databases/manifest-shared-brain-vault-original.webmanifest
+
+Signature Activation 2.0 [app · 2.0]
+https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/activation/manifest.webmanifest
+
+Signature Activation Original [app · original]
+https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/activation/manifest-original.webmanifest
+
+Signature Archive of Laws [app · 2.0]
+https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/laws/manifest.webmanifest
+
+Signature Archive of Laws [app · original]
+https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/laws/manifest-original.webmanifest
+
+Signature Archive of Laws Database 2.0 [app · 2.0]
+https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/databases/manifest-laws.webmanifest
+
+Signature Archive of Laws Database Original [app · original]
+https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/databases/manifest-laws-original.webmanifest
+
+Signature Archive of Laws Signature Database 2.0 [app · 2.0]
+https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/databases/manifest-laws-signature.webmanifest
+
+Signature Archive of Laws Signature Database Original [app · original]
+https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/databases/manifest-laws-signature-original.webmanifest
+
+Signature Backup System 2.0 [app · 2.0]
+https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/backups/manifest.webmanifest
+
+Signature Backup System 2.0 [app · 2.0]
+https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/backups/app/manifest.webmanifest
+
+Signature Backup System Original [app · original]
+https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/backups/manifest-original.webmanifest
+
+Signature Library [app · 2.0]
+https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/library/manifest.webmanifest
+
+Signature Library [app · original]
+https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/library/manifest-original.webmanifest
+
+Signature Library Database [app · 2.0]
+https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/databases/manifest-library.webmanifest
+
+Signature Library Database Original [app · original]
+https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/databases/manifest-library-original.webmanifest
+
+Signature Library Signature Database [app · 2.0]
+https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/databases/manifest-library-signature.webmanifest
+
+Signature Library Signature Database Original [app · original]
+https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/databases/manifest-library-signature-original.webmanifest
+
+Singularity Database (Original) [app · original]
+https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/databases/manifest-singularity-original.webmanifest
+
+Singularity Database 2.0 [app · 2.0]
+https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/databases/manifest-singularity.webmanifest
+
+Singularity Databases (Original) [app · original]
+https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/databases/manifest-original.webmanifest
+
+Singularity Databases 2.0 [app · 2.0]
+https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/databases/manifest.webmanifest
+
+Software Atlas 2.0 [app · 2.0]
+https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/software/manifest.webmanifest
+
+Software Atlas Original [app · original]
+https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/software/manifest-original.webmanifest
+
+Software Database 2.0 [app · 2.0]
+https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/databases/manifest-software.webmanifest
+
+Software Database Original [app · original]
+https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/databases/manifest-software-original.webmanifest
+
+Technologies Atlas 2.0 [app · 2.0]
+https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/technologies/manifest.webmanifest
+
+Technologies Atlas Original [app · original]
+https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/technologies/manifest-original.webmanifest
+
+Technologies Database 2.0 [app · 2.0]
+https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/databases/manifest-technologies.webmanifest
+
+Technologies Database Original [app · original]
+https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/databases/manifest-technologies-original.webmanifest
+
+The Technological Singularity 2.0 [app · 2.0]
+https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/manifest.webmanifest
+
+Unified Agent Memory Database 2.0 [app · 2.0]
+https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/databases/manifest-unified-agent-memory.webmanifest
+
+Unified Agent Memory Database Original [app · original]
+https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/databases/manifest-unified-agent-memory-original.webmanifest
+
+Universal Math Database 2.0 [app · 2.0]
+https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/databases/manifest-universal-math.webmanifest
+
+Universal Math Database Original [app · original]
+https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/databases/manifest-universal-math-original.webmanifest
+
+Universal Math Domain [app · 2.0]
+https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/universal-math/manifest.webmanifest
+
+Universal Math Domain [app · original]
+https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/universal-math/manifest-original.webmanifest
+
+Universal Math Signature Database 2.0 [app · 2.0]
+https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/databases/manifest-universal-math-signature.webmanifest
+
+Universal Math Signature Database Original [app · original]
+https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/databases/manifest-universal-math-signature-original.webmanifest
