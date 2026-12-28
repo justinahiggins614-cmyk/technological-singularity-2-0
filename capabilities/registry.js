@@ -142,7 +142,7 @@
     input = String(input || '');
     if (id === 'solver-calculator') {
       var m = input.match(/([\d.]+)\s*%\s*of\s*([\d.]+)/i);
-      if (m) return { ok: true, used: [id], text: m[1] + '% of ' + m[2] + ' = ' + (parseFloat(m[1]) / 100 * parseFloat(m[2])) };
+      if (m) return { ok: true, used: [id], text: m[1] + '% of ' + m[2] + ' = ' + m[2] + ' × ' + (parseFloat(m[1]) / 100) + ' = ' + (parseFloat(m[1]) / 100 * parseFloat(m[2])) + ' (work: ' + m[1] + '% = ' + m[1] + '/100 = ' + (parseFloat(m[1]) / 100) + ')' };
       var a = input.match(/^(-?[\d.]+)\s*([+\-*/x])\s*(-?[\d.]+)$/);
       if (a) { var x = +a[1], y = +a[3], r = { '+': x + y, '-': x - y, '*': x * y, x: x * y, '/': y ? x / y : NaN }[a[2]];
         return { ok: true, used: [id], text: input + ' = ' + r }; }

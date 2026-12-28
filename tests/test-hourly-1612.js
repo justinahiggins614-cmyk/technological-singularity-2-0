@@ -52,7 +52,7 @@ const cases=[
  const eco=JSON.parse(fs.readFileSync(__dirname+'/../ecosystem/api.json','utf8'));
  ok('ecosystem api live split',eco.counts.members===43&&eco.counts.live===43&&eco.counts.registry_live===45);
  const root=JSON.parse(fs.readFileSync(__dirname+'/../api.json','utf8'));
- ok('root api updated',root.updated==='2026-12-22');
+ ok('root api updated',root.updated==='2026-12-27');
  ok('container prose +2 named',/Signature Generator \+ Signature AI/.test(fs.readFileSync(__dirname+'/../container/index.html','utf8'))&&/Signature Generator \+ Signature AI/.test(fs.readFileSync(__dirname+'/../container/accessible.txt','utf8')));
  const qa=JSON.parse(fs.readFileSync(__dirname+'/../qa/api.json','utf8'));
  ok('olypics alias note, slug kept',!!qa.counts['signature-ai-olypics']&&/do not rename/.test(qa.slug_aliases['signature-ai-olypics']));

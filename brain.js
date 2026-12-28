@@ -951,7 +951,7 @@
       }
     }
     if ((m = t.match(/(\d+(?:\.\d+)?)\s*(?:percent|%)\s+of\s+(\d+(?:\.\d+)?)/)))
-      return m[1] + ' percent of ' + m[2] + ' = ' + m[1] + '/100 × ' + m[2] + ' = ' + fmt(parseFloat(m[1])/100*parseFloat(m[2])) + '.';
+      return m[1] + '% of ' + m[2] + ' = ' + m[2] + ' × ' + fmt(parseFloat(m[1])/100) + ' = ' + fmt(parseFloat(m[1])/100*parseFloat(m[2])) + ' (work: ' + m[1] + '% = ' + m[1] + '/100 = ' + fmt(parseFloat(m[1])/100) + ').';
     if ((m = t.match(/\b(half|quarter|third|double|twice)\s+(?:of\s+)?(\d+(?:\.\d+)?)/))) {
       var f = {half:0.5,quarter:0.25,third:1/3,double:2,twice:2}[m[1]];
       return m[1] + ' of ' + m[2] + ' = ' + fmt(f*parseFloat(m[2])) + '.';
@@ -2271,7 +2271,7 @@
       var wordsT = t.split(' ');
       for (var wi = 0; wi < wordsT.length; wi++) {
         if (CAPITALS[wordsT[wi]]) {
-          return pctM[1] + '% of ' + pctM[2] + ' = ' + fmt(parseFloat(pctM[1]) / 100 * parseFloat(pctM[2])) +
+          return pctM[1] + '% of ' + pctM[2] + ' = ' + pctM[2] + ' × ' + fmt(parseFloat(pctM[1]) / 100) + ' = ' + fmt(parseFloat(pctM[1]) / 100 * parseFloat(pctM[2])) +
             '. The capital of ' + cap(wordsT[wi]) + ' is ' + CAPITALS[wordsT[wi]] + '.';
         }
       }
@@ -4836,7 +4836,8 @@
         var cm = t.match(CONV[ci][0]);
         if (cm) { var res = CONV[ci][1](parseFloat(cm[1])); return out(cm[1] + ' ' + cm[2] + ' = ' + fmt(res[0]) + ' ' + res[1] + '.', 'math'); }
       }
-      var mathExpr = t.replace(/^(what is|calculate|compute|solve|how much is)\s+/,'').replace(/\?+$/,'').trim();
+      var showWork = /\b(show|explain|walk me through)\b[^.]*\b(work|steps?|working)\b|\bstep by step\b/.test(t);
+      var mathExpr = t.replace(/^(what is|calculate|compute|solve|how much is)\s+/,'').replace(/[,;]?\s*(please\s+)?(show|explain)( me| your| the)?\s+(work|steps?|working)\.?$/,'').replace(/[,;]?\s*step by step\.?$/,'').replace(/\?+$/,'').trim();
       /* Exact integer arithmetic via BigInt: float64 silently rounds
          999999999 * 999999999; integers must stay exact. */
       var bigM = mathExpr.replace(/\s+/g,'').match(/^(-?\d+)([+\-*\/])(-?\d+)$/);
@@ -4852,10 +4853,10 @@
       }
       if (/^[\d\s+\-*/().%x^]+$/.test(mathExpr) && /\d/.test(mathExpr) && /[+\-*/x^%]/.test(mathExpr)) {
         var mv = safeMath(mathExpr);
-        if (mv !== null) return out(mathExpr.replace(/\s+/g,'') + ' = ' + fmt(mv) + '.', 'math');
+        if (mv !== null) return out(mathExpr.replace(/\s+/g,'') + ' = ' + fmt(mv) + (showWork ? ' (work: ' + mathExpr.replace(/\s+/g,' ').replace(/\*/g,'×').replace(/\//g,'÷') + ' = ' + fmt(mv) + ', computed left to right with × and ÷ before + and −)' : '') + '.', 'math');
       }
       if ((m = t.match(/(\d+(?:\.\d+)?)\s*%\s*of\s*(\d+(?:\.\d+)?)/))) {
-        return out(m[1] + '% of ' + m[2] + ' = ' + fmt(parseFloat(m[1]) / 100 * parseFloat(m[2])) + '.', 'math');
+        return out(m[1] + '% of ' + m[2] + ' = ' + m[2] + ' × ' + fmt(parseFloat(m[1]) / 100) + ' = ' + fmt(parseFloat(m[1]) / 100 * parseFloat(m[2])) + ' (work: ' + m[1] + '% = ' + m[1] + '/100 = ' + fmt(parseFloat(m[1]) / 100) + ').', 'math');
       }
       /* definition — fuzzy, typo-tolerant */
       if ((m = t.match(/(?:what is|whats|waht is|wat is|wht is|what iz|define|meaning of|explain|tell me about)\s+(?:an?\s+|the\s+)?(.+?)\??$/))) {
@@ -5057,7 +5058,7 @@
       if (!state.pendingBuild) {
         /* On-device answers first: capital/joke/translate/summarize/
            compound interest never become a database-match dump. */
-        var mathExpr0 = t.replace(/^(what is|whats|calculate|compute|solve|how much is)\s+/,'').replace(/\?+$/,'').trim();
+        var mathExpr0 = t.replace(/^(what is|whats|calculate|compute|solve|how much is)\s+/,'').replace(/[,;]?\s*(please\s+)?(show|explain)( me| your| the)?\s+(work|steps?|working)\.?$/,'').replace(/[,;]?\s*step by step\.?$/,'').replace(/\?+$/,'').trim();
         if (/what is my (dog|cat|pet|favorite|sister|brother|mother|father|mom|dad|wife|husband|daughter|son|friend)|my favou?rite \w+ is|my (dog|cat|pet) is named|my (sister|brother|mother|father|mom|dad|wife|husband|daughter|son|friend)(?: s)? (?:name )?is/.test(t) || directAnswer(raw) || specAnswer(raw) || /\b(build|make|create|generate|design)\b[^.]*\b(tip calculator|calculator for tips?|calculator for (a )?mortgage|mortgage calculator|calculator for bmi|bmi calculator)\b/.test(t) ||
             /\b(build|make|create|generate|design)\b[^.]*\bwebsite\b/.test(t) ||
             /\b(build|make|create|generate|design|play|start)\b[^.]*\b(word\s+guess(?:ing)?|guess(?:ing)?\s+(?:a\s+|the\s+)?word|hangman)\b/.test(t) ||
