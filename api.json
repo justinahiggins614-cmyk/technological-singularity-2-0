@@ -146,7 +146,7 @@
  "capability_registry": {
   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/capabilities/",
   "json": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/capabilities/capabilities.json",
-  "capabilities": 919,
+  "capabilities": 925,
   "imports": "Maker 453 entries / 264 website types + 72 profession ELFs + 9 Signature network"
  },
  "links_visual_wave": {
@@ -161,7 +161,7 @@
  "ai_brain_weekly": {
   "date": "2026-12-28",
   "pulse": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/brain/#weekly",
-  "registry": 919,
+  "registry": 925,
   "checksum": "30/30",
   "databases": 1959,
   "honest": "cloud NOT deployed; backups/checker live 2026-12-28"
@@ -246,7 +246,7 @@
   "honest": "Fact scope arithmetic/dates/comparisons/claim-vs-source; unsupported=GAP. Browser subset labeled."
  },
  "counts_sync": {
-  "capabilities": 919,
+  "capabilities": 925,
   "checksum": "30/30",
   "databases": 1959,
   "section_databases": 51,
@@ -357,7 +357,7 @@
    }
   },
   "audit_entries": 102,
-  "registry": 919,
+  "registry": 925,
   "databases": 1959
  },
  "merica_l_activation": {
@@ -696,5 +696,15 @@
   "registry_total": 329,
   "registry_live": 321,
   "updated": "2026-12-28"
+ },
+ "proof_center": {
+  "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/proof/",
+  "registry": 925,
+  "checklist": "9/21 PASS honest",
+  "link_health": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/links/health.html",
+  "capability_api": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/capabilities/api.json",
+  "proposals": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/upgrades/proposals/",
+  "cloud": "NOT deployed",
+  "scope_note": "Container 150 compartment scope; Ecosystem 43 member scope; registry 925 capability scope"
  }
 }

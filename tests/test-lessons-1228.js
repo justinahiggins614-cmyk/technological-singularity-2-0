@@ -21,7 +21,7 @@ ok(/binary/.test(js)&&/percent|% of B/.test(js),'calculator/simulator');
 const dm=json('databases/databases.json');ok(dm.databases.length===41,'27 section databases');
 const db=dm.databases.find(x=>x.id==='lessons');ok(!!db&&db.ai&&db.phone_app&&db.explorer_original,'db registered lessons');
 ok(json('databases/data/lessons.json').records.length===248,'db records 248');
-const reg=json('capabilities/capabilities.json');ok(reg.capabilities.length===919,'registry 919');
+const reg=json('capabilities/capabilities.json');ok(reg.capabilities.length===925,'registry 925');
 for(const id of ['lesson-archives','pc-lessons','textbook-lessons','database-lessons'])ok(reg.capabilities.some(c=>c.id===id),'registry '+id);
 const Registry=require(path.join(R,'capabilities/registry.js'));
 const cs=Registry.checksum(reg);ok(cs.total===30&&cs.all_done,'checksum 30/30 '+cs.passed+'/'+cs.total+' '+cs.remaining.join(';'));

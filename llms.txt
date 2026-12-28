@@ -43,7 +43,7 @@ LLM engine (identical Signature core): llm-engine.js — cloud SSE / WebLLM WebG
 
 Two pages: All-in-One Solver https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/ and All Options https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/options.html (workspaces, tools, network, registry, Q&A, ecosystem, container; same 2.0 graphics).
 
-- Capability registry (919 capabilities, static vs non-static labeled): https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/capabilities/ — JSON: https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/capabilities/capabilities.json
+- Capability registry (925 capabilities, static vs non-static labeled): https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/capabilities/ — JSON: https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/capabilities/capabilities.json
 - Black hole collapse/expand + all-done bare-minimum checksum: https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/capabilities/black-hole.html
 - Signature-to-Boundless acceptance demo: https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/capabilities/acceptance.html
 - Agents + bots (48 types + universal maker): https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/agents/
@@ -83,10 +83,15 @@ Counts synced 2026-12-28: registry 898, checksum 30/30, databases 1,945 (37 sect
 
 - Five separate things, linked not same: 1 Books Library https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/library/ · 2 Math https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/universal-math/ + https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/laws/ (math/science laws, NOT legal) · 3 Laws (legal) https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/legal-laws/ (23 statutes/precedents, ELF linked) · 4 Databases & Generators https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/databases-generators/ (1,959 databases) · 5 Links https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/links/
 
-- All things separation, linked not same: Map https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/all-things/ · Labs https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/labs/ · Programs/Code https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/programs-code/ · Tools https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/tools/ · Patents/Specks https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/patents-specks/ (registry 919, databases 1,959)
+- All things separation, linked not same: Map https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/all-things/ · Labs https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/labs/ · Programs/Code https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/programs-code/ · Tools https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/tools/ · Patents/Specks https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/patents-specks/ (registry 925, databases 1,959)
 
 merica_l_activation: https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/links/merica-l.html (15 links, GRID AND MAKE BINARY-1)
 
 official_singularity_mall: https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/links/official.html (24 LIVE links, ChatGPT/public-AI compatible, Mall https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/mall/)
 
 master_links: https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/links/master.html (45 unique checked, 41 present, missed accessible variants added)
+
+Proof Center: https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/proof/ (9/21 checklist PASS honest, cloud NOT deployed)
+Link Health: https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/links/health.html
+Capability API: https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/capabilities/api.json
+Upgrade Proposals: https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/upgrades/proposals/

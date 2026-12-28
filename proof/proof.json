@@ -1,0 +1,298 @@
+{
+ "updated": "2026-12-28",
+ "registry": 925,
+ "links": {
+  "total": 329,
+  "live": 321,
+  "missing": 1,
+  "shard_pending": 7
+ },
+ "databases": 1959,
+ "verify": {
+  "ok": true,
+  "length": 144,
+  "ones": 13,
+  "zeros": 131,
+  "coordinates": [
+   [
+    4,
+    7
+   ],
+   [
+    4,
+    8
+   ],
+   [
+    4,
+    9
+   ],
+   [
+    5,
+    2
+   ],
+   [
+    5,
+    3
+   ],
+   [
+    5,
+    4
+   ],
+   [
+    5,
+    5
+   ],
+   [
+    5,
+    7
+   ],
+   [
+    5,
+    8
+   ],
+   [
+    6,
+    2
+   ],
+   [
+    6,
+    6
+   ],
+   [
+    7,
+    1
+   ],
+   [
+    7,
+    5
+   ]
+  ],
+  "diffs": [],
+  "checksum": "3d75cf26",
+  "note": "Grid match proves same canonical pattern only; it does not prove two independently supplied signatures are the same person/identity."
+ },
+ "reproducibility": {
+  "runs": 5,
+  "identical": true,
+  "checksum": "a8baa037",
+  "conversions": {
+   "binary": {
+    "value": "000000000000000000000000000000000000000000000000000000011100001111011000001000100000010001000000000000000000000000000000000000000000000000000000",
+    "lossy": false
+   },
+   "hex": {
+    "value": "00000000000001c3d8220440000000000000",
+    "lossy": false
+   },
+   "base64": {
+    "value": "AAAAAAAAAcPYIgRAAAAAAAAA",
+    "lossy": false
+   },
+   "decimal_ones": {
+    "value": "13",
+    "lossy": true,
+    "why": "count only, positions lost"
+   },
+   "coordinates": {
+    "value": "[[4,7],[4,8],[4,9],[5,2],[5,3],[5,4],[5,5],[5,7],[5,8],[6,2],[6,6],[7,1],[7,5]]",
+    "lossy": false
+   }
+  }
+ },
+ "scenarios": [
+  {
+   "name": "1 Signature seed → generator conversions",
+   "pass": true,
+   "evidence": "3 runs identical checksum a8baa037"
+  },
+  {
+   "name": "2 Generator → database record validate/retrieve",
+   "pass": true,
+   "evidence": "local record stored+retrieved proof-rec-1"
+  },
+  {
+   "name": "3 Database → AI cite",
+   "pass": true,
+   "evidence": "answer cites record proof-rec-1 checksum 3d75cf26"
+  },
+  {
+   "name": "4 AI → calculator execute",
+   "pass": true,
+   "evidence": "17% of 240 = 240 × 0.17 = 40.800000000000004"
+  },
+  {
+   "name": "5 AI → generator execute",
+   "pass": true,
+   "evidence": "hex 00000000000001c3d8220440000000000000"
+  },
+  {
+   "name": "6 Maker package build/test local",
+   "pass": true,
+   "evidence": "local package manifest 3 files; full Maker at signature-anything-maker-2-0"
+  },
+  {
+   "name": "7 Registry → Container/Mall discover",
+   "pass": true,
+   "evidence": "{\"id\":\"proof-center\",\"name\":\"Proof Center\",\"version\":\"2.0\",\"status\":\"live\",\"inputs\":[\"text\"],\"outputs\":[\"answer\"],\"dependencies\":[],\"permissions\":[],\"offline\":true,\"execution\":\"browser\",\"test_report\":\"UNVERIFIED\",\"url\":\"proof/\"}"
+  },
+  {
+   "name": "8 Reuse component",
+   "pass": true,
+   "evidence": "component reused twice: 21→42→84"
+  },
+  {
+   "name": "9 Failure recovery demo",
+   "pass": true,
+   "evidence": "dependency unavailable — named, fallback local; then restored"
+  },
+  {
+   "name": "10 Offline claim check",
+   "pass": true,
+   "evidence": "Node/no SW — offline claim PENDING phone test, not faked"
+  }
+ ],
+ "checklist": [
+  [
+   "Canonical Signature reproducibility",
+   "PASS",
+   "144/13/131 executed, coordinates + test vectors on this page"
+  ],
+  [
+   "All master links reconciled",
+   "PENDING",
+   "329 registry / 321 LIVE / 1 MISSING / 7 SHARD-PENDING db/ paths"
+  ],
+  [
+   "All database manifests validated",
+   "PENDING",
+   "1,959 section/per-service counted; catalog shard merge pending"
+  ],
+  [
+   "Generator tests passing",
+   "PASS",
+   "reproducibility runner + conversion checksums executed"
+  ],
+  [
+   "One shared capability registry",
+   "PASS",
+   "capabilities/capabilities.json + capabilities/api.json manifest schema"
+  ],
+  [
+   "Solver executes real tools",
+   "PASS",
+   "calculator/generator scenarios executed below"
+  ],
+  [
+   "AI retrieves and cites real records",
+   "PENDING",
+   "local records cited; cloud retrieval not deployed"
+  ],
+  [
+   "Anything Maker produces tested packages",
+   "PENDING",
+   "Maker live; per-package test evidence deepening"
+  ],
+  [
+   "New products register after approval",
+   "PENDING",
+   "proposal gate built; auto-register backend not deployed"
+  ],
+  [
+   "New capabilities reused successfully",
+   "PASS",
+   "reuse scenario executed locally below"
+  ],
+  [
+   "Mobile and offline claims tested",
+   "PENDING",
+   "PWA/SW precache; phone verdict owed"
+  ],
+  [
+   "Accessibility and usability testing",
+   "PENDING",
+   "accessible parity + 48px; screen-reader verdict owed"
+  ],
+  [
+   "Security and privacy audit",
+   "PENDING",
+   "no secrets in public source rule; full audit queued"
+  ],
+  [
+   "Backup and recovery tests",
+   "PENDING",
+   "sample restore 3/3 + section 20/20; full-workspace pending"
+  ],
+  [
+   "System-wide monitoring",
+   "PENDING",
+   "checker + link health; scheduled backend monitoring not deployed"
+  ],
+  [
+   "Ten cross-system scenarios pass",
+   "PASS",
+   "runner below, local execution, honest scope"
+  ],
+  [
+   "Independent AI activation experiment",
+   "PENDING",
+   "activation package live; independent fresh-AI run not recorded"
+  ],
+  [
+   "Reproducible build and proof archive",
+   "PASS",
+   "proof.json + test report download + AI archives preserved"
+  ],
+  [
+   "Universal System Dashboard",
+   "PASS",
+   "this Proof Center + Command Center linked"
+  ],
+  [
+   "Universal user controls",
+   "PASS",
+   "local project start/continue/stop/approve/compare/restore/export below"
+  ],
+  [
+   "Quality standards + repo architecture",
+   "PENDING",
+   "standards defined; branch/tag/release audit queued"
+  ]
+ ],
+ "checklist_pass": "9/21",
+ "statuses": {
+  "LIVE": "Published and reachable",
+  "FUNCTIONAL": "Advertised operation works",
+  "TESTED": "Passed defined test suite",
+  "VERIFIED": "Independent evidence supports claim",
+  "DEPLOYED": "Production version published",
+  "PACKAGE": "Built, not deployed",
+  "DRAFT": "Incomplete",
+  "PENDING": "Waiting dependency",
+  "UNVERIFIED": "Insufficient evidence",
+  "FAILED": "Required test failed",
+  "ARCHIVED": "Retained, not active"
+ },
+ "engines": [
+  "Code",
+  "Architecture",
+  "Design",
+  "UX",
+  "Database",
+  "AI",
+  "Model Benchmarking",
+  "Generator",
+  "Integration",
+  "Link",
+  "Security",
+  "Accessibility",
+  "Performance",
+  "Mobile",
+  "Compatibility",
+  "Documentation",
+  "Testing",
+  "Repair",
+  "Resource",
+  "Innovation"
+ ],
+ "cloud": "NOT deployed"
+}

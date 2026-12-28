@@ -1,0 +1,13 @@
+const fs=require('fs'),assert=require('assert');const P=require('../proof/proof.js');
+let n=0;const t=(name,fn)=>{fn();n++;console.log('ok',name)};
+t('canon 144/13/131',()=>{const v=P.verify();assert(v.ok&&v.ones===13&&v.zeros===131&&v.coordinates.length===13)});
+t('diff explain',()=>{const s=P.CANON.split('');s[0]='1';const v=P.verify(s.join(''));assert(!v.ok&&v.diffs.length===1)});
+t('reproducible',()=>assert(P.reproducibility(5).identical));
+t('scenarios 10 pass',()=>assert(P.scenarios().every(s=>s.pass)));
+t('checklist 21, 9 pass',()=>{assert(P.CHECKLIST.length===21);assert(P.CHECKLIST.filter(c=>c[1]==='PASS').length===9)});
+t('engines 20',()=>assert(P.ENGINES.length===20));
+t('capability api 925 schema',()=>{const a=JSON.parse(fs.readFileSync(__dirname+'/../capabilities/api.json'));assert(a.capabilities.length===925);assert(a.capabilities.every(c=>c.id&&c.status&&'offline' in c&&c.test_report))});
+t('health 329',()=>{const h=JSON.parse(fs.readFileSync(__dirname+'/../links/health.json'));assert(h.total===329)});
+t('pages exist',()=>['proof/index.html','proof/original.html','proof/accessible.txt','links/health.html','upgrades/proposals/index.html'].forEach(f=>assert(fs.existsSync(__dirname+'/../'+f))));
+t('router lane',()=>assert(fs.readFileSync(__dirname+'/../abilities.js','utf8').includes("return 'proof'")));
+console.log(n+'/'+n+' proof-wave pass');

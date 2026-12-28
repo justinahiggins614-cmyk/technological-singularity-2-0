@@ -1,0 +1,3296 @@
+{
+ "updated": "2026-12-28",
+ "total": 329,
+ "links": [
+  {
+   "name": "'Merica-L Boundless Front Door",
+   "url": "https://justinahiggins614-cmyk.github.io/jah-databases/boundless-front-door.html",
+   "status": "LIVE",
+   "category": "link",
+   "version": "original",
+   "last_check": "2026-12-28",
+   "redirect": "",
+   "repair": "none"
+  },
+  {
+   "name": "Singularity 2.0 \u2014 All Options",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/options.html",
+   "status": "LIVE",
+   "category": "link",
+   "version": "2.0",
+   "last_check": "2026-12-28",
+   "redirect": "",
+   "repair": "none"
+  },
+  {
+   "name": "Singularity 2.0 \u2014 All-in-One Solver",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/",
+   "status": "LIVE",
+   "category": "link",
+   "version": "2.0",
+   "last_check": "2026-12-28",
+   "redirect": "",
+   "repair": "none"
+  },
+  {
+   "name": "Technological Singularity Website",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity/",
+   "status": "LIVE",
+   "category": "link",
+   "version": "original",
+   "last_check": "2026-12-28",
+   "redirect": "",
+   "repair": "none"
+  },
+  {
+   "name": "The Technological Singularity Phone Application",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity/app/",
+   "status": "LIVE",
+   "category": "link",
+   "version": "original",
+   "last_check": "2026-12-28",
+   "redirect": "",
+   "repair": "none"
+  },
+  {
+   "name": "JAH Databases Repository",
+   "url": "https://github.com/justinahiggins614-cmyk/jah-databases.git",
+   "status": "LIVE",
+   "category": "link",
+   "version": "2.0",
+   "last_check": "2026-12-28",
+   "redirect": "",
+   "repair": "none"
+  },
+  {
+   "name": "Signature AI 2.0",
+   "url": "https://justinahiggins614-cmyk.github.io/signature-math/v2/ai/",
+   "status": "LIVE",
+   "category": "link",
+   "version": "2.0",
+   "last_check": "2026-12-28",
+   "redirect": "",
+   "repair": "none"
+  },
+  {
+   "name": "Signature Generator 2.0",
+   "url": "https://justinahiggins614-cmyk.github.io/signature-math/v2/generator/",
+   "status": "LIVE",
+   "category": "link",
+   "version": "2.0",
+   "last_check": "2026-12-28",
+   "redirect": "",
+   "repair": "none"
+  },
+  {
+   "name": "Signature Information 2.0",
+   "url": "https://justinahiggins614-cmyk.github.io/signature-math/v2/information/",
+   "status": "LIVE",
+   "category": "link",
+   "version": "2.0",
+   "last_check": "2026-12-28",
+   "redirect": "",
+   "repair": "none"
+  },
+  {
+   "name": "Signature Math 2.0",
+   "url": "https://justinahiggins614-cmyk.github.io/signature-math/v2/",
+   "status": "LIVE",
+   "category": "link",
+   "version": "2.0",
+   "last_check": "2026-12-28",
+   "redirect": "",
+   "repair": "none"
+  },
+  {
+   "name": "Signature Math 2.0 Accessible",
+   "url": "https://justinahiggins614-cmyk.github.io/signature-math/v2/accessible.html",
+   "status": "LIVE",
+   "category": "link",
+   "version": "2.0",
+   "last_check": "2026-12-28",
+   "redirect": "",
+   "repair": "none"
+  },
+  {
+   "name": "The Signature Math Ecosystem Seed",
+   "url": "https://justinahiggins614-cmyk.github.io/signature-math/",
+   "status": "LIVE",
+   "category": "link",
+   "version": "original",
+   "last_check": "2026-12-28",
+   "redirect": "",
+   "repair": "none"
+  },
+  {
+   "name": "Signature Spec 2.0",
+   "url": "https://justinahiggins614-cmyk.github.io/signature-math/v2/spec/",
+   "status": "LIVE",
+   "category": "link",
+   "version": "2.0",
+   "last_check": "2026-12-28",
+   "redirect": "",
+   "repair": "none"
+  },
+  {
+   "name": "Anything Maker 2.0",
+   "url": "https://justinahiggins614-cmyk.github.io/signature-anything-maker-2-0/",
+   "status": "LIVE",
+   "category": "link",
+   "version": "2.0",
+   "last_check": "2026-12-28",
+   "redirect": "",
+   "repair": "none"
+  },
+  {
+   "name": "Blueprint Maker",
+   "url": "https://justinahiggins614-cmyk.github.io/signature-anything-maker-2-0/blueprint-maker/",
+   "status": "LIVE",
+   "category": "link",
+   "version": "2.0",
+   "last_check": "2026-12-28",
+   "redirect": "",
+   "repair": "none"
+  },
+  {
+   "name": "ELF 2.0 \u2014 Legal Paperwork Help",
+   "url": "https://justinahiggins614-cmyk.github.io/signature-case-advocate/v2/",
+   "status": "LIVE",
+   "category": "link",
+   "version": "2.0",
+   "last_check": "2026-12-28",
+   "redirect": "",
+   "repair": "none"
+  },
+  {
+   "name": "ELF Classic",
+   "url": "https://justinahiggins614-cmyk.github.io/signature-case-advocate/",
+   "status": "LIVE",
+   "category": "link",
+   "version": "original",
+   "last_check": "2026-12-28",
+   "redirect": "",
+   "repair": "none"
+  },
+  {
+   "name": "ELF Classic + App",
+   "url": "https://justinahiggins614-cmyk.github.io/signature-case-advocate/app/",
+   "status": "LIVE",
+   "category": "link",
+   "version": "original",
+   "last_check": "2026-12-28",
+   "redirect": "",
+   "repair": "none"
+  },
+  {
+   "name": "Signature Law Library",
+   "url": "https://justinahiggins614-cmyk.github.io/signature-law-library/",
+   "status": "LIVE",
+   "category": "link",
+   "version": "original",
+   "last_check": "2026-12-28",
+   "redirect": "",
+   "repair": "none"
+  },
+  {
+   "name": "Skills Store \u2014 3,440",
+   "url": "https://justinahiggins614-cmyk.github.io/signature-anything-maker-2-0/skills-store/",
+   "status": "LIVE",
+   "category": "link",
+   "version": "2.0",
+   "last_check": "2026-12-28",
+   "redirect": "",
+   "repair": "none"
+  },
+  {
+   "name": "Violation Catalog \u2014 484 Types",
+   "url": "https://justinahiggins614-cmyk.github.io/signature-law-library/violations.html",
+   "status": "LIVE",
+   "category": "link",
+   "version": "original",
+   "last_check": "2026-12-28",
+   "redirect": "",
+   "repair": "none"
+  },
+  {
+   "name": "Web Development Kit",
+   "url": "https://justinahiggins614-cmyk.github.io/signature-anything-maker-2-0/kit/",
+   "status": "LIVE",
+   "category": "link",
+   "version": "2.0",
+   "last_check": "2026-12-28",
+   "redirect": "",
+   "repair": "none"
+  },
+  {
+   "name": "Completion / Final Roadmap",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/completion/",
+   "status": "LIVE",
+   "category": "link",
+   "version": "2.0",
+   "last_check": "2026-12-28",
+   "redirect": "",
+   "repair": "none"
+  },
+  {
+   "name": "Container \u2014 Every Compartment",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/container/",
+   "status": "LIVE",
+   "category": "link",
+   "version": "2.0",
+   "last_check": "2026-12-28",
+   "redirect": "",
+   "repair": "none"
+  },
+  {
+   "name": "Ecosystem Home Example \u2014 Signature Math",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/ecosystem/signature-math/",
+   "status": "LIVE",
+   "category": "link",
+   "version": "2.0",
+   "last_check": "2026-12-28",
+   "redirect": "",
+   "repair": "none"
+  },
+  {
+   "name": "Ecosystem Hub \u2014 Every Home Is a Service",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/ecosystem/",
+   "status": "LIVE",
+   "category": "link",
+   "version": "2.0",
+   "last_check": "2026-12-28",
+   "redirect": "",
+   "repair": "none"
+  },
+  {
+   "name": "Q&A Databases",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/qa/",
+   "status": "LIVE",
+   "category": "link",
+   "version": "2.0",
+   "last_check": "2026-12-28",
+   "redirect": "",
+   "repair": "none"
+  },
+  {
+   "name": "Signature Seed Spec (Completion)",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/completion/signature-seed.html",
+   "status": "LIVE",
+   "category": "link",
+   "version": "2.0",
+   "last_check": "2026-12-28",
+   "redirect": "",
+   "repair": "none"
+  },
+  {
+   "name": "Singularity 2.0 Accessible",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/accessible.html",
+   "status": "LIVE",
+   "category": "link",
+   "version": "2.0",
+   "last_check": "2026-12-28",
+   "redirect": "",
+   "repair": "none"
+  },
+  {
+   "name": "Test Dashboard",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/completion/test-dashboard.html",
+   "status": "LIVE",
+   "category": "link",
+   "version": "2.0",
+   "last_check": "2026-12-28",
+   "redirect": "",
+   "repair": "none"
+  },
+  {
+   "name": "10. The Signature PC System Depository",
+   "url": "https://justinahiggins614-cmyk.github.io/jah-computer-systems/",
+   "status": "LIVE",
+   "category": "link",
+   "version": "2.0",
+   "last_check": "2026-12-28",
+   "redirect": "",
+   "repair": "none"
+  },
+  {
+   "name": "11. The Signature Book Depository",
+   "url": "https://justinahiggins614-cmyk.github.io/signature-books/",
+   "status": "LIVE",
+   "category": "link",
+   "version": "2.0",
+   "last_check": "2026-12-28",
+   "redirect": "",
+   "repair": "none"
+  },
+  {
+   "name": "12. The Signature Comic Store",
+   "url": "https://justinahiggins614-cmyk.github.io/signature-comics/",
+   "status": "LIVE",
+   "category": "link",
+   "version": "2.0",
+   "last_check": "2026-12-28",
+   "redirect": "",
+   "repair": "none"
+  },
+  {
+   "name": "13. The Signature Global Newspaper Archive",
+   "url": "https://justinahiggins614-cmyk.github.io/signature-newspapers/",
+   "status": "LIVE",
+   "category": "link",
+   "version": "2.0",
+   "last_check": "2026-12-28",
+   "redirect": "",
+   "repair": "none"
+  },
+  {
+   "name": "14. The Signature AI Mix and Match Generator",
+   "url": "https://justinahiggins614-cmyk.github.io/signature-backend/",
+   "status": "LIVE",
+   "category": "link",
+   "version": "2.0",
+   "last_check": "2026-12-28",
+   "redirect": "",
+   "repair": "none"
+  },
+  {
+   "name": "15. The Signature Boundless Generator Archive",
+   "url": "https://justinahiggins614-cmyk.github.io/signature-boundless-generators/",
+   "status": "LIVE",
+   "category": "link",
+   "version": "2.0",
+   "last_check": "2026-12-28",
+   "redirect": "",
+   "repair": "none"
+  },
+  {
+   "name": "16. The Signature AI Mix Lab",
+   "url": "https://justinahiggins614-cmyk.github.io/signature-ai-mixlab/",
+   "status": "LIVE",
+   "category": "link",
+   "version": "2.0",
+   "last_check": "2026-12-28",
+   "redirect": "",
+   "repair": "none"
+  },
+  {
+   "name": "17. AI Olympics",
+   "url": "https://justinahiggins614-cmyk.github.io/signature-ai-olypics/",
+   "status": "LIVE",
+   "category": "link",
+   "version": "2.0",
+   "last_check": "2026-12-28",
+   "redirect": "",
+   "repair": "none"
+  },
+  {
+   "name": "18. The Signature Computer Chip Maker and Archive",
+   "url": "https://justinahiggins614-cmyk.github.io/signature-chip-maker/",
+   "status": "LIVE",
+   "category": "link",
+   "version": "2.0",
+   "last_check": "2026-12-28",
+   "redirect": "",
+   "repair": "none"
+  },
+  {
+   "name": "19. The Signature App Archive",
+   "url": "https://justinahiggins614-cmyk.github.io/signature-app-archive/",
+   "status": "LIVE",
+   "category": "link",
+   "version": "2.0",
+   "last_check": "2026-12-28",
+   "redirect": "",
+   "repair": "none"
+  },
+  {
+   "name": "2. Signature Universal Paradox Immune Calculator",
+   "url": "https://justinahiggins614-cmyk.github.io/jah-calculator/",
+   "status": "LIVE",
+   "category": "link",
+   "version": "2.0",
+   "last_check": "2026-12-28",
+   "redirect": "",
+   "repair": "none"
+  },
+  {
+   "name": "20. The Signature AI to Robot Matcher",
+   "url": "https://justinahiggins614-cmyk.github.io/signature-ai-robot-matcher/",
+   "status": "LIVE",
+   "category": "link",
+   "version": "2.0",
+   "last_check": "2026-12-28",
+   "redirect": "",
+   "repair": "none"
+  },
+  {
+   "name": "21. The Signature Experiment Solver",
+   "url": "https://justinahiggins614-cmyk.github.io/signature-experiment-solver/",
+   "status": "LIVE",
+   "category": "link",
+   "version": "2.0",
+   "last_check": "2026-12-28",
+   "redirect": "",
+   "repair": "none"
+  },
+  {
+   "name": "22. Signature AI Pixel",
+   "url": "https://justinahiggins614-cmyk.github.io/signature-ai-image-video-maker/",
+   "status": "LIVE",
+   "category": "link",
+   "version": "2.0",
+   "last_check": "2026-12-28",
+   "redirect": "",
+   "repair": "none"
+  },
+  {
+   "name": "23. Signature Music Studio",
+   "url": "https://justinahiggins614-cmyk.github.io/signature-ai-song-maker/",
+   "status": "LIVE",
+   "category": "link",
+   "version": "2.0",
+   "last_check": "2026-12-28",
+   "redirect": "",
+   "repair": "none"
+  },
+  {
+   "name": "24. The Signature Mr Fix-It",
+   "url": "https://justinahiggins614-cmyk.github.io/signature-fixit/",
+   "status": "LIVE",
+   "category": "link",
+   "version": "2.0",
+   "last_check": "2026-12-28",
+   "redirect": "",
+   "repair": "none"
+  },
+  {
+   "name": "25. The Signature University",
+   "url": "https://justinahiggins614-cmyk.github.io/signature-university/",
+   "status": "LIVE",
+   "category": "link",
+   "version": "2.0",
+   "last_check": "2026-12-28",
+   "redirect": "",
+   "repair": "none"
+  },
+  {
+   "name": "26. Signature Earth",
+   "url": "https://justinahiggins614-cmyk.github.io/signature-earth/",
+   "status": "LIVE",
+   "category": "link",
+   "version": "2.0",
+   "last_check": "2026-12-28",
+   "redirect": "",
+   "repair": "none"
+  },
+  {
+   "name": "27. The Signature Flight School",
+   "url": "https://justinahiggins614-cmyk.github.io/signature-flight-school/",
+   "status": "LIVE",
+   "category": "link",
+   "version": "2.0",
+   "last_check": "2026-12-28",
+   "redirect": "",
+   "repair": "none"
+  },
+  {
+   "name": "28. The Signature Game Store",
+   "url": "https://justinahiggins614-cmyk.github.io/signature-game-store/",
+   "status": "LIVE",
+   "category": "link",
+   "version": "2.0",
+   "last_check": "2026-12-28",
+   "redirect": "",
+   "repair": "none"
+  },
+  {
+   "name": "29. Signature Website Creator",
+   "url": "https://justinahiggins614-cmyk.github.io/signature-website-creator/",
+   "status": "LIVE",
+   "category": "link",
+   "version": "2.0",
+   "last_check": "2026-12-28",
+   "redirect": "",
+   "repair": "none"
+  },
+  {
+   "name": "3. The Signature Dictionary",
+   "url": "https://justinahiggins614-cmyk.github.io/jah-dictionary/",
+   "status": "LIVE",
+   "category": "link",
+   "version": "2.0",
+   "last_check": "2026-12-28",
+   "redirect": "",
+   "repair": "none"
+  },
+  {
+   "name": "30. The Signature Antivirus",
+   "url": "https://justinahiggins614-cmyk.github.io/signature-antivirus/",
+   "status": "LIVE",
+   "category": "link",
+   "version": "2.0",
+   "last_check": "2026-12-28",
+   "redirect": "",
+   "repair": "none"
+  },
+  {
+   "name": "31. The Signature OS Updater",
+   "url": "https://justinahiggins614-cmyk.github.io/signature-os-updater/",
+   "status": "LIVE",
+   "category": "link",
+   "version": "2.0",
+   "last_check": "2026-12-28",
+   "redirect": "",
+   "repair": "none"
+  },
+  {
+   "name": "32. Signature Space Mapping",
+   "url": "https://justinahiggins614-cmyk.github.io/signature-space-mapping/",
+   "status": "LIVE",
+   "category": "link",
+   "version": "2.0",
+   "last_check": "2026-12-28",
+   "redirect": "",
+   "repair": "none"
+  },
+  {
+   "name": "33. The Signature Cookbook",
+   "url": "https://justinahiggins614-cmyk.github.io/signature-cookbook/",
+   "status": "LIVE",
+   "category": "link",
+   "version": "2.0",
+   "last_check": "2026-12-28",
+   "redirect": "",
+   "repair": "none"
+  },
+  {
+   "name": "34. The Signature Spell Check",
+   "url": "https://justinahiggins614-cmyk.github.io/signature-spell-check/",
+   "status": "LIVE",
+   "category": "link",
+   "version": "2.0",
+   "last_check": "2026-12-28",
+   "redirect": "",
+   "repair": "none"
+  },
+  {
+   "name": "35. The Signature Image Grid and Measure",
+   "url": "https://justinahiggins614-cmyk.github.io/signature-image-grid-measure/",
+   "status": "LIVE",
+   "category": "link",
+   "version": "2.0",
+   "last_check": "2026-12-28",
+   "redirect": "",
+   "repair": "none"
+  },
+  {
+   "name": "36. The Signature Cyber Mega-Mall",
+   "url": "https://justinahiggins614-cmyk.github.io/signature-cyber-mega-mall/",
+   "status": "LIVE",
+   "category": "link",
+   "version": "2.0",
+   "last_check": "2026-12-28",
+   "redirect": "",
+   "repair": "none"
+  },
+  {
+   "name": "37. The Signature 3D Print Mega Mall",
+   "url": "https://justinahiggins614-cmyk.github.io/signature-3d-print/",
+   "status": "LIVE",
+   "category": "link",
+   "version": "2.0",
+   "last_check": "2026-12-28",
+   "redirect": "",
+   "repair": "none"
+  },
+  {
+   "name": "38. Signature Llama 2.0",
+   "url": "https://justinahiggins614-cmyk.github.io/signature-llama-2/",
+   "status": "LIVE",
+   "category": "link",
+   "version": "2.0",
+   "last_check": "2026-12-28",
+   "redirect": "",
+   "repair": "none"
+  },
+  {
+   "name": "39. The Signature AI",
+   "url": "https://justinahiggins614-cmyk.github.io/signature-the-ai/",
+   "status": "LIVE",
+   "category": "link",
+   "version": "2.0",
+   "last_check": "2026-12-28",
+   "redirect": "",
+   "repair": "none"
+  },
+  {
+   "name": "4. JAH Wiki",
+   "url": "https://justinahiggins614-cmyk.github.io/jah-wiki/",
+   "status": "LIVE",
+   "category": "link",
+   "version": "2.0",
+   "last_check": "2026-12-28",
+   "redirect": "",
+   "repair": "none"
+  },
+  {
+   "name": "5. JAH-N Wiki Leaks",
+   "url": "https://justinahiggins614-cmyk.github.io/jah-n-wiki-leaks/",
+   "status": "LIVE",
+   "category": "link",
+   "version": "2.0",
+   "last_check": "2026-12-28",
+   "redirect": "",
+   "repair": "none"
+  },
+  {
+   "name": "6. Signature Llama",
+   "url": "https://justinahiggins614-cmyk.github.io/signature-llama/",
+   "status": "LIVE",
+   "category": "link",
+   "version": "2.0",
+   "last_check": "2026-12-28",
+   "redirect": "",
+   "repair": "none"
+  },
+  {
+   "name": "7. The Signature AI Phone Book",
+   "url": "https://justinahiggins614-cmyk.github.io/jah-ai-models/",
+   "status": "LIVE",
+   "category": "link",
+   "version": "2.0",
+   "last_check": "2026-12-28",
+   "redirect": "",
+   "repair": "none"
+  },
+  {
+   "name": "8. Globally Rejustered Patent Catalog",
+   "url": "https://justinahiggins614-cmyk.github.io/cyber-patent-catalog/",
+   "status": "LIVE",
+   "category": "link",
+   "version": "2.0",
+   "last_check": "2026-12-28",
+   "redirect": "",
+   "repair": "none"
+  },
+  {
+   "name": "9. Signature Spec Catalog Pending Patents",
+   "url": "https://justinahiggins614-cmyk.github.io/signature-one-archive/",
+   "status": "LIVE",
+   "category": "link",
+   "version": "2.0",
+   "last_check": "2026-12-28",
+   "redirect": "",
+   "repair": "none"
+  },
+  {
+   "name": "'Merica-L Boundless Ecosystem OS",
+   "url": "https://justinahiggins614-cmyk.github.io/jah-databases/the-merica-l-boundless-ecosystem-os.html",
+   "status": "LIVE",
+   "category": "link",
+   "version": "2.0",
+   "last_check": "2026-12-28",
+   "redirect": "",
+   "repair": "none"
+  },
+  {
+   "name": "11) The 'Merica-L Command Center",
+   "url": "https://justinahiggins614-cmyk.github.io/jah-databases/command-center.html",
+   "status": "LIVE",
+   "category": "link",
+   "version": "original",
+   "last_check": "2026-12-28",
+   "redirect": "",
+   "repair": "none"
+  },
+  {
+   "name": "Accessible Directory",
+   "url": "https://justinahiggins614-cmyk.github.io/jah-databases/accessible/",
+   "status": "MISSING",
+   "category": "link",
+   "version": "2.0",
+   "last_check": "2026-12-28",
+   "redirect": "",
+   "repair": "shard publish / route to live hub"
+  },
+  {
+   "name": "10) AI Models List",
+   "url": "https://justinahiggins614-cmyk.github.io/jah-databases/db/ai-models/",
+   "status": "SHARD-PENDING",
+   "category": "link",
+   "version": "original",
+   "last_check": "2026-12-28",
+   "redirect": "",
+   "repair": "shard publish / route to live hub"
+  },
+  {
+   "name": "API (machine-readable)",
+   "url": "https://justinahiggins614-cmyk.github.io/jah-databases/api.json",
+   "status": "LIVE",
+   "category": "link",
+   "version": "2.0",
+   "last_check": "2026-12-28",
+   "redirect": "",
+   "repair": "none"
+  },
+  {
+   "name": "1) Calculator List",
+   "url": "https://justinahiggins614-cmyk.github.io/jah-databases/db/calculators/universal-calculator-directory.html",
+   "status": "SHARD-PENDING",
+   "category": "link",
+   "version": "original",
+   "last_check": "2026-12-28",
+   "redirect": "",
+   "repair": "shard publish / route to live hub"
+  },
+  {
+   "name": "9) Generators List",
+   "url": "https://justinahiggins614-cmyk.github.io/jah-databases/generator-registry.html",
+   "status": "LIVE",
+   "category": "link",
+   "version": "original",
+   "last_check": "2026-12-28",
+   "redirect": "",
+   "repair": "none"
+  },
+  {
+   "name": "7) Databases List",
+   "url": "https://justinahiggins614-cmyk.github.io/jah-databases/",
+   "status": "LIVE",
+   "category": "link",
+   "version": "original",
+   "last_check": "2026-12-28",
+   "redirect": "",
+   "repair": "none"
+  },
+  {
+   "name": "3) Labs List",
+   "url": "https://justinahiggins614-cmyk.github.io/jah-databases/db/labs/",
+   "status": "SHARD-PENDING",
+   "category": "link",
+   "version": "original",
+   "last_check": "2026-12-28",
+   "redirect": "",
+   "repair": "shard publish / route to live hub"
+  },
+  {
+   "name": "LLMs.txt (AI-readable)",
+   "url": "https://justinahiggins614-cmyk.github.io/jah-databases/llms.txt",
+   "status": "LIVE",
+   "category": "link",
+   "version": "2.0",
+   "last_check": "2026-12-28",
+   "redirect": "",
+   "repair": "none"
+  },
+  {
+   "name": "4) Programs List",
+   "url": "https://justinahiggins614-cmyk.github.io/jah-databases/db/programs/",
+   "status": "SHARD-PENDING",
+   "category": "link",
+   "version": "original",
+   "last_check": "2026-12-28",
+   "redirect": "",
+   "repair": "shard publish / route to live hub"
+  },
+  {
+   "name": "The Singularity Developer Repository",
+   "url": "https://github.com/justinahiggins614-cmyk/technological-singularity",
+   "status": "LIVE",
+   "category": "link",
+   "version": "original",
+   "last_check": "2026-12-28",
+   "redirect": "",
+   "repair": "none"
+  },
+  {
+   "name": "5) Softwares List",
+   "url": "https://justinahiggins614-cmyk.github.io/jah-databases/db/softwares/",
+   "status": "SHARD-PENDING",
+   "category": "link",
+   "version": "original",
+   "last_check": "2026-12-28",
+   "redirect": "",
+   "repair": "shard publish / route to live hub"
+  },
+  {
+   "name": "6) Specks List",
+   "url": "https://justinahiggins614-cmyk.github.io/jah-databases/db/specks/",
+   "status": "SHARD-PENDING",
+   "category": "link",
+   "version": "original",
+   "last_check": "2026-12-28",
+   "redirect": "",
+   "repair": "shard publish / route to live hub"
+  },
+  {
+   "name": "2) Tools List",
+   "url": "https://justinahiggins614-cmyk.github.io/jah-databases/db/tools/",
+   "status": "SHARD-PENDING",
+   "category": "link",
+   "version": "original",
+   "last_check": "2026-12-28",
+   "redirect": "",
+   "repair": "shard publish / route to live hub"
+  },
+  {
+   "name": "8) Websites List",
+   "url": "https://justinahiggins614-cmyk.github.io/jah-databases/all-websites.html",
+   "status": "LIVE",
+   "category": "link",
+   "version": "original",
+   "last_check": "2026-12-28",
+   "redirect": "",
+   "repair": "none"
+  },
+  {
+   "name": "Anything Maker Pull Manifest",
+   "url": "https://justinahiggins614-cmyk.github.io/signature-anything-maker-2-0/pull-manifest.json",
+   "status": "LIVE",
+   "category": "link",
+   "version": "2.0",
+   "last_check": "2026-12-28",
+   "redirect": "",
+   "repair": "none"
+  },
+  {
+   "name": "Completion Final Report (txt)",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/completion/FINAL-REPORT.txt",
+   "status": "LIVE",
+   "category": "link",
+   "version": "2.0",
+   "last_check": "2026-12-28",
+   "redirect": "",
+   "repair": "none"
+  },
+  {
+   "name": "Container Master Index (JSON)",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/container/master-index.json",
+   "status": "LIVE",
+   "category": "link",
+   "version": "2.0",
+   "last_check": "2026-12-28",
+   "redirect": "",
+   "repair": "none"
+  },
+  {
+   "name": "Law Library Accessible",
+   "url": "https://justinahiggins614-cmyk.github.io/signature-law-library/accessible.html",
+   "status": "LIVE",
+   "category": "link",
+   "version": "2.0",
+   "last_check": "2026-12-28",
+   "redirect": "",
+   "repair": "none"
+  },
+  {
+   "name": "Law Library API",
+   "url": "https://justinahiggins614-cmyk.github.io/signature-law-library/api.json",
+   "status": "LIVE",
+   "category": "link",
+   "version": "2.0",
+   "last_check": "2026-12-28",
+   "redirect": "",
+   "repair": "none"
+  },
+  {
+   "name": "Law Library Pull Manifest",
+   "url": "https://justinahiggins614-cmyk.github.io/signature-law-library/pull-manifest.json",
+   "status": "LIVE",
+   "category": "link",
+   "version": "2.0",
+   "last_check": "2026-12-28",
+   "redirect": "",
+   "repair": "none"
+  },
+  {
+   "name": "Signature Math 2.0 Audit (txt)",
+   "url": "https://justinahiggins614-cmyk.github.io/signature-math/v2/AUDIT-2.0.txt",
+   "status": "LIVE",
+   "category": "link",
+   "version": "2.0",
+   "last_check": "2026-12-28",
+   "redirect": "",
+   "repair": "none"
+  },
+  {
+   "name": "Signature Math 2.0 Gates (txt)",
+   "url": "https://justinahiggins614-cmyk.github.io/signature-math/v2/GATES.txt",
+   "status": "LIVE",
+   "category": "link",
+   "version": "2.0",
+   "last_check": "2026-12-28",
+   "redirect": "",
+   "repair": "none"
+  },
+  {
+   "name": "Singularity 2.0 Accessible (txt)",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/accessible.txt",
+   "status": "LIVE",
+   "category": "link",
+   "version": "2.0",
+   "last_check": "2026-12-28",
+   "redirect": "",
+   "repair": "none"
+  },
+  {
+   "name": "Mall Map (index)",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/mall/",
+   "status": "LIVE",
+   "category": "link",
+   "version": "2.0",
+   "last_check": "2026-12-28",
+   "redirect": "",
+   "repair": "none"
+  },
+  {
+   "name": "Mall \u2014 Accessible Index",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/mall/accessible-index.html",
+   "status": "LIVE",
+   "category": "link",
+   "version": "2.0",
+   "last_check": "2026-12-28",
+   "redirect": "",
+   "repair": "none"
+  },
+  {
+   "name": "Mall \u2014 AI Models",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/mall/ai-models.html",
+   "status": "LIVE",
+   "category": "link",
+   "version": "2.0",
+   "last_check": "2026-12-28",
+   "redirect": "",
+   "repair": "none"
+  },
+  {
+   "name": "Mall \u2014 Calculators",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/mall/calculators.html",
+   "status": "LIVE",
+   "category": "link",
+   "version": "2.0",
+   "last_check": "2026-12-28",
+   "redirect": "",
+   "repair": "none"
+  },
+  {
+   "name": "Mall \u2014 Labs",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/mall/labs.html",
+   "status": "LIVE",
+   "category": "link",
+   "version": "2.0",
+   "last_check": "2026-12-28",
+   "redirect": "",
+   "repair": "none"
+  },
+  {
+   "name": "Mall \u2014 Programs",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/mall/programs.html",
+   "status": "LIVE",
+   "category": "link",
+   "version": "2.0",
+   "last_check": "2026-12-28",
+   "redirect": "",
+   "repair": "none"
+  },
+  {
+   "name": "Mall \u2014 Softwares",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/mall/softwares.html",
+   "status": "LIVE",
+   "category": "link",
+   "version": "2.0",
+   "last_check": "2026-12-28",
+   "redirect": "",
+   "repair": "none"
+  },
+  {
+   "name": "Mall \u2014 Specks",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/mall/specks.html",
+   "status": "LIVE",
+   "category": "link",
+   "version": "2.0",
+   "last_check": "2026-12-28",
+   "redirect": "",
+   "repair": "none"
+  },
+  {
+   "name": "Mall \u2014 Tools",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/mall/tools.html",
+   "status": "LIVE",
+   "category": "link",
+   "version": "2.0",
+   "last_check": "2026-12-28",
+   "redirect": "",
+   "repair": "none"
+  },
+  {
+   "name": "Universal Construction & Memory Engine",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/construction-engine/",
+   "status": "LIVE",
+   "category": "link",
+   "version": "2.0",
+   "last_check": "2026-12-28",
+   "redirect": "",
+   "repair": "none"
+  },
+  {
+   "name": "Universal Construction & Memory Engine \u2014 Accessible (txt)",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/construction-engine/accessible.txt",
+   "status": "LIVE",
+   "category": "link",
+   "version": "2.0",
+   "last_check": "2026-12-28",
+   "redirect": "",
+   "repair": "none"
+  },
+  {
+   "name": "Jobs Universe \u2014 every job gets a website (wave 1, 1,858 jobs / 18 fields)",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/jobs/",
+   "status": "LIVE",
+   "category": "link",
+   "version": "2.0",
+   "last_check": "2026-12-28",
+   "redirect": "",
+   "repair": "none"
+  },
+  {
+   "name": "Jobs Universe \u2014 job page pattern (each job its own website)",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/jobs/job.html?id=frontend-engineer",
+   "status": "LIVE",
+   "category": "link",
+   "version": "2.0",
+   "last_check": "2026-12-28",
+   "redirect": "",
+   "repair": "none"
+  },
+  {
+   "name": "Jobs Universe \u2014 all fields index",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/jobs/fields/",
+   "status": "LIVE",
+   "category": "link",
+   "version": "2.0",
+   "last_check": "2026-12-28",
+   "redirect": "",
+   "repair": "none"
+  },
+  {
+   "name": "Jobs Universe \u2014 accessible (html)",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/jobs/accessible.html",
+   "status": "LIVE",
+   "category": "link",
+   "version": "2.0",
+   "last_check": "2026-12-28",
+   "redirect": "",
+   "repair": "none"
+  },
+  {
+   "name": "Jobs Universe \u2014 accessible (txt)",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/jobs/accessible.txt",
+   "status": "LIVE",
+   "category": "link",
+   "version": "2.0",
+   "last_check": "2026-12-28",
+   "redirect": "",
+   "repair": "none"
+  },
+  {
+   "name": "Maker Design System 2030",
+   "url": "https://justinahiggins614-cmyk.github.io/signature-anything-maker-2-0/design-system/",
+   "status": "LIVE",
+   "category": "link",
+   "version": "2.0",
+   "last_check": "2026-12-28",
+   "redirect": "",
+   "repair": "none"
+  },
+  {
+   "name": "Website Types Universe",
+   "url": "https://justinahiggins614-cmyk.github.io/signature-anything-maker-2-0/website-types/",
+   "status": "LIVE",
+   "category": "link",
+   "version": "2.0",
+   "last_check": "2026-12-28",
+   "redirect": "",
+   "repair": "none"
+  },
+  {
+   "name": "Story Writer",
+   "url": "https://justinahiggins614-cmyk.github.io/signature-anything-maker-2-0/story-writer/",
+   "status": "LIVE",
+   "category": "link",
+   "version": "2.0",
+   "last_check": "2026-12-28",
+   "redirect": "",
+   "repair": "none"
+  },
+  {
+   "name": "Theme Maker",
+   "url": "https://justinahiggins614-cmyk.github.io/signature-anything-maker-2-0/theme-maker/",
+   "status": "LIVE",
+   "category": "link",
+   "version": "2.0",
+   "last_check": "2026-12-28",
+   "redirect": "",
+   "repair": "none"
+  },
+  {
+   "name": "Signature Identity Lab 2.0",
+   "url": "https://justinahiggins614-cmyk.github.io/signature-math/v2/identity/",
+   "status": "LIVE",
+   "category": "link",
+   "version": "2.0",
+   "last_check": "2026-12-28",
+   "redirect": "",
+   "repair": "none"
+  },
+  {
+   "name": "Signature Identity Lab Original",
+   "url": "https://justinahiggins614-cmyk.github.io/signature-math/identity/",
+   "status": "LIVE",
+   "category": "link",
+   "version": "2.0",
+   "last_check": "2026-12-28",
+   "redirect": "",
+   "repair": "none"
+  },
+  {
+   "name": "SDCF-1 2.0",
+   "url": "https://justinahiggins614-cmyk.github.io/signature-math/v2/sdcf/",
+   "status": "LIVE",
+   "category": "link",
+   "version": "2.0",
+   "last_check": "2026-12-28",
+   "redirect": "",
+   "repair": "none"
+  },
+  {
+   "name": "SDCF-1 Original",
+   "url": "https://justinahiggins614-cmyk.github.io/signature-math/sdcf/",
+   "status": "LIVE",
+   "category": "link",
+   "version": "2.0",
+   "last_check": "2026-12-28",
+   "redirect": "",
+   "repair": "none"
+  },
+  {
+   "name": "BSC 2.0",
+   "url": "https://justinahiggins614-cmyk.github.io/signature-math/v2/bsc/",
+   "status": "LIVE",
+   "category": "link",
+   "version": "2.0",
+   "last_check": "2026-12-28",
+   "redirect": "",
+   "repair": "none"
+  },
+  {
+   "name": "BSC Original",
+   "url": "https://justinahiggins614-cmyk.github.io/signature-math/bsc/",
+   "status": "LIVE",
+   "category": "link",
+   "version": "2.0",
+   "last_check": "2026-12-28",
+   "redirect": "",
+   "repair": "none"
+  },
+  {
+   "name": "Signature Network Export JSON",
+   "url": "https://justinahiggins614-cmyk.github.io/signature-math/v2/network.json",
+   "status": "LIVE",
+   "category": "link",
+   "version": "2.0",
+   "last_check": "2026-12-28",
+   "redirect": "",
+   "repair": "none"
+  },
+  {
+   "name": "Signature Math Database (original)",
+   "url": "https://justinahiggins614-cmyk.github.io/signature-math/database/",
+   "status": "LIVE",
+   "category": "link",
+   "version": "2.0",
+   "last_check": "2026-12-28",
+   "redirect": "",
+   "repair": "none"
+  },
+  {
+   "name": "Signature Math Database 2.0",
+   "url": "https://justinahiggins614-cmyk.github.io/signature-math/v2/database/",
+   "status": "LIVE",
+   "category": "link",
+   "version": "2.0",
+   "last_check": "2026-12-28",
+   "redirect": "",
+   "repair": "none"
+  },
+  {
+   "name": "Identity Lab Database (original)",
+   "url": "https://justinahiggins614-cmyk.github.io/signature-math/identity/database/",
+   "status": "LIVE",
+   "category": "link",
+   "version": "2.0",
+   "last_check": "2026-12-28",
+   "redirect": "",
+   "repair": "none"
+  },
+  {
+   "name": "Identity Lab Database 2.0",
+   "url": "https://justinahiggins614-cmyk.github.io/signature-math/v2/identity/database/",
+   "status": "LIVE",
+   "category": "link",
+   "version": "2.0",
+   "last_check": "2026-12-28",
+   "redirect": "",
+   "repair": "none"
+  },
+  {
+   "name": "SDCF-1 Database (original)",
+   "url": "https://justinahiggins614-cmyk.github.io/signature-math/sdcf/database/",
+   "status": "LIVE",
+   "category": "link",
+   "version": "2.0",
+   "last_check": "2026-12-28",
+   "redirect": "",
+   "repair": "none"
+  },
+  {
+   "name": "SDCF-1 Database 2.0",
+   "url": "https://justinahiggins614-cmyk.github.io/signature-math/v2/sdcf/database/",
+   "status": "LIVE",
+   "category": "link",
+   "version": "2.0",
+   "last_check": "2026-12-28",
+   "redirect": "",
+   "repair": "none"
+  },
+  {
+   "name": "BSC Database (original)",
+   "url": "https://justinahiggins614-cmyk.github.io/signature-math/bsc/database/",
+   "status": "LIVE",
+   "category": "link",
+   "version": "2.0",
+   "last_check": "2026-12-28",
+   "redirect": "",
+   "repair": "none"
+  },
+  {
+   "name": "BSC Database 2.0",
+   "url": "https://justinahiggins614-cmyk.github.io/signature-math/v2/bsc/database/",
+   "status": "LIVE",
+   "category": "link",
+   "version": "2.0",
+   "last_check": "2026-12-28",
+   "redirect": "",
+   "repair": "none"
+  },
+  {
+   "name": "Signature Spec (original)",
+   "url": "https://justinahiggins614-cmyk.github.io/signature-math/spec/",
+   "status": "LIVE",
+   "category": "link",
+   "version": "2.0",
+   "last_check": "2026-12-28",
+   "redirect": "",
+   "repair": "none"
+  },
+  {
+   "name": "Signature Spec Database (original)",
+   "url": "https://justinahiggins614-cmyk.github.io/signature-math/spec/database/",
+   "status": "LIVE",
+   "category": "link",
+   "version": "2.0",
+   "last_check": "2026-12-28",
+   "redirect": "",
+   "repair": "none"
+  },
+  {
+   "name": "Signature Spec Database 2.0",
+   "url": "https://justinahiggins614-cmyk.github.io/signature-math/v2/spec/database/",
+   "status": "LIVE",
+   "category": "link",
+   "version": "2.0",
+   "last_check": "2026-12-28",
+   "redirect": "",
+   "repair": "none"
+  },
+  {
+   "name": "Signature Information (original)",
+   "url": "https://justinahiggins614-cmyk.github.io/signature-math/information/",
+   "status": "LIVE",
+   "category": "link",
+   "version": "2.0",
+   "last_check": "2026-12-28",
+   "redirect": "",
+   "repair": "none"
+  },
+  {
+   "name": "Signature Information Database (original)",
+   "url": "https://justinahiggins614-cmyk.github.io/signature-math/information/database/",
+   "status": "LIVE",
+   "category": "link",
+   "version": "2.0",
+   "last_check": "2026-12-28",
+   "redirect": "",
+   "repair": "none"
+  },
+  {
+   "name": "Signature Information Database 2.0",
+   "url": "https://justinahiggins614-cmyk.github.io/signature-math/v2/information/database/",
+   "status": "LIVE",
+   "category": "link",
+   "version": "2.0",
+   "last_check": "2026-12-28",
+   "redirect": "",
+   "repair": "none"
+  },
+  {
+   "name": "Signature Generator (original)",
+   "url": "https://justinahiggins614-cmyk.github.io/signature-math/generator/",
+   "status": "LIVE",
+   "category": "link",
+   "version": "2.0",
+   "last_check": "2026-12-28",
+   "redirect": "",
+   "repair": "none"
+  },
+  {
+   "name": "Signature Generator Database (original)",
+   "url": "https://justinahiggins614-cmyk.github.io/signature-math/generator/database/",
+   "status": "LIVE",
+   "category": "link",
+   "version": "2.0",
+   "last_check": "2026-12-28",
+   "redirect": "",
+   "repair": "none"
+  },
+  {
+   "name": "Signature Generator Database 2.0",
+   "url": "https://justinahiggins614-cmyk.github.io/signature-math/v2/generator/database/",
+   "status": "LIVE",
+   "category": "link",
+   "version": "2.0",
+   "last_check": "2026-12-28",
+   "redirect": "",
+   "repair": "none"
+  },
+  {
+   "name": "Signature AI (original)",
+   "url": "https://justinahiggins614-cmyk.github.io/signature-math/ai/",
+   "status": "LIVE",
+   "category": "link",
+   "version": "2.0",
+   "last_check": "2026-12-28",
+   "redirect": "",
+   "repair": "none"
+  },
+  {
+   "name": "Signature AI Database (original)",
+   "url": "https://justinahiggins614-cmyk.github.io/signature-math/ai/database/",
+   "status": "LIVE",
+   "category": "link",
+   "version": "2.0",
+   "last_check": "2026-12-28",
+   "redirect": "",
+   "repair": "none"
+  },
+  {
+   "name": "Signature AI Database 2.0",
+   "url": "https://justinahiggins614-cmyk.github.io/signature-math/v2/ai/database/",
+   "status": "LIVE",
+   "category": "link",
+   "version": "2.0",
+   "last_check": "2026-12-28",
+   "redirect": "",
+   "repair": "none"
+  },
+  {
+   "name": "Singularity Capabilities Registry",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/capabilities/",
+   "status": "LIVE",
+   "category": "link",
+   "version": "2.0",
+   "last_check": "2026-12-28",
+   "redirect": "",
+   "repair": "none"
+  },
+  {
+   "name": "Singularity Capabilities JSON",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/capabilities/capabilities.json",
+   "status": "LIVE",
+   "category": "link",
+   "version": "2.0",
+   "last_check": "2026-12-28",
+   "redirect": "",
+   "repair": "none"
+  },
+  {
+   "name": "Singularity Black Hole Collapse/Expand/Checksum",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/capabilities/black-hole.html",
+   "status": "LIVE",
+   "category": "link",
+   "version": "2.0",
+   "last_check": "2026-12-28",
+   "redirect": "",
+   "repair": "none"
+  },
+  {
+   "name": "Signature-to-Boundless Acceptance Demo",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/capabilities/acceptance.html",
+   "status": "LIVE",
+   "category": "link",
+   "version": "2.0",
+   "last_check": "2026-12-28",
+   "redirect": "",
+   "repair": "none"
+  },
+  {
+   "name": "Singularity Agents + Bots",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/agents/",
+   "status": "LIVE",
+   "category": "link",
+   "version": "2.0",
+   "last_check": "2026-12-28",
+   "redirect": "",
+   "repair": "none"
+  },
+  {
+   "name": "Singularity Activation Package",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/activation/",
+   "status": "LIVE",
+   "category": "link",
+   "version": "2.0",
+   "last_check": "2026-12-28",
+   "redirect": "",
+   "repair": "none"
+  },
+  {
+   "name": "Computer Chip Maker (product website)",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/jobs/job.html?id=computer-chip-maker",
+   "status": "LIVE",
+   "category": "link",
+   "version": "2.0",
+   "last_check": "2026-12-28",
+   "redirect": "",
+   "repair": "none"
+  },
+  {
+   "name": "Nothing Maker (product website)",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/jobs/job.html?id=nothing-maker",
+   "status": "LIVE",
+   "category": "link",
+   "version": "2.0",
+   "last_check": "2026-12-28",
+   "redirect": "",
+   "repair": "none"
+  },
+  {
+   "name": "Jobs Original Pattern",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/jobs/job-original.html?id=plumber",
+   "status": "LIVE",
+   "category": "link",
+   "version": "original",
+   "last_check": "2026-12-28",
+   "redirect": "",
+   "repair": "none"
+  },
+  {
+   "name": "Singularity Databases Hub",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/databases/",
+   "status": "LIVE",
+   "category": "link",
+   "version": "2.0",
+   "last_check": "2026-12-28",
+   "redirect": "",
+   "repair": "none"
+  },
+  {
+   "name": "Singularity Databases Original",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/databases/index-original.html",
+   "status": "LIVE",
+   "category": "link",
+   "version": "original",
+   "last_check": "2026-12-28",
+   "redirect": "",
+   "repair": "none"
+  },
+  {
+   "name": "Database Explorer 2.0 Pattern",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/databases/database.html?db=jobs",
+   "status": "LIVE",
+   "category": "link",
+   "version": "2.0",
+   "last_check": "2026-12-28",
+   "redirect": "",
+   "repair": "none"
+  },
+  {
+   "name": "Database Explorer Original Pattern",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/databases/database-original.html?db=agents",
+   "status": "LIVE",
+   "category": "link",
+   "version": "original",
+   "last_check": "2026-12-28",
+   "redirect": "",
+   "repair": "none"
+  },
+  {
+   "name": "Databases Manifest JSON",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/databases/databases.json",
+   "status": "LIVE",
+   "category": "link",
+   "version": "2.0",
+   "last_check": "2026-12-28",
+   "redirect": "",
+   "repair": "none"
+  },
+  {
+   "name": "Plumber Own Database",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/databases/database.html?db=job:plumber",
+   "status": "LIVE",
+   "category": "link",
+   "version": "2.0",
+   "last_check": "2026-12-28",
+   "redirect": "",
+   "repair": "none"
+  },
+  {
+   "name": "Profession ELFs hub",
+   "url": "https://justinahiggins614-cmyk.github.io/signature-case-advocate/professions/",
+   "status": "LIVE",
+   "category": "link",
+   "version": "2.0",
+   "last_check": "2026-12-28",
+   "redirect": "",
+   "repair": "none"
+  },
+  {
+   "name": "Plumber ELF 2.0",
+   "url": "https://justinahiggins614-cmyk.github.io/signature-case-advocate/professions/elf.html?id=plumber",
+   "status": "LIVE",
+   "category": "link",
+   "version": "2.0",
+   "last_check": "2026-12-28",
+   "redirect": "",
+   "repair": "none"
+  },
+  {
+   "name": "Plumber ELF original",
+   "url": "https://justinahiggins614-cmyk.github.io/signature-case-advocate/professions/original.html?id=plumber",
+   "status": "LIVE",
+   "category": "link",
+   "version": "original",
+   "last_check": "2026-12-28",
+   "redirect": "",
+   "repair": "none"
+  },
+  {
+   "name": "Profession ELFs Singularity registry",
+   "url": "https://justinahiggins614-cmyk.github.io/signature-case-advocate/professions/singularity-registry.json",
+   "status": "LIVE",
+   "category": "link",
+   "version": "2.0",
+   "last_check": "2026-12-28",
+   "redirect": "",
+   "repair": "none"
+  },
+  {
+   "name": "Plumber ELF Database 2.0 + DB AI",
+   "url": "https://justinahiggins614-cmyk.github.io/signature-case-advocate/professions/database.html?id=plumber",
+   "status": "LIVE",
+   "category": "link",
+   "version": "2.0",
+   "last_check": "2026-12-28",
+   "redirect": "",
+   "repair": "none"
+  },
+  {
+   "name": "Signature Broad 24x24 Original",
+   "url": "https://justinahiggins614-cmyk.github.io/signature-math/broad/",
+   "status": "LIVE",
+   "category": "link",
+   "version": "2.0",
+   "last_check": "2026-12-28",
+   "redirect": "",
+   "repair": "none"
+  },
+  {
+   "name": "Signature Broad 24x24 2.0",
+   "url": "https://justinahiggins614-cmyk.github.io/signature-math/v2/broad/",
+   "status": "LIVE",
+   "category": "link",
+   "version": "2.0",
+   "last_check": "2026-12-28",
+   "redirect": "",
+   "repair": "none"
+  },
+  {
+   "name": "Signature Broad Database + DB AI",
+   "url": "https://justinahiggins614-cmyk.github.io/signature-math/broad/database/",
+   "status": "LIVE",
+   "category": "link",
+   "version": "2.0",
+   "last_check": "2026-12-28",
+   "redirect": "",
+   "repair": "none"
+  },
+  {
+   "name": "Signature Broad Database 2.0 + DB AI",
+   "url": "https://justinahiggins614-cmyk.github.io/signature-math/v2/broad/database/",
+   "status": "LIVE",
+   "category": "link",
+   "version": "2.0",
+   "last_check": "2026-12-28",
+   "redirect": "",
+   "repair": "none"
+  },
+  {
+   "name": "Signature Site Index A-Z Original",
+   "url": "https://justinahiggins614-cmyk.github.io/signature-math/site-index/",
+   "status": "LIVE",
+   "category": "link",
+   "version": "2.0",
+   "last_check": "2026-12-28",
+   "redirect": "",
+   "repair": "none"
+  },
+  {
+   "name": "Signature Site Index A-Z 2.0",
+   "url": "https://justinahiggins614-cmyk.github.io/signature-math/v2/site-index/",
+   "status": "LIVE",
+   "category": "link",
+   "version": "2.0",
+   "last_check": "2026-12-28",
+   "redirect": "",
+   "repair": "none"
+  },
+  {
+   "name": "Plumber Own Database",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/databases/database.html?db=job%3Aplumber",
+   "status": "LIVE",
+   "category": "link",
+   "version": "2.0",
+   "last_check": "2026-12-28",
+   "redirect": "",
+   "repair": "none"
+  },
+  {
+   "name": "Profession ELFs changelog",
+   "url": "https://justinahiggins614-cmyk.github.io/signature-case-advocate/professions/CHANGELOG.txt",
+   "status": "LIVE",
+   "category": "link",
+   "version": "2.0",
+   "last_check": "2026-12-28",
+   "redirect": "",
+   "repair": "none"
+  },
+  {
+   "name": "Links List 2.0",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/links/",
+   "status": "LIVE",
+   "category": "link",
+   "version": "2.0",
+   "last_check": "2026-12-28",
+   "redirect": "",
+   "repair": "none"
+  },
+  {
+   "name": "Links Original Non-2.0",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/links/original.html",
+   "status": "LIVE",
+   "category": "link",
+   "version": "original",
+   "last_check": "2026-12-28",
+   "redirect": "",
+   "repair": "none"
+  },
+  {
+   "name": "Sectors Atlas 2.0",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/sectors/",
+   "status": "LIVE",
+   "category": "link",
+   "version": "2.0",
+   "last_check": "2026-12-28",
+   "redirect": "",
+   "repair": "none"
+  },
+  {
+   "name": "Sectors Atlas Original",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/sectors/original.html",
+   "status": "LIVE",
+   "category": "link",
+   "version": "original",
+   "last_check": "2026-12-28",
+   "redirect": "",
+   "repair": "none"
+  },
+  {
+   "name": "Technologies Atlas 2.0",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/technologies/",
+   "status": "LIVE",
+   "category": "link",
+   "version": "2.0",
+   "last_check": "2026-12-28",
+   "redirect": "",
+   "repair": "none"
+  },
+  {
+   "name": "Software Atlas 2.0",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/software/",
+   "status": "LIVE",
+   "category": "link",
+   "version": "2.0",
+   "last_check": "2026-12-28",
+   "redirect": "",
+   "repair": "none"
+  },
+  {
+   "name": "Links Database 2.0 + AI",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/databases/database.html?db=links",
+   "status": "LIVE",
+   "category": "link",
+   "version": "2.0",
+   "last_check": "2026-12-28",
+   "redirect": "",
+   "repair": "none"
+  },
+  {
+   "name": "Sectors Database 2.0 + AI",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/databases/database.html?db=sectors",
+   "status": "LIVE",
+   "category": "link",
+   "version": "2.0",
+   "last_check": "2026-12-28",
+   "redirect": "",
+   "repair": "none"
+  },
+  {
+   "name": "Technologies Database 2.0 + AI",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/databases/database.html?db=technologies",
+   "status": "LIVE",
+   "category": "link",
+   "version": "2.0",
+   "last_check": "2026-12-28",
+   "redirect": "",
+   "repair": "none"
+  },
+  {
+   "name": "Software Database 2.0 + AI",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/databases/database.html?db=software",
+   "status": "LIVE",
+   "category": "link",
+   "version": "2.0",
+   "last_check": "2026-12-28",
+   "redirect": "",
+   "repair": "none"
+  },
+  {
+   "name": "AI Brain 2.0",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/brain/",
+   "status": "LIVE",
+   "category": "link",
+   "version": "2.0",
+   "last_check": "2026-12-28",
+   "redirect": "",
+   "repair": "none"
+  },
+  {
+   "name": "AI Brain (Original)",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/brain/original.html",
+   "status": "LIVE",
+   "category": "link",
+   "version": "original",
+   "last_check": "2026-12-28",
+   "redirect": "",
+   "repair": "none"
+  },
+  {
+   "name": "Boundless Upgrades 2.0",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/upgrades/",
+   "status": "LIVE",
+   "category": "link",
+   "version": "2.0",
+   "last_check": "2026-12-28",
+   "redirect": "",
+   "repair": "none"
+  },
+  {
+   "name": "Boundless Upgrades (Original)",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/upgrades/original.html",
+   "status": "LIVE",
+   "category": "link",
+   "version": "original",
+   "last_check": "2026-12-28",
+   "redirect": "",
+   "repair": "none"
+  },
+  {
+   "name": "Website Tricks Library 2.0",
+   "url": "https://justinahiggins614-cmyk.github.io/signature-anything-maker-2-0/tricks/",
+   "status": "LIVE",
+   "category": "link",
+   "version": "2.0",
+   "last_check": "2026-12-28",
+   "redirect": "",
+   "repair": "none"
+  },
+  {
+   "name": "Website Tricks Original",
+   "url": "https://justinahiggins614-cmyk.github.io/signature-anything-maker-2-0/tricks/original.html",
+   "status": "LIVE",
+   "category": "link",
+   "version": "original",
+   "last_check": "2026-12-28",
+   "redirect": "",
+   "repair": "none"
+  },
+  {
+   "name": "Free Stack Builder 2.0",
+   "url": "https://justinahiggins614-cmyk.github.io/signature-anything-maker-2-0/free-stack/",
+   "status": "LIVE",
+   "category": "link",
+   "version": "2.0",
+   "last_check": "2026-12-28",
+   "redirect": "",
+   "repair": "none"
+  },
+  {
+   "name": "Free Stack Original",
+   "url": "https://justinahiggins614-cmyk.github.io/signature-anything-maker-2-0/free-stack/original.html",
+   "status": "LIVE",
+   "category": "link",
+   "version": "original",
+   "last_check": "2026-12-28",
+   "redirect": "",
+   "repair": "none"
+  },
+  {
+   "name": "Shared Brain Vault",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/brain/#vault",
+   "status": "LIVE",
+   "category": "link",
+   "version": "2.0",
+   "last_check": "2026-12-28",
+   "redirect": "",
+   "repair": "none"
+  },
+  {
+   "name": "Unified Agent Memory",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/brain/#memory",
+   "status": "LIVE",
+   "category": "link",
+   "version": "2.0",
+   "last_check": "2026-12-28",
+   "redirect": "",
+   "repair": "none"
+  },
+  {
+   "name": "Brain Connectors",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/brain/#connectors",
+   "status": "LIVE",
+   "category": "link",
+   "version": "2.0",
+   "last_check": "2026-12-28",
+   "redirect": "",
+   "repair": "none"
+  },
+  {
+   "name": "Brain Pricing/Auth",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/brain/#pricing",
+   "status": "LIVE",
+   "category": "link",
+   "version": "2.0",
+   "last_check": "2026-12-28",
+   "redirect": "",
+   "repair": "none"
+  },
+  {
+   "name": "Brain Research Library",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/brain/#research",
+   "status": "LIVE",
+   "category": "link",
+   "version": "2.0",
+   "last_check": "2026-12-28",
+   "redirect": "",
+   "repair": "none"
+  },
+  {
+   "name": "Brain Research JSON",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/brain/research.json",
+   "status": "LIVE",
+   "category": "link",
+   "version": "2.0",
+   "last_check": "2026-12-28",
+   "redirect": "",
+   "repair": "none"
+  },
+  {
+   "name": "Shared Brain Vault Database",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/databases/database.html?db=shared-brain-vault",
+   "status": "LIVE",
+   "category": "link",
+   "version": "2.0",
+   "last_check": "2026-12-28",
+   "redirect": "",
+   "repair": "none"
+  },
+  {
+   "name": "Unified Agent Memory Database",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/databases/database.html?db=unified-agent-memory",
+   "status": "LIVE",
+   "category": "link",
+   "version": "2.0",
+   "last_check": "2026-12-28",
+   "redirect": "",
+   "repair": "none"
+  },
+  {
+   "name": "Brain Research Library Database",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/databases/database.html?db=brain-research-library",
+   "status": "LIVE",
+   "category": "link",
+   "version": "2.0",
+   "last_check": "2026-12-28",
+   "redirect": "",
+   "repair": "none"
+  },
+  {
+   "name": "Lesson Archives 2.0",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/lessons/",
+   "status": "LIVE",
+   "category": "link",
+   "version": "2.0",
+   "last_check": "2026-12-28",
+   "redirect": "",
+   "repair": "none"
+  },
+  {
+   "name": "Lesson Archives Original",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/lessons/original.html",
+   "status": "LIVE",
+   "category": "link",
+   "version": "original",
+   "last_check": "2026-12-28",
+   "redirect": "",
+   "repair": "none"
+  },
+  {
+   "name": "Lesson Archives Database",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/databases/database.html?db=lessons",
+   "status": "LIVE",
+   "category": "link",
+   "version": "2.0",
+   "last_check": "2026-12-28",
+   "redirect": "",
+   "repair": "none"
+  },
+  {
+   "name": "Cool Programs Library 2.0",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/software/cool.html",
+   "status": "LIVE",
+   "category": "link",
+   "version": "2.0",
+   "last_check": "2026-12-28",
+   "redirect": "",
+   "repair": "none"
+  },
+  {
+   "name": "Cool Programs Original",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/software/cool-original.html",
+   "status": "LIVE",
+   "category": "link",
+   "version": "original",
+   "last_check": "2026-12-28",
+   "redirect": "",
+   "repair": "none"
+  },
+  {
+   "name": "Cool Programs Database",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/databases/database.html?db=cool-programs",
+   "status": "LIVE",
+   "category": "link",
+   "version": "2.0",
+   "last_check": "2026-12-28",
+   "redirect": "",
+   "repair": "none"
+  },
+  {
+   "name": "Future-Grade Technology 2.0",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/technologies/future.html",
+   "status": "LIVE",
+   "category": "link",
+   "version": "2.0",
+   "last_check": "2026-12-28",
+   "redirect": "",
+   "repair": "none"
+  },
+  {
+   "name": "Future-Grade Technology Original",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/technologies/future-original.html",
+   "status": "LIVE",
+   "category": "link",
+   "version": "original",
+   "last_check": "2026-12-28",
+   "redirect": "",
+   "repair": "none"
+  },
+  {
+   "name": "Future-Grade Technology Database",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/databases/database.html?db=future-grade-technology",
+   "status": "LIVE",
+   "category": "link",
+   "version": "2.0",
+   "last_check": "2026-12-28",
+   "redirect": "",
+   "repair": "none"
+  },
+  {
+   "name": "Catalog 2.0 Shard 00 Pilot (first 100 of 5,000)",
+   "url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/",
+   "status": "LIVE",
+   "category": "link",
+   "version": "2.0",
+   "last_check": "2026-12-28",
+   "redirect": "",
+   "repair": "none"
+  },
+  {
+   "name": "AI Self-Model Body 2.0",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/self-model/",
+   "status": "LIVE",
+   "category": "link",
+   "version": "2.0",
+   "last_check": "2026-12-28",
+   "redirect": "",
+   "repair": "none"
+  },
+  {
+   "name": "AI Self-Model Body Original",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/self-model/original.html",
+   "status": "LIVE",
+   "category": "link",
+   "version": "original",
+   "last_check": "2026-12-28",
+   "redirect": "",
+   "repair": "none"
+  },
+  {
+   "name": "AI Self-Model Accessible",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/self-model/accessible.html",
+   "status": "LIVE",
+   "category": "link",
+   "version": "2.0",
+   "last_check": "2026-12-28",
+   "redirect": "",
+   "repair": "none"
+  },
+  {
+   "name": "AI Self-Model Database",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/databases/database.html?db=self-model",
+   "status": "LIVE",
+   "category": "link",
+   "version": "2.0",
+   "last_check": "2026-12-28",
+   "redirect": "",
+   "repair": "none"
+  },
+  {
+   "name": "AI Self-Model Signature Database",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/databases/database.html?db=self-model-signature",
+   "status": "LIVE",
+   "category": "link",
+   "version": "2.0",
+   "last_check": "2026-12-28",
+   "redirect": "",
+   "repair": "none"
+  },
+  {
+   "name": "Automatic Patch + Links Gate Checklist",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/capabilities/wiring/APPLIED-CHECKLIST.txt",
+   "status": "LIVE",
+   "category": "link",
+   "version": "2.0",
+   "last_check": "2026-12-28",
+   "redirect": "",
+   "repair": "none"
+  },
+  {
+   "name": "Brain Preserved Archive 2026-12-28",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/brain/archive-preserved-2026-12-28/HASHES.txt",
+   "status": "LIVE",
+   "category": "link",
+   "version": "2.0",
+   "last_check": "2026-12-28",
+   "redirect": "",
+   "repair": "none"
+  },
+  {
+   "name": "Brain Weekly Pulse 2026-12-28",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/brain/#weekly",
+   "status": "LIVE",
+   "category": "link",
+   "version": "2.0",
+   "last_check": "2026-12-28",
+   "redirect": "",
+   "repair": "none"
+  },
+  {
+   "name": "ELF API (AI-readable)",
+   "url": "https://justinahiggins614-cmyk.github.io/signature-case-advocate/api.json",
+   "status": "LIVE",
+   "category": "link",
+   "version": "2.0",
+   "last_check": "2026-12-28",
+   "redirect": "",
+   "repair": "none"
+  },
+  {
+   "name": "ELF llms.txt (AI-readable)",
+   "url": "https://justinahiggins614-cmyk.github.io/signature-case-advocate/llms.txt",
+   "status": "LIVE",
+   "category": "link",
+   "version": "2.0",
+   "last_check": "2026-12-28",
+   "redirect": "",
+   "repair": "none"
+  },
+  {
+   "name": "ELF 2.0 API (AI-readable)",
+   "url": "https://justinahiggins614-cmyk.github.io/signature-case-advocate/v2/api.json",
+   "status": "LIVE",
+   "category": "link",
+   "version": "2.0",
+   "last_check": "2026-12-28",
+   "redirect": "",
+   "repair": "none"
+  },
+  {
+   "name": "ELF 2.0 llms.txt (AI-readable)",
+   "url": "https://justinahiggins614-cmyk.github.io/signature-case-advocate/v2/llms.txt",
+   "status": "LIVE",
+   "category": "link",
+   "version": "2.0",
+   "last_check": "2026-12-28",
+   "redirect": "",
+   "repair": "none"
+  },
+  {
+   "name": "ELF How To Use Guide",
+   "url": "https://justinahiggins614-cmyk.github.io/signature-case-advocate/how-to-use.txt",
+   "status": "LIVE",
+   "category": "link",
+   "version": "2.0",
+   "last_check": "2026-12-28",
+   "redirect": "",
+   "repair": "none"
+  },
+  {
+   "name": "ELF Accessible Classic",
+   "url": "https://justinahiggins614-cmyk.github.io/signature-case-advocate/accessible.html",
+   "status": "LIVE",
+   "category": "link",
+   "version": "original",
+   "last_check": "2026-12-28",
+   "redirect": "",
+   "repair": "none"
+  },
+  {
+   "name": "ELF 2.0 Accessible",
+   "url": "https://justinahiggins614-cmyk.github.io/signature-case-advocate/v2/accessible.html",
+   "status": "LIVE",
+   "category": "link",
+   "version": "2.0",
+   "last_check": "2026-12-28",
+   "redirect": "",
+   "repair": "none"
+  },
+  {
+   "name": "ELF 2.0 Accessible Text",
+   "url": "https://justinahiggins614-cmyk.github.io/signature-case-advocate/v2/accessible.txt",
+   "status": "LIVE",
+   "category": "link",
+   "version": "2.0",
+   "last_check": "2026-12-28",
+   "redirect": "",
+   "repair": "none"
+  },
+  {
+   "name": "Profession ELFs Accessible Text",
+   "url": "https://justinahiggins614-cmyk.github.io/signature-case-advocate/professions/accessible.txt",
+   "status": "LIVE",
+   "category": "link",
+   "version": "2.0",
+   "last_check": "2026-12-28",
+   "redirect": "",
+   "repair": "none"
+  },
+  {
+   "name": "Signature Universal",
+   "url": "https://justinahiggins614-cmyk.github.io/signature-math/universal/",
+   "status": "LIVE",
+   "category": "link",
+   "version": "2.0",
+   "last_check": "2026-12-28",
+   "redirect": "",
+   "repair": "none"
+  },
+  {
+   "name": "Signature Universal 2.0",
+   "url": "https://justinahiggins614-cmyk.github.io/signature-math/v2/universal/",
+   "status": "LIVE",
+   "category": "link",
+   "version": "2.0",
+   "last_check": "2026-12-28",
+   "redirect": "",
+   "repair": "none"
+  },
+  {
+   "name": "Signature Math API",
+   "url": "https://justinahiggins614-cmyk.github.io/signature-math/api.json",
+   "status": "LIVE",
+   "category": "link",
+   "version": "2.0",
+   "last_check": "2026-12-28",
+   "redirect": "",
+   "repair": "none"
+  },
+  {
+   "name": "Signature Math 2.0 API",
+   "url": "https://justinahiggins614-cmyk.github.io/signature-math/v2/api.json",
+   "status": "LIVE",
+   "category": "link",
+   "version": "2.0",
+   "last_check": "2026-12-28",
+   "redirect": "",
+   "repair": "none"
+  },
+  {
+   "name": "Signature Math llms.txt",
+   "url": "https://justinahiggins614-cmyk.github.io/signature-math/llms.txt",
+   "status": "LIVE",
+   "category": "link",
+   "version": "2.0",
+   "last_check": "2026-12-28",
+   "redirect": "",
+   "repair": "none"
+  },
+  {
+   "name": "Signature Math 2.0 llms.txt",
+   "url": "https://justinahiggins614-cmyk.github.io/signature-math/v2/llms.txt",
+   "status": "LIVE",
+   "category": "link",
+   "version": "2.0",
+   "last_check": "2026-12-28",
+   "redirect": "",
+   "repair": "none"
+  },
+  {
+   "name": "Signature Math sitemap",
+   "url": "https://justinahiggins614-cmyk.github.io/signature-math/sitemap.xml",
+   "status": "LIVE",
+   "category": "link",
+   "version": "2.0",
+   "last_check": "2026-12-28",
+   "redirect": "",
+   "repair": "none"
+  },
+  {
+   "name": "Broad full record",
+   "url": "https://justinahiggins614-cmyk.github.io/signature-math/broad/broad-record.json",
+   "status": "LIVE",
+   "category": "link",
+   "version": "2.0",
+   "last_check": "2026-12-28",
+   "redirect": "",
+   "repair": "none"
+  },
+  {
+   "name": "Signature palette source",
+   "url": "https://justinahiggins614-cmyk.github.io/signature-math/data/palette.json",
+   "status": "LIVE",
+   "category": "link",
+   "version": "2.0",
+   "last_check": "2026-12-28",
+   "redirect": "",
+   "repair": "none"
+  },
+  {
+   "name": "Signature mapping versions",
+   "url": "https://justinahiggins614-cmyk.github.io/signature-math/data/mapping-versions.json",
+   "status": "LIVE",
+   "category": "link",
+   "version": "2.0",
+   "last_check": "2026-12-28",
+   "redirect": "",
+   "repair": "none"
+  },
+  {
+   "name": "Universal encodings data",
+   "url": "https://justinahiggins614-cmyk.github.io/signature-math/data/universal-encodings.json",
+   "status": "LIVE",
+   "category": "link",
+   "version": "2.0",
+   "last_check": "2026-12-28",
+   "redirect": "",
+   "repair": "none"
+  },
+  {
+   "name": "Signature provenance receipt 2026-12-28",
+   "url": "https://justinahiggins614-cmyk.github.io/signature-math/data/provenance-2026-12-28.json",
+   "status": "LIVE",
+   "category": "link",
+   "version": "2.0",
+   "last_check": "2026-12-28",
+   "redirect": "",
+   "repair": "none"
+  },
+  {
+   "name": "Singularity wiring (Signature)",
+   "url": "https://justinahiggins614-cmyk.github.io/signature-math/data/singularity-wiring.json",
+   "status": "LIVE",
+   "category": "link",
+   "version": "2.0",
+   "last_check": "2026-12-28",
+   "redirect": "",
+   "repair": "none"
+  },
+  {
+   "name": "Universal encodings code",
+   "url": "https://justinahiggins614-cmyk.github.io/signature-math/universal/universal.js",
+   "status": "LIVE",
+   "category": "link",
+   "version": "2.0",
+   "last_check": "2026-12-28",
+   "redirect": "",
+   "repair": "none"
+  },
+  {
+   "name": "Signature seed code",
+   "url": "https://justinahiggins614-cmyk.github.io/signature-math/v2/seed.js",
+   "status": "LIVE",
+   "category": "link",
+   "version": "2.0",
+   "last_check": "2026-12-28",
+   "redirect": "",
+   "repair": "none"
+  },
+  {
+   "name": "Universal accessible text",
+   "url": "https://justinahiggins614-cmyk.github.io/signature-math/universal/accessible.txt",
+   "status": "LIVE",
+   "category": "link",
+   "version": "2.0",
+   "last_check": "2026-12-28",
+   "redirect": "",
+   "repair": "none"
+  },
+  {
+   "name": "Universal 2.0 accessible text",
+   "url": "https://justinahiggins614-cmyk.github.io/signature-math/v2/universal/accessible.txt",
+   "status": "LIVE",
+   "category": "link",
+   "version": "2.0",
+   "last_check": "2026-12-28",
+   "redirect": "",
+   "repair": "none"
+  },
+  {
+   "name": "Activation Package JSON",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/activation/activation.json",
+   "status": "LIVE",
+   "category": "link",
+   "version": "2.0",
+   "last_check": "2026-12-28",
+   "redirect": "",
+   "repair": "none"
+  },
+  {
+   "name": "Activation Package Text",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/activation/activation.txt",
+   "status": "LIVE",
+   "category": "link",
+   "version": "2.0",
+   "last_check": "2026-12-28",
+   "redirect": "",
+   "repair": "none"
+  },
+  {
+   "name": "Backup System Database + DB AI",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/databases/database.html?db=backups",
+   "status": "LIVE",
+   "category": "link",
+   "version": "2.0",
+   "last_check": "2026-12-28",
+   "redirect": "",
+   "repair": "none"
+  },
+  {
+   "name": "Backup System Signature Database + DB AI",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/databases/database.html?db=backups-signature",
+   "status": "LIVE",
+   "category": "link",
+   "version": "2.0",
+   "last_check": "2026-12-28",
+   "redirect": "",
+   "repair": "none"
+  },
+  {
+   "name": "Checker Fleet 2.0",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/checker/",
+   "status": "LIVE",
+   "category": "link",
+   "version": "2.0",
+   "last_check": "2026-12-28",
+   "redirect": "",
+   "repair": "none"
+  },
+  {
+   "name": "Checker Fleet Accessible",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/checker/accessible.html",
+   "status": "LIVE",
+   "category": "link",
+   "version": "2.0",
+   "last_check": "2026-12-28",
+   "redirect": "",
+   "repair": "none"
+  },
+  {
+   "name": "Checker Fleet Accessible Text",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/checker/accessible.txt",
+   "status": "LIVE",
+   "category": "link",
+   "version": "2.0",
+   "last_check": "2026-12-28",
+   "redirect": "",
+   "repair": "none"
+  },
+  {
+   "name": "Checker Fleet Database + DB AI",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/databases/database.html?db=checker",
+   "status": "LIVE",
+   "category": "link",
+   "version": "2.0",
+   "last_check": "2026-12-28",
+   "redirect": "",
+   "repair": "none"
+  },
+  {
+   "name": "Checker Fleet Original",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/checker/original.html",
+   "status": "LIVE",
+   "category": "link",
+   "version": "original",
+   "last_check": "2026-12-28",
+   "redirect": "",
+   "repair": "none"
+  },
+  {
+   "name": "Checker Fleet Signature Database + DB AI",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/databases/database.html?db=checker-signature",
+   "status": "LIVE",
+   "category": "link",
+   "version": "2.0",
+   "last_check": "2026-12-28",
+   "redirect": "",
+   "repair": "none"
+  },
+  {
+   "name": "Completion Accessible",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/completion/accessible.html",
+   "status": "LIVE",
+   "category": "link",
+   "version": "2.0",
+   "last_check": "2026-12-28",
+   "redirect": "",
+   "repair": "none"
+  },
+  {
+   "name": "Completion Accessible Text",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/completion/accessible.txt",
+   "status": "LIVE",
+   "category": "link",
+   "version": "2.0",
+   "last_check": "2026-12-28",
+   "redirect": "",
+   "repair": "none"
+  },
+  {
+   "name": "Completion API",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/completion/api.json",
+   "status": "LIVE",
+   "category": "link",
+   "version": "2.0",
+   "last_check": "2026-12-28",
+   "redirect": "",
+   "repair": "none"
+  },
+  {
+   "name": "Completion Audit JSON",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/completion/audit.json",
+   "status": "LIVE",
+   "category": "link",
+   "version": "2.0",
+   "last_check": "2026-12-28",
+   "redirect": "",
+   "repair": "none"
+  },
+  {
+   "name": "Completion Capabilities JSON",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/completion/capabilities.json",
+   "status": "LIVE",
+   "category": "link",
+   "version": "2.0",
+   "last_check": "2026-12-28",
+   "redirect": "",
+   "repair": "none"
+  },
+  {
+   "name": "Completion llms.txt",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/completion/llms.txt",
+   "status": "LIVE",
+   "category": "link",
+   "version": "2.0",
+   "last_check": "2026-12-28",
+   "redirect": "",
+   "repair": "none"
+  },
+  {
+   "name": "Completion Report",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/completion/REPORT.txt",
+   "status": "LIVE",
+   "category": "link",
+   "version": "2.0",
+   "last_check": "2026-12-28",
+   "redirect": "",
+   "repair": "none"
+  },
+  {
+   "name": "ELF Q&A Text",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/qa/elf.txt",
+   "status": "LIVE",
+   "category": "link",
+   "version": "2.0",
+   "last_check": "2026-12-28",
+   "redirect": "",
+   "repair": "none"
+  },
+  {
+   "name": "Q&A Accessible",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/qa/accessible.html",
+   "status": "LIVE",
+   "category": "link",
+   "version": "2.0",
+   "last_check": "2026-12-28",
+   "redirect": "",
+   "repair": "none"
+  },
+  {
+   "name": "Q&A Accessible Text",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/qa/accessible.txt",
+   "status": "LIVE",
+   "category": "link",
+   "version": "2.0",
+   "last_check": "2026-12-28",
+   "redirect": "",
+   "repair": "none"
+  },
+  {
+   "name": "Q&A API",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/qa/api.json",
+   "status": "LIVE",
+   "category": "link",
+   "version": "2.0",
+   "last_check": "2026-12-28",
+   "redirect": "",
+   "repair": "none"
+  },
+  {
+   "name": "Signature Backup System 2.0",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/backups/",
+   "status": "LIVE",
+   "category": "link",
+   "version": "2.0",
+   "last_check": "2026-12-28",
+   "redirect": "",
+   "repair": "none"
+  },
+  {
+   "name": "Signature Backup System Accessible",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/backups/accessible.html",
+   "status": "LIVE",
+   "category": "link",
+   "version": "2.0",
+   "last_check": "2026-12-28",
+   "redirect": "",
+   "repair": "none"
+  },
+  {
+   "name": "Signature Backup System Accessible Text",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/backups/accessible.txt",
+   "status": "LIVE",
+   "category": "link",
+   "version": "2.0",
+   "last_check": "2026-12-28",
+   "redirect": "",
+   "repair": "none"
+  },
+  {
+   "name": "Signature Backup System Original",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/backups/original.html",
+   "status": "LIVE",
+   "category": "link",
+   "version": "original",
+   "last_check": "2026-12-28",
+   "redirect": "",
+   "repair": "none"
+  },
+  {
+   "name": "Signature Seed Specification",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/completion/SIGNATURE-SEED.txt",
+   "status": "LIVE",
+   "category": "link",
+   "version": "2.0",
+   "last_check": "2026-12-28",
+   "redirect": "",
+   "repair": "none"
+  },
+  {
+   "name": "Singularity 2.0 API",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/api.json",
+   "status": "LIVE",
+   "category": "link",
+   "version": "2.0",
+   "last_check": "2026-12-28",
+   "redirect": "",
+   "repair": "none"
+  },
+  {
+   "name": "Singularity 2.0 llms.txt",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/llms.txt",
+   "status": "LIVE",
+   "category": "link",
+   "version": "2.0",
+   "last_check": "2026-12-28",
+   "redirect": "",
+   "repair": "none"
+  },
+  {
+   "name": "Singularity Design Preview",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/design-preview.html",
+   "status": "LIVE",
+   "category": "link",
+   "version": "2.0",
+   "last_check": "2026-12-28",
+   "redirect": "",
+   "repair": "none"
+  },
+  {
+   "name": "Singularity Q&A JSON",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/qa/singularity.json",
+   "status": "LIVE",
+   "category": "link",
+   "version": "2.0",
+   "last_check": "2026-12-28",
+   "redirect": "",
+   "repair": "none"
+  },
+  {
+   "name": "Wiring Manifest JSON",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/capabilities/wiring/wiring-manifest.json",
+   "status": "LIVE",
+   "category": "link",
+   "version": "2.0",
+   "last_check": "2026-12-28",
+   "redirect": "",
+   "repair": "none"
+  },
+  {
+   "name": "Books Library (Books only)",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/library/",
+   "status": "LIVE",
+   "category": "link",
+   "version": "2.0",
+   "last_check": "2026-12-28",
+   "redirect": "",
+   "repair": "none"
+  },
+  {
+   "name": "Signature Library Original",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/library/original.html",
+   "status": "LIVE",
+   "category": "link",
+   "version": "original",
+   "last_check": "2026-12-28",
+   "redirect": "",
+   "repair": "none"
+  },
+  {
+   "name": "Signature Library Accessible",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/library/accessible.html",
+   "status": "LIVE",
+   "category": "link",
+   "version": "2.0",
+   "last_check": "2026-12-28",
+   "redirect": "",
+   "repair": "none"
+  },
+  {
+   "name": "Signature Library Plain Text",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/library/accessible.txt",
+   "status": "LIVE",
+   "category": "link",
+   "version": "2.0",
+   "last_check": "2026-12-28",
+   "redirect": "",
+   "repair": "none"
+  },
+  {
+   "name": "Whole System Book",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/library/books/the-whole-system.html",
+   "status": "LIVE",
+   "category": "link",
+   "version": "2.0",
+   "last_check": "2026-12-28",
+   "redirect": "",
+   "repair": "none"
+  },
+  {
+   "name": "Trajectory Book",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/library/books/trajectory.html",
+   "status": "LIVE",
+   "category": "link",
+   "version": "2.0",
+   "last_check": "2026-12-28",
+   "redirect": "",
+   "repair": "none"
+  },
+  {
+   "name": "Signature Library Database",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/databases/database.html?db=library",
+   "status": "LIVE",
+   "category": "link",
+   "version": "2.0",
+   "last_check": "2026-12-28",
+   "redirect": "",
+   "repair": "none"
+  },
+  {
+   "name": "Signature Library Signature Database",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/databases/database.html?db=library-signature",
+   "status": "LIVE",
+   "category": "link",
+   "version": "2.0",
+   "last_check": "2026-12-28",
+   "redirect": "",
+   "repair": "none"
+  },
+  {
+   "name": "Signature Library JSON",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/library/library.json",
+   "status": "LIVE",
+   "category": "link",
+   "version": "2.0",
+   "last_check": "2026-12-28",
+   "redirect": "",
+   "repair": "none"
+  },
+  {
+   "name": "Singularity Classic Accessible Text",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity/accessible.txt",
+   "status": "LIVE",
+   "category": "link",
+   "version": "original",
+   "last_check": "2026-12-28",
+   "redirect": "",
+   "repair": "none"
+  },
+  {
+   "name": "Math & Science Laws Archive (Math, not legal)",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/laws/",
+   "status": "LIVE",
+   "category": "link",
+   "version": "2.0",
+   "last_check": "2026-12-28",
+   "redirect": "",
+   "repair": "none"
+  },
+  {
+   "name": "Signature Archive of Laws Original",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/laws/original.html",
+   "status": "LIVE",
+   "category": "link",
+   "version": "original",
+   "last_check": "2026-12-28",
+   "redirect": "",
+   "repair": "none"
+  },
+  {
+   "name": "Signature Archive of Laws Accessible",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/laws/accessible.html",
+   "status": "LIVE",
+   "category": "link",
+   "version": "2.0",
+   "last_check": "2026-12-28",
+   "redirect": "",
+   "repair": "none"
+  },
+  {
+   "name": "Signature Archive of Laws Plain Text",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/laws/accessible.txt",
+   "status": "LIVE",
+   "category": "link",
+   "version": "2.0",
+   "last_check": "2026-12-28",
+   "redirect": "",
+   "repair": "none"
+  },
+  {
+   "name": "Laws Database",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/databases/database.html?db=laws",
+   "status": "LIVE",
+   "category": "link",
+   "version": "2.0",
+   "last_check": "2026-12-28",
+   "redirect": "",
+   "repair": "none"
+  },
+  {
+   "name": "Laws Signature Database",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/databases/database.html?db=laws-signature",
+   "status": "LIVE",
+   "category": "link",
+   "version": "2.0",
+   "last_check": "2026-12-28",
+   "redirect": "",
+   "repair": "none"
+  },
+  {
+   "name": "Universal Math Domain",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/universal-math/",
+   "status": "LIVE",
+   "category": "link",
+   "version": "2.0",
+   "last_check": "2026-12-28",
+   "redirect": "",
+   "repair": "none"
+  },
+  {
+   "name": "Universal Math Original",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/universal-math/original.html",
+   "status": "LIVE",
+   "category": "link",
+   "version": "original",
+   "last_check": "2026-12-28",
+   "redirect": "",
+   "repair": "none"
+  },
+  {
+   "name": "Universal Math Accessible",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/universal-math/accessible.html",
+   "status": "LIVE",
+   "category": "link",
+   "version": "2.0",
+   "last_check": "2026-12-28",
+   "redirect": "",
+   "repair": "none"
+  },
+  {
+   "name": "Universal Math Plain Text",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/universal-math/accessible.txt",
+   "status": "LIVE",
+   "category": "link",
+   "version": "2.0",
+   "last_check": "2026-12-28",
+   "redirect": "",
+   "repair": "none"
+  },
+  {
+   "name": "Universal Math Database",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/databases/database.html?db=universal-math",
+   "status": "LIVE",
+   "category": "link",
+   "version": "2.0",
+   "last_check": "2026-12-28",
+   "redirect": "",
+   "repair": "none"
+  },
+  {
+   "name": "Universal Math Signature Database",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/databases/database.html?db=universal-math-signature",
+   "status": "LIVE",
+   "category": "link",
+   "version": "2.0",
+   "last_check": "2026-12-28",
+   "redirect": "",
+   "repair": "none"
+  },
+  {
+   "name": "Laws (Legal) Statutes & Precedents",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/legal-laws/",
+   "status": "LIVE",
+   "category": "link",
+   "version": "2.0",
+   "last_check": "2026-12-28",
+   "redirect": "",
+   "repair": "none"
+  },
+  {
+   "name": "Laws (Legal) Original",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/legal-laws/original.html",
+   "status": "LIVE",
+   "category": "link",
+   "version": "original",
+   "last_check": "2026-12-28",
+   "redirect": "",
+   "repair": "none"
+  },
+  {
+   "name": "Laws (Legal) Accessible txt",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/legal-laws/accessible.txt",
+   "status": "LIVE",
+   "category": "link",
+   "version": "original",
+   "last_check": "2026-12-28",
+   "redirect": "",
+   "repair": "none"
+  },
+  {
+   "name": "Laws (Legal) Database",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/databases/database.html?db=legal-laws",
+   "status": "LIVE",
+   "category": "link",
+   "version": "2.0",
+   "last_check": "2026-12-28",
+   "redirect": "",
+   "repair": "none"
+  },
+  {
+   "name": "Laws (Legal) Signature Database",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/databases/database.html?db=legal-laws-signature",
+   "status": "LIVE",
+   "category": "link",
+   "version": "2.0",
+   "last_check": "2026-12-28",
+   "redirect": "",
+   "repair": "none"
+  },
+  {
+   "name": "Databases & Generators Catalog",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/databases-generators/",
+   "status": "LIVE",
+   "category": "link",
+   "version": "2.0",
+   "last_check": "2026-12-28",
+   "redirect": "",
+   "repair": "none"
+  },
+  {
+   "name": "Databases & Generators Original",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/databases-generators/original.html",
+   "status": "LIVE",
+   "category": "link",
+   "version": "original",
+   "last_check": "2026-12-28",
+   "redirect": "",
+   "repair": "none"
+  },
+  {
+   "name": "Databases & Generators Database",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/databases/database.html?db=databases-generators",
+   "status": "LIVE",
+   "category": "link",
+   "version": "2.0",
+   "last_check": "2026-12-28",
+   "redirect": "",
+   "repair": "none"
+  },
+  {
+   "name": "Non-2.0 Original Classic Links List",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/links/non-2-0.html",
+   "status": "LIVE",
+   "category": "link",
+   "version": "original",
+   "last_check": "2026-12-28",
+   "redirect": "",
+   "repair": "none"
+  },
+  {
+   "name": "Non-2.0 Links Plain txt",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/links/non-2-0.txt",
+   "status": "LIVE",
+   "category": "link",
+   "version": "original",
+   "last_check": "2026-12-28",
+   "redirect": "",
+   "repair": "none"
+  },
+  {
+   "name": "Phone App Links",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/links/phone-apps.html",
+   "status": "LIVE",
+   "category": "link",
+   "version": "app",
+   "last_check": "2026-12-28",
+   "redirect": "",
+   "repair": "none"
+  },
+  {
+   "name": "Phone App Links Plain txt",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/links/phone-apps.txt",
+   "status": "LIVE",
+   "category": "link",
+   "version": "app",
+   "last_check": "2026-12-28",
+   "redirect": "",
+   "repair": "none"
+  },
+  {
+   "name": "Laws (Legal) Phone App Manifest",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/legal-laws/manifest.webmanifest",
+   "status": "LIVE",
+   "category": "link",
+   "version": "app",
+   "last_check": "2026-12-28",
+   "redirect": "",
+   "repair": "none"
+  },
+  {
+   "name": "Databases & Generators Phone App Manifest",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/databases-generators/manifest.webmanifest",
+   "status": "LIVE",
+   "category": "link",
+   "version": "app",
+   "last_check": "2026-12-28",
+   "redirect": "",
+   "repair": "none"
+  },
+  {
+   "name": "Labs 2.0 hub",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/labs/",
+   "status": "LIVE",
+   "category": "link",
+   "version": "app",
+   "last_check": "2026-12-28",
+   "redirect": "",
+   "repair": "none"
+  },
+  {
+   "name": "Labs original",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/labs/original.html",
+   "status": "LIVE",
+   "category": "link",
+   "version": "app",
+   "last_check": "2026-12-28",
+   "redirect": "",
+   "repair": "none"
+  },
+  {
+   "name": "Labs accessible plain text",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/labs/accessible.txt",
+   "status": "LIVE",
+   "category": "link",
+   "version": "app",
+   "last_check": "2026-12-28",
+   "redirect": "",
+   "repair": "none"
+  },
+  {
+   "name": "Programs / Code 2.0 hub",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/programs-code/",
+   "status": "LIVE",
+   "category": "link",
+   "version": "app",
+   "last_check": "2026-12-28",
+   "redirect": "",
+   "repair": "none"
+  },
+  {
+   "name": "Programs / Code original",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/programs-code/original.html",
+   "status": "LIVE",
+   "category": "link",
+   "version": "app",
+   "last_check": "2026-12-28",
+   "redirect": "",
+   "repair": "none"
+  },
+  {
+   "name": "Programs / Code accessible plain text",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/programs-code/accessible.txt",
+   "status": "LIVE",
+   "category": "link",
+   "version": "app",
+   "last_check": "2026-12-28",
+   "redirect": "",
+   "repair": "none"
+  },
+  {
+   "name": "Tools 2.0 hub",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/tools/",
+   "status": "LIVE",
+   "category": "link",
+   "version": "app",
+   "last_check": "2026-12-28",
+   "redirect": "",
+   "repair": "none"
+  },
+  {
+   "name": "Tools original",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/tools/original.html",
+   "status": "LIVE",
+   "category": "link",
+   "version": "app",
+   "last_check": "2026-12-28",
+   "redirect": "",
+   "repair": "none"
+  },
+  {
+   "name": "Tools accessible plain text",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/tools/accessible.txt",
+   "status": "LIVE",
+   "category": "link",
+   "version": "app",
+   "last_check": "2026-12-28",
+   "redirect": "",
+   "repair": "none"
+  },
+  {
+   "name": "Patents / Specks 2.0 hub",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/patents-specks/",
+   "status": "LIVE",
+   "category": "link",
+   "version": "app",
+   "last_check": "2026-12-28",
+   "redirect": "",
+   "repair": "none"
+  },
+  {
+   "name": "Patents / Specks original",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/patents-specks/original.html",
+   "status": "LIVE",
+   "category": "link",
+   "version": "app",
+   "last_check": "2026-12-28",
+   "redirect": "",
+   "repair": "none"
+  },
+  {
+   "name": "Patents / Specks accessible plain text",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/patents-specks/accessible.txt",
+   "status": "LIVE",
+   "category": "link",
+   "version": "app",
+   "last_check": "2026-12-28",
+   "redirect": "",
+   "repair": "none"
+  },
+  {
+   "name": "All Things Map 2.0 hub",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/all-things/",
+   "status": "LIVE",
+   "category": "link",
+   "version": "app",
+   "last_check": "2026-12-28",
+   "redirect": "",
+   "repair": "none"
+  },
+  {
+   "name": "All Things Map original",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/all-things/original.html",
+   "status": "LIVE",
+   "category": "link",
+   "version": "app",
+   "last_check": "2026-12-28",
+   "redirect": "",
+   "repair": "none"
+  },
+  {
+   "name": "All Things Map accessible plain text",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/all-things/accessible.txt",
+   "status": "LIVE",
+   "category": "link",
+   "version": "app",
+   "last_check": "2026-12-28",
+   "redirect": "",
+   "repair": "none"
+  },
+  {
+   "name": "'Merica-L Boundless Ecosystem \u2014 Activation Links List",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/links/merica-l.html",
+   "status": "LIVE",
+   "category": "link",
+   "version": "original",
+   "last_check": "2026-12-28",
+   "redirect": "",
+   "repair": "none"
+  },
+  {
+   "name": "'Merica-L Activation Links plain txt",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/links/merica-l.txt",
+   "status": "LIVE",
+   "category": "link",
+   "version": "original",
+   "last_check": "2026-12-28",
+   "redirect": "",
+   "repair": "none"
+  },
+  {
+   "name": "Official Singularity + Mall Links List",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/links/official.html",
+   "status": "LIVE",
+   "category": "link",
+   "version": "2.0",
+   "last_check": "2026-12-28",
+   "redirect": "",
+   "repair": "none"
+  },
+  {
+   "name": "Official Singularity + Mall Links (plain txt)",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/links/official.txt",
+   "status": "LIVE",
+   "category": "link",
+   "version": "2.0",
+   "last_check": "2026-12-28",
+   "redirect": "",
+   "repair": "none"
+  },
+  {
+   "name": "Generator accessible",
+   "url": "https://justinahiggins614-cmyk.github.io/signature-math/v2/generator/accessible.html",
+   "status": "LIVE",
+   "category": "link",
+   "version": "2.0",
+   "last_check": "2026-12-28",
+   "redirect": "",
+   "repair": "none"
+  },
+  {
+   "name": "AI accessible",
+   "url": "https://justinahiggins614-cmyk.github.io/signature-math/v2/ai/accessible.html",
+   "status": "LIVE",
+   "category": "link",
+   "version": "2.0",
+   "last_check": "2026-12-28",
+   "redirect": "",
+   "repair": "none"
+  },
+  {
+   "name": "Master Links List",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/links/master.html",
+   "status": "LIVE",
+   "category": "link",
+   "version": "2.0",
+   "last_check": "2026-12-28",
+   "redirect": "",
+   "repair": "none"
+  },
+  {
+   "name": "Master Links Plain Txt",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/links/master.txt",
+   "status": "LIVE",
+   "category": "link",
+   "version": "2.0",
+   "last_check": "2026-12-28",
+   "redirect": "",
+   "repair": "none"
+  }
+ ]
+}

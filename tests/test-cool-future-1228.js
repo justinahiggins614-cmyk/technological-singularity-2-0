@@ -27,7 +27,7 @@ for(const p of ['technologies/future.html','technologies/future-original.html'])
 ok(/cool\.html/.test(read('software/index.html'))&&/future\.html/.test(read('technologies/index.html')),'atlas links');
 const dm=json('databases/databases.json');ok(dm.databases.length===41,'27 section databases');
 for(const id of ['cool-programs','future-grade-technology']){const d=dm.databases.find(x=>x.id===id);ok(!!d&&d.ai&&d.phone_app&&d.explorer_original,'db '+id);ok(json('databases/data/'+id+'.json').records.length===220,'db records '+id);}
-const reg=json('capabilities/capabilities.json');ok(reg.capabilities.length===919,'registry 919');
+const reg=json('capabilities/capabilities.json');ok(reg.capabilities.length===925,'registry 925');
 for(const id of ['cool-programs','future-grade-technology','database-cool-programs','database-future-grade-technology'])ok(reg.capabilities.some(c=>c.id===id),'registry '+id);
 const Registry=require(path.join(R,'capabilities/registry.js'));
 const cs=Registry.checksum(reg);ok(cs.total===30&&cs.all_done,'checksum 30/30 '+cs.remaining.join(';'));

@@ -30,7 +30,7 @@ ok(tech.counts.technologies===16&&tech.counts.ways_ai===12&&tech.counts.ways_web
 ok(sw.entries.length===16,'software atlas count');
 ok(read('technologies/atlas.js').includes('logUse')&&read('technologies/index.html').includes('dogfood'),'dogfood demos + usage log');
 const reg=jread('capabilities/capabilities.json');
-ok(reg.capabilities.length===919,'registry total '+reg.capabilities.length);
+ok(reg.capabilities.length===925,'registry total '+reg.capabilities.length);
 ok(reg.capabilities.filter(c=>c.id.startsWith('website-type:')).length===453,'Maker 453 entries / 264 types imported');
 ok(reg.capabilities.filter(c=>c.id.startsWith('elf-profession-')).length===72,'ELF 72 imported');
 ok(reg.capabilities.filter(c=>c.id.startsWith('signature-network:')).length===9,'Signature 9 imported');

@@ -2,7 +2,7 @@
  "name": "Universal Capability Registry \u2014 Singularity 2.0",
  "author": "Anonymous of Peace",
  "free": true,
- "version": "all-things-separation-2026-12-28",
+ "version": "proof-wave-2026-12-28",
  "updated": "2026-12-28",
  "rule": "Static = runs now on Pages. Non-static = backend spec ready, NOT deployed. Package = built, not live. No fake backend, no fake employees.",
  "categories": [
@@ -126,7 +126,10 @@
   "labs_total": 30,
   "programs_code_total": 30,
   "tools_total": 38,
-  "patents_specks_total": 24
+  "patents_specks_total": 24,
+  "proof_center": true,
+  "capability_api": true,
+  "link_health": true
  },
  "capabilities": [
   {
@@ -18358,6 +18361,120 @@
    "upgrade": "cloud spec-ready, NOT deployed; static/local runs now",
    "version": "2026-12-28",
    "provenance": "Justin all-things separation order 2026-12-28; linked not same"
+  },
+  {
+   "id": "proof-center",
+   "name": "System Proof Center",
+   "category": "standards",
+   "description": "Dashboards, status definitions, 21-item acceptance checklist, integration runner.",
+   "inputs": "text",
+   "outputs": "answer/artifact",
+   "invocation": {
+    "type": "link",
+    "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/proof/"
+   },
+   "dependencies": [],
+   "test": "tests/test-proof-wave-1228.js",
+   "status": "live",
+   "runtime": "static",
+   "upgrade": "Backend spec-ready, NOT deployed.",
+   "version": "proof-wave-2026-12-28",
+   "provenance": "Justin Dec 28 AI review, take what works"
+  },
+  {
+   "id": "link-health-center",
+   "name": "Link Health Center",
+   "category": "tool",
+   "description": "Registry URL status, filters, broken report.",
+   "inputs": "text",
+   "outputs": "answer/artifact",
+   "invocation": {
+    "type": "link",
+    "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/links/health.html"
+   },
+   "dependencies": [],
+   "test": "tests/test-proof-wave-1228.js",
+   "status": "live",
+   "runtime": "static",
+   "upgrade": "Backend spec-ready, NOT deployed.",
+   "version": "proof-wave-2026-12-28",
+   "provenance": "Justin Dec 28 AI review, take what works"
+  },
+  {
+   "id": "capability-api",
+   "name": "Universal Capability API",
+   "category": "standards",
+   "description": "Manifest schema for every registry entry.",
+   "inputs": "text",
+   "outputs": "answer/artifact",
+   "invocation": {
+    "type": "link",
+    "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/capabilities/api.json"
+   },
+   "dependencies": [],
+   "test": "tests/test-proof-wave-1228.js",
+   "status": "live",
+   "runtime": "static",
+   "upgrade": "Backend spec-ready, NOT deployed.",
+   "version": "proof-wave-2026-12-28",
+   "provenance": "Justin Dec 28 AI review, take what works"
+  },
+  {
+   "id": "ai-capability-inspector",
+   "name": "AI Capability Inspector",
+   "category": "AI",
+   "description": "Model answering, databases/tools, unavailable named.",
+   "inputs": "text",
+   "outputs": "answer/artifact",
+   "invocation": {
+    "type": "link",
+    "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/proof/#inspector"
+   },
+   "dependencies": [],
+   "test": "tests/test-proof-wave-1228.js",
+   "status": "live",
+   "runtime": "static",
+   "upgrade": "Backend spec-ready, NOT deployed.",
+   "version": "proof-wave-2026-12-28",
+   "provenance": "Justin Dec 28 AI review, take what works"
+  },
+  {
+   "id": "signature-verification-engine",
+   "name": "Signature Verification Engine",
+   "category": "science",
+   "description": "Canonical grid compare, coordinates, measurements, test vectors.",
+   "inputs": "text",
+   "outputs": "answer/artifact",
+   "invocation": {
+    "type": "link",
+    "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/proof/#verify"
+   },
+   "dependencies": [],
+   "test": "tests/test-proof-wave-1228.js",
+   "status": "live",
+   "runtime": "static",
+   "upgrade": "Backend spec-ready, NOT deployed.",
+   "version": "proof-wave-2026-12-28",
+   "provenance": "Justin Dec 28 AI review, take what works"
+  },
+  {
+   "id": "upgrade-proposal-center",
+   "name": "Upgrade Proposal Center",
+   "category": "standards",
+   "description": "20 self-improvement engines, proposals, approval gate.",
+   "inputs": "text",
+   "outputs": "answer/artifact",
+   "invocation": {
+    "type": "link",
+    "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/upgrades/proposals/"
+   },
+   "dependencies": [],
+   "test": "tests/test-proof-wave-1228.js",
+   "status": "live",
+   "runtime": "static",
+   "upgrade": "Backend spec-ready, NOT deployed.",
+   "version": "proof-wave-2026-12-28",
+   "provenance": "Justin Dec 28 AI review, take what works"
   }
  ]
 }

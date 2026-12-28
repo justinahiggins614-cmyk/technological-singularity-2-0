@@ -58,7 +58,7 @@ ok(read('agents/agent.html').includes('databases/database.html?db=agent:'), 'eve
 ok(read('index.html').includes('databases/') && read('options.html').includes('databases/'), 'homepage + options link databases');
 ok(read('abilities.js').includes("'owndb'") && read('abilities.js').includes('databases/databases.json'), 'solver databases route');
 const reg = jread('capabilities/capabilities.json');
-ok(reg.capabilities.length === 904, 'registry 919 capabilities');
+ok(reg.capabilities.length === 925, 'registry 925 capabilities');
 for (const id of ['databases-hub', 'database-ai', 'database-2-0-explorer', 'database-jobs', 'database-nothing']) {
   ok(reg.capabilities.some(c => c.id === id && c.runtime === 'static' && /NOT deployed/.test(c.upgrade)), 'registry ' + id);
 }

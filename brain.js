@@ -3014,7 +3014,7 @@
       return 'World War II ended in 1945: Germany surrendered in May 1945 (V-E Day, May 8), and Japan formally surrendered on September 2, 1945 (V-J Day), which is the date usually given for the end of the war.';
     }
     if (/\bworld war (i|1|one)\b|\bwwi\b|\bww1\b/.test(t) && /\b(end|ended|finish|over)\b/.test(t)) {
-      return 'World War I ended with the armistice of November 11, 1918 (the Treaty of Versailles followed in 1919).';
+      return 'World War I ended with the armistice of November 11, 1918 (the Treaty of Versailles followed in 1925).';
     }
     /* 00:12 history-year family: what year/when did X, curated facts */
     if (/\b(what year|when|what date|in what year)\b/.test(t)) {
