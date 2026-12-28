@@ -165,6 +165,31 @@ job.tasks.map(function(t){return '<li>'+esc(t)+'</li>';}).join('')+'</ul>'+
 '<button id="resDownload" class="alt" type="button" disabled>Download packet (.txt)</button>'+
 '<button id="resCopy" class="alt" type="button" disabled>Copy packet</button></p>'+
 '<pre id="resOut" hidden aria-live="polite"></pre></section>'+
+'<section class="card" aria-label="DIY versus pro readiness check"><h2>Before you start: DIY or pro?</h2>'+
+'<p class="muted">Give: the task, danger/license/permit answers, your skill, tools, time and costs. Get: a verdict (danger, license and permit override the score), readiness score and DIY-vs-pro cost math. Your answers only, on this device; a planning aid — verify license/permit requirements officially.</p>'+
+'<label>Task<input id="diyTask" placeholder="e.g. Replace kitchen faucet"></label>'+
+'<label><input id="diyDanger" type="checkbox" style="width:auto"> Danger right now (gas/fire/flood/live power/injury risk)</label><br>'+
+'<div class="calcgrid">'+
+'<label>License needed?<select id="diyLicense">'+
+[['unknown','Unknown — not checked'],['not-needed','Not needed (verified)'],['needed-not-obtained','Needed — I do not have it'],['needed-obtained','Needed — pro has it']]
+.map(function(v){return '<option value="'+v[0]+'">'+v[1]+'</option>';}).join('')+'</select></label>'+
+'<label>Permit needed?<select id="diyPermit">'+
+[['unknown','Unknown — not checked'],['not-needed','Not needed (verified)'],['needed-obtained','Needed — obtained'],['needed-not-obtained','Needed — not obtained']]
+.map(function(v){return '<option value="'+v[0]+'">'+v[1]+'</option>';}).join('')+'</select></label>'+
+'<label>Your skill (1-5)<input id="diySkill" type="number" min="1" max="5" step="1" value="2"></label>'+
+'<label>Tools on hand (%)<input id="diyTools" type="number" min="0" max="100" step="any" value="50"></label>'+
+'<label>Estimated hours<input id="diyEst" type="number" min="0" step="any" value="0"></label>'+
+'<label>Hours you have<input id="diyAvail" type="number" min="0" step="any" value="0"></label>'+
+'<label>DIY parts ($)<input id="diyParts" type="number" min="0" step="any" value="0"></label>'+
+'<label>DIY tools/rental ($)<input id="diyToolCost" type="number" min="0" step="any" value="0"></label>'+
+'<label>Pro quote if you have one ($)<input id="diyPro" type="number" min="0" step="any" value="0"></label></div>'+
+'<label><input id="diyDone" type="checkbox" style="width:auto"> I have done this before</label><br>'+
+'<label><input id="diyHelper" type="checkbox" style="width:auto"> I have a helper</label><br>'+
+'<label><input id="diyReversible" type="checkbox" style="width:auto"> Easily reversible if it goes wrong</label><br>'+
+'<p><button id="diyBtn" type="button">Check readiness</button>'+
+'<button id="diyDownload" class="alt" type="button" disabled>Download check (.txt)</button>'+
+'<button id="diyCopy" class="alt" type="button" disabled>Copy check</button></p>'+
+'<pre id="diyOut" hidden aria-live="polite"></pre></section>'+
 '<section class="card"><h2>'+esc(calc.label)+'</h2><p class="muted">Real math, your numbers. Nothing is sent anywhere.</p>'+
 '<div class="calcgrid">'+calc.fields.map(function(f){return '<label>'+esc(f[1])+'<input data-k="'+f[0]+'" type="number" step="any" value="'+f[2]+'"></label>';}).join('')+'</div>'+
 '<p><button id="calcBtn" type="button">Calculate</button></p><div id="calcOut" aria-live="polite"></div></section>'+
@@ -379,6 +404,20 @@ document.getElementById('resBtn').onclick=function(){
  document.getElementById('resCopy').disabled=false;};
 document.getElementById('resDownload').onclick=function(){if(lastRes)download(job.id+'-resolution-packet.txt',lastRes);};
 document.getElementById('resCopy').onclick=function(){if(lastRes)copyText(lastRes);};
+var lastDiy='';
+document.getElementById('diyBtn').onclick=function(){
+ function v(id){return document.getElementById(id).value;}
+ function c(id){return document.getElementById(id).checked;}
+ lastDiy=C.assessReadiness(job,{ task:v('diyTask'), dangerNow:c('diyDanger'),
+  license:v('diyLicense'), permit:v('diyPermit'), skill:v('diySkill'),
+  toolsPercent:v('diyTools'), estHours:v('diyEst'), hoursAvailable:v('diyAvail'),
+  diyParts:v('diyParts'), diyTools:v('diyToolCost'), proQuote:v('diyPro'),
+  doneBefore:c('diyDone'), helper:c('diyHelper'), reversible:c('diyReversible') }).text;
+ var o=document.getElementById('diyOut');o.hidden=false;o.textContent=lastDiy;
+ document.getElementById('diyDownload').disabled=false;
+ document.getElementById('diyCopy').disabled=false;};
+document.getElementById('diyDownload').onclick=function(){if(lastDiy)download(job.id+'-diy-readiness.txt',lastDiy);};
+document.getElementById('diyCopy').onclick=function(){if(lastDiy)copyText(lastDiy);};
 var lastSet=null;
 document.getElementById('setBtn').onclick=function(){lastSet=C.completeSet(D,job);
  var o=document.getElementById('setOut');o.hidden=false;o.textContent=lastSet.text;

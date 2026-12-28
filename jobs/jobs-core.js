@@ -1206,6 +1206,103 @@
       evidence:evidence, evidenceDone:evidenceDone, writtenContact:written,
       draft:draft.join('\n'), flags:flags, text:L.join('\n') };
   }
+  /* Hourly 2026-12-28 17:12: DIY-vs-pro readiness check. The guided
+     fix says how; quotes/tracker/aftercare/resolution cover after a
+     pro is hired. The missing front stage is whether to start at all:
+     danger, license and permit overrides first (they beat any score),
+     then a readiness score from the user's own skill/tools/time, and
+     DIY-vs-pro cost math from user-entered numbers only. Planning aid
+     only — no license/permit rule, price or safety outcome is claimed;
+     verify requirements with the official source. */
+  var READINESS_STATES=['not-needed','unknown','needed-obtained','needed-not-obtained'];
+  function assessReadiness(job, input){
+    input=input||{};
+    var task=clip(input.task,300);
+    var dangerNow=!!input.dangerNow;
+    var license=READINESS_STATES.indexOf(input.license)>=0?input.license:'unknown';
+    var permit=READINESS_STATES.indexOf(input.permit)>=0?input.permit:'unknown';
+    var skill=Math.max(1,Math.min(5,Math.round(qnum(input.skill)||1)));
+    var doneBefore=!!input.doneBefore;
+    var toolsPct=Math.max(0,Math.min(100,qnum(input.toolsPercent)));
+    var estHours=qnum(input.estHours,10000);
+    var hoursAvail=qnum(input.hoursAvailable,10000);
+    var helper=!!input.helper;
+    var reversible=!!input.reversible;
+    var parts=qnum(input.diyParts), toolCost=qnum(input.diyTools);
+    var diyTotal=num(parts+toolCost);
+    var proQuote=qnum(input.proQuote);
+    var savings=proQuote>0?num(proQuote-diyTotal):null;
+    var savingsPerHour=(savings!=null&&estHours>0)?num(savings/estHours):null;
+    var timeRatio=estHours>0?hoursAvail/estHours:null;
+    var score=Math.round(skill/5*25+(doneBefore?15:0)+toolsPct/100*20+
+      (timeRatio==null?0:Math.min(1,timeRatio)*15)+(helper?10:0)+(reversible?15:0));
+    var verdict, verdictWhy;
+    if(dangerNow){ verdict='STOP — danger now';
+      verdictWhy='Danger beats every score: emergency services / licensed pro first, do not start.'; }
+    else if(license==='needed-not-obtained'||license==='needed-obtained'){
+      verdict='LICENSED PRO — license required as you entered it';
+      verdictWhy='You entered that this work needs a license; a licensed pro does it, this page helps you prepare, compare quotes and track it.'; }
+    else if(permit==='needed-not-obtained'){ verdict='PERMIT FIRST — do not start yet';
+      verdictWhy='You entered a permit is needed and not obtained; get it (or hire a pro who pulls it) before starting.'; }
+    else if(license==='unknown'||permit==='unknown'){ verdict='CHECK FIRST — license/permit unknown';
+      verdictWhy='Verify license and permit requirements with the official source (city/county/state) before starting; unknown is not the same as not needed.'; }
+    else if(score>=75&&timeRatio!=null&&timeRatio>=1){ verdict='DIY READY — with the guided plan';
+      verdictWhy='Your entered skill, tools and time clear the bar; still work the guided plan and stop conditions below.'; }
+    else if(score>=50){ verdict='DIY WITH CAUTION — close the gaps first';
+      verdictWhy='Partway ready: close the flagged gaps (tools, time, helper, practice step) before starting, or bring in a pro for the hard part.'; }
+    else { verdict='PRO RECOMMENDED — readiness is low';
+      verdictWhy='Your entered skill/tools/time are well under the job; a pro, or learning on a smaller practice job first, is the safer spend.'; }
+    var flags=[];
+    if(!task) flags.push('no task written yet — one plain sentence: what exactly will be done');
+    if(skill<=2) flags.push('skill '+skill+'/5 — first attempts belong on small, reversible practice work, not the real thing');
+    if(!doneBefore) flags.push('never done this before — watch/read the full method first and plan a test step');
+    if(toolsPct<100) flags.push('tools '+toolsPct+'% on hand — list the missing tools; borrowing/renting counts, improvising safety tools does not');
+    if(estHours<=0) flags.push('no time estimate entered — estimate honestly, then double it for a first attempt');
+    else if(hoursAvail<estHours) flags.push('time short: '+hoursAvail+'h available vs '+estHours+'h estimated — rushing is how injuries and rework happen; split it or reschedule');
+    if(!helper) flags.push('no helper — heavy, high, live-system or two-person steps need a second person or a pro');
+    if(!reversible) flags.push('not easily reversible — a mistake cannot just be undone; photograph everything and consider a pro for the irreversible step');
+    if(proQuote>0&&diyTotal>=proQuote) flags.push('DIY cost '+money(diyTotal)+' is not under the pro quote '+money(proQuote)+' you entered — DIY only wins here if learning it is the point');
+    if(savingsPerHour!=null&&savingsPerHour>0&&savingsPerHour<10)
+      flags.push('savings work out to '+money(savingsPerHour)+'/hour of your time — decide if that trade is worth it');
+    if(license==='unknown') flags.push('license requirement unknown — verify officially; some work is licensed-only by law');
+    if(permit==='unknown') flags.push('permit requirement unknown — verify officially before starting; unpermitted work can mean fines and tear-out');
+    var L=[job.title+' — DIY-vs-PRO READINESS CHECK (your answers, built on this device)',
+      'Free to use. No fake employees. Planning aid only: no license/permit',
+      'rule, price or safety outcome is claimed — verify requirements with',
+      'the official source. Danger, license and permit answers override','the score.','',
+      'TASK: '+(task||'not written yet'),
+      'VERDICT: '+verdict,
+      'WHY: '+verdictWhy,
+      'READINESS SCORE: '+score+'/100 (skill '+skill+'/5'+(doneBefore?', done before':', never done')+
+        ', tools '+toolsPct+'%, time '+(timeRatio==null?'not estimated':hoursAvail+'h for ~'+estHours+'h')+
+        (helper?', helper yes':', no helper')+(reversible?', reversible':', not easily reversible')+')',
+      'LICENSE (as you entered): '+license+' · PERMIT (as you entered): '+permit,
+      'COSTS (your numbers only): DIY parts '+money(parts)+' + tools/rental '+money(toolCost)+
+        ' = '+money(diyTotal)+(proQuote>0?' · pro quote entered '+money(proQuote)+
+        ' · difference '+money(savings)+(savingsPerHour==null?'':' ('+money(savingsPerHour)+'/hour of DIY time)'):' · no pro quote entered'),'',
+      'BEFORE STARTING (any verdict)',
+      '  [ ] '+safetyFor(job),
+      '  [ ] License/permit verified with the official source, not guessed',
+      '  [ ] Photo/video record of how it looks now (intake on this page)',
+      '  [ ] Tools and parts actually on hand, safety gear included',
+      '  [ ] Shutoffs/rollback known and tested before opening anything',
+      '  [ ] Time block with margin; someone knows you are doing this','',
+      'STOP AND ESCALATE IF',
+      '  - Danger appears or grows (gas, fire, flood, live power, collapse, injury): emergency services first',
+      '  - You find work that needs a license/permit you do not have',
+      '  - The job is bigger, deeper or different than the plan assumed',
+      '  - The fix fails twice, or damage/cost starts spreading',''];
+    if(flags.length){ L.push('FLAGS'); flags.forEach(function(f){ L.push('  ! '+f); }); L.push(''); }
+    L.push('Next on this page: guided fix plan (how), written-quote comparator',
+      '(pro prices), job tracker, aftercare planner, resolution packet.',
+      'By Anonymous of Peace.');
+    return { task:task, dangerNow:dangerNow, license:license, permit:permit,
+      skill:skill, doneBefore:doneBefore, toolsPercent:toolsPct,
+      estHours:estHours, hoursAvailable:hoursAvail, helper:helper,
+      reversible:reversible, diyTotal:diyTotal, proQuote:proQuote,
+      savings:savings, savingsPerHour:savingsPerHour, score:score,
+      verdict:verdict, flags:flags, text:L.join('\n') };
+  }
   var api = { expand: expand, byId: byId, search: search, CALCS: CALCS, calc: calc, money: money,
     hashId: hashId, checklist: checklist, orgPlan: orgPlan, specSheet: specSheet, makeNeed: makeNeed,
     serviceFor: serviceFor, safetyFor: safetyFor, symptomsFor: symptomsFor, guidedFix: guidedFix,
@@ -1218,7 +1315,8 @@
     importCase: importCase, importCases: importCases, handoffPacket: handoffPacket,
     normalizeQuote: normalizeQuote, compareQuotes: compareQuotes, trackJob: trackJob,
     planAftercare: planAftercare, resolveProblem: resolveProblem,
-    RESOLUTION_STAGES: RESOLUTION_STAGES };
+    RESOLUTION_STAGES: RESOLUTION_STAGES, assessReadiness: assessReadiness,
+    READINESS_STATES: READINESS_STATES };
   g.JobsCore = api;
   if (typeof module !== 'undefined' && module.exports) module.exports = api;
 })(typeof window !== 'undefined' ? window : globalThis);
