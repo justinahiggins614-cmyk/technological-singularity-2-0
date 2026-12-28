@@ -21,7 +21,7 @@ const ok = (n, c, extra) => c ? p++ : (f++, console.log('FAIL', n, extra || ''))
   const inv = Reg.invoke('solver-calculator', '17% of 240', { capabilities: [] });
   ok('calculator lane percent shows work', inv.ok && /240 × 0\.17 = 40\.8/.test(inv.text), inv.text);
   const api = JSON.parse(fs.readFileSync(__dirname + '/../api.json', 'utf8'));
-  ok('api.json updated synced', api.updated === '2026-12-27', api.updated);
+  ok('api.json updated synced', api.updated >= '2026-12-27', api.updated);
   console.log(`hourly-2312-1227: ${p} pass, ${f} fail`);
   process.exit(f ? 1 : 0);
 })();

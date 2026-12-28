@@ -85,7 +85,7 @@ for (const p of ['index.html', 'options.html', 'mall/index.html', 'llms.txt', 'a
   ok(read(p).includes('jobs/'), 'jobs linked from ' + p);
 const api = JSON.parse(read('api.json'));
 ok(api.jobs && api.jobs.job_websites === D.total && /jobs\/$/.test(api.jobs.url), 'api.json jobs entry matches data');
-ok(read('sw.js').includes('2.0.20') && read('sw.js').includes('./jobs/index.html'), 'SW bumped + jobs assets');
+ok(read('sw.js').includes('2.0.21') && read('sw.js').includes('./jobs/index.html'), 'SW bumped + jobs assets');
 ok(fs.existsSync(path.join(root, 'jobs/accessible.html')) && fs.existsSync(path.join(root, 'jobs/accessible.txt')), 'accessible html+txt');
 for (const f of D.fields) {
   const slug = f.toLowerCase().replace(/[^a-z0-9]+/g, '-').replace(/^-|-$/g, '');

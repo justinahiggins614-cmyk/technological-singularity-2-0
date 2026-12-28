@@ -36,5 +36,6 @@ ok(/Brain contains ALL/.test(bp)&&/Tracks/.test(bp)&&/Monitors/.test(bp)&&/Think
 ok(/Brain made of data/.test(bp)&&/datagraph/.test(bp)&&/Download graph data/.test(bp),'data graph');
 ok(/health check/i.test(bp)&&/snapshot/i.test(bp)&&/Forget learning log/.test(bp),'monitor/snapshot/forget');
 ok(!/conscious|self-aware/i.test(bp.replace('No consciousness or self-awareness claim is made','')),'no consciousness claim');
+ok(/Knowledge graph that thinks/.test(bp)&&/kginsights/.test(bp)&&/Grow graph/.test(bp),'knowledge graph thinks');
 console.log(`brain-upgrades: ${pass}/${pass+fail} pass`);
 process.exit(fail?1:0);

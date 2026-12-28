@@ -642,6 +642,15 @@
     "name": "AI Brain Database",
     "manifest": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/databases/manifest-brain.webmanifest",
     "manifest_original": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/databases/manifest-brain-original.webmanifest"
+   },
+   "network": {
+    "registry_capability": "database-brain",
+    "singularity_solver": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/",
+    "works_with": [
+     "capabilities",
+     "brain",
+     "boundless-upgrades"
+    ]
    }
   },
   {
@@ -662,6 +671,15 @@
     "name": "Boundless Upgrades Database",
     "manifest": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/databases/manifest-boundless-upgrades.webmanifest",
     "manifest_original": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/databases/manifest-boundless-upgrades-original.webmanifest"
+   },
+   "network": {
+    "registry_capability": "database-boundless-upgrades",
+    "singularity_solver": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/",
+    "works_with": [
+     "capabilities",
+     "brain",
+     "boundless-upgrades"
+    ]
    }
   }
  ],
