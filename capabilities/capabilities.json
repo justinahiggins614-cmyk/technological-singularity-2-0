@@ -1,5 +1,5 @@
 {
- "name": "Universal Capability Registry \u2014 Singularity 2.0",
+ "name": "Universal Capability Registry — Singularity 2.0",
  "author": "Anonymous of Peace",
  "free": true,
  "version": "wave1-2026-12-27",
@@ -33,7 +33,14 @@
   "activation": true,
   "original_and_2_0": true,
   "phone_app": true,
-  "note": "jobs_total = 1,858 directory + computer-chip-maker + nothing-maker product pages"
+  "note": "jobs_total = 1,858 directory + computer-chip-maker + nothing-maker product pages",
+  "databases_total": 13,
+  "per_service_databases": 1908,
+  "database_ai": true,
+  "database_2_0": true,
+  "networked": true,
+  "phone_app_linked": true,
+  "databases_updated": "2026-12-27"
  },
  "capabilities": [
   {
@@ -138,7 +145,7 @@
   },
   {
    "id": "jobs-services",
-   "name": "Jobs services \u2014 1,858 occupations",
+   "name": "Jobs services — 1,858 occupations",
    "category": "service",
    "description": "Every occupation a service the program does (guided fix, image/video chat, calculator, generator) or product website. Free, no fake employees.",
    "inputs": "text",
@@ -300,7 +307,7 @@
    "id": "acceptance-demo",
    "name": "Signature-to-Boundless acceptance demo",
    "category": "lab",
-   "description": "One request \u2192 spec \u2192 seed verify \u2192 registry \u2192 build \u2192 tests \u2192 repair \u2192 ZIP \u2192 register \u2192 reuse, execution record shown.",
+   "description": "One request → spec → seed verify → registry → build → tests → repair → ZIP → register → reuse, execution record shown.",
    "inputs": "text",
    "outputs": "answer/artifact",
    "invocation": {
@@ -1258,9 +1265,9 @@
   },
   {
    "id": "container-signature-case-advocate",
-   "name": "ELF 2.0 \u2014 Empire (Pre) Law Firm",
+   "name": "ELF 2.0 — Empire (Pre) Law Firm",
    "category": "website-type",
-   "description": "The Legal AIDS AI \u2014 legal-only, Recognize / Verify / Document / Communicate / Resolve. Separate system, linked in, never mixed.",
+   "description": "The Legal AIDS AI — legal-only, Recognize / Verify / Document / Communicate / Resolve. Separate system, linked in, never mixed.",
    "inputs": "text",
    "outputs": "answer/artifact",
    "invocation": {
@@ -1280,7 +1287,7 @@
    "id": "container-technological-singularity-2-0",
    "name": "Singularity 2.0",
    "category": "website-type",
-   "description": "The ecosystem center \u2014 chat-first AI secretary. You ask. It builds.",
+   "description": "The ecosystem center — chat-first AI secretary. You ask. It builds.",
    "inputs": "text",
    "outputs": "answer/artifact",
    "invocation": {
@@ -1300,7 +1307,7 @@
    "id": "container-signature-anything-maker-2-0",
    "name": "Signature Anything Maker 2.0",
    "category": "website-type",
-   "description": "The standalone website builder and Muse's website standard \u2014 design system, templates, 3,440 build skills, router pulls what a build needs.",
+   "description": "The standalone website builder and Muse's website standard — design system, templates, 3,440 build skills, router pulls what a build needs.",
    "inputs": "text",
    "outputs": "answer/artifact",
    "invocation": {
@@ -1340,7 +1347,7 @@
    "id": "container-signature-math",
    "name": "Signature Math",
    "category": "tool",
-   "description": "Mathematics, equations, and the Signature math seed \u2014 solve, explore, and generate math.",
+   "description": "Mathematics, equations, and the Signature math seed — solve, explore, and generate math.",
    "inputs": "text",
    "outputs": "answer/artifact",
    "invocation": {
@@ -1360,7 +1367,7 @@
    "id": "container-jah-calculator",
    "name": "Signature Universal Paradox Immune Calculator",
    "category": "tool",
-   "description": "The universal calculator \u2014 paradox-immune calculation for anything that can be calculated.",
+   "description": "The universal calculator — paradox-immune calculation for anything that can be calculated.",
    "inputs": "text",
    "outputs": "answer/artifact",
    "invocation": {
@@ -1380,7 +1387,7 @@
    "id": "container-jah-dictionary",
    "name": "The Signature Dictionary",
    "category": "data",
-   "description": "The official Signature Dictionary \u2014 words, meanings, pronunciation, and definitions.",
+   "description": "The official Signature Dictionary — words, meanings, pronunciation, and definitions.",
    "inputs": "text",
    "outputs": "answer/artifact",
    "invocation": {
@@ -1400,7 +1407,7 @@
    "id": "container-jah-wiki",
    "name": "JAH Wiki",
    "category": "data",
-   "description": "The encyclopedia over all network data \u2014 every topic, organized and readable.",
+   "description": "The encyclopedia over all network data — every topic, organized and readable.",
    "inputs": "text",
    "outputs": "answer/artifact",
    "invocation": {
@@ -1420,7 +1427,7 @@
    "id": "container-jah-n-wiki-leaks",
    "name": "JAH-N Wiki Leaks",
    "category": "standards",
-   "description": "Classified-dossier style partner site \u2014 the patent-making governance leaking its own files, ID-coded and stamped.",
+   "description": "Classified-dossier style partner site — the patent-making governance leaking its own files, ID-coded and stamped.",
    "inputs": "text",
    "outputs": "answer/artifact",
    "invocation": {
@@ -1440,7 +1447,7 @@
    "id": "container-signature-llama",
    "name": "Signature Llama: The Fully Cyber Utilizable AI",
    "category": "AI",
-   "description": "Signature Llama \u2014 the chat engine that runs on every site in the network.",
+   "description": "Signature Llama — the chat engine that runs on every site in the network.",
    "inputs": "text",
    "outputs": "answer/artifact",
    "invocation": {
@@ -1460,7 +1467,7 @@
    "id": "container-jah-ai-models",
    "name": "The Signature AI Phone Book",
    "category": "AI",
-   "description": "The canonical AI identity source \u2014 every AI in the network, listed and reachable.",
+   "description": "The canonical AI identity source — every AI in the network, listed and reachable.",
    "inputs": "text",
    "outputs": "answer/artifact",
    "invocation": {
@@ -1500,7 +1507,7 @@
    "id": "container-signature-one-archive",
    "name": "Signature Spec Catalog Pending Patents",
    "category": "standards",
-   "description": "Original JAH-SPEC draft specs, draft ready to file \u2014 the Anonymous of Peace original version of each harvested patent.",
+   "description": "Original JAH-SPEC draft specs, draft ready to file — the Anonymous of Peace original version of each harvested patent.",
    "inputs": "text",
    "outputs": "answer/artifact",
    "invocation": {
@@ -1520,7 +1527,7 @@
    "id": "container-jah-computer-systems",
    "name": "The Signature PC System Depository",
    "category": "data",
-   "description": "Computer systems depository \u2014 machines, builds, and system records.",
+   "description": "Computer systems depository — machines, builds, and system records.",
    "inputs": "text",
    "outputs": "answer/artifact",
    "invocation": {
@@ -1540,7 +1547,7 @@
    "id": "container-signature-books",
    "name": "The Signature Book Depository",
    "category": "app",
-   "description": "The book depository \u2014 books collected, cataloged, and readable.",
+   "description": "The book depository — books collected, cataloged, and readable.",
    "inputs": "text",
    "outputs": "answer/artifact",
    "invocation": {
@@ -1560,7 +1567,7 @@
    "id": "container-signature-comics",
    "name": "The Signature Comic Store",
    "category": "app",
-   "description": "The comic store \u2014 comics cataloged and showcased, free to use.",
+   "description": "The comic store — comics cataloged and showcased, free to use.",
    "inputs": "text",
    "outputs": "answer/artifact",
    "invocation": {
@@ -1580,7 +1587,7 @@
    "id": "container-signature-newspapers",
    "name": "The Signature Global Newspaper Archive",
    "category": "app",
-   "description": "Real news only \u2014 provable system news and public world records, archived by edition.",
+   "description": "Real news only — provable system news and public world records, archived by edition.",
    "inputs": "text",
    "outputs": "answer/artifact",
    "invocation": {
@@ -1600,7 +1607,7 @@
    "id": "container-signature-backend",
    "name": "The Signature AI Mix and Match Generator",
    "category": "AI",
-   "description": "Mix and match AI parts \u2014 combine engines, tools, and generators into new AIs.",
+   "description": "Mix and match AI parts — combine engines, tools, and generators into new AIs.",
    "inputs": "text",
    "outputs": "answer/artifact",
    "invocation": {
@@ -1620,7 +1627,7 @@
    "id": "container-signature-boundless-generators",
    "name": "The Signature Boundless Generator Archive",
    "category": "generator",
-   "description": "The boundless generator archive \u2014 over a million generated outputs recorded by 2026-11-10, and counting.",
+   "description": "The boundless generator archive — over a million generated outputs recorded by 2026-11-10, and counting.",
    "inputs": "text",
    "outputs": "answer/artifact",
    "invocation": {
@@ -1640,7 +1647,7 @@
    "id": "container-signature-ai-mixlab",
    "name": "The Signature AI Mix Lab",
    "category": "lab",
-   "description": "The AI mix lab \u2014 experiment with AI combinations in the lab.",
+   "description": "The AI mix lab — experiment with AI combinations in the lab.",
    "inputs": "text",
    "outputs": "answer/artifact",
    "invocation": {
@@ -1660,7 +1667,7 @@
    "id": "container-signature-ai-olypics",
    "name": "AI Olympics",
    "category": "AI",
-   "description": "AI Olympics \u2014 AIs compete, benchmark, and medal on real tasks.",
+   "description": "AI Olympics — AIs compete, benchmark, and medal on real tasks.",
    "inputs": "text",
    "outputs": "answer/artifact",
    "invocation": {
@@ -1680,7 +1687,7 @@
    "id": "container-signature-chip-maker",
    "name": "The Signature Computer Chip Maker and Archive",
    "category": "data",
-   "description": "Chip maker and archive \u2014 real public chips stored as reference, Signature chips generated.",
+   "description": "Chip maker and archive — real public chips stored as reference, Signature chips generated.",
    "inputs": "text",
    "outputs": "answer/artifact",
    "invocation": {
@@ -1700,7 +1707,7 @@
    "id": "container-signature-app-archive",
    "name": "The Signature App Archive",
    "category": "data",
-   "description": "The app archive \u2014 generated apps cataloged and searchable (count in the archive catalog).",
+   "description": "The app archive — generated apps cataloged and searchable (count in the archive catalog).",
    "inputs": "text",
    "outputs": "answer/artifact",
    "invocation": {
@@ -1720,7 +1727,7 @@
    "id": "container-signature-ai-robot-matcher",
    "name": "The Signature AI to Robot Matcher",
    "category": "AI",
-   "description": "Match an AI to a robot body \u2014 the right brain for the right machine.",
+   "description": "Match an AI to a robot body — the right brain for the right machine.",
    "inputs": "text",
    "outputs": "answer/artifact",
    "invocation": {
@@ -1740,7 +1747,7 @@
    "id": "container-signature-experiment-solver",
    "name": "The Signature Experiment Solver",
    "category": "lab",
-   "description": "Solve experiments \u2014 design, simulate, and solve scientific experiments.",
+   "description": "Solve experiments — design, simulate, and solve scientific experiments.",
    "inputs": "text",
    "outputs": "answer/artifact",
    "invocation": {
@@ -1760,7 +1767,7 @@
    "id": "container-signature-ai-image-video-maker",
    "name": "Signature AI Pixel",
    "category": "app",
-   "description": "AI image and video maker \u2014 goods and ads with image and video creatives.",
+   "description": "AI image and video maker — goods and ads with image and video creatives.",
    "inputs": "text",
    "outputs": "answer/artifact",
    "invocation": {
@@ -1780,7 +1787,7 @@
    "id": "container-signature-ai-song-maker",
    "name": "Signature Music Studio",
    "category": "app",
-   "description": "Music studio \u2014 songs, beats, and a growing music library.",
+   "description": "Music studio — songs, beats, and a growing music library.",
    "inputs": "text",
    "outputs": "answer/artifact",
    "invocation": {
@@ -1800,7 +1807,7 @@
    "id": "container-signature-fixit",
    "name": "The Signature Mr Fix-It",
    "category": "tool",
-   "description": "Mr Fix-It \u2014 diagnose and fix everyday things, step by step.",
+   "description": "Mr Fix-It — diagnose and fix everyday things, step by step.",
    "inputs": "text",
    "outputs": "answer/artifact",
    "invocation": {
@@ -1820,7 +1827,7 @@
    "id": "container-signature-university",
    "name": "The Signature University",
    "category": "lab",
-   "description": "The Signature University \u2014 courses and learning across every subject in the network.",
+   "description": "The Signature University — courses and learning across every subject in the network.",
    "inputs": "text",
    "outputs": "answer/artifact",
    "invocation": {
@@ -1840,7 +1847,7 @@
    "id": "container-signature-earth",
    "name": "Signature Earth",
    "category": "website-type",
-   "description": "Signature Earth \u2014 the planet, mapped and cataloged.",
+   "description": "Signature Earth — the planet, mapped and cataloged.",
    "inputs": "text",
    "outputs": "answer/artifact",
    "invocation": {
@@ -1860,7 +1867,7 @@
    "id": "container-signature-flight-school",
    "name": "The Signature Flight School",
    "category": "website-type",
-   "description": "Flight school \u2014 learn to fly, lessons and simulators.",
+   "description": "Flight school — learn to fly, lessons and simulators.",
    "inputs": "text",
    "outputs": "answer/artifact",
    "invocation": {
@@ -1880,7 +1887,7 @@
    "id": "container-signature-game-store",
    "name": "The Signature Game Store",
    "category": "app",
-   "description": "The game store \u2014 games cataloged and playable, free to use.",
+   "description": "The game store — games cataloged and playable, free to use.",
    "inputs": "text",
    "outputs": "answer/artifact",
    "invocation": {
@@ -1900,7 +1907,7 @@
    "id": "container-signature-website-creator",
    "name": "Signature Website Creator",
    "category": "generator",
-   "description": "Website creator \u2014 live-view editing, many website options, lock it in.",
+   "description": "Website creator — live-view editing, many website options, lock it in.",
    "inputs": "text",
    "outputs": "answer/artifact",
    "invocation": {
@@ -1920,7 +1927,7 @@
    "id": "container-signature-antivirus",
    "name": "The Signature Antivirus",
    "category": "tool",
-   "description": "The Signature Antivirus \u2014 protection catalog and defensive tools.",
+   "description": "The Signature Antivirus — protection catalog and defensive tools.",
    "inputs": "text",
    "outputs": "answer/artifact",
    "invocation": {
@@ -1940,7 +1947,7 @@
    "id": "container-signature-os-updater",
    "name": "The Signature OS Updater",
    "category": "tool",
-   "description": "OS updater \u2014 upgrade packs for operating systems.",
+   "description": "OS updater — upgrade packs for operating systems.",
    "inputs": "text",
    "outputs": "answer/artifact",
    "invocation": {
@@ -1960,7 +1967,7 @@
    "id": "container-signature-space-mapping",
    "name": "Signature Space Mapping",
    "category": "website-type",
-   "description": "Space mapping \u2014 map the stars, planets, and everything between.",
+   "description": "Space mapping — map the stars, planets, and everything between.",
    "inputs": "text",
    "outputs": "answer/artifact",
    "invocation": {
@@ -1980,7 +1987,7 @@
    "id": "container-signature-cookbook",
    "name": "The Signature Cookbook",
    "category": "app",
-   "description": "The Signature Cookbook \u2014 a large QA-gated recipe collection (count in the cookbook catalog).",
+   "description": "The Signature Cookbook — a large QA-gated recipe collection (count in the cookbook catalog).",
    "inputs": "text",
    "outputs": "answer/artifact",
    "invocation": {
@@ -2000,7 +2007,7 @@
    "id": "container-signature-spell-check",
    "name": "The Signature Spell Check",
    "category": "tool",
-   "description": "Spell check \u2014 catch and fix spelling, clean and simple.",
+   "description": "Spell check — catch and fix spelling, clean and simple.",
    "inputs": "text",
    "outputs": "answer/artifact",
    "invocation": {
@@ -2020,7 +2027,7 @@
    "id": "container-signature-image-grid-measure",
    "name": "The Signature Image Grid and Measure",
    "category": "tool",
-   "description": "Image grid and measure \u2014 grid, measure, and scale any image.",
+   "description": "Image grid and measure — grid, measure, and scale any image.",
    "inputs": "text",
    "outputs": "answer/artifact",
    "invocation": {
@@ -2040,7 +2047,7 @@
    "id": "container-signature-cyber-mega-mall",
    "name": "The Signature Cyber Mega-Mall",
    "category": "app",
-   "description": "The cyber mega-mall \u2014 an 80s/90s mall experience, every store mapped, you are here.",
+   "description": "The cyber mega-mall — an 80s/90s mall experience, every store mapped, you are here.",
    "inputs": "text",
    "outputs": "answer/artifact",
    "invocation": {
@@ -2060,7 +2067,7 @@
    "id": "container-signature-3d-print",
    "name": "The Signature 3D Print Mega Mall",
    "category": "app",
-   "description": "3D print mega mall \u2014 printable things, cataloged and customizable.",
+   "description": "3D print mega mall — printable things, cataloged and customizable.",
    "inputs": "text",
    "outputs": "answer/artifact",
    "invocation": {
@@ -2080,7 +2087,7 @@
    "id": "container-signature-llama-2",
    "name": "Signature Llama 2.0",
    "category": "AI",
-   "description": "Signature Llama 2.0 \u2014 the 2.0 chat engine, already its own 2.0 site.",
+   "description": "Signature Llama 2.0 — the 2.0 chat engine, already its own 2.0 site.",
    "inputs": "text",
    "outputs": "answer/artifact",
    "invocation": {
@@ -2100,7 +2107,7 @@
    "id": "container-signature-the-ai",
    "name": "The Signature AI",
    "category": "AI",
-   "description": "The Signature AI \u2014 Project 2 flagship, The Signature AI 2.0.",
+   "description": "The Signature AI — Project 2 flagship, The Signature AI 2.0.",
    "inputs": "text",
    "outputs": "answer/artifact",
    "invocation": {
@@ -2118,7 +2125,7 @@
   },
   {
    "id": "container-ai-build-hardware-abstraction-layer-builder",
-   "name": "AI Build Tool: Hardware Abstraction Layer Builder \u2014 Signature Edition",
+   "name": "AI Build Tool: Hardware Abstraction Layer Builder — Signature Edition",
    "category": "tool",
    "description": "Separates application logic from hardware-specific details.",
    "inputs": "text",
@@ -2138,7 +2145,7 @@
   },
   {
    "id": "container-ai-build-video-metadata-extractor",
-   "name": "AI Build Tool: Video Metadata Extractor \u2014 Signature Edition",
+   "name": "AI Build Tool: Video Metadata Extractor — Signature Edition",
    "category": "tool",
    "description": "Extracts information such as duration, dimensions, and encoding.",
    "inputs": "text",
@@ -2200,7 +2207,7 @@
    "id": "container-full-songs-truckin-songs-signature",
    "name": "Full Songs: Truckin' Songs (Signature)",
    "category": "data",
-   "description": "Complete original truckin' songs songs \u2014 every record the full song: complete lyrics, verse/chorus/bridge structure, chord progressions, tempo, key, and arrangement notes, with comic-book artwork.",
+   "description": "Complete original truckin' songs songs — every record the full song: complete lyrics, verse/chorus/bridge structure, chord progressions, tempo, key, and arrangement notes, with comic-book artwork.",
    "inputs": "text",
    "outputs": "answer/artifact",
    "invocation": {
@@ -2218,9 +2225,9 @@
   },
   {
    "id": "container-fundamental-medicine-signature",
-   "name": "Fundamentals of Medicine \u2014 Signature Edition Database",
+   "name": "Fundamentals of Medicine — Signature Edition Database",
    "category": "data",
-   "description": "The Signature system's own formulation of the first principles of medicine \u2014 bedrock definitions, axioms, methods, and misconceptions in the Signature framing, ladder-ordered from Foundations to Advanced. Signature-labeled original.",
+   "description": "The Signature system's own formulation of the first principles of medicine — bedrock definitions, axioms, methods, and misconceptions in the Signature framing, ladder-ordered from Foundations to Advanced. Signature-labeled original.",
    "inputs": "text",
    "outputs": "answer/artifact",
    "invocation": {
@@ -2240,7 +2247,7 @@
    "id": "container-fundamental-metamaterials",
    "name": "Fundamentals of Metamaterials Database",
    "category": "data",
-   "description": "Materials by design: negative index, cloaking, and programmable wave control \u2014 from first principles.",
+   "description": "Materials by design: negative index, cloaking, and programmable wave control — from first principles.",
    "inputs": "text",
    "outputs": "answer/artifact",
    "invocation": {
@@ -2260,7 +2267,7 @@
    "id": "container-futuretech-ocean-regeneration-infrastructure-signature",
    "name": "Future Technology Engineering Database: Ocean Regeneration Infrastructure (Signature Edition)",
    "category": "data",
-   "description": "Engineering reference for Ocean Regeneration Infrastructure: known science, constraints, software, simulations, evidence, open problems, and prototype specs \u2014 feasibility-tiered.",
+   "description": "Engineering reference for Ocean Regeneration Infrastructure: known science, constraints, software, simulations, evidence, open problems, and prototype specs — feasibility-tiered.",
    "inputs": "text",
    "outputs": "answer/artifact",
    "invocation": {
@@ -2498,9 +2505,9 @@
   },
   {
    "id": "container-progtool-desktop-application-framework-signature",
-   "name": "Programmer Tool: Desktop Application Framework \u2014 Signature Edition",
+   "name": "Programmer Tool: Desktop Application Framework — Signature Edition",
    "category": "tool",
-   "description": "Build applications for Windows, macOS, and Linux. Signature edition \u2014 real tools, working demos.",
+   "description": "Build applications for Windows, macOS, and Linux. Signature edition — real tools, working demos.",
    "inputs": "text",
    "outputs": "answer/artifact",
    "invocation": {
@@ -2520,7 +2527,7 @@
    "id": "container-company-intc",
    "name": "Public Intel Corporation Database",
    "category": "data",
-   "description": "Products, company info, and patents for Intel Corporation \u2014 full public archive.",
+   "description": "Products, company info, and patents for Intel Corporation — full public archive.",
    "inputs": "text",
    "outputs": "answer/artifact",
    "invocation": {
@@ -2540,7 +2547,7 @@
    "id": "container-creature-chupacabra-signature",
    "name": "Signature Chupacabra Creature Database",
    "category": "data",
-   "description": "Signature Chupacabra: original Signature frameworks, stories, and designs built around Chupacabra \u2014 labeled Signature creations.",
+   "description": "Signature Chupacabra: original Signature frameworks, stories, and designs built around Chupacabra — labeled Signature creations.",
    "inputs": "text",
    "outputs": "answer/artifact",
    "invocation": {
@@ -2560,7 +2567,7 @@
    "id": "container-sport-cross-country-skiing-signature",
    "name": "Signature Cross-Country Skiing Sport Database",
    "category": "data",
-   "description": "Signature Cross-Country Skiing: original Signature frameworks, stories, training games, and designs built around Cross-Country Skiing \u2014 labeled Signature creations.",
+   "description": "Signature Cross-Country Skiing: original Signature frameworks, stories, training games, and designs built around Cross-Country Skiing — labeled Signature creations.",
    "inputs": "text",
    "outputs": "answer/artifact",
    "invocation": {
@@ -2640,7 +2647,7 @@
    "id": "container-universal-api-gateway-integration-signature",
    "name": "Signature Universal API Gateway Integration Database",
    "category": "data",
-   "description": "One gateway for every API \u2014 routing, auth, and rate limits in a single front door.",
+   "description": "One gateway for every API — routing, auth, and rate limits in a single front door.",
    "inputs": "text",
    "outputs": "answer/artifact",
    "invocation": {
@@ -2680,7 +2687,7 @@
    "id": "container-lighthouse-smalls-lighthouse",
    "name": "Smalls Lighthouse Lighthouse Database",
    "category": "data",
-   "description": "Smalls Lighthouse (Wales): 1776 \u2014 history, design, visiting, and lore in twenty full records.",
+   "description": "Smalls Lighthouse (Wales): 1776 — history, design, visiting, and lore in twenty full records.",
    "inputs": "text",
    "outputs": "answer/artifact",
    "invocation": {
@@ -2718,9 +2725,9 @@
   },
   {
    "id": "container-system-wide-dependency-risk",
-   "name": "System-Wide Dependency Risk Database \u2014 JAH Databases",
+   "name": "System-Wide Dependency Risk Database — JAH Databases",
    "category": "data",
-   "description": "Map and manage dependency risk: supply chains, software dependencies, single points of failure, and cascading failures \u2014 how to see the hidden fragilities in complex systems and harden them. Property of Justin Addam Higgins.",
+   "description": "Map and manage dependency risk: supply chains, software dependencies, single points of failure, and cascading failures — how to see the hidden fragilities in complex systems and harden them. Property of Justin Addam Higgins.",
    "inputs": "text",
    "outputs": "answer/artifact",
    "invocation": {
@@ -2740,7 +2747,7 @@
    "id": "container-software-asmr-signature",
    "name": "The ASMR Apps Signature Database",
    "category": "data",
-   "description": "Tingles, ASMRtist, Somnia \u2014 the complete database of ASMR apps.",
+   "description": "Tingles, ASMRtist, Somnia — the complete database of ASMR apps.",
    "inputs": "text",
    "outputs": "answer/artifact",
    "invocation": {
@@ -2758,7 +2765,7 @@
   },
   {
    "id": "container-algorithm-analysis-generator-signature",
-   "name": "The Algorithm Analysis Generator Database \u2014 Signature Edition",
+   "name": "The Algorithm Analysis Generator Database — Signature Edition",
    "category": "generator",
    "description": "Twenty-four full algorithm analysis generator records: Nested loop analysis for n = 5: loop iterations = 15 for n = 5; Nested loop analysis for n = 10: loop iterations = 55 for n = 10; Nested loop analysis for n = 100: loop iterations = 5050 for n = 100; Nested loop analysis for n = 3: loop iterations = 6 for n = 3; Nested loop analysis for n = 20: loop iterations = 210 for n = 20; Nested loop analysis for n = 7: loop iterations = 28 for n = 7; Sum of squares analysis for n = 5: sum of squares = 55 for n = 5; Sum of squares analysis for n = 10: sum of squares = 385 for n = 10; Sum of squares analysis for n = 3: sum of squares = 14 for n = 3; Sum of squares analysis for n = 20: sum of squares = 2870 for n = 20; Sum of squares analysis for n = 7: sum of squares = 140 for n = 7; Sum of squares analysis for n = 100: sum of squares = 338350 for n = 100; Recurrence unfolding for T(n) = T(n-1) + n at n = 5: T(5) = 15 by unfolding T(n) = T(n-1) + n; Recurrence unfolding for T(n) = T(n-1) + n at n = 10: T(10) = 55 by unfolding T(n) = T(n-1) + n; Recurrence unfolding for T(n) = T(n-1) + n at n = 100: T(100) = 5050 by unfolding T(n) = T(n-1) + n; Recurrence unfolding for T(n) = T(n-1) + n at n = 4: T(4) = 10 by unfolding T(n) = T(n-1) + n; Recurrence unfolding for T(n) = T(n-1) + n at n = 20: T(20) = 210 by unfolding T(n) = T(n-1) + n; Recurrence unfolding for T(n) = T(n-1) + n at n = 8: T(8) = 36 by unfolding T(n) = T(n-1) + n; Operation count for n = 10 with 3 operations per iteration and 1 setup: total operations = 31 for n = 10 with 3 operations per iteration; Operation count for n = 100 with 2 operations per iteration and 5 setup: total operations = 205 for n = 100 with 2 operations per iteration; Operation count for n = 5 with 4 operations per iteration and 0 setup: total operations = 20 for n = 5 with 4 operations per iteration; Operation count for n = 20 with 1 operations per iteration and 10 setup: total operations = 30 for n = 20 with 1 operations per iteration; Operation count for n = 50 with 3 operations per iteration and 2 setup: total operations = 152 for n = 50 with 3 operations per iteration; Operation count for n = 7 with 5 operations per iteration and 3 setup: total operations = 38 for n = 7 with 5 operations per iteration.",
    "inputs": "text",
@@ -2960,7 +2967,7 @@
    "id": "container-dragon-legends",
    "name": "The Dragon Legends Database",
    "category": "data",
-   "description": "Dragons of every land: the Chinese long, the European wyrm, dragon-slayers, dragon wisdom \u2014 the world's great serpent-lore, cataloged as scholarly reference. Property of Justin Addam Higgins.",
+   "description": "Dragons of every land: the Chinese long, the European wyrm, dragon-slayers, dragon wisdom — the world's great serpent-lore, cataloged as scholarly reference. Property of Justin Addam Higgins.",
    "inputs": "text",
    "outputs": "answer/artifact",
    "invocation": {
@@ -2980,7 +2987,7 @@
    "id": "container-hospital-wing-ent",
    "name": "The ENT Otolaryngology Hospital Wing Database",
    "category": "data",
-   "description": "Real, fact-checked records on the ENT Otolaryngology Hospital Wing \u2014 purpose, equipment, procedures, staff, and patient flow. Public records organized in the Signature system.",
+   "description": "Real, fact-checked records on the ENT Otolaryngology Hospital Wing — purpose, equipment, procedures, staff, and patient flow. Public records organized in the Signature system.",
    "inputs": "text",
    "outputs": "answer/artifact",
    "invocation": {
@@ -3040,7 +3047,7 @@
    "id": "container-tech-321-foldable-e-ink-color-tablets-signature",
    "name": "The Foldable E-Ink Color Tablets Signature Database",
    "category": "data",
-   "description": "Paper-like tablets with folding color e-ink screens \u2014 easy on eyes, weeks of battery, now bendable.",
+   "description": "Paper-like tablets with folding color e-ink screens — easy on eyes, weeks of battery, now bendable.",
    "inputs": "text",
    "outputs": "answer/artifact",
    "invocation": {
@@ -3060,7 +3067,7 @@
    "id": "container-full-songs-soul-blues",
    "name": "The Full Songs: Soul Blues Database",
    "category": "data",
-   "description": "Full public song records for Full Songs Soul Blues: complete lyrics for public-domain songs, full chord charts, song structure maps, history, and playing guides \u2014 fact-checked public music knowledge.",
+   "description": "Full public song records for Full Songs Soul Blues: complete lyrics for public-domain songs, full chord charts, song structure maps, history, and playing guides — fact-checked public music knowledge.",
    "inputs": "text",
    "outputs": "answer/artifact",
    "invocation": {
@@ -3218,7 +3225,7 @@
   },
   {
    "id": "container-laplacian-operator-generator-signature",
-   "name": "The Laplacian Operator Generator Database \u2014 Signature Edition",
+   "name": "The Laplacian Operator Generator Database — Signature Edition",
    "category": "generator",
    "description": "Twenty-four full laplacian operator generator records: Signature Laplacian of f(x, y) = 2x^2 + 3y^2; Signature Laplacian of f(x, y) = x^2 + y^2; Signature Laplacian of f(x, y) = 3x^2 - y^2; Signature Laplacian of f(x, y) = x^2 - y^2; Signature Laplacian of f(x, y) = 4x^2 + 2y^2 + xy; Signature Laplacian of f(x, y) = 5x^2; Signature Laplacian of f(x, y) = 7y^2; Signature Laplacian of f(x, y) = -2x^2 + 5y^2; Signature Laplacian of f(x, y) = x^2 + 2y^2 + 3xy + 4x + 5y + 6; Signature Laplacian of f(x, y) = 6x^2 - 3y^2; Signature Laplacian of f(x, y) = 2x^2 + 2y^2 + x + y; Signature Laplacian of f(x, y) = 10x^2 + 4y^2; Signature Laplacian of f(x, y, z) = x^2 + 3y^2 + 1z^2; Signature Laplacian of f(x, y, z) = 2x^2 + y^2 + 2z^2; Signature Laplacian of f(x, y, z) = x^2 + y^2 + 1z^2; Signature Laplacian of f(x, y, z) = 3x^2 + 2y^2 - 1z^2; Signature Laplacian of f(x, y, z) = x^2 - y^2 + 1z^2; Signature Laplacian of f(x, y, z) = 4x^2 + 3z^2; Signature Laplacian of f(x, y, z) = 0 + 5z^2; Signature Laplacian of f(x, y, z) = 2x^2 + 3y^2 + 4z^2; Signature Laplacian of f(x, y) = 7x^2 + y^2; Signature Laplacian of f(x, y) = -x^2 - y^2; Signature Laplacian of f(x, y) = 3x^2 + 3y^2; Signature Laplacian of f(x, y) = 8x^2 - 2y^2.",
    "inputs": "text",
@@ -3358,7 +3365,7 @@
   },
   {
    "id": "container-partial-derivative-generator-signature",
-   "name": "The Partial Derivative Generator Database \u2014 Signature Edition",
+   "name": "The Partial Derivative Generator Database — Signature Edition",
    "category": "generator",
    "description": "Twenty-four full partial derivative generator records: Signature Partial derivatives of x^2 y + 3 x y^2 at (2, 1); Signature Partial derivatives of x^2 y + 3 x y^2 at (1, 2); Signature Partial derivatives of x^2 y + 3 x y^2 at (3, 2); Signature Partial derivatives of x^2 y + 3 x y^2 at (0, 2); Signature Partial derivatives of x^3 + y^3 at (1, 2); Signature Partial derivatives of x^3 + y^3 at (2, 1); Signature Partial derivatives of x y^2 + 2 x^2 y at (1, 1); Signature Partial derivatives of x y^2 + 2 x^2 y at (2, 3); Signature Partial derivatives of sin(x y) at (0.5235987756, 2); Signature Partial derivatives of sin(x y) at (0.7853981634, 1); Signature Partial derivatives of sin(x y) at (1, 0); Signature Partial derivatives of cos(x + y) at (0, 0); Signature Partial derivatives of cos(x + y) at (1.5707963268, 0); Signature Partial derivatives of e^(x + y) at (0, 0); Signature Partial derivatives of e^(x + y) at (1, 0); Signature Partial derivatives of e^(x y) at (1, 1); Signature Partial derivatives of e^(x y) at (0, 2); Signature Partial derivatives of ln(x^2 + y^2) at (1, 0); Signature Partial derivatives of ln(x^2 + y^2) at (1, 1); Signature Partial derivatives of sqrt(x^2 + y^2) at (3, 4); Signature Partial derivatives of sqrt(x^2 + y^2) at (0, 5); Signature Mixed partial derivative of x^2 y + 3 x y^2 at (1, 2); Signature Mixed partial derivative of sin(x y) at (1, 1); Signature Gradient of x^2 y + 3 x y^2 at (2, 1).",
    "inputs": "text",
@@ -3380,7 +3387,7 @@
    "id": "container-professional-directories-signature",
    "name": "The Professional Directories Database (Signature Edition)",
    "category": "data",
-   "description": "A database of professional directories \u2014 24 real professional directories in Wave 2c, public exemplars with Signature design-study twins, so better Signature professional directories can be built. Records describe the directory services only, never any individual's personal data.",
+   "description": "A database of professional directories — 24 real professional directories in Wave 2c, public exemplars with Signature design-study twins, so better Signature professional directories can be built. Records describe the directory services only, never any individual's personal data.",
    "inputs": "text",
    "outputs": "answer/artifact",
    "invocation": {
@@ -3440,7 +3447,7 @@
    "id": "container-construction-mining-road-grader-horse-early",
    "name": "The Road Grader (Horse/Early) Database",
    "category": "data",
-   "description": "Road Grader (Horse/Early) \u2014 1880s\u20131950s (Various). Construction and Mining History archive of historical technology.",
+   "description": "Road Grader (Horse/Early) — 1880s–1950s (Various). Construction and Mining History archive of historical technology.",
    "inputs": "text",
    "outputs": "answer/artifact",
    "invocation": {
@@ -3480,7 +3487,7 @@
    "id": "container-software-screenshot-tools-signature",
    "name": "The Screenshot Tool Software Signature Database",
    "category": "tool",
-   "description": "ShareX, Greenshot, Snagit \u2014 the complete database of screenshot tools.",
+   "description": "ShareX, Greenshot, Snagit — the complete database of screenshot tools.",
    "inputs": "text",
    "outputs": "answer/artifact",
    "invocation": {
@@ -3518,9 +3525,9 @@
   },
   {
    "id": "container-ai-build-three-dimensional-reconstruction-tool-signature",
-   "name": "The Signature AI Build Tool: Three-Dimensional Reconstruction Tool \u2014 Signature Edition",
+   "name": "The Signature AI Build Tool: Three-Dimensional Reconstruction Tool — Signature Edition",
    "category": "tool",
-   "description": "Signature-original computer vision tools \u2014 new methods, designs, and works in three-dimensional reconstruction tool \u2014 Signature-original creations from the Signature system, never presented as public record.",
+   "description": "Signature-original computer vision tools — new methods, designs, and works in three-dimensional reconstruction tool — Signature-original creations from the Signature system, never presented as public record.",
    "inputs": "text",
    "outputs": "answer/artifact",
    "invocation": {
@@ -3538,9 +3545,9 @@
   },
   {
    "id": "container-ai-build-websocket-server-builder-pub-signature",
-   "name": "The Signature AI Build Tool: WebSocket Server Builder \u2014 Public Edition",
+   "name": "The Signature AI Build Tool: WebSocket Server Builder — Public Edition",
    "category": "tool",
-   "description": "Signature-original backend service tools \u2014 new methods, designs, and works in websocket server builder \u2014 Signature-original creations from the Signature system, never presented as public record.",
+   "description": "Signature-original backend service tools — new methods, designs, and works in websocket server builder — Signature-original creations from the Signature system, never presented as public record.",
    "inputs": "text",
    "outputs": "answer/artifact",
    "invocation": {
@@ -3580,7 +3587,7 @@
    "id": "container-e2-beer-belgian-dubbel-beer-signature",
    "name": "The Signature Belgian Dubbel Beer Style Database",
    "category": "data",
-   "description": "Signature-original beer styles \u2014 new methods, designs, and works in belgian dubbel beer style \u2014 Signature-original creations from the Signature system, never presented as public record.",
+   "description": "Signature-original beer styles — new methods, designs, and works in belgian dubbel beer style — Signature-original creations from the Signature system, never presented as public record.",
    "inputs": "text",
    "outputs": "answer/artifact",
    "invocation": {
@@ -3600,7 +3607,7 @@
    "id": "container-brewery-tours-signature",
    "name": "The Signature Brewery Tours Database",
    "category": "data",
-   "description": "Signature-original brewery tours: new craft philosophies and freshness created in the Signature system \u2014 never presented as public record.",
+   "description": "Signature-original brewery tours: new craft philosophies and freshness created in the Signature system — never presented as public record.",
    "inputs": "text",
    "outputs": "answer/artifact",
    "invocation": {
@@ -3620,7 +3627,7 @@
    "id": "container-creative-project-dependency-database-signature",
    "name": "The Signature Creative Project Dependency Database Database",
    "category": "data",
-   "description": "Signature-original dependency frameworks: new project methods \u2014 labeled Signature, never public record.",
+   "description": "Signature-original dependency frameworks: new project methods — labeled Signature, never public record.",
    "inputs": "text",
    "outputs": "answer/artifact",
    "invocation": {
@@ -3640,7 +3647,7 @@
    "id": "container-e2-profession-arborist-signature",
    "name": "The Signature JAH Arborist Profession Database",
    "category": "data",
-   "description": "Signature-original Arborist Profession: the tree profession \u2014 Signature-original creations from the Signature system, never presented as public record.",
+   "description": "Signature-original Arborist Profession: the tree profession — Signature-original creations from the Signature system, never presented as public record.",
    "inputs": "text",
    "outputs": "answer/artifact",
    "invocation": {
@@ -3660,7 +3667,7 @@
    "id": "container-e2-dessert-banana-split-dessert-signature",
    "name": "The Signature JAH Banana Split Dessert Database",
    "category": "data",
-   "description": "Signature-original banana split dessert \u2014 new recipes, methods, and flavor systems created in the Signature system \u2014 Signature-original creations from the Signature system, never presented as public record.",
+   "description": "Signature-original banana split dessert — new recipes, methods, and flavor systems created in the Signature system — Signature-original creations from the Signature system, never presented as public record.",
    "inputs": "text",
    "outputs": "answer/artifact",
    "invocation": {
@@ -3680,7 +3687,7 @@
    "id": "container-e2-games2-gta-franchise-game-signature",
    "name": "The Signature JAH Grand Theft Auto Franchise Database",
    "category": "data",
-   "description": "Signature-original grand theft auto franchise game franchises \u2014 new games, variants, and play systems designed in the Signature system \u2014 Signature-original creations from the Signature system, never presented as public record.",
+   "description": "Signature-original grand theft auto franchise game franchises — new games, variants, and play systems designed in the Signature system — Signature-original creations from the Signature system, never presented as public record.",
    "inputs": "text",
    "outputs": "answer/artifact",
    "invocation": {
@@ -3700,7 +3707,7 @@
    "id": "container-e2-botanical2-huntington-gardens2-signature",
    "name": "The Signature JAH Huntington Gardens2 Database",
    "category": "data",
-   "description": "Signature-original huntington gardens2 botanical gardens \u2014 new route systems, guides, and place experiences charted in the Signature system \u2014 Signature-original creations from the Signature system, never presented as public record.",
+   "description": "Signature-original huntington gardens2 botanical gardens — new route systems, guides, and place experiences charted in the Signature system — Signature-original creations from the Signature system, never presented as public record.",
    "inputs": "text",
    "outputs": "answer/artifact",
    "invocation": {
@@ -3720,7 +3727,7 @@
    "id": "container-e2-surf-noosa-heads-signature",
    "name": "The Signature JAH Noosa Heads Surf Spot Database",
    "category": "data",
-   "description": "Signature-original Noosa Heads: the longboard points \u2014 Signature-original creations from the Signature system, never presented as public record.",
+   "description": "Signature-original Noosa Heads: the longboard points — Signature-original creations from the Signature system, never presented as public record.",
    "inputs": "text",
    "outputs": "answer/artifact",
    "invocation": {
@@ -3740,7 +3747,7 @@
    "id": "container-e2-landmark-terracotta-army-landmark-signature",
    "name": "The Signature JAH Terracotta Army Landmark Database",
    "category": "data",
-   "description": "Signature-original terracotta army landmark \u2014 new route systems, guides, and place experiences charted in the Signature system \u2014 Signature-original creations from the Signature system, never presented as public record.",
+   "description": "Signature-original terracotta army landmark — new route systems, guides, and place experiences charted in the Signature system — Signature-original creations from the Signature system, never presented as public record.",
    "inputs": "text",
    "outputs": "answer/artifact",
    "invocation": {
@@ -3760,7 +3767,7 @@
    "id": "container-padel-signature",
    "name": "The Signature Padel Database",
    "category": "data",
-   "description": "Signature-original padel: new social-chess philosophies and wall wisdom created in the Signature system \u2014 never presented as public record.",
+   "description": "Signature-original padel: new social-chess philosophies and wall wisdom created in the Signature system — never presented as public record.",
    "inputs": "text",
    "outputs": "answer/artifact",
    "invocation": {
@@ -3780,7 +3787,7 @@
    "id": "container-public-educational-guidance-and-career-counselors-and-advisors-signature",
    "name": "The Signature Public Educational, Guidance, and Career Counselors and Advisors Database",
    "category": "data",
-   "description": "Signature-original database records \u2014 new methods, designs, and works in public educational, guidance, and career counselors and advisors \u2014 Signature-original creations from the Signature system, never presented as public record.",
+   "description": "Signature-original database records — new methods, designs, and works in public educational, guidance, and career counselors and advisors — Signature-original creations from the Signature system, never presented as public record.",
    "inputs": "text",
    "outputs": "answer/artifact",
    "invocation": {
@@ -3820,7 +3827,7 @@
    "id": "container-volcano-energy-signature",
    "name": "The Signature Volcano Energy Database",
    "category": "data",
-   "description": "Signature-original volcano energy creations \u2014 new methods, designs, and works in volcano energy \u2014 Signature-original creations from the Signature system, never presented as public record.",
+   "description": "Signature-original volcano energy creations — new methods, designs, and works in volcano energy — Signature-original creations from the Signature system, never presented as public record.",
    "inputs": "text",
    "outputs": "answer/artifact",
    "invocation": {
@@ -3840,7 +3847,7 @@
    "id": "container-blueprint-soccer-stadiums-signature",
    "name": "The Soccer Stadiums Blueprint Signature Database",
    "category": "data",
-   "description": "Rectangular pitch stadium plans with safe-standing and roof canopies. \u2014 Signature edition \u2014 original Signature-line soccer stadium blueprint records.",
+   "description": "Rectangular pitch stadium plans with safe-standing and roof canopies. — Signature edition — original Signature-line soccer stadium blueprint records.",
    "inputs": "text",
    "outputs": "answer/artifact",
    "invocation": {
@@ -3900,7 +3907,7 @@
    "id": "container-tech-617-underwater-compressed-air-energy-storage",
    "name": "The Underwater Compressed-Air Energy Storage Database",
    "category": "data",
-   "description": "Underwater Compressed-Air Energy Storage: what it is, how it works, and what it takes to build it \u2014 real, fact-checked records.",
+   "description": "Underwater Compressed-Air Energy Storage: what it is, how it works, and what it takes to build it — real, fact-checked records.",
    "inputs": "text",
    "outputs": "answer/artifact",
    "invocation": {
@@ -3980,7 +3987,7 @@
    "id": "container-videogame-history-vectrex-signature",
    "name": "The Vectrex Signature Database",
    "category": "data",
-   "description": "Vectrex \u2014 1982\u20131984 (GCE (Jay Smith)). Video Game History archive of historical technology.",
+   "description": "Vectrex — 1982–1984 (GCE (Jay Smith)). Video Game History archive of historical technology.",
    "inputs": "text",
    "outputs": "answer/artifact",
    "invocation": {
@@ -4000,7 +4007,7 @@
    "id": "container-telegraph-vibroplex-bug",
    "name": "The Vibroplex Bug Database",
    "category": "data",
-   "description": "Vibroplex Bug \u2014 1904\u2013present (Horace Martin). Telegraph and Wired Messaging archive of historical technology.",
+   "description": "Vibroplex Bug — 1904–present (Horace Martin). Telegraph and Wired Messaging archive of historical technology.",
    "inputs": "text",
    "outputs": "answer/artifact",
    "invocation": {
@@ -4078,9 +4085,9 @@
   },
   {
    "id": "container-future-underwater-hotel-concepts-signature",
-   "name": "Underwater Hotel Concepts Future Technology Database \u2014 Signature Edition",
+   "name": "Underwater Hotel Concepts Future Technology Database — Signature Edition",
    "category": "data",
-   "description": "Concepts for hotels beneath the sea \u2014 the Signature vision.",
+   "description": "Concepts for hotels beneath the sea — the Signature vision.",
    "inputs": "text",
    "outputs": "answer/artifact",
    "invocation": {
@@ -4100,7 +4107,7 @@
    "id": "container-writer-virginia-woolf",
    "name": "Virginia Woolf Writer Database",
    "category": "data",
-   "description": "Virginia Woolf (1882-1941): novel \u2014 Mrs Dalloway. Life, method, and legacy in twenty full records.",
+   "description": "Virginia Woolf (1882-1941): novel — Mrs Dalloway. Life, method, and legacy in twenty full records.",
    "inputs": "text",
    "outputs": "answer/artifact",
    "invocation": {
@@ -4515,6 +4522,358 @@
    "upgrade": "Non-static upgrade: backend/API contract spec-ready, NOT deployed; static in-page service runs now.",
    "version": "wave1-2026-12-27",
    "provenance": "Singularity 2.0 repo, Justin Dec 24-27 orders"
+  },
+  {
+   "id": "databases-hub",
+   "name": "Databases hub — every website own database",
+   "category": "data",
+   "description": "Every Singularity website/section/service/agent has its own database, original + 2.0 explorer, own database AI, phone app linked, networked to Singularity AI.",
+   "inputs": "search text / question for its database AI",
+   "outputs": "records pulled, grouped, delivered + downloadable",
+   "invocation": {
+    "type": "url",
+    "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/databases/"
+   },
+   "dependencies": [
+    "capability-registry",
+    "solver-chat"
+   ],
+   "test": "tests/test-databases-1227.js",
+   "status": "live",
+   "runtime": "static",
+   "upgrade": "Non-static upgrade spec-ready: API contract GET /api/databases/databases-hub + cloud database AI — NOT deployed, no fake backend.",
+   "version": "2.0",
+   "provenance": "Justin order 2026-12-27 23:18 EST; generated from canonical section data"
+  },
+  {
+   "id": "database-ai",
+   "name": "Database AI (own AI per database)",
+   "category": "AI",
+   "description": "Subject-focused chat over one database: checks records, pulls, reorganizes, delivers. Local/static now; cloud database AI not deployed, labeled plainly.",
+   "inputs": "search text / question for its database AI",
+   "outputs": "records pulled, grouped, delivered + downloadable",
+   "invocation": {
+    "type": "url",
+    "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/databases/database.html?db=jobs"
+   },
+   "dependencies": [
+    "capability-registry",
+    "solver-chat"
+   ],
+   "test": "tests/test-databases-1227.js",
+   "status": "live",
+   "runtime": "static",
+   "upgrade": "Non-static upgrade spec-ready: API contract GET /api/databases/database-ai + cloud database AI — NOT deployed, no fake backend.",
+   "version": "2.0",
+   "provenance": "Justin order 2026-12-27 23:18 EST; generated from canonical section data"
+  },
+  {
+   "id": "database-2-0-explorer",
+   "name": "Database 2.0 explorer (original + 2.0)",
+   "category": "data",
+   "description": "Redesigned 2.0 database explorer plus original plain explorer, same records, cross-linked, separate phone apps.",
+   "inputs": "search text / question for its database AI",
+   "outputs": "records pulled, grouped, delivered + downloadable",
+   "invocation": {
+    "type": "url",
+    "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/databases/database.html?db=capabilities"
+   },
+   "dependencies": [
+    "capability-registry",
+    "solver-chat"
+   ],
+   "test": "tests/test-databases-1227.js",
+   "status": "live",
+   "runtime": "static",
+   "upgrade": "Non-static upgrade spec-ready: API contract GET /api/databases/database-2-0-explorer + cloud database AI — NOT deployed, no fake backend.",
+   "version": "2.0",
+   "provenance": "Justin order 2026-12-27 23:18 EST; generated from canonical section data"
+  },
+  {
+   "id": "database-singularity",
+   "name": "Singularity database",
+   "category": "data",
+   "description": "Own database for Singularity: structured records file, browse/search, own database AI, original + 2.0 explorer, separate phone app, networked to Singularity AI registry/router.",
+   "inputs": "search text / question for its database AI",
+   "outputs": "records pulled, grouped, delivered + downloadable",
+   "invocation": {
+    "type": "url",
+    "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/databases/database.html?db=singularity"
+   },
+   "dependencies": [
+    "capability-registry",
+    "solver-chat"
+   ],
+   "test": "tests/test-databases-1227.js",
+   "status": "live",
+   "runtime": "static",
+   "upgrade": "Non-static upgrade spec-ready: API contract GET /api/databases/database-singularity + cloud database AI — NOT deployed, no fake backend.",
+   "version": "2.0",
+   "provenance": "Justin order 2026-12-27 23:18 EST; generated from canonical section data"
+  },
+  {
+   "id": "database-jobs",
+   "name": "Jobs services database",
+   "category": "data",
+   "description": "Own database for Jobs services: structured records file, browse/search, own database AI, original + 2.0 explorer, separate phone app, networked to Singularity AI registry/router.",
+   "inputs": "search text / question for its database AI",
+   "outputs": "records pulled, grouped, delivered + downloadable",
+   "invocation": {
+    "type": "url",
+    "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/databases/database.html?db=jobs"
+   },
+   "dependencies": [
+    "capability-registry",
+    "solver-chat"
+   ],
+   "test": "tests/test-databases-1227.js",
+   "status": "live",
+   "runtime": "static",
+   "upgrade": "Non-static upgrade spec-ready: API contract GET /api/databases/database-jobs + cloud database AI — NOT deployed, no fake backend.",
+   "version": "2.0",
+   "provenance": "Justin order 2026-12-27 23:18 EST; generated from canonical section data"
+  },
+  {
+   "id": "database-agents",
+   "name": "Agents + bots database",
+   "category": "data",
+   "description": "Own database for Agents + bots: structured records file, browse/search, own database AI, original + 2.0 explorer, separate phone app, networked to Singularity AI registry/router.",
+   "inputs": "search text / question for its database AI",
+   "outputs": "records pulled, grouped, delivered + downloadable",
+   "invocation": {
+    "type": "url",
+    "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/databases/database.html?db=agents"
+   },
+   "dependencies": [
+    "capability-registry",
+    "solver-chat"
+   ],
+   "test": "tests/test-databases-1227.js",
+   "status": "live",
+   "runtime": "static",
+   "upgrade": "Non-static upgrade spec-ready: API contract GET /api/databases/database-agents + cloud database AI — NOT deployed, no fake backend.",
+   "version": "2.0",
+   "provenance": "Justin order 2026-12-27 23:18 EST; generated from canonical section data"
+  },
+  {
+   "id": "database-capabilities",
+   "name": "Capabilities database",
+   "category": "data",
+   "description": "Own database for Capabilities: structured records file, browse/search, own database AI, original + 2.0 explorer, separate phone app, networked to Singularity AI registry/router.",
+   "inputs": "search text / question for its database AI",
+   "outputs": "records pulled, grouped, delivered + downloadable",
+   "invocation": {
+    "type": "url",
+    "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/databases/database.html?db=capabilities"
+   },
+   "dependencies": [
+    "capability-registry",
+    "solver-chat"
+   ],
+   "test": "tests/test-databases-1227.js",
+   "status": "live",
+   "runtime": "static",
+   "upgrade": "Non-static upgrade spec-ready: API contract GET /api/databases/database-capabilities + cloud database AI — NOT deployed, no fake backend.",
+   "version": "2.0",
+   "provenance": "Justin order 2026-12-27 23:18 EST; generated from canonical section data"
+  },
+  {
+   "id": "database-activation",
+   "name": "Activation database",
+   "category": "data",
+   "description": "Own database for Activation: structured records file, browse/search, own database AI, original + 2.0 explorer, separate phone app, networked to Singularity AI registry/router.",
+   "inputs": "search text / question for its database AI",
+   "outputs": "records pulled, grouped, delivered + downloadable",
+   "invocation": {
+    "type": "url",
+    "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/databases/database.html?db=activation"
+   },
+   "dependencies": [
+    "capability-registry",
+    "solver-chat"
+   ],
+   "test": "tests/test-databases-1227.js",
+   "status": "live",
+   "runtime": "static",
+   "upgrade": "Non-static upgrade spec-ready: API contract GET /api/databases/database-activation + cloud database AI — NOT deployed, no fake backend.",
+   "version": "2.0",
+   "provenance": "Justin order 2026-12-27 23:18 EST; generated from canonical section data"
+  },
+  {
+   "id": "database-ecosystem",
+   "name": "Ecosystem database",
+   "category": "data",
+   "description": "Own database for Ecosystem: structured records file, browse/search, own database AI, original + 2.0 explorer, separate phone app, networked to Singularity AI registry/router.",
+   "inputs": "search text / question for its database AI",
+   "outputs": "records pulled, grouped, delivered + downloadable",
+   "invocation": {
+    "type": "url",
+    "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/databases/database.html?db=ecosystem"
+   },
+   "dependencies": [
+    "capability-registry",
+    "solver-chat"
+   ],
+   "test": "tests/test-databases-1227.js",
+   "status": "live",
+   "runtime": "static",
+   "upgrade": "Non-static upgrade spec-ready: API contract GET /api/databases/database-ecosystem + cloud database AI — NOT deployed, no fake backend.",
+   "version": "2.0",
+   "provenance": "Justin order 2026-12-27 23:18 EST; generated from canonical section data"
+  },
+  {
+   "id": "database-container",
+   "name": "Container database",
+   "category": "data",
+   "description": "Own database for Container: structured records file, browse/search, own database AI, original + 2.0 explorer, separate phone app, networked to Singularity AI registry/router.",
+   "inputs": "search text / question for its database AI",
+   "outputs": "records pulled, grouped, delivered + downloadable",
+   "invocation": {
+    "type": "url",
+    "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/databases/database.html?db=container"
+   },
+   "dependencies": [
+    "capability-registry",
+    "solver-chat"
+   ],
+   "test": "tests/test-databases-1227.js",
+   "status": "live",
+   "runtime": "static",
+   "upgrade": "Non-static upgrade spec-ready: API contract GET /api/databases/database-container + cloud database AI — NOT deployed, no fake backend.",
+   "version": "2.0",
+   "provenance": "Justin order 2026-12-27 23:18 EST; generated from canonical section data"
+  },
+  {
+   "id": "database-qa",
+   "name": "Q&A database",
+   "category": "data",
+   "description": "Own database for Q&A: structured records file, browse/search, own database AI, original + 2.0 explorer, separate phone app, networked to Singularity AI registry/router.",
+   "inputs": "search text / question for its database AI",
+   "outputs": "records pulled, grouped, delivered + downloadable",
+   "invocation": {
+    "type": "url",
+    "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/databases/database.html?db=qa"
+   },
+   "dependencies": [
+    "capability-registry",
+    "solver-chat"
+   ],
+   "test": "tests/test-databases-1227.js",
+   "status": "live",
+   "runtime": "static",
+   "upgrade": "Non-static upgrade spec-ready: API contract GET /api/databases/database-qa + cloud database AI — NOT deployed, no fake backend.",
+   "version": "2.0",
+   "provenance": "Justin order 2026-12-27 23:18 EST; generated from canonical section data"
+  },
+  {
+   "id": "database-mall",
+   "name": "Mall database",
+   "category": "data",
+   "description": "Own database for Mall: structured records file, browse/search, own database AI, original + 2.0 explorer, separate phone app, networked to Singularity AI registry/router.",
+   "inputs": "search text / question for its database AI",
+   "outputs": "records pulled, grouped, delivered + downloadable",
+   "invocation": {
+    "type": "url",
+    "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/databases/database.html?db=mall"
+   },
+   "dependencies": [
+    "capability-registry",
+    "solver-chat"
+   ],
+   "test": "tests/test-databases-1227.js",
+   "status": "live",
+   "runtime": "static",
+   "upgrade": "Non-static upgrade spec-ready: API contract GET /api/databases/database-mall + cloud database AI — NOT deployed, no fake backend.",
+   "version": "2.0",
+   "provenance": "Justin order 2026-12-27 23:18 EST; generated from canonical section data"
+  },
+  {
+   "id": "database-completion",
+   "name": "Completion database",
+   "category": "data",
+   "description": "Own database for Completion: structured records file, browse/search, own database AI, original + 2.0 explorer, separate phone app, networked to Singularity AI registry/router.",
+   "inputs": "search text / question for its database AI",
+   "outputs": "records pulled, grouped, delivered + downloadable",
+   "invocation": {
+    "type": "url",
+    "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/databases/database.html?db=completion"
+   },
+   "dependencies": [
+    "capability-registry",
+    "solver-chat"
+   ],
+   "test": "tests/test-databases-1227.js",
+   "status": "live",
+   "runtime": "static",
+   "upgrade": "Non-static upgrade spec-ready: API contract GET /api/databases/database-completion + cloud database AI — NOT deployed, no fake backend.",
+   "version": "2.0",
+   "provenance": "Justin order 2026-12-27 23:18 EST; generated from canonical section data"
+  },
+  {
+   "id": "database-construction-engine",
+   "name": "Construction Engine database",
+   "category": "data",
+   "description": "Own database for Construction Engine: structured records file, browse/search, own database AI, original + 2.0 explorer, separate phone app, networked to Singularity AI registry/router.",
+   "inputs": "search text / question for its database AI",
+   "outputs": "records pulled, grouped, delivered + downloadable",
+   "invocation": {
+    "type": "url",
+    "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/databases/database.html?db=construction-engine"
+   },
+   "dependencies": [
+    "capability-registry",
+    "solver-chat"
+   ],
+   "test": "tests/test-databases-1227.js",
+   "status": "live",
+   "runtime": "static",
+   "upgrade": "Non-static upgrade spec-ready: API contract GET /api/databases/database-construction-engine + cloud database AI — NOT deployed, no fake backend.",
+   "version": "2.0",
+   "provenance": "Justin order 2026-12-27 23:18 EST; generated from canonical section data"
+  },
+  {
+   "id": "database-nothing",
+   "name": "Nothing database",
+   "category": "data",
+   "description": "Own database for Nothing: structured records file, browse/search, own database AI, original + 2.0 explorer, separate phone app, networked to Singularity AI registry/router.",
+   "inputs": "search text / question for its database AI",
+   "outputs": "records pulled, grouped, delivered + downloadable",
+   "invocation": {
+    "type": "url",
+    "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/databases/database.html?db=nothing"
+   },
+   "dependencies": [
+    "capability-registry",
+    "solver-chat"
+   ],
+   "test": "tests/test-databases-1227.js",
+   "status": "live",
+   "runtime": "static",
+   "upgrade": "Non-static upgrade spec-ready: API contract GET /api/databases/database-nothing + cloud database AI — NOT deployed, no fake backend.",
+   "version": "2.0",
+   "provenance": "Justin order 2026-12-27 23:18 EST; generated from canonical section data"
+  },
+  {
+   "id": "database-options",
+   "name": "Options database",
+   "category": "data",
+   "description": "Own database for Options: structured records file, browse/search, own database AI, original + 2.0 explorer, separate phone app, networked to Singularity AI registry/router.",
+   "inputs": "search text / question for its database AI",
+   "outputs": "records pulled, grouped, delivered + downloadable",
+   "invocation": {
+    "type": "url",
+    "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/databases/database.html?db=options"
+   },
+   "dependencies": [
+    "capability-registry",
+    "solver-chat"
+   ],
+   "test": "tests/test-databases-1227.js",
+   "status": "live",
+   "runtime": "static",
+   "upgrade": "Non-static upgrade spec-ready: API contract GET /api/databases/database-options + cloud database AI — NOT deployed, no fake backend.",
+   "version": "2.0",
+   "provenance": "Justin order 2026-12-27 23:18 EST; generated from canonical section data"
   }
  ]
 }

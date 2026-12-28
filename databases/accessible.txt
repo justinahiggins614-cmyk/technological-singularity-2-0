@@ -1,0 +1,74 @@
+DATABASES — EVERY WEBSITE OWN DATABASE (plain text)
+Free to use. By Anonymous of Peace.
+
+Singularity Database — 12 records
+  2.0: https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/databases/database.html?db=singularity
+  Original: https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/databases/database-original.html?db=singularity
+  Records: https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/databases/data/singularity.json
+  Phone app manifest: https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/databases/manifest-singularity.webmanifest
+Jobs services Database — 1860 records
+  2.0: https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/databases/database.html?db=jobs
+  Original: https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/databases/database-original.html?db=jobs
+  Records: https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/databases/data/jobs.json
+  Phone app manifest: https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/databases/manifest-jobs.webmanifest
+Agents + bots Database — 48 records
+  2.0: https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/databases/database.html?db=agents
+  Original: https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/databases/database-original.html?db=agents
+  Records: https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/databases/data/agents.json
+  Phone app manifest: https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/databases/manifest-agents.webmanifest
+Capabilities Database — 240 records
+  2.0: https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/databases/database.html?db=capabilities
+  Original: https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/databases/database-original.html?db=capabilities
+  Records: https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/databases/data/capabilities.json
+  Phone app manifest: https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/databases/manifest-capabilities.webmanifest
+Activation Database — 26 records
+  2.0: https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/databases/database.html?db=activation
+  Original: https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/databases/database-original.html?db=activation
+  Records: https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/databases/data/activation.json
+  Phone app manifest: https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/databases/manifest-activation.webmanifest
+Ecosystem Database — 43 records
+  2.0: https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/databases/database.html?db=ecosystem
+  Original: https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/databases/database-original.html?db=ecosystem
+  Records: https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/databases/data/ecosystem.json
+  Phone app manifest: https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/databases/manifest-ecosystem.webmanifest
+Container Database — 150 records
+  2.0: https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/databases/database.html?db=container
+  Original: https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/databases/database-original.html?db=container
+  Records: https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/databases/data/container.json
+  Phone app manifest: https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/databases/manifest-container.webmanifest
+Q&A Database — 44 records
+  2.0: https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/databases/database.html?db=qa
+  Original: https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/databases/database-original.html?db=qa
+  Records: https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/databases/data/qa.json
+  Phone app manifest: https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/databases/manifest-qa.webmanifest
+Mall Database — 10 records
+  2.0: https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/databases/database.html?db=mall
+  Original: https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/databases/database-original.html?db=mall
+  Records: https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/databases/data/mall.json
+  Phone app manifest: https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/databases/manifest-mall.webmanifest
+Completion Database — 150 records
+  2.0: https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/databases/database.html?db=completion
+  Original: https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/databases/database-original.html?db=completion
+  Records: https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/databases/data/completion.json
+  Phone app manifest: https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/databases/manifest-completion.webmanifest
+Construction Engine Database — 3 records
+  2.0: https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/databases/database.html?db=construction-engine
+  Original: https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/databases/database-original.html?db=construction-engine
+  Records: https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/databases/data/construction-engine.json
+  Phone app manifest: https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/databases/manifest-construction-engine.webmanifest
+Nothing Database — 6 records
+  2.0: https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/databases/database.html?db=nothing
+  Original: https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/databases/database-original.html?db=nothing
+  Records: https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/databases/data/nothing.json
+  Phone app manifest: https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/databases/manifest-nothing.webmanifest
+Options Database — 7 records
+  2.0: https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/databases/database.html?db=options
+  Original: https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/databases/database-original.html?db=options
+  Records: https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/databases/data/options.json
+  Phone app manifest: https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/databases/manifest-options.webmanifest
+
+Per-service databases: 1860 (database.html?db=job:JOB-ID)
+Per-agent databases: 48 (database.html?db=agent:AGENT-ID)
+Hub: https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/databases/
+Manifest JSON: https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/databases/databases.json
+Static runs now; cloud database AI NOT deployed.

@@ -1,0 +1,508 @@
+{
+ "name": "Singularity Databases — every website own database",
+ "author": "Anonymous of Peace",
+ "free": "Free to use. No payment needed.",
+ "updated": "2026-12-27",
+ "order": "Justin 2026-12-27 23:18 EST: each website own database, database own AI, 2.0 database, network all + Singularity AI, phone app linked.",
+ "honest": "Static databases run now on Pages (records files + in-page database AI checking/pulling/reorganizing records). Cloud database AI / non-static API spec-ready, NOT deployed. Per-service/agent database = its own structured records file under data/jobs|agents/.",
+ "singularity_ai": {
+  "solver": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/",
+  "registry": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/capabilities/capabilities.json",
+  "route": "Ask Solver: \"databases\" or \"database AI\""
+ },
+ "databases": [
+  {
+   "id": "singularity",
+   "name": "Singularity Database",
+   "website": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/",
+   "description": "Solver lanes, records, seed",
+   "records_file": "data/singularity.json",
+   "records_count": 12,
+   "explorer_2_0": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/databases/database.html?db=singularity",
+   "explorer_original": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/databases/database-original.html?db=singularity",
+   "ai": {
+    "name": "Singularity Database AI",
+    "route": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/databases/database.html?db=singularity#ai",
+    "does": "Checks this database records, pulls matches, reorganizes by category/count, delivers answer + download. Local/static; cloud not deployed."
+   },
+   "phone_app": {
+    "name": "Singularity Database",
+    "manifest": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/databases/manifest-singularity.webmanifest",
+    "manifest_original": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/databases/manifest-singularity-original.webmanifest",
+    "note": "Separate installable app identity (own name/start_url/scope); original and 2.0 separate."
+   },
+   "network": {
+    "registry_capability": "database-singularity",
+    "singularity_solver": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/",
+    "hub": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/databases/",
+    "works_with": [
+     "database-jobs",
+     "database-agents",
+     "database-capabilities",
+     "database-activation",
+     "database-ecosystem",
+     "database-container"
+    ]
+   },
+   "status": "live",
+   "runtime": "static",
+   "upgrade": "Non-static API + cloud database AI spec-ready, NOT deployed."
+  },
+  {
+   "id": "jobs",
+   "name": "Jobs services Database",
+   "website": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/jobs/",
+   "description": "Every occupation service/product",
+   "records_file": "data/jobs.json",
+   "records_count": 1860,
+   "explorer_2_0": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/databases/database.html?db=jobs",
+   "explorer_original": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/databases/database-original.html?db=jobs",
+   "ai": {
+    "name": "Jobs services Database AI",
+    "route": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/databases/database.html?db=jobs#ai",
+    "does": "Checks this database records, pulls matches, reorganizes by category/count, delivers answer + download. Local/static; cloud not deployed."
+   },
+   "phone_app": {
+    "name": "Jobs services Database",
+    "manifest": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/databases/manifest-jobs.webmanifest",
+    "manifest_original": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/databases/manifest-jobs-original.webmanifest",
+    "note": "Separate installable app identity (own name/start_url/scope); original and 2.0 separate."
+   },
+   "network": {
+    "registry_capability": "database-jobs",
+    "singularity_solver": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/",
+    "hub": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/databases/",
+    "works_with": [
+     "database-singularity",
+     "database-agents",
+     "database-capabilities",
+     "database-activation",
+     "database-ecosystem",
+     "database-container"
+    ]
+   },
+   "status": "live",
+   "runtime": "static",
+   "upgrade": "Non-static API + cloud database AI spec-ready, NOT deployed."
+  },
+  {
+   "id": "agents",
+   "name": "Agents + bots Database",
+   "website": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/agents/",
+   "description": "Agent/bot types + maker",
+   "records_file": "data/agents.json",
+   "records_count": 48,
+   "explorer_2_0": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/databases/database.html?db=agents",
+   "explorer_original": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/databases/database-original.html?db=agents",
+   "ai": {
+    "name": "Agents + bots Database AI",
+    "route": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/databases/database.html?db=agents#ai",
+    "does": "Checks this database records, pulls matches, reorganizes by category/count, delivers answer + download. Local/static; cloud not deployed."
+   },
+   "phone_app": {
+    "name": "Agents + bots Database",
+    "manifest": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/databases/manifest-agents.webmanifest",
+    "manifest_original": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/databases/manifest-agents-original.webmanifest",
+    "note": "Separate installable app identity (own name/start_url/scope); original and 2.0 separate."
+   },
+   "network": {
+    "registry_capability": "database-agents",
+    "singularity_solver": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/",
+    "hub": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/databases/",
+    "works_with": [
+     "database-singularity",
+     "database-jobs",
+     "database-capabilities",
+     "database-activation",
+     "database-ecosystem",
+     "database-container"
+    ]
+   },
+   "status": "live",
+   "runtime": "static",
+   "upgrade": "Non-static API + cloud database AI spec-ready, NOT deployed."
+  },
+  {
+   "id": "capabilities",
+   "name": "Capabilities Database",
+   "website": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/capabilities/",
+   "description": "Universal capability registry",
+   "records_file": "data/capabilities.json",
+   "records_count": 240,
+   "explorer_2_0": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/databases/database.html?db=capabilities",
+   "explorer_original": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/databases/database-original.html?db=capabilities",
+   "ai": {
+    "name": "Capabilities Database AI",
+    "route": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/databases/database.html?db=capabilities#ai",
+    "does": "Checks this database records, pulls matches, reorganizes by category/count, delivers answer + download. Local/static; cloud not deployed."
+   },
+   "phone_app": {
+    "name": "Capabilities Database",
+    "manifest": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/databases/manifest-capabilities.webmanifest",
+    "manifest_original": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/databases/manifest-capabilities-original.webmanifest",
+    "note": "Separate installable app identity (own name/start_url/scope); original and 2.0 separate."
+   },
+   "network": {
+    "registry_capability": "database-capabilities",
+    "singularity_solver": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/",
+    "hub": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/databases/",
+    "works_with": [
+     "database-singularity",
+     "database-jobs",
+     "database-agents",
+     "database-activation",
+     "database-ecosystem",
+     "database-container"
+    ]
+   },
+   "status": "live",
+   "runtime": "static",
+   "upgrade": "Non-static API + cloud database AI spec-ready, NOT deployed."
+  },
+  {
+   "id": "activation",
+   "name": "Activation Database",
+   "website": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/activation/",
+   "description": "Universal Signature Activation Package",
+   "records_file": "data/activation.json",
+   "records_count": 26,
+   "explorer_2_0": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/databases/database.html?db=activation",
+   "explorer_original": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/databases/database-original.html?db=activation",
+   "ai": {
+    "name": "Activation Database AI",
+    "route": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/databases/database.html?db=activation#ai",
+    "does": "Checks this database records, pulls matches, reorganizes by category/count, delivers answer + download. Local/static; cloud not deployed."
+   },
+   "phone_app": {
+    "name": "Activation Database",
+    "manifest": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/databases/manifest-activation.webmanifest",
+    "manifest_original": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/databases/manifest-activation-original.webmanifest",
+    "note": "Separate installable app identity (own name/start_url/scope); original and 2.0 separate."
+   },
+   "network": {
+    "registry_capability": "database-activation",
+    "singularity_solver": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/",
+    "hub": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/databases/",
+    "works_with": [
+     "database-singularity",
+     "database-jobs",
+     "database-agents",
+     "database-capabilities",
+     "database-ecosystem",
+     "database-container"
+    ]
+   },
+   "status": "live",
+   "runtime": "static",
+   "upgrade": "Non-static API + cloud database AI spec-ready, NOT deployed."
+  },
+  {
+   "id": "ecosystem",
+   "name": "Ecosystem Database",
+   "website": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/ecosystem/",
+   "description": "43 ecosystem sites",
+   "records_file": "data/ecosystem.json",
+   "records_count": 43,
+   "explorer_2_0": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/databases/database.html?db=ecosystem",
+   "explorer_original": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/databases/database-original.html?db=ecosystem",
+   "ai": {
+    "name": "Ecosystem Database AI",
+    "route": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/databases/database.html?db=ecosystem#ai",
+    "does": "Checks this database records, pulls matches, reorganizes by category/count, delivers answer + download. Local/static; cloud not deployed."
+   },
+   "phone_app": {
+    "name": "Ecosystem Database",
+    "manifest": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/databases/manifest-ecosystem.webmanifest",
+    "manifest_original": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/databases/manifest-ecosystem-original.webmanifest",
+    "note": "Separate installable app identity (own name/start_url/scope); original and 2.0 separate."
+   },
+   "network": {
+    "registry_capability": "database-ecosystem",
+    "singularity_solver": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/",
+    "hub": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/databases/",
+    "works_with": [
+     "database-singularity",
+     "database-jobs",
+     "database-agents",
+     "database-capabilities",
+     "database-activation",
+     "database-container"
+    ]
+   },
+   "status": "live",
+   "runtime": "static",
+   "upgrade": "Non-static API + cloud database AI spec-ready, NOT deployed."
+  },
+  {
+   "id": "container",
+   "name": "Container Database",
+   "website": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/container/",
+   "description": "150 container entries",
+   "records_file": "data/container.json",
+   "records_count": 150,
+   "explorer_2_0": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/databases/database.html?db=container",
+   "explorer_original": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/databases/database-original.html?db=container",
+   "ai": {
+    "name": "Container Database AI",
+    "route": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/databases/database.html?db=container#ai",
+    "does": "Checks this database records, pulls matches, reorganizes by category/count, delivers answer + download. Local/static; cloud not deployed."
+   },
+   "phone_app": {
+    "name": "Container Database",
+    "manifest": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/databases/manifest-container.webmanifest",
+    "manifest_original": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/databases/manifest-container-original.webmanifest",
+    "note": "Separate installable app identity (own name/start_url/scope); original and 2.0 separate."
+   },
+   "network": {
+    "registry_capability": "database-container",
+    "singularity_solver": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/",
+    "hub": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/databases/",
+    "works_with": [
+     "database-singularity",
+     "database-jobs",
+     "database-agents",
+     "database-capabilities",
+     "database-activation",
+     "database-ecosystem"
+    ]
+   },
+   "status": "live",
+   "runtime": "static",
+   "upgrade": "Non-static API + cloud database AI spec-ready, NOT deployed."
+  },
+  {
+   "id": "qa",
+   "name": "Q&A Database",
+   "website": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/qa/",
+   "description": "Question/answer databases",
+   "records_file": "data/qa.json",
+   "records_count": 44,
+   "explorer_2_0": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/databases/database.html?db=qa",
+   "explorer_original": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/databases/database-original.html?db=qa",
+   "ai": {
+    "name": "Q&A Database AI",
+    "route": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/databases/database.html?db=qa#ai",
+    "does": "Checks this database records, pulls matches, reorganizes by category/count, delivers answer + download. Local/static; cloud not deployed."
+   },
+   "phone_app": {
+    "name": "Q&A Database",
+    "manifest": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/databases/manifest-qa.webmanifest",
+    "manifest_original": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/databases/manifest-qa-original.webmanifest",
+    "note": "Separate installable app identity (own name/start_url/scope); original and 2.0 separate."
+   },
+   "network": {
+    "registry_capability": "database-qa",
+    "singularity_solver": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/",
+    "hub": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/databases/",
+    "works_with": [
+     "database-singularity",
+     "database-jobs",
+     "database-agents",
+     "database-capabilities",
+     "database-activation",
+     "database-ecosystem"
+    ]
+   },
+   "status": "live",
+   "runtime": "static",
+   "upgrade": "Non-static API + cloud database AI spec-ready, NOT deployed."
+  },
+  {
+   "id": "mall",
+   "name": "Mall Database",
+   "website": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/mall/",
+   "description": "Mall wings",
+   "records_file": "data/mall.json",
+   "records_count": 10,
+   "explorer_2_0": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/databases/database.html?db=mall",
+   "explorer_original": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/databases/database-original.html?db=mall",
+   "ai": {
+    "name": "Mall Database AI",
+    "route": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/databases/database.html?db=mall#ai",
+    "does": "Checks this database records, pulls matches, reorganizes by category/count, delivers answer + download. Local/static; cloud not deployed."
+   },
+   "phone_app": {
+    "name": "Mall Database",
+    "manifest": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/databases/manifest-mall.webmanifest",
+    "manifest_original": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/databases/manifest-mall-original.webmanifest",
+    "note": "Separate installable app identity (own name/start_url/scope); original and 2.0 separate."
+   },
+   "network": {
+    "registry_capability": "database-mall",
+    "singularity_solver": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/",
+    "hub": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/databases/",
+    "works_with": [
+     "database-singularity",
+     "database-jobs",
+     "database-agents",
+     "database-capabilities",
+     "database-activation",
+     "database-ecosystem"
+    ]
+   },
+   "status": "live",
+   "runtime": "static",
+   "upgrade": "Non-static API + cloud database AI spec-ready, NOT deployed."
+  },
+  {
+   "id": "completion",
+   "name": "Completion Database",
+   "website": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/completion/",
+   "description": "Completion/audit records",
+   "records_file": "data/completion.json",
+   "records_count": 150,
+   "explorer_2_0": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/databases/database.html?db=completion",
+   "explorer_original": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/databases/database-original.html?db=completion",
+   "ai": {
+    "name": "Completion Database AI",
+    "route": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/databases/database.html?db=completion#ai",
+    "does": "Checks this database records, pulls matches, reorganizes by category/count, delivers answer + download. Local/static; cloud not deployed."
+   },
+   "phone_app": {
+    "name": "Completion Database",
+    "manifest": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/databases/manifest-completion.webmanifest",
+    "manifest_original": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/databases/manifest-completion-original.webmanifest",
+    "note": "Separate installable app identity (own name/start_url/scope); original and 2.0 separate."
+   },
+   "network": {
+    "registry_capability": "database-completion",
+    "singularity_solver": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/",
+    "hub": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/databases/",
+    "works_with": [
+     "database-singularity",
+     "database-jobs",
+     "database-agents",
+     "database-capabilities",
+     "database-activation",
+     "database-ecosystem"
+    ]
+   },
+   "status": "live",
+   "runtime": "static",
+   "upgrade": "Non-static API + cloud database AI spec-ready, NOT deployed."
+  },
+  {
+   "id": "construction-engine",
+   "name": "Construction Engine Database",
+   "website": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/construction-engine/",
+   "description": "Artifact construction records",
+   "records_file": "data/construction-engine.json",
+   "records_count": 3,
+   "explorer_2_0": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/databases/database.html?db=construction-engine",
+   "explorer_original": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/databases/database-original.html?db=construction-engine",
+   "ai": {
+    "name": "Construction Engine Database AI",
+    "route": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/databases/database.html?db=construction-engine#ai",
+    "does": "Checks this database records, pulls matches, reorganizes by category/count, delivers answer + download. Local/static; cloud not deployed."
+   },
+   "phone_app": {
+    "name": "Construction Engine Database",
+    "manifest": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/databases/manifest-construction-engine.webmanifest",
+    "manifest_original": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/databases/manifest-construction-engine-original.webmanifest",
+    "note": "Separate installable app identity (own name/start_url/scope); original and 2.0 separate."
+   },
+   "network": {
+    "registry_capability": "database-construction-engine",
+    "singularity_solver": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/",
+    "hub": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/databases/",
+    "works_with": [
+     "database-singularity",
+     "database-jobs",
+     "database-agents",
+     "database-capabilities",
+     "database-activation",
+     "database-ecosystem"
+    ]
+   },
+   "status": "live",
+   "runtime": "static",
+   "upgrade": "Non-static API + cloud database AI spec-ready, NOT deployed."
+  },
+  {
+   "id": "nothing",
+   "name": "Nothing Database",
+   "website": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/capabilities/",
+   "description": "nothing/void/zero/empty/null/blank/silence/none",
+   "records_file": "data/nothing.json",
+   "records_count": 6,
+   "explorer_2_0": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/databases/database.html?db=nothing",
+   "explorer_original": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/databases/database-original.html?db=nothing",
+   "ai": {
+    "name": "Nothing Database AI",
+    "route": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/databases/database.html?db=nothing#ai",
+    "does": "Checks this database records, pulls matches, reorganizes by category/count, delivers answer + download. Local/static; cloud not deployed."
+   },
+   "phone_app": {
+    "name": "Nothing Database",
+    "manifest": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/databases/manifest-nothing.webmanifest",
+    "manifest_original": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/databases/manifest-nothing-original.webmanifest",
+    "note": "Separate installable app identity (own name/start_url/scope); original and 2.0 separate."
+   },
+   "network": {
+    "registry_capability": "database-nothing",
+    "singularity_solver": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/",
+    "hub": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/databases/",
+    "works_with": [
+     "database-singularity",
+     "database-jobs",
+     "database-agents",
+     "database-capabilities",
+     "database-activation",
+     "database-ecosystem"
+    ]
+   },
+   "status": "live",
+   "runtime": "static",
+   "upgrade": "Non-static API + cloud database AI spec-ready, NOT deployed."
+  },
+  {
+   "id": "options",
+   "name": "Options Database",
+   "website": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/options.html",
+   "description": "Solver options/lanes",
+   "records_file": "data/options.json",
+   "records_count": 7,
+   "explorer_2_0": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/databases/database.html?db=options",
+   "explorer_original": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/databases/database-original.html?db=options",
+   "ai": {
+    "name": "Options Database AI",
+    "route": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/databases/database.html?db=options#ai",
+    "does": "Checks this database records, pulls matches, reorganizes by category/count, delivers answer + download. Local/static; cloud not deployed."
+   },
+   "phone_app": {
+    "name": "Options Database",
+    "manifest": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/databases/manifest-options.webmanifest",
+    "manifest_original": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/databases/manifest-options-original.webmanifest",
+    "note": "Separate installable app identity (own name/start_url/scope); original and 2.0 separate."
+   },
+   "network": {
+    "registry_capability": "database-options",
+    "singularity_solver": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/",
+    "hub": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/databases/",
+    "works_with": [
+     "database-singularity",
+     "database-jobs",
+     "database-agents",
+     "database-capabilities",
+     "database-activation",
+     "database-ecosystem"
+    ]
+   },
+   "status": "live",
+   "runtime": "static",
+   "upgrade": "Non-static API + cloud database AI spec-ready, NOT deployed."
+  }
+ ],
+ "per_service": {
+  "jobs": {
+   "count": 1860,
+   "pattern": "data/jobs/JOB-ID.json",
+   "explorer": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/databases/database.html?db=job:JOB-ID"
+  },
+  "agents": {
+   "count": 48,
+   "pattern": "data/agents/AGENT-ID.json",
+   "explorer": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/databases/database.html?db=agent:AGENT-ID"
+  }
+ }
+}

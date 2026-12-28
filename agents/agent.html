@@ -33,6 +33,7 @@ document.getElementById('main').innerHTML='<h1>'+esc(a.title)+'</h1><p class="le
 '<label>Your goal<textarea id="goal" rows="2"></textarea></label>'+
 '<p><button id="specBtn" type="button">Generate build spec</button>'+
 '<button id="dlBtn" class="alt" type="button" disabled>Download spec (.txt)</button>'+
+'<p>Own database + database AI: <a href="../databases/database.html?db=agent:'+a.id+'">2.0 database</a> · <a href="../databases/database-original.html?db=agent:'+a.id+'">original database</a> · <a href="../databases/">all databases</a> (separate phone app linked there)</p>'+
 '<button id="appBtn" class="alt" type="button">Download separate app package (.json)</button>'+
 '<a class="btn alt" href="../?q='+encodeURIComponent('Act as '+a.title+': ')+'">Ask Singularity as this agent</a></p>'+
 '<pre id="out" hidden></pre></section>'+

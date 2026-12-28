@@ -64,7 +64,22 @@
       have: function () { return 'installable standalone, offline shell'; }, missing: 'PWA manifest/icons/SW/install missing' },
     { id: 'activation', label: 'Universal Signature Activation Package (doc + machine-readable spec)',
       need: function (m) { return m.activation === true; },
-      have: function () { return 'activation package live'; }, missing: 'activation package missing' }
+      have: function () { return 'activation package live'; }, missing: 'activation package missing' },
+    { id: 'own-database', label: 'Own database for every website/section/service/agent (structured records file)',
+      need: function (m) { return (m.databases_total || 0) >= 13 && (m.per_service_databases || 0) >= 1908; },
+      have: function (m) { return (m.databases_total || 0) + ' section + ' + (m.per_service_databases || 0) + ' per-service/agent databases'; }, missing: 'section/per-service databases below floor (named in ledger)' },
+    { id: 'database-ai', label: 'Database own AI (checks records, pulls, reorganizes, delivers; cloud labeled not deployed)',
+      need: function (m) { return m.database_ai === true; },
+      have: function () { return 'own AI chat on every database explorer'; }, missing: 'database AI missing' },
+    { id: 'database-2-0', label: 'Database 2.0 version (original + 2.0 explorer, same records, cross-linked)',
+      need: function (m) { return m.database_2_0 === true; },
+      have: function () { return 'original plain + 2.0 database explorer each'; }, missing: 'database 2.0/original pair missing' },
+    { id: 'networked', label: 'Networked all + Singularity AI (registry entry, solver route, works-with, collapse/checksum)',
+      need: function (m) { return m.networked === true; },
+      have: function () { return 'registry + solver + hub cross-links'; }, missing: 'networking missing for some item (named in ledger)' },
+    { id: 'phone-app-linked', label: 'Phone app version linked from each (separate app identity, original/2.0 separate)',
+      need: function (m) { return m.phone_app_linked === true; },
+      have: function () { return 'separate manifest/package per database/section/service'; }, missing: 'phone-app link missing' }
   ];
   function checksum(reg) {
     var m = reg.meta || {};

@@ -2,7 +2,7 @@
    Round 2: deletes ONLY Singularity-owned caches (singularity-v2- prefix),
    network-first for HTML/JS/JSON/CSS so hourly fixes reach returning phones, cache is offline fallback only; JSON/assets fail honestly
    instead of silently serving HTML. */
-var CACHE = 'singularity-v2-2.0.18';
+var CACHE = 'singularity-v2-2.0.19';
 var PREFIX = 'singularity-v2-';
 var ASSETS = ['./', './index.html', './options.html', './accessible.html', './brain.js', './app.js', './design-tokens.css', './design-system.css',
   './components.css', './animations.css', './responsive.css', './accessibility.css', './theme.js', './navigation.js',
@@ -11,6 +11,7 @@ var ASSETS = ['./', './index.html', './options.html', './accessible.html', './br
   './capabilities/','./capabilities/index.html','./capabilities/black-hole.html','./capabilities/acceptance.html',
   './capabilities/registry.js','./capabilities/capabilities.json','./capabilities/accessible.html','./capabilities/accessible.txt',
   './agents/','./agents/index.html','./agents/agent.html','./agents/agent-original.html','./agents/agents-data.js','./agents/agents-core.js','./agents/accessible.txt',
+  './databases/','./databases/index.html','./databases/index-original.html','./databases/database.html','./databases/database-original.html','./databases/db-core.js','./databases/db-ui.js','./databases/databases.json','./databases/accessible.html','./databases/accessible.txt',
   './activation/','./activation/index.html','./activation/activation.txt','./activation/activation.json','./activation/accessible.html',
   './jobs/job-original.html'];
 self.addEventListener('install', function (e) {

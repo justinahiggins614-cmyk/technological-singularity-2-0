@@ -82,3 +82,4 @@ Capabilities: https://justinahiggins614-cmyk.github.io/technological-singularity
 Agents: https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/agents/
 Activation: https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/activation/
 Black hole: https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/capabilities/black-hole.html
+Databases hub (every website own database + database AI + 2.0): https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/databases/

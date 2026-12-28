@@ -51,3 +51,4 @@ Two pages: All-in-One Solver https://justinahiggins614-cmyk.github.io/technologi
 - Computer chip maker (product website): https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/jobs/job.html?id=computer-chip-maker
 - Nothing maker: https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/jobs/job.html?id=nothing-maker
 Phone app: separate installable PWA per section/service, original and 2.0 separate, networked into Singularity.
+Databases (every website own database + own database AI + original/2.0 + separate phone app, 1,921 databases): https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/databases/

@@ -23,6 +23,7 @@
     if (/\bcapabilit(y|ies)\b/.test(t)) return 'capabilities';
     if (/\b(agents?|bots?)\b/.test(t)) return 'agents';
     if (/\bactivation\b/.test(t)) return 'activation';
+    if (/^(databases|show databases|list databases|open databases)\b|\b(database ai|own database|databases hub|database 2 0)\b/.test(t)) return 'owndb';
     if (/\b(jobs?|careers?|occupations?|professions?|hiring|hire|organization builder|build (an? )?(organization|team|company)|jobs universe)\b/.test(t)) return 'jobs';
     if (/\ball options\b|\boptions page\b/.test(t)) return 'options';
     if (/^(help|what can you do|abilities|all abilities|what abilities|menu|options)\b/.test(t)) return 'help';
@@ -91,6 +92,7 @@
       '• LLM: Auto/Local/WebLLM/Ollama/Cloud modes above — real model only when one actually responds, solver fallback labeled\n' +
       '• Jobs: “Plumber, leak under sink”, “Computer chip maker” — 1,860 occupation service/product pages, guided fix + image/video chat, free, no fake employees\n' +
       '• Agents: “Show agents” — 48 agent/bot types + universal maker\n' +
+      '• Databases: “Databases” — every website own database + database AI + 2.0 + phone app\n' +
       '• Black hole: “Collapse”, “Expand”, “All done?” — seed manifest + bare-minimum checksum\n' +
       '• Activation: “Activation package” — self-contained spec for any online AI\n' +
       '• Tools/workspaces: “Show all options”\n' +
@@ -142,6 +144,13 @@
       if (kind === 'jobs') return Promise.resolve({text:'Jobs services — every occupation is a service the program does with you (guided fix, image/video chat intake, calculator, generator, AI help) or a product website like the computer chip maker. Free to use. No fake employees. 1,860 pages across 18 fields; an organization is covered by networking services, not fake hiring.\n' + BASE + 'jobs/\nChip maker: ' + BASE + 'jobs/job.html?id=computer-chip-maker\nPlumber guided fix: ' + BASE + 'jobs/job.html?id=plumber\nNot listed? The universal generator makes it on the spot.',kind:'answer',artifact:null,engineLabel:'Engine: Ability router — Jobs services (static, free; cloud vision non-static pending)'});
       if (kind === 'agents') return Promise.resolve({text:'Agents + bots library — 48 types (chat, research, coding, data, ops, legal-prep, repair, orchestrators, nothing/silence, future-grade) plus a universal maker for new types. Static spec + in-page maker runs now; hosted runtime spec-ready, not deployed. No fake deployed agents.\n' + BASE + 'agents/',kind:'answer',artifact:null,engineLabel:'Engine: Ability router — Agents + bots'});
       if (kind === 'activation') return Promise.resolve({text:'Universal Signature Activation Package — self-contained doc + machine-readable spec: seed verification, network discovery, generator use, verifiable assets, honest not-operational list.\n' + BASE + 'activation/\nJSON: ' + BASE + 'activation/activation.json',kind:'answer',artifact:null,engineLabel:'Engine: Ability router — Activation package'});
+      if (kind === 'owndb') {
+        return getJson('databases/databases.json').then(function (dm) {
+          var total = dm.databases.length + dm.per_service.jobs.count + dm.per_service.agents.count;
+          return { text: 'Every website has its own database — ' + total + ' databases: ' + dm.databases.length + ' section databases + ' + dm.per_service.jobs.count + ' occupation/product + ' + dm.per_service.agents.count + ' agent databases. Each: structured records, own database AI (checks/pulls/reorganizes/delivers), original + 2.0 explorer, separate phone app linked, networked to this Solver. Static runs now; cloud database AI NOT deployed.\n' + BASE + 'databases/\nExample plumber database + AI: ' + BASE + 'databases/database.html?db=job:plumber',
+            kind: 'answer', artifact: null, engineLabel: 'Engine: Ability router — databases hub (capabilities used: databases-hub, database-ai, database-2-0-explorer)' };
+        }).catch(function () { return { text: 'Databases hub: ' + BASE + 'databases/', kind: 'answer', artifact: null, engineLabel: 'Engine: Ability router — databases link' }; });
+      }
       if (kind === 'capabilities' || kind === 'collapse' || kind === 'expand' || kind === 'checksum') {
         return getJson('capabilities/capabilities.json').then(function (reg) {
           var Rg = global.SingularityRegistry;
