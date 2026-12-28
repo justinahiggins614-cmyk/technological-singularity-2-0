@@ -79,6 +79,27 @@ job.tasks.map(function(t){return '<li>'+esc(t)+'</li>';}).join('')+'</ul>'+
 '<label>Restore exported case (.json)<input id="caseImport" type="file" accept=".json,application/json" style="width:100%;font-size:16px;padding:10px;margin:5px 0"></label>'+
 '<p class="muted small">Import is checksum-validated on this device; tampered or foreign records are rejected and named. Each saved case also downloads a bring-to-a-pro handoff packet — generated here, nothing sent or booked for you.</p>'+
 '<div id="caseList" aria-live="polite"></div></section>'+
+'<section class="card" aria-label="Compare written quotes"><h2>Compare written quotes — apples to apples</h2>'+
+'<p class="muted">Give: the written estimates you got (2-3 is best). Get: totals with tax, deposit and balance, median and spread, and flags for what is missing — license, permit, warranty, written quote. Your numbers only, on this device; no market price is claimed and nothing is sent or booked.</p>'+
+[1,2,3].map(function(n){return '<fieldset style="border:1px solid var(--line);border-radius:12px;margin:10px 0"><legend>Quote '+n+'</legend>'+
+'<label>Name<input id="q'+n+'name" placeholder="e.g. Company A"></label>'+
+'<div class="calcgrid">'+
+'<label>Parts ($)<input id="q'+n+'parts" type="number" min="0" step="any" value="0"></label>'+
+'<label>Labor ($)<input id="q'+n+'labor" type="number" min="0" step="any" value="0"></label>'+
+'<label>Permit / fees ($)<input id="q'+n+'permitFees" type="number" min="0" step="any" value="0"></label>'+
+'<label>Other ($)<input id="q'+n+'other" type="number" min="0" step="any" value="0"></label>'+
+'<label>Tax %<input id="q'+n+'taxPct" type="number" min="0" max="100" step="any" value="0"></label>'+
+'<label>Deposit %<input id="q'+n+'depositPct" type="number" min="0" max="100" step="any" value="0"></label>'+
+'<label>Warranty (days)<input id="q'+n+'warrantyDays" type="number" min="0" step="1" value="0"></label>'+
+'<label>Starts in (days)<input id="q'+n+'startDays" type="number" min="0" step="1" value="0"></label>'+
+'<label>Takes (days)<input id="q'+n+'durationDays" type="number" min="0" step="1" value="1"></label></div>'+
+'<label>Licensed / insured?<select id="q'+n+'licensed" style="width:100%;font-size:17px;padding:12px;border-radius:12px;border:1px solid var(--line);background:#081a38;color:var(--text);margin:5px 0"><option value="unknown">Not confirmed yet</option><option value="yes">Yes — number given</option><option value="no">No</option></select></label>'+
+'<label>Permit?<select id="q'+n+'permit" style="width:100%;font-size:17px;padding:12px;border-radius:12px;border:1px solid var(--line);background:#081a38;color:var(--text);margin:5px 0"><option value="unknown">Unknown yet</option><option value="included">Included in price</option><option value="not-included">Needed, not included</option><option value="not-needed">Not needed</option></select></label>'+
+'<label><input id="q'+n+'written" type="checkbox" style="width:auto"> Written estimate in hand</label></fieldset>';}).join('')+
+'<p><button id="quoteBtn" type="button">Compare quotes</button>'+
+'<button id="quoteDownload" class="alt" type="button" disabled>Download comparison (.txt)</button>'+
+'<button id="quoteCopy" class="alt" type="button" disabled>Copy comparison</button></p>'+
+'<pre id="quoteOut" hidden aria-live="polite"></pre></section>'+
 '<section class="card"><h2>'+esc(calc.label)+'</h2><p class="muted">Real math, your numbers. Nothing is sent anywhere.</p>'+
 '<div class="calcgrid">'+calc.fields.map(function(f){return '<label>'+esc(f[1])+'<input data-k="'+f[0]+'" type="number" step="any" value="'+f[2]+'"></label>';}).join('')+'</div>'+
 '<p><button id="calcBtn" type="button">Calculate</button></p><div id="calcOut" aria-live="polite"></div></section>'+
@@ -225,6 +246,21 @@ document.getElementById('caseImport').onchange=function(ev){
  reader.onerror=function(){alert('Could not read that file on this device.');};
  reader.readAsText(f); ev.target.value='';};
 renderCases();
+var lastQuote='';
+document.getElementById('quoteBtn').onclick=function(){
+ var quotes=[1,2,3].map(function(n){ function v(k){return document.getElementById('q'+n+k).value;}
+  return { name:v('name'), parts:v('parts'), labor:v('labor'), permitFees:v('permitFees'),
+   other:v('other'), taxPct:v('taxPct'), depositPct:v('depositPct'),
+   warrantyDays:v('warrantyDays'), startDays:v('startDays'), durationDays:v('durationDays'),
+   licensed:v('licensed'), permit:v('permit'),
+   written:document.getElementById('q'+n+'written').checked }; })
+  .filter(function(q){ return q.name.trim()||parseFloat(q.parts)>0||parseFloat(q.labor)>0; });
+ lastQuote=C.compareQuotes(job,quotes).text;
+ var o=document.getElementById('quoteOut');o.hidden=false;o.textContent=lastQuote;
+ document.getElementById('quoteDownload').disabled=false;
+ document.getElementById('quoteCopy').disabled=false;};
+document.getElementById('quoteDownload').onclick=function(){if(lastQuote)download(job.id+'-quote-comparison.txt',lastQuote);};
+document.getElementById('quoteCopy').onclick=function(){if(lastQuote)copyText(lastQuote);};
 var lastSet=null;
 document.getElementById('setBtn').onclick=function(){lastSet=C.completeSet(D,job);
  var o=document.getElementById('setOut');o.hidden=false;o.textContent=lastSet.text;

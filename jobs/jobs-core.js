@@ -819,6 +819,105 @@
     L.push('','By Anonymous of Peace.');
     return L.join('\n');
   }
+  /* Hourly 2026-12-28 09:12: quote/estimate comparator. The handoff
+     packet (08:12) tells the user what to ask; this closes the next
+     step: compare the written estimates they bring back, apples to
+     apples, on-device. Only the user's own numbers are used — no
+     market prices, salary or rate claims are invented. Flags name
+     what is missing (license info, permit, warranty, written quote,
+     high deposit) without claiming any law; cheapest is reported,
+     never recommended as best. */
+  function qnum(x,max){ var n=parseFloat(x); if(!isFinite(n)||n<0) return 0;
+    return Math.min(n, max||100000000); }
+  function normalizeQuote(input, index){
+    input=input||{};
+    var licensed=['yes','no','unknown'].indexOf(input.licensed)>=0?input.licensed:'unknown';
+    var permit=['included','not-included','not-needed','unknown'].indexOf(input.permit)>=0?input.permit:'unknown';
+    var q={ name:clip(input.name,80)||('Quote '+((index||0)+1)),
+      parts:qnum(input.parts), labor:qnum(input.labor),
+      permitFees:qnum(input.permitFees), other:qnum(input.other),
+      taxPct:qnum(input.taxPct,100), depositPct:qnum(input.depositPct,100),
+      warrantyDays:Math.round(qnum(input.warrantyDays,36500)),
+      startDays:Math.round(qnum(input.startDays,3650)),
+      durationDays:Math.round(qnum(input.durationDays,3650)),
+      licensed:licensed, permit:permit, written:!!input.written,
+      notes:clip(input.notes,500) };
+    q.subtotal=num(q.parts+q.labor+q.permitFees+q.other);
+    q.tax=num(q.subtotal*q.taxPct/100);
+    q.total=num(q.subtotal+q.tax);
+    q.depositDue=num(q.total*q.depositPct/100);
+    q.balance=num(q.total-q.depositDue);
+    q.flags=[];
+    if(q.total<=0) q.flags.push('no price entered yet');
+    if(!q.written) q.flags.push('not a written estimate — get it in writing before paying');
+    if(q.licensed==='unknown') q.flags.push('license/insurance not confirmed — ask for the number and verify it with the official source');
+    if(q.licensed==='no') q.flags.push('says not licensed — licensed/permitted work belongs to a licensed pro');
+    if(q.permit==='unknown') q.flags.push('permit need unknown — ask whether a permit is needed and who pulls it');
+    if(q.permit==='not-included') q.flags.push('permit fees not included — the real total will be higher');
+    if(q.warrantyDays<=0) q.flags.push('no warranty stated — ask what is covered and for how long');
+    if(q.depositPct>50) q.flags.push('deposit over half the total — verify the business and consider staged payments tied to finished work');
+    q.complete=q.total>0&&q.written&&q.licensed==='yes'&&q.warrantyDays>0&&
+      (q.permit==='included'||q.permit==='not-needed');
+    return q;
+  }
+  function compareQuotes(job, quotes){
+    var rows=(Array.isArray(quotes)?quotes:[]).slice(0,8)
+      .map(function(q,i){ return normalizeQuote(q,i); })
+      .filter(function(q){ return q.total>0||q.flags.length; });
+    var priced=rows.filter(function(q){ return q.total>0; });
+    var sorted=priced.slice().sort(function(a,b){ return a.total-b.total; });
+    var cheapest=sorted.length?sorted[0]:null;
+    var median=null;
+    if(sorted.length){ var m=Math.floor(sorted.length/2);
+      median=sorted.length%2?sorted[m].total:num((sorted[m-1].total+sorted[m].total)/2); }
+    var spread=sorted.length>1?num(sorted[sorted.length-1].total-sorted[0].total):0;
+    var complete=sorted.filter(function(q){ return q.complete; });
+    var bestComplete=complete.length?complete[0]:null;
+    var L=[job.title+' — QUOTE COMPARISON (your numbers, compared on this device)',
+      'Free to use. No fake employees. Nothing sent or booked. Only the estimates',
+      'you entered are compared — no market price, rate or salary claim is made.',''];
+    if(!rows.length) L.push('No quotes entered yet. Get 2-3 written estimates, then enter',
+      'parts, labor, permit/other fees, tax, deposit, warranty and start time for each.');
+    rows.forEach(function(q,i){
+      L.push((i+1)+'. '+q.name+' — TOTAL '+money(q.total)+
+        (cheapest&&q===cheapest&&priced.length>1?' (lowest entered)':'')+
+        (bestComplete&&q===bestComplete?' (lowest complete quote)':''),
+        '   Parts '+money(q.parts)+' · Labor '+money(q.labor)+
+        ' · Permit/fees '+money(q.permitFees)+' · Other '+money(q.other)+
+        ' · Tax '+q.taxPct+'% = '+money(q.tax),
+        '   Deposit '+q.depositPct+'% = '+money(q.depositDue)+' · Balance '+money(q.balance)+
+        ' · Warranty '+(q.warrantyDays?q.warrantyDays+' days':'none stated')+
+        ' · Starts in '+q.startDays+'d · Takes '+q.durationDays+'d',
+        '   Licensed/insured: '+q.licensed+' · Permit: '+q.permit+
+        ' · Written estimate: '+(q.written?'yes':'no'));
+      if(q.notes) L.push('   Notes: '+q.notes);
+      q.flags.forEach(function(f){ L.push('   ! '+f); });
+      L.push('');
+    });
+    if(priced.length===1) L.push('Only one priced quote — one number cannot show whether a price',
+      'is fair. Get at least one more written estimate for the same scope.','');
+    if(priced.length>1){
+      L.push('Median entered total: '+money(median)+' · Spread low-to-high: '+money(spread)+'.');
+      if(spread>0&&cheapest&&spread>cheapest.total*0.5)
+        L.push('The spread is wide — check the quotes cover the SAME scope (parts quality,',
+          'permit, warranty, cleanup) before treating the lowest as the best deal.');
+      if(bestComplete) L.push('Lowest COMPLETE quote (written, licensed, warranty, permit settled): '+
+        bestComplete.name+' at '+money(bestComplete.total)+'. Cheapest overall is not always best value.');
+      else L.push('No quote is complete yet (written + licensed + warranty + permit settled) —',
+        'close those gaps before choosing; the flags above name what is missing.');
+      L.push('');
+    }
+    L.push('BEFORE YOU SIGN OR PAY',
+      '  [ ] Same scope in writing on every quote you compare',
+      '  [ ] License/insurance number verified with the official source',
+      '  [ ] Permit need settled, and who pulls it',
+      '  [ ] Payment schedule tied to finished stages, final payment after verify',
+      '  [ ] Warranty in writing: what is covered, how long, who honors it','',
+      'Safety: danger now = emergency services first. Licensed/permitted work = licensed pro.',
+      'By Anonymous of Peace.');
+    return { rows:rows, cheapest:cheapest, median:median, spread:spread,
+      bestComplete:bestComplete, text:L.join('\n') };
+  }
   var api = { expand: expand, byId: byId, search: search, CALCS: CALCS, calc: calc, money: money,
     hashId: hashId, checklist: checklist, orgPlan: orgPlan, specSheet: specSheet, makeNeed: makeNeed,
     serviceFor: serviceFor, safetyFor: safetyFor, symptomsFor: symptomsFor, guidedFix: guidedFix,
@@ -828,7 +927,8 @@
     completeSet: completeSet, depthProfile: depthProfile, EMERGING: EMERGING, plainSummary: plainSummary,
     WEBSITE_TYPES: WEBSITE_TYPES, coverageAudit: coverageAudit, jobCoverageMap: jobCoverageMap,
     CASE_STATUSES: CASE_STATUSES, caseRecord: caseRecord, validateCase: validateCase, caseText: caseText,
-    importCase: importCase, importCases: importCases, handoffPacket: handoffPacket };
+    importCase: importCase, importCases: importCases, handoffPacket: handoffPacket,
+    normalizeQuote: normalizeQuote, compareQuotes: compareQuotes };
   g.JobsCore = api;
   if (typeof module !== 'undefined' && module.exports) module.exports = api;
 })(typeof window !== 'undefined' ? window : globalThis);
