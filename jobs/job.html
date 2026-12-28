@@ -95,10 +95,14 @@ job.tasks.map(function(t){return '<li>'+esc(t)+'</li>';}).join('')+'</ul>'+
 '<button id="setCopy" class="alt" type="button" disabled>Copy</button></p>'+
 '<pre id="setOut" hidden aria-live="polite"></pre></section>'+
 '<section class="card" aria-label="Depth profile and plain language"><h2>Depth profile + plain language / español</h2>'+
-'<p class="muted">Give: one tap. Get: the full depth profile for this job — working day/week, tools, quality checks, failure modes, entry path and research checklist (verify licensing with the official source; no invented credentials or salary claims) — plus a plain-language summary in English or Spanish. Emerging jobs use this same shell from the hub watch list.</p>'+
+'<p class="muted">Give: one tap. Get: the full depth profile for this job — working day/week, tools, quality checks, failure modes, entry path and research checklist (verify licensing with the official source; no invented credentials or salary claims) — plus a plain-language summary in English, Spanish, French, Portuguese or German, and its coverage map (field, family, specialties, tasks, industries, every website type). Emerging jobs use this same shell from the hub watch list.</p>'+
 '<p><button id="depthBtn" type="button">Generate depth profile</button>'+
 '<button id="plainBtn" class="alt" type="button">Plain-language summary</button>'+
 '<button id="plainEsBtn" class="alt" type="button">Resumen en español</button>'+
+'<button id="plainFrBtn" class="alt" type="button">Résumé en français</button>'+
+'<button id="plainPtBtn" class="alt" type="button">Resumo em português</button>'+
+'<button id="plainDeBtn" class="alt" type="button">Zusammenfassung auf Deutsch</button>'+
+'<button id="coverMapBtn" class="alt" type="button">Coverage map + website types</button>'+
 '<button id="depthDownload" class="alt" type="button" disabled>Download (.txt)</button>'+
 '<button id="depthCopy" class="alt" type="button" disabled>Copy</button></p>'+
 '<pre id="depthOut" hidden aria-live="polite"></pre></section>'+
@@ -172,6 +176,10 @@ function showDepth(t){lastDepth=t;var o=document.getElementById('depthOut');o.hi
 document.getElementById('depthBtn').onclick=function(){showDepth(C.depthProfile(D,job));};
 document.getElementById('plainBtn').onclick=function(){showDepth(C.plainSummary(job,'en'));};
 document.getElementById('plainEsBtn').onclick=function(){showDepth(C.plainSummary(job,'es'));};
+document.getElementById('plainFrBtn').onclick=function(){showDepth(C.plainSummary(job,'fr'));};
+document.getElementById('plainPtBtn').onclick=function(){showDepth(C.plainSummary(job,'pt'));};
+document.getElementById('plainDeBtn').onclick=function(){showDepth(C.plainSummary(job,'de'));};
+document.getElementById('coverMapBtn').onclick=function(){showDepth(C.jobCoverageMap(D,job));};
 document.getElementById('depthDownload').onclick=function(){if(lastDepth)download(job.id+'-depth-profile.txt',lastDepth);};
 document.getElementById('depthCopy').onclick=function(){if(lastDepth)copyText(lastDepth);};
 document.getElementById('appPkgBtn').onclick=function(){var pkg={name:job.title+' — service app',short_name:job.title.slice(0,24),

@@ -99,6 +99,12 @@ nav.top{display:flex;flex-wrap:wrap;gap:14px;padding:14px 16px;border-bottom:1px
 <section class="card" aria-label="Emerging jobs watch"><h2 style="margin-top:0">Emerging-jobs watch — new work, same ready-to-go shell</h2>
 <p class="muted">AI-era, climate, space, biotech, creator and gig roles on watch. Each opens as a generated service/product page with guided photo/video intake, calculator, generator and service network — labeled generated, no fake employees or credentials. Every job page also now generates a depth profile plus plain-language / Spanish summary.</p>
 <p id="emergingList"></p></section>
+<section class="card" aria-label="Coverage audit"><h2 style="margin-top:0">Coverage audit — fields to tasks, every website type</h2>
+<p class="muted">Give: one tap. Get: the live-computed audit — fields, families, jobs, specialty and task mini-services, industry verticals, organization bundles, emerging watch, and the website-types map every job is covered by (service, product, calculator, generator, database pair, AI, organization, accessible, app, speck, original, universal). Honest gaps named, counts computed from the directory, never hand-claimed. Every job page also carries plain summaries in English, Spanish, French, Portuguese and German.</p>
+<p><button id="auditBtn" type="button">Generate coverage audit</button>
+<button id="auditDownload" class="alt" type="button" disabled>Download audit (.txt)</button>
+<button id="auditCopy" class="alt" type="button" disabled>Copy audit</button></p>
+<pre id="auditOut" hidden aria-live="polite"></pre></section>
 <p class="small muted">Honest label: wave 1 is a template-derived directory (structured family templates + explicit role lists) with a dynamic service page per job. Tasks/tools are starting points to tailor. No salary or employment statistics are claimed. Check licensing/credential requirements where required. Complete-set packages generate live on every job page; master-catalog merge is package-only pending Justin's call. Checked hourly until all possible jobs are covered.</p>
 <p class="small muted">Free to use. By Anonymous of Peace. Questions stay on your device; AI help routes to the Singularity solver with job context.</p>
 <p class="small">Plain links: <a href="accessible.txt">accessible.txt</a> · <a href="fields/">fields index</a> · <a href="../">Solver</a> · <a href="../mall/">Mall</a></p>
@@ -143,6 +149,16 @@ document.getElementById('needDownload').onclick=function(){if(lastNeed)download(
 document.getElementById('needCopy').onclick=function(){if(!lastNeed)return;var t=lastNeed.text;
  if(navigator.clipboard&&navigator.clipboard.writeText)navigator.clipboard.writeText(t).then(function(){alert('Copied.');},function(){prompt('Copy the spec:',t);});
  else prompt('Copy the spec:',t);};
+var lastAudit='';
+document.getElementById('auditBtn').onclick=function(){lastAudit=C.coverageAudit(D).text;
+ var o=document.getElementById('auditOut');o.hidden=false;o.textContent=lastAudit;
+ document.getElementById('auditDownload').disabled=false;document.getElementById('auditCopy').disabled=false;};
+document.getElementById('auditDownload').onclick=function(){if(!lastAudit)return;
+ var a=document.createElement('a');a.href=URL.createObjectURL(new Blob([lastAudit],{type:'text/plain'}));
+ a.download='jobs-coverage-audit.txt';document.body.appendChild(a);a.click();a.remove();};
+document.getElementById('auditCopy').onclick=function(){if(!lastAudit)return;
+ if(navigator.clipboard&&navigator.clipboard.writeText)navigator.clipboard.writeText(lastAudit).then(function(){alert('Copied.');},function(){prompt('Copy:',lastAudit);});
+ else prompt('Copy:',lastAudit);};
 document.getElementById('emergingList').innerHTML=C.EMERGING.map(function(e){return '<a class="btn alt" href="'+e.href+'" title="'+esc(e.about)+'">'+esc(e.title)+'</a>';}).join(' ');
 var orgSel=document.getElementById('orgType');
 C.ORG_TYPES.forEach(function(t){var o=document.createElement('option');o.value=t.id;o.textContent=t.title;orgSel.appendChild(o);});

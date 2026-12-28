@@ -584,6 +584,39 @@
         'Nota honesta: el titulo del oficio y las tareas vienen del registro en ingles; esta plantilla en espanol cubre el servicio. Verifica licencias en tu lugar.',
         'Por Anonymous of Peace.'].join('\n');
     }
+    if(lang==='fr'){
+      return [job.title+' — résumé en langage simple',
+        'Ce service est gratuit. Il n\'y a pas de faux employés : cette page fait le travail avec vous.',
+        'Vous pouvez montrer une photo ou une vidéo. Le fichier reste sur votre téléphone ; rien n\'est envoyé.',
+        'Décrivez le problème avec vos mots. La page vous guide étape par étape : sécurité d\'abord, outils, étapes, test final et registre.',
+        'Travail principal : '+tasks.join('; ')+'.',
+        'Résultat : '+outs.join('; ')+'.',
+        'Sécurité : en cas de danger, appelez les urgences. Si le travail exige une licence ou un permis, cherchez un professionnel agréé.',
+        'Note honnête : le titre du métier et les tâches viennent du registre en anglais ; ce modèle en français couvre le service. Vérifiez les licences chez vous.',
+        'Par Anonymous of Peace.'].join('\n');
+    }
+    if(lang==='pt'){
+      return [job.title+' — resumo em linguagem simples',
+        'Este serviço é gratuito. Não há funcionários falsos: esta página faz o trabalho com você.',
+        'Você pode mostrar uma foto ou vídeo. O arquivo fica no seu telefone; nada é enviado.',
+        'Descreva o problema com suas palavras. A página guia você passo a passo: segurança primeiro, ferramentas, passos, teste final e registro.',
+        'Trabalho principal: '+tasks.join('; ')+'.',
+        'Resultado: '+outs.join('; ')+'.',
+        'Segurança: se houver perigo, chame a emergência. Se o trabalho precisa de licença ou permissão, procure um profissional licenciado.',
+        'Nota honesta: o título da profissão e as tarefas vêm do registro em inglês; este modelo em português cobre o serviço. Verifique licenças no seu lugar.',
+        'Por Anonymous of Peace.'].join('\n');
+    }
+    if(lang==='de'){
+      return [job.title+' — Zusammenfassung in einfacher Sprache',
+        'Dieser Dienst ist kostenlos. Es gibt keine falschen Mitarbeiter: diese Seite erledigt die Arbeit mit Ihnen.',
+        'Sie können ein Foto oder Video zeigen. Die Datei bleibt auf Ihrem Telefon; nichts wird hochgeladen.',
+        'Beschreiben Sie das Problem in Ihren Worten. Die Seite führt Sie Schritt für Schritt: Sicherheit zuerst, Werkzeuge, Schritte, Endtest und Protokoll.',
+        'Hauptarbeit: '+tasks.join('; ')+'.',
+        'Ergebnis: '+outs.join('; ')+'.',
+        'Sicherheit: Bei Gefahr rufen Sie den Notruf. Braucht die Arbeit eine Lizenz oder Genehmigung, suchen Sie einen lizenzierten Fachbetrieb.',
+        'Ehrlicher Hinweis: Berufsname und Aufgaben stammen aus dem englischen Register; diese deutsche Vorlage deckt den Dienst ab. Prüfen Sie Lizenzen vor Ort.',
+        'Von Anonymous of Peace.'].join('\n');
+    }
     return [job.title+' — plain-language summary',
       'This service is free. There are no fake employees: this page does the work with you.',
       'You can show a photo or video. The file stays on your phone; nothing is uploaded.',
@@ -594,13 +627,81 @@
       'Honest note: this is a starting point to tailor, not a credential. Check licensing where you live.',
       'By Anonymous of Peace.'].join('\n');
   }
+  /* Hourly 2026-12-28 06:12: coverage audit fields>families>
+     occupations>specialties>tasks + website-types map, and plain
+     summaries in French/Portuguese/German beside English/Spanish.
+     Counts are computed from the live directory, never hand-claimed;
+     generated pages are labeled generated; gaps named, not hidden. */
+  var WEBSITE_TYPES=[
+    ['service','Do-it service page','guided fix + image/video intake + checklist, in-page'],
+    ['product','Product website','design/price/spec/package a thing made, in-page'],
+    ['calculator','Calculator page','tailored real-math calculator on every job page'],
+    ['generator','Generator page','checklist/spec/complete-set downloads generated on the spot'],
+    ['database','Database pair','public + Signature records via complete-set + own database link'],
+    ['ai','AI chat page','Singularity solver route with job context, answers-only'],
+    ['organization','Organization bundle','service-network coverage plan, no fake staff'],
+    ['accessible','Accessible / plain page','plain html + txt parity, plain summaries en/es/fr/pt/de'],
+    ['app','Separate app package','standalone app identity/spec download per job, labeled'],
+    ['speck','Speck / patent-draft page','full speck route + complete-set draft, not filed'],
+    ['original','Original-version page','plain original beside the 2.0 page'],
+    ['universal','Universal new-need page','any missing job/need generated same shell, filed JAH-JOB']];
+  function coverageAudit(D){
+    var fields={}, families={}, spec=0, tasks=0;
+    D.jobs.forEach(function(j){
+      fields[j.field]=(fields[j.field]||0)+1;
+      families[j.field+'|'+j.family]=1;
+      var e=expand(D,j); spec+=specialtiesFor(e).length; tasks+=(e.tasks||[]).length;
+    });
+    var counts={ fields:Object.keys(fields).length, families:Object.keys(families).length,
+      occupations:D.jobs.length, specialties:spec, taskServices:tasks,
+      industryPages:D.jobs.length*INDUSTRIES.length, industries:INDUSTRIES.length,
+      orgTypes:ORG_TYPES.length, emerging:EMERGING.length, products:PRODUCTS.length,
+      websiteTypes:WEBSITE_TYPES.length, languages:5 };
+    var L=['JOBS UNIVERSE — COVERAGE AUDIT (computed live from the directory)',
+      'Free to use. No fake employees, credentials, vision, or statistics.','',
+      'FIELDS > FAMILIES > OCCUPATIONS > SPECIALTIES > TASKS',
+      '  Fields: '+counts.fields+' · Families: '+counts.families+' · Occupations: '+counts.occupations,
+      '  Specialty pages (generated, same guided shell): '+counts.specialties,
+      '  Task mini-services (one per core task): '+counts.taskServices,
+      '  Industry verticals (generated): '+counts.occupations+' x '+counts.industries+' = '+counts.industryPages,
+      '  Organization-type bundles: '+counts.orgTypes+' · Emerging-jobs watch (generated): '+counts.emerging,
+      '  Product websites: '+counts.products+' · Plain-summary languages: en/es/fr/pt/de','',
+      'OCCUPATIONS BY FIELD'];
+    Object.keys(fields).sort(function(a,b){return fields[b]-fields[a];}).forEach(function(f){
+      L.push('  '+f+': '+fields[f]); });
+    L.push('','WEBSITE TYPES — EVERY OCCUPATION MAPPED TO EACH TYPE');
+    WEBSITE_TYPES.forEach(function(t){ L.push('  ['+t[0]+'] '+t[1]+' — '+t[2]); });
+    L.push('','HONEST GAPS — NOT DONE, NOT CLAIMED',
+      '  - Master-catalog merge of complete-sets: package-only, Justin\'s call.',
+      '  - Per-job researched depth: depth profiles are generated scaffolds to verify, not researched fact.',
+      '  - Plain summaries: service template translated; job titles/tasks stay from the English record.',
+      '  - Phone + screen-reader verdict: Justin\'s phone is ground truth, still owed.',
+      '  - Cloud vision / saved cases / live handoff: spec-ready, not deployed.',
+      '','Filed: '+hashId('coverage:'+counts.occupations+':'+counts.specialties+':'+counts.taskServices)+' · By Anonymous of Peace.');
+    return { counts:counts, byField:fields, websiteTypes:WEBSITE_TYPES, text:L.join('\n') };
+  }
+  function jobCoverageMap(D, job){
+    var spec=specialtiesFor(job), ind=industriesFor(job);
+    var L=[job.title+' — COVERAGE MAP','Free to use. No fake employees.','',
+      'WHERE THIS JOB SITS',
+      '  Field: '+job.field,'  Family: '+job.family,'  Occupation: '+job.title+' (job.html?id='+job.id+')',
+      '  Specialties (generated, same shell): '+spec.map(function(s){return s.modifier;}).join(' · '),
+      '  Task mini-services: '+(job.tasks||[]).join(' · '),
+      '  Industry verticals (generated): '+ind.map(function(v){return v.industry;}).join(' · '),'',
+      'WEBSITE TYPES FOR THIS JOB'];
+    WEBSITE_TYPES.forEach(function(t){ L.push('  ['+t[0]+'] '+t[1]+' — '+t[2]); });
+    L.push('','PLAIN SUMMARIES: en/es/fr/pt/de on this page (template translated, titles/tasks from English record).',
+      'Filed: '+hashId('covermap:'+job.id)+' · By Anonymous of Peace.');
+    return L.join('\n');
+  }
   var api = { expand: expand, byId: byId, search: search, CALCS: CALCS, calc: calc, money: money,
     hashId: hashId, checklist: checklist, orgPlan: orgPlan, specSheet: specSheet, makeNeed: makeNeed,
     serviceFor: serviceFor, safetyFor: safetyFor, symptomsFor: symptomsFor, guidedFix: guidedFix,
     PRODUCTS: PRODUCTS, productById: productById, specialtiesFor: specialtiesFor, taskPlan: taskPlan,
     ORG_TYPES: ORG_TYPES, orgTypeById: orgTypeById, orgTypePlan: orgTypePlan,
     INDUSTRIES: INDUSTRIES, industriesFor: industriesFor, industryPlan: industryPlan,
-    completeSet: completeSet, depthProfile: depthProfile, EMERGING: EMERGING, plainSummary: plainSummary };
+    completeSet: completeSet, depthProfile: depthProfile, EMERGING: EMERGING, plainSummary: plainSummary,
+    WEBSITE_TYPES: WEBSITE_TYPES, coverageAudit: coverageAudit, jobCoverageMap: jobCoverageMap };
   g.JobsCore = api;
   if (typeof module !== 'undefined' && module.exports) module.exports = api;
 })(typeof window !== 'undefined' ? window : globalThis);
