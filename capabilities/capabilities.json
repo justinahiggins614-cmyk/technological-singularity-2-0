@@ -2,7 +2,7 @@
  "name": "Universal Capability Registry — Singularity 2.0",
  "author": "Anonymous of Peace",
  "free": true,
- "version": "brain-weekly-2026-12-28",
+ "version": "backups-checker-2026-12-28",
  "updated": "2026-12-28",
  "rule": "Static = runs now on Pages. Non-static = backend spec ready, NOT deployed. Package = built, not live. No fake backend, no fake employees.",
  "categories": [
@@ -34,7 +34,7 @@
   "original_and_2_0": true,
   "phone_app": true,
   "note": "jobs_total = 1,858 directory + computer-chip-maker + nothing-maker product pages",
-  "databases_total": 27,
+  "databases_total": 31,
   "per_service_databases": 1908,
   "database_ai": true,
   "database_2_0": true,
@@ -91,7 +91,15 @@
   "self_model_possibilities": 19200,
   "wiring_capabilities": 384,
   "wiring_record_ids": 6739,
-  "patch_gate": true
+  "patch_gate": true,
+  "backup_system": true,
+  "backup_records": 24,
+  "backup_restore_sample": "3/3",
+  "checker_fleet": true,
+  "checker_bots": 9,
+  "checker_tests": "14/14",
+  "jobs_occupations": 1858,
+  "jobs_pages_note": "1,860 pages = 1,858 occupations + computer-chip-maker + nothing-maker product pages"
  },
  "capabilities": [
   {
@@ -17300,6 +17308,222 @@
    "test": "tests/test-self-model-links-1228.js",
    "version": "2026-12-28",
    "provenance": "Justin scoped approval 2026-12-28 03:34 EST self-model publish + links republish + automatic patch gate"
+  },
+  {
+   "id": "backup-system",
+   "name": "Signature Backup System",
+   "category": "service",
+   "description": "3-2-1-1-0 plan, score, storage calculator, SHA-256 manifest, restore test 3/3 sample, runbook; full restore/physical offline/backend gaps named",
+   "status": "live",
+   "runtime": "static",
+   "upgrade": "Non-static cloud/backend spec-ready, NOT deployed; static runs now on Pages.",
+   "invocation": {
+    "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/backups/",
+    "route": "Solver: \"backups\" / \"backup plan\" / \"restore test\""
+   },
+   "inputs": [
+    "question / page / checklist"
+   ],
+   "outputs": [
+    "answer / report / manifest"
+   ],
+   "dependencies": [
+    "ai-brain",
+    "capability-registry",
+    "databases-hub"
+   ],
+   "test": "tests/test-backups-checker-1228.js",
+   "version": "2026-12-28",
+   "provenance": "Justin approved 2026-12-28 12:50 EST publish backups+checker, scoped approval technological-singularity-2-0"
+  },
+  {
+   "id": "backup-calculator",
+   "name": "Backup Storage + Checksum Calculator",
+   "category": "tool",
+   "description": "Storage estimate with work shown + on-device SHA-256 manifest download",
+   "status": "live",
+   "runtime": "static",
+   "upgrade": "Non-static cloud/backend spec-ready, NOT deployed; static runs now on Pages.",
+   "invocation": {
+    "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/backups/",
+    "route": "Solver: \"backups\""
+   },
+   "inputs": [
+    "question / page / checklist"
+   ],
+   "outputs": [
+    "answer / report / manifest"
+   ],
+   "dependencies": [
+    "ai-brain",
+    "capability-registry",
+    "databases-hub"
+   ],
+   "test": "tests/test-backups-checker-1228.js",
+   "version": "2026-12-28",
+   "provenance": "Justin approved 2026-12-28 12:50 EST publish backups+checker, scoped approval technological-singularity-2-0"
+  },
+  {
+   "id": "database-backups",
+   "name": "Backup System Database + AI",
+   "category": "data",
+   "description": "24 records, DB AI, original/2.0 explorers, separate apps",
+   "status": "live",
+   "runtime": "static",
+   "upgrade": "Non-static cloud/backend spec-ready, NOT deployed; static runs now on Pages.",
+   "invocation": {
+    "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/databases/database.html?db=backups",
+    "route": "Solver: \"backups\""
+   },
+   "inputs": [
+    "question / page / checklist"
+   ],
+   "outputs": [
+    "answer / report / manifest"
+   ],
+   "dependencies": [
+    "ai-brain",
+    "capability-registry",
+    "databases-hub"
+   ],
+   "test": "tests/test-backups-checker-1228.js",
+   "version": "2026-12-28",
+   "provenance": "Justin approved 2026-12-28 12:50 EST publish backups+checker, scoped approval technological-singularity-2-0"
+  },
+  {
+   "id": "database-backups-signature",
+   "name": "Backup System Signature Database + AI",
+   "category": "data",
+   "description": "24 Signature 2.0 generated companion records labeled, DB AI, separate apps",
+   "status": "live",
+   "runtime": "static",
+   "upgrade": "Non-static cloud/backend spec-ready, NOT deployed; static runs now on Pages.",
+   "invocation": {
+    "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/databases/database.html?db=backups-signature",
+    "route": "Solver: \"backups\""
+   },
+   "inputs": [
+    "question / page / checklist"
+   ],
+   "outputs": [
+    "answer / report / manifest"
+   ],
+   "dependencies": [
+    "ai-brain",
+    "capability-registry",
+    "databases-hub"
+   ],
+   "test": "tests/test-backups-checker-1228.js",
+   "version": "2026-12-28",
+   "provenance": "Justin approved 2026-12-28 12:50 EST publish backups+checker, scoped approval technological-singularity-2-0"
+  },
+  {
+   "id": "checker-fleet",
+   "name": "Checker Fleet",
+   "category": "service",
+   "description": "9 bots link/button/count/citation/fact/accessibility/security/backup/gates, pass/fail/gap, nobody grades own homework, 14/14 unit tests",
+   "status": "live",
+   "runtime": "static",
+   "upgrade": "Non-static cloud/backend spec-ready, NOT deployed; static runs now on Pages.",
+   "invocation": {
+    "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/checker/",
+    "route": "Solver: \"checker fleet\" / \"fact check\" / \"check this page\""
+   },
+   "inputs": [
+    "question / page / checklist"
+   ],
+   "outputs": [
+    "answer / report / manifest"
+   ],
+   "dependencies": [
+    "ai-brain",
+    "capability-registry",
+    "databases-hub"
+   ],
+   "test": "tests/test-backups-checker-1228.js",
+   "version": "2026-12-28",
+   "provenance": "Justin approved 2026-12-28 12:50 EST publish backups+checker, scoped approval technological-singularity-2-0"
+  },
+  {
+   "id": "checker-fleet-runner",
+   "name": "Checker Fleet In-Page Runner",
+   "category": "tool",
+   "description": "Paste HTML, run link/button/accessibility/security subset + percent fact check with work shown; full fleet local Python",
+   "status": "live",
+   "runtime": "static",
+   "upgrade": "Non-static cloud/backend spec-ready, NOT deployed; static runs now on Pages.",
+   "invocation": {
+    "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/checker/",
+    "route": "Solver: \"checker fleet\""
+   },
+   "inputs": [
+    "question / page / checklist"
+   ],
+   "outputs": [
+    "answer / report / manifest"
+   ],
+   "dependencies": [
+    "ai-brain",
+    "capability-registry",
+    "databases-hub"
+   ],
+   "test": "tests/test-backups-checker-1228.js",
+   "version": "2026-12-28",
+   "provenance": "Justin approved 2026-12-28 12:50 EST publish backups+checker, scoped approval technological-singularity-2-0"
+  },
+  {
+   "id": "database-checker",
+   "name": "Checker Fleet Database + AI",
+   "category": "data",
+   "description": "10 bot records, DB AI, original/2.0 explorers, separate apps",
+   "status": "live",
+   "runtime": "static",
+   "upgrade": "Non-static cloud/backend spec-ready, NOT deployed; static runs now on Pages.",
+   "invocation": {
+    "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/databases/database.html?db=checker",
+    "route": "Solver: \"checker fleet\""
+   },
+   "inputs": [
+    "question / page / checklist"
+   ],
+   "outputs": [
+    "answer / report / manifest"
+   ],
+   "dependencies": [
+    "ai-brain",
+    "capability-registry",
+    "databases-hub"
+   ],
+   "test": "tests/test-backups-checker-1228.js",
+   "version": "2026-12-28",
+   "provenance": "Justin approved 2026-12-28 12:50 EST publish backups+checker, scoped approval technological-singularity-2-0"
+  },
+  {
+   "id": "database-checker-signature",
+   "name": "Checker Fleet Signature Database + AI",
+   "category": "data",
+   "description": "10 Signature records with lineage, DB AI, separate apps",
+   "status": "live",
+   "runtime": "static",
+   "upgrade": "Non-static cloud/backend spec-ready, NOT deployed; static runs now on Pages.",
+   "invocation": {
+    "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/databases/database.html?db=checker-signature",
+    "route": "Solver: \"checker fleet\""
+   },
+   "inputs": [
+    "question / page / checklist"
+   ],
+   "outputs": [
+    "answer / report / manifest"
+   ],
+   "dependencies": [
+    "ai-brain",
+    "capability-registry",
+    "databases-hub"
+   ],
+   "test": "tests/test-backups-checker-1228.js",
+   "version": "2026-12-28",
+   "provenance": "Justin approved 2026-12-28 12:50 EST publish backups+checker, scoped approval technological-singularity-2-0"
   }
  ]
 }

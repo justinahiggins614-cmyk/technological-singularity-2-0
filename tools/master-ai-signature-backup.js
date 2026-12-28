@@ -48,7 +48,7 @@ function kindFor(title){var t=String(title).toLowerCase();
 function appJsFor(kind){var body={
  'tip-calculator':"var n=q.match(/[\\d.]+/g)||[];var bill=+n[0]||0,pct=n[1]==null?20:+n[1],people=Math.max(1,parseInt(n[2])||1);var tip=bill*pct/100,total=bill+tip;return 'Tip $'+tip.toFixed(2)+' | Total $'+total.toFixed(2)+' | Per person $'+(total/people).toFixed(2);",
  'bmi-calculator':"var n=q.match(/[\\d.]+/g)||[];var kg=+n[0]||0,m=+n[1]||0;if(!kg||!m)return 'Enter weight kg and height m, e.g. 70 1.75';var bmi=kg/(m*m);return 'BMI '+bmi.toFixed(1);",
- 'percent-calculator':"var n=q.match(/[\\d.]+/g)||[];var pct=+n[0]||0,of=+n[1]||0;return pct+'% of '+of+' = '+(pct/100*of);",
+ 'percent-calculator':"var n=q.match(/[\\d.]+/g)||[];var pct=+n[0]||0,of=+n[1]||0;return pct+'% of '+of+' = '+of+' \u00D7 '+(pct/100)+' = '+(pct/100*of)+' (work: '+pct+'% = '+pct+'/100 = '+(pct/100)+')';",
  'word-counter':"var w=q.trim()?q.trim().split(/\\s+/):[];return w.length+' words, '+q.length+' characters';",
  'checklist':"var items=q.split(/[,\\n]/).map(function(x){return x.trim();}).filter(Boolean);if(!items.length)return 'Enter items separated by commas';return items.map(function(x,i){return (i+1)+'. [ ] '+x;}).join(' | ')+' ('+items.length+' items)';",
  'calculator':"if(!/^[\\d\\s+\\-*/().%]+$/.test(q))return 'Enter arithmetic, e.g. 12*8+4';try{return q+' = '+Function('\"use strict\";return('+q+')')();}catch(e){return 'Could not calculate that';}",
@@ -138,7 +138,7 @@ function createMasterAI(cfg){cfg=cfg||{};var state={topic:null,lastProject:null,
   for(var i=0;i<CONV.length;i++){var cm=t.match(CONV[i][0]);if(cm){var res=CONV[i][1](parseFloat(cm[1]));return{text:cm[1]+' '+cm[2]+' = '+fmt(res[0])+' '+res[1]+'.',kind:'convert'};}}
   var expr=t.replace(/^(what is|calculate|compute|solve|how much is)\s+/,'').replace(/\?+$/,'').trim();
   if(/^[\d\s+\-*/().%x^]+$/.test(expr)&&/\d/.test(expr)&&/[+\-*/x^%]/.test(expr)){var mv=safeCalc(expr.replace(/x/g,'*'));if(mv!==null)return{text:expr+' = '+fmt(mv)+'.',kind:'calc'};}
-  if((m=t.match(/(\d+(?:\.\d+)?)\s*%\s*of\s*(\d+(?:\.\d+)?)/)))return{text:m[1]+'% of '+m[2]+' = '+fmt(parseFloat(m[1])/100*parseFloat(m[2]))+'.',kind:'calc'};
+  if((m=t.match(/(\d+(?:\.\d+)?)\s*(?:%|percent)\s*of\s*(\d+(?:\.\d+)?)/)))return{text:m[1]+'% of '+m[2]+' = '+m[2]+' \u00D7 '+fmt(parseFloat(m[1])/100)+' = '+fmt(parseFloat(m[1])/100*parseFloat(m[2]))+' (work: '+m[1]+'% = '+m[1]+'/100 = '+fmt(parseFloat(m[1])/100)+').',kind:'calc'};
   if(/research|look (it )?up|search (the )?(web|internet|online)|find (me )?(info|information)/.test(t)||fuzzy(t,'research')){
    var kw=scrub(raw.replace(/research|look up|search|find|online|web|internet/gi,''));
    return{text:'Research plan executed locally: keywords only outbound = "'+kw+'" (your full question stays on device). Sources to check: ecosystem registry first ('+(route(kw)[0]?route(kw)[0].name+' '+route(kw)[0].url:'no registry match')+'), then public web when online. I will not invent sources or results I did not retrieve.',kind:'research',keywords:kw,routes:route(kw)};}

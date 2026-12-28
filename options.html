@@ -25,7 +25,7 @@
 "description":"Chat-first secretary AI OS. Local brain now; cloud backend code-ready, not deployed. Signature Math — deterministic, proven by executed tests. It either works or it doesn't. Test it. No claim of consciousness or self-awareness is made.",
 "applicationCategory":"Productivity","offers":{"@type":"Offer","price":"0","priceCurrency":"USD"}}
 </script>
-</head>
+<style>@media(prefers-reduced-motion:reduce){*{transition:none!important;animation:none!important}}</style></head>
 <body>
 <a class="skip" href="#top">Skip to options</a>
 <header class="topbar"><div class="wrap nav">
@@ -37,8 +37,8 @@
     <a href="ecosystem/">Ecosystem</a><a href="container/">Container</a><a href="accessible.html">Accessible</a>
   </nav>
   <span class="chip" id="netChip"><span class="dot" id="netDot"></span><span id="netLabel">checking…</span></span>
-  <button class="btn" id="paletteBtn" type="button">⌘K Commands</button>
-  <button class="btn" id="themeBtn" type="button">Theme</button>
+  <button class="btn" id="paletteBtn" type="button" data-action="wired">⌘K Commands</button>
+  <button class="btn" id="themeBtn" type="button" data-action="wired">Theme</button>
 </div></header>
 
 <main class="wrap" id="top">
@@ -60,9 +60,9 @@
       Signature Math — deterministic, proven by executed tests. It either works or it doesn't. Test it. No claim of consciousness or self-awareness is made.</p>
       <p class="small muted" style="margin-bottom:6px">First time? Three ways in — every answer labels its engine and verification state (PASS / PARTIAL / FAIL / UNTESTED).</p>
       <p aria-label="Try a real demo now">
-        <button class="btn primary" type="button" data-demo-ask="what is recursive self improvement">Ask</button>
-        <button class="btn goldbtn" type="button" data-demo-ask="make me a garden planner">Build</button>
-        <button class="btn" type="button" data-demo-ask="15% of 80">Calculate</button>
+        <button class="btn primary" type="button" data-demo-ask="what is recursive self improvement" data-action="wired" aria-label="Ask">Ask</button>
+        <button class="btn goldbtn" type="button" data-demo-ask="make me a garden planner" data-action="wired" aria-label="Build">Build</button>
+        <button class="btn" type="button" data-demo-ask="15% of 80" data-action="wired" aria-label="Calculate">Calculate</button>
       </p>
       <p>
         <a class="btn primary" href="index.html#chat" id="heroChatBtn">Talk to the secretary →</a>
@@ -84,11 +84,11 @@
     <p class="eyebrow">Who it is for</p>
     <h2>Built for ordinary work, whoever you are</h2>
     <div class="bento">
-      <div class="card"><h3>Entrepreneurs</h3><p class="muted">Turn an idea into a tested package: research the gap, draft the plan, build the first tool — one conversation.</p><button class="btn" type="button" data-demo-ask="I have an idea">Start with your idea</button></div>
+      <div class="card"><h3>Entrepreneurs</h3><p class="muted">Turn an idea into a tested package: research the gap, draft the plan, build the first tool — one conversation.</p><button class="btn" type="button" data-demo-ask="I have an idea" data-action="wired" aria-label="Start with your idea">Start with your idea</button></div>
       <div class="card"><h3>Developers</h3><p class="muted">Capability registry with schemas and a dispatcher, ZIP packages with executed tests, design system and Q&amp;A databases you can inspect.</p><a href="#completion">See the registry →</a></div>
-      <div class="card"><h3>Students</h3><p class="muted">Plain-word explanations, typo-tolerant definitions, worked math, and follow-ups that keep the thread.</p><button class="btn" type="button" data-demo-ask="explain entropy simply">Explain entropy simply</button></div>
-      <div class="card"><h3>Small business</h3><p class="muted">Draft letters from your facts, track lists, calculate tips and percents, build a planner — free to use, on your device.</p><button class="btn" type="button" data-demo-ask="draft a letter to Sam about the schedule">Draft a letter</button></div>
-      <div class="card"><h3>Everyday life</h3><p class="muted">Garden plans with spacing and watering, packing checklists, conversions, recipes — ask like a person, typos okay.</p><button class="btn" type="button" data-demo-ask="make me a garden planner">Plan my garden</button></div>
+      <div class="card"><h3>Students</h3><p class="muted">Plain-word explanations, typo-tolerant definitions, worked math, and follow-ups that keep the thread.</p><button class="btn" type="button" data-demo-ask="explain entropy simply" data-action="wired" aria-label="Explain entropy simply">Explain entropy simply</button></div>
+      <div class="card"><h3>Small business</h3><p class="muted">Draft letters from your facts, track lists, calculate tips and percents, build a planner — free to use, on your device.</p><button class="btn" type="button" data-demo-ask="draft a letter to Sam about the schedule" data-action="wired" aria-label="Draft a letter">Draft a letter</button></div>
+      <div class="card"><h3>Everyday life</h3><p class="muted">Garden plans with spacing and watering, packing checklists, conversions, recipes — ask like a person, typos okay.</p><button class="btn" type="button" data-demo-ask="make me a garden planner" data-action="wired" aria-label="Plan my garden">Plan my garden</button></div>
     </div>
   </section>
 
@@ -107,11 +107,11 @@
     <h2>Five ordinary requests — try them, failures and repairs included</h2>
     <p class="muted">Each button runs the real local brain right now. If an answer misses, say "that isn't what I asked" in chat and watch it repair to your correction — that loop is shown honestly, not hidden.</p>
     <p>
-      <button class="btn" type="button" data-challenge="what is entropy">1 · Explain entropy</button>
-      <button class="btn" type="button" data-challenge="15% of 240">2 · Calculate 15% of 240</button>
-      <button class="btn" type="button" data-challenge="draft a letter to Sam about the schedule">3 · Draft a letter</button>
-      <button class="btn" type="button" data-challenge="make me a garden planner">4 · Build a garden planner</button>
-      <button class="btn" type="button" data-challenge="wat is entropie">5 · Handle my typos</button>
+      <button class="btn" type="button" data-challenge="what is entropy" data-action="wired" aria-label="1 · Explain entropy">1 · Explain entropy</button>
+      <button class="btn" type="button" data-challenge="15% of 240" data-action="wired" aria-label="2 · Calculate 15% of 240">2 · Calculate 15% of 240</button>
+      <button class="btn" type="button" data-challenge="draft a letter to Sam about the schedule" data-action="wired" aria-label="3 · Draft a letter">3 · Draft a letter</button>
+      <button class="btn" type="button" data-challenge="make me a garden planner" data-action="wired" aria-label="4 · Build a garden planner">4 · Build a garden planner</button>
+      <button class="btn" type="button" data-challenge="wat is entropie" data-action="wired" aria-label="5 · Handle my typos">5 · Handle my typos</button>
     </p>
     <div class="console" id="challengeOut" aria-live="polite" style="white-space:pre-wrap">Challenge results appear here — real output, including honest misses and how to repair them.</div>
   </section>
@@ -137,9 +137,9 @@
       <div class="stage" id="stageDeployed"><b>4 · Deployed</b><span>This 2.0 site: published + verified live. New artifacts: false until published + live-verified.</span></div>
     </div>
     <p style="margin-top:14px">
-      <button class="btn" id="downloadArtifactBtn" type="button" disabled>Download last artifact (.txt)</button>
-      <button class="btn" id="copyArtifactBtn" type="button" disabled>Copy last artifact</button>
-      <button class="btn" id="downloadZipBtn" type="button" disabled>Download complete package (.zip)</button>
+      <button class="btn" id="downloadArtifactBtn" type="button" disabled data-action="wired">Download last artifact (.txt)</button>
+      <button class="btn" id="copyArtifactBtn" type="button" disabled data-action="wired">Copy last artifact</button>
+      <button class="btn" id="downloadZipBtn" type="button" disabled data-action="wired">Download complete package (.zip)</button>
     </p>
     <pre id="testEvidence" class="console" style="display:none;white-space:pre-wrap" aria-label="Artifact test runner evidence" aria-live="polite"></pre>
     <pre id="artifactText" class="console" style="display:none;white-space:pre-wrap" aria-label="Last artifact full text"></pre>
@@ -152,18 +152,18 @@
     <h2>Research · File · Database · Generator · App</h2>
     <p class="muted">Every tab works on this device — no login. Build orders check public files online with topic keywords only; full questions stay on this device; only scrubbed topic keywords leave for public lookups.</p>
     <div class="tabs" role="tablist" aria-label="Workspaces">
-      <button class="tab" role="tab" id="tab-research" aria-selected="true" data-panel="panel-research" type="button">Research</button>
-      <button class="tab" role="tab" id="tab-file" aria-selected="false" data-panel="panel-file" type="button">File</button>
-      <button class="tab" role="tab" id="tab-database" aria-selected="false" data-panel="panel-database" type="button">Database</button>
-      <button class="tab" role="tab" id="tab-generator" aria-selected="false" data-panel="panel-generator" type="button">Generator</button>
-      <button class="tab" role="tab" id="tab-app" aria-selected="false" data-panel="panel-app" type="button">App</button>
+      <button class="tab" role="tab" id="tab-research" aria-selected="true" data-panel="panel-research" type="button" data-action="wired">Research</button>
+      <button class="tab" role="tab" id="tab-file" aria-selected="false" data-panel="panel-file" type="button" data-action="wired">File</button>
+      <button class="tab" role="tab" id="tab-database" aria-selected="false" data-panel="panel-database" type="button" data-action="wired">Database</button>
+      <button class="tab" role="tab" id="tab-generator" aria-selected="false" data-panel="panel-generator" type="button" data-action="wired">Generator</button>
+      <button class="tab" role="tab" id="tab-app" aria-selected="false" data-panel="panel-app" type="button" data-action="wired">App</button>
     </div>
 
     <div class="panel active card" id="panel-research" role="tabpanel">
       <h3>Research — definitions, typo-tolerant</h3>
       <div style="display:flex;gap:10px"><input id="researchInput" aria-label="Research topic" placeholder="e.g. recursve self improvment">
-      <button class="btn primary" id="researchBtn" type="button">Look up</button></div>
-      <p class="small muted" id="demo-research"></p><button class="btn" id="demoDl-research" type="button">Download demo result</button>
+      <button class="btn primary" id="researchBtn" type="button" data-action="wired">Look up</button></div>
+      <p class="small muted" id="demo-research"></p><button class="btn" id="demoDl-research" type="button" data-action="wired">Download demo result</button>
       <p id="researchOut" class="muted" aria-live="polite">Local definition set. Unknown terms get an honest “don’t know”, never an invented answer.</p>
     </div>
 
@@ -171,9 +171,9 @@
       <h3>File — draft pad</h3>
       <textarea id="fileText" aria-label="Draft text" rows="7" placeholder="Write or paste here. Counts update live; download saves a .txt on your device."></textarea>
       <p class="small muted" id="fileStats">0 words · 0 characters</p>
-      <p class="small muted" id="demo-file"></p><button class="btn" id="demoDl-file" type="button">Download demo result</button>
-      <button class="btn" id="fileDownloadBtn" type="button">Download .txt</button>
-      <button class="btn" id="fileToChatBtn" type="button">Send draft request to chat</button>
+      <p class="small muted" id="demo-file"></p><button class="btn" id="demoDl-file" type="button" data-action="wired">Download demo result</button>
+      <button class="btn" id="fileDownloadBtn" type="button" data-action="wired">Download .txt</button>
+      <button class="btn" id="fileToChatBtn" type="button" data-action="wired">Send draft request to chat</button>
     </div>
 
     <div class="panel card" id="panel-database" role="tabpanel">
@@ -181,15 +181,15 @@
       <input id="dbSearch" aria-label="Search sample records" placeholder="Search sample records…">
       <table aria-label="Sample database records"><thead><tr><th>Record</th><th>Kind</th><th>Edition</th></tr></thead>
       <tbody id="dbBody"><tr><td>Recursive self-improvement</td><td>concept</td><td>public</td></tr><tr><td>Recursive self-improvement — Signature edition</td><td>concept</td><td>Signature</td></tr><tr><td>Technological singularity</td><td>hypothesis</td><td>public</td></tr><tr><td>Technological singularity — Signature edition</td><td>design</td><td>Signature</td></tr><tr><td>Garden planner package</td><td>generator</td><td>Signature</td></tr><tr><td>Tip calculator</td><td>calculator</td><td>Signature</td></tr><tr><td>Packing checklist</td><td>tool</td><td>Signature</td></tr><tr><td>Neural network</td><td>concept</td><td>public</td></tr><tr><td>Local brain 2.0</td><td>AI model</td><td>Signature</td></tr><tr><td>Cloud backend (code-ready, not deployed)</td><td>AI model</td><td>Signature</td></tr><tr><td>Command palette</td><td>interface</td><td>public</td></tr><tr><td>Bento layout</td><td>interface</td><td>public</td></tr></tbody></table>
-      <p class="small muted" id="demo-database"></p><button class="btn" id="demoDl-database" type="button">Download demo result</button>
+      <p class="small muted" id="demo-database"></p><button class="btn" id="demoDl-database" type="button" data-action="wired">Download demo result</button>
       <p class="small muted" id="dbCount">12 of 12 sample records (demo set; network snapshot above).</p>
     </div>
 
     <div class="panel card" id="panel-generator" role="tabpanel">
       <h3>Generator — you ask, it builds</h3>
       <div style="display:flex;gap:10px"><input id="genNeed" aria-label="What to build" placeholder="What do you need? e.g. garden planner">
-      <button class="btn primary" id="genProposeBtn" type="button">Build it</button></div>
-      <p class="small muted" id="demo-generator"></p><button class="btn" id="demoDl-generator" type="button">Download demo result</button>
+      <button class="btn primary" id="genProposeBtn" type="button" data-action="wired">Build it</button></div>
+      <p class="small muted" id="demo-generator"></p><button class="btn" id="demoDl-generator" type="button" data-action="wired">Download demo result</button>
       <p id="genOut" class="muted" aria-live="polite">Type what you need and hit Build it — your order is the yes, no second approval.</p>
     </div>
 
@@ -198,12 +198,12 @@
       <div class="bento" style="grid-template-columns:repeat(2,1fr)">
         <div class="card"><h4>Calculator</h4>
           <input id="calcInput" aria-label="Calculation" placeholder="e.g. 15% of 80  or  12*8">
-          <p><button class="btn primary" id="calcBtn" type="button">Calculate</button></p>
+          <p><button class="btn primary" id="calcBtn" type="button" data-action="wired">Calculate</button></p>
           <p id="calcOut" class="mono" aria-live="polite"></p></div>
         <div class="card"><h4>Checklist</h4>
           <div style="display:flex;gap:8px"><input id="checkInput" aria-label="Checklist item" placeholder="Add an item">
-          <button class="btn" id="checkAddBtn" type="button">Add</button></div>
-          <ul id="checkList"></ul><p class="small muted" id="demo-app"></p><button class="btn" id="demoDl-app" type="button">Download demo result</button></div>
+          <button class="btn" id="checkAddBtn" type="button" data-action="wired">Add</button></div>
+          <ul id="checkList"></ul><p class="small muted" id="demo-app"></p><button class="btn" id="demoDl-app" type="button" data-action="wired">Download demo result</button></div>
       </div>
     </div>
   </section>
@@ -244,20 +244,20 @@
     <div class="card">
       <h3>Recursive building, executed here</h3>
       <p class="muted">A generator builds a second generator; the second runs independently, builds a third, and all three register for reuse.</p>
-      <button class="btn primary" id="recursiveBtn" type="button">Run recursive test</button>
+      <button class="btn primary" id="recursiveBtn" type="button" data-action="wired">Run recursive test</button>
       <p id="recursiveOut" class="muted" aria-live="polite"></p>
     </div>
     <div class="card">
       <h3>Complete build package</h3>
       <p class="muted">Requirements, architecture, working source, zero dependencies, run instructions, tests, build report, repair process — one download.</p>
       <div style="display:flex;gap:10px"><input id="packageNeed" aria-label="Package need" placeholder="e.g. garden planner">
-      <button class="btn primary" id="packageBtn" type="button">Download complete package (.zip)</button></div>
+      <button class="btn primary" id="packageBtn" type="button" data-action="wired">Download complete package (.zip)</button></div>
       <p id="packageOut" class="muted" aria-live="polite"></p>
     </div>
     <div class="card">
       <h3>Q&amp;A databases — full long answers per AI</h3>
       <p class="muted">Every 2.0 AI (41 compartments + Singularity + ELF + Maker) has its own expandable Q&amp;A database of full long answers to likely questions, variants, typos, and follow-ups, wired into brain lookup before generic fallback. 1,323 entries covering 701 distinct questions (shared questions repeat per AI with subject answers). Honest coverage: broad and growing, not literally every question. ELF Q&amp;A is general legal information only, not case advice.</p>
-      <p><button class="btn" id="exportQaPatchBtn" type="button">Export my Q&amp;A patch (.json)</button></p>
+      <p><button class="btn" id="exportQaPatchBtn" type="button" data-action="wired">Export my Q&amp;A patch (.json)</button></p>
       <p><a href="qa/">Open the Q&amp;A databases</a> · <a href="qa/singularity.json">Singularity Q&amp;A (JSON)</a> · <a href="qa/api.json">Q&amp;A API index</a></p>
     </div>
     <p class="muted">Adapter: local rule brain (honestly labeled, not a cloud LLM) works now and offline. Hybrid uses local today and cloud only after the owner deploy; cloud has a daily limit that resets tomorrow, local brain meanwhile. Response, artifact, tested, and deployed stay separate labels — a failed deploy is never reported as success.</p>
@@ -267,12 +267,12 @@
     <p class="eyebrow">Session</p>
     <h2>Local session history</h2>
     <p class="muted">Stored only in this browser (<span class="mono">singularity-v2-history</span>), <strong>not encrypted</strong>, full questions are not sent to a server (only scrubbed topic keywords leave for public lookups), and other users cannot see it. Conversation and brain state restore after refresh. Review below, export your copy, clear the session (thread + metrics), or clear ALL Singularity data on this device (also any older saved data, cloud counter, compartment memories). Questions are answers-only — they never rewrite Singularity.</p>
-    <p><button class="btn" id="exportHistoryBtn" type="button">Export history (.txt)</button></p>
+    <p><button class="btn" id="exportHistoryBtn" type="button" data-action="wired">Export history (.txt)</button></p>
     <ul id="historyList" class="muted" aria-label="Session history review"></ul>
   </section>
 
 
-</main>
+<section class="card"><h2>Backups + Checker Fleet</h2><p>Backup System 3-2-1-1-0 and Checker Fleet 9 bots — original+2.0, database pairs + DB AI, separate apps, honest gaps.</p><p><a href="backups/">Backups</a> · <a href="checker/">Checker Fleet</a> · <a href="databases/database.html?db=backups">Backup DB AI</a> · <a href="databases/database.html?db=checker">Checker DB AI</a></p></section></main>
 
 <footer><div class="wrap">
   <p><strong>The Technological Singularity 2.0</strong> — by Anonymous of Peace. Free to use.</p>

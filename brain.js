@@ -954,7 +954,7 @@
       return m[1] + '% of ' + m[2] + ' = ' + m[2] + ' × ' + fmt(parseFloat(m[1])/100) + ' = ' + fmt(parseFloat(m[1])/100*parseFloat(m[2])) + ' (work: ' + m[1] + '% = ' + m[1] + '/100 = ' + fmt(parseFloat(m[1])/100) + ').';
     if ((m = t.match(/\b(half|quarter|third|double|twice)\s+(?:of\s+)?(\d+(?:\.\d+)?)/))) {
       var f = {half:0.5,quarter:0.25,third:1/3,double:2,twice:2}[m[1]];
-      return m[1] + ' of ' + m[2] + ' = ' + fmt(f*parseFloat(m[2])) + '.';
+      return m[1] + ' of ' + m[2] + ' = ' + m[2] + ' \u00D7 ' + fmt(f) + ' = ' + fmt(f*parseFloat(m[2])) + ' (work: ' + m[1] + ' = ' + fmt(f) + ').';
     }
     if ((m = t.match(/(\d+(?:\.\d+)?)\s+(plus|minus|times|multiplied by|divided by)\s+(\d+(?:\.\d+)?)/))) {
       var a=parseFloat(m[1]), b=parseFloat(m[3]);

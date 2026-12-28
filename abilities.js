@@ -22,6 +22,8 @@
     if (/\ball done\b|\bchecksum\b/.test(t)) return 'checksum';
     if (/\bcapabilit(y|ies)\b/.test(t)) return 'capabilities';
     if (/\b(shared brain|brain vault|vault|agent memory|unified memory|context pack|second brain)\b/.test(t)) return 'vault';
+    if (/\b(backups?|backup plan|restore test|disaster recovery|3 2 1)\b/.test(t)) return 'backups';
+    if (/\b(checker fleet|fact check|check this page|link check|button check|count check|verify this|checker)\b/.test(t)) return 'checker';
     if (/\b(agents?|bots?)\b/.test(t)) return 'agents';
     if (/\bactivation\b/.test(t)) return 'activation';
     if (/\b(links? library|all links|link database|links)\b/.test(t)) return 'links';
@@ -101,7 +103,7 @@
       '• Q&A: long answers from 44 compartment databases, fetched on demand\n' +
       '• Legal: brief help here, then ELF 2.0 specialist route (never auto-send)\n' +
       '• LLM: Auto/Local/WebLLM/Ollama/Cloud modes above — real model only when one actually responds, solver fallback labeled\n' +
-      '• Jobs: “Plumber, leak under sink”, “Computer chip maker” — 1,860 occupation service/product pages, guided fix + image/video chat, free, no fake employees\n' +
+      '• Jobs: “Plumber, leak under sink”, “Computer chip maker” — 1,860 job pages (1,858 occupations + 2 product), guided fix + image/video chat, free, no fake employees\n' +
       '• Agents: “Show agents” — 48 agent/bot types + universal maker\n' +
       '• Databases: “Databases” — every website own database + database AI + 2.0 + phone app\n' +
       '• Black hole: “Collapse”, “Expand”, “All done?” — seed manifest + bare-minimum checksum\n' +
@@ -112,6 +114,8 @@
       '• Vault/Memory: “Shared brain”, “Vault”, “Agent memory”, “Context pack” — one markdown brain every AI reads\n' +
       '• Lessons: “Lessons”, “Learn”, “PC lessons”, “Textbook” — 248 lessons, player, quiz, flashcards, textbook maker\n' +
       '• Brain/Upgrades: “Brain”, “Boundless upgrades”, “Binary” — AI brain memory graph + 220 upgrades to most advanced binary possible\n' +
+      '• Backups: “Backups”, “Restore test” — 3-2-1-1-0 plan, checksum manifest, honest gaps\n' +
+      '• Checker: “Checker fleet”, “Fact check” — 9 bots pass/fail/gap, nobody grades own homework\n' +
       '• Tools/workspaces: “Show all options”\n' +
       'Answers-only: your questions never rewrite Singularity.';
   }
@@ -158,7 +162,9 @@
       if (!kind) return Promise.resolve(null);
       if (kind === 'help') return Promise.resolve({text:helpText(),kind:'help',artifact:null,engineLabel:'Engine: Ability router — all website abilities behind one chat'});
       if (kind === 'spellcheck') return Promise.resolve({text:spellcheck(v),kind:'answer',artifact:null,engineLabel:'Engine: Spell-check ability (on-device) + ecosystem specialist'});
-      if (kind === 'jobs') return Promise.resolve({text:'Jobs services — every occupation is a service the program does with you (guided fix, image/video chat intake, calculator, generator, AI help) or a product website like the computer chip maker. Free to use. No fake employees. 1,860 pages across 18 fields; an organization is covered by networking services, not fake hiring.\n' + BASE + 'jobs/\nChip maker: ' + BASE + 'jobs/job.html?id=computer-chip-maker\nPlumber guided fix: ' + BASE + 'jobs/job.html?id=plumber\nNot listed? The universal generator makes it on the spot.',kind:'answer',artifact:null,engineLabel:'Engine: Ability router — Jobs services (static, free; cloud vision non-static pending)'});
+      if (kind === 'jobs') return Promise.resolve({text:'Jobs services — every occupation is a service the program does with you (guided fix, image/video chat intake, calculator, generator, AI help) or a product website like the computer chip maker. Free to use. No fake employees. 1,860 pages across 18 fields (1,858 occupations + computer-chip-maker + nothing-maker product pages); an organization is covered by networking services, not fake hiring.\n' + BASE + 'jobs/\nChip maker: ' + BASE + 'jobs/job.html?id=computer-chip-maker\nPlumber guided fix: ' + BASE + 'jobs/job.html?id=plumber\nNot listed? The universal generator makes it on the spot.',kind:'answer',artifact:null,engineLabel:'Engine: Ability router — Jobs services (static, free; cloud vision non-static pending)'});
+      if (kind === 'backups') return Promise.resolve({text:'Signature Backup System — 3-2-1-1-0: 3 copies, 2 media, 1 offsite, 1 offline/immutable, 0 unverified errors. Score checklist, storage calculator with work shown, SHA-256 manifest on-device. Proven: sample restore 3/3 checksum-identical. Gaps named: full-workspace restore NOT run, physical offline copy NOT made yet, production export/delete backend NOT deployed.\n' + BASE + 'backups/\nOriginal: ' + BASE + 'backups/original.html\nDatabase + AI: ' + BASE + 'databases/database.html?db=backups\nReceipt: ability router lane backups, registry 889, answers-only (question never rewrites Singularity).',kind:'answer',artifact:null,engineLabel:'Engine: Ability router — Backup System (static, free; cloud NOT deployed)'});
+      if (kind === 'checker') return Promise.resolve({text:'Checker Fleet — 9 bots (link, button, count, citation, fact, accessibility, security defensive, backup/restore, patch/links/preserve gates), pass/fail/gap, nobody grades their own homework, unit tests 14/14. Paste HTML in-page for the browser subset; full fleet runs locally. Fact scope honest: arithmetic/dates/comparisons/claim-vs-source, unsupported = GAP never pass.\n' + BASE + 'checker/\nOriginal: ' + BASE + 'checker/original.html\nDatabase + AI: ' + BASE + 'databases/database.html?db=checker\nReceipt: ability router lane checker, registry 889, answers-only.',kind:'answer',artifact:null,engineLabel:'Engine: Ability router — Checker Fleet (static subset + local full fleet)'});
       if (kind === 'lessons') return Promise.resolve({text:'Lesson Archives — 248 free lessons, 14 subjects, 36 PC lessons, 75 textbook chapters. Player with steps, quiz, spaced-repetition flashcards, curriculum paths, lesson maker and printable textbook maker. Original generated, not accredited.\n' + BASE + 'lessons/\nOriginal: ' + BASE + 'lessons/original.html\nDatabase + AI: ' + BASE + 'databases/database.html?db=lessons',kind:'answer',artifact:null,engineLabel:'Engine: Ability router — Lesson Archives'});
       if (kind === 'vault') return Promise.resolve({text:'Shared Brain Vault + Unified Agent Memory — one vendor-agnostic markdown brain every AI reads (Personal/Business/Projects/System, AGENTS.md rulebook, interview builder, ZIP download, GitHub sync guide), pull/store memory with relevance retrieval and context packs so any AI picks up where work left off. On-device demo + API spec live; hosted memory NOT deployed.\n' + BASE + 'brain/#vault\nMemory: ' + BASE + 'brain/#memory\nResearch library: ' + BASE + 'brain/#research',kind:'answer',artifact:null,engineLabel:'Engine: Ability router — Shared Brain Vault / Unified Agent Memory'});
       if (kind === 'agents') return Promise.resolve({text:'Agents + bots library — 48 types (chat, research, coding, data, ops, legal-prep, repair, orchestrators, nothing/silence, future-grade) plus a universal maker for new types. Static spec + in-page maker runs now; hosted runtime spec-ready, not deployed. No fake deployed agents.\n' + BASE + 'agents/',kind:'answer',artifact:null,engineLabel:'Engine: Ability router — Agents + bots'});

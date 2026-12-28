@@ -1,0 +1,24 @@
+Checker Fleet
+By Anonymous of Peace. Free to use. No claim of consciousness or self-awareness is made.
+
+Give a page, get pass/fail/gap. Nine bots: link, button, count, citation, fact, accessibility, security (defensive), backup/restore, gates.
+Unit tests 14/14. Bad sample must fail and does. Gaps never counted as passes. Second verifier recomputes checksums.
+Fact scope honest: arithmetic, dates, comparisons, claim-vs-source only. Unsupported = GAP, never pass.
+Browser checker is a subset (link/button/accessibility/security); count/citation/fact/backup/gates run in the local Python fleet.
+Read-only, polite rate, own public URLs only. No DDoS/spam/unauthorized access, permanently.
+CHECKER-001 Link Bot: Every href present, well-formed, anchors exist, live URLs return 200 (polite, read-only).
+CHECKER-002 Button Bot: Every button/control is wired and named; no dead buttons.
+CHECKER-003 Count Bot: Recounts records; claimed totals must equal actual; ids unique.
+CHECKER-004 Citation Bot: Source + locator present; quoted text actually in the source.
+CHECKER-005 Fact Bot: Arithmetic, weekdays, comparisons, claim-vs-source. Unsupported = GAP, never pass.
+CHECKER-006 Accessibility Bot: Lang, title, one h1, heading order, alt, labels, viewport, reduced-motion.
+CHECKER-007 Security Bot (defensive): Own-file secret scan (redacted), mixed content, noopener, CSP, no eval. No exploitation.
+CHECKER-008 Backup/Restore Bot: Snapshot, restore clean, checksum-compare, tamper drill.
+CHECKER-009 Gates Bot: Patch / links / preserve / checksum gates; no LIVE without verified 200.
+CHECKER-010 Fleet Runner (independent checker): Runs all 9 bots, verifies seal, writes pass/fail/gap report.
+
+2.0: https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/checker/
+Original: https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/checker/original.html
+Database + AI: https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/databases/database.html?db=checker
+Signature database + AI: https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/databases/database.html?db=checker-signature
+Solver: https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/

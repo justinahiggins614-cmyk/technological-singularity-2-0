@@ -1,0 +1,1 @@
+Signature Backup System separate phone app: installable PWA, own manifest identity (manifest.webmanifest), original separate (manifest-original.webmanifest), networked into Singularity. Offline shell via Singularity service worker precache. Honest: PWA install depends on browser/platform.

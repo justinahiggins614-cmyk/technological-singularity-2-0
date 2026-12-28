@@ -1,0 +1,273 @@
+{
+ "name": "Signature Backup System Database 2.0 Signature",
+ "author": "Anonymous of Peace",
+ "free": "Free to use. No payment needed.",
+ "updated": "2026-12-28",
+ "honest": "Signature 2.0 generated companion records labeled generated; original preserved unchanged. Same honest gaps as original.",
+ "records": [
+  {
+   "id": "BKP2-0001",
+   "title": "3-2-1-1-0 rule",
+   "category": "principle",
+   "summary": "3 copies, 2 media, 1 offsite, 1 offline/immutable, 0 unverified errors",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/backups/",
+   "rpo": "n/a",
+   "verify": "sha256 manifest + restore test",
+   "rollback": "recorded HEAD / snapshot before change",
+   "generated": true
+  },
+  {
+   "id": "BKP2-0002",
+   "title": "Tier A irreplaceable",
+   "category": "tier",
+   "summary": "RPO 1 day; daily14/weekly8/monthly12/yearly",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/backups/",
+   "rpo": "1 day",
+   "verify": "sha256 manifest + restore test",
+   "rollback": "recorded HEAD / snapshot before change",
+   "generated": true
+  },
+  {
+   "id": "BKP2-0003",
+   "title": "Tier B rebuildable",
+   "category": "tier",
+   "summary": "RPO 1 week; weekly8/monthly12; git history backbone",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/backups/",
+   "rpo": "1 week",
+   "verify": "sha256 manifest + restore test",
+   "rollback": "recorded HEAD / snapshot before change",
+   "generated": true
+  },
+  {
+   "id": "BKP2-0004",
+   "title": "Tier C regenerable",
+   "category": "tier",
+   "summary": "keep generator+version+manifest; regenerate",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/backups/",
+   "rpo": "n/a",
+   "verify": "sha256 manifest + restore test",
+   "rollback": "recorded HEAD / snapshot before change",
+   "generated": true
+  },
+  {
+   "id": "BKP2-0005",
+   "title": "External SSD rotation",
+   "category": "media",
+   "summary": "two encrypted drives A/B swapped monthly, one always offline+offsite",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/backups/",
+   "rpo": "n/a",
+   "verify": "sha256 manifest + restore test",
+   "rollback": "recorded HEAD / snapshot before change",
+   "generated": true
+  },
+  {
+   "id": "BKP2-0006",
+   "title": "Cloud object storage",
+   "category": "media",
+   "summary": "offsite copy; encrypt before upload; versioning on",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/backups/",
+   "rpo": "n/a",
+   "verify": "sha256 manifest + restore test",
+   "rollback": "recorded HEAD / snapshot before change",
+   "generated": true
+  },
+  {
+   "id": "BKP2-0007",
+   "title": "Git remote",
+   "category": "media",
+   "summary": "history for repos; revert waves, never rewrite shared history",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/backups/",
+   "rpo": "n/a",
+   "verify": "sha256 manifest + restore test",
+   "rollback": "recorded HEAD / snapshot before change",
+   "generated": true
+  },
+  {
+   "id": "BKP2-0008",
+   "title": "SHA-256 manifest",
+   "category": "verification",
+   "summary": "checksum every bundle; mismatch stops restore",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/backups/",
+   "rpo": "n/a",
+   "verify": "sha256 manifest + restore test",
+   "rollback": "recorded HEAD / snapshot before change",
+   "generated": true
+  },
+  {
+   "id": "BKP2-0009",
+   "title": "Restore test monthly",
+   "category": "verification",
+   "summary": "sample restore + checksum compare + log",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/backups/",
+   "rpo": "n/a",
+   "verify": "sha256 manifest + restore test",
+   "rollback": "recorded HEAD / snapshot before change",
+   "generated": true
+  },
+  {
+   "id": "BKP2-0010",
+   "title": "Full drill quarterly",
+   "category": "verification",
+   "summary": "restore onto a copy, never over live",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/backups/",
+   "rpo": "n/a",
+   "verify": "sha256 manifest + restore test",
+   "rollback": "recorded HEAD / snapshot before change",
+   "generated": true
+  },
+  {
+   "id": "BKP2-0011",
+   "title": "Ransomware",
+   "category": "threat",
+   "summary": "offline/immutable copy is the answer; clean machine only",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/backups/",
+   "rpo": "n/a",
+   "verify": "sha256 manifest + restore test",
+   "rollback": "recorded HEAD / snapshot before change",
+   "generated": true
+  },
+  {
+   "id": "BKP2-0012",
+   "title": "Drive failure",
+   "category": "threat",
+   "summary": "copy 2/3 + runbook class 2",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/backups/",
+   "rpo": "n/a",
+   "verify": "sha256 manifest + restore test",
+   "rollback": "recorded HEAD / snapshot before change",
+   "generated": true
+  },
+  {
+   "id": "BKP2-0013",
+   "title": "Accidental delete",
+   "category": "threat",
+   "summary": "Tier A daily + git revert",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/backups/",
+   "rpo": "n/a",
+   "verify": "sha256 manifest + restore test",
+   "rollback": "recorded HEAD / snapshot before change",
+   "generated": true
+  },
+  {
+   "id": "BKP2-0014",
+   "title": "Account lockout",
+   "category": "threat",
+   "summary": "offline copy + passwordless recovery via provider",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/backups/",
+   "rpo": "n/a",
+   "verify": "sha256 manifest + restore test",
+   "rollback": "recorded HEAD / snapshot before change",
+   "generated": true
+  },
+  {
+   "id": "BKP2-0015",
+   "title": "Bad deploy",
+   "category": "threat",
+   "summary": "classic stays up; revert wave commit",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/backups/",
+   "rpo": "n/a",
+   "verify": "sha256 manifest + restore test",
+   "rollback": "recorded HEAD / snapshot before change",
+   "generated": true
+  },
+  {
+   "id": "BKP2-0016",
+   "title": "Export before delete",
+   "category": "user-right",
+   "summary": "txt+json+zip+checksum offered first",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/backups/",
+   "rpo": "n/a",
+   "verify": "sha256 manifest + restore test",
+   "rollback": "recorded HEAD / snapshot before change",
+   "generated": true
+  },
+  {
+   "id": "BKP2-0017",
+   "title": "Typed confirmation",
+   "category": "user-right",
+   "summary": "delete requires typed token, scope shown first",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/backups/",
+   "rpo": "n/a",
+   "verify": "sha256 manifest + restore test",
+   "rollback": "recorded HEAD / snapshot before change",
+   "generated": true
+  },
+  {
+   "id": "BKP2-0018",
+   "title": "Legal hold check",
+   "category": "user-right",
+   "summary": "held material excluded, user told plainly",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/backups/",
+   "rpo": "n/a",
+   "verify": "sha256 manifest + restore test",
+   "rollback": "recorded HEAD / snapshot before change",
+   "generated": true
+  },
+  {
+   "id": "BKP2-0019",
+   "title": "Secrets excluded",
+   "category": "rule",
+   "summary": "keys/tokens/.env/credentials never in bundles",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/backups/",
+   "rpo": "n/a",
+   "verify": "sha256 manifest + restore test",
+   "rollback": "recorded HEAD / snapshot before change",
+   "generated": true
+  },
+  {
+   "id": "BKP2-0020",
+   "title": "Preserve prior",
+   "category": "rule",
+   "summary": "save old, new alongside, rollback recorded before change",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/backups/",
+   "rpo": "n/a",
+   "verify": "sha256 manifest + restore test",
+   "rollback": "recorded HEAD / snapshot before change",
+   "generated": true
+  },
+  {
+   "id": "BKP2-0021",
+   "title": "Snapshot cadence",
+   "category": "rule",
+   "summary": "dated txt+json after each live wave, at least weekly",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/backups/",
+   "rpo": "n/a",
+   "verify": "sha256 manifest + restore test",
+   "rollback": "recorded HEAD / snapshot before change",
+   "generated": true
+  },
+  {
+   "id": "BKP2-0022",
+   "title": "Encryption at rest",
+   "category": "rule",
+   "summary": "encrypt before offsite/offline; key in vault only",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/backups/",
+   "rpo": "n/a",
+   "verify": "sha256 manifest + restore test",
+   "rollback": "recorded HEAD / snapshot before change",
+   "generated": true
+  },
+  {
+   "id": "BKP2-0023",
+   "title": "Drive retirement",
+   "category": "rule",
+   "summary": "failed verification = retire drive, rebuild from other copy",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/backups/",
+   "rpo": "n/a",
+   "verify": "sha256 manifest + restore test",
+   "rollback": "recorded HEAD / snapshot before change",
+   "generated": true
+  },
+  {
+   "id": "BKP2-0024",
+   "title": "Phone verdict",
+   "category": "rule",
+   "summary": "recovery done only after it opens on the owner's phone",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/backups/",
+   "rpo": "n/a",
+   "verify": "sha256 manifest + restore test",
+   "rollback": "recorded HEAD / snapshot before change",
+   "generated": true
+  }
+ ]
+}

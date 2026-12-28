@@ -1,0 +1,119 @@
+{
+ "name": "Checker Fleet Database",
+ "author": "Anonymous of Peace",
+ "free": "Free to use. No payment needed.",
+ "updated": "2026-12-28",
+ "honest": "9 bots, unit tests 14/14. Fact bot: arithmetic/dates/comparisons/claim-vs-source only; unsupported = GAP never pass. Browser subset labeled.",
+ "records": [
+  {
+   "id": "CHECKER-001",
+   "title": "Link Bot",
+   "category": "link",
+   "summary": "Every href present, well-formed, anchors exist, live URLs return 200 (polite, read-only).",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/checker/",
+   "slug": "link",
+   "module": "bots/link_bot.py",
+   "mode": "read-only, polite rate, own/public URLs only",
+   "independence": "reads artifacts only; sealed expectations"
+  },
+  {
+   "id": "CHECKER-002",
+   "title": "Button Bot",
+   "category": "button",
+   "summary": "Every button/control is wired and named; no dead buttons.",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/checker/",
+   "slug": "button",
+   "module": "bots/button_bot.py",
+   "mode": "read-only, polite rate, own/public URLs only",
+   "independence": "reads artifacts only; sealed expectations"
+  },
+  {
+   "id": "CHECKER-003",
+   "title": "Count Bot",
+   "category": "count",
+   "summary": "Recounts records; claimed totals must equal actual; ids unique.",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/checker/",
+   "slug": "count",
+   "module": "bots/count_bot.py",
+   "mode": "read-only, polite rate, own/public URLs only",
+   "independence": "reads artifacts only; sealed expectations"
+  },
+  {
+   "id": "CHECKER-004",
+   "title": "Citation Bot",
+   "category": "citation",
+   "summary": "Source + locator present; quoted text actually in the source.",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/checker/",
+   "slug": "citation",
+   "module": "bots/citation_bot.py",
+   "mode": "read-only, polite rate, own/public URLs only",
+   "independence": "reads artifacts only; sealed expectations"
+  },
+  {
+   "id": "CHECKER-005",
+   "title": "Fact Bot",
+   "category": "fact",
+   "summary": "Arithmetic, weekdays, comparisons, claim-vs-source. Unsupported = GAP, never pass.",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/checker/",
+   "slug": "fact",
+   "module": "bots/fact_bot.py",
+   "mode": "read-only, polite rate, own/public URLs only",
+   "independence": "reads artifacts only; sealed expectations"
+  },
+  {
+   "id": "CHECKER-006",
+   "title": "Accessibility Bot",
+   "category": "accessibility",
+   "summary": "Lang, title, one h1, heading order, alt, labels, viewport, reduced-motion.",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/checker/",
+   "slug": "accessibility",
+   "module": "bots/accessibility_bot.py",
+   "mode": "read-only, polite rate, own/public URLs only",
+   "independence": "reads artifacts only; sealed expectations"
+  },
+  {
+   "id": "CHECKER-007",
+   "title": "Security Bot (defensive)",
+   "category": "security",
+   "summary": "Own-file secret scan (redacted), mixed content, noopener, CSP, no eval. No exploitation.",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/checker/",
+   "slug": "security",
+   "module": "bots/security_bot.py",
+   "mode": "read-only, polite rate, own/public URLs only",
+   "independence": "reads artifacts only; sealed expectations"
+  },
+  {
+   "id": "CHECKER-008",
+   "title": "Backup/Restore Bot",
+   "category": "backup_restore",
+   "summary": "Snapshot, restore clean, checksum-compare, tamper drill.",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/checker/",
+   "slug": "backup_restore",
+   "module": "bots/backup_restore_bot.py",
+   "mode": "read-only, polite rate, own/public URLs only",
+   "independence": "reads artifacts only; sealed expectations"
+  },
+  {
+   "id": "CHECKER-009",
+   "title": "Gates Bot",
+   "category": "gates",
+   "summary": "Patch / links / preserve / checksum gates; no LIVE without verified 200.",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/checker/",
+   "slug": "gates",
+   "module": "bots/gates_bot.py",
+   "mode": "read-only, polite rate, own/public URLs only",
+   "independence": "reads artifacts only; sealed expectations"
+  },
+  {
+   "id": "CHECKER-010",
+   "title": "Fleet Runner (independent checker)",
+   "category": "fleet-runner",
+   "summary": "Runs all 9 bots, verifies seal, writes pass/fail/gap report.",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/checker/",
+   "slug": "fleet-runner",
+   "module": "bots/fleet_runner.py",
+   "mode": "read-only",
+   "independence": "builder never grades own homework: seal + second checksum verifier"
+  }
+ ]
+}

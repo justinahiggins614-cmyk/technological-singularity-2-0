@@ -119,6 +119,12 @@
     { id: 'ai-self-model-body', label: 'AI Self-Model Body (45 systems, science standard, components, possibilities, original+2.0+accessible+app, own database pair+AI, patch gate + links archive)',
       need: function (m) { return m.self_model === true && (m.self_model_systems || 0) >= 45 && (m.self_model_components || 0) >= 15 && m.patch_gate === true; },
       have: function (m) { return (m.self_model_systems || 0) + ' systems, ' + (m.self_model_possibilities || 0) + ' starter possibilities, wiring ' + (m.wiring_capabilities || 0) + ' capabilities'; }, missing: 'self-model / patch gate incomplete' }
+    ,{ id: 'backup-system', label: 'Signature Backup System (3-2-1-1-0, restore sample 3/3, original+2.0+accessible+app, database pair+DB AI, honest full-restore/offline/backend gaps)',
+      need: function (m) { return m.backup_system === true && (m.backup_records || 0) >= 24; },
+      have: function (m) { return (m.backup_records || 0) + ' backup records, restore sample ' + (m.backup_restore_sample || '?'); }, missing: 'backup system incomplete' }
+    ,{ id: 'checker-fleet', label: 'Checker Fleet (9 bots, 14/14 tests, pass/fail/gap, original+2.0+accessible+app, database pair+DB AI, honest fact scope)',
+      need: function (m) { return m.checker_fleet === true && (m.checker_bots || 0) >= 9; },
+      have: function (m) { return (m.checker_bots || 0) + ' checker bots, tests ' + (m.checker_tests || '?'); }, missing: 'checker fleet incomplete' }
   ];
   function checksum(reg) {
     var m = reg.meta || {};
@@ -196,6 +202,8 @@
       return { ok: true, used: [id], text: 'Expanded on beckon: ' + ex.total + ' capabilities in ' +
         Object.keys(ex.groups).length + ' categories. Full searchable list: capabilities/black-hole.html' };
     }
+    if (id === 'backup-system' || id === 'backup-calculator') return { ok: true, used: [id], text: 'Signature Backup System — 3-2-1-1-0 (3 copies, 2 media, 1 offsite, 1 offline/immutable, 0 unverified errors). Sample restore 3/3 checksum-identical; full-workspace restore, physical offline copy, production export/delete backend NOT done/deployed (gaps named). Open: https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/backups/ Database+AI: https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/databases/database.html?db=backups Receipt: registry lane backup-system, answers-only.' };
+    if (id === 'checker-fleet' || id === 'checker-fleet-runner') return { ok: true, used: [id], text: 'Checker Fleet — 9 bots (link, button, count, citation, fact, accessibility, security, backup/restore, gates), pass/fail/gap, nobody grades their own homework, unit tests 14/14. Fact scope: arithmetic/dates/comparisons/claim-vs-source; unsupported = GAP. Open: https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/checker/ Database+AI: https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/databases/database.html?db=checker Receipt: registry lane checker-fleet, answers-only.' };
     var cap = (reg.capabilities || []).filter(function (c) { return c.id === id; })[0];
     if (!cap) return { ok: false, used: [], text: 'No such capability registered: ' + id };
     return { ok: true, used: [id], text: cap.name + ' [' + cap.status + ' · ' + cap.runtime + '] — ' + cap.description +

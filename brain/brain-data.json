@@ -1,12 +1,12 @@
 {
- "name": "Brain data \u2014 generated from registries, weekly refresh source",
+ "name": "Brain data — generated from registries, weekly refresh source",
  "generated": "2026-12-28",
  "author": "Anonymous of Peace",
  "counts": {
-  "capabilities": 881,
-  "section_databases": 27,
+  "capabilities": 889,
+  "section_databases": 31,
   "per_service_databases": 1908,
-  "total_databases": 1935,
+  "total_databases": 1939,
   "jobs": 1860,
   "agents": 48,
   "links": 4577377,
@@ -14,7 +14,7 @@
   "profession_elfs": 72,
   "upgrades": 220,
   "upgrade_fields": 22,
-  "checksum": "27/27",
+  "checksum": "29/29",
   "brain_research_records": 17,
   "lessons": 248,
   "cool_programs": 220,
@@ -29,7 +29,10 @@
   "jobs_industry_pages": 33444,
   "jobs_emerging": 36,
   "elf_lanes_new": 4,
-  "weekly_pulse": "2026-12-28"
+  "weekly_pulse": "2026-12-28",
+  "backup_records": 24,
+  "checker_bots": 9,
+  "jobs_occupations": 1858
  },
  "meta": {
   "jobs_total": 1860,
@@ -43,7 +46,7 @@
   "original_and_2_0": true,
   "phone_app": true,
   "note": "jobs_total = 1,858 directory + computer-chip-maker + nothing-maker product pages",
-  "databases_total": 27,
+  "databases_total": 31,
   "per_service_databases": 1908,
   "database_ai": true,
   "database_2_0": true,
@@ -83,9 +86,20 @@
    "nursing-home",
    "dog-bite",
    "slip-and-fall"
-  ]
+  ],
+  "backup_system": true,
+  "backup_records": 24,
+  "backup_restore_sample": "3/3",
+  "checker_fleet": true,
+  "checker_bots": 9,
+  "checker_tests": "14/14",
+  "jobs_occupations": 1858
  },
  "recent_activity": [
+  {
+   "date": "2026-12-28",
+   "what": "Backups + Checker Fleet live original+2.0+accessible+apps, database pairs+DB AI, registry 889, checksum 29/29, databases 1939; percent show-work + 856/881 + jobs 1858/1860 MEDs fixed. Honest: full restore/physical offline/export backend/cloud NOT deployed."
+  },
   {
    "date": "2026-12-28",
    "what": "Brain Weekly Pulse refresh: self-model, jobs depth/coverage/saved/import/quote, ELF 4 lanes, links 4,577,377/174,568, registry 881, checksum 27/27, databases 1935; backups/checker/Signature fixes package-only pending publish tap"

@@ -1,0 +1,38 @@
+Signature Backup System
+By Anonymous of Peace. Free to use. No claim of consciousness or self-awareness is made.
+
+Give your checklist/sizes/text, get a 3-2-1-1-0 score, storage estimate with work shown, SHA-256 manifest.
+Proven: sample restore 3/3 + fuller section restore 20/20 files checksum-identical (bundle, verify, restore, diff identical).
+Gaps, named: full-workspace restore NOT run; physical offline copy NOT made yet; production export/delete backend NOT deployed (spec + demo only).
+Tiers: A irreplaceable RPO 1 day; B rebuildable RPO 1 week, git history backbone; C regenerable, keep generator+manifest.
+Secrets excluded from every bundle; export before delete; verify checksum before restore; rollback recorded before change.
+BKP-0001 3-2-1-1-0 rule: 3 copies, 2 media, 1 offsite, 1 offline/immutable, 0 unverified errors
+BKP-0002 Tier A irreplaceable: RPO 1 day; daily14/weekly8/monthly12/yearly
+BKP-0003 Tier B rebuildable: RPO 1 week; weekly8/monthly12; git history backbone
+BKP-0004 Tier C regenerable: keep generator+version+manifest; regenerate
+BKP-0005 External SSD rotation: two encrypted drives A/B swapped monthly, one always offline+offsite
+BKP-0006 Cloud object storage: offsite copy; encrypt before upload; versioning on
+BKP-0007 Git remote: history for repos; revert waves, never rewrite shared history
+BKP-0008 SHA-256 manifest: checksum every bundle; mismatch stops restore
+BKP-0009 Restore test monthly: sample restore + checksum compare + log
+BKP-0010 Full drill quarterly: restore onto a copy, never over live
+BKP-0011 Ransomware: offline/immutable copy is the answer; clean machine only
+BKP-0012 Drive failure: copy 2/3 + runbook class 2
+BKP-0013 Accidental delete: Tier A daily + git revert
+BKP-0014 Account lockout: offline copy + passwordless recovery via provider
+BKP-0015 Bad deploy: classic stays up; revert wave commit
+BKP-0016 Export before delete: txt+json+zip+checksum offered first
+BKP-0017 Typed confirmation: delete requires typed token, scope shown first
+BKP-0018 Legal hold check: held material excluded, user told plainly
+BKP-0019 Secrets excluded: keys/tokens/.env/credentials never in bundles
+BKP-0020 Preserve prior: save old, new alongside, rollback recorded before change
+BKP-0021 Snapshot cadence: dated txt+json after each live wave, at least weekly
+BKP-0022 Encryption at rest: encrypt before offsite/offline; key in vault only
+BKP-0023 Drive retirement: failed verification = retire drive, rebuild from other copy
+BKP-0024 Phone verdict: recovery done only after it opens on the owner's phone
+
+2.0: https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/backups/
+Original: https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/backups/original.html
+Database + AI: https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/databases/database.html?db=backups
+Signature database + AI: https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/databases/database.html?db=backups-signature
+Solver: https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/

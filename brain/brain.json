@@ -7,7 +7,7 @@
  "regions": [
   {
    "name": "Perception",
-   "does": "Image/video chat intake, file/photo capture, research keywords \u2014 files stay on device, cloud vision NOT deployed.",
+   "does": "Image/video chat intake, file/photo capture, research keywords — files stay on device, cloud vision NOT deployed.",
    "links": [
     "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/jobs/",
     "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/agents/"
@@ -15,7 +15,7 @@
   },
   {
    "name": "Memory",
-   "does": "1,935 databases, links library 4,577,377, capability registry \u2014 checked and pulled, never invented.",
+   "does": "1,939 databases, links library 4,577,377, capability registry — checked and pulled, never invented.",
    "links": [
     "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/databases/",
     "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/links/",
@@ -24,7 +24,7 @@
   },
   {
    "name": "Reasoning",
-   "does": "Solver lanes: speck, calculate, research, build, legal-prep routing \u2014 show-work math.",
+   "does": "Solver lanes: speck, calculate, research, build, legal-prep routing — show-work math.",
    "links": [
     "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/",
     "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/capabilities/acceptance.html"
@@ -40,7 +40,7 @@
   },
   {
    "name": "Action",
-   "does": "Guided fix, downloadable plans/ZIPs, consent-gated drafts \u2014 never auto-send, no fake employees.",
+   "does": "Guided fix, downloadable plans/ZIPs, consent-gated drafts — never auto-send, no fake employees.",
    "links": [
     "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/jobs/",
     "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/activation/"
@@ -48,7 +48,7 @@
   },
   {
    "name": "Verification",
-   "does": "Checksum 27/27, collapse/expand round-trip, independent checker, live verification.",
+   "does": "Checksum 29/29, collapse/expand round-trip, independent checker, live verification.",
    "links": [
     "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/capabilities/black-hole.html",
     "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/capabilities/"
@@ -57,24 +57,31 @@
  ],
  "records": [
   {
+   "id": "BRAIN-BC1",
+   "title": "Backups + Checker Fleet live",
+   "category": "Verification",
+   "summary": "Backup System 3-2-1-1-0 (sample restore 3/3; full restore/physical offline/backend gaps named) + Checker Fleet 9 bots 14/14 (fact scope honest), original+2.0+accessible+apps, database pairs+DB AI, registry 889, checksum 29/29, databases 1939.",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/checker/"
+  },
+  {
    "id": "BRAIN-R1",
    "title": "Perception region",
    "category": "Brain regions",
-   "summary": "Image/video chat intake, file/photo capture, research keywords \u2014 files stay on device, cloud vision NOT deployed.",
+   "summary": "Image/video chat intake, file/photo capture, research keywords — files stay on device, cloud vision NOT deployed.",
    "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/jobs/"
   },
   {
    "id": "BRAIN-R2",
    "title": "Memory region",
    "category": "Brain regions",
-   "summary": "1,935 databases, links library 4,577,377, capability registry \u2014 checked and pulled, never invented.",
+   "summary": "1,935 databases, links library 4,577,377, capability registry — checked and pulled, never invented.",
    "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/databases/"
   },
   {
    "id": "BRAIN-R3",
    "title": "Reasoning region",
    "category": "Brain regions",
-   "summary": "Solver lanes: speck, calculate, research, build, legal-prep routing \u2014 show-work math.",
+   "summary": "Solver lanes: speck, calculate, research, build, legal-prep routing — show-work math.",
    "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/"
   },
   {
@@ -88,7 +95,7 @@
    "id": "BRAIN-R5",
    "title": "Action region",
    "category": "Brain regions",
-   "summary": "Guided fix, downloadable plans/ZIPs, consent-gated drafts \u2014 never auto-send, no fake employees.",
+   "summary": "Guided fix, downloadable plans/ZIPs, consent-gated drafts — never auto-send, no fake employees.",
    "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/jobs/"
   },
   {

@@ -49,7 +49,7 @@ Design preview:
 https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/design-preview.html
 Ecosystem hub:
 https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/ecosystem/
-Jobs Universe (1,858 job websites, 18 fields, calculator/generator/AI/org builder per job, universal new-need generator):
+Jobs Universe (1,860 job pages (1,858 occupations + computer-chip-maker + nothing-maker product pages), 18 fields, calculator/generator/AI/guided-fix service per job (no fake employees, no org-builder hiring), universal new-need generator):
 https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/jobs/
 Singularity Mall (every link back to its original, paragraph each):
 https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/mall/
@@ -88,3 +88,7 @@ Links Library: https://justinahiggins614-cmyk.github.io/technological-singularit
 Sectors Atlas: https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/sectors/
 Technologies Atlas: https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/technologies/
 Software Atlas: https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/software/
+
+Backups (3-2-1-1-0, sample restore 3/3, gaps named): https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/backups/ original https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/backups/original.html accessible https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/backups/accessible.txt
+Checker Fleet (9 bots, 14/14, pass/fail/gap): https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/checker/ original https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/checker/original.html accessible https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/checker/accessible.txt
+Registry 889 capabilities, checksum 29/29, databases 1,939. Updated 2026-12-28.

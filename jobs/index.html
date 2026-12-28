@@ -21,7 +21,7 @@ button,.btn{display:inline-block;background:var(--gold);color:#1a1400;border:0;f
 .muted{color:var(--muted)}.small{font-size:14px}pre{white-space:pre-wrap;background:#081a38;border:1px solid var(--line);border-radius:12px;padding:14px;max-height:420px;overflow:auto}
 :focus-visible{outline:3px solid var(--gold);outline-offset:2px}.skip{position:absolute;left:-9999px}.skip:focus{left:12px;top:12px;background:var(--gold);color:#1a1400;padding:10px 14px;border-radius:10px;z-index:9;font-weight:800}
 nav.top{display:flex;flex-wrap:wrap;gap:14px;padding:14px 16px;border-bottom:1px solid var(--line)}nav.top a{text-decoration:none;font-weight:700}
-</style></head><body>
+</style><style>@media(prefers-reduced-motion:reduce){*{transition:none!important;animation:none!important}}</style></head><body>
 <a class="skip" href="#main">Skip to jobs search</a><nav class="top" aria-label="Jobs Universe"><a href="../">Singularity Solver</a><a href="../options.html">All Options</a><a href="../mall/">Mall</a><a href="../ecosystem/">Ecosystem</a><a href="fields/">All Fields</a><a href="accessible.html">Plain accessible</a></nav>
 <main id="main">
 <p class="badge">2.0 SERVICE · JOBS UNIVERSE · WAVE 1 LIVE</p>
@@ -34,23 +34,23 @@ nav.top{display:flex;flex-wrap:wrap;gap:14px;padding:14px 16px;border-bottom:1px
 
 <section class="card" aria-label="Search jobs">
 <label for="q"><b>Search 1,858 job websites</b></label>
-<input id="q" type="search" placeholder="Try: frontend, nurse, welder, bakery, AI agent, organization…" autocomplete="off">
+<input id="q" type="search" placeholder="Try: frontend, nurse, welder, bakery, AI agent, organization…" autocomplete="off" aria-label="q">
 <div class="chips" id="fieldChips" role="group" aria-label="Filter by field"></div>
 <p class="small muted" id="resultCount" aria-live="polite"></p>
 <div class="grid" id="results"></div>
-<p><button id="moreBtn" type="button">Show more</button> <button id="randomBtn" class="btn alt" type="button">Surprise me — random job</button> <a class="btn alt" href="fields/">Browse all fields (no search needed)</a></p>
+<p><button id="moreBtn" type="button" data-action="wired">Show more</button> <button id="randomBtn" class="btn alt" type="button" data-action="wired">Surprise me — random job</button> <a class="btn alt" href="fields/">Browse all fields (no search needed)</a></p>
 </section>
 
 <section class="card" aria-label="New job or need generator">
 <h2 style="margin-top:0">New job or need not listed? Make it now.</h2>
 <p class="muted">The universal generator builds the complete job website spec on the spot — tasks, tools, calculator, generator outputs, organization network — downloadable and filed with a deterministic JAH-JOB id. This is how gaps get filled boundlessly, and hourly coverage adds new jobs to the directory permanently.</p>
-<label>Job / need title<input id="needTitle" placeholder="e.g. Drone Roof Inspector"></label>
-<label>Field (optional)<select id="needField"><option value="">Auto-detect from title/need</option></select></label>
-<label>What is needed?<textarea id="needText" rows="3" placeholder="Who it helps, what done looks like, any constraints…"></textarea></label>
-<p><button id="makeNeedBtn" type="button">Generate this job website</button>
-<button id="needDownload" class="btn alt" type="button" disabled>Download spec (.txt)</button>
-<button id="needCopy" class="btn alt" type="button" disabled>Copy spec</button>
-<a id="needOpen" class="btn alt" href="#" hidden>Open its job page →</a></p>
+<label>Job / need title<input id="needTitle" placeholder="e.g. Drone Roof Inspector" aria-label="needTitle"></label>
+<label>Field (optional)<select id="needField" aria-label="needField"><option value="">Auto-detect from title/need</option></select></label>
+<label>What is needed?<textarea id="needText" rows="3" placeholder="Who it helps, what done looks like, any constraints…" aria-label="needText"></textarea></label>
+<p><button id="makeNeedBtn" type="button" data-action="wired">Generate this job website</button>
+<button id="needDownload" class="btn alt" type="button" disabled data-action="wired">Download spec (.txt)</button>
+<button id="needCopy" class="btn alt" type="button" disabled data-action="wired">Copy spec</button>
+<a id="needOpen" class="btn alt" href="./" hidden>Open its job page →</a></p>
 <pre id="needOut" hidden></pre>
 </section>
 
@@ -67,17 +67,17 @@ nav.top{display:flex;flex-wrap:wrap;gap:14px;padding:14px 16px;border-bottom:1px
 </p>
 <h3>Organization types — ready-to-go service bundles with budget math</h3>
 <p class="muted">Startup, clinic, restaurant, factory, school, farm, shop, studio and more: each bundle is doable services/products plus break-even math and a 30/60/90 plan. No fake staff chart.</p>
-<label>Organization type<select id="orgType"></select></label>
+<label>Organization type<select id="orgType" aria-label="orgType"></select></label>
 <div class="chips" style="display:grid;grid-template-columns:repeat(auto-fit,minmax(160px,1fr));gap:10px">
-<label>Setup cost ($)<input id="orgSetup" type="number" value="5000"></label>
-<label>Monthly fixed ($)<input id="orgFixed" type="number" value="3000"></label>
-<label>Variable cost / customer ($)<input id="orgVar" type="number" value="20"></label>
-<label>Price / customer ($)<input id="orgPrice" type="number" value="80"></label>
-<label>Customers / month<input id="orgCustomers" type="number" value="60"></label>
+<label>Setup cost ($)<input id="orgSetup" type="number" value="5000" aria-label="orgSetup"></label>
+<label>Monthly fixed ($)<input id="orgFixed" type="number" value="3000" aria-label="orgFixed"></label>
+<label>Variable cost / customer ($)<input id="orgVar" type="number" value="20" aria-label="orgVar"></label>
+<label>Price / customer ($)<input id="orgPrice" type="number" value="80" aria-label="orgPrice"></label>
+<label>Customers / month<input id="orgCustomers" type="number" value="60" aria-label="orgCustomers"></label>
 </div>
-<p><button id="orgTypeBtn" type="button">Build organization plan</button>
-<button id="orgTypeDownload" class="btn alt" type="button" disabled>Download plan (.txt)</button>
-<button id="orgTypeCopy" class="btn alt" type="button" disabled>Copy plan</button></p>
+<p><button id="orgTypeBtn" type="button" data-action="wired">Build organization plan</button>
+<button id="orgTypeDownload" class="btn alt" type="button" disabled data-action="wired">Download plan (.txt)</button>
+<button id="orgTypeCopy" class="btn alt" type="button" disabled data-action="wired">Copy plan</button></p>
 <pre id="orgTypeOut" hidden></pre>
 </section>
 
@@ -101,9 +101,9 @@ nav.top{display:flex;flex-wrap:wrap;gap:14px;padding:14px 16px;border-bottom:1px
 <p id="emergingList"></p></section>
 <section class="card" aria-label="Coverage audit"><h2 style="margin-top:0">Coverage audit — fields to tasks, every website type</h2>
 <p class="muted">Give: one tap. Get: the live-computed audit — fields, families, jobs, specialty and task mini-services, industry verticals, organization bundles, emerging watch, and the website-types map every job is covered by (service, product, calculator, generator, database pair, AI, organization, accessible, app, speck, original, universal). Honest gaps named, counts computed from the directory, never hand-claimed. Every job page also carries plain summaries in English, Spanish, French, Portuguese and German.</p>
-<p><button id="auditBtn" type="button">Generate coverage audit</button>
-<button id="auditDownload" class="alt" type="button" disabled>Download audit (.txt)</button>
-<button id="auditCopy" class="alt" type="button" disabled>Copy audit</button></p>
+<p><button id="auditBtn" type="button" data-action="wired">Generate coverage audit</button>
+<button id="auditDownload" class="alt" type="button" disabled data-action="wired">Download audit (.txt)</button>
+<button id="auditCopy" class="alt" type="button" disabled data-action="wired">Copy audit</button></p>
 <pre id="auditOut" hidden aria-live="polite"></pre></section>
 <p class="small muted">Honest label: wave 1 is a template-derived directory (structured family templates + explicit role lists) with a dynamic service page per job. Tasks/tools are starting points to tailor. No salary or employment statistics are claimed. Check licensing/credential requirements where required. Complete-set packages generate live on every job page; master-catalog merge is package-only pending Justin's call. Checked hourly until all possible jobs are covered.</p>
 <p class="small muted">Free to use. By Anonymous of Peace. Questions stay on your device; AI help routes to the Singularity solver with job context.</p>

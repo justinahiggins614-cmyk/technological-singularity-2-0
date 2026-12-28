@@ -921,6 +921,146 @@
      "links"
     ]
    }
+  },
+  {
+   "id": "backups",
+   "name": "Backup System Database",
+   "website": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/backups/",
+   "description": "3-2-1-1-0 plan, tiers, media, verification, runbook",
+   "records_file": "data/backups.json",
+   "records_count": 24,
+   "explorer_2_0": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/databases/database.html?db=backups",
+   "explorer_original": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/databases/database-original.html?db=backups",
+   "ai": {
+    "name": "Backup System Database AI",
+    "route": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/databases/database.html?db=backups#ai",
+    "does": "Checks this database records, pulls matches, reorganizes by category/count, delivers answer + download. Local/static; cloud not deployed."
+   },
+   "phone_app": {
+    "name": "Backup System Database",
+    "manifest": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/databases/manifest-backups.webmanifest",
+    "manifest_original": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/databases/manifest-backups-original.webmanifest",
+    "note": "Separate installable app identity (own name/start_url/scope); original and 2.0 separate."
+   },
+   "network": {
+    "registry_capability": "database-backups",
+    "singularity_solver": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/",
+    "hub": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/databases/",
+    "works_with": [
+     "database-backups",
+     "database-checker",
+     "database-capabilities",
+     "database-brain"
+    ]
+   },
+   "status": "live",
+   "runtime": "static",
+   "upgrade": "Non-static API + cloud database AI spec-ready, NOT deployed."
+  },
+  {
+   "id": "backups-signature",
+   "name": "Backup System Signature Database",
+   "website": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/backups/",
+   "description": "Signature 2.0 generated companion, labeled",
+   "records_file": "data/backups-signature.json",
+   "records_count": 24,
+   "explorer_2_0": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/databases/database.html?db=backups-signature",
+   "explorer_original": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/databases/database-original.html?db=backups-signature",
+   "ai": {
+    "name": "Backup System Signature Database AI",
+    "route": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/databases/database.html?db=backups-signature#ai",
+    "does": "Checks this database records, pulls matches, reorganizes by category/count, delivers answer + download. Local/static; cloud not deployed."
+   },
+   "phone_app": {
+    "name": "Backup System Signature Database",
+    "manifest": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/databases/manifest-backups-signature.webmanifest",
+    "manifest_original": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/databases/manifest-backups-signature-original.webmanifest",
+    "note": "Separate installable app identity (own name/start_url/scope); original and 2.0 separate."
+   },
+   "network": {
+    "registry_capability": "database-backups-signature",
+    "singularity_solver": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/",
+    "hub": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/databases/",
+    "works_with": [
+     "database-backups",
+     "database-checker",
+     "database-capabilities",
+     "database-brain"
+    ]
+   },
+   "status": "live",
+   "runtime": "static",
+   "upgrade": "Non-static API + cloud database AI spec-ready, NOT deployed."
+  },
+  {
+   "id": "checker",
+   "name": "Checker Fleet Database",
+   "website": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/checker/",
+   "description": "9 checker bots + runner + verifier",
+   "records_file": "data/checker.json",
+   "records_count": 10,
+   "explorer_2_0": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/databases/database.html?db=checker",
+   "explorer_original": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/databases/database-original.html?db=checker",
+   "ai": {
+    "name": "Checker Fleet Database AI",
+    "route": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/databases/database.html?db=checker#ai",
+    "does": "Checks this database records, pulls matches, reorganizes by category/count, delivers answer + download. Local/static; cloud not deployed."
+   },
+   "phone_app": {
+    "name": "Checker Fleet Database",
+    "manifest": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/databases/manifest-checker.webmanifest",
+    "manifest_original": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/databases/manifest-checker-original.webmanifest",
+    "note": "Separate installable app identity (own name/start_url/scope); original and 2.0 separate."
+   },
+   "network": {
+    "registry_capability": "database-checker",
+    "singularity_solver": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/",
+    "hub": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/databases/",
+    "works_with": [
+     "database-backups",
+     "database-checker",
+     "database-capabilities",
+     "database-brain"
+    ]
+   },
+   "status": "live",
+   "runtime": "static",
+   "upgrade": "Non-static API + cloud database AI spec-ready, NOT deployed."
+  },
+  {
+   "id": "checker-signature",
+   "name": "Checker Fleet Signature Database",
+   "website": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/checker/",
+   "description": "Signature edition with lineage",
+   "records_file": "data/checker-signature.json",
+   "records_count": 10,
+   "explorer_2_0": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/databases/database.html?db=checker-signature",
+   "explorer_original": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/databases/database-original.html?db=checker-signature",
+   "ai": {
+    "name": "Checker Fleet Signature Database AI",
+    "route": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/databases/database.html?db=checker-signature#ai",
+    "does": "Checks this database records, pulls matches, reorganizes by category/count, delivers answer + download. Local/static; cloud not deployed."
+   },
+   "phone_app": {
+    "name": "Checker Fleet Signature Database",
+    "manifest": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/databases/manifest-checker-signature.webmanifest",
+    "manifest_original": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/databases/manifest-checker-signature-original.webmanifest",
+    "note": "Separate installable app identity (own name/start_url/scope); original and 2.0 separate."
+   },
+   "network": {
+    "registry_capability": "database-checker-signature",
+    "singularity_solver": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/",
+    "hub": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/databases/",
+    "works_with": [
+     "database-backups",
+     "database-checker",
+     "database-capabilities",
+     "database-brain"
+    ]
+   },
+   "status": "live",
+   "runtime": "static",
+   "upgrade": "Non-static API + cloud database AI spec-ready, NOT deployed."
   }
  ],
  "per_service": {
