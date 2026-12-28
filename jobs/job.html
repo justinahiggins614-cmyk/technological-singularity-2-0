@@ -70,6 +70,13 @@ job.tasks.map(function(t){return '<li>'+esc(t)+'</li>';}).join('')+'</ul>'+
 '<button id="fixDownload" class="alt" type="button" disabled>Download fix plan (.txt)</button>'+
 '<button id="fixCopy" class="alt" type="button" disabled>Copy fix plan</button></p>'+
 '<pre id="fixOut" hidden></pre></section>'+
+'<section class="card" aria-label="Saved cases on this device"><h2>Saved cases — pause and resume on this device</h2>'+
+'<p class="muted">Give: your goal, problem and notes above. Get: a saved case you can resume later on this phone/computer, with status and the guided plan. Stored only in this browser (localStorage) — nothing uploaded, no account, no cloud sync. Photo/video files are never stored, only their names/sizes. Download an export as backup: clearing browser data deletes saved cases.</p>'+
+'<label>Case status<select id="caseStatus" style="width:100%;font-size:17px;padding:12px;border-radius:12px;border:1px solid var(--line);background:#081a38;color:var(--text);margin:5px 0">'+C.CASE_STATUSES.map(function(s){return '<option value="'+s+'">'+s+'</option>';}).join('')+'</select></label>'+
+'<label>Case notes<textarea id="caseNotes" rows="2" placeholder="e.g. Shut-off valve located; part ordered; recheck Friday"></textarea></label>'+
+'<p><button id="caseSave" type="button">Save case on this device</button>'+
+'<button id="caseClear" class="alt" type="button">Delete all saved cases for this job</button></p>'+
+'<div id="caseList" aria-live="polite"></div></section>'+
 '<section class="card"><h2>'+esc(calc.label)+'</h2><p class="muted">Real math, your numbers. Nothing is sent anywhere.</p>'+
 '<div class="calcgrid">'+calc.fields.map(function(f){return '<label>'+esc(f[1])+'<input data-k="'+f[0]+'" type="number" step="any" value="'+f[2]+'"></label>';}).join('')+'</div>'+
 '<p><button id="calcBtn" type="button">Calculate</button></p><div id="calcOut" aria-live="polite"></div></section>'+
@@ -163,6 +170,45 @@ document.getElementById('fixBtn').onclick=function(){
  document.getElementById('fixDownload').disabled=false;document.getElementById('fixCopy').disabled=false;};
 document.getElementById('fixDownload').onclick=function(){if(lastFix)download(job.id+'-guided-fix-plan.txt',lastFix);};
 document.getElementById('fixCopy').onclick=function(){if(lastFix)copyText(lastFix);};
+var CASE_KEY='jah-jobs-cases-v1';
+function loadCases(){try{var a=JSON.parse(localStorage.getItem(CASE_KEY)||'[]');return Array.isArray(a)?a:[];}catch(e){return[];}}
+function storeCases(a){try{localStorage.setItem(CASE_KEY,JSON.stringify(a.slice(-100)));return true;}catch(e){return false;}}
+function renderCases(){
+ var mine=loadCases().filter(function(r){return r.jobId===job.id;});
+ var el=document.getElementById('caseList');
+ if(!mine.length){el.innerHTML='<p class="muted small">No saved cases for this job on this device yet.</p>';return;}
+ el.innerHTML=mine.map(function(r,i){
+  return '<p><b>'+esc(r.caseId)+'</b> · '+esc(r.status)+' · '+esc(r.savedAt||'')+'<br><span class="muted small">'+esc((r.problem||r.goal||'(no description)').slice(0,140))+'</span><br>'+
+  '<button class="alt caseResume" type="button" data-id="'+esc(r.caseId)+'">Resume</button>'+
+  '<button class="alt caseTxt" type="button" data-id="'+esc(r.caseId)+'">Download .txt</button>'+
+  '<button class="alt caseJson" type="button" data-id="'+esc(r.caseId)+'">Download .json</button>'+
+  '<button class="alt caseDel" type="button" data-id="'+esc(r.caseId)+'">Delete</button></p>';}).join('');
+ function find(id){return loadCases().filter(function(r){return r.caseId===id;})[0];}
+ Array.prototype.forEach.call(el.querySelectorAll('.caseResume'),function(b){b.onclick=function(){var r=find(b.getAttribute('data-id'));if(!r)return;
+  document.getElementById('goal').value=r.goal||'';document.getElementById('problem').value=r.problem||'';
+  document.getElementById('caseNotes').value=r.notes||'';document.getElementById('caseStatus').value=r.status;
+  Array.prototype.forEach.call(document.querySelectorAll('.sym'),function(x){x.checked=(r.symptoms||[]).indexOf(x.value)>=0;});
+  if(r.plan){lastFix=r.plan;var o=document.getElementById('fixOut');o.hidden=false;o.textContent=r.plan;
+   document.getElementById('fixDownload').disabled=false;document.getElementById('fixCopy').disabled=false;}
+  alert('Case resumed: '+r.caseId+' (photo/video files were never stored — re-attach if needed).');};});
+ Array.prototype.forEach.call(el.querySelectorAll('.caseTxt'),function(b){b.onclick=function(){var r=find(b.getAttribute('data-id'));if(r)download(job.id+'-case-'+r.caseId+'.txt',C.caseText(r));};});
+ Array.prototype.forEach.call(el.querySelectorAll('.caseJson'),function(b){b.onclick=function(){var r=find(b.getAttribute('data-id'));if(r)download(job.id+'-case-'+r.caseId+'.json',JSON.stringify(r,null,1));};});
+ Array.prototype.forEach.call(el.querySelectorAll('.caseDel'),function(b){b.onclick=function(){
+  storeCases(loadCases().filter(function(r){return r.caseId!==b.getAttribute('data-id');}));renderCases();};});
+}
+document.getElementById('caseSave').onclick=function(){
+ var syms=Array.prototype.map.call(document.querySelectorAll('.sym:checked'),function(x){return x.value;});
+ var rec=C.caseRecord(job,{goal:document.getElementById('goal').value.trim(),
+  problem:document.getElementById('problem').value.trim(),symptoms:syms,media:mediaMeta,
+  plan:lastFix,notes:document.getElementById('caseNotes').value.trim(),
+  status:document.getElementById('caseStatus').value,savedAt:new Date().toISOString()});
+ var all=loadCases().filter(function(r){return r.caseId!==rec.caseId;});all.push(rec);
+ if(storeCases(all)){renderCases();alert('Saved on this device: '+rec.caseId);}
+ else alert('Could not save — browser storage is full or blocked. Download the fix plan instead.');};
+document.getElementById('caseClear').onclick=function(){
+ if(!confirm('Delete all saved cases for this job on this device? Export first if you need a backup.'))return;
+ storeCases(loadCases().filter(function(r){return r.jobId!==job.id;}));renderCases();};
+renderCases();
 var lastSet=null;
 document.getElementById('setBtn').onclick=function(){lastSet=C.completeSet(D,job);
  var o=document.getElementById('setOut');o.hidden=false;o.textContent=lastSet.text;

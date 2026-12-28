@@ -676,7 +676,7 @@
       '  - Per-job researched depth: depth profiles are generated scaffolds to verify, not researched fact.',
       '  - Plain summaries: service template translated; job titles/tasks stay from the English record.',
       '  - Phone + screen-reader verdict: Justin\'s phone is ground truth, still owed.',
-      '  - Cloud vision / saved cases / live handoff: spec-ready, not deployed.',
+      '  - Cloud vision / cloud-synced cases / live handoff: spec-ready, not deployed. Saved cases work on-device only (localStorage, export backup).',
       '','Filed: '+hashId('coverage:'+counts.occupations+':'+counts.specialties+':'+counts.taskServices)+' · By Anonymous of Peace.');
     return { counts:counts, byField:fields, websiteTypes:WEBSITE_TYPES, text:L.join('\n') };
   }
@@ -694,6 +694,59 @@
       'Filed: '+hashId('covermap:'+job.id)+' · By Anonymous of Peace.');
     return L.join('\n');
   }
+  /* Hourly 2026-12-28 07:12: saved cases, on-device only. A case holds
+     the goal/problem/symptoms/media METADATA (never file content) + the
+     generated plan + status/notes, so any occupation service can be
+     paused and resumed. Storage is the browser's localStorage in the
+     page layer; nothing is uploaded, no account, no cloud sync claim.
+     Export (.txt/.json) is the backup; clearing browser data deletes. */
+  var CASE_STATUSES=['open','in-progress','waiting-parts','waiting-licensed-pro','done','escalated'];
+  function clip(s,max){ s=String(s==null?'':s); return s.length>max?s.slice(0,max):s; }
+  function caseRecord(job, input){
+    input=input||{};
+    var status=CASE_STATUSES.indexOf(input.status)>=0?input.status:'open';
+    var media=(input.media||[]).slice(0,20).map(function(m){
+      return { name:clip(m&&m.name,120), type:clip(m&&m.type,60),
+        size:Math.max(0,parseInt(m&&m.size,10)||0),
+        width:Math.max(0,parseInt(m&&m.width,10)||0),
+        height:Math.max(0,parseInt(m&&m.height,10)||0) }; });
+    var rec={ kind:'jah-job-case', version:1,
+      jobId:job.id, jobTitle:job.title, field:job.field, family:job.family,
+      goal:clip(input.goal,500), problem:clip(input.problem,2000),
+      symptoms:(input.symptoms||[]).slice(0,30).map(function(x){return clip(x,200);}),
+      media:media, plan:clip(input.plan,20000), notes:clip(input.notes,2000),
+      status:status, savedAt:clip(input.savedAt,40)||'',
+      storage:'on-device only (browser localStorage); not uploaded, no account, no cloud sync',
+      mediaNote:'photo/video file content is never stored or sent; metadata only' };
+    rec.caseId=hashId('case:'+rec.jobId+':'+rec.problem+':'+rec.savedAt+':'+rec.goal);
+    rec.checksum=hashId(JSON.stringify([rec.caseId,rec.jobId,rec.problem,rec.status,rec.plan.length]));
+    return rec;
+  }
+  function validateCase(rec){
+    if(!rec||rec.kind!=='jah-job-case') return {ok:false,reason:'not a jah-job-case record'};
+    if(!rec.jobId||!rec.caseId) return {ok:false,reason:'missing jobId/caseId'};
+    if(CASE_STATUSES.indexOf(rec.status)<0) return {ok:false,reason:'unknown status'};
+    var expect=hashId(JSON.stringify([rec.caseId,rec.jobId,rec.problem,rec.status,(rec.plan||'').length]));
+    if(expect!==rec.checksum) return {ok:false,reason:'checksum mismatch — record altered or corrupt'};
+    return {ok:true,reason:'valid on-device case record'};
+  }
+  function caseText(rec){
+    var v=validateCase(rec);
+    var L=[rec.jobTitle+' — SAVED CASE '+rec.caseId,
+      'Free to use. No fake employees. Saved on this device only — not uploaded, no account, no cloud sync.',
+      'Status: '+rec.status+' · Saved: '+(rec.savedAt||'(no timestamp)')+' · Checksum: '+rec.checksum+' ('+v.reason+')','',
+      'GOAL: '+(rec.goal||'(none written)'),'PROBLEM: '+(rec.problem||'(none written)')];
+    if(rec.symptoms&&rec.symptoms.length) L.push('SYMPTOMS CHECKED: '+rec.symptoms.join('; '));
+    if(rec.media&&rec.media.length){ L.push('PHOTO/VIDEO (metadata only, files never stored or sent):');
+      rec.media.forEach(function(m){ L.push('  - '+m.name+' · '+m.type+' · '+Math.round(m.size/1024)+' KB'+(m.width?' · '+m.width+'x'+m.height:'')); }); }
+    if(rec.notes) L.push('','NOTES: '+rec.notes);
+    if(rec.plan) L.push('','GUIDED PLAN AT SAVE TIME:','',rec.plan);
+    L.push('','RESUME: open job.html?id='+rec.jobId+' and use Saved cases on this device -> Resume.',
+      'BACKUP: download this .txt or the .json export; clearing browser data deletes on-device cases.',
+      'Safety: danger now = emergency services. Licensed/permitted work = licensed pro; bring this record.',
+      'By Anonymous of Peace.');
+    return L.join('\n');
+  }
   var api = { expand: expand, byId: byId, search: search, CALCS: CALCS, calc: calc, money: money,
     hashId: hashId, checklist: checklist, orgPlan: orgPlan, specSheet: specSheet, makeNeed: makeNeed,
     serviceFor: serviceFor, safetyFor: safetyFor, symptomsFor: symptomsFor, guidedFix: guidedFix,
@@ -701,7 +754,8 @@
     ORG_TYPES: ORG_TYPES, orgTypeById: orgTypeById, orgTypePlan: orgTypePlan,
     INDUSTRIES: INDUSTRIES, industriesFor: industriesFor, industryPlan: industryPlan,
     completeSet: completeSet, depthProfile: depthProfile, EMERGING: EMERGING, plainSummary: plainSummary,
-    WEBSITE_TYPES: WEBSITE_TYPES, coverageAudit: coverageAudit, jobCoverageMap: jobCoverageMap };
+    WEBSITE_TYPES: WEBSITE_TYPES, coverageAudit: coverageAudit, jobCoverageMap: jobCoverageMap,
+    CASE_STATUSES: CASE_STATUSES, caseRecord: caseRecord, validateCase: validateCase, caseText: caseText };
   g.JobsCore = api;
   if (typeof module !== 'undefined' && module.exports) module.exports = api;
 })(typeof window !== 'undefined' ? window : globalThis);
