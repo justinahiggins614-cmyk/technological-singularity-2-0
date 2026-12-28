@@ -1,0 +1,52 @@
+AUDIT: BUILT BUT NOT PATCHED INTO MAIN SINGULARITY - 2026-12-28
+Justin correction 03:30: patch automatically, told several times.
+This audit names every gap found in the new waves; this package wires
+all of them (registry/brain/router/tool/checksum/links + call test).
+Live apply still blocked: Singularity repo flagged (see REPORT.txt).
+
+WAVE | BUILT | WAS PATCHED INTO SINGULARITY? | NOW
+Merge queue (30 rows, 6,799 sets/~13,598 db excl catalog/models) |
+  inventory+readiness+expansion+fixes plans | NO - plan only, no routes |
+  WIRED package: 30 capabilities, status per readiness (25 ready/
+  4 blocked/1 held). Merge itself still pending lock+manifest shard.
+Expansion (11 route groups, 52,564 planned surfaces etc.) |
+  plan with honest A/B/C counting | NO | WIRED as package-planned
+  routes; surfaces NOT built, counts labeled planned, never live.
+Civ3-5 future tech (330 records x public+Signature) |
+  databases+sites+app+simulator+generator, tests 41 pass | NO -
+  package-only, repo flagged | WIRED: 66 capabilities, all 660 record
+  ids indexed. Gaps kept: 2.0 flagship pass + site AI owed at merge.
+AI additions (7 modules, 48 agents, 12 tools, 91 records) |
+  core+cloud-ready+sites+app, tests 86 pass | NO - package-only,
+  gate20 cloud tap open | WIRED: 91 capabilities (31 records +
+  12 tools + 48 agents). Cloud layer still needs owner token tap.
+Knowledge libraries (24 categories, official+Signature, 768 records) |
+  48 databases+3 sites+app+registry | NO - package-only | WIRED:
+  48 capabilities, all 768 record ids. Merge pending Justin's call.
+Defense-grade AI controls (106 records x official+Signature, 14 domains) |
+  databases only, defensive-only | NO | WIRED: 28 capabilities,
+  all 212 record ids. No websites/app in source package - gap noted.
+Catalog pilot (shard-00: 100 live / 4,900 staged of 88,336) |
+  LIVE pilot repo, 200-verified | PARTIAL - live but hub registration
+  in Singularity front door NOT done (phone verdict first, per pilot
+  report) | WIRED: 100 live-pilot routes with live URLs + 1 staged
+  route (4,900 ids). Hub push still owed after phone verdict.
+Fixes (8 fixer items, test_fixer 13/13) |
+  package-tested fixes | NO - supervised repo runs owed | WIRED:
+  8 capabilities; applying each fix live still one supervised run each.
+Singularity wave1 (240 capabilities, 1,860 job pages) |
+  LIVE 2026-12-27 | YES - already patched/live | PRESERVED: append-
+  only, brain.js/app.js archived with hashes, rollback named.
+
+ALSO STILL OWED (not hidden by this wiring)
+- Cloud backend #1: Cloudflare token tap/deploy (blocks cloud LLM,
+  vision, hosted agents, gate20). Local routes answer honestly meanwhile.
+- Manifest slim/shard before big merge (projected ~104-114MB > 100MB limit).
+- Live-manifest slug recheck under merge lock (local list stale/partial).
+- beyond-binary record_kind fill (100 entries); skills record_kind gen.
+- Phone verdicts: catalog pilot, mobile nav, privacy wording, row labels,
+  civ/AI-additions/knowledge sites after merge.
+- Newspaper/songmaker: rewrite packages wired as fix route; cron
+  re-enable only after supervised run + verify, one at a time.
+- Held never-merge: private memory site, #1077/ballistics-adjacent/
+  future-technology-laboratory.

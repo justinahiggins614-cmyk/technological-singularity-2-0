@@ -1,0 +1,546 @@
+{
+ "name": "AI Self-Model Signature Database",
+ "author": "Anonymous of Peace",
+ "free": "Free to use. No payment needed.",
+ "updated": "2026-12-28",
+ "honest": "Self-aware here = system self-model/introspection. No claim of consciousness or self-awareness is made. Generated labeled generated, stored labeled stored.",
+ "records": [
+  {
+   "id": "SELF-0001",
+   "title": "Singularity 2.0",
+   "category": "website",
+   "summary": "Status: live. Region: head. ",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/"
+  },
+  {
+   "id": "SELF-0002",
+   "title": "AI Brain (original, preserved)",
+   "category": "website",
+   "summary": "Status: live. Region: neck. ",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/brain/"
+  },
+  {
+   "id": "SELF-0003",
+   "title": "Boundless Upgrades",
+   "category": "website",
+   "summary": "Status: live. Region: chest. ",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/upgrades/"
+  },
+  {
+   "id": "SELF-0004",
+   "title": "Jobs 1860 pages",
+   "category": "website",
+   "summary": "Status: live. Region: core. ",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/jobs/"
+  },
+  {
+   "id": "SELF-0005",
+   "title": "Capabilities registry 876",
+   "category": "registry",
+   "summary": "Status: live. Region: left-arm. ",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/capabilities/"
+  },
+  {
+   "id": "SELF-0006",
+   "title": "Agents/bots 48 types",
+   "category": "website",
+   "summary": "Status: live. Region: right-arm. ",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/agents/"
+  },
+  {
+   "id": "SELF-0007",
+   "title": "Activation Package",
+   "category": "website",
+   "summary": "Status: live. Region: left-hand. ",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/activation/"
+  },
+  {
+   "id": "SELF-0008",
+   "title": "Sectors 204",
+   "category": "website",
+   "summary": "Status: live. Region: right-hand. ",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/sectors/"
+  },
+  {
+   "id": "SELF-0009",
+   "title": "Technologies",
+   "category": "website",
+   "summary": "Status: live. Region: hips. ",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/technologies/"
+  },
+  {
+   "id": "SELF-0010",
+   "title": "Future-Grade Tech 220",
+   "category": "website",
+   "summary": "Status: live. Region: left-leg. ",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/technologies/future.html"
+  },
+  {
+   "id": "SELF-0011",
+   "title": "Software / Cool Programs 220",
+   "category": "website",
+   "summary": "Status: live. Region: right-leg. ",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/software/cool.html"
+  },
+  {
+   "id": "SELF-0012",
+   "title": "Lesson Archives 248",
+   "category": "website",
+   "summary": "Status: live. Region: feet. ",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/lessons/"
+  },
+  {
+   "id": "SELF-0013",
+   "title": "Links library",
+   "category": "website",
+   "summary": "Status: live-counts-lag. Region: head. ",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/links/"
+  },
+  {
+   "id": "SELF-0014",
+   "title": "Anything Maker 2.0",
+   "category": "website",
+   "summary": "Status: live. Region: neck. ",
+   "url": "https://justinahiggins614-cmyk.github.io/signature-anything-maker-2-0/"
+  },
+  {
+   "id": "SELF-0015",
+   "title": "Maker website types 453",
+   "category": "website",
+   "summary": "Status: live. Region: chest. ",
+   "url": "https://justinahiggins614-cmyk.github.io/signature-anything-maker-2-0/website-types/"
+  },
+  {
+   "id": "SELF-0016",
+   "title": "Maker tricks 220",
+   "category": "website",
+   "summary": "Status: live. Region: core. ",
+   "url": "https://justinahiggins614-cmyk.github.io/signature-anything-maker-2-0/tricks/"
+  },
+  {
+   "id": "SELF-0017",
+   "title": "ELF 2.0 legal",
+   "category": "website",
+   "summary": "Status: live. Region: left-arm. ",
+   "url": "https://justinahiggins614-cmyk.github.io/signature-case-advocate/v2/"
+  },
+  {
+   "id": "SELF-0018",
+   "title": "ELF professions 72",
+   "category": "website",
+   "summary": "Status: live. Region: right-arm. ",
+   "url": "https://justinahiggins614-cmyk.github.io/signature-case-advocate/professions/"
+  },
+  {
+   "id": "SELF-0019",
+   "title": "Signature Math 2.0",
+   "category": "website",
+   "summary": "Status: live. Region: left-hand. ",
+   "url": "https://justinahiggins614-cmyk.github.io/signature-math/v2/"
+  },
+  {
+   "id": "SELF-0020",
+   "title": "Signature Identity",
+   "category": "website",
+   "summary": "Status: live. Region: right-hand. ",
+   "url": "https://justinahiggins614-cmyk.github.io/signature-math/v2/identity/"
+  },
+  {
+   "id": "SELF-0021",
+   "title": "Signature Broad 24x24",
+   "category": "website",
+   "summary": "Status: live. Region: hips. ",
+   "url": "https://justinahiggins614-cmyk.github.io/signature-math/v2/broad/"
+  },
+  {
+   "id": "SELF-0022",
+   "title": "SDCF-1 speck",
+   "category": "speck",
+   "summary": "Status: live-prototype. Region: left-leg. ",
+   "url": "https://justinahiggins614-cmyk.github.io/signature-math/v2/sdcf/"
+  },
+  {
+   "id": "SELF-0023",
+   "title": "BSC speck",
+   "category": "speck",
+   "summary": "Status: live-spec. Region: right-leg. ",
+   "url": "https://justinahiggins614-cmyk.github.io/signature-math/v2/bsc/"
+  },
+  {
+   "id": "SELF-0024",
+   "title": "JAH Databases shell",
+   "category": "database",
+   "summary": "Status: live-shell. Region: feet. ",
+   "url": "https://justinahiggins614-cmyk.github.io/jah-databases/"
+  },
+  {
+   "id": "SELF-0025",
+   "title": "Boundless Front Door",
+   "category": "website",
+   "summary": "Status: live. Region: head. ",
+   "url": "https://justinahiggins614-cmyk.github.io/jah-databases/boundless-front-door.html"
+  },
+  {
+   "id": "SELF-0026",
+   "title": "Catalog shard-00 pilot",
+   "category": "database",
+   "summary": "Status: live-pilot. Region: neck. ",
+   "url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/"
+  },
+  {
+   "id": "SELF-0027",
+   "title": "Network databases 88336",
+   "category": "database",
+   "summary": "Status: listed-shard-pending. Region: chest. ",
+   "url": ""
+  },
+  {
+   "id": "SELF-0028",
+   "title": "Network websites 92247",
+   "category": "website",
+   "summary": "Status: listed-shard-pending. Region: core. ",
+   "url": ""
+  },
+  {
+   "id": "SELF-0029",
+   "title": "Network records 15215211",
+   "category": "database",
+   "summary": "Status: listed. Region: left-arm. ",
+   "url": ""
+  },
+  {
+   "id": "SELF-0030",
+   "title": "Merge queue 6799 sets",
+   "category": "database",
+   "summary": "Status: package. Region: right-arm. ",
+   "url": ""
+  },
+  {
+   "id": "SELF-0031",
+   "title": "All-types gap-fill 1840 sets",
+   "category": "database",
+   "summary": "Status: package. Region: left-hand. ",
+   "url": ""
+  },
+  {
+   "id": "SELF-0032",
+   "title": "Mind-blowing AI 149 sets",
+   "category": "ai",
+   "summary": "Status: package. Region: right-hand. ",
+   "url": ""
+  },
+  {
+   "id": "SELF-0033",
+   "title": "Skills 3482 sets",
+   "category": "database",
+   "summary": "Status: package. Region: hips. ",
+   "url": ""
+  },
+  {
+   "id": "SELF-0034",
+   "title": "Qwen/DeepSeek 183",
+   "category": "ai",
+   "summary": "Status: package. Region: left-leg. ",
+   "url": ""
+  },
+  {
+   "id": "SELF-0035",
+   "title": "Knowledge libraries 24 cat",
+   "category": "database",
+   "summary": "Status: package. Region: right-leg. ",
+   "url": ""
+  },
+  {
+   "id": "SELF-0036",
+   "title": "Defense-grade AI 106 controls",
+   "category": "ai",
+   "summary": "Status: package. Region: feet. ",
+   "url": ""
+  },
+  {
+   "id": "SELF-0037",
+   "title": "AI additions embeddings/tools/voice",
+   "category": "ai",
+   "summary": "Status: package. Region: head. ",
+   "url": ""
+  },
+  {
+   "id": "SELF-0038",
+   "title": "Civ 3/4/5 future tech 330",
+   "category": "database",
+   "summary": "Status: package. Region: neck. ",
+   "url": ""
+  },
+  {
+   "id": "SELF-0039",
+   "title": "Cloud backend Worker",
+   "category": "backend",
+   "summary": "Status: code-ready-not-deployed. Region: chest. ",
+   "url": ""
+  },
+  {
+   "id": "SELF-0040",
+   "title": "Hosted agents runtime",
+   "category": "backend",
+   "summary": "Status: not-deployed. Region: core. ",
+   "url": ""
+  },
+  {
+   "id": "SELF-0041",
+   "title": "Vision cloud",
+   "category": "ai",
+   "summary": "Status: not-deployed. Region: left-arm. ",
+   "url": ""
+  },
+  {
+   "id": "SELF-0042",
+   "title": "ELF nursing-home lane",
+   "category": "website",
+   "summary": "Status: built-not-pushed. Region: right-arm. ",
+   "url": ""
+  },
+  {
+   "id": "SELF-0043",
+   "title": "Links harvest 4577377 URLs",
+   "category": "database",
+   "summary": "Status: package. Region: left-hand. ",
+   "url": ""
+  },
+  {
+   "id": "SELF-0044",
+   "title": "AI Archives preserve",
+   "category": "archive",
+   "summary": "Status: package. Region: right-hand. ",
+   "url": ""
+  },
+  {
+   "id": "SELF-0045",
+   "title": "Singularity wiring 384 caps",
+   "category": "registry",
+   "summary": "Status: package. Region: hips. ",
+   "url": ""
+  }
+ ],
+ "science_standard": [
+  {
+   "id": "SCI-001",
+   "concept": "Self-model",
+   "definition": "internal representation a system maintains of its own structure, state and capabilities, used to monitor/control itself",
+   "implementation": "implemented: this inventory+dashboard",
+   "record_kind": "stored",
+   "citations": [
+    "https://en.wikipedia.org/wiki/Attention_schema_theory",
+    "https://www.nature.com/articles/s41539-024-00231-z",
+    "https://www.cell.com/neuron/fulltext/S0896-6273(20)30052-0",
+    "https://en.wikipedia.org/wiki/Body_schema"
+   ]
+  },
+  {
+   "id": "SCI-002",
+   "concept": "Metacognition",
+   "definition": "cognition about cognition: monitoring and regulating one's own cognitive processes (Flavell 1979; Nelson & Narens 1990 monitoring/control loop)",
+   "implementation": "implemented: self-test, gap detection, repair queue",
+   "record_kind": "stored",
+   "citations": [
+    "https://en.wikipedia.org/wiki/Attention_schema_theory",
+    "https://www.nature.com/articles/s41539-024-00231-z",
+    "https://www.cell.com/neuron/fulltext/S0896-6273(20)30052-0",
+    "https://en.wikipedia.org/wiki/Body_schema"
+   ]
+  },
+  {
+   "id": "SCI-003",
+   "concept": "Introspection",
+   "definition": "reporting on one's own internal states/processes",
+   "implementation": "implemented: status/health/uncertainty reporting, labeled",
+   "record_kind": "stored",
+   "citations": [
+    "https://en.wikipedia.org/wiki/Attention_schema_theory",
+    "https://www.nature.com/articles/s41539-024-00231-z",
+    "https://www.cell.com/neuron/fulltext/S0896-6273(20)30052-0",
+    "https://en.wikipedia.org/wiki/Body_schema"
+   ]
+  },
+  {
+   "id": "SCI-004",
+   "concept": "Calibration",
+   "definition": "match between confidence judgments and actual performance",
+   "implementation": "implemented: confidence vs verified-live scoring",
+   "record_kind": "stored",
+   "citations": [
+    "https://en.wikipedia.org/wiki/Attention_schema_theory",
+    "https://www.nature.com/articles/s41539-024-00231-z",
+    "https://www.cell.com/neuron/fulltext/S0896-6273(20)30052-0",
+    "https://en.wikipedia.org/wiki/Body_schema"
+   ]
+  },
+  {
+   "id": "SCI-005",
+   "concept": "Agency",
+   "definition": "sense/capacity of initiating and controlling actions and attributing outcomes to self",
+   "implementation": "partial: tool actions logged with provenance; no claim of felt agency",
+   "record_kind": "stored",
+   "citations": [
+    "https://en.wikipedia.org/wiki/Attention_schema_theory",
+    "https://www.nature.com/articles/s41539-024-00231-z",
+    "https://www.cell.com/neuron/fulltext/S0896-6273(20)30052-0",
+    "https://en.wikipedia.org/wiki/Body_schema"
+   ]
+  },
+  {
+   "id": "SCI-006",
+   "concept": "Body schema",
+   "definition": "internal model of own body position/configuration guiding action (Head & Holmes 1911; Gallagher)",
+   "implementation": "implemented as visualization: body point-cloud regions map systems; metaphor, labeled",
+   "record_kind": "stored",
+   "citations": [
+    "https://en.wikipedia.org/wiki/Attention_schema_theory",
+    "https://www.nature.com/articles/s41539-024-00231-z",
+    "https://www.cell.com/neuron/fulltext/S0896-6273(20)30052-0",
+    "https://en.wikipedia.org/wiki/Body_schema"
+   ]
+  },
+  {
+   "id": "SCI-007",
+   "concept": "Global workspace theory",
+   "definition": "THEORY (Baars 1988; Dehaene GNW): contents broadcast globally become available to all processors",
+   "implementation": "theory labeled; analog: registry/brain broadcast wiring",
+   "record_kind": "stored",
+   "citations": [
+    "https://en.wikipedia.org/wiki/Attention_schema_theory",
+    "https://www.nature.com/articles/s41539-024-00231-z",
+    "https://www.cell.com/neuron/fulltext/S0896-6273(20)30052-0",
+    "https://en.wikipedia.org/wiki/Body_schema"
+   ]
+  },
+  {
+   "id": "SCI-008",
+   "concept": "Attention schema theory",
+   "definition": "THEORY (Graziano): brain builds schematic model of its own attention",
+   "implementation": "theory labeled; analog: attention/router self-model record",
+   "record_kind": "stored",
+   "citations": [
+    "https://en.wikipedia.org/wiki/Attention_schema_theory",
+    "https://www.nature.com/articles/s41539-024-00231-z",
+    "https://www.cell.com/neuron/fulltext/S0896-6273(20)30052-0",
+    "https://en.wikipedia.org/wiki/Body_schema"
+   ]
+  },
+  {
+   "id": "SCI-009",
+   "concept": "Mirror/self-recognition analog",
+   "definition": "test whether system recognizes its own outputs/state vs others'",
+   "implementation": "implemented analog: checksum/identity verify own records vs foreign",
+   "record_kind": "stored",
+   "citations": [
+    "https://en.wikipedia.org/wiki/Attention_schema_theory",
+    "https://www.nature.com/articles/s41539-024-00231-z",
+    "https://www.cell.com/neuron/fulltext/S0896-6273(20)30052-0",
+    "https://en.wikipedia.org/wiki/Body_schema"
+   ]
+  },
+  {
+   "id": "SCI-010",
+   "concept": "Higher-order / reportability",
+   "definition": "ability to report internal states in language",
+   "implementation": "implemented: plain-text self-report generator",
+   "record_kind": "stored",
+   "citations": [
+    "https://en.wikipedia.org/wiki/Attention_schema_theory",
+    "https://www.nature.com/articles/s41539-024-00231-z",
+    "https://www.cell.com/neuron/fulltext/S0896-6273(20)30052-0",
+    "https://en.wikipedia.org/wiki/Body_schema"
+   ]
+  }
+ ],
+ "components": [
+  {
+   "component": "self-model",
+   "state": "implemented-in-package",
+   "record_kind": "stored"
+  },
+  {
+   "component": "inventory",
+   "state": "implemented-in-package",
+   "record_kind": "stored"
+  },
+  {
+   "component": "status/health",
+   "state": "implemented-in-package",
+   "record_kind": "stored"
+  },
+  {
+   "component": "memory",
+   "state": "implemented-in-package",
+   "record_kind": "stored"
+  },
+  {
+   "component": "goals",
+   "state": "implemented-in-package",
+   "record_kind": "stored"
+  },
+  {
+   "component": "limits",
+   "state": "implemented-in-package",
+   "record_kind": "stored"
+  },
+  {
+   "component": "tools",
+   "state": "implemented-in-package",
+   "record_kind": "stored"
+  },
+  {
+   "component": "provenance",
+   "state": "implemented-in-package",
+   "record_kind": "stored"
+  },
+  {
+   "component": "change log",
+   "state": "implemented-in-package",
+   "record_kind": "stored"
+  },
+  {
+   "component": "uncertainty",
+   "state": "implemented-in-package",
+   "record_kind": "stored"
+  },
+  {
+   "component": "gap detection",
+   "state": "implemented-in-package",
+   "record_kind": "stored"
+  },
+  {
+   "component": "self-test",
+   "state": "implemented-in-package",
+   "record_kind": "stored"
+  },
+  {
+   "component": "repair queue",
+   "state": "implemented-in-package",
+   "record_kind": "stored"
+  },
+  {
+   "component": "identity/version",
+   "state": "implemented-in-package",
+   "record_kind": "stored"
+  },
+  {
+   "component": "boundaries",
+   "state": "implemented-in-package",
+   "record_kind": "stored"
+  }
+ ],
+ "infinite_possibilities": {
+  "axes": {
+   "subject": 16,
+   "form": 10,
+   "version": 5,
+   "civ": 6,
+   "mode": 4
+  },
+  "combinatorial_total": 19200,
+  "sample_generated": 240,
+  "rule": "generator expands without bound; generated labeled, stored labeled; capture everything by axis, not by storing infinity"
+ },
+ "checksum": "ea014a9ad47d97eb526e665ad904513554228fd275943efa68ab6f49bf25201e"
+}

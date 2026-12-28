@@ -15,7 +15,7 @@
  "ecosystem": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/ecosystem/",
  "mall": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/mall/",
  "free_label": "Free to use",
- "signature_math": "Signature Math \u2014 deterministic, proven by executed tests. It either works or it doesn't. Test it. No claim of consciousness or self-awareness is made.",
+ "signature_math": "Signature Math — deterministic, proven by executed tests. It either works or it doesn't. Test it. No claim of consciousness or self-awareness is made.",
  "updated": "2026-12-28",
  "snapshot": {
   "date": "2026-12-21",
@@ -108,9 +108,9 @@
  "wave1_updated": "2026-12-27",
  "databases_hub": {
   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/databases/",
-  "section_databases": 25,
+  "section_databases": 27,
   "per_service_databases": 1908,
-  "total": 1933,
+  "total": 1935,
   "database_ai": "own AI per database, local/static; cloud NOT deployed",
   "versions": "original + 2.0 explorer each",
   "phone_app": "separate identity per database/section/service",
@@ -119,8 +119,8 @@
  "links_library": {
   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/links/",
   "original": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/links/original.html",
-  "unique_urls": 321000,
-  "curated": 172297,
+  "unique_urls": 4577377,
+  "curated": 174568,
   "research_pair": 8295,
   "front_doors": 173,
   "database": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/databases/database.html?db=links",
@@ -195,5 +195,24 @@
   "civ_levels": 4,
   "database": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/databases/database.html?db=future-grade-technology",
   "honest": "Kardashev-type ladder speculative framework; make-or-replacement; status labeled"
+ },
+ "ai_self_model": {
+  "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/self-model/",
+  "original": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/self-model/original.html",
+  "accessible": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/self-model/accessible.html",
+  "systems": 45,
+  "science_standard": 10,
+  "components": 15,
+  "possibilities_starter": 19200,
+  "database": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/databases/database.html?db=self-model",
+  "signature_database": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/databases/database.html?db=self-model-signature",
+  "honest": "Self-model/introspection only. No claim of consciousness or self-awareness is made. Prior Brain preserved with hashes."
+ },
+ "automatic_patch_gate": {
+  "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/capabilities/wiring/APPLIED-CHECKLIST.txt",
+  "manifest": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/capabilities/wiring/wiring-manifest.json",
+  "wiring_capabilities": 384,
+  "record_ids_indexed": 6739,
+  "rule": "Patch registry/brain/router/tools/checksum + links archive same run automatically; wave not done until gates pass."
  }
 }

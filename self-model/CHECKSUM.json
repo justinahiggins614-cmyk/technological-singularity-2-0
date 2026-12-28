@@ -1,0 +1,25 @@
+{
+ "criteria": [
+  "website 2.0 body",
+  "website original",
+  "accessible",
+  "app manifest",
+  "db public",
+  "db signature",
+  "db ai",
+  "generator",
+  "calculator",
+  "science standard",
+  "components 15",
+  "wiring",
+  "preserve note",
+  "honest label",
+  "checksum"
+ ],
+ "pass": 15,
+ "total": 15,
+ "coverage_pct": 100,
+ "missing": [],
+ "db_checksum": "cfbbbf686e77bf7db4a795c9c3691a3a7a12f7d4091edd90fd2879b68a8c76bd",
+ "checksum": "040ffc0ffaab1152da31cf88bfda0ee4ce2fcf50b4d48149c80862bfdf03ab51"
+}

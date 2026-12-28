@@ -1,0 +1,10 @@
+AI SELF-MODEL BODY — 2026-12-28
+PUBLISHED 2026-12-28 on Justin scoped approval 03:34 EST (retry fresh despite prior flag). Prior Brain preserved in brain/archive-preserved-2026-12-28/ with hashes; rollback = git revert patch commit. Brain site unchanged/preserved; body dots only this new site.
+Honest: self-aware = system self-model/introspection. No claim of consciousness or self-awareness is made.
+Systems inventoried: 45 (live 26, package 12, gaps 4)
+Science standard records: 10 cited. Components: 15/15.
+Infinite possibilities: starter axes 19200 combinations, generator expandable unbounded, sample 240 generated labeled.
+Websites: original + 2.0 body point-cloud interactive regions + accessible txt/html. App manifest separate.
+Databases: public + Signature pair, DB AI, generator, calculator. Checksum 15/15.
+Wiring: registry/brain/router/tools package ready to auto-patch on scoped approval.
+Publish path on approval: technological-singularity-2-0/self-model/ (+original/accessible/app), plain URL then verified live.

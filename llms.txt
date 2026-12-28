@@ -43,7 +43,7 @@ LLM engine (identical Signature core): llm-engine.js — cloud SSE / WebLLM WebG
 
 Two pages: All-in-One Solver https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/ and All Options https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/options.html (workspaces, tools, network, registry, Q&A, ecosystem, container; same 2.0 graphics).
 
-- Capability registry (876 capabilities, static vs non-static labeled): https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/capabilities/ — JSON: https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/capabilities/capabilities.json
+- Capability registry (881 capabilities, static vs non-static labeled): https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/capabilities/ — JSON: https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/capabilities/capabilities.json
 - Black hole collapse/expand + all-done bare-minimum checksum: https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/capabilities/black-hole.html
 - Signature-to-Boundless acceptance demo: https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/capabilities/acceptance.html
 - Agents + bots (48 types + universal maker): https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/agents/
@@ -51,9 +51,9 @@ Two pages: All-in-One Solver https://justinahiggins614-cmyk.github.io/technologi
 - Computer chip maker (product website): https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/jobs/job.html?id=computer-chip-maker
 - Nothing maker: https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/jobs/job.html?id=nothing-maker
 Phone app: separate installable PWA per section/service, original and 2.0 separate, networked into Singularity.
-Databases (every website own database + own database AI + original/2.0 + separate phone app, 1,933 databases): https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/databases/
+Databases (every website own database + own database AI + original/2.0 + separate phone app, 1,935 databases): https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/databases/
 
-- Links Library (321,000 unique URLs organized/categorized/alphabetized, name+description every entry, front doors + gz database downloads, honest status): https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/links/ — original: https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/links/original.html
+- Links Library (4,577,377 unique URLs organized/categorized/alphabetized, name+description every entry, front doors + gz database downloads, honest status): https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/links/ — original: https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/links/original.html
 - Sectors Atlas (sectors/industries/markets/economies past/present/future scenarios): https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/sectors/
 - Technologies Atlas (technology families + ways to use AI/websites, dogfooded demos): https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/technologies/
 - Software Atlas (software/program/code types): https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/software/
@@ -66,3 +66,6 @@ Shared Brain Vault + Unified Agent Memory (wave 2): https://justinahiggins614-cm
 - Lesson Archives (248 lessons, PC + textbook, player/quiz/flashcards/paths/maker): https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/lessons/ — original: https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/lessons/original.html
 - Cool Programs Library (220 records, 24 live demos, Signature versions): https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/software/cool.html
 - Future-Grade Technology (220 records, civ ladder, speculative labeled): https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/technologies/future.html
+
+- AI Self-Model Body (45 systems, honest limits/gaps, no consciousness claim): https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/self-model/ — original: https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/self-model/original.html
+- Automatic patch + links gate (384 wiring capabilities): https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/capabilities/wiring/APPLIED-CHECKLIST.txt

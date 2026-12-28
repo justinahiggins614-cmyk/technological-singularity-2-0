@@ -1,25 +1,29 @@
 {
- "name": "Brain data \u2014 generated from registries, weekly refresh source",
+ "name": "Brain data — generated from registries, weekly refresh source",
  "generated": "2026-12-28",
  "author": "Anonymous of Peace",
  "counts": {
-  "capabilities": 876,
-  "section_databases": 25,
+  "capabilities": 881,
+  "section_databases": 27,
   "per_service_databases": 1908,
-  "total_databases": 1933,
+  "total_databases": 1935,
   "jobs": 1860,
   "agents": 48,
-  "links": 321000,
-  "website_types": 453,
+  "links": 4577377,
+  "website_types": 264,
   "profession_elfs": 72,
   "upgrades": 220,
   "upgrade_fields": 22,
-  "checksum": "26/26",
+  "checksum": "27/27",
   "brain_research_records": 17,
   "lessons": 248,
   "cool_programs": 220,
   "cool_demos": 24,
-  "future_grade": 220
+  "future_grade": 220,
+  "links_curated": 174568,
+  "maker_entries": 453,
+  "self_model_systems": 45,
+  "wiring_capabilities": 384
  },
  "meta": {
   "jobs_total": 1860,
@@ -33,7 +37,7 @@
   "original_and_2_0": true,
   "phone_app": true,
   "note": "jobs_total = 1,858 directory + computer-chip-maker + nothing-maker product pages",
-  "databases_total": 19,
+  "databases_total": 27,
   "per_service_databases": 1908,
   "database_ai": true,
   "database_2_0": true,
@@ -42,8 +46,8 @@
   "databases_updated": "2026-12-27",
   "profession_elfs": 72,
   "signature_network": 9,
-  "links_total": 321000,
-  "links_curated": 172297,
+  "links_total": 4577377,
+  "links_curated": 174568,
   "links_research_pair": 8295,
   "links_front_doors": 173,
   "links_library": true,
@@ -61,9 +65,16 @@
   "brain_regions": 6,
   "upgrades_total": 220,
   "upgrades_fields": 22,
-  "upgrades_signature_pair": 220
+  "upgrades_signature_pair": 220,
+  "maker_entries": 453,
+  "self_model": true,
+  "patch_gate": true
  },
  "recent_activity": [
+  {
+   "date": "2026-12-28",
+   "what": "AI Self-Model Body live + links republished 4,577,377/174,568 + wiring patch gate backfill, registry 881, checksum 27/27, databases 1935"
+  },
   {
    "date": "2026-12-28",
    "what": "Cool Programs 220/24 demos + Future-Grade Technology 220, registry 876, checksum 26/26, databases 1933"
@@ -74,9 +85,7 @@
   },
   "2026-12-28 Brain wave 2: Shared Brain Vault, Unified Agent Memory, connectors, pricing, research library live",
   "AI Brain + Boundless Upgrades live",
-  "Knowledge graph that thinks",
-  "Second-brain LLM wiki",
-  "Links library + atlases"
+  "Knowledge graph that thinks"
  ],
  "weekly": "brain-weekly-update cron Mondays: regenerate this file from registries, add new stuff made, refresh counts/activity/graph nodes, tests, push, live-verify, registry append."
 }

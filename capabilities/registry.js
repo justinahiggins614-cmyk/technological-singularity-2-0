@@ -80,10 +80,10 @@
     { id: 'phone-app-linked', label: 'Phone app version linked from each (separate app identity, original/2.0 separate)',
       need: function (m) { return m.phone_app_linked === true; },
       have: function () { return 'separate manifest/package per database/section/service'; }, missing: 'phone-app link missing' },
-    { id: 'links-library', label: 'Links library/database (321,000 organized/categorized/alphabetized, name+description every entry, auto-add)',
-      need: function (m) { return (m.links_total || 0) >= 321000 && m.links_library === true; },
-      have: function (m) { return (m.links_total || 0) + ' unique URLs, ' + (m.links_curated || 0) + ' curated'; }, missing: 'links library below 321,000 or not published' },
-    { id: 'registry-imports', label: 'Registry imports (Maker 453 entries / 264 website types + 72 profession ELFs + 9 Signature network)',
+    { id: 'links-library', label: 'Links library/database (4,577,377 organized/categorized/alphabetized, name+description every entry, auto-add)',
+      need: function (m) { return (m.links_total || 0) >= 4577377 && m.links_library === true; },
+      have: function (m) { return (m.links_total || 0) + ' unique URLs, ' + (m.links_curated || 0) + ' curated'; }, missing: 'links library below 4,577,377 or not published' },
+    { id: 'registry-imports', label: 'Registry imports (Maker 453 entries covering 264 website types + 72 profession ELFs + 9 Signature network)',
       need: function (m) { return (m.website_types || 0) >= 264 && (m.profession_elfs || 0) >= 72 && (m.signature_network || 0) >= 9; },
       have: function (m) { return (m.website_types || 0) + ' types, ' + (m.profession_elfs || 0) + ' profession ELFs, ' + (m.signature_network || 0) + ' Signature entries'; }, missing: 'registry import incomplete' },
     { id: 'sectors-atlas', label: 'Sectors/industries/markets/economies atlas (past/present/future scenarios labeled)',
@@ -115,7 +115,10 @@
       have: function (m) { return (m.cool_programs_total || 0) + ' cool programs, ' + (m.cool_programs_demos || 0) + ' live demos'; }, missing: 'cool programs below 200 records / 24 demos' },
     { id: 'future-grade-technology', label: 'Future-Grade Technology (220 records, civ ladder, make-or-replacement, speculative labeled, Signature versions)',
       need: function (m) { return (m.future_grade_total || 0) >= 200 && (m.future_grade_fields || 0) >= 10; },
-      have: function (m) { return (m.future_grade_total || 0) + ' future-grade records, ' + (m.future_grade_fields || 0) + ' fields'; }, missing: 'future-grade below 200 records / 10 fields' }
+      have: function (m) { return (m.future_grade_total || 0) + ' future-grade records, ' + (m.future_grade_fields || 0) + ' fields'; }, missing: 'future-grade below 200 records / 10 fields' },
+    { id: 'ai-self-model-body', label: 'AI Self-Model Body (45 systems, science standard, components, possibilities, original+2.0+accessible+app, own database pair+AI, patch gate + links archive)',
+      need: function (m) { return m.self_model === true && (m.self_model_systems || 0) >= 45 && (m.self_model_components || 0) >= 15 && m.patch_gate === true; },
+      have: function (m) { return (m.self_model_systems || 0) + ' systems, ' + (m.self_model_possibilities || 0) + ' starter possibilities, wiring ' + (m.wiring_capabilities || 0) + ' capabilities'; }, missing: 'self-model / patch gate incomplete' }
   ];
   function checksum(reg) {
     var m = reg.meta || {};

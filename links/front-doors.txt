@@ -1,5 +1,5 @@
 LINKS LIBRARY — FRONT DOORS (readable)
-Full database: 321,000 unique harvested URLs in links-database-public.jsonl.gz + Signature pair.
+Full database: 4,577,377 unique harvested URLs in links-database-public.jsonl.gz + Signature pair.
 Grouped alphabetized curated library: LINKS-LIBRARY.txt.gz (172,275 entries).
 
 'Merica-L Boundless Ecosystem OS [LIVE]

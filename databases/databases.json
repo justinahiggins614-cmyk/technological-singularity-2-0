@@ -1,5 +1,5 @@
 {
- "name": "Singularity Databases \u2014 every website own database",
+ "name": "Singularity Databases — every website own database",
  "author": "Anonymous of Peace",
  "free": "Free to use. No payment needed.",
  "updated": "2026-12-28",
@@ -861,6 +861,64 @@
      "brain",
      "software",
      "technologies"
+    ]
+   }
+  },
+  {
+   "id": "self-model",
+   "name": "AI Self-Model Database",
+   "website": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/self-model/",
+   "description": "45 inventoried systems, 10 science-standard records, 15 components, infinite possibilities",
+   "records_file": "data/self-model.json",
+   "records_count": 45,
+   "explorer_2_0": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/databases/database.html?db=self-model",
+   "explorer_original": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/databases/database-original.html?db=self-model",
+   "ai": {
+    "name": "AI Self-Model Database AI",
+    "route": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/databases/database.html?db=self-model#ai",
+    "does": "Checks this database records, pulls matches, reorganizes, delivers. Local/static; cloud not deployed."
+   },
+   "phone_app": {
+    "name": "AI Self-Model Database",
+    "manifest": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/databases/manifest-self-model.webmanifest",
+    "manifest_original": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/databases/manifest-self-model-original.webmanifest"
+   },
+   "network": {
+    "registry_capability": "database-self-model",
+    "singularity_solver": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/",
+    "works_with": [
+     "capabilities",
+     "brain",
+     "links"
+    ]
+   }
+  },
+  {
+   "id": "self-model-signature",
+   "name": "AI Self-Model Signature Database",
+   "website": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/self-model/",
+   "description": "Signature pair of self-model database, seed-stamped",
+   "records_file": "data/self-model-signature.json",
+   "records_count": 45,
+   "explorer_2_0": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/databases/database.html?db=self-model-signature",
+   "explorer_original": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/databases/database-original.html?db=self-model-signature",
+   "ai": {
+    "name": "AI Self-Model Signature Database AI",
+    "route": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/databases/database.html?db=self-model-signature#ai",
+    "does": "Checks this database records, pulls matches, reorganizes, delivers. Local/static; cloud not deployed."
+   },
+   "phone_app": {
+    "name": "AI Self-Model Signature Database",
+    "manifest": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/databases/manifest-self-model-signature.webmanifest",
+    "manifest_original": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/databases/manifest-self-model-signature-original.webmanifest"
+   },
+   "network": {
+    "registry_capability": "database-self-model-signature",
+    "singularity_solver": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/",
+    "works_with": [
+     "capabilities",
+     "brain",
+     "links"
     ]
    }
   }

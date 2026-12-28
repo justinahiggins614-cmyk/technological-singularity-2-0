@@ -1,0 +1,58 @@
+SINGULARITY WIRING - AUTOMATIC PATCH PACKAGE - 2026-12-28
+By Anonymous of Peace. Free to use.
+Justin rule (restated 03:30): automatically patch whatever we make into
+main Singularity AI so he can use it; preserve prior, update never destroy.
+
+STATUS: PACKAGE-ONLY, ready to apply. NOT pushed, NOT live.
+BLOCKER NAMED HONESTLY: Singularity repo flagged - civ-future-tech
+REPORT 2026-12-28: "No repo push (singularity repo flagged). Live merge
+pending Justin's approval / retry." Apply = one supervised run when
+unflagged (steps in AUTOMATIC-PATCH-GATE.txt). No wave here is claimed
+live except what its own wave already verified live.
+
+WHAT WAS BUILT (all harvested from real wave packages on disk)
+- registry/wiring-manifest.json + wiring-ledger.csv + LINKS.txt
+  384 capabilities, 6,739 record ids indexed, sha256 checksum in manifest.
+  By wave: merge-queue 30, expansion 11, civ3-5 66, ai-additions 91,
+  knowledge-libraries 48, defense-grade-ai 28, catalog-pilot 101,
+  fixes 8, preserved 1.
+  By status: live-pilot 100, live-preserved 1, package-only 233,
+  package-ready 25, package-planned 11, package-tested 8,
+  package-staged 1, blocked 4, held 1.
+  Each capability: id, singularity:// route, tool, record ids, source
+  path, honest status, keywords, call example, live URL only if live.
+- brain/router.py + brain/router.js - append-only main-chat router;
+  existing brain routes keep priority; package answers say not-live.
+- tests/test_wiring.py - simulated main-chat call for EVERY route.
+- AUDIT-BUILT-NOT-PATCHED.txt - every built-not-patched gap, now wired.
+- AUTOMATIC-PATCH-GATE.txt - future gate: no wave done until registry/
+  brain/router/tool/checksum/links patched + call test passes.
+- archive-preserved/ - prior brain.js + app.js copied with sha256;
+  rollback = restore these / git revert wiring commit.
+- build_wiring.py - rebuilds manifest from source waves (rerun = refresh).
+
+TESTS EXECUTED (local, simulated main chat)
+- Python harness: 384/384 routes resolve to right capability/tool,
+  checksum verifies, no dup ids/routes, no false-live, keyword spot
+  call per wave (8/8), preserved archive intact. ALL PASS.
+  (Caught + fixed route prefix collision catalog-math vs
+  catalog-math-word-problems before final pass.)
+- JS router (node): 384/384 routes resolve. Same logic as Python.
+
+LIVE vs PACKAGE (honest)
+LIVE already: Singularity 2.0 wave1 (240 capabilities, 2026-12-27)
+https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/
+Catalog pilot 100 of 5,000 shard-00 (200-verified by pilot wave)
+https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/
+PACKAGE only: merge queue, expansion plan, civ3-5, AI additions,
+knowledge libraries, defense-grade AI, fixes, catalog 4,900 staged.
+Hub registration of catalog pilot inside Singularity still owed
+(phone verdict first, per pilot report).
+
+GAPS / MERGE PENDING
+- Flagged Singularity repo = live apply blocker (above).
+- Cloud backend token tap (gate20/#1): cloud LLM/vision/hosted agents.
+- Manifest slim/shard before big merge; live slug recheck under lock.
+- Phone verdicts owed; supervised fix runs owed; cron re-enables gated.
+- Defense-grade source has databases only (no sites/app yet).
+- Civ 2.0 flagship pass + site AI owed at merge.

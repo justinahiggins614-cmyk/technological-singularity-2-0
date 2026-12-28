@@ -1,0 +1,29 @@
+{
+ "capability": "ai-self-model-body",
+ "registry_entry": {
+  "id": "cap-ai-self-model",
+  "name": "AI Self-Model Body",
+  "kind": "introspection"
+ },
+ "brain_node": {
+  "id": "self-model",
+  "label": "Self-Model Body",
+  "region": "body"
+ },
+ "router_routes": [
+  "self",
+  "what is live",
+  "your limits",
+  "gaps",
+  "identity",
+  "counts"
+ ],
+ "tools": [
+  "self_model.ask",
+  "self_model.inventory",
+  "possibilities.generate",
+  "calibration.calculate"
+ ],
+ "checksum": "cfbbbf686e77bf7db4a795c9c3691a3a7a12f7d4091edd90fd2879b68a8c76bd",
+ "apply_status": "package-only: singularity repo execution-risk flagged wave1; apply on scoped approval, brain site unchanged"
+}

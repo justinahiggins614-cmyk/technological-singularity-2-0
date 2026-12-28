@@ -26,6 +26,7 @@
     if (/\bactivation\b/.test(t)) return 'activation';
     if (/\b(links? library|all links|link database|links)\b/.test(t)) return 'links';
     if (/\b(lessons?|learn|courses?|textbooks?|pc lessons?|study|flashcards?)\b/.test(t)) return 'lessons';
+    if (/\b(self[- ]?model|body model|what is live|your limits|what are your gaps|introspection)\b/.test(t)) return 'selfmodel';
     if (/\b(ai brain|brain)\b/.test(t)) return 'brain';
     if (/\b(boundless upgrades?|most advanced binary|binary upgrades?|binary)\b/.test(t)) return 'upgrades';
     if (/\b(sectors?|industries|markets?|econom(y|ies))\b/.test(t)) return 'sectors';
@@ -105,7 +106,7 @@
       '• Databases: “Databases” — every website own database + database AI + 2.0 + phone app\n' +
       '• Black hole: “Collapse”, “Expand”, “All done?” — seed manifest + bare-minimum checksum\n' +
       '• Activation: “Activation package” — self-contained spec for any online AI\n' +
-      '• Links: “Links” — 321,000-link library/database, organized, name+description every entry\n' +
+      '• Links: “Links” — 4,577,377-link library/database, organized, name+description every entry\n' +
       '• Sectors: “Sectors” — industries/markets/economies past/present/future\n' +
       '• Technologies/Software: “Technologies”, “Software atlas” — ways to use AI/websites, dogfooded demos\n' +
       '• Vault/Memory: “Shared brain”, “Vault”, “Agent memory”, “Context pack” — one markdown brain every AI reads\n' +
@@ -169,9 +170,10 @@
             kind: 'answer', artifact: null, engineLabel: 'Engine: Ability router — databases hub (capabilities used: databases-hub, database-ai, database-2-0-explorer)' };
         }).catch(function () { return { text: 'Databases hub: ' + BASE + 'databases/', kind: 'answer', artifact: null, engineLabel: 'Engine: Ability router — databases link' }; });
       }
-      if (kind === 'cool' || kind === 'future' || kind === 'links' || kind === 'sectors' || kind === 'technologies' || kind === 'software' || kind === 'brain' || kind === 'upgrades') {
-        var pages = { links: ['Links Library — 321,000 unique URLs organized/categorized/alphabetized, name+description every entry, front doors searchable, full gz database downloads, honest status.', 'links/'],
+      if (kind === 'selfmodel' || kind === 'cool' || kind === 'future' || kind === 'links' || kind === 'sectors' || kind === 'technologies' || kind === 'software' || kind === 'brain' || kind === 'upgrades') {
+        var pages = { links: ['Links Library — 4,577,377 unique URLs organized/categorized/alphabetized, name+description every entry, front doors searchable, full gz database downloads, honest status.', 'links/'],
           sectors: ['Sectors Atlas — whole sectors, industries, markets, economies past/present/future scenarios, universal maker.', 'sectors/'],
+          selfmodel: ['AI Self-Model Body — 45 systems inventoried (live/package/gaps honest), body point-cloud, science standard, infinite possibilities generator + calculator. No claim of consciousness or self-awareness is made.', 'self-model/'],
           cool: ['Cool Programs Library — 220 cool programs/software/code, 24 live original demos, Signature version + full rundown each, maker.', 'software/cool.html'],
           future: ['Future-Grade Technology — 220 records, civ ladder to top civilization levels, make-or-replacement, speculative labeled, Signature versions.', 'technologies/future.html'],
           technologies: ['Technologies Atlas — all technology families + every way to use AI and websites, dogfooded in-page demos.', 'technologies/'],
@@ -179,7 +181,7 @@
           brain: ['AI Brain — memory graph of real counts, six regions linked to real system parts, ask-the-brain routing to master Singularity AI, learning log on-device. Local brain now; cloud NOT deployed.', 'brain/'],
           upgrades: ['Boundless Upgrades — 220 records across 22 fields, all types and data fields, upgrades to most advanced binary possible with honest Shannon/entropy/energy/heat limits, binary lab demo + universal maker.', 'upgrades/'] };
         return Promise.resolve({ text: pages[kind][0] + '\nOpen: ' + BASE + pages[kind][1] +
-          '\nOwn database + database AI: ' + BASE + 'databases/database.html?db=' + (kind==='upgrades'?'boundless-upgrades':kind==='cool'?'cool-programs':kind==='future'?'future-grade-technology':kind) +
+          '\nOwn database + database AI: ' + BASE + 'databases/database.html?db=' + (kind==='upgrades'?'boundless-upgrades':kind==='selfmodel'?'self-model':kind==='cool'?'cool-programs':kind==='future'?'future-grade-technology':kind) +
           '\nCapabilities used: ' + kind + '-atlas/links-library, database-' + kind,
           kind: 'answer', artifact: null, engineLabel: 'Engine: Ability router — ' + kind + ' atlas (registry-imported, networked)' });
       }

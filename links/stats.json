@@ -1,19 +1,19 @@
 {
- "unique_urls": 321000,
+ "unique_urls": 4577377,
  "by_type": {
-  "Website original (Signature network)": 131474,
-  "Database page (catalog, mostly shard-pending)": 76162,
-  "Raw file (GitHub)": 62993,
-  "Generator": 13753,
-  "Social (external, not cited publicly)": 9397,
-  "External reference": 7933,
+  "Website original (Signature network)": 2638288,
+  "Database page (catalog, mostly shard-pending)": 80665,
+  "Raw file (GitHub)": 63024,
+  "Generator": 1691338,
+  "Social (external, not cited publicly)": 9405,
+  "External reference": 71438,
   "Research (external source)": 6950,
-  "Calculator": 6011,
-  "Website 2.0 (Signature network)": 2739,
+  "Calculator": 7557,
+  "Website 2.0 (Signature network)": 2834,
   "Machine-readable / API": 1389,
   "Research (Signature)": 1345,
-  "Accessible / plain text": 318,
-  "Repository": 222,
+  "Accessible / plain text": 328,
+  "Repository": 2472,
   "Example / placeholder (not real)": 173,
   "Account / dashboard": 101,
   "Public AI": 23,
@@ -22,7 +22,7 @@
  "by_status": {
   "MISSING": 1,
   "LIVE": 137,
-  "UNVERIFIED": 320855,
+  "UNVERIFIED": 4577202,
   "SHARD-PENDING": 7
  },
  "github_owners": {
@@ -50,5 +50,25 @@
  "git_remotes_seen": 100,
  "registry_entries": 140,
  "original_2_0_pairs_found": 170,
- "coverage": "rg harvest of hidden_files+memory+goals+proactivity text files <=2MB + registry + git remotes + memory_search. Muse chat transcripts not directly accessible to this builder; memory files are the chat-derived record. Files >2MB and binary not scanned."
+ "coverage": "rg harvest of hidden_files+memory+goals+proactivity text files <=2MB + registry + git remotes + memory_search. Muse chat transcripts not directly accessible to this builder; memory files are the chat-derived record. Files >2MB and binary not scanned.",
+ "curated_library": 174568,
+ "continuation_2026_12_27": {
+  "new_database_entries": 4256347,
+  "new_curated": 2255,
+  "by_type": {
+   "External reference": 63505,
+   "Repository": 2250,
+   "Website original (Signature network)": 2506814,
+   "Database page (catalog, mostly shard-pending)": 4503,
+   "Generator": 1677585,
+   "Social (external, not cited publicly)": 8,
+   "Accessible / plain text": 10,
+   "Website 2.0 (Signature network)": 95,
+   "Calculator": 1546,
+   "Raw file (GitHub)": 31
+  },
+  "wave1_database_lines": 321015,
+  "coverage_files": "continuation-coverage-*.json",
+  "sweep_registry_added": 16
+ }
 }

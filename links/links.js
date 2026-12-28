@@ -41,7 +41,7 @@ function constellation(){
     ctx.fillStyle='#050d24';ctx.strokeStyle='#f5c451';ctx.lineWidth=3;
     ctx.beginPath();ctx.arc(W/2,H/2,30,0,7);ctx.fill();ctx.stroke();
     ctx.fillStyle='#eef3ff';ctx.font='800 12px system-ui';ctx.textAlign='center';
-    ctx.fillText('321,000',W/2,H/2-2);ctx.font='10px system-ui';ctx.fillText('LINKS',W/2,H/2+12);
+    ctx.fillText('4,577,377',W/2,H/2-2);ctx.font='10px system-ui';ctx.fillText('LINKS',W/2,H/2+12);
     if(!reduced&&document.visibilityState==='visible')requestAnimationFrame(draw);
   }
   requestAnimationFrame(draw);
@@ -80,7 +80,7 @@ function render(){
       ' <span class="pill '+(e.status==='LIVE'?'live':'warn')+'">'+esc(e.status)+'</span>'+
       '<p>'+esc(e.description)+'</p><p class="small muted">'+esc(e.category)+'</p>'+
       '<p class="small url">'+esc(e.url)+'</p></article>';
-  }).join('')||'<p>No front door matches — try clearing filters, or ask the Links Database AI below. The full 321,000-entry database is in the downloads.</p>';
+  }).join('')||'<p>No front door matches — try clearing filters, or ask the Links Database AI below. The full 4,577,377-entry database is in the downloads.</p>';
 }
 /* Links Database AI: checks front-door records + category/pattern records */
 function askAI(){
@@ -92,7 +92,7 @@ function askAI(){
     return {e:e,s:words.reduce(function(a,w){return a+(hay.indexOf(w)>=0?1:0)},0)};
   }).filter(function(r){return r.s>0}).sort(function(a,b){return b.s-a.s}).slice(0,8);
   var head='Links Database AI checked '+DATA.entries.length+' front-door records + '+
-    Object.keys(DATA.by_type).length+' category records + pattern families (full database: 321,000 unique URLs, downloadable below). Local/static brain; cloud database AI NOT deployed.\n';
+    Object.keys(DATA.by_type).length+' category records + pattern families (full database: 4,577,377 unique URLs, downloadable below). Local/static brain; cloud database AI NOT deployed.\n';
   out.textContent=head+(hits.length?hits.map(function(r){
     return '• '+r.e.name+' ['+r.e.status+'] — '+r.e.description+'\n  '+r.e.url;
   }).join('\n'):'No front-door match for “'+q+'” — named gap, not a dead end: search the full database download, or ask the Singularity Solver.');

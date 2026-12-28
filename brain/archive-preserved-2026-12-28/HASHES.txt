@@ -1,0 +1,3 @@
+Preserved prior AI Brain original+2.0 before 2026-12-28 self-model/count-sync patch. Update, never destroy. Rollback: git revert patch commit or restore these files.
+index.html sha256 143d92649666f28227e97634bd40b201fd0cc4bff9205ff11744f6bea83ac0b7
+original.html sha256 156caee4a236f1ce35c215f809e5aecc9cc5401cbcb51c23c981bea3b9e6beb7

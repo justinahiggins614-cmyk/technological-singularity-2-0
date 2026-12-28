@@ -1,5 +1,5 @@
 LINKS LIBRARY — ACCESSIBLE PLAIN TEXT
-321,000 unique URLs harvested. 172,297 curated library entries. 8,295 research pair.
+4,577,377 unique URLs harvested. 174,568 curated library entries. 8,295 research pair.
 173 front doors below: name, description, plain URL, status. Organized by category, alphabetized.
 Full database: downloads/ gz files from https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/links/
 Honest: LIVE only where live-verified; rest UNVERIFIED/SHARD-PENDING. Chat-history paging not exhausted; miss-none not claimed there.

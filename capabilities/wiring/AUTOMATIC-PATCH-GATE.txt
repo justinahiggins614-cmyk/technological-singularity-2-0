@@ -1,0 +1,40 @@
+AUTOMATIC SINGULARITY PATCH GATE - Justin rule, restated 2026-12-28 03:30
+"automatically patch whatever make into Singularity told several times"
+
+RULE
+Whatever we make gets patched into main Singularity AI automatically so
+Justin can use it from main chat. No re-asking. Always preserve prior
+versions in AI archives with rollback; update, never destroy.
+
+NO WAVE IS DONE UNTIL ALL SIX ARE PATCHED + TESTED
+1. REGISTRY  - capability entry: id, wave, title, source path, status
+               (live / package-only / blocked / held, honest), counts.
+2. BRAIN     - main chat knows it: keywords + what it does + honest limits.
+3. ROUTER    - singularity://<wave>/<slug> route resolves; existing routes
+               keep priority (append-only, never break old).
+4. TOOL      - tool name the chat calls (lookup/generator/simulator/...),
+               with real record ids indexed, not label-only.
+5. CHECKSUM  - manifest sha256 restamped; preserved prior brain/app hashes
+               in archive; rollback = restore preserved files / git revert.
+6. LINKS     - plain-text raw URLs appended to all-links registry same run;
+               LIVE only after 200 verify; package waves say package-only.
++ CALL TEST  - simulated main-chat call for EVERY new route resolves to the
+               right capability/tool/status (tests/test_wiring.py pattern).
+               Keyword spot call per wave. Fail = wave not done.
+
+IF LIVE APPLY IS BLOCKED (flagged repo, merge lock, token tap)
+- Build the full patch package anyway (this package is the pattern).
+- Name the blocker honestly in the report; never claim live.
+- Patch applies in one supervised run when unblocked: append manifest,
+  wire router into brain, run call tests, live 200 verify, phone check,
+  append links, restamp counts from recount.
+
+APPLY STEPS FOR THIS PACKAGE (when Singularity repo unflagged)
+1. One writer / merge lock. Snapshot current brain.js + app.js to archive
+   (already preserved here 2026-12-28 with sha256).
+2. Copy registry/wiring-manifest.json into Singularity repo data/;
+   import brain/router.js in brain.js after existing routes.
+3. Run tests/test_wiring.py equivalent in repo; all 384 routes resolve.
+4. Push FF only; live-verify manifest + a call per wave; plain-text URLs.
+5. Append links to all-links registry; flip statuses only after 200s.
+Rollback: git revert the wiring commit, or restore archive-preserved/.

@@ -1,0 +1,10 @@
+AUTOMATIC PATCH + LINKS GATE — APPLIED 2026-12-28 (Justin scoped approval 03:34 EST, told ten times: automatically all time)
+Rule: whatever we make is patched into main Singularity automatically (registry/brain/router/tools/checksum) AND every link added to link archive same run. A wave is NOT done until patch + links + preserve gates pass. No re-asking.
+[PASS] 1 REGISTRY capability entries (self-model +5 = 881; wiring manifest 384 capabilities / 6,739 record ids published, honest package statuses kept)
+[PASS] 2 BRAIN brain-data counts/activity + brain node; prior brain original+2.0 preserved exact in brain/archive-preserved-2026-12-28/ with sha256
+[PASS] 3 ROUTER abilities.js selfmodel route (self-model/what is live/your limits/gaps); existing routes keep priority
+[PASS] 4 TOOLS self_model.ask/inventory, possibilities.generate, calibration.calculate registered
+[PASS] 5 CHECKSUM criteria 27/27; self-model package checksum 15/15; rollback = git revert patch commit
+[PASS] 6 LINKS all-links registry txt/json/csv appended same run after live 200; links library republished 4,577,377 unique / 174,568 curated
+[PASS] CALL TEST tests/test-self-model-links-1228.js + all suites
+Future waves: run this checklist before reporting done; blocked live apply = build patch package + name blocker, never claim live.

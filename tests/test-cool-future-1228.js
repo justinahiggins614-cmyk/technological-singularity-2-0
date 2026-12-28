@@ -25,17 +25,17 @@ ok(/Kardashev/.test(futJs)&&/speculative/i.test(futJs)&&/makerBtn/.test(futJs)&&
 for(const p of ['software/cool.html','software/cool-original.html'])ok(/220/.test(read(p))&&/Coverage audit/.test(read(p))&&/remaining gaps/i.test(read(p)),p+' audit+gaps');
 for(const p of ['technologies/future.html','technologies/future-original.html'])ok(/Civilization ladder/.test(read(p))&&/speculative framework/.test(read(p))&&/Coverage audit/.test(read(p)),p+' ladder+audit');
 ok(/cool\.html/.test(read('software/index.html'))&&/future\.html/.test(read('technologies/index.html')),'atlas links');
-const dm=json('databases/databases.json');ok(dm.databases.length===25,'25 section databases');
+const dm=json('databases/databases.json');ok(dm.databases.length===27,'27 section databases');
 for(const id of ['cool-programs','future-grade-technology']){const d=dm.databases.find(x=>x.id===id);ok(!!d&&d.ai&&d.phone_app&&d.explorer_original,'db '+id);ok(json('databases/data/'+id+'.json').records.length===220,'db records '+id);}
-const reg=json('capabilities/capabilities.json');ok(reg.capabilities.length===876,'registry 876');
+const reg=json('capabilities/capabilities.json');ok(reg.capabilities.length===881,'registry 881');
 for(const id of ['cool-programs','future-grade-technology','database-cool-programs','database-future-grade-technology'])ok(reg.capabilities.some(c=>c.id===id),'registry '+id);
 const Registry=require(path.join(R,'capabilities/registry.js'));
-const cs=Registry.checksum(reg);ok(cs.total===26&&cs.all_done,'checksum 26/26 '+cs.remaining.join(';'));
+const cs=Registry.checksum(reg);ok(cs.total===27&&cs.all_done,'checksum 27/27 '+cs.remaining.join(';'));
 ok(Registry.expand(Registry.collapse(reg),reg).hash_matches===true,'collapse/expand round-trip');
 const ab=read('abilities.js');ok(/return 'cool'/.test(ab)&&/return 'future'/.test(ab)&&/cool programs/.test(ab)&&/future grade/.test(ab),'solver routes cool/future');
-ok(/Cool Programs/.test(read('brain/index.html'))&&/Future-Grade/.test(read('brain/index.html'))&&/876/.test(read('brain/index.html')),'brain nodes+counts');
-ok(read('sw.js').includes('2.0.24')&&read('sw.js').includes('cool.html')&&read('sw.js').includes('future.html'),'SW 2.0.24 assets');
-ok(json('api.json').cool_programs.records===220&&json('api.json').future_grade_technology.records===220&&json('api.json').databases_hub.total===1933,'api cool/future/1933');
+ok(/Cool Programs/.test(read('brain/index.html'))&&/Future-Grade/.test(read('brain/index.html'))&&/881/.test(read('brain/index.html')),'brain nodes+counts');
+ok(read('sw.js').includes('2.0.25')&&read('sw.js').includes('cool.html')&&read('sw.js').includes('future.html'),'SW 2.0.25 assets');
+ok(json('api.json').cool_programs.records===220&&json('api.json').future_grade_technology.records===220&&json('api.json').databases_hub.total===1935,'api cool/future/1935');
 ok(/Cool Programs/.test(read('llms.txt'))&&/Future-Grade/.test(read('llms.txt')),'llms entries');
 console.log(`cool-future: ${pass}/${pass+fail} pass`);
 if(fail)process.exitCode=1;

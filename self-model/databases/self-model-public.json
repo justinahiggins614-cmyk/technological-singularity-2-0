@@ -1,0 +1,821 @@
+{
+ "name": "AI Self-Model Database",
+ "version": "1.0.0",
+ "date": "2026-12-28",
+ "honest_label": "Self-aware here = system self-model/introspection. No claim of consciousness or self-awareness is made.",
+ "systems": [
+  {
+   "id": "SELF-0001",
+   "name": "Singularity 2.0",
+   "kind": "website",
+   "status": "live",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/",
+   "body_region": "head",
+   "record_kind": "stored",
+   "provenance": "system inventory 2026-12-28",
+   "uncertainty": "status as recorded; live only where verified 200",
+   "health": "ok",
+   "sha256": "5c6c23008349120613b5942b7c7cfa6a44b8c80cdbaabbcc42ac30fa427ef047"
+  },
+  {
+   "id": "SELF-0002",
+   "name": "AI Brain (original, preserved)",
+   "kind": "website",
+   "status": "live",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/brain/",
+   "body_region": "neck",
+   "record_kind": "stored",
+   "provenance": "system inventory 2026-12-28",
+   "uncertainty": "status as recorded; live only where verified 200",
+   "health": "ok",
+   "sha256": "f414c995e82cc0d752ee83fb84e484cdc686ad18c45159a9457d8042589dc701"
+  },
+  {
+   "id": "SELF-0003",
+   "name": "Boundless Upgrades",
+   "kind": "website",
+   "status": "live",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/upgrades/",
+   "body_region": "chest",
+   "record_kind": "stored",
+   "provenance": "system inventory 2026-12-28",
+   "uncertainty": "status as recorded; live only where verified 200",
+   "health": "ok",
+   "sha256": "01b58e477a2909f7952dfcda1751af27434f53b1fc1e7280051eac7d3c91e89e"
+  },
+  {
+   "id": "SELF-0004",
+   "name": "Jobs 1860 pages",
+   "kind": "website",
+   "status": "live",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/jobs/",
+   "body_region": "core",
+   "record_kind": "stored",
+   "provenance": "system inventory 2026-12-28",
+   "uncertainty": "status as recorded; live only where verified 200",
+   "health": "ok",
+   "sha256": "089dc22bf1c55d787da942c182ca8e605853321495a47b36f1aa2f320d3b177d"
+  },
+  {
+   "id": "SELF-0005",
+   "name": "Capabilities registry 876",
+   "kind": "registry",
+   "status": "live",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/capabilities/",
+   "body_region": "left-arm",
+   "record_kind": "stored",
+   "provenance": "system inventory 2026-12-28",
+   "uncertainty": "status as recorded; live only where verified 200",
+   "health": "ok",
+   "sha256": "699382c64032958bf8a67bb9cf70dbe6436f4bf828bb2932c963ad4345334bd5"
+  },
+  {
+   "id": "SELF-0006",
+   "name": "Agents/bots 48 types",
+   "kind": "website",
+   "status": "live",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/agents/",
+   "body_region": "right-arm",
+   "record_kind": "stored",
+   "provenance": "system inventory 2026-12-28",
+   "uncertainty": "status as recorded; live only where verified 200",
+   "health": "ok",
+   "sha256": "30da332ab26180f96181d8779e178c83f74ba97fb6cce218950ee364ba89b01c"
+  },
+  {
+   "id": "SELF-0007",
+   "name": "Activation Package",
+   "kind": "website",
+   "status": "live",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/activation/",
+   "body_region": "left-hand",
+   "record_kind": "stored",
+   "provenance": "system inventory 2026-12-28",
+   "uncertainty": "status as recorded; live only where verified 200",
+   "health": "ok",
+   "sha256": "cf4012cef7fce3f5225f83541c48393d8becf23799ddf963295f54f0e3e66c93"
+  },
+  {
+   "id": "SELF-0008",
+   "name": "Sectors 204",
+   "kind": "website",
+   "status": "live",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/sectors/",
+   "body_region": "right-hand",
+   "record_kind": "stored",
+   "provenance": "system inventory 2026-12-28",
+   "uncertainty": "status as recorded; live only where verified 200",
+   "health": "ok",
+   "sha256": "8270df71600352b8d70ec251de015ab323bf15221937703c36d71f9cd8726c19"
+  },
+  {
+   "id": "SELF-0009",
+   "name": "Technologies",
+   "kind": "website",
+   "status": "live",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/technologies/",
+   "body_region": "hips",
+   "record_kind": "stored",
+   "provenance": "system inventory 2026-12-28",
+   "uncertainty": "status as recorded; live only where verified 200",
+   "health": "ok",
+   "sha256": "faa64a77433314aee9660221ccc31988c90fb9dd4ccdb147a4356b84ff5111d6"
+  },
+  {
+   "id": "SELF-0010",
+   "name": "Future-Grade Tech 220",
+   "kind": "website",
+   "status": "live",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/technologies/future.html",
+   "body_region": "left-leg",
+   "record_kind": "stored",
+   "provenance": "system inventory 2026-12-28",
+   "uncertainty": "status as recorded; live only where verified 200",
+   "health": "ok",
+   "sha256": "e8740ed8aa6b278d5b392ea2761cf5b709564fca635382d29381925caf7335db"
+  },
+  {
+   "id": "SELF-0011",
+   "name": "Software / Cool Programs 220",
+   "kind": "website",
+   "status": "live",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/software/cool.html",
+   "body_region": "right-leg",
+   "record_kind": "stored",
+   "provenance": "system inventory 2026-12-28",
+   "uncertainty": "status as recorded; live only where verified 200",
+   "health": "ok",
+   "sha256": "d43672c5e85ddcbec0fce88358321b39a2a73dd6803fcb69d42e9e14194d4a1b"
+  },
+  {
+   "id": "SELF-0012",
+   "name": "Lesson Archives 248",
+   "kind": "website",
+   "status": "live",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/lessons/",
+   "body_region": "feet",
+   "record_kind": "stored",
+   "provenance": "system inventory 2026-12-28",
+   "uncertainty": "status as recorded; live only where verified 200",
+   "health": "ok",
+   "sha256": "6d037453d7c6f9c3792930dbfdd779bd9328663c981b07ed388b3a562f700fb0"
+  },
+  {
+   "id": "SELF-0013",
+   "name": "Links library",
+   "kind": "website",
+   "status": "live-counts-lag",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/links/",
+   "body_region": "head",
+   "record_kind": "stored",
+   "provenance": "system inventory 2026-12-28",
+   "uncertainty": "status as recorded; live only where verified 200",
+   "health": "ok",
+   "sha256": "b1129825ffff75d913f707c4611db2f44819b40a2b7b8b425261a92785c05efd"
+  },
+  {
+   "id": "SELF-0014",
+   "name": "Anything Maker 2.0",
+   "kind": "website",
+   "status": "live",
+   "url": "https://justinahiggins614-cmyk.github.io/signature-anything-maker-2-0/",
+   "body_region": "neck",
+   "record_kind": "stored",
+   "provenance": "system inventory 2026-12-28",
+   "uncertainty": "status as recorded; live only where verified 200",
+   "health": "ok",
+   "sha256": "7b8b3a687f9277e2d0e98461321164361083adbf0060e580bc7e6d770d667e78"
+  },
+  {
+   "id": "SELF-0015",
+   "name": "Maker website types 453",
+   "kind": "website",
+   "status": "live",
+   "url": "https://justinahiggins614-cmyk.github.io/signature-anything-maker-2-0/website-types/",
+   "body_region": "chest",
+   "record_kind": "stored",
+   "provenance": "system inventory 2026-12-28",
+   "uncertainty": "status as recorded; live only where verified 200",
+   "health": "ok",
+   "sha256": "19727e275df59f781ed126c8b4549b35874c143b460933d0da003ed98a2bb4d5"
+  },
+  {
+   "id": "SELF-0016",
+   "name": "Maker tricks 220",
+   "kind": "website",
+   "status": "live",
+   "url": "https://justinahiggins614-cmyk.github.io/signature-anything-maker-2-0/tricks/",
+   "body_region": "core",
+   "record_kind": "stored",
+   "provenance": "system inventory 2026-12-28",
+   "uncertainty": "status as recorded; live only where verified 200",
+   "health": "ok",
+   "sha256": "2d3341b050a44404c289d6a824df171266c5c5aa708c70144c3ea8719a303007"
+  },
+  {
+   "id": "SELF-0017",
+   "name": "ELF 2.0 legal",
+   "kind": "website",
+   "status": "live",
+   "url": "https://justinahiggins614-cmyk.github.io/signature-case-advocate/v2/",
+   "body_region": "left-arm",
+   "record_kind": "stored",
+   "provenance": "system inventory 2026-12-28",
+   "uncertainty": "status as recorded; live only where verified 200",
+   "health": "ok",
+   "sha256": "a17618c770b2b387ddc9232a70be3c67e5701482079712ba9a0f7e130b3b3eb9"
+  },
+  {
+   "id": "SELF-0018",
+   "name": "ELF professions 72",
+   "kind": "website",
+   "status": "live",
+   "url": "https://justinahiggins614-cmyk.github.io/signature-case-advocate/professions/",
+   "body_region": "right-arm",
+   "record_kind": "stored",
+   "provenance": "system inventory 2026-12-28",
+   "uncertainty": "status as recorded; live only where verified 200",
+   "health": "ok",
+   "sha256": "58c2562f483344fd07c40ed398600ee0245254fb2ade33673eff1b005f7f2d90"
+  },
+  {
+   "id": "SELF-0019",
+   "name": "Signature Math 2.0",
+   "kind": "website",
+   "status": "live",
+   "url": "https://justinahiggins614-cmyk.github.io/signature-math/v2/",
+   "body_region": "left-hand",
+   "record_kind": "stored",
+   "provenance": "system inventory 2026-12-28",
+   "uncertainty": "status as recorded; live only where verified 200",
+   "health": "ok",
+   "sha256": "53583166bc4a634de50867fbda9d96348d110cc0d247513bd23b045994eb3cb5"
+  },
+  {
+   "id": "SELF-0020",
+   "name": "Signature Identity",
+   "kind": "website",
+   "status": "live",
+   "url": "https://justinahiggins614-cmyk.github.io/signature-math/v2/identity/",
+   "body_region": "right-hand",
+   "record_kind": "stored",
+   "provenance": "system inventory 2026-12-28",
+   "uncertainty": "status as recorded; live only where verified 200",
+   "health": "ok",
+   "sha256": "18d2b19a7c694f1517c5b5b750ef30ab513dd5b9f609808a191225f13c697142"
+  },
+  {
+   "id": "SELF-0021",
+   "name": "Signature Broad 24x24",
+   "kind": "website",
+   "status": "live",
+   "url": "https://justinahiggins614-cmyk.github.io/signature-math/v2/broad/",
+   "body_region": "hips",
+   "record_kind": "stored",
+   "provenance": "system inventory 2026-12-28",
+   "uncertainty": "status as recorded; live only where verified 200",
+   "health": "ok",
+   "sha256": "68fe0cd1221ac4eae90e59b07484ed940fe1ff1670d0b55bfb5d00ea333fcf3d"
+  },
+  {
+   "id": "SELF-0022",
+   "name": "SDCF-1 speck",
+   "kind": "speck",
+   "status": "live-prototype",
+   "url": "https://justinahiggins614-cmyk.github.io/signature-math/v2/sdcf/",
+   "body_region": "left-leg",
+   "record_kind": "stored",
+   "provenance": "system inventory 2026-12-28",
+   "uncertainty": "status as recorded; live only where verified 200",
+   "health": "ok",
+   "sha256": "8a451805d889af15442084208e0669624d6e7f24c9b8d3831b54867448206211"
+  },
+  {
+   "id": "SELF-0023",
+   "name": "BSC speck",
+   "kind": "speck",
+   "status": "live-spec",
+   "url": "https://justinahiggins614-cmyk.github.io/signature-math/v2/bsc/",
+   "body_region": "right-leg",
+   "record_kind": "stored",
+   "provenance": "system inventory 2026-12-28",
+   "uncertainty": "status as recorded; live only where verified 200",
+   "health": "ok",
+   "sha256": "18b1e78b62de8a41a38a4e527c483382ddd7cae1ef645f05412eac06b3998c1b"
+  },
+  {
+   "id": "SELF-0024",
+   "name": "JAH Databases shell",
+   "kind": "database",
+   "status": "live-shell",
+   "url": "https://justinahiggins614-cmyk.github.io/jah-databases/",
+   "body_region": "feet",
+   "record_kind": "stored",
+   "provenance": "system inventory 2026-12-28",
+   "uncertainty": "status as recorded; live only where verified 200",
+   "health": "ok",
+   "sha256": "a993ed262538fa6b435a25ef39da8174b6f0c2db51e6c34fbc687f687182e4fc"
+  },
+  {
+   "id": "SELF-0025",
+   "name": "Boundless Front Door",
+   "kind": "website",
+   "status": "live",
+   "url": "https://justinahiggins614-cmyk.github.io/jah-databases/boundless-front-door.html",
+   "body_region": "head",
+   "record_kind": "stored",
+   "provenance": "system inventory 2026-12-28",
+   "uncertainty": "status as recorded; live only where verified 200",
+   "health": "ok",
+   "sha256": "5fc55570159a85aab9bc7c8a5dda2d3486da2525247b8decf8fbc883906c4e70"
+  },
+  {
+   "id": "SELF-0026",
+   "name": "Catalog shard-00 pilot",
+   "kind": "database",
+   "status": "live-pilot",
+   "url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/",
+   "body_region": "neck",
+   "record_kind": "stored",
+   "provenance": "system inventory 2026-12-28",
+   "uncertainty": "status as recorded; live only where verified 200",
+   "health": "ok",
+   "sha256": "e966b01d2c7db587727b0c557ed0899c43305477ee6f9ddc4830e94078deccee"
+  },
+  {
+   "id": "SELF-0027",
+   "name": "Network databases 88336",
+   "kind": "database",
+   "status": "listed-shard-pending",
+   "url": "",
+   "body_region": "chest",
+   "record_kind": "stored",
+   "provenance": "system inventory 2026-12-28",
+   "uncertainty": "status as recorded; live only where verified 200",
+   "health": "pending",
+   "sha256": "368147acdca0b88667a44c5f2a3dcec5495365700b55d19821441d73169423fa"
+  },
+  {
+   "id": "SELF-0028",
+   "name": "Network websites 92247",
+   "kind": "website",
+   "status": "listed-shard-pending",
+   "url": "",
+   "body_region": "core",
+   "record_kind": "stored",
+   "provenance": "system inventory 2026-12-28",
+   "uncertainty": "status as recorded; live only where verified 200",
+   "health": "pending",
+   "sha256": "f745b2de974e791a54ea84e10fe164801ffa60726ba9c8286a9b619819b635e6"
+  },
+  {
+   "id": "SELF-0029",
+   "name": "Network records 15215211",
+   "kind": "database",
+   "status": "listed",
+   "url": "",
+   "body_region": "left-arm",
+   "record_kind": "stored",
+   "provenance": "system inventory 2026-12-28",
+   "uncertainty": "status as recorded; live only where verified 200",
+   "health": "pending",
+   "sha256": "d9f93769cf4373f01ee259c8c9811a8ec4ee173a9a4345c91c751a3c634bd9e9"
+  },
+  {
+   "id": "SELF-0030",
+   "name": "Merge queue 6799 sets",
+   "kind": "database",
+   "status": "package",
+   "url": "",
+   "body_region": "right-arm",
+   "record_kind": "stored",
+   "provenance": "system inventory 2026-12-28",
+   "uncertainty": "status as recorded; live only where verified 200",
+   "health": "pending",
+   "sha256": "aed4d6307c4f0cb9b7b1aa5f593b3b019797c9c3a053fd4a1b72738733c1913a"
+  },
+  {
+   "id": "SELF-0031",
+   "name": "All-types gap-fill 1840 sets",
+   "kind": "database",
+   "status": "package",
+   "url": "",
+   "body_region": "left-hand",
+   "record_kind": "stored",
+   "provenance": "system inventory 2026-12-28",
+   "uncertainty": "status as recorded; live only where verified 200",
+   "health": "pending",
+   "sha256": "acd859f85e93b50574996496baf0490074d3269514ca36758b131f9c852e96af"
+  },
+  {
+   "id": "SELF-0032",
+   "name": "Mind-blowing AI 149 sets",
+   "kind": "ai",
+   "status": "package",
+   "url": "",
+   "body_region": "right-hand",
+   "record_kind": "stored",
+   "provenance": "system inventory 2026-12-28",
+   "uncertainty": "status as recorded; live only where verified 200",
+   "health": "pending",
+   "sha256": "77c63e66b5dc1957fd5b1c8559cae44a7f04a6b07d6887f6134ab87edcabe44c"
+  },
+  {
+   "id": "SELF-0033",
+   "name": "Skills 3482 sets",
+   "kind": "database",
+   "status": "package",
+   "url": "",
+   "body_region": "hips",
+   "record_kind": "stored",
+   "provenance": "system inventory 2026-12-28",
+   "uncertainty": "status as recorded; live only where verified 200",
+   "health": "pending",
+   "sha256": "594ea05c3cca8ee078cbe865f98fbcd6732d78f00b2e74de8314d21b5c3b9a91"
+  },
+  {
+   "id": "SELF-0034",
+   "name": "Qwen/DeepSeek 183",
+   "kind": "ai",
+   "status": "package",
+   "url": "",
+   "body_region": "left-leg",
+   "record_kind": "stored",
+   "provenance": "system inventory 2026-12-28",
+   "uncertainty": "status as recorded; live only where verified 200",
+   "health": "pending",
+   "sha256": "5c8b186b9a435023af3b26271ff18724391b0cb2d1f4cf9fd424986da9308222"
+  },
+  {
+   "id": "SELF-0035",
+   "name": "Knowledge libraries 24 cat",
+   "kind": "database",
+   "status": "package",
+   "url": "",
+   "body_region": "right-leg",
+   "record_kind": "stored",
+   "provenance": "system inventory 2026-12-28",
+   "uncertainty": "status as recorded; live only where verified 200",
+   "health": "pending",
+   "sha256": "4d38c8561a0b88959927a120a8cf2b9970eae26d1e7e332133e7f16adaafef0a"
+  },
+  {
+   "id": "SELF-0036",
+   "name": "Defense-grade AI 106 controls",
+   "kind": "ai",
+   "status": "package",
+   "url": "",
+   "body_region": "feet",
+   "record_kind": "stored",
+   "provenance": "system inventory 2026-12-28",
+   "uncertainty": "status as recorded; live only where verified 200",
+   "health": "pending",
+   "sha256": "9ab6001493152a50e53b39fb9db2efad7a00027bd78e5079f35c27bb095f86d5"
+  },
+  {
+   "id": "SELF-0037",
+   "name": "AI additions embeddings/tools/voice",
+   "kind": "ai",
+   "status": "package",
+   "url": "",
+   "body_region": "head",
+   "record_kind": "stored",
+   "provenance": "system inventory 2026-12-28",
+   "uncertainty": "status as recorded; live only where verified 200",
+   "health": "pending",
+   "sha256": "9e9356e65ad45c87ffac9cf2afb90e4c886b1b8e9d29c0d73e59549141b97af0"
+  },
+  {
+   "id": "SELF-0038",
+   "name": "Civ 3/4/5 future tech 330",
+   "kind": "database",
+   "status": "package",
+   "url": "",
+   "body_region": "neck",
+   "record_kind": "stored",
+   "provenance": "system inventory 2026-12-28",
+   "uncertainty": "status as recorded; live only where verified 200",
+   "health": "pending",
+   "sha256": "aa4dadc055d210745c3f2f0c8df729c3895c5eb2b0b5a2eb19234761c0556004"
+  },
+  {
+   "id": "SELF-0039",
+   "name": "Cloud backend Worker",
+   "kind": "backend",
+   "status": "code-ready-not-deployed",
+   "url": "",
+   "body_region": "chest",
+   "record_kind": "stored",
+   "provenance": "system inventory 2026-12-28",
+   "uncertainty": "status as recorded; live only where verified 200",
+   "health": "gap",
+   "sha256": "bfd38a6774a15f779497e1177ed94ed52fd8757ae2224105bc068d2543bafa40"
+  },
+  {
+   "id": "SELF-0040",
+   "name": "Hosted agents runtime",
+   "kind": "backend",
+   "status": "not-deployed",
+   "url": "",
+   "body_region": "core",
+   "record_kind": "stored",
+   "provenance": "system inventory 2026-12-28",
+   "uncertainty": "status as recorded; live only where verified 200",
+   "health": "gap",
+   "sha256": "f917ca71a6b6b4124c06f8ccb687ff298ced06527c1a2ea7d7c25d5aa2de8911"
+  },
+  {
+   "id": "SELF-0041",
+   "name": "Vision cloud",
+   "kind": "ai",
+   "status": "not-deployed",
+   "url": "",
+   "body_region": "left-arm",
+   "record_kind": "stored",
+   "provenance": "system inventory 2026-12-28",
+   "uncertainty": "status as recorded; live only where verified 200",
+   "health": "gap",
+   "sha256": "c02e8909c0c2a2e650ba22387c8556f415fd51c5c76baca6420b2afb87c35abe"
+  },
+  {
+   "id": "SELF-0042",
+   "name": "ELF nursing-home lane",
+   "kind": "website",
+   "status": "built-not-pushed",
+   "url": "",
+   "body_region": "right-arm",
+   "record_kind": "stored",
+   "provenance": "system inventory 2026-12-28",
+   "uncertainty": "status as recorded; live only where verified 200",
+   "health": "gap",
+   "sha256": "e72715f1a77656b3888ba200f214d2b34e922baf0d1987f448a147d08345bf2c"
+  },
+  {
+   "id": "SELF-0043",
+   "name": "Links harvest 4577377 URLs",
+   "kind": "database",
+   "status": "package",
+   "url": "",
+   "body_region": "left-hand",
+   "record_kind": "stored",
+   "provenance": "system inventory 2026-12-28",
+   "uncertainty": "status as recorded; live only where verified 200",
+   "health": "pending",
+   "sha256": "8a8c7d3fdcf3f4d160a9c9038566007ff692f9b7238edca47231e6dda21571ce"
+  },
+  {
+   "id": "SELF-0044",
+   "name": "AI Archives preserve",
+   "kind": "archive",
+   "status": "package",
+   "url": "",
+   "body_region": "right-hand",
+   "record_kind": "stored",
+   "provenance": "system inventory 2026-12-28",
+   "uncertainty": "status as recorded; live only where verified 200",
+   "health": "pending",
+   "sha256": "9781bbc729ccf92ccf7153a7be9b6c807639abfb06605b44ffb13a1f3819f854"
+  },
+  {
+   "id": "SELF-0045",
+   "name": "Singularity wiring 384 caps",
+   "kind": "registry",
+   "status": "package",
+   "url": "",
+   "body_region": "hips",
+   "record_kind": "stored",
+   "provenance": "system inventory 2026-12-28",
+   "uncertainty": "status as recorded; live only where verified 200",
+   "health": "pending",
+   "sha256": "1a69734c53872141ce8381538e475eb253d7128f9a42d2721715a4eb1f94f597"
+  }
+ ],
+ "science_standard": [
+  {
+   "id": "SCI-001",
+   "concept": "Self-model",
+   "definition": "internal representation a system maintains of its own structure, state and capabilities, used to monitor/control itself",
+   "implementation": "implemented: this inventory+dashboard",
+   "record_kind": "stored",
+   "citations": [
+    "https://en.wikipedia.org/wiki/Attention_schema_theory",
+    "https://www.nature.com/articles/s41539-024-00231-z",
+    "https://www.cell.com/neuron/fulltext/S0896-6273(20)30052-0",
+    "https://en.wikipedia.org/wiki/Body_schema"
+   ]
+  },
+  {
+   "id": "SCI-002",
+   "concept": "Metacognition",
+   "definition": "cognition about cognition: monitoring and regulating one's own cognitive processes (Flavell 1979; Nelson & Narens 1990 monitoring/control loop)",
+   "implementation": "implemented: self-test, gap detection, repair queue",
+   "record_kind": "stored",
+   "citations": [
+    "https://en.wikipedia.org/wiki/Attention_schema_theory",
+    "https://www.nature.com/articles/s41539-024-00231-z",
+    "https://www.cell.com/neuron/fulltext/S0896-6273(20)30052-0",
+    "https://en.wikipedia.org/wiki/Body_schema"
+   ]
+  },
+  {
+   "id": "SCI-003",
+   "concept": "Introspection",
+   "definition": "reporting on one's own internal states/processes",
+   "implementation": "implemented: status/health/uncertainty reporting, labeled",
+   "record_kind": "stored",
+   "citations": [
+    "https://en.wikipedia.org/wiki/Attention_schema_theory",
+    "https://www.nature.com/articles/s41539-024-00231-z",
+    "https://www.cell.com/neuron/fulltext/S0896-6273(20)30052-0",
+    "https://en.wikipedia.org/wiki/Body_schema"
+   ]
+  },
+  {
+   "id": "SCI-004",
+   "concept": "Calibration",
+   "definition": "match between confidence judgments and actual performance",
+   "implementation": "implemented: confidence vs verified-live scoring",
+   "record_kind": "stored",
+   "citations": [
+    "https://en.wikipedia.org/wiki/Attention_schema_theory",
+    "https://www.nature.com/articles/s41539-024-00231-z",
+    "https://www.cell.com/neuron/fulltext/S0896-6273(20)30052-0",
+    "https://en.wikipedia.org/wiki/Body_schema"
+   ]
+  },
+  {
+   "id": "SCI-005",
+   "concept": "Agency",
+   "definition": "sense/capacity of initiating and controlling actions and attributing outcomes to self",
+   "implementation": "partial: tool actions logged with provenance; no claim of felt agency",
+   "record_kind": "stored",
+   "citations": [
+    "https://en.wikipedia.org/wiki/Attention_schema_theory",
+    "https://www.nature.com/articles/s41539-024-00231-z",
+    "https://www.cell.com/neuron/fulltext/S0896-6273(20)30052-0",
+    "https://en.wikipedia.org/wiki/Body_schema"
+   ]
+  },
+  {
+   "id": "SCI-006",
+   "concept": "Body schema",
+   "definition": "internal model of own body position/configuration guiding action (Head & Holmes 1911; Gallagher)",
+   "implementation": "implemented as visualization: body point-cloud regions map systems; metaphor, labeled",
+   "record_kind": "stored",
+   "citations": [
+    "https://en.wikipedia.org/wiki/Attention_schema_theory",
+    "https://www.nature.com/articles/s41539-024-00231-z",
+    "https://www.cell.com/neuron/fulltext/S0896-6273(20)30052-0",
+    "https://en.wikipedia.org/wiki/Body_schema"
+   ]
+  },
+  {
+   "id": "SCI-007",
+   "concept": "Global workspace theory",
+   "definition": "THEORY (Baars 1988; Dehaene GNW): contents broadcast globally become available to all processors",
+   "implementation": "theory labeled; analog: registry/brain broadcast wiring",
+   "record_kind": "stored",
+   "citations": [
+    "https://en.wikipedia.org/wiki/Attention_schema_theory",
+    "https://www.nature.com/articles/s41539-024-00231-z",
+    "https://www.cell.com/neuron/fulltext/S0896-6273(20)30052-0",
+    "https://en.wikipedia.org/wiki/Body_schema"
+   ]
+  },
+  {
+   "id": "SCI-008",
+   "concept": "Attention schema theory",
+   "definition": "THEORY (Graziano): brain builds schematic model of its own attention",
+   "implementation": "theory labeled; analog: attention/router self-model record",
+   "record_kind": "stored",
+   "citations": [
+    "https://en.wikipedia.org/wiki/Attention_schema_theory",
+    "https://www.nature.com/articles/s41539-024-00231-z",
+    "https://www.cell.com/neuron/fulltext/S0896-6273(20)30052-0",
+    "https://en.wikipedia.org/wiki/Body_schema"
+   ]
+  },
+  {
+   "id": "SCI-009",
+   "concept": "Mirror/self-recognition analog",
+   "definition": "test whether system recognizes its own outputs/state vs others'",
+   "implementation": "implemented analog: checksum/identity verify own records vs foreign",
+   "record_kind": "stored",
+   "citations": [
+    "https://en.wikipedia.org/wiki/Attention_schema_theory",
+    "https://www.nature.com/articles/s41539-024-00231-z",
+    "https://www.cell.com/neuron/fulltext/S0896-6273(20)30052-0",
+    "https://en.wikipedia.org/wiki/Body_schema"
+   ]
+  },
+  {
+   "id": "SCI-010",
+   "concept": "Higher-order / reportability",
+   "definition": "ability to report internal states in language",
+   "implementation": "implemented: plain-text self-report generator",
+   "record_kind": "stored",
+   "citations": [
+    "https://en.wikipedia.org/wiki/Attention_schema_theory",
+    "https://www.nature.com/articles/s41539-024-00231-z",
+    "https://www.cell.com/neuron/fulltext/S0896-6273(20)30052-0",
+    "https://en.wikipedia.org/wiki/Body_schema"
+   ]
+  }
+ ],
+ "components": [
+  {
+   "component": "self-model",
+   "state": "implemented-in-package",
+   "record_kind": "stored"
+  },
+  {
+   "component": "inventory",
+   "state": "implemented-in-package",
+   "record_kind": "stored"
+  },
+  {
+   "component": "status/health",
+   "state": "implemented-in-package",
+   "record_kind": "stored"
+  },
+  {
+   "component": "memory",
+   "state": "implemented-in-package",
+   "record_kind": "stored"
+  },
+  {
+   "component": "goals",
+   "state": "implemented-in-package",
+   "record_kind": "stored"
+  },
+  {
+   "component": "limits",
+   "state": "implemented-in-package",
+   "record_kind": "stored"
+  },
+  {
+   "component": "tools",
+   "state": "implemented-in-package",
+   "record_kind": "stored"
+  },
+  {
+   "component": "provenance",
+   "state": "implemented-in-package",
+   "record_kind": "stored"
+  },
+  {
+   "component": "change log",
+   "state": "implemented-in-package",
+   "record_kind": "stored"
+  },
+  {
+   "component": "uncertainty",
+   "state": "implemented-in-package",
+   "record_kind": "stored"
+  },
+  {
+   "component": "gap detection",
+   "state": "implemented-in-package",
+   "record_kind": "stored"
+  },
+  {
+   "component": "self-test",
+   "state": "implemented-in-package",
+   "record_kind": "stored"
+  },
+  {
+   "component": "repair queue",
+   "state": "implemented-in-package",
+   "record_kind": "stored"
+  },
+  {
+   "component": "identity/version",
+   "state": "implemented-in-package",
+   "record_kind": "stored"
+  },
+  {
+   "component": "boundaries",
+   "state": "implemented-in-package",
+   "record_kind": "stored"
+  }
+ ],
+ "counts": {
+  "systems": 45,
+  "live": 26,
+  "package": 12,
+  "gaps": 4
+ },
+ "infinite_possibilities": {
+  "axes": {
+   "subject": 16,
+   "form": 10,
+   "version": 5,
+   "civ": 6,
+   "mode": 4
+  },
+  "combinatorial_total": 19200,
+  "sample_generated": 240,
+  "rule": "generator expands without bound; generated labeled, stored labeled; capture everything by axis, not by storing infinity"
+ },
+ "checksum": "cfbbbf686e77bf7db4a795c9c3691a3a7a12f7d4091edd90fd2879b68a8c76bd"
+}

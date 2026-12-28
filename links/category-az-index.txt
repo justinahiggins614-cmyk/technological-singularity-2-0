@@ -1,105 +1,70 @@
 LINKS DATABASE — CATEGORY COUNTS + A-Z INDEX
-Total unique URLs: 321,000. Entries missing name/description: 0 (audited, assert passed).
+Total unique URLs: 4,577,362. Curated library entries: 174,552. Entries missing name/description: 0 (audited, assert passed).
 
-CATEGORIES (alphabetized):
-Accessible / plain text: 318
+CATEGORIES (alphabetized, full database):
+Accessible / plain text: 328
 Account / dashboard: 101
-Calculator: 6,011
-Database page (catalog, mostly shard-pending): 76,162
+Calculator: 7,557
+Database page (catalog, mostly shard-pending): 80,665
 Example / placeholder (not real): 173
-External reference: 7,933
-Generator: 13,753
+External reference: 71,438
+Generator: 1,691,338
 Machine-readable / API: 1,389
 Public AI: 23
-Raw file (GitHub): 62,993
-Repository: 222
+Raw file (GitHub): 63,024
+Repository: 2,472
 Research (Signature): 1,345
 Research (external source): 6,950
-Social (external, not cited publicly): 9,397
+Social (external, not cited publicly): 9,405
 Website (other GitHub Pages): 17
-Website 2.0 (Signature network): 2,739
-Website original (Signature network): 131,474
+Website 2.0 (Signature network): 2,834
+Website original (Signature network): 2,638,288
 
-A-Z INDEX (by entry name, counts):
+A-Z INDEX (curated library, by entry name):
+$: 1
+%: 1
 &: 27
 ': 3
 ,: 118
 -: 1
-0: 21
-1: 9,612
-2: 59
-3: 41
-4: 11
-5: 6
-6: 2
-7: 3
-8: 7
-9: 1
+0: 26
+1: 837
+2: 251
+3: 141
+4: 227
+5: 93
+6: 87
+7: 117
+8: 90
+9: 67
 @: 11
-A: 1,091
-B: 197
-C: 565
-D: 2,627
-E: 986
-F: 100
-G: 136
-H: 108
-I: 370
-J: 289,921
-K: 14
-L: 140
-M: 200
-N: 119
-O: 179
-P: 411
-Q: 30
-R: 322
-S: 5,300
-T: 2,551
-U: 61
-V: 335
-W: 5,247
-X: 8
-Y: 11
-Z: 25
+A: 1,135
+B: 241
+C: 646
+D: 2,668
+E: 1,019
+F: 137
+G: 158
+H: 121
+I: 413
+J: 150,904
+K: 16
+L: 170
+M: 207
+N: 148
+O: 198
+P: 470
+Q: 35
+R: 359
+S: 5,376
+T: 2,525
+U: 77
+V: 98
+W: 5,256
+X: 11
+Y: 13
+Z: 27
 \: 11
 `: 10
+{: 3
 …: 2
-
-PATTERN FAMILIES (top, name+description+count+example):
-Pattern family jah-databases-data-1/data/… — 108,951 harvested URLs under this path pattern; individually listed in full database, status unverified/shard unless registry-verified. Example below.
-  example: https://justinahiggins614-cmyk.github.io/jah-databases-data-1/data/accessible-bathroom-design/
-Pattern family jah-databases/db/… — 76,059 harvested URLs under this path pattern; individually listed in full database, status unverified/shard unless registry-verified. Example below.
-  example: https://justinahiggins614-cmyk.github.io/jah-databases/db/ai-models/
-Pattern family jah-databases-data-2/data/… — 29,775 harvested URLs under this path pattern; individually listed in full database, status unverified/shard unless registry-verified. Example below.
-  example: https://justinahiggins614-cmyk.github.io/jah-databases-data-2/data/accessible-building-directory-signature/index.jsonl.gz
-Pattern family jah-databases/data/… — 9,987 harvested URLs under this path pattern; individually listed in full database, status unverified/shard unless registry-verified. Example below.
-  example: https://justinahiggins614-cmyk.github.io/jah-databases/data/spelling/words.txt
-Pattern family signature-one-archive/specs.html/… — 2,876 harvested URLs under this path pattern; individually listed in full database, status unverified/shard unless registry-verified. Example below.
-  example: https://justinahiggins614-cmyk.github.io/signature-one-archive/specs.html
-Pattern family technological-singularity-2-0/jobs/… — 1,868 harvested URLs under this path pattern; individually listed in full database, status unverified/shard unless registry-verified. Example below.
-  example: https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/jobs/accessible.html
-Pattern family jah-databases/api/… — 839 harvested URLs under this path pattern; individually listed in full database, status unverified/shard unless registry-verified. Example below.
-  example: https://justinahiggins614-cmyk.github.io/jah-databases/api/v1/record/apexsim-unified-simulator-generator-network/JAH-AXSS-000001
-Pattern family jah-databases/groups/… — 535 harvested URLs under this path pattern; individually listed in full database, status unverified/shard unless registry-verified. Example below.
-  example: https://justinahiggins614-cmyk.github.io/jah-databases/groups/site-jah-calculator/g2-static/
-Pattern family jah-databases/../… — 270 harvested URLs under this path pattern; individually listed in full database, status unverified/shard unless registry-verified. Example below.
-  example: https://justinahiggins614-cmyk.github.io/jah-databases/../../data/archive-toolkit-dynamic-tag-generator/
-Pattern family technological-singularity-2-0/ecosystem/… — 129 harvested URLs under this path pattern; individually listed in full database, status unverified/shard unless registry-verified. Example below.
-  example: https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/ecosystem/accessible.txt
-Pattern family technological-singularity-2-0/shards/… — 100 harvested URLs under this path pattern; individually listed in full database, status unverified/shard unless registry-verified. Example below.
-  example: https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/shards/shard-00/db/advdb-scientific-unit-conversion/
-Pattern family jah-databases/mirrors/… — 52 harvested URLs under this path pattern; individually listed in full database, status unverified/shard unless registry-verified. Example below.
-  example: https://justinahiggins614-cmyk.github.io/jah-databases/mirrors/library/\
-Pattern family technological-singularity-2-0/qa/… — 51 harvested URLs under this path pattern; individually listed in full database, status unverified/shard unless registry-verified. Example below.
-  example: https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/qa/accessible.html
-Pattern family signature-math/v2/… — 35 harvested URLs under this path pattern; individually listed in full database, status unverified/shard unless registry-verified. Example below.
-  example: https://justinahiggins614-cmyk.github.io/signature-math/v2/accessible.html
-Pattern family jah-dictionary/az/… — 25 harvested URLs under this path pattern; individually listed in full database, status unverified/shard unless registry-verified. Example below.
-  example: https://justinahiggins614-cmyk.github.io/jah-dictionary/az/0.html
-Pattern family cyber-patent-catalog/catalog.html/… — 25 harvested URLs under this path pattern; individually listed in full database, status unverified/shard unless registry-verified. Example below.
-  example: https://justinahiggins614-cmyk.github.io/cyber-patent-catalog/catalog.html
-Pattern family signature-ai-song-maker/songs.html/… — 24 harvested URLs under this path pattern; individually listed in full database, status unverified/shard unless registry-verified. Example below.
-  example: https://justinahiggins614-cmyk.github.io/signature-ai-song-maker/songs.html?song=JAH-SONG-0000001
-Pattern family signature-cookbook/archive.html/… — 24 harvested URLs under this path pattern; individually listed in full database, status unverified/shard unless registry-verified. Example below.
-  example: https://justinahiggins614-cmyk.github.io/signature-cookbook/archive.html?recipe=JAH-RECIPE-000001

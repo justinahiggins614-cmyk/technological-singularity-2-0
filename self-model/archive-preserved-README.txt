@@ -1,0 +1,1 @@
+Prior preserved: AI Brain site unchanged (brain dots stay), classics locked, AI Archives snapshot 2026-12-28 referenced. Body dots only new self-model site. Rollback: delete package / revert publish commit.
