@@ -1,0 +1,145 @@
+{
+ "name": "Signature Knowledge Libraries — Proverbs Signature Database 2.0",
+ "author": "Anonymous of Peace",
+ "free": "Free to use. No payment needed.",
+ "updated": "2026-12-28",
+ "honest": "Public-domain / open metadata only. No paywall text, no private data. Every Signature record pairs its official record with provenance. Domain plan is a plan only — no domain purchased. Expandable: append records, never reduce. Local/static DB AI runs now; cloud database AI NOT deployed.",
+ "database": "knowledge-proverbs-signature-2-0",
+ "edition": "signature",
+ "form": "2.0",
+ "expandable": true,
+ "generator": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/knowledge-libraries/generator.html",
+ "generator_note": "Generator is an independent linked thing (own normal+2.0+phone+database forms), not buried in this database.",
+ "section": "knowledge-libraries",
+ "group": "proverbs",
+ "records": [
+  {
+   "id": "KL-05-0001-SIG",
+   "title": "A stitch in time saves nine.",
+   "category": "Proverbs",
+   "summary": "Fix a small problem early before it grows. Signature edition: original reorganization for study and AI retrieval — same identified work/fact as the paired official record, with citation maker formats, cross-reference keys, and provenance preserved. Not a copy of any paywalled text.",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/knowledge-libraries/",
+   "source": " | Signature original descriptor/organization; underlying official record license: Public domain; traditional sayings | pair KL-05-0001"
+  },
+  {
+   "id": "KL-05-0002-SIG",
+   "title": "Actions speak louder than words.",
+   "category": "Proverbs",
+   "summary": "What people do matters more than what they say. Signature edition: original reorganization for study and AI retrieval — same identified work/fact as the paired official record, with citation maker formats, cross-reference keys, and provenance preserved. Not a copy of any paywalled text.",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/knowledge-libraries/",
+   "source": " | Signature original descriptor/organization; underlying official record license: Public domain; traditional sayings | pair KL-05-0002"
+  },
+  {
+   "id": "KL-05-0003-SIG",
+   "title": "Better late than never.",
+   "category": "Proverbs",
+   "summary": "Arriving or acting late is better than not at all. Signature edition: original reorganization for study and AI retrieval — same identified work/fact as the paired official record, with citation maker formats, cross-reference keys, and provenance preserved. Not a copy of any paywalled text.",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/knowledge-libraries/",
+   "source": " | Signature original descriptor/organization; underlying official record license: Public domain; traditional sayings | pair KL-05-0003"
+  },
+  {
+   "id": "KL-05-0004-SIG",
+   "title": "Don't count your chickens before they hatch.",
+   "category": "Proverbs",
+   "summary": "Do not assume success before it happens. Signature edition: original reorganization for study and AI retrieval — same identified work/fact as the paired official record, with citation maker formats, cross-reference keys, and provenance preserved. Not a copy of any paywalled text.",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/knowledge-libraries/",
+   "source": " | Signature original descriptor/organization; underlying official record license: Public domain; traditional sayings | pair KL-05-0004"
+  },
+  {
+   "id": "KL-05-0005-SIG",
+   "title": "Every cloud has a silver lining.",
+   "category": "Proverbs",
+   "summary": "Hard situations contain some hopeful aspect. Signature edition: original reorganization for study and AI retrieval — same identified work/fact as the paired official record, with citation maker formats, cross-reference keys, and provenance preserved. Not a copy of any paywalled text.",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/knowledge-libraries/",
+   "source": " | Signature original descriptor/organization; underlying official record license: Public domain; traditional sayings | pair KL-05-0005"
+  },
+  {
+   "id": "KL-05-0006-SIG",
+   "title": "Honesty is the best policy.",
+   "category": "Proverbs",
+   "summary": "Telling the truth is the wisest course. Signature edition: original reorganization for study and AI retrieval — same identified work/fact as the paired official record, with citation maker formats, cross-reference keys, and provenance preserved. Not a copy of any paywalled text.",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/knowledge-libraries/",
+   "source": " | Signature original descriptor/organization; underlying official record license: Public domain; traditional sayings | pair KL-05-0006"
+  },
+  {
+   "id": "KL-05-0007-SIG",
+   "title": "Knowledge is power.",
+   "category": "Proverbs",
+   "summary": "Understanding gives capability and advantage. Signature edition: original reorganization for study and AI retrieval — same identified work/fact as the paired official record, with citation maker formats, cross-reference keys, and provenance preserved. Not a copy of any paywalled text.",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/knowledge-libraries/",
+   "source": " | Signature original descriptor/organization; underlying official record license: Public domain; traditional sayings | pair KL-05-0007"
+  },
+  {
+   "id": "KL-05-0008-SIG",
+   "title": "Look before you leap.",
+   "category": "Proverbs",
+   "summary": "Consider consequences before acting. Signature edition: original reorganization for study and AI retrieval — same identified work/fact as the paired official record, with citation maker formats, cross-reference keys, and provenance preserved. Not a copy of any paywalled text.",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/knowledge-libraries/",
+   "source": " | Signature original descriptor/organization; underlying official record license: Public domain; traditional sayings | pair KL-05-0008"
+  },
+  {
+   "id": "KL-05-0009-SIG",
+   "title": "Necessity is the mother of invention.",
+   "category": "Proverbs",
+   "summary": "Need drives people to create solutions. Signature edition: original reorganization for study and AI retrieval — same identified work/fact as the paired official record, with citation maker formats, cross-reference keys, and provenance preserved. Not a copy of any paywalled text.",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/knowledge-libraries/",
+   "source": " | Signature original descriptor/organization; underlying official record license: Public domain; traditional sayings | pair KL-05-0009"
+  },
+  {
+   "id": "KL-05-0010-SIG",
+   "title": "Practice makes perfect.",
+   "category": "Proverbs",
+   "summary": "Repeated effort builds skill. Signature edition: original reorganization for study and AI retrieval — same identified work/fact as the paired official record, with citation maker formats, cross-reference keys, and provenance preserved. Not a copy of any paywalled text.",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/knowledge-libraries/",
+   "source": " | Signature original descriptor/organization; underlying official record license: Public domain; traditional sayings | pair KL-05-0010"
+  },
+  {
+   "id": "KL-05-0011-SIG",
+   "title": "The early bird catches the worm.",
+   "category": "Proverbs",
+   "summary": "Those who start early gain advantage. Signature edition: original reorganization for study and AI retrieval — same identified work/fact as the paired official record, with citation maker formats, cross-reference keys, and provenance preserved. Not a copy of any paywalled text.",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/knowledge-libraries/",
+   "source": " | Signature original descriptor/organization; underlying official record license: Public domain; traditional sayings | pair KL-05-0011"
+  },
+  {
+   "id": "KL-05-0012-SIG",
+   "title": "Time is money.",
+   "category": "Proverbs",
+   "summary": "Time is a valuable resource; do not waste it. Signature edition: original reorganization for study and AI retrieval — same identified work/fact as the paired official record, with citation maker formats, cross-reference keys, and provenance preserved. Not a copy of any paywalled text.",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/knowledge-libraries/",
+   "source": " | Signature original descriptor/organization; underlying official record license: Public domain; traditional sayings | pair KL-05-0012"
+  },
+  {
+   "id": "KL-05-0013-SIG",
+   "title": "Two heads are better than one.",
+   "category": "Proverbs",
+   "summary": "Collaboration improves problem-solving. Signature edition: original reorganization for study and AI retrieval — same identified work/fact as the paired official record, with citation maker formats, cross-reference keys, and provenance preserved. Not a copy of any paywalled text.",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/knowledge-libraries/",
+   "source": " | Signature original descriptor/organization; underlying official record license: Public domain; traditional sayings | pair KL-05-0013"
+  },
+  {
+   "id": "KL-05-0014-SIG",
+   "title": "Where there's a will, there's a way.",
+   "category": "Proverbs",
+   "summary": "Determination finds a path through obstacles. Signature edition: original reorganization for study and AI retrieval — same identified work/fact as the paired official record, with citation maker formats, cross-reference keys, and provenance preserved. Not a copy of any paywalled text.",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/knowledge-libraries/",
+   "source": " | Signature original descriptor/organization; underlying official record license: Public domain; traditional sayings | pair KL-05-0014"
+  },
+  {
+   "id": "KL-05-0015-SIG",
+   "title": "You can't judge a book by its cover.",
+   "category": "Proverbs",
+   "summary": "Do not judge by outward appearance alone. Signature edition: original reorganization for study and AI retrieval — same identified work/fact as the paired official record, with citation maker formats, cross-reference keys, and provenance preserved. Not a copy of any paywalled text.",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/knowledge-libraries/",
+   "source": " | Signature original descriptor/organization; underlying official record license: Public domain; traditional sayings | pair KL-05-0015"
+  },
+  {
+   "id": "KL-05-0016-SIG",
+   "title": "A journey of a thousand miles begins with a single step.",
+   "category": "Proverbs",
+   "summary": "Large undertakings start with one small action. Signature edition: original reorganization for study and AI retrieval — same identified work/fact as the paired official record, with citation maker formats, cross-reference keys, and provenance preserved. Not a copy of any paywalled text.",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/knowledge-libraries/",
+   "source": " | Signature original descriptor/organization; underlying official record license: Public domain; traditional sayings | pair KL-05-0016"
+  }
+ ]
+}

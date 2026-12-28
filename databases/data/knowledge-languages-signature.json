@@ -1,0 +1,145 @@
+{
+ "name": "Signature Knowledge Libraries — Languages Signature Database (normal)",
+ "author": "Anonymous of Peace",
+ "free": "Free to use. No payment needed.",
+ "updated": "2026-12-28",
+ "honest": "Public-domain / open metadata only. No paywall text, no private data. Every Signature record pairs its official record with provenance. Domain plan is a plan only — no domain purchased. Expandable: append records, never reduce. Local/static DB AI runs now; cloud database AI NOT deployed.",
+ "database": "knowledge-languages-signature",
+ "edition": "signature",
+ "form": "normal",
+ "expandable": true,
+ "generator": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/knowledge-libraries/generator.html",
+ "generator_note": "Generator is an independent linked thing (own normal+2.0+phone+database forms), not buried in this database.",
+ "section": "knowledge-libraries",
+ "group": "languages",
+ "records": [
+  {
+   "id": "KL-21-0001-SIG",
+   "title": "English",
+   "category": "Languages",
+   "summary": "Germanic language; Latin script; global lingua franca. Signature edition: original reorganization for study and AI retrieval — same identified work/fact as the paired official record, with citation maker formats, cross-reference keys, and provenance preserved. Not a copy of any paywalled text.",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/knowledge-libraries/",
+   "source": " | Signature original descriptor/organization; underlying official record license: CC BY 4.0 (Glottolog); descriptors original | pair KL-21-0001"
+  },
+  {
+   "id": "KL-21-0002-SIG",
+   "title": "Spanish",
+   "category": "Languages",
+   "summary": "Romance language; Latin script; official in Spain and much of Latin America. Signature edition: original reorganization for study and AI retrieval — same identified work/fact as the paired official record, with citation maker formats, cross-reference keys, and provenance preserved. Not a copy of any paywalled text.",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/knowledge-libraries/",
+   "source": " | Signature original descriptor/organization; underlying official record license: CC BY 4.0 (Glottolog); descriptors original | pair KL-21-0002"
+  },
+  {
+   "id": "KL-21-0003-SIG",
+   "title": "Mandarin Chinese",
+   "category": "Languages",
+   "summary": "Sinitic language; Chinese characters; most spoken native language. Signature edition: original reorganization for study and AI retrieval — same identified work/fact as the paired official record, with citation maker formats, cross-reference keys, and provenance preserved. Not a copy of any paywalled text.",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/knowledge-libraries/",
+   "source": " | Signature original descriptor/organization; underlying official record license: CC BY 4.0 (Glottolog); descriptors original | pair KL-21-0003"
+  },
+  {
+   "id": "KL-21-0004-SIG",
+   "title": "Hindi",
+   "category": "Languages",
+   "summary": "Indo-Aryan language; Devanagari script; widely spoken in India. Signature edition: original reorganization for study and AI retrieval — same identified work/fact as the paired official record, with citation maker formats, cross-reference keys, and provenance preserved. Not a copy of any paywalled text.",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/knowledge-libraries/",
+   "source": " | Signature original descriptor/organization; underlying official record license: CC BY 4.0 (Glottolog); descriptors original | pair KL-21-0004"
+  },
+  {
+   "id": "KL-21-0005-SIG",
+   "title": "Arabic",
+   "category": "Languages",
+   "summary": "Semitic language; Arabic script; official across North Africa and West Asia. Signature edition: original reorganization for study and AI retrieval — same identified work/fact as the paired official record, with citation maker formats, cross-reference keys, and provenance preserved. Not a copy of any paywalled text.",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/knowledge-libraries/",
+   "source": " | Signature original descriptor/organization; underlying official record license: CC BY 4.0 (Glottolog); descriptors original | pair KL-21-0005"
+  },
+  {
+   "id": "KL-21-0006-SIG",
+   "title": "French",
+   "category": "Languages",
+   "summary": "Romance language; Latin script; official in France and many other countries. Signature edition: original reorganization for study and AI retrieval — same identified work/fact as the paired official record, with citation maker formats, cross-reference keys, and provenance preserved. Not a copy of any paywalled text.",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/knowledge-libraries/",
+   "source": " | Signature original descriptor/organization; underlying official record license: CC BY 4.0 (Glottolog); descriptors original | pair KL-21-0006"
+  },
+  {
+   "id": "KL-21-0007-SIG",
+   "title": "Bengali",
+   "category": "Languages",
+   "summary": "Indo-Aryan language; Bengali script; spoken in Bangladesh and West Bengal. Signature edition: original reorganization for study and AI retrieval — same identified work/fact as the paired official record, with citation maker formats, cross-reference keys, and provenance preserved. Not a copy of any paywalled text.",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/knowledge-libraries/",
+   "source": " | Signature original descriptor/organization; underlying official record license: CC BY 4.0 (Glottolog); descriptors original | pair KL-21-0007"
+  },
+  {
+   "id": "KL-21-0008-SIG",
+   "title": "Portuguese",
+   "category": "Languages",
+   "summary": "Romance language; Latin script; official in Portugal and Brazil. Signature edition: original reorganization for study and AI retrieval — same identified work/fact as the paired official record, with citation maker formats, cross-reference keys, and provenance preserved. Not a copy of any paywalled text.",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/knowledge-libraries/",
+   "source": " | Signature original descriptor/organization; underlying official record license: CC BY 4.0 (Glottolog); descriptors original | pair KL-21-0008"
+  },
+  {
+   "id": "KL-21-0009-SIG",
+   "title": "Russian",
+   "category": "Languages",
+   "summary": "Slavic language; Cyrillic script; widely spoken across Eurasia. Signature edition: original reorganization for study and AI retrieval — same identified work/fact as the paired official record, with citation maker formats, cross-reference keys, and provenance preserved. Not a copy of any paywalled text.",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/knowledge-libraries/",
+   "source": " | Signature original descriptor/organization; underlying official record license: CC BY 4.0 (Glottolog); descriptors original | pair KL-21-0009"
+  },
+  {
+   "id": "KL-21-0010-SIG",
+   "title": "Urdu",
+   "category": "Languages",
+   "summary": "Indo-Aryan language; Perso-Arabic script; national language of Pakistan. Signature edition: original reorganization for study and AI retrieval — same identified work/fact as the paired official record, with citation maker formats, cross-reference keys, and provenance preserved. Not a copy of any paywalled text.",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/knowledge-libraries/",
+   "source": " | Signature original descriptor/organization; underlying official record license: CC BY 4.0 (Glottolog); descriptors original | pair KL-21-0010"
+  },
+  {
+   "id": "KL-21-0011-SIG",
+   "title": "Indonesian",
+   "category": "Languages",
+   "summary": "Austronesian language; Latin script; official language of Indonesia. Signature edition: original reorganization for study and AI retrieval — same identified work/fact as the paired official record, with citation maker formats, cross-reference keys, and provenance preserved. Not a copy of any paywalled text.",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/knowledge-libraries/",
+   "source": " | Signature original descriptor/organization; underlying official record license: CC BY 4.0 (Glottolog); descriptors original | pair KL-21-0011"
+  },
+  {
+   "id": "KL-21-0012-SIG",
+   "title": "German",
+   "category": "Languages",
+   "summary": "Germanic language; Latin script; official in Germany, Austria, Switzerland. Signature edition: original reorganization for study and AI retrieval — same identified work/fact as the paired official record, with citation maker formats, cross-reference keys, and provenance preserved. Not a copy of any paywalled text.",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/knowledge-libraries/",
+   "source": " | Signature original descriptor/organization; underlying official record license: CC BY 4.0 (Glottolog); descriptors original | pair KL-21-0012"
+  },
+  {
+   "id": "KL-21-0013-SIG",
+   "title": "Japanese",
+   "category": "Languages",
+   "summary": "Japonic language; kanji and kana scripts; official in Japan. Signature edition: original reorganization for study and AI retrieval — same identified work/fact as the paired official record, with citation maker formats, cross-reference keys, and provenance preserved. Not a copy of any paywalled text.",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/knowledge-libraries/",
+   "source": " | Signature original descriptor/organization; underlying official record license: CC BY 4.0 (Glottolog); descriptors original | pair KL-21-0013"
+  },
+  {
+   "id": "KL-21-0014-SIG",
+   "title": "Swahili",
+   "category": "Languages",
+   "summary": "Bantu language; Latin script; lingua franca of East Africa. Signature edition: original reorganization for study and AI retrieval — same identified work/fact as the paired official record, with citation maker formats, cross-reference keys, and provenance preserved. Not a copy of any paywalled text.",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/knowledge-libraries/",
+   "source": " | Signature original descriptor/organization; underlying official record license: CC BY 4.0 (Glottolog); descriptors original | pair KL-21-0014"
+  },
+  {
+   "id": "KL-21-0015-SIG",
+   "title": "Italian",
+   "category": "Languages",
+   "summary": "Romance language; Latin script; official in Italy. Signature edition: original reorganization for study and AI retrieval — same identified work/fact as the paired official record, with citation maker formats, cross-reference keys, and provenance preserved. Not a copy of any paywalled text.",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/knowledge-libraries/",
+   "source": " | Signature original descriptor/organization; underlying official record license: CC BY 4.0 (Glottolog); descriptors original | pair KL-21-0015"
+  },
+  {
+   "id": "KL-21-0016-SIG",
+   "title": "Korean",
+   "category": "Languages",
+   "summary": "Koreanic language; Hangul script; official in North and South Korea. Signature edition: original reorganization for study and AI retrieval — same identified work/fact as the paired official record, with citation maker formats, cross-reference keys, and provenance preserved. Not a copy of any paywalled text.",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/knowledge-libraries/",
+   "source": " | Signature original descriptor/organization; underlying official record license: CC BY 4.0 (Glottolog); descriptors original | pair KL-21-0016"
+  }
+ ]
+}

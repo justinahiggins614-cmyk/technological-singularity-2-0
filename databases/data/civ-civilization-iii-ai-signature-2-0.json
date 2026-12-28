@@ -1,0 +1,97 @@
+{
+ "name": "Civilization Future Tech — Civilization III · Ai Signature Database 2.0",
+ "author": "Anonymous of Peace",
+ "free": "Free to use. No payment needed.",
+ "updated": "2026-12-28",
+ "honest": "SPECULATIVE design studies, GENERATED from 110 hand-written field concepts scaled across civs — not harvested fact, not proven buildable. Kardashev III is the classic scale; IV/V are proposed extensions. No weapons/defense-defeat/pathogen/toxin/explosive/ballistics/gene-drive content. Expandable: append records, never reduce. Local/static DB AI runs now; cloud database AI NOT deployed.",
+ "database": "civ-civilization-iii-ai-signature-2-0",
+ "edition": "signature",
+ "form": "2.0",
+ "expandable": true,
+ "generator": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/civ-future-tech/generator.html",
+ "generator_note": "Generator is an independent linked thing (own normal+2.0+phone+database forms), not buried in this database.",
+ "section": "civ-future-tech",
+ "group": "civilization-iii-ai",
+ "records": [
+  {
+   "id": "CIV3-AI-01",
+   "title": "Aligned General AI Governance — Civilization III (Galactic)",
+   "category": "Civilization III · Ai",
+   "summary": "At Civilization III scale (Galactic, galactic (10^4-10^5 light-years)), aI systems with verifiable goals and oversight. Sized for 10^15-10^18 sophonts / habitats (speculative) with an order-of-magnitude power context of 1e+36 W (Kardashev Type III (galactic energy scale, ~10^36 W order-of-magnitude in the classic framing)). Problems: Alignment is unsolved; no proven method; Scale problem: coordination across galactic (10^4-10^5 light-years) — light-speed delay forbids real-time central control.; Evidence problem: no observed example exists; every number here is a model assumption, not a measurement.; Safety/governance problem: failure or misuse at this scale harms many people; bounded design, audit, and shutdown are required. Solve attempts: simulator; calculator; spec; replacement Worked example: {'demand': 1e+18, 'unit': 'tasks/s', 'efficiency': 0.4, 'required_capacity': 2.5e+18, 'waste_or_loss': 1.5e+18, 'note': 'Illustrative arithmetic only. Demand = field base x civ scale factor (x10^10 per civ step in this model) x index. Not a measurement or forecast.'}",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/civ-future-tech/",
+   "source": "Speculative design study, GENERATED. SPECULATIVE / DESIGN STUDY. Classic Kardashev III. Still speculative: no observed example. Kardashev framing is an energy-scale thought experiment, not evidence."
+  },
+  {
+   "id": "CIV3-AI-02",
+   "title": "AI Scientific Discovery Engines — Civilization III (Galactic)",
+   "category": "Civilization III · Ai",
+   "summary": "At Civilization III scale (Galactic, galactic (10^4-10^5 light-years)), aI proposing + testing hypotheses with labs. Sized for 10^15-10^18 sophonts / habitats (speculative) with an order-of-magnitude power context of 1e+36 W (Kardashev Type III (galactic energy scale, ~10^36 W order-of-magnitude in the classic framing)). Problems: False discovery, reproducibility; Scale problem: coordination across galactic (10^4-10^5 light-years) — light-speed delay forbids real-time central control.; Evidence problem: no observed example exists; every number here is a model assumption, not a measurement.; Safety/governance problem: failure or misuse at this scale harms many people; bounded design, audit, and shutdown are required. Solve attempts: simulator; calculator; spec; replacement Worked example: {'demand': 2e+18, 'unit': 'tasks/s', 'efficiency': 0.45, 'required_capacity': 4.444444444444444e+18, 'waste_or_loss': 2.444444444444444e+18, 'note': 'Illustrative arithmetic only. Demand = field base x civ scale factor (x10^10 per civ step in this model) x index. Not a measurement or forecast.'}",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/civ-future-tech/",
+   "source": "Speculative design study, GENERATED. SPECULATIVE / DESIGN STUDY. Classic Kardashev III. Still speculative: no observed example. Kardashev framing is an energy-scale thought experiment, not evidence."
+  },
+  {
+   "id": "CIV3-AI-03",
+   "title": "Personal AI Companions (Private) — Civilization III (Galactic)",
+   "category": "Civilization III · Ai",
+   "summary": "At Civilization III scale (Galactic, galactic (10^4-10^5 light-years)), on-device AI that never leaks user data. Sized for 10^15-10^18 sophonts / habitats (speculative) with an order-of-magnitude power context of 1e+36 W (Kardashev Type III (galactic energy scale, ~10^36 W order-of-magnitude in the classic framing)). Problems: Cloud dependence vs capability; Scale problem: coordination across galactic (10^4-10^5 light-years) — light-speed delay forbids real-time central control.; Evidence problem: no observed example exists; every number here is a model assumption, not a measurement.; Safety/governance problem: failure or misuse at this scale harms many people; bounded design, audit, and shutdown are required. Solve attempts: simulator; calculator; spec; replacement Worked example: {'demand': 3e+18, 'unit': 'tasks/s', 'efficiency': 0.5, 'required_capacity': 6e+18, 'waste_or_loss': 3e+18, 'note': 'Illustrative arithmetic only. Demand = field base x civ scale factor (x10^10 per civ step in this model) x index. Not a measurement or forecast.'}",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/civ-future-tech/",
+   "source": "Speculative design study, GENERATED. SPECULATIVE / DESIGN STUDY. Classic Kardashev III. Still speculative: no observed example. Kardashev framing is an energy-scale thought experiment, not evidence."
+  },
+  {
+   "id": "CIV3-AI-04",
+   "title": "AI Habitat Safety Monitors — Civilization III (Galactic)",
+   "category": "Civilization III · Ai",
+   "summary": "At Civilization III scale (Galactic, galactic (10^4-10^5 light-years)), aI watching life-support/energy for faults. Sized for 10^15-10^18 sophonts / habitats (speculative) with an order-of-magnitude power context of 1e+36 W (Kardashev Type III (galactic energy scale, ~10^36 W order-of-magnitude in the classic framing)). Problems: False alarms vs missed faults; Scale problem: coordination across galactic (10^4-10^5 light-years) — light-speed delay forbids real-time central control.; Evidence problem: no observed example exists; every number here is a model assumption, not a measurement.; Safety/governance problem: failure or misuse at this scale harms many people; bounded design, audit, and shutdown are required. Solve attempts: simulator; calculator; spec; replacement Worked example: {'demand': 4e+18, 'unit': 'tasks/s', 'efficiency': 0.55, 'required_capacity': 7.272727272727272e+18, 'waste_or_loss': 3.2727272727272724e+18, 'note': 'Illustrative arithmetic only. Demand = field base x civ scale factor (x10^10 per civ step in this model) x index. Not a measurement or forecast.'}",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/civ-future-tech/",
+   "source": "Speculative design study, GENERATED. SPECULATIVE / DESIGN STUDY. Classic Kardashev III. Still speculative: no observed example. Kardashev framing is an energy-scale thought experiment, not evidence."
+  },
+  {
+   "id": "CIV3-AI-05",
+   "title": "Multi-Agent Civilization Coordination — Civilization III (Galactic)",
+   "category": "Civilization III · Ai",
+   "summary": "At Civilization III scale (Galactic, galactic (10^4-10^5 light-years)), many AIs coordinating logistics fairly. Sized for 10^15-10^18 sophonts / habitats (speculative) with an order-of-magnitude power context of 1e+36 W (Kardashev Type III (galactic energy scale, ~10^36 W order-of-magnitude in the classic framing)). Problems: Emergent collusion, priority conflicts; Scale problem: coordination across galactic (10^4-10^5 light-years) — light-speed delay forbids real-time central control.; Evidence problem: no observed example exists; every number here is a model assumption, not a measurement.; Safety/governance problem: failure or misuse at this scale harms many people; bounded design, audit, and shutdown are required. Solve attempts: simulator; calculator; spec; replacement Worked example: {'demand': 5e+18, 'unit': 'tasks/s', 'efficiency': 0.6, 'required_capacity': 8.333333333333334e+18, 'waste_or_loss': 3.333333333333334e+18, 'note': 'Illustrative arithmetic only. Demand = field base x civ scale factor (x10^10 per civ step in this model) x index. Not a measurement or forecast.'}",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/civ-future-tech/",
+   "source": "Speculative design study, GENERATED. SPECULATIVE / DESIGN STUDY. Classic Kardashev III. Still speculative: no observed example. Kardashev framing is an energy-scale thought experiment, not evidence."
+  },
+  {
+   "id": "CIV3-AI-06",
+   "title": "AI Translation Across Species/Cultures — Civilization III (Galactic)",
+   "category": "Civilization III · Ai",
+   "summary": "At Civilization III scale (Galactic, galactic (10^4-10^5 light-years)), translation incl. possible non-human communication. Sized for 10^15-10^18 sophonts / habitats (speculative) with an order-of-magnitude power context of 1e+36 W (Kardashev Type III (galactic energy scale, ~10^36 W order-of-magnitude in the classic framing)). Problems: No confirmed alien language exists; Scale problem: coordination across galactic (10^4-10^5 light-years) — light-speed delay forbids real-time central control.; Evidence problem: no observed example exists; every number here is a model assumption, not a measurement.; Safety/governance problem: failure or misuse at this scale harms many people; bounded design, audit, and shutdown are required. Solve attempts: simulator; calculator; spec; replacement Worked example: {'demand': 6e+18, 'unit': 'tasks/s', 'efficiency': 0.65, 'required_capacity': 9.23076923076923e+18, 'waste_or_loss': 3.23076923076923e+18, 'note': 'Illustrative arithmetic only. Demand = field base x civ scale factor (x10^10 per civ step in this model) x index. Not a measurement or forecast.'}",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/civ-future-tech/",
+   "source": "Speculative design study, GENERATED. SPECULATIVE / DESIGN STUDY. Classic Kardashev III. Still speculative: no observed example. Kardashev framing is an energy-scale thought experiment, not evidence."
+  },
+  {
+   "id": "CIV3-AI-07",
+   "title": "Formal Verification of AI Decisions — Civilization III (Galactic)",
+   "category": "Civilization III · Ai",
+   "summary": "At Civilization III scale (Galactic, galactic (10^4-10^5 light-years)), proofs that AI actions stay within bounds. Sized for 10^15-10^18 sophonts / habitats (speculative) with an order-of-magnitude power context of 1e+36 W (Kardashev Type III (galactic energy scale, ~10^36 W order-of-magnitude in the classic framing)). Problems: Specification incompleteness; Scale problem: coordination across galactic (10^4-10^5 light-years) — light-speed delay forbids real-time central control.; Evidence problem: no observed example exists; every number here is a model assumption, not a measurement.; Safety/governance problem: failure or misuse at this scale harms many people; bounded design, audit, and shutdown are required. Solve attempts: simulator; calculator; spec; replacement Worked example: {'demand': 7e+18, 'unit': 'tasks/s', 'efficiency': 0.7, 'required_capacity': 1e+19, 'waste_or_loss': 3e+18, 'note': 'Illustrative arithmetic only. Demand = field base x civ scale factor (x10^10 per civ step in this model) x index. Not a measurement or forecast.'}",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/civ-future-tech/",
+   "source": "Speculative design study, GENERATED. SPECULATIVE / DESIGN STUDY. Classic Kardashev III. Still speculative: no observed example. Kardashev framing is an energy-scale thought experiment, not evidence."
+  },
+  {
+   "id": "CIV3-AI-08",
+   "title": "AI Memory & Identity Continuity — Civilization III (Galactic)",
+   "category": "Civilization III · Ai",
+   "summary": "At Civilization III scale (Galactic, galactic (10^4-10^5 light-years)), long-lived AI identity across centuries. Sized for 10^15-10^18 sophonts / habitats (speculative) with an order-of-magnitude power context of 1e+36 W (Kardashev Type III (galactic energy scale, ~10^36 W order-of-magnitude in the classic framing)). Problems: Drift, copying, rights questions; Scale problem: coordination across galactic (10^4-10^5 light-years) — light-speed delay forbids real-time central control.; Evidence problem: no observed example exists; every number here is a model assumption, not a measurement.; Safety/governance problem: failure or misuse at this scale harms many people; bounded design, audit, and shutdown are required. Solve attempts: simulator; calculator; spec; replacement Worked example: {'demand': 8e+18, 'unit': 'tasks/s', 'efficiency': 0.75, 'required_capacity': 1.0666666666666666e+19, 'waste_or_loss': 2.666666666666666e+18, 'note': 'Illustrative arithmetic only. Demand = field base x civ scale factor (x10^10 per civ step in this model) x index. Not a measurement or forecast.'}",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/civ-future-tech/",
+   "source": "Speculative design study, GENERATED. SPECULATIVE / DESIGN STUDY. Classic Kardashev III. Still speculative: no observed example. Kardashev framing is an energy-scale thought experiment, not evidence."
+  },
+  {
+   "id": "CIV3-AI-09",
+   "title": "Human-AI Education Systems — Civilization III (Galactic)",
+   "category": "Civilization III · Ai",
+   "summary": "At Civilization III scale (Galactic, galactic (10^4-10^5 light-years)), tutoring adapted to each learner for life. Sized for 10^15-10^18 sophonts / habitats (speculative) with an order-of-magnitude power context of 1e+36 W (Kardashev Type III (galactic energy scale, ~10^36 W order-of-magnitude in the classic framing)). Problems: Dependency, misinformation; Scale problem: coordination across galactic (10^4-10^5 light-years) — light-speed delay forbids real-time central control.; Evidence problem: no observed example exists; every number here is a model assumption, not a measurement.; Safety/governance problem: failure or misuse at this scale harms many people; bounded design, audit, and shutdown are required. Solve attempts: simulator; calculator; spec; replacement Worked example: {'demand': 9e+18, 'unit': 'tasks/s', 'efficiency': 0.8, 'required_capacity': 1.125e+19, 'waste_or_loss': 2.25e+18, 'note': 'Illustrative arithmetic only. Demand = field base x civ scale factor (x10^10 per civ step in this model) x index. Not a measurement or forecast.'}",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/civ-future-tech/",
+   "source": "Speculative design study, GENERATED. SPECULATIVE / DESIGN STUDY. Classic Kardashev III. Still speculative: no observed example. Kardashev framing is an energy-scale thought experiment, not evidence."
+  },
+  {
+   "id": "CIV3-AI-10",
+   "title": "AI Shutdown & Recovery Standards — Civilization III (Galactic)",
+   "category": "Civilization III · Ai",
+   "summary": "At Civilization III scale (Galactic, galactic (10^4-10^5 light-years)), safe stop/restart without harming dependents. Sized for 10^15-10^18 sophonts / habitats (speculative) with an order-of-magnitude power context of 1e+36 W (Kardashev Type III (galactic energy scale, ~10^36 W order-of-magnitude in the classic framing)). Problems: Dependents may rely on AI for life support; Scale problem: coordination across galactic (10^4-10^5 light-years) — light-speed delay forbids real-time central control.; Evidence problem: no observed example exists; every number here is a model assumption, not a measurement.; Safety/governance problem: failure or misuse at this scale harms many people; bounded design, audit, and shutdown are required. Solve attempts: simulator; calculator; spec; replacement Worked example: {'demand': 1e+19, 'unit': 'tasks/s', 'efficiency': 0.85, 'required_capacity': 1.1764705882352941e+19, 'waste_or_loss': 1.764705882352941e+18, 'note': 'Illustrative arithmetic only. Demand = field base x civ scale factor (x10^10 per civ step in this model) x index. Not a measurement or forecast.'}",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/civ-future-tech/",
+   "source": "Speculative design study, GENERATED. SPECULATIVE / DESIGN STUDY. Classic Kardashev III. Still speculative: no observed example. Kardashev framing is an energy-scale thought experiment, not evidence."
+  }
+ ]
+}

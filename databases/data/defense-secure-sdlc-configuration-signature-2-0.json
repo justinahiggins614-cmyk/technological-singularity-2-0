@@ -1,0 +1,65 @@
+{
+ "name": "Defense-Grade AI Hardening — Secure SDLC & Configuration Signature Database 2.0",
+ "author": "Anonymous of Peace",
+ "free": "Free to use. No payment needed.",
+ "updated": "2026-12-28",
+ "honest": "DEFENSIVE ONLY: hardening your own legitimate/legal systems. No defeating military/defense systems, no offensive capability. Controls are guidance + runnable local checks, not a certification. Expandable: append records, never reduce. Local/static DB AI runs now; cloud database AI NOT deployed.",
+ "database": "defense-secure-sdlc-configuration-signature-2-0",
+ "edition": "signature",
+ "form": "2.0",
+ "expandable": true,
+ "generator": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/defense-grade-ai/generator.html",
+ "generator_note": "Generator is an independent linked thing (own normal+2.0+phone+database forms), not buried in this database.",
+ "section": "defense-grade-ai",
+ "group": "secure-sdlc-configuration",
+ "records": [
+  {
+   "id": "DGA-101",
+   "title": "Secure-by-design defaults: safe config out of box, dangerous features opt-in with warnings",
+   "category": "Secure SDLC & Configuration",
+   "summary": "Implementation: Implement as written; owner assigned; evidence artifact stored with release manifest; fail closed where stated. Verification: Automated check in tools/ where applicable + eval gate + periodic manual review; evidence signed and hash-chained. Priority: P0 Frameworks: {'nist_ai_rmf': 'GOVERN', 'nist_sp_800_53': 'SA-11 / CM-6 / CM-7', 'cisa_zero_trust_pillar': 'Devices', 'owasp_llm_top10_2025': 'LLM03 Supply Chain', 'nsa_csi_area': 'Secure development', 'mitre_atlas': 'Mitigations (defensive mapping, generic)'}",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/defense-grade-ai/",
+   "source": "Defensive hardening only; no defeating military/defense systems"
+  },
+  {
+   "id": "DGA-102",
+   "title": "Hardened baselines (CIS-style), minimal image/services, automatic security updates",
+   "category": "Secure SDLC & Configuration",
+   "summary": "Implementation: Implement as written; owner assigned; evidence artifact stored with release manifest; fail closed where stated. Verification: Automated check in tools/ where applicable + eval gate + periodic manual review; evidence signed and hash-chained. Priority: P0 Frameworks: {'nist_ai_rmf': 'GOVERN', 'nist_sp_800_53': 'SA-11 / CM-6 / CM-7', 'cisa_zero_trust_pillar': 'Devices', 'owasp_llm_top10_2025': 'LLM03 Supply Chain', 'nsa_csi_area': 'Secure development', 'mitre_atlas': 'Mitigations (defensive mapping, generic)'}",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/defense-grade-ai/",
+   "source": "Defensive hardening only; no defeating military/defense systems"
+  },
+  {
+   "id": "DGA-103",
+   "title": "SAST/DAST/dependency/secret scanning in CI; findings triaged with SLA",
+   "category": "Secure SDLC & Configuration",
+   "summary": "Implementation: Implement as written; owner assigned; evidence artifact stored with release manifest; fail closed where stated. Verification: Automated check in tools/ where applicable + eval gate + periodic manual review; evidence signed and hash-chained. Priority: P0 Frameworks: {'nist_ai_rmf': 'GOVERN', 'nist_sp_800_53': 'SA-11 / CM-6 / CM-7', 'cisa_zero_trust_pillar': 'Devices', 'owasp_llm_top10_2025': 'LLM03 Supply Chain', 'nsa_csi_area': 'Secure development', 'mitre_atlas': 'Mitigations (defensive mapping, generic)'}",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/defense-grade-ai/",
+   "source": "Defensive hardening only; no defeating military/defense systems"
+  },
+  {
+   "id": "DGA-104",
+   "title": "Environment separation: dev/test/prod with separate keys and data; no prod data in dev",
+   "category": "Secure SDLC & Configuration",
+   "summary": "Implementation: Implement as written; owner assigned; evidence artifact stored with release manifest; fail closed where stated. Verification: Automated check in tools/ where applicable + eval gate + periodic manual review; evidence signed and hash-chained. Priority: P1 Frameworks: {'nist_ai_rmf': 'GOVERN', 'nist_sp_800_53': 'SA-11 / CM-6 / CM-7', 'cisa_zero_trust_pillar': 'Devices', 'owasp_llm_top10_2025': 'LLM03 Supply Chain', 'nsa_csi_area': 'Secure development', 'mitre_atlas': 'Mitigations (defensive mapping, generic)'}",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/defense-grade-ai/",
+   "source": "Defensive hardening only; no defeating military/defense systems"
+  },
+  {
+   "id": "DGA-105",
+   "title": "Configuration as code, reviewed and signed; drift detection alerts",
+   "category": "Secure SDLC & Configuration",
+   "summary": "Implementation: Implement as written; owner assigned; evidence artifact stored with release manifest; fail closed where stated. Verification: Automated check in tools/ where applicable + eval gate + periodic manual review; evidence signed and hash-chained. Priority: P1 Frameworks: {'nist_ai_rmf': 'GOVERN', 'nist_sp_800_53': 'SA-11 / CM-6 / CM-7', 'cisa_zero_trust_pillar': 'Devices', 'owasp_llm_top10_2025': 'LLM03 Supply Chain', 'nsa_csi_area': 'Secure development', 'mitre_atlas': 'Mitigations (defensive mapping, generic)'}",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/defense-grade-ai/",
+   "source": "Defensive hardening only; no defeating military/defense systems"
+  },
+  {
+   "id": "DGA-106",
+   "title": "Admin interfaces never public-internet exposed without zero-trust access + MFA",
+   "category": "Secure SDLC & Configuration",
+   "summary": "Implementation: Implement as written; owner assigned; evidence artifact stored with release manifest; fail closed where stated. Verification: Automated check in tools/ where applicable + eval gate + periodic manual review; evidence signed and hash-chained. Priority: P1 Frameworks: {'nist_ai_rmf': 'GOVERN', 'nist_sp_800_53': 'SA-11 / CM-6 / CM-7', 'cisa_zero_trust_pillar': 'Devices', 'owasp_llm_top10_2025': 'LLM03 Supply Chain', 'nsa_csi_area': 'Secure development', 'mitre_atlas': 'Mitigations (defensive mapping, generic)'}",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/defense-grade-ai/",
+   "source": "Defensive hardening only; no defeating military/defense systems"
+  }
+ ]
+}

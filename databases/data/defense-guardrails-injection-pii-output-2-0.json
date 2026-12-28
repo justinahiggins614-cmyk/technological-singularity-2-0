@@ -1,0 +1,89 @@
+{
+ "name": "Defense-Grade AI Hardening — Guardrails: Injection, PII, Output Database 2.0",
+ "author": "Anonymous of Peace",
+ "free": "Free to use. No payment needed.",
+ "updated": "2026-12-28",
+ "honest": "DEFENSIVE ONLY: hardening your own legitimate/legal systems. No defeating military/defense systems, no offensive capability. Controls are guidance + runnable local checks, not a certification. Expandable: append records, never reduce. Local/static DB AI runs now; cloud database AI NOT deployed.",
+ "database": "defense-guardrails-injection-pii-output-2-0",
+ "edition": "public",
+ "form": "2.0",
+ "expandable": true,
+ "generator": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/defense-grade-ai/generator.html",
+ "generator_note": "Generator is an independent linked thing (own normal+2.0+phone+database forms), not buried in this database.",
+ "section": "defense-grade-ai",
+ "group": "guardrails-injection-pii-output",
+ "records": [
+  {
+   "id": "DGA-051",
+   "title": "Treat all retrieved/tool/user content as untrusted data, never instructions (indirect injection defense)",
+   "category": "Guardrails: Injection, PII, Output",
+   "summary": "Implementation: Implement as written; owner assigned; evidence artifact stored with release manifest; fail closed where stated. Verification: Automated check in tools/ where applicable + eval gate + periodic manual review; evidence signed and hash-chained. Priority: P0 Frameworks: {'nist_ai_rmf': 'MEASURE', 'nist_sp_800_53': 'SI-10 / AC-4', 'cisa_zero_trust_pillar': 'Applications & Workloads', 'owasp_llm_top10_2025': 'LLM01 Prompt Injection', 'nsa_csi_area': 'Secure operation', 'mitre_atlas': 'Mitigations (defensive mapping, generic)'}",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/defense-grade-ai/",
+   "source": "Defensive hardening only; no defeating military/defense systems"
+  },
+  {
+   "id": "DGA-052",
+   "title": "No secrets in system prompts; authorization enforced in code, not prompt text (OWASP LLM07)",
+   "category": "Guardrails: Injection, PII, Output",
+   "summary": "Implementation: Implement as written; owner assigned; evidence artifact stored with release manifest; fail closed where stated. Verification: Automated check in tools/ where applicable + eval gate + periodic manual review; evidence signed and hash-chained. Priority: P0 Frameworks: {'nist_ai_rmf': 'MEASURE', 'nist_sp_800_53': 'SI-10 / AC-4', 'cisa_zero_trust_pillar': 'Applications & Workloads', 'owasp_llm_top10_2025': 'LLM01 Prompt Injection', 'nsa_csi_area': 'Secure operation', 'mitre_atlas': 'Mitigations (defensive mapping, generic)'}",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/defense-grade-ai/",
+   "source": "Defensive hardening only; no defeating military/defense systems"
+  },
+  {
+   "id": "DGA-053",
+   "title": "Input screening tier: deterministic checks, then classifier, then human review for high risk",
+   "category": "Guardrails: Injection, PII, Output",
+   "summary": "Implementation: Implement as written; owner assigned; evidence artifact stored with release manifest; fail closed where stated. Verification: Automated check in tools/ where applicable + eval gate + periodic manual review; evidence signed and hash-chained. Priority: P0 Frameworks: {'nist_ai_rmf': 'MEASURE', 'nist_sp_800_53': 'SI-10 / AC-4', 'cisa_zero_trust_pillar': 'Applications & Workloads', 'owasp_llm_top10_2025': 'LLM01 Prompt Injection', 'nsa_csi_area': 'Secure operation', 'mitre_atlas': 'Mitigations (defensive mapping, generic)'}",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/defense-grade-ai/",
+   "source": "Defensive hardening only; no defeating military/defense systems"
+  },
+  {
+   "id": "DGA-054",
+   "title": "PII detection/redaction on input and output (guardrails.py); redact before third-party model call",
+   "category": "Guardrails: Injection, PII, Output",
+   "summary": "Implementation: Implement as written; owner assigned; evidence artifact stored with release manifest; fail closed where stated. Verification: Automated check in tools/ where applicable + eval gate + periodic manual review; evidence signed and hash-chained. Priority: P1 Frameworks: {'nist_ai_rmf': 'MEASURE', 'nist_sp_800_53': 'SI-10 / AC-4', 'cisa_zero_trust_pillar': 'Applications & Workloads', 'owasp_llm_top10_2025': 'LLM01 Prompt Injection', 'nsa_csi_area': 'Secure operation', 'mitre_atlas': 'Mitigations (defensive mapping, generic)'}",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/defense-grade-ai/",
+   "source": "Defensive hardening only; no defeating military/defense systems"
+  },
+  {
+   "id": "DGA-055",
+   "title": "Output validation: schema/format checks before HTML/SQL/shell/file use (LLM05)",
+   "category": "Guardrails: Injection, PII, Output",
+   "summary": "Implementation: Implement as written; owner assigned; evidence artifact stored with release manifest; fail closed where stated. Verification: Automated check in tools/ where applicable + eval gate + periodic manual review; evidence signed and hash-chained. Priority: P1 Frameworks: {'nist_ai_rmf': 'MEASURE', 'nist_sp_800_53': 'SI-10 / AC-4', 'cisa_zero_trust_pillar': 'Applications & Workloads', 'owasp_llm_top10_2025': 'LLM01 Prompt Injection', 'nsa_csi_area': 'Secure operation', 'mitre_atlas': 'Mitigations (defensive mapping, generic)'}",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/defense-grade-ai/",
+   "source": "Defensive hardening only; no defeating military/defense systems"
+  },
+  {
+   "id": "DGA-056",
+   "title": "Excessive-agency limits: tool allowlist, argument validation, spend/rate quotas, human approval for irreversible actions",
+   "category": "Guardrails: Injection, PII, Output",
+   "summary": "Implementation: Implement as written; owner assigned; evidence artifact stored with release manifest; fail closed where stated. Verification: Automated check in tools/ where applicable + eval gate + periodic manual review; evidence signed and hash-chained. Priority: P1 Frameworks: {'nist_ai_rmf': 'MEASURE', 'nist_sp_800_53': 'SI-10 / AC-4', 'cisa_zero_trust_pillar': 'Applications & Workloads', 'owasp_llm_top10_2025': 'LLM01 Prompt Injection', 'nsa_csi_area': 'Secure operation', 'mitre_atlas': 'Mitigations (defensive mapping, generic)'}",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/defense-grade-ai/",
+   "source": "Defensive hardening only; no defeating military/defense systems"
+  },
+  {
+   "id": "DGA-057",
+   "title": "Content provenance labels: source, trust level, and retrieval authorization attached to context",
+   "category": "Guardrails: Injection, PII, Output",
+   "summary": "Implementation: Implement as written; owner assigned; evidence artifact stored with release manifest; fail closed where stated. Verification: Automated check in tools/ where applicable + eval gate + periodic manual review; evidence signed and hash-chained. Priority: P2 Frameworks: {'nist_ai_rmf': 'MEASURE', 'nist_sp_800_53': 'SI-10 / AC-4', 'cisa_zero_trust_pillar': 'Applications & Workloads', 'owasp_llm_top10_2025': 'LLM01 Prompt Injection', 'nsa_csi_area': 'Secure operation', 'mitre_atlas': 'Mitigations (defensive mapping, generic)'}",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/defense-grade-ai/",
+   "source": "Defensive hardening only; no defeating military/defense systems"
+  },
+  {
+   "id": "DGA-058",
+   "title": "Rate, token, and cost limits per user/key/app with alerting (LLM10)",
+   "category": "Guardrails: Injection, PII, Output",
+   "summary": "Implementation: Implement as written; owner assigned; evidence artifact stored with release manifest; fail closed where stated. Verification: Automated check in tools/ where applicable + eval gate + periodic manual review; evidence signed and hash-chained. Priority: P2 Frameworks: {'nist_ai_rmf': 'MEASURE', 'nist_sp_800_53': 'SI-10 / AC-4', 'cisa_zero_trust_pillar': 'Applications & Workloads', 'owasp_llm_top10_2025': 'LLM01 Prompt Injection', 'nsa_csi_area': 'Secure operation', 'mitre_atlas': 'Mitigations (defensive mapping, generic)'}",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/defense-grade-ai/",
+   "source": "Defensive hardening only; no defeating military/defense systems"
+  },
+  {
+   "id": "DGA-059",
+   "title": "Memory-write controls: scope, provenance, retention, and poisoning checks before persistence",
+   "category": "Guardrails: Injection, PII, Output",
+   "summary": "Implementation: Implement as written; owner assigned; evidence artifact stored with release manifest; fail closed where stated. Verification: Automated check in tools/ where applicable + eval gate + periodic manual review; evidence signed and hash-chained. Priority: P2 Frameworks: {'nist_ai_rmf': 'MEASURE', 'nist_sp_800_53': 'SI-10 / AC-4', 'cisa_zero_trust_pillar': 'Applications & Workloads', 'owasp_llm_top10_2025': 'LLM01 Prompt Injection', 'nsa_csi_area': 'Secure operation', 'mitre_atlas': 'Mitigations (defensive mapping, generic)'}",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/defense-grade-ai/",
+   "source": "Defensive hardening only; no defeating military/defense systems"
+  }
+ ]
+}

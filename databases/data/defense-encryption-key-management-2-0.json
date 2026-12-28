@@ -1,0 +1,81 @@
+{
+ "name": "Defense-Grade AI Hardening — Encryption & Key Management Database 2.0",
+ "author": "Anonymous of Peace",
+ "free": "Free to use. No payment needed.",
+ "updated": "2026-12-28",
+ "honest": "DEFENSIVE ONLY: hardening your own legitimate/legal systems. No defeating military/defense systems, no offensive capability. Controls are guidance + runnable local checks, not a certification. Expandable: append records, never reduce. Local/static DB AI runs now; cloud database AI NOT deployed.",
+ "database": "defense-encryption-key-management-2-0",
+ "edition": "public",
+ "form": "2.0",
+ "expandable": true,
+ "generator": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/defense-grade-ai/generator.html",
+ "generator_note": "Generator is an independent linked thing (own normal+2.0+phone+database forms), not buried in this database.",
+ "section": "defense-grade-ai",
+ "group": "encryption-key-management",
+ "records": [
+  {
+   "id": "DGA-019",
+   "title": "TLS 1.3 (minimum 1.2) everywhere, HSTS, no plaintext fallback",
+   "category": "Encryption & Key Management",
+   "summary": "Implementation: Implement as written; owner assigned; evidence artifact stored with release manifest; fail closed where stated. Verification: Automated check in tools/ where applicable + eval gate + periodic manual review; evidence signed and hash-chained. Priority: P0 Frameworks: {'nist_ai_rmf': 'MANAGE', 'nist_sp_800_53': 'SC-8 / SC-12 / SC-13', 'cisa_zero_trust_pillar': 'Data', 'owasp_llm_top10_2025': 'LLM02 Sensitive Disclosure', 'nsa_csi_area': 'Secure deployment', 'mitre_atlas': 'Mitigations (defensive mapping, generic)'}",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/defense-grade-ai/",
+   "source": "Defensive hardening only; no defeating military/defense systems"
+  },
+  {
+   "id": "DGA-020",
+   "title": "Encryption at rest (AES-256-GCM or XChaCha20-Poly1305) for data, backups, logs, embeddings",
+   "category": "Encryption & Key Management",
+   "summary": "Implementation: Implement as written; owner assigned; evidence artifact stored with release manifest; fail closed where stated. Verification: Automated check in tools/ where applicable + eval gate + periodic manual review; evidence signed and hash-chained. Priority: P0 Frameworks: {'nist_ai_rmf': 'MANAGE', 'nist_sp_800_53': 'SC-8 / SC-12 / SC-13', 'cisa_zero_trust_pillar': 'Data', 'owasp_llm_top10_2025': 'LLM02 Sensitive Disclosure', 'nsa_csi_area': 'Secure deployment', 'mitre_atlas': 'Mitigations (defensive mapping, generic)'}",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/defense-grade-ai/",
+   "source": "Defensive hardening only; no defeating military/defense systems"
+  },
+  {
+   "id": "DGA-021",
+   "title": "Envelope encryption with managed KMS/HSM; keys never in code, prompts, or public repos",
+   "category": "Encryption & Key Management",
+   "summary": "Implementation: Implement as written; owner assigned; evidence artifact stored with release manifest; fail closed where stated. Verification: Automated check in tools/ where applicable + eval gate + periodic manual review; evidence signed and hash-chained. Priority: P0 Frameworks: {'nist_ai_rmf': 'MANAGE', 'nist_sp_800_53': 'SC-8 / SC-12 / SC-13', 'cisa_zero_trust_pillar': 'Data', 'owasp_llm_top10_2025': 'LLM02 Sensitive Disclosure', 'nsa_csi_area': 'Secure deployment', 'mitre_atlas': 'Mitigations (defensive mapping, generic)'}",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/defense-grade-ai/",
+   "source": "Defensive hardening only; no defeating military/defense systems"
+  },
+  {
+   "id": "DGA-022",
+   "title": "Key rotation schedule, dual control for root keys, and tested key-compromise procedure",
+   "category": "Encryption & Key Management",
+   "summary": "Implementation: Implement as written; owner assigned; evidence artifact stored with release manifest; fail closed where stated. Verification: Automated check in tools/ where applicable + eval gate + periodic manual review; evidence signed and hash-chained. Priority: P1 Frameworks: {'nist_ai_rmf': 'MANAGE', 'nist_sp_800_53': 'SC-8 / SC-12 / SC-13', 'cisa_zero_trust_pillar': 'Data', 'owasp_llm_top10_2025': 'LLM02 Sensitive Disclosure', 'nsa_csi_area': 'Secure deployment', 'mitre_atlas': 'Mitigations (defensive mapping, generic)'}",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/defense-grade-ai/",
+   "source": "Defensive hardening only; no defeating military/defense systems"
+  },
+  {
+   "id": "DGA-023",
+   "title": "Secrets in a vault with short TTL; secret scanning in CI blocks commits containing secrets",
+   "category": "Encryption & Key Management",
+   "summary": "Implementation: Implement as written; owner assigned; evidence artifact stored with release manifest; fail closed where stated. Verification: Automated check in tools/ where applicable + eval gate + periodic manual review; evidence signed and hash-chained. Priority: P1 Frameworks: {'nist_ai_rmf': 'MANAGE', 'nist_sp_800_53': 'SC-8 / SC-12 / SC-13', 'cisa_zero_trust_pillar': 'Data', 'owasp_llm_top10_2025': 'LLM02 Sensitive Disclosure', 'nsa_csi_area': 'Secure deployment', 'mitre_atlas': 'Mitigations (defensive mapping, generic)'}",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/defense-grade-ai/",
+   "source": "Defensive hardening only; no defeating military/defense systems"
+  },
+  {
+   "id": "DGA-024",
+   "title": "Field-level encryption/tokenization for PII; model sees tokens, not raw identifiers, where possible",
+   "category": "Encryption & Key Management",
+   "summary": "Implementation: Implement as written; owner assigned; evidence artifact stored with release manifest; fail closed where stated. Verification: Automated check in tools/ where applicable + eval gate + periodic manual review; evidence signed and hash-chained. Priority: P1 Frameworks: {'nist_ai_rmf': 'MANAGE', 'nist_sp_800_53': 'SC-8 / SC-12 / SC-13', 'cisa_zero_trust_pillar': 'Data', 'owasp_llm_top10_2025': 'LLM02 Sensitive Disclosure', 'nsa_csi_area': 'Secure deployment', 'mitre_atlas': 'Mitigations (defensive mapping, generic)'}",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/defense-grade-ai/",
+   "source": "Defensive hardening only; no defeating military/defense systems"
+  },
+  {
+   "id": "DGA-025",
+   "title": "Encrypted offline package: signed + encrypted bundle for air-gapped fallback use",
+   "category": "Encryption & Key Management",
+   "summary": "Implementation: Implement as written; owner assigned; evidence artifact stored with release manifest; fail closed where stated. Verification: Automated check in tools/ where applicable + eval gate + periodic manual review; evidence signed and hash-chained. Priority: P2 Frameworks: {'nist_ai_rmf': 'MANAGE', 'nist_sp_800_53': 'SC-8 / SC-12 / SC-13', 'cisa_zero_trust_pillar': 'Data', 'owasp_llm_top10_2025': 'LLM02 Sensitive Disclosure', 'nsa_csi_area': 'Secure deployment', 'mitre_atlas': 'Mitigations (defensive mapping, generic)'}",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/defense-grade-ai/",
+   "source": "Defensive hardening only; no defeating military/defense systems"
+  },
+  {
+   "id": "DGA-026",
+   "title": "Certificate pinning / mTLS for service-to-service AI calls where feasible",
+   "category": "Encryption & Key Management",
+   "summary": "Implementation: Implement as written; owner assigned; evidence artifact stored with release manifest; fail closed where stated. Verification: Automated check in tools/ where applicable + eval gate + periodic manual review; evidence signed and hash-chained. Priority: P2 Frameworks: {'nist_ai_rmf': 'MANAGE', 'nist_sp_800_53': 'SC-8 / SC-12 / SC-13', 'cisa_zero_trust_pillar': 'Data', 'owasp_llm_top10_2025': 'LLM02 Sensitive Disclosure', 'nsa_csi_area': 'Secure deployment', 'mitre_atlas': 'Mitigations (defensive mapping, generic)'}",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/defense-grade-ai/",
+   "source": "Defensive hardening only; no defeating military/defense systems"
+  }
+ ]
+}

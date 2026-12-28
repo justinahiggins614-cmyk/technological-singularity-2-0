@@ -1,0 +1,145 @@
+{
+ "name": "Signature Knowledge Libraries — Biographies Database (normal)",
+ "author": "Anonymous of Peace",
+ "free": "Free to use. No payment needed.",
+ "updated": "2026-12-28",
+ "honest": "Public-domain / open metadata only. No paywall text, no private data. Every Signature record pairs its official record with provenance. Domain plan is a plan only — no domain purchased. Expandable: append records, never reduce. Local/static DB AI runs now; cloud database AI NOT deployed.",
+ "database": "knowledge-biographies",
+ "edition": "public",
+ "form": "normal",
+ "expandable": true,
+ "generator": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/knowledge-libraries/generator.html",
+ "generator_note": "Generator is an independent linked thing (own normal+2.0+phone+database forms), not buried in this database.",
+ "section": "knowledge-libraries",
+ "group": "biographies",
+ "records": [
+  {
+   "id": "KL-11-0001-OFF",
+   "title": "Marie Curie (1867-1934)",
+   "category": "Biographies",
+   "summary": "Physicist and chemist, pioneer of radioactivity research, two Nobel Prizes. ",
+   "url": "https://en.wikipedia.org/",
+   "source": "Public biographical record / Wikipedia (person identification) | CC BY-SA 4.0 (source); life descriptors original, deceased persons only | pair KL-11-0001"
+  },
+  {
+   "id": "KL-11-0002-OFF",
+   "title": "Isaac Newton (1643-1727)",
+   "category": "Biographies",
+   "summary": "Physicist and mathematician; laws of motion and universal gravitation. ",
+   "url": "https://en.wikipedia.org/",
+   "source": "Public biographical record / Wikipedia (person identification) | CC BY-SA 4.0 (source); life descriptors original, deceased persons only | pair KL-11-0002"
+  },
+  {
+   "id": "KL-11-0003-OFF",
+   "title": "Ada Lovelace (1815-1852)",
+   "category": "Biographies",
+   "summary": "Mathematician, wrote an early algorithm for Babbage's Analytical Engine. ",
+   "url": "https://en.wikipedia.org/",
+   "source": "Public biographical record / Wikipedia (person identification) | CC BY-SA 4.0 (source); life descriptors original, deceased persons only | pair KL-11-0003"
+  },
+  {
+   "id": "KL-11-0004-OFF",
+   "title": "Leonardo da Vinci (1452-1519)",
+   "category": "Biographies",
+   "summary": "Renaissance artist and polymath; painting, anatomy and engineering studies. ",
+   "url": "https://en.wikipedia.org/",
+   "source": "Public biographical record / Wikipedia (person identification) | CC BY-SA 4.0 (source); life descriptors original, deceased persons only | pair KL-11-0004"
+  },
+  {
+   "id": "KL-11-0005-OFF",
+   "title": "Charles Darwin (1809-1882)",
+   "category": "Biographies",
+   "summary": "Naturalist; evolution by natural selection, On the Origin of Species (1859). ",
+   "url": "https://en.wikipedia.org/",
+   "source": "Public biographical record / Wikipedia (person identification) | CC BY-SA 4.0 (source); life descriptors original, deceased persons only | pair KL-11-0005"
+  },
+  {
+   "id": "KL-11-0006-OFF",
+   "title": "Nikola Tesla (1856-1943)",
+   "category": "Biographies",
+   "summary": "Inventor and electrical engineer; alternating-current systems. ",
+   "url": "https://en.wikipedia.org/",
+   "source": "Public biographical record / Wikipedia (person identification) | CC BY-SA 4.0 (source); life descriptors original, deceased persons only | pair KL-11-0006"
+  },
+  {
+   "id": "KL-11-0007-OFF",
+   "title": "Alan Turing (1912-1954)",
+   "category": "Biographies",
+   "summary": "Mathematician and computer-science pioneer; Turing machine and codebreaking. ",
+   "url": "https://en.wikipedia.org/",
+   "source": "Public biographical record / Wikipedia (person identification) | CC BY-SA 4.0 (source); life descriptors original, deceased persons only | pair KL-11-0007"
+  },
+  {
+   "id": "KL-11-0008-OFF",
+   "title": "Katherine Johnson (1918-2020)",
+   "category": "Biographies",
+   "summary": "NASA mathematician whose orbital calculations supported early US spaceflight. ",
+   "url": "https://en.wikipedia.org/",
+   "source": "Public biographical record / Wikipedia (person identification) | CC BY-SA 4.0 (source); life descriptors original, deceased persons only | pair KL-11-0008"
+  },
+  {
+   "id": "KL-11-0009-OFF",
+   "title": "Aristotle (384-322 BCE)",
+   "category": "Biographies",
+   "summary": "Greek philosopher; logic, ethics, politics and natural philosophy. ",
+   "url": "https://en.wikipedia.org/",
+   "source": "Public biographical record / Wikipedia (person identification) | CC BY-SA 4.0 (source); life descriptors original, deceased persons only | pair KL-11-0009"
+  },
+  {
+   "id": "KL-11-0010-OFF",
+   "title": "Galileo Galilei (1564-1642)",
+   "category": "Biographies",
+   "summary": "Astronomer and physicist; telescopic observations and motion studies. ",
+   "url": "https://en.wikipedia.org/",
+   "source": "Public biographical record / Wikipedia (person identification) | CC BY-SA 4.0 (source); life descriptors original, deceased persons only | pair KL-11-0010"
+  },
+  {
+   "id": "KL-11-0011-OFF",
+   "title": "Florence Nightingale (1820-1910)",
+   "category": "Biographies",
+   "summary": "Nurse and statistician; founder of modern nursing practice. ",
+   "url": "https://en.wikipedia.org/",
+   "source": "Public biographical record / Wikipedia (person identification) | CC BY-SA 4.0 (source); life descriptors original, deceased persons only | pair KL-11-0011"
+  },
+  {
+   "id": "KL-11-0012-OFF",
+   "title": "Frederick Douglass (c.1818-1895)",
+   "category": "Biographies",
+   "summary": "Abolitionist, orator and author; Narrative of his life (1845). ",
+   "url": "https://en.wikipedia.org/",
+   "source": "Public biographical record / Wikipedia (person identification) | CC BY-SA 4.0 (source); life descriptors original, deceased persons only | pair KL-11-0012"
+  },
+  {
+   "id": "KL-11-0013-OFF",
+   "title": "Amelia Earhart (1897-1937)",
+   "category": "Biographies",
+   "summary": "Aviator; first woman to fly solo across the Atlantic (1932). ",
+   "url": "https://en.wikipedia.org/",
+   "source": "Public biographical record / Wikipedia (person identification) | CC BY-SA 4.0 (source); life descriptors original, deceased persons only | pair KL-11-0013"
+  },
+  {
+   "id": "KL-11-0014-OFF",
+   "title": "Albert Einstein (1879-1955)",
+   "category": "Biographies",
+   "summary": "Physicist; relativity and photoelectric effect, Nobel Prize 1921. ",
+   "url": "https://en.wikipedia.org/",
+   "source": "Public biographical record / Wikipedia (person identification) | CC BY-SA 4.0 (source); life descriptors original, deceased persons only | pair KL-11-0014"
+  },
+  {
+   "id": "KL-11-0015-OFF",
+   "title": "Jane Austen (1775-1817)",
+   "category": "Biographies",
+   "summary": "Novelist; Pride and Prejudice, Emma and other works of social observation. ",
+   "url": "https://en.wikipedia.org/",
+   "source": "Public biographical record / Wikipedia (person identification) | CC BY-SA 4.0 (source); life descriptors original, deceased persons only | pair KL-11-0015"
+  },
+  {
+   "id": "KL-11-0016-OFF",
+   "title": "Leonardo Fibonacci (c.1170-c.1250)",
+   "category": "Biographies",
+   "summary": "Mathematician who popularized Hindu-Arabic numerals in Europe. ",
+   "url": "https://en.wikipedia.org/",
+   "source": "Public biographical record / Wikipedia (person identification) | CC BY-SA 4.0 (source); life descriptors original, deceased persons only | pair KL-11-0016"
+  }
+ ]
+}

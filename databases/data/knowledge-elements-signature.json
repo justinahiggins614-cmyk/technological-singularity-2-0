@@ -1,0 +1,145 @@
+{
+ "name": "Signature Knowledge Libraries — Elements Signature Database (normal)",
+ "author": "Anonymous of Peace",
+ "free": "Free to use. No payment needed.",
+ "updated": "2026-12-28",
+ "honest": "Public-domain / open metadata only. No paywall text, no private data. Every Signature record pairs its official record with provenance. Domain plan is a plan only — no domain purchased. Expandable: append records, never reduce. Local/static DB AI runs now; cloud database AI NOT deployed.",
+ "database": "knowledge-elements-signature",
+ "edition": "signature",
+ "form": "normal",
+ "expandable": true,
+ "generator": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/knowledge-libraries/generator.html",
+ "generator_note": "Generator is an independent linked thing (own normal+2.0+phone+database forms), not buried in this database.",
+ "section": "knowledge-libraries",
+ "group": "elements",
+ "records": [
+  {
+   "id": "KL-19-0001-SIG",
+   "title": "Hydrogen (H, 1)",
+   "category": "Elements",
+   "summary": "Lightest element; gas, atomic number 1. Signature edition: original reorganization for study and AI retrieval — same identified work/fact as the paired official record, with citation maker formats, cross-reference keys, and provenance preserved. Not a copy of any paywalled text.",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/knowledge-libraries/",
+   "source": " | Signature original descriptor/organization; underlying official record license: Public reference data; element facts | pair KL-19-0001"
+  },
+  {
+   "id": "KL-19-0002-SIG",
+   "title": "Helium (He, 2)",
+   "category": "Elements",
+   "summary": "Noble gas, atomic number 2; used in balloons and cryogenics. Signature edition: original reorganization for study and AI retrieval — same identified work/fact as the paired official record, with citation maker formats, cross-reference keys, and provenance preserved. Not a copy of any paywalled text.",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/knowledge-libraries/",
+   "source": " | Signature original descriptor/organization; underlying official record license: Public reference data; element facts | pair KL-19-0002"
+  },
+  {
+   "id": "KL-19-0003-SIG",
+   "title": "Lithium (Li, 3)",
+   "category": "Elements",
+   "summary": "Alkali metal, atomic number 3; lightest metal. Signature edition: original reorganization for study and AI retrieval — same identified work/fact as the paired official record, with citation maker formats, cross-reference keys, and provenance preserved. Not a copy of any paywalled text.",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/knowledge-libraries/",
+   "source": " | Signature original descriptor/organization; underlying official record license: Public reference data; element facts | pair KL-19-0003"
+  },
+  {
+   "id": "KL-19-0004-SIG",
+   "title": "Beryllium (Be, 4)",
+   "category": "Elements",
+   "summary": "Alkaline earth metal, atomic number 4. Signature edition: original reorganization for study and AI retrieval — same identified work/fact as the paired official record, with citation maker formats, cross-reference keys, and provenance preserved. Not a copy of any paywalled text.",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/knowledge-libraries/",
+   "source": " | Signature original descriptor/organization; underlying official record license: Public reference data; element facts | pair KL-19-0004"
+  },
+  {
+   "id": "KL-19-0005-SIG",
+   "title": "Boron (B, 5)",
+   "category": "Elements",
+   "summary": "Metalloid, atomic number 5. Signature edition: original reorganization for study and AI retrieval — same identified work/fact as the paired official record, with citation maker formats, cross-reference keys, and provenance preserved. Not a copy of any paywalled text.",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/knowledge-libraries/",
+   "source": " | Signature original descriptor/organization; underlying official record license: Public reference data; element facts | pair KL-19-0005"
+  },
+  {
+   "id": "KL-19-0006-SIG",
+   "title": "Carbon (C, 6)",
+   "category": "Elements",
+   "summary": "Nonmetal, atomic number 6; basis of organic chemistry. Signature edition: original reorganization for study and AI retrieval — same identified work/fact as the paired official record, with citation maker formats, cross-reference keys, and provenance preserved. Not a copy of any paywalled text.",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/knowledge-libraries/",
+   "source": " | Signature original descriptor/organization; underlying official record license: Public reference data; element facts | pair KL-19-0006"
+  },
+  {
+   "id": "KL-19-0007-SIG",
+   "title": "Nitrogen (N, 7)",
+   "category": "Elements",
+   "summary": "Gas, atomic number 7; main component of Earth's air. Signature edition: original reorganization for study and AI retrieval — same identified work/fact as the paired official record, with citation maker formats, cross-reference keys, and provenance preserved. Not a copy of any paywalled text.",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/knowledge-libraries/",
+   "source": " | Signature original descriptor/organization; underlying official record license: Public reference data; element facts | pair KL-19-0007"
+  },
+  {
+   "id": "KL-19-0008-SIG",
+   "title": "Oxygen (O, 8)",
+   "category": "Elements",
+   "summary": "Gas, atomic number 8; essential for respiration and combustion. Signature edition: original reorganization for study and AI retrieval — same identified work/fact as the paired official record, with citation maker formats, cross-reference keys, and provenance preserved. Not a copy of any paywalled text.",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/knowledge-libraries/",
+   "source": " | Signature original descriptor/organization; underlying official record license: Public reference data; element facts | pair KL-19-0008"
+  },
+  {
+   "id": "KL-19-0009-SIG",
+   "title": "Fluorine (F, 9)",
+   "category": "Elements",
+   "summary": "Halogen gas, atomic number 9; most electronegative element. Signature edition: original reorganization for study and AI retrieval — same identified work/fact as the paired official record, with citation maker formats, cross-reference keys, and provenance preserved. Not a copy of any paywalled text.",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/knowledge-libraries/",
+   "source": " | Signature original descriptor/organization; underlying official record license: Public reference data; element facts | pair KL-19-0009"
+  },
+  {
+   "id": "KL-19-0010-SIG",
+   "title": "Neon (Ne, 10)",
+   "category": "Elements",
+   "summary": "Noble gas, atomic number 10; used in lighting. Signature edition: original reorganization for study and AI retrieval — same identified work/fact as the paired official record, with citation maker formats, cross-reference keys, and provenance preserved. Not a copy of any paywalled text.",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/knowledge-libraries/",
+   "source": " | Signature original descriptor/organization; underlying official record license: Public reference data; element facts | pair KL-19-0010"
+  },
+  {
+   "id": "KL-19-0011-SIG",
+   "title": "Sodium (Na, 11)",
+   "category": "Elements",
+   "summary": "Alkali metal, atomic number 11; component of table salt. Signature edition: original reorganization for study and AI retrieval — same identified work/fact as the paired official record, with citation maker formats, cross-reference keys, and provenance preserved. Not a copy of any paywalled text.",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/knowledge-libraries/",
+   "source": " | Signature original descriptor/organization; underlying official record license: Public reference data; element facts | pair KL-19-0011"
+  },
+  {
+   "id": "KL-19-0012-SIG",
+   "title": "Magnesium (Mg, 12)",
+   "category": "Elements",
+   "summary": "Alkaline earth metal, atomic number 12. Signature edition: original reorganization for study and AI retrieval — same identified work/fact as the paired official record, with citation maker formats, cross-reference keys, and provenance preserved. Not a copy of any paywalled text.",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/knowledge-libraries/",
+   "source": " | Signature original descriptor/organization; underlying official record license: Public reference data; element facts | pair KL-19-0012"
+  },
+  {
+   "id": "KL-19-0013-SIG",
+   "title": "Aluminium (Al, 13)",
+   "category": "Elements",
+   "summary": "Light metal, atomic number 13. Signature edition: original reorganization for study and AI retrieval — same identified work/fact as the paired official record, with citation maker formats, cross-reference keys, and provenance preserved. Not a copy of any paywalled text.",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/knowledge-libraries/",
+   "source": " | Signature original descriptor/organization; underlying official record license: Public reference data; element facts | pair KL-19-0013"
+  },
+  {
+   "id": "KL-19-0014-SIG",
+   "title": "Silicon (Si, 14)",
+   "category": "Elements",
+   "summary": "Metalloid, atomic number 14; basis of semiconductors. Signature edition: original reorganization for study and AI retrieval — same identified work/fact as the paired official record, with citation maker formats, cross-reference keys, and provenance preserved. Not a copy of any paywalled text.",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/knowledge-libraries/",
+   "source": " | Signature original descriptor/organization; underlying official record license: Public reference data; element facts | pair KL-19-0014"
+  },
+  {
+   "id": "KL-19-0015-SIG",
+   "title": "Phosphorus (P, 15)",
+   "category": "Elements",
+   "summary": "Nonmetal, atomic number 15; essential in DNA and bones. Signature edition: original reorganization for study and AI retrieval — same identified work/fact as the paired official record, with citation maker formats, cross-reference keys, and provenance preserved. Not a copy of any paywalled text.",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/knowledge-libraries/",
+   "source": " | Signature original descriptor/organization; underlying official record license: Public reference data; element facts | pair KL-19-0015"
+  },
+  {
+   "id": "KL-19-0016-SIG",
+   "title": "Sulfur (S, 16)",
+   "category": "Elements",
+   "summary": "Nonmetal, atomic number 16; yellow solid in elemental form. Signature edition: original reorganization for study and AI retrieval — same identified work/fact as the paired official record, with citation maker formats, cross-reference keys, and provenance preserved. Not a copy of any paywalled text.",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/knowledge-libraries/",
+   "source": " | Signature original descriptor/organization; underlying official record license: Public reference data; element facts | pair KL-19-0016"
+  }
+ ]
+}

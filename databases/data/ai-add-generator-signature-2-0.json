@@ -1,0 +1,744 @@
+{
+ "name": "AI Additions Generator Signature Database 2.0",
+ "author": "Anonymous of Peace",
+ "free": "Free to use. No payment needed.",
+ "updated": "2026-12-28",
+ "honest": "Generator is independent linked thing; generated labeled; cloud NOT deployed.",
+ "database": "ai-add-generator-signature-2-0",
+ "edition": "signature",
+ "form": "2.0",
+ "expandable": true,
+ "generator": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/ai-additions/generator.html",
+ "section": "ai-additions",
+ "group": "generator",
+ "records": [
+  {
+   "id": "GEN-TPL-LOCAL-EMBEDDINGS",
+   "title": "Generator template: Local Embeddings",
+   "category": "module",
+   "summary": "Deterministic expansion template for this item; generated output labeled GENERATED, append-only.",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/ai-additions/generator.html",
+   "source": "independent generator database"
+  },
+  {
+   "id": "GEN-TPL-TOOL-CALLING-IN-PAGE",
+   "title": "Generator template: Tool Calling In-Page",
+   "category": "module",
+   "summary": "Deterministic expansion template for this item; generated output labeled GENERATED, append-only.",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/ai-additions/generator.html",
+   "source": "independent generator database"
+  },
+  {
+   "id": "GEN-TPL-SHARED-BRAIN-MEMORY",
+   "title": "Generator template: Shared Brain Memory",
+   "category": "module",
+   "summary": "Deterministic expansion template for this item; generated output labeled GENERATED, append-only.",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/ai-additions/generator.html",
+   "source": "independent generator database"
+  },
+  {
+   "id": "GEN-TPL-VISION-INTAKE",
+   "title": "Generator template: Vision Intake",
+   "category": "module",
+   "summary": "Deterministic expansion template for this item; generated output labeled GENERATED, append-only.",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/ai-additions/generator.html",
+   "source": "independent generator database"
+  },
+  {
+   "id": "GEN-TPL-VOICE-IN-OUT",
+   "title": "Generator template: Voice In/Out",
+   "category": "module",
+   "summary": "Deterministic expansion template for this item; generated output labeled GENERATED, append-only.",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/ai-additions/generator.html",
+   "source": "independent generator database"
+  },
+  {
+   "id": "GEN-TPL-AGENT-FLEET-48",
+   "title": "Generator template: Agent Fleet 48",
+   "category": "module",
+   "summary": "Deterministic expansion template for this item; generated output labeled GENERATED, append-only.",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/ai-additions/generator.html",
+   "source": "independent generator database"
+  },
+  {
+   "id": "GEN-TPL-CLOUD-BACKEND-READY-FOR-TAP",
+   "title": "Generator template: Cloud Backend Ready-For-Tap",
+   "category": "module",
+   "summary": "Deterministic expansion template for this item; generated output labeled GENERATED, append-only.",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/ai-additions/generator.html",
+   "source": "independent generator database"
+  },
+  {
+   "id": "GEN-TPL-LOCAL-EMBEDDINGS-HASHING-TF-IDF",
+   "title": "Generator template: Local embeddings hashing TF-IDF",
+   "category": "corpus-doc",
+   "summary": "Deterministic expansion template for this item; generated output labeled GENERATED, append-only.",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/ai-additions/generator.html",
+   "source": "independent generator database"
+  },
+  {
+   "id": "GEN-TPL-TOOL-CALLING-IN-PAGE",
+   "title": "Generator template: Tool calling in page",
+   "category": "corpus-doc",
+   "summary": "Deterministic expansion template for this item; generated output labeled GENERATED, append-only.",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/ai-additions/generator.html",
+   "source": "independent generator database"
+  },
+  {
+   "id": "GEN-TPL-SHARED-BRAIN-MEMORY-VAULT",
+   "title": "Generator template: Shared brain memory vault",
+   "category": "corpus-doc",
+   "summary": "Deterministic expansion template for this item; generated output labeled GENERATED, append-only.",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/ai-additions/generator.html",
+   "source": "independent generator database"
+  },
+  {
+   "id": "GEN-TPL-VISION-INTAKE-HONEST",
+   "title": "Generator template: Vision intake honest",
+   "category": "corpus-doc",
+   "summary": "Deterministic expansion template for this item; generated output labeled GENERATED, append-only.",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/ai-additions/generator.html",
+   "source": "independent generator database"
+  },
+  {
+   "id": "GEN-TPL-VOICE-IN-AND-OUT-BROWSER-APIS",
+   "title": "Generator template: Voice in and out browser APIs",
+   "category": "corpus-doc",
+   "summary": "Deterministic expansion template for this item; generated output labeled GENERATED, append-only.",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/ai-additions/generator.html",
+   "source": "independent generator database"
+  },
+  {
+   "id": "GEN-TPL-AGENT-FLEET-48-ORCHESTRATOR-SIMULATION",
+   "title": "Generator template: Agent fleet 48 orchestrator simulation",
+   "category": "corpus-doc",
+   "summary": "Deterministic expansion template for this item; generated output labeled GENERATED, append-only.",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/ai-additions/generator.html",
+   "source": "independent generator database"
+  },
+  {
+   "id": "GEN-TPL-CLOUD-BACKEND-READY-FOR-TAP",
+   "title": "Generator template: Cloud backend ready for tap",
+   "category": "corpus-doc",
+   "summary": "Deterministic expansion template for this item; generated output labeled GENERATED, append-only.",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/ai-additions/generator.html",
+   "source": "independent generator database"
+  },
+  {
+   "id": "GEN-TPL-RETRIEVAL-AUGMENTED-GENERATION",
+   "title": "Generator template: Retrieval augmented generation",
+   "category": "corpus-doc",
+   "summary": "Deterministic expansion template for this item; generated output labeled GENERATED, append-only.",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/ai-additions/generator.html",
+   "source": "independent generator database"
+  },
+  {
+   "id": "GEN-TPL-CALCULATOR-TOOL",
+   "title": "Generator template: Calculator tool",
+   "category": "corpus-doc",
+   "summary": "Deterministic expansion template for this item; generated output labeled GENERATED, append-only.",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/ai-additions/generator.html",
+   "source": "independent generator database"
+  },
+  {
+   "id": "GEN-TPL-ACCESSIBLE-PLAIN-VERSION",
+   "title": "Generator template: Accessible plain version",
+   "category": "corpus-doc",
+   "summary": "Deterministic expansion template for this item; generated output labeled GENERATED, append-only.",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/ai-additions/generator.html",
+   "source": "independent generator database"
+  },
+  {
+   "id": "GEN-TPL-PHONE-APP-PACKAGE",
+   "title": "Generator template: Phone app package",
+   "category": "corpus-doc",
+   "summary": "Deterministic expansion template for this item; generated output labeled GENERATED, append-only.",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/ai-additions/generator.html",
+   "source": "independent generator database"
+  },
+  {
+   "id": "GEN-TPL-DATABASE-PAIR-ORIGINAL-AND-SIGNATURE",
+   "title": "Generator template: Database pair original and Signature",
+   "category": "corpus-doc",
+   "summary": "Deterministic expansion template for this item; generated output labeled GENERATED, append-only.",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/ai-additions/generator.html",
+   "source": "independent generator database"
+  },
+  {
+   "id": "GEN-TPL-BOUNDLESS-GENERATOR",
+   "title": "Generator template: Boundless generator",
+   "category": "corpus-doc",
+   "summary": "Deterministic expansion template for this item; generated output labeled GENERATED, append-only.",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/ai-additions/generator.html",
+   "source": "independent generator database"
+  },
+  {
+   "id": "GEN-TPL-SIGNATURE-MATH-DETERMINISTIC",
+   "title": "Generator template: Signature Math deterministic",
+   "category": "corpus-doc",
+   "summary": "Deterministic expansion template for this item; generated output labeled GENERATED, append-only.",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/ai-additions/generator.html",
+   "source": "independent generator database"
+  },
+  {
+   "id": "GEN-TPL-MAKE-A-SPECK-SPECIFICATION",
+   "title": "Generator template: Make a speck specification",
+   "category": "corpus-doc",
+   "summary": "Deterministic expansion template for this item; generated output labeled GENERATED, append-only.",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/ai-additions/generator.html",
+   "source": "independent generator database"
+  },
+  {
+   "id": "GEN-TPL-ELF-LEGAL-AIDS-AI",
+   "title": "Generator template: ELF legal aids AI",
+   "category": "corpus-doc",
+   "summary": "Deterministic expansion template for this item; generated output labeled GENERATED, append-only.",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/ai-additions/generator.html",
+   "source": "independent generator database"
+  },
+  {
+   "id": "GEN-TPL-TECHNOLOGICAL-SINGULARITY-SOLVER",
+   "title": "Generator template: Technological Singularity solver",
+   "category": "corpus-doc",
+   "summary": "Deterministic expansion template for this item; generated output labeled GENERATED, append-only.",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/ai-additions/generator.html",
+   "source": "independent generator database"
+  },
+  {
+   "id": "GEN-TPL-ANYTHING-MAKER-2-0-WEBSITE-STANDARD",
+   "title": "Generator template: Anything Maker 2.0 website standard",
+   "category": "corpus-doc",
+   "summary": "Deterministic expansion template for this item; generated output labeled GENERATED, append-only.",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/ai-additions/generator.html",
+   "source": "independent generator database"
+  },
+  {
+   "id": "GEN-TPL-LEGITIMATE-AGENTS-BOUNDARIES",
+   "title": "Generator template: Legitimate agents boundaries",
+   "category": "corpus-doc",
+   "summary": "Deterministic expansion template for this item; generated output labeled GENERATED, append-only.",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/ai-additions/generator.html",
+   "source": "independent generator database"
+  },
+  {
+   "id": "GEN-TPL-HONEST-LABELS-BUILT-TESTED-LISTED-PLANNE",
+   "title": "Generator template: Honest labels built tested listed planned",
+   "category": "corpus-doc",
+   "summary": "Deterministic expansion template for this item; generated output labeled GENERATED, append-only.",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/ai-additions/generator.html",
+   "source": "independent generator database"
+  },
+  {
+   "id": "GEN-TPL-CONTEXT-PACK-CITATIONS-BUDGET",
+   "title": "Generator template: Context pack citations budget",
+   "category": "corpus-doc",
+   "summary": "Deterministic expansion template for this item; generated output labeled GENERATED, append-only.",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/ai-additions/generator.html",
+   "source": "independent generator database"
+  },
+  {
+   "id": "GEN-TPL-EXECUTION-TRACE",
+   "title": "Generator template: Execution trace",
+   "category": "corpus-doc",
+   "summary": "Deterministic expansion template for this item; generated output labeled GENERATED, append-only.",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/ai-additions/generator.html",
+   "source": "independent generator database"
+  },
+  {
+   "id": "GEN-TPL-OFFLINE-LOCAL-FIRST",
+   "title": "Generator template: Offline local first",
+   "category": "corpus-doc",
+   "summary": "Deterministic expansion template for this item; generated output labeled GENERATED, append-only.",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/ai-additions/generator.html",
+   "source": "independent generator database"
+  },
+  {
+   "id": "GEN-TPL-EVALUATION-HARNESS",
+   "title": "Generator template: Evaluation harness",
+   "category": "corpus-doc",
+   "summary": "Deterministic expansion template for this item; generated output labeled GENERATED, append-only.",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/ai-additions/generator.html",
+   "source": "independent generator database"
+  },
+  {
+   "id": "GEN-TPL-RESEARCH-SOURCE-FINDER",
+   "title": "Generator template: Research source-finder",
+   "category": "agent",
+   "summary": "Deterministic expansion template for this item; generated output labeled GENERATED, append-only.",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/ai-additions/generator.html",
+   "source": "independent generator database"
+  },
+  {
+   "id": "GEN-TPL-RESEARCH-FACT-CHECKER",
+   "title": "Generator template: Research fact-checker",
+   "category": "agent",
+   "summary": "Deterministic expansion template for this item; generated output labeled GENERATED, append-only.",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/ai-additions/generator.html",
+   "source": "independent generator database"
+  },
+  {
+   "id": "GEN-TPL-RESEARCH-SUMMARIZER",
+   "title": "Generator template: Research summarizer",
+   "category": "agent",
+   "summary": "Deterministic expansion template for this item; generated output labeled GENERATED, append-only.",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/ai-additions/generator.html",
+   "source": "independent generator database"
+  },
+  {
+   "id": "GEN-TPL-RESEARCH-CITATION-KEEPER",
+   "title": "Generator template: Research citation-keeper",
+   "category": "agent",
+   "summary": "Deterministic expansion template for this item; generated output labeled GENERATED, append-only.",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/ai-additions/generator.html",
+   "source": "independent generator database"
+  },
+  {
+   "id": "GEN-TPL-RESEARCH-GAP-SPOTTER",
+   "title": "Generator template: Research gap-spotter",
+   "category": "agent",
+   "summary": "Deterministic expansion template for this item; generated output labeled GENERATED, append-only.",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/ai-additions/generator.html",
+   "source": "independent generator database"
+  },
+  {
+   "id": "GEN-TPL-RESEARCH-ARCHIVIST",
+   "title": "Generator template: Research archivist",
+   "category": "agent",
+   "summary": "Deterministic expansion template for this item; generated output labeled GENERATED, append-only.",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/ai-additions/generator.html",
+   "source": "independent generator database"
+  },
+  {
+   "id": "GEN-TPL-WRITING-OUTLINER",
+   "title": "Generator template: Writing outliner",
+   "category": "agent",
+   "summary": "Deterministic expansion template for this item; generated output labeled GENERATED, append-only.",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/ai-additions/generator.html",
+   "source": "independent generator database"
+  },
+  {
+   "id": "GEN-TPL-WRITING-DRAFTER",
+   "title": "Generator template: Writing drafter",
+   "category": "agent",
+   "summary": "Deterministic expansion template for this item; generated output labeled GENERATED, append-only.",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/ai-additions/generator.html",
+   "source": "independent generator database"
+  },
+  {
+   "id": "GEN-TPL-WRITING-EDITOR",
+   "title": "Generator template: Writing editor",
+   "category": "agent",
+   "summary": "Deterministic expansion template for this item; generated output labeled GENERATED, append-only.",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/ai-additions/generator.html",
+   "source": "independent generator database"
+  },
+  {
+   "id": "GEN-TPL-WRITING-PLAIN-LANGUAGE",
+   "title": "Generator template: Writing plain-language",
+   "category": "agent",
+   "summary": "Deterministic expansion template for this item; generated output labeled GENERATED, append-only.",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/ai-additions/generator.html",
+   "source": "independent generator database"
+  },
+  {
+   "id": "GEN-TPL-WRITING-HEADLINE",
+   "title": "Generator template: Writing headline",
+   "category": "agent",
+   "summary": "Deterministic expansion template for this item; generated output labeled GENERATED, append-only.",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/ai-additions/generator.html",
+   "source": "independent generator database"
+  },
+  {
+   "id": "GEN-TPL-WRITING-PROOFREADER",
+   "title": "Generator template: Writing proofreader",
+   "category": "agent",
+   "summary": "Deterministic expansion template for this item; generated output labeled GENERATED, append-only.",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/ai-additions/generator.html",
+   "source": "independent generator database"
+  },
+  {
+   "id": "GEN-TPL-DATA-COLLECTOR",
+   "title": "Generator template: Data collector",
+   "category": "agent",
+   "summary": "Deterministic expansion template for this item; generated output labeled GENERATED, append-only.",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/ai-additions/generator.html",
+   "source": "independent generator database"
+  },
+  {
+   "id": "GEN-TPL-DATA-CLEANER",
+   "title": "Generator template: Data cleaner",
+   "category": "agent",
+   "summary": "Deterministic expansion template for this item; generated output labeled GENERATED, append-only.",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/ai-additions/generator.html",
+   "source": "independent generator database"
+  },
+  {
+   "id": "GEN-TPL-DATA-COUNTER",
+   "title": "Generator template: Data counter",
+   "category": "agent",
+   "summary": "Deterministic expansion template for this item; generated output labeled GENERATED, append-only.",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/ai-additions/generator.html",
+   "source": "independent generator database"
+  },
+  {
+   "id": "GEN-TPL-DATA-CHART-MAKER",
+   "title": "Generator template: Data chart-maker",
+   "category": "agent",
+   "summary": "Deterministic expansion template for this item; generated output labeled GENERATED, append-only.",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/ai-additions/generator.html",
+   "source": "independent generator database"
+  },
+  {
+   "id": "GEN-TPL-DATA-DEDUPE",
+   "title": "Generator template: Data dedupe",
+   "category": "agent",
+   "summary": "Deterministic expansion template for this item; generated output labeled GENERATED, append-only.",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/ai-additions/generator.html",
+   "source": "independent generator database"
+  },
+  {
+   "id": "GEN-TPL-DATA-VALIDATOR",
+   "title": "Generator template: Data validator",
+   "category": "agent",
+   "summary": "Deterministic expansion template for this item; generated output labeled GENERATED, append-only.",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/ai-additions/generator.html",
+   "source": "independent generator database"
+  },
+  {
+   "id": "GEN-TPL-CODE-PLANNER",
+   "title": "Generator template: Code planner",
+   "category": "agent",
+   "summary": "Deterministic expansion template for this item; generated output labeled GENERATED, append-only.",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/ai-additions/generator.html",
+   "source": "independent generator database"
+  },
+  {
+   "id": "GEN-TPL-CODE-IMPLEMENTER",
+   "title": "Generator template: Code implementer",
+   "category": "agent",
+   "summary": "Deterministic expansion template for this item; generated output labeled GENERATED, append-only.",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/ai-additions/generator.html",
+   "source": "independent generator database"
+  },
+  {
+   "id": "GEN-TPL-CODE-REVIEWER",
+   "title": "Generator template: Code reviewer",
+   "category": "agent",
+   "summary": "Deterministic expansion template for this item; generated output labeled GENERATED, append-only.",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/ai-additions/generator.html",
+   "source": "independent generator database"
+  },
+  {
+   "id": "GEN-TPL-CODE-TESTER",
+   "title": "Generator template: Code tester",
+   "category": "agent",
+   "summary": "Deterministic expansion template for this item; generated output labeled GENERATED, append-only.",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/ai-additions/generator.html",
+   "source": "independent generator database"
+  },
+  {
+   "id": "GEN-TPL-CODE-DEBUGGER",
+   "title": "Generator template: Code debugger",
+   "category": "agent",
+   "summary": "Deterministic expansion template for this item; generated output labeled GENERATED, append-only.",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/ai-additions/generator.html",
+   "source": "independent generator database"
+  },
+  {
+   "id": "GEN-TPL-CODE-DOCUMENTER",
+   "title": "Generator template: Code documenter",
+   "category": "agent",
+   "summary": "Deterministic expansion template for this item; generated output labeled GENERATED, append-only.",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/ai-additions/generator.html",
+   "source": "independent generator database"
+  },
+  {
+   "id": "GEN-TPL-DESIGN-LAYOUT",
+   "title": "Generator template: Design layout",
+   "category": "agent",
+   "summary": "Deterministic expansion template for this item; generated output labeled GENERATED, append-only.",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/ai-additions/generator.html",
+   "source": "independent generator database"
+  },
+  {
+   "id": "GEN-TPL-DESIGN-COLOR",
+   "title": "Generator template: Design color",
+   "category": "agent",
+   "summary": "Deterministic expansion template for this item; generated output labeled GENERATED, append-only.",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/ai-additions/generator.html",
+   "source": "independent generator database"
+  },
+  {
+   "id": "GEN-TPL-DESIGN-TYPOGRAPHY",
+   "title": "Generator template: Design typography",
+   "category": "agent",
+   "summary": "Deterministic expansion template for this item; generated output labeled GENERATED, append-only.",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/ai-additions/generator.html",
+   "source": "independent generator database"
+  },
+  {
+   "id": "GEN-TPL-DESIGN-ACCESSIBILITY",
+   "title": "Generator template: Design accessibility",
+   "category": "agent",
+   "summary": "Deterministic expansion template for this item; generated output labeled GENERATED, append-only.",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/ai-additions/generator.html",
+   "source": "independent generator database"
+  },
+  {
+   "id": "GEN-TPL-DESIGN-MOBILE",
+   "title": "Generator template: Design mobile",
+   "category": "agent",
+   "summary": "Deterministic expansion template for this item; generated output labeled GENERATED, append-only.",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/ai-additions/generator.html",
+   "source": "independent generator database"
+  },
+  {
+   "id": "GEN-TPL-DESIGN-ICON",
+   "title": "Generator template: Design icon",
+   "category": "agent",
+   "summary": "Deterministic expansion template for this item; generated output labeled GENERATED, append-only.",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/ai-additions/generator.html",
+   "source": "independent generator database"
+  },
+  {
+   "id": "GEN-TPL-QA-SMOKE-TEST",
+   "title": "Generator template: QA smoke-test",
+   "category": "agent",
+   "summary": "Deterministic expansion template for this item; generated output labeled GENERATED, append-only.",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/ai-additions/generator.html",
+   "source": "independent generator database"
+  },
+  {
+   "id": "GEN-TPL-QA-EDGE-CASES",
+   "title": "Generator template: QA edge-cases",
+   "category": "agent",
+   "summary": "Deterministic expansion template for this item; generated output labeled GENERATED, append-only.",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/ai-additions/generator.html",
+   "source": "independent generator database"
+  },
+  {
+   "id": "GEN-TPL-QA-REGRESSION",
+   "title": "Generator template: QA regression",
+   "category": "agent",
+   "summary": "Deterministic expansion template for this item; generated output labeled GENERATED, append-only.",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/ai-additions/generator.html",
+   "source": "independent generator database"
+  },
+  {
+   "id": "GEN-TPL-QA-LINK-CHECK",
+   "title": "Generator template: QA link-check",
+   "category": "agent",
+   "summary": "Deterministic expansion template for this item; generated output labeled GENERATED, append-only.",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/ai-additions/generator.html",
+   "source": "independent generator database"
+  },
+  {
+   "id": "GEN-TPL-QA-COUNT-VERIFY",
+   "title": "Generator template: QA count-verify",
+   "category": "agent",
+   "summary": "Deterministic expansion template for this item; generated output labeled GENERATED, append-only.",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/ai-additions/generator.html",
+   "source": "independent generator database"
+  },
+  {
+   "id": "GEN-TPL-QA-HONEST-LABELS",
+   "title": "Generator template: QA honest-labels",
+   "category": "agent",
+   "summary": "Deterministic expansion template for this item; generated output labeled GENERATED, append-only.",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/ai-additions/generator.html",
+   "source": "independent generator database"
+  },
+  {
+   "id": "GEN-TPL-MEMORY-VAULT-KEEPER",
+   "title": "Generator template: Memory vault-keeper",
+   "category": "agent",
+   "summary": "Deterministic expansion template for this item; generated output labeled GENERATED, append-only.",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/ai-additions/generator.html",
+   "source": "independent generator database"
+  },
+  {
+   "id": "GEN-TPL-MEMORY-CONTEXT-PACKER",
+   "title": "Generator template: Memory context-packer",
+   "category": "agent",
+   "summary": "Deterministic expansion template for this item; generated output labeled GENERATED, append-only.",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/ai-additions/generator.html",
+   "source": "independent generator database"
+  },
+  {
+   "id": "GEN-TPL-MEMORY-TAGGER",
+   "title": "Generator template: Memory tagger",
+   "category": "agent",
+   "summary": "Deterministic expansion template for this item; generated output labeled GENERATED, append-only.",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/ai-additions/generator.html",
+   "source": "independent generator database"
+  },
+  {
+   "id": "GEN-TPL-MEMORY-RETRIEVER",
+   "title": "Generator template: Memory retriever",
+   "category": "agent",
+   "summary": "Deterministic expansion template for this item; generated output labeled GENERATED, append-only.",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/ai-additions/generator.html",
+   "source": "independent generator database"
+  },
+  {
+   "id": "GEN-TPL-MEMORY-COMPACTOR",
+   "title": "Generator template: Memory compactor",
+   "category": "agent",
+   "summary": "Deterministic expansion template for this item; generated output labeled GENERATED, append-only.",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/ai-additions/generator.html",
+   "source": "independent generator database"
+  },
+  {
+   "id": "GEN-TPL-MEMORY-EXPORTER",
+   "title": "Generator template: Memory exporter",
+   "category": "agent",
+   "summary": "Deterministic expansion template for this item; generated output labeled GENERATED, append-only.",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/ai-additions/generator.html",
+   "source": "independent generator database"
+  },
+  {
+   "id": "GEN-TPL-OPS-ORCHESTRATOR",
+   "title": "Generator template: Ops orchestrator",
+   "category": "agent",
+   "summary": "Deterministic expansion template for this item; generated output labeled GENERATED, append-only.",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/ai-additions/generator.html",
+   "source": "independent generator database"
+  },
+  {
+   "id": "GEN-TPL-OPS-SCHEDULER",
+   "title": "Generator template: Ops scheduler",
+   "category": "agent",
+   "summary": "Deterministic expansion template for this item; generated output labeled GENERATED, append-only.",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/ai-additions/generator.html",
+   "source": "independent generator database"
+  },
+  {
+   "id": "GEN-TPL-OPS-BUDGET-WATCH",
+   "title": "Generator template: Ops budget-watch",
+   "category": "agent",
+   "summary": "Deterministic expansion template for this item; generated output labeled GENERATED, append-only.",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/ai-additions/generator.html",
+   "source": "independent generator database"
+  },
+  {
+   "id": "GEN-TPL-OPS-TRACE-KEEPER",
+   "title": "Generator template: Ops trace-keeper",
+   "category": "agent",
+   "summary": "Deterministic expansion template for this item; generated output labeled GENERATED, append-only.",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/ai-additions/generator.html",
+   "source": "independent generator database"
+  },
+  {
+   "id": "GEN-TPL-OPS-REPORTER",
+   "title": "Generator template: Ops reporter",
+   "category": "agent",
+   "summary": "Deterministic expansion template for this item; generated output labeled GENERATED, append-only.",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/ai-additions/generator.html",
+   "source": "independent generator database"
+  },
+  {
+   "id": "GEN-TPL-OPS-GATEKEEPER",
+   "title": "Generator template: Ops gatekeeper",
+   "category": "agent",
+   "summary": "Deterministic expansion template for this item; generated output labeled GENERATED, append-only.",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/ai-additions/generator.html",
+   "source": "independent generator database"
+  },
+  {
+   "id": "GEN-TPL-CALCULATOR",
+   "title": "Generator template: calculator",
+   "category": "tool",
+   "summary": "Deterministic expansion template for this item; generated output labeled GENERATED, append-only.",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/ai-additions/generator.html",
+   "source": "independent generator database"
+  },
+  {
+   "id": "GEN-TPL-WORD-COUNT",
+   "title": "Generator template: word_count",
+   "category": "tool",
+   "summary": "Deterministic expansion template for this item; generated output labeled GENERATED, append-only.",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/ai-additions/generator.html",
+   "source": "independent generator database"
+  },
+  {
+   "id": "GEN-TPL-SUMMARIZE-EXTRACT",
+   "title": "Generator template: summarize_extract",
+   "category": "tool",
+   "summary": "Deterministic expansion template for this item; generated output labeled GENERATED, append-only.",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/ai-additions/generator.html",
+   "source": "independent generator database"
+  },
+  {
+   "id": "GEN-TPL-HASH-TEXT",
+   "title": "Generator template: hash_text",
+   "category": "tool",
+   "summary": "Deterministic expansion template for this item; generated output labeled GENERATED, append-only.",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/ai-additions/generator.html",
+   "source": "independent generator database"
+  },
+  {
+   "id": "GEN-TPL-SLUGIFY",
+   "title": "Generator template: slugify",
+   "category": "tool",
+   "summary": "Deterministic expansion template for this item; generated output labeled GENERATED, append-only.",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/ai-additions/generator.html",
+   "source": "independent generator database"
+  },
+  {
+   "id": "GEN-TPL-UNIT-CONVERT",
+   "title": "Generator template: unit_convert",
+   "category": "tool",
+   "summary": "Deterministic expansion template for this item; generated output labeled GENERATED, append-only.",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/ai-additions/generator.html",
+   "source": "independent generator database"
+  },
+  {
+   "id": "GEN-TPL-DATE-DIFF",
+   "title": "Generator template: date_diff",
+   "category": "tool",
+   "summary": "Deterministic expansion template for this item; generated output labeled GENERATED, append-only.",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/ai-additions/generator.html",
+   "source": "independent generator database"
+  },
+  {
+   "id": "GEN-TPL-JSON-FORMAT",
+   "title": "Generator template: json_format",
+   "category": "tool",
+   "summary": "Deterministic expansion template for this item; generated output labeled GENERATED, append-only.",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/ai-additions/generator.html",
+   "source": "independent generator database"
+  },
+  {
+   "id": "GEN-TPL-CHECKLIST-MAKE",
+   "title": "Generator template: checklist_make",
+   "category": "tool",
+   "summary": "Deterministic expansion template for this item; generated output labeled GENERATED, append-only.",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/ai-additions/generator.html",
+   "source": "independent generator database"
+  },
+  {
+   "id": "GEN-TPL-SEARCH-CORPUS",
+   "title": "Generator template: search_corpus",
+   "category": "tool",
+   "summary": "Deterministic expansion template for this item; generated output labeled GENERATED, append-only.",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/ai-additions/generator.html",
+   "source": "independent generator database"
+  },
+  {
+   "id": "GEN-TPL-MEMORY-STORE",
+   "title": "Generator template: memory_store",
+   "category": "tool",
+   "summary": "Deterministic expansion template for this item; generated output labeled GENERATED, append-only.",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/ai-additions/generator.html",
+   "source": "independent generator database"
+  },
+  {
+   "id": "GEN-TPL-MEMORY-PULL",
+   "title": "Generator template: memory_pull",
+   "category": "tool",
+   "summary": "Deterministic expansion template for this item; generated output labeled GENERATED, append-only.",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/ai-additions/generator.html",
+   "source": "independent generator database"
+  }
+ ]
+}

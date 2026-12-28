@@ -1,0 +1,73 @@
+{
+ "name": "Defense-Grade AI Hardening — Supply Chain & SBOM Signature Database (normal)",
+ "author": "Anonymous of Peace",
+ "free": "Free to use. No payment needed.",
+ "updated": "2026-12-28",
+ "honest": "DEFENSIVE ONLY: hardening your own legitimate/legal systems. No defeating military/defense systems, no offensive capability. Controls are guidance + runnable local checks, not a certification. Expandable: append records, never reduce. Local/static DB AI runs now; cloud database AI NOT deployed.",
+ "database": "defense-supply-chain-sbom-signature",
+ "edition": "signature",
+ "form": "normal",
+ "expandable": true,
+ "generator": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/defense-grade-ai/generator.html",
+ "generator_note": "Generator is an independent linked thing (own normal+2.0+phone+database forms), not buried in this database.",
+ "section": "defense-grade-ai",
+ "group": "supply-chain-sbom",
+ "records": [
+  {
+   "id": "DGA-044",
+   "title": "SBOM (CycloneDX/SPDX) generated per release for code, models, datasets, and plugins (sbom_generator.py)",
+   "category": "Supply Chain & SBOM",
+   "summary": "Implementation: Implement as written; owner assigned; evidence artifact stored with release manifest; fail closed where stated. Verification: Automated check in tools/ where applicable + eval gate + periodic manual review; evidence signed and hash-chained. Priority: P0 Frameworks: {'nist_ai_rmf': 'MAP', 'nist_sp_800_53': 'SA-12 / CM-8', 'cisa_zero_trust_pillar': 'Applications & Workloads', 'owasp_llm_top10_2025': 'LLM03 Supply Chain', 'nsa_csi_area': 'Secure development', 'mitre_atlas': 'Mitigations (defensive mapping, generic)'}",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/defense-grade-ai/",
+   "source": "Defensive hardening only; no defeating military/defense systems"
+  },
+  {
+   "id": "DGA-045",
+   "title": "AI-BOM: model provenance, training/fine-tune data lineage, licenses, and known limitations",
+   "category": "Supply Chain & SBOM",
+   "summary": "Implementation: Implement as written; owner assigned; evidence artifact stored with release manifest; fail closed where stated. Verification: Automated check in tools/ where applicable + eval gate + periodic manual review; evidence signed and hash-chained. Priority: P0 Frameworks: {'nist_ai_rmf': 'MAP', 'nist_sp_800_53': 'SA-12 / CM-8', 'cisa_zero_trust_pillar': 'Applications & Workloads', 'owasp_llm_top10_2025': 'LLM03 Supply Chain', 'nsa_csi_area': 'Secure development', 'mitre_atlas': 'Mitigations (defensive mapping, generic)'}",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/defense-grade-ai/",
+   "source": "Defensive hardening only; no defeating military/defense systems"
+  },
+  {
+   "id": "DGA-046",
+   "title": "Pin dependencies by hash; no floating versions in production",
+   "category": "Supply Chain & SBOM",
+   "summary": "Implementation: Implement as written; owner assigned; evidence artifact stored with release manifest; fail closed where stated. Verification: Automated check in tools/ where applicable + eval gate + periodic manual review; evidence signed and hash-chained. Priority: P0 Frameworks: {'nist_ai_rmf': 'MAP', 'nist_sp_800_53': 'SA-12 / CM-8', 'cisa_zero_trust_pillar': 'Applications & Workloads', 'owasp_llm_top10_2025': 'LLM03 Supply Chain', 'nsa_csi_area': 'Secure development', 'mitre_atlas': 'Mitigations (defensive mapping, generic)'}",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/defense-grade-ai/",
+   "source": "Defensive hardening only; no defeating military/defense systems"
+  },
+  {
+   "id": "DGA-047",
+   "title": "Vulnerability scanning of SBOM in CI; critical findings block eval gate",
+   "category": "Supply Chain & SBOM",
+   "summary": "Implementation: Implement as written; owner assigned; evidence artifact stored with release manifest; fail closed where stated. Verification: Automated check in tools/ where applicable + eval gate + periodic manual review; evidence signed and hash-chained. Priority: P1 Frameworks: {'nist_ai_rmf': 'MAP', 'nist_sp_800_53': 'SA-12 / CM-8', 'cisa_zero_trust_pillar': 'Applications & Workloads', 'owasp_llm_top10_2025': 'LLM03 Supply Chain', 'nsa_csi_area': 'Secure development', 'mitre_atlas': 'Mitigations (defensive mapping, generic)'}",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/defense-grade-ai/",
+   "source": "Defensive hardening only; no defeating military/defense systems"
+  },
+  {
+   "id": "DGA-048",
+   "title": "Vendor/model intake checklist: provenance, signing, eval results, data practices",
+   "category": "Supply Chain & SBOM",
+   "summary": "Implementation: Implement as written; owner assigned; evidence artifact stored with release manifest; fail closed where stated. Verification: Automated check in tools/ where applicable + eval gate + periodic manual review; evidence signed and hash-chained. Priority: P1 Frameworks: {'nist_ai_rmf': 'MAP', 'nist_sp_800_53': 'SA-12 / CM-8', 'cisa_zero_trust_pillar': 'Applications & Workloads', 'owasp_llm_top10_2025': 'LLM03 Supply Chain', 'nsa_csi_area': 'Secure development', 'mitre_atlas': 'Mitigations (defensive mapping, generic)'}",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/defense-grade-ai/",
+   "source": "Defensive hardening only; no defeating military/defense systems"
+  },
+  {
+   "id": "DGA-049",
+   "title": "Mirror critical dependencies internally so upstream outage/compromise does not force unsafe fetch",
+   "category": "Supply Chain & SBOM",
+   "summary": "Implementation: Implement as written; owner assigned; evidence artifact stored with release manifest; fail closed where stated. Verification: Automated check in tools/ where applicable + eval gate + periodic manual review; evidence signed and hash-chained. Priority: P1 Frameworks: {'nist_ai_rmf': 'MAP', 'nist_sp_800_53': 'SA-12 / CM-8', 'cisa_zero_trust_pillar': 'Applications & Workloads', 'owasp_llm_top10_2025': 'LLM03 Supply Chain', 'nsa_csi_area': 'Secure development', 'mitre_atlas': 'Mitigations (defensive mapping, generic)'}",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/defense-grade-ai/",
+   "source": "Defensive hardening only; no defeating military/defense systems"
+  },
+  {
+   "id": "DGA-050",
+   "title": "Plugin/tool allowlist with signed manifests; unlisted tools cannot load",
+   "category": "Supply Chain & SBOM",
+   "summary": "Implementation: Implement as written; owner assigned; evidence artifact stored with release manifest; fail closed where stated. Verification: Automated check in tools/ where applicable + eval gate + periodic manual review; evidence signed and hash-chained. Priority: P2 Frameworks: {'nist_ai_rmf': 'MAP', 'nist_sp_800_53': 'SA-12 / CM-8', 'cisa_zero_trust_pillar': 'Applications & Workloads', 'owasp_llm_top10_2025': 'LLM03 Supply Chain', 'nsa_csi_area': 'Secure development', 'mitre_atlas': 'Mitigations (defensive mapping, generic)'}",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/defense-grade-ai/",
+   "source": "Defensive hardening only; no defeating military/defense systems"
+  }
+ ]
+}

@@ -1,0 +1,145 @@
+{
+ "name": "Signature Knowledge Libraries — Species Signature Database (normal)",
+ "author": "Anonymous of Peace",
+ "free": "Free to use. No payment needed.",
+ "updated": "2026-12-28",
+ "honest": "Public-domain / open metadata only. No paywall text, no private data. Every Signature record pairs its official record with provenance. Domain plan is a plan only — no domain purchased. Expandable: append records, never reduce. Local/static DB AI runs now; cloud database AI NOT deployed.",
+ "database": "knowledge-species-signature",
+ "edition": "signature",
+ "form": "normal",
+ "expandable": true,
+ "generator": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/knowledge-libraries/generator.html",
+ "generator_note": "Generator is an independent linked thing (own normal+2.0+phone+database forms), not buried in this database.",
+ "section": "knowledge-libraries",
+ "group": "species",
+ "records": [
+  {
+   "id": "KL-18-0001-SIG",
+   "title": "Homo sapiens",
+   "category": "Species",
+   "summary": "Human; primate species, family Hominidae. Signature edition: original reorganization for study and AI retrieval — same identified work/fact as the paired official record, with citation maker formats, cross-reference keys, and provenance preserved. Not a copy of any paywalled text.",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/knowledge-libraries/",
+   "source": " | Signature original descriptor/organization; underlying official record license: CC BY 4.0 (GBIF-mediated data); taxon descriptors original | pair KL-18-0001"
+  },
+  {
+   "id": "KL-18-0002-SIG",
+   "title": "Panthera leo",
+   "category": "Species",
+   "summary": "Lion; large cat native to Africa and a small population in India. Signature edition: original reorganization for study and AI retrieval — same identified work/fact as the paired official record, with citation maker formats, cross-reference keys, and provenance preserved. Not a copy of any paywalled text.",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/knowledge-libraries/",
+   "source": " | Signature original descriptor/organization; underlying official record license: CC BY 4.0 (GBIF-mediated data); taxon descriptors original | pair KL-18-0002"
+  },
+  {
+   "id": "KL-18-0003-SIG",
+   "title": "Loxodonta africana",
+   "category": "Species",
+   "summary": "African bush elephant; largest living land animal. Signature edition: original reorganization for study and AI retrieval — same identified work/fact as the paired official record, with citation maker formats, cross-reference keys, and provenance preserved. Not a copy of any paywalled text.",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/knowledge-libraries/",
+   "source": " | Signature original descriptor/organization; underlying official record license: CC BY 4.0 (GBIF-mediated data); taxon descriptors original | pair KL-18-0003"
+  },
+  {
+   "id": "KL-18-0004-SIG",
+   "title": "Balaenoptera musculus",
+   "category": "Species",
+   "summary": "Blue whale; largest known animal to have lived. Signature edition: original reorganization for study and AI retrieval — same identified work/fact as the paired official record, with citation maker formats, cross-reference keys, and provenance preserved. Not a copy of any paywalled text.",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/knowledge-libraries/",
+   "source": " | Signature original descriptor/organization; underlying official record license: CC BY 4.0 (GBIF-mediated data); taxon descriptors original | pair KL-18-0004"
+  },
+  {
+   "id": "KL-18-0005-SIG",
+   "title": "Quercus robur",
+   "category": "Species",
+   "summary": "English oak; long-lived deciduous tree of Europe. Signature edition: original reorganization for study and AI retrieval — same identified work/fact as the paired official record, with citation maker formats, cross-reference keys, and provenance preserved. Not a copy of any paywalled text.",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/knowledge-libraries/",
+   "source": " | Signature original descriptor/organization; underlying official record license: CC BY 4.0 (GBIF-mediated data); taxon descriptors original | pair KL-18-0005"
+  },
+  {
+   "id": "KL-18-0006-SIG",
+   "title": "Apis mellifera",
+   "category": "Species",
+   "summary": "Western honey bee; pollinator kept for honey production. Signature edition: original reorganization for study and AI retrieval — same identified work/fact as the paired official record, with citation maker formats, cross-reference keys, and provenance preserved. Not a copy of any paywalled text.",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/knowledge-libraries/",
+   "source": " | Signature original descriptor/organization; underlying official record license: CC BY 4.0 (GBIF-mediated data); taxon descriptors original | pair KL-18-0006"
+  },
+  {
+   "id": "KL-18-0007-SIG",
+   "title": "Falco peregrinus",
+   "category": "Species",
+   "summary": "Peregrine falcon; fast-diving bird of prey found worldwide. Signature edition: original reorganization for study and AI retrieval — same identified work/fact as the paired official record, with citation maker formats, cross-reference keys, and provenance preserved. Not a copy of any paywalled text.",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/knowledge-libraries/",
+   "source": " | Signature original descriptor/organization; underlying official record license: CC BY 4.0 (GBIF-mediated data); taxon descriptors original | pair KL-18-0007"
+  },
+  {
+   "id": "KL-18-0008-SIG",
+   "title": "Canis lupus",
+   "category": "Species",
+   "summary": "Gray wolf; wild ancestor of the domestic dog. Signature edition: original reorganization for study and AI retrieval — same identified work/fact as the paired official record, with citation maker formats, cross-reference keys, and provenance preserved. Not a copy of any paywalled text.",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/knowledge-libraries/",
+   "source": " | Signature original descriptor/organization; underlying official record license: CC BY 4.0 (GBIF-mediated data); taxon descriptors original | pair KL-18-0008"
+  },
+  {
+   "id": "KL-18-0009-SIG",
+   "title": "Felis catus",
+   "category": "Species",
+   "summary": "Domestic cat; small carnivorous mammal kept worldwide. Signature edition: original reorganization for study and AI retrieval — same identified work/fact as the paired official record, with citation maker formats, cross-reference keys, and provenance preserved. Not a copy of any paywalled text.",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/knowledge-libraries/",
+   "source": " | Signature original descriptor/organization; underlying official record license: CC BY 4.0 (GBIF-mediated data); taxon descriptors original | pair KL-18-0009"
+  },
+  {
+   "id": "KL-18-0010-SIG",
+   "title": "Ailuropoda melanoleuca",
+   "category": "Species",
+   "summary": "Giant panda; bear native to central China, bamboo specialist. Signature edition: original reorganization for study and AI retrieval — same identified work/fact as the paired official record, with citation maker formats, cross-reference keys, and provenance preserved. Not a copy of any paywalled text.",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/knowledge-libraries/",
+   "source": " | Signature original descriptor/organization; underlying official record license: CC BY 4.0 (GBIF-mediated data); taxon descriptors original | pair KL-18-0010"
+  },
+  {
+   "id": "KL-18-0011-SIG",
+   "title": "Danaus plexippus",
+   "category": "Species",
+   "summary": "Monarch butterfly; known for long-distance migration in North America. Signature edition: original reorganization for study and AI retrieval — same identified work/fact as the paired official record, with citation maker formats, cross-reference keys, and provenance preserved. Not a copy of any paywalled text.",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/knowledge-libraries/",
+   "source": " | Signature original descriptor/organization; underlying official record license: CC BY 4.0 (GBIF-mediated data); taxon descriptors original | pair KL-18-0011"
+  },
+  {
+   "id": "KL-18-0012-SIG",
+   "title": "Sequoiadendron giganteum",
+   "category": "Species",
+   "summary": "Giant sequoia; massive conifer of California's Sierra Nevada. Signature edition: original reorganization for study and AI retrieval — same identified work/fact as the paired official record, with citation maker formats, cross-reference keys, and provenance preserved. Not a copy of any paywalled text.",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/knowledge-libraries/",
+   "source": " | Signature original descriptor/organization; underlying official record license: CC BY 4.0 (GBIF-mediated data); taxon descriptors original | pair KL-18-0012"
+  },
+  {
+   "id": "KL-18-0013-SIG",
+   "title": "Carcharodon carcharias",
+   "category": "Species",
+   "summary": "Great white shark; large predatory shark of coastal oceans. Signature edition: original reorganization for study and AI retrieval — same identified work/fact as the paired official record, with citation maker formats, cross-reference keys, and provenance preserved. Not a copy of any paywalled text.",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/knowledge-libraries/",
+   "source": " | Signature original descriptor/organization; underlying official record license: CC BY 4.0 (GBIF-mediated data); taxon descriptors original | pair KL-18-0013"
+  },
+  {
+   "id": "KL-18-0014-SIG",
+   "title": "Chelonia mydas",
+   "category": "Species",
+   "summary": "Green sea turtle; herbivorous marine turtle of warm seas. Signature edition: original reorganization for study and AI retrieval — same identified work/fact as the paired official record, with citation maker formats, cross-reference keys, and provenance preserved. Not a copy of any paywalled text.",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/knowledge-libraries/",
+   "source": " | Signature original descriptor/organization; underlying official record license: CC BY 4.0 (GBIF-mediated data); taxon descriptors original | pair KL-18-0014"
+  },
+  {
+   "id": "KL-18-0015-SIG",
+   "title": "Pinus sylvestris",
+   "category": "Species",
+   "summary": "Scots pine; widely distributed conifer across Eurasia. Signature edition: original reorganization for study and AI retrieval — same identified work/fact as the paired official record, with citation maker formats, cross-reference keys, and provenance preserved. Not a copy of any paywalled text.",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/knowledge-libraries/",
+   "source": " | Signature original descriptor/organization; underlying official record license: CC BY 4.0 (GBIF-mediated data); taxon descriptors original | pair KL-18-0015"
+  },
+  {
+   "id": "KL-18-0016-SIG",
+   "title": "Octopus vulgaris",
+   "category": "Species",
+   "summary": "Common octopus; intelligent cephalopod of temperate and tropical seas. Signature edition: original reorganization for study and AI retrieval — same identified work/fact as the paired official record, with citation maker formats, cross-reference keys, and provenance preserved. Not a copy of any paywalled text.",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/knowledge-libraries/",
+   "source": " | Signature original descriptor/organization; underlying official record license: CC BY 4.0 (GBIF-mediated data); taxon descriptors original | pair KL-18-0016"
+  }
+ ]
+}

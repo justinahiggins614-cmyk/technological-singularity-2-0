@@ -1,0 +1,145 @@
+{
+ "name": "Signature Knowledge Libraries — Laws & Public Codes Database 2.0",
+ "author": "Anonymous of Peace",
+ "free": "Free to use. No payment needed.",
+ "updated": "2026-12-28",
+ "honest": "Public-domain / open metadata only. No paywall text, no private data. Every Signature record pairs its official record with provenance. Domain plan is a plan only — no domain purchased. Expandable: append records, never reduce. Local/static DB AI runs now; cloud database AI NOT deployed.",
+ "database": "knowledge-laws-public-codes-2-0",
+ "edition": "public",
+ "form": "2.0",
+ "expandable": true,
+ "generator": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/knowledge-libraries/generator.html",
+ "generator_note": "Generator is an independent linked thing (own normal+2.0+phone+database forms), not buried in this database.",
+ "section": "knowledge-libraries",
+ "group": "laws-public-codes",
+ "records": [
+  {
+   "id": "KL-16-0001-OFF",
+   "title": "US Constitution (1788)",
+   "category": "Laws & Public Codes",
+   "summary": "Supreme law of the United States; public-domain government text. ",
+   "url": "https://www.govinfo.gov/",
+   "source": "Official government publications (US) | Public domain (US federal government works); summaries original, not legal advice | pair KL-16-0001"
+  },
+  {
+   "id": "KL-16-0002-OFF",
+   "title": "Bill of Rights (1791)",
+   "category": "Laws & Public Codes",
+   "summary": "First ten amendments to the US Constitution; public domain. ",
+   "url": "https://www.govinfo.gov/",
+   "source": "Official government publications (US) | Public domain (US federal government works); summaries original, not legal advice | pair KL-16-0002"
+  },
+  {
+   "id": "KL-16-0003-OFF",
+   "title": "Declaration of Independence (1776)",
+   "category": "Laws & Public Codes",
+   "summary": "Founding document of the United States; public domain. ",
+   "url": "https://www.govinfo.gov/",
+   "source": "Official government publications (US) | Public domain (US federal government works); summaries original, not legal advice | pair KL-16-0003"
+  },
+  {
+   "id": "KL-16-0004-OFF",
+   "title": "Copyright Act — 17 USC",
+   "category": "Laws & Public Codes",
+   "summary": "Federal copyright law; public-domain government text, summarized here only. ",
+   "url": "https://www.govinfo.gov/",
+   "source": "Official government publications (US) | Public domain (US federal government works); summaries original, not legal advice | pair KL-16-0004"
+  },
+  {
+   "id": "KL-16-0005-OFF",
+   "title": "Freedom of Information Act (1966)",
+   "category": "Laws & Public Codes",
+   "summary": "Law granting public access to federal agency records; public domain text. ",
+   "url": "https://www.govinfo.gov/",
+   "source": "Official government publications (US) | Public domain (US federal government works); summaries original, not legal advice | pair KL-16-0005"
+  },
+  {
+   "id": "KL-16-0006-OFF",
+   "title": "Civil Rights Act of 1964",
+   "category": "Laws & Public Codes",
+   "summary": "Federal law prohibiting discrimination; public domain text. ",
+   "url": "https://www.govinfo.gov/",
+   "source": "Official government publications (US) | Public domain (US federal government works); summaries original, not legal advice | pair KL-16-0006"
+  },
+  {
+   "id": "KL-16-0007-OFF",
+   "title": "Americans with Disabilities Act (1990)",
+   "category": "Laws & Public Codes",
+   "summary": "Federal civil-rights law on disability access; public domain text. ",
+   "url": "https://www.govinfo.gov/",
+   "source": "Official government publications (US) | Public domain (US federal government works); summaries original, not legal advice | pair KL-16-0007"
+  },
+  {
+   "id": "KL-16-0008-OFF",
+   "title": "Clean Air Act",
+   "category": "Laws & Public Codes",
+   "summary": "Federal law regulating air emissions; public domain text. ",
+   "url": "https://www.govinfo.gov/",
+   "source": "Official government publications (US) | Public domain (US federal government works); summaries original, not legal advice | pair KL-16-0008"
+  },
+  {
+   "id": "KL-16-0009-OFF",
+   "title": "Voting Rights Act of 1965",
+   "category": "Laws & Public Codes",
+   "summary": "Federal law protecting voting rights; public domain text. ",
+   "url": "https://www.govinfo.gov/",
+   "source": "Official government publications (US) | Public domain (US federal government works); summaries original, not legal advice | pair KL-16-0009"
+  },
+  {
+   "id": "KL-16-0010-OFF",
+   "title": "Federal Rules of Civil Procedure",
+   "category": "Laws & Public Codes",
+   "summary": "Rules governing US federal civil cases; public domain text. ",
+   "url": "https://www.govinfo.gov/",
+   "source": "Official government publications (US) | Public domain (US federal government works); summaries original, not legal advice | pair KL-16-0010"
+  },
+  {
+   "id": "KL-16-0011-OFF",
+   "title": "Uniform Commercial Code (overview)",
+   "category": "Laws & Public Codes",
+   "summary": "Model commercial law adopted by states; overview metadata only. ",
+   "url": "https://www.govinfo.gov/",
+   "source": "Official government publications (US) | Public domain (US federal government works); summaries original, not legal advice | pair KL-16-0011"
+  },
+  {
+   "id": "KL-16-0012-OFF",
+   "title": "Geneva Conventions (1949)",
+   "category": "Laws & Public Codes",
+   "summary": "International humanitarian law treaties; official texts via ICRC. ",
+   "url": "https://www.govinfo.gov/",
+   "source": "Official government publications (US) | Public domain (US federal government works); summaries original, not legal advice | pair KL-16-0012"
+  },
+  {
+   "id": "KL-16-0013-OFF",
+   "title": "Universal Declaration of Human Rights (1948)",
+   "category": "Laws & Public Codes",
+   "summary": "UN declaration of fundamental human rights; freely available. ",
+   "url": "https://www.govinfo.gov/",
+   "source": "Official government publications (US) | Public domain (US federal government works); summaries original, not legal advice | pair KL-16-0013"
+  },
+  {
+   "id": "KL-16-0014-OFF",
+   "title": "Patent Act — 35 USC",
+   "category": "Laws & Public Codes",
+   "summary": "Federal patent law; public-domain government text. ",
+   "url": "https://www.govinfo.gov/",
+   "source": "Official government publications (US) | Public domain (US federal government works); summaries original, not legal advice | pair KL-16-0014"
+  },
+  {
+   "id": "KL-16-0015-OFF",
+   "title": "Trademark Act (Lanham Act) — 15 USC",
+   "category": "Laws & Public Codes",
+   "summary": "Federal trademark law; public-domain government text. ",
+   "url": "https://www.govinfo.gov/",
+   "source": "Official government publications (US) | Public domain (US federal government works); summaries original, not legal advice | pair KL-16-0015"
+  },
+  {
+   "id": "KL-16-0016-OFF",
+   "title": "Social Security Act (1935)",
+   "category": "Laws & Public Codes",
+   "summary": "Federal law establishing Social Security programs; public domain text. ",
+   "url": "https://www.govinfo.gov/",
+   "source": "Official government publications (US) | Public domain (US federal government works); summaries original, not legal advice | pair KL-16-0016"
+  }
+ ]
+}

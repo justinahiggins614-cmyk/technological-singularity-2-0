@@ -1,0 +1,2656 @@
+{
+ "name": "Civilization Future Tech Generator Signature Database 2.0",
+ "author": "Anonymous of Peace",
+ "free": "Free to use. No payment needed.",
+ "updated": "2026-12-28",
+ "honest": "Generator is independent linked thing; generated labeled; cloud NOT deployed.",
+ "database": "civ-generator-signature-2-0",
+ "edition": "signature",
+ "form": "2.0",
+ "expandable": true,
+ "generator": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/civ-future-tech/generator.html",
+ "section": "civ-future-tech",
+ "group": "generator",
+ "records": [
+  {
+   "id": "GEN-TPL-STELLAR-ENCLOSURE-ARRAYS-CIVILIZATION-II",
+   "title": "Generator template: Stellar Enclosure Arrays — Civilization III (Galactic)",
+   "category": "Civilization III · Energy",
+   "summary": "Deterministic expansion template for this item; generated output labeled GENERATED, append-only.",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/civ-future-tech/generator.html",
+   "source": "independent generator database"
+  },
+  {
+   "id": "GEN-TPL-FUSION-FUEL-LOGISTICS-WEB-CIVILIZATION-I",
+   "title": "Generator template: Fusion Fuel Logistics Web — Civilization III (Galactic)",
+   "category": "Civilization III · Energy",
+   "summary": "Deterministic expansion template for this item; generated output labeled GENERATED, append-only.",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/civ-future-tech/generator.html",
+   "source": "independent generator database"
+  },
+  {
+   "id": "GEN-TPL-ANTIMATTER-FREE-ENERGY-STORAGE-CIVILIZAT",
+   "title": "Generator template: Antimatter-Free Energy Storage — Civilization III (Galactic)",
+   "category": "Civilization III · Energy",
+   "summary": "Deterministic expansion template for this item; generated output labeled GENERATED, append-only.",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/civ-future-tech/generator.html",
+   "source": "independent generator database"
+  },
+  {
+   "id": "GEN-TPL-WASTE-HEAT-RECYCLING-CITIES-CIVILIZATION",
+   "title": "Generator template: Waste-Heat Recycling Cities — Civilization III (Galactic)",
+   "category": "Civilization III · Energy",
+   "summary": "Deterministic expansion template for this item; generated output labeled GENERATED, append-only.",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/civ-future-tech/generator.html",
+   "source": "independent generator database"
+  },
+  {
+   "id": "GEN-TPL-VACUUM-ZERO-POINT-RESEARCH-PROGRAM-CIVIL",
+   "title": "Generator template: Vacuum / Zero-Point Research Program — Civilization III (Galactic)",
+   "category": "Civilization III · Energy",
+   "summary": "Deterministic expansion template for this item; generated output labeled GENERATED, append-only.",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/civ-future-tech/generator.html",
+   "source": "independent generator database"
+  },
+  {
+   "id": "GEN-TPL-DARK-ENERGY-COSMOLOGY-PROBES-CIVILIZATIO",
+   "title": "Generator template: Dark-Energy Cosmology Probes — Civilization III (Galactic)",
+   "category": "Civilization III · Energy",
+   "summary": "Deterministic expansion template for this item; generated output labeled GENERATED, append-only.",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/civ-future-tech/generator.html",
+   "source": "independent generator database"
+  },
+  {
+   "id": "GEN-TPL-BLACK-HOLE-ACCRETION-POWER-STATIONS-CIVI",
+   "title": "Generator template: Black-Hole Accretion Power Stations — Civilization III (Galactic)",
+   "category": "Civilization III · Energy",
+   "summary": "Deterministic expansion template for this item; generated output labeled GENERATED, append-only.",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/civ-future-tech/generator.html",
+   "source": "independent generator database"
+  },
+  {
+   "id": "GEN-TPL-INTERSTELLAR-POWER-BEAMING-CIVILIZATION-",
+   "title": "Generator template: Interstellar Power Beaming — Civilization III (Galactic)",
+   "category": "Civilization III · Energy",
+   "summary": "Deterministic expansion template for this item; generated output labeled GENERATED, append-only.",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/civ-future-tech/generator.html",
+   "source": "independent generator database"
+  },
+  {
+   "id": "GEN-TPL-GRID-RESILIENCE-ISLANDING-CIVILIZATION-I",
+   "title": "Generator template: Grid Resilience & Islanding — Civilization III (Galactic)",
+   "category": "Civilization III · Energy",
+   "summary": "Deterministic expansion template for this item; generated output labeled GENERATED, append-only.",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/civ-future-tech/generator.html",
+   "source": "independent generator database"
+  },
+  {
+   "id": "GEN-TPL-ENERGY-ACCOUNTING-STANDARD-CIVILIZATION-",
+   "title": "Generator template: Energy Accounting Standard — Civilization III (Galactic)",
+   "category": "Civilization III · Energy",
+   "summary": "Deterministic expansion template for this item; generated output labeled GENERATED, append-only.",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/civ-future-tech/generator.html",
+   "source": "independent generator database"
+  },
+  {
+   "id": "GEN-TPL-REVERSIBLE-COMPUTING-FABRICS-CIVILIZATIO",
+   "title": "Generator template: Reversible Computing Fabrics — Civilization III (Galactic)",
+   "category": "Civilization III · Compute",
+   "summary": "Deterministic expansion template for this item; generated output labeled GENERATED, append-only.",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/civ-future-tech/generator.html",
+   "source": "independent generator database"
+  },
+  {
+   "id": "GEN-TPL-PHOTONIC-OPTICAL-PROCESSORS-CIVILIZATION",
+   "title": "Generator template: Photonic / Optical Processors — Civilization III (Galactic)",
+   "category": "Civilization III · Compute",
+   "summary": "Deterministic expansion template for this item; generated output labeled GENERATED, append-only.",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/civ-future-tech/generator.html",
+   "source": "independent generator database"
+  },
+  {
+   "id": "GEN-TPL-DISTRIBUTED-GALACTIC-COMPUTE-CIVILIZATIO",
+   "title": "Generator template: Distributed Galactic Compute — Civilization III (Galactic)",
+   "category": "Civilization III · Compute",
+   "summary": "Deterministic expansion template for this item; generated output labeled GENERATED, append-only.",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/civ-future-tech/generator.html",
+   "source": "independent generator database"
+  },
+  {
+   "id": "GEN-TPL-ERROR-CORRECTED-QUANTUM-NETWORKS-CIVILIZ",
+   "title": "Generator template: Error-Corrected Quantum Networks — Civilization III (Galactic)",
+   "category": "Civilization III · Compute",
+   "summary": "Deterministic expansion template for this item; generated output labeled GENERATED, append-only.",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/civ-future-tech/generator.html",
+   "source": "independent generator database"
+  },
+  {
+   "id": "GEN-TPL-NEUROMORPHIC-HABITAT-CONTROLLERS-CIVILIZ",
+   "title": "Generator template: Neuromorphic Habitat Controllers — Civilization III (Galactic)",
+   "category": "Civilization III · Compute",
+   "summary": "Deterministic expansion template for this item; generated output labeled GENERATED, append-only.",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/civ-future-tech/generator.html",
+   "source": "independent generator database"
+  },
+  {
+   "id": "GEN-TPL-MEMORY-CENTRIC-ARCHITECTURES-CIVILIZATIO",
+   "title": "Generator template: Memory-Centric Architectures — Civilization III (Galactic)",
+   "category": "Civilization III · Compute",
+   "summary": "Deterministic expansion template for this item; generated output labeled GENERATED, append-only.",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/civ-future-tech/generator.html",
+   "source": "independent generator database"
+  },
+  {
+   "id": "GEN-TPL-SELF-VERIFYING-SOFTWARE-STACK-CIVILIZATI",
+   "title": "Generator template: Self-Verifying Software Stack — Civilization III (Galactic)",
+   "category": "Civilization III · Compute",
+   "summary": "Deterministic expansion template for this item; generated output labeled GENERATED, append-only.",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/civ-future-tech/generator.html",
+   "source": "independent generator database"
+  },
+  {
+   "id": "GEN-TPL-ANALOG-PHYSICS-SIMULATORS-CIVILIZATION-I",
+   "title": "Generator template: Analog / Physics Simulators — Civilization III (Galactic)",
+   "category": "Civilization III · Compute",
+   "summary": "Deterministic expansion template for this item; generated output labeled GENERATED, append-only.",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/civ-future-tech/generator.html",
+   "source": "independent generator database"
+  },
+  {
+   "id": "GEN-TPL-COMPUTE-RATIONING-SCHEDULING-CIVILIZATIO",
+   "title": "Generator template: Compute Rationing & Scheduling — Civilization III (Galactic)",
+   "category": "Civilization III · Compute",
+   "summary": "Deterministic expansion template for this item; generated output labeled GENERATED, append-only.",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/civ-future-tech/generator.html",
+   "source": "independent generator database"
+  },
+  {
+   "id": "GEN-TPL-ARCHIVE-GRADE-COLD-STORAGE-CIVILIZATION-",
+   "title": "Generator template: Archive-Grade Cold Storage — Civilization III (Galactic)",
+   "category": "Civilization III · Compute",
+   "summary": "Deterministic expansion template for this item; generated output labeled GENERATED, append-only.",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/civ-future-tech/generator.html",
+   "source": "independent generator database"
+  },
+  {
+   "id": "GEN-TPL-PROGRAMMABLE-MATTER-BOUNDED-CIVILIZATION",
+   "title": "Generator template: Programmable Matter (Bounded) — Civilization III (Galactic)",
+   "category": "Civilization III · Materials",
+   "summary": "Deterministic expansion template for this item; generated output labeled GENERATED, append-only.",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/civ-future-tech/generator.html",
+   "source": "independent generator database"
+  },
+  {
+   "id": "GEN-TPL-ULTRA-STRONG-LIGHT-STRUCTURES-CIVILIZATI",
+   "title": "Generator template: Ultra-Strong Light Structures — Civilization III (Galactic)",
+   "category": "Civilization III · Materials",
+   "summary": "Deterministic expansion template for this item; generated output labeled GENERATED, append-only.",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/civ-future-tech/generator.html",
+   "source": "independent generator database"
+  },
+  {
+   "id": "GEN-TPL-SELF-HEALING-HULLS-HABITATS-CIVILIZATION",
+   "title": "Generator template: Self-Healing Hulls & Habitats — Civilization III (Galactic)",
+   "category": "Civilization III · Materials",
+   "summary": "Deterministic expansion template for this item; generated output labeled GENERATED, append-only.",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/civ-future-tech/generator.html",
+   "source": "independent generator database"
+  },
+  {
+   "id": "GEN-TPL-RADIATION-SHIELDING-COMPOSITES-CIVILIZAT",
+   "title": "Generator template: Radiation-Shielding Composites — Civilization III (Galactic)",
+   "category": "Civilization III · Materials",
+   "summary": "Deterministic expansion template for this item; generated output labeled GENERATED, append-only.",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/civ-future-tech/generator.html",
+   "source": "independent generator database"
+  },
+  {
+   "id": "GEN-TPL-SUPERCONDUCTORS-AT-HABITAT-TEMPERATURES-",
+   "title": "Generator template: Superconductors at Habitat Temperatures — Civilization III (Galactic)",
+   "category": "Civilization III · Materials",
+   "summary": "Deterministic expansion template for this item; generated output labeled GENERATED, append-only.",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/civ-future-tech/generator.html",
+   "source": "independent generator database"
+  },
+  {
+   "id": "GEN-TPL-ASTEROID-REGOLITH-FEEDSTOCK-REFINING-CIV",
+   "title": "Generator template: Asteroid & Regolith Feedstock Refining — Civilization III (Galactic)",
+   "category": "Civilization III · Materials",
+   "summary": "Deterministic expansion template for this item; generated output labeled GENERATED, append-only.",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/civ-future-tech/generator.html",
+   "source": "independent generator database"
+  },
+  {
+   "id": "GEN-TPL-METAMATERIALS-FOR-HEAT-LIGHT-CIVILIZATIO",
+   "title": "Generator template: Metamaterials for Heat & Light — Civilization III (Galactic)",
+   "category": "Civilization III · Materials",
+   "summary": "Deterministic expansion template for this item; generated output labeled GENERATED, append-only.",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/civ-future-tech/generator.html",
+   "source": "independent generator database"
+  },
+  {
+   "id": "GEN-TPL-LONG-LIFE-BEARINGS-MECHANISMS-CIVILIZATI",
+   "title": "Generator template: Long-Life Bearings & Mechanisms — Civilization III (Galactic)",
+   "category": "Civilization III · Materials",
+   "summary": "Deterministic expansion template for this item; generated output labeled GENERATED, append-only.",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/civ-future-tech/generator.html",
+   "source": "independent generator database"
+  },
+  {
+   "id": "GEN-TPL-RECYCLING-AT-ATOMIC-FIDELITY-CIVILIZATIO",
+   "title": "Generator template: Recycling at Atomic Fidelity — Civilization III (Galactic)",
+   "category": "Civilization III · Materials",
+   "summary": "Deterministic expansion template for this item; generated output labeled GENERATED, append-only.",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/civ-future-tech/generator.html",
+   "source": "independent generator database"
+  },
+  {
+   "id": "GEN-TPL-MATERIALS-PASSPORT-STANDARD-CIVILIZATION",
+   "title": "Generator template: Materials Passport Standard — Civilization III (Galactic)",
+   "category": "Civilization III · Materials",
+   "summary": "Deterministic expansion template for this item; generated output labeled GENERATED, append-only.",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/civ-future-tech/generator.html",
+   "source": "independent generator database"
+  },
+  {
+   "id": "GEN-TPL-GENERATION-HABITAT-FLEETS-CIVILIZATION-I",
+   "title": "Generator template: Generation Habitat Fleets — Civilization III (Galactic)",
+   "category": "Civilization III · Space",
+   "summary": "Deterministic expansion template for this item; generated output labeled GENERATED, append-only.",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/civ-future-tech/generator.html",
+   "source": "independent generator database"
+  },
+  {
+   "id": "GEN-TPL-RELATIVISTIC-SHIP-DESIGN-STUDIES-CIVILIZ",
+   "title": "Generator template: Relativistic Ship Design Studies — Civilization III (Galactic)",
+   "category": "Civilization III · Space",
+   "summary": "Deterministic expansion template for this item; generated output labeled GENERATED, append-only.",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/civ-future-tech/generator.html",
+   "source": "independent generator database"
+  },
+  {
+   "id": "GEN-TPL-INTERSTELLAR-NAVIGATION-TIMING-CIVILIZAT",
+   "title": "Generator template: Interstellar Navigation & Timing — Civilization III (Galactic)",
+   "category": "Civilization III · Space",
+   "summary": "Deterministic expansion template for this item; generated output labeled GENERATED, append-only.",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/civ-future-tech/generator.html",
+   "source": "independent generator database"
+  },
+  {
+   "id": "GEN-TPL-TERRAFORMING-ETHICS-ENGINEERING-CIVILIZA",
+   "title": "Generator template: Terraforming Ethics & Engineering — Civilization III (Galactic)",
+   "category": "Civilization III · Space",
+   "summary": "Deterministic expansion template for this item; generated output labeled GENERATED, append-only.",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/civ-future-tech/generator.html",
+   "source": "independent generator database"
+  },
+  {
+   "id": "GEN-TPL-ORBITAL-RINGS-SPACE-ELEVATORS-CIVILIZATI",
+   "title": "Generator template: Orbital Rings & Space Elevators — Civilization III (Galactic)",
+   "category": "Civilization III · Space",
+   "summary": "Deterministic expansion template for this item; generated output labeled GENERATED, append-only.",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/civ-future-tech/generator.html",
+   "source": "independent generator database"
+  },
+  {
+   "id": "GEN-TPL-DEEP-SPACE-RESCUE-SALVAGE-CIVILIZATION-I",
+   "title": "Generator template: Deep-Space Rescue & Salvage — Civilization III (Galactic)",
+   "category": "Civilization III · Space",
+   "summary": "Deterministic expansion template for this item; generated output labeled GENERATED, append-only.",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/civ-future-tech/generator.html",
+   "source": "independent generator database"
+  },
+  {
+   "id": "GEN-TPL-EXOPLANET-SURVEY-COMPLETENESS-CIVILIZATI",
+   "title": "Generator template: Exoplanet Survey Completeness — Civilization III (Galactic)",
+   "category": "Civilization III · Space",
+   "summary": "Deterministic expansion template for this item; generated output labeled GENERATED, append-only.",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/civ-future-tech/generator.html",
+   "source": "independent generator database"
+  },
+  {
+   "id": "GEN-TPL-GRAVITATIONAL-WAVE-ASTRONOMY-ARRAYS-CIVI",
+   "title": "Generator template: Gravitational-Wave Astronomy Arrays — Civilization III (Galactic)",
+   "category": "Civilization III · Space",
+   "summary": "Deterministic expansion template for this item; generated output labeled GENERATED, append-only.",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/civ-future-tech/generator.html",
+   "source": "independent generator database"
+  },
+  {
+   "id": "GEN-TPL-COSMIC-HAZARD-EARLY-WARNING-CIVILIZATION",
+   "title": "Generator template: Cosmic Hazard Early Warning — Civilization III (Galactic)",
+   "category": "Civilization III · Space",
+   "summary": "Deterministic expansion template for this item; generated output labeled GENERATED, append-only.",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/civ-future-tech/generator.html",
+   "source": "independent generator database"
+  },
+  {
+   "id": "GEN-TPL-INTERGALACTIC-PROBE-PROGRAM-CIVILIZATION",
+   "title": "Generator template: Intergalactic Probe Program — Civilization III (Galactic)",
+   "category": "Civilization III · Space",
+   "summary": "Deterministic expansion template for this item; generated output labeled GENERATED, append-only.",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/civ-future-tech/generator.html",
+   "source": "independent generator database"
+  },
+  {
+   "id": "GEN-TPL-CLOSED-LOOP-LIFE-SUPPORT-CIVILIZATION-II",
+   "title": "Generator template: Closed-Loop Life Support — Civilization III (Galactic)",
+   "category": "Civilization III · Life",
+   "summary": "Deterministic expansion template for this item; generated output labeled GENERATED, append-only.",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/civ-future-tech/generator.html",
+   "source": "independent generator database"
+  },
+  {
+   "id": "GEN-TPL-LONGEVITY-HEALTHSPAN-MEDICINE-CIVILIZATI",
+   "title": "Generator template: Longevity & Healthspan Medicine — Civilization III (Galactic)",
+   "category": "Civilization III · Life",
+   "summary": "Deterministic expansion template for this item; generated output labeled GENERATED, append-only.",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/civ-future-tech/generator.html",
+   "source": "independent generator database"
+  },
+  {
+   "id": "GEN-TPL-SYNTHETIC-FOOD-SYSTEMS-CIVILIZATION-III-",
+   "title": "Generator template: Synthetic Food Systems — Civilization III (Galactic)",
+   "category": "Civilization III · Life",
+   "summary": "Deterministic expansion template for this item; generated output labeled GENERATED, append-only.",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/civ-future-tech/generator.html",
+   "source": "independent generator database"
+  },
+  {
+   "id": "GEN-TPL-ECOSYSTEM-RESTORATION-WORLDS-CIVILIZATIO",
+   "title": "Generator template: Ecosystem Restoration Worlds — Civilization III (Galactic)",
+   "category": "Civilization III · Life",
+   "summary": "Deterministic expansion template for this item; generated output labeled GENERATED, append-only.",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/civ-future-tech/generator.html",
+   "source": "independent generator database"
+  },
+  {
+   "id": "GEN-TPL-BIOSPHERE-ARK-LIBRARIES-CIVILIZATION-III",
+   "title": "Generator template: Biosphere Ark Libraries — Civilization III (Galactic)",
+   "category": "Civilization III · Life",
+   "summary": "Deterministic expansion template for this item; generated output labeled GENERATED, append-only.",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/civ-future-tech/generator.html",
+   "source": "independent generator database"
+  },
+  {
+   "id": "GEN-TPL-RADIATION-HEALTH-PROTECTION-CIVILIZATION",
+   "title": "Generator template: Radiation Health Protection — Civilization III (Galactic)",
+   "category": "Civilization III · Life",
+   "summary": "Deterministic expansion template for this item; generated output labeled GENERATED, append-only.",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/civ-future-tech/generator.html",
+   "source": "independent generator database"
+  },
+  {
+   "id": "GEN-TPL-MICROBIOME-ENGINEERING-FOR-HABITATS-CIVI",
+   "title": "Generator template: Microbiome Engineering for Habitats — Civilization III (Galactic)",
+   "category": "Civilization III · Life",
+   "summary": "Deterministic expansion template for this item; generated output labeled GENERATED, append-only.",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/civ-future-tech/generator.html",
+   "source": "independent generator database"
+  },
+  {
+   "id": "GEN-TPL-REPRODUCTION-POPULATION-ETHICS-CIVILIZAT",
+   "title": "Generator template: Reproduction & Population Ethics — Civilization III (Galactic)",
+   "category": "Civilization III · Life",
+   "summary": "Deterministic expansion template for this item; generated output labeled GENERATED, append-only.",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/civ-future-tech/generator.html",
+   "source": "independent generator database"
+  },
+  {
+   "id": "GEN-TPL-CRYOPRESERVATION-RESEARCH-CIVILIZATION-I",
+   "title": "Generator template: Cryopreservation Research — Civilization III (Galactic)",
+   "category": "Civilization III · Life",
+   "summary": "Deterministic expansion template for this item; generated output labeled GENERATED, append-only.",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/civ-future-tech/generator.html",
+   "source": "independent generator database"
+  },
+  {
+   "id": "GEN-TPL-UNIVERSAL-MEDICAL-RECORDS-CARE-CIVILIZAT",
+   "title": "Generator template: Universal Medical Records & Care — Civilization III (Galactic)",
+   "category": "Civilization III · Life",
+   "summary": "Deterministic expansion template for this item; generated output labeled GENERATED, append-only.",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/civ-future-tech/generator.html",
+   "source": "independent generator database"
+  },
+  {
+   "id": "GEN-TPL-ALIGNED-GENERAL-AI-GOVERNANCE-CIVILIZATI",
+   "title": "Generator template: Aligned General AI Governance — Civilization III (Galactic)",
+   "category": "Civilization III · Ai",
+   "summary": "Deterministic expansion template for this item; generated output labeled GENERATED, append-only.",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/civ-future-tech/generator.html",
+   "source": "independent generator database"
+  },
+  {
+   "id": "GEN-TPL-AI-SCIENTIFIC-DISCOVERY-ENGINES-CIVILIZA",
+   "title": "Generator template: AI Scientific Discovery Engines — Civilization III (Galactic)",
+   "category": "Civilization III · Ai",
+   "summary": "Deterministic expansion template for this item; generated output labeled GENERATED, append-only.",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/civ-future-tech/generator.html",
+   "source": "independent generator database"
+  },
+  {
+   "id": "GEN-TPL-PERSONAL-AI-COMPANIONS-PRIVATE-CIVILIZAT",
+   "title": "Generator template: Personal AI Companions (Private) — Civilization III (Galactic)",
+   "category": "Civilization III · Ai",
+   "summary": "Deterministic expansion template for this item; generated output labeled GENERATED, append-only.",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/civ-future-tech/generator.html",
+   "source": "independent generator database"
+  },
+  {
+   "id": "GEN-TPL-AI-HABITAT-SAFETY-MONITORS-CIVILIZATION-",
+   "title": "Generator template: AI Habitat Safety Monitors — Civilization III (Galactic)",
+   "category": "Civilization III · Ai",
+   "summary": "Deterministic expansion template for this item; generated output labeled GENERATED, append-only.",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/civ-future-tech/generator.html",
+   "source": "independent generator database"
+  },
+  {
+   "id": "GEN-TPL-MULTI-AGENT-CIVILIZATION-COORDINATION-CI",
+   "title": "Generator template: Multi-Agent Civilization Coordination — Civilization III (Galactic)",
+   "category": "Civilization III · Ai",
+   "summary": "Deterministic expansion template for this item; generated output labeled GENERATED, append-only.",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/civ-future-tech/generator.html",
+   "source": "independent generator database"
+  },
+  {
+   "id": "GEN-TPL-AI-TRANSLATION-ACROSS-SPECIES-CULTURES-C",
+   "title": "Generator template: AI Translation Across Species/Cultures — Civilization III (Galactic)",
+   "category": "Civilization III · Ai",
+   "summary": "Deterministic expansion template for this item; generated output labeled GENERATED, append-only.",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/civ-future-tech/generator.html",
+   "source": "independent generator database"
+  },
+  {
+   "id": "GEN-TPL-FORMAL-VERIFICATION-OF-AI-DECISIONS-CIVI",
+   "title": "Generator template: Formal Verification of AI Decisions — Civilization III (Galactic)",
+   "category": "Civilization III · Ai",
+   "summary": "Deterministic expansion template for this item; generated output labeled GENERATED, append-only.",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/civ-future-tech/generator.html",
+   "source": "independent generator database"
+  },
+  {
+   "id": "GEN-TPL-AI-MEMORY-IDENTITY-CONTINUITY-CIVILIZATI",
+   "title": "Generator template: AI Memory & Identity Continuity — Civilization III (Galactic)",
+   "category": "Civilization III · Ai",
+   "summary": "Deterministic expansion template for this item; generated output labeled GENERATED, append-only.",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/civ-future-tech/generator.html",
+   "source": "independent generator database"
+  },
+  {
+   "id": "GEN-TPL-HUMAN-AI-EDUCATION-SYSTEMS-CIVILIZATION-",
+   "title": "Generator template: Human-AI Education Systems — Civilization III (Galactic)",
+   "category": "Civilization III · Ai",
+   "summary": "Deterministic expansion template for this item; generated output labeled GENERATED, append-only.",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/civ-future-tech/generator.html",
+   "source": "independent generator database"
+  },
+  {
+   "id": "GEN-TPL-AI-SHUTDOWN-RECOVERY-STANDARDS-CIVILIZAT",
+   "title": "Generator template: AI Shutdown & Recovery Standards — Civilization III (Galactic)",
+   "category": "Civilization III · Ai",
+   "summary": "Deterministic expansion template for this item; generated output labeled GENERATED, append-only.",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/civ-future-tech/generator.html",
+   "source": "independent generator database"
+  },
+  {
+   "id": "GEN-TPL-INTERSTELLAR-CARGO-SLOWBOATS-CIVILIZATIO",
+   "title": "Generator template: Interstellar Cargo Slowboats — Civilization III (Galactic)",
+   "category": "Civilization III · Transport",
+   "summary": "Deterministic expansion template for this item; generated output labeled GENERATED, append-only.",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/civ-future-tech/generator.html",
+   "source": "independent generator database"
+  },
+  {
+   "id": "GEN-TPL-BEAMED-SAIL-PROPULSION-CIVILIZATION-III-",
+   "title": "Generator template: Beamed-Sail Propulsion — Civilization III (Galactic)",
+   "category": "Civilization III · Transport",
+   "summary": "Deterministic expansion template for this item; generated output labeled GENERATED, append-only.",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/civ-future-tech/generator.html",
+   "source": "independent generator database"
+  },
+  {
+   "id": "GEN-TPL-FUSION-TORCH-SHIPS-CIVILIAN-CIVILIZATION",
+   "title": "Generator template: Fusion Torch Ships (Civilian) — Civilization III (Galactic)",
+   "category": "Civilization III · Transport",
+   "summary": "Deterministic expansion template for this item; generated output labeled GENERATED, append-only.",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/civ-future-tech/generator.html",
+   "source": "independent generator database"
+  },
+  {
+   "id": "GEN-TPL-MAGLEV-VACUUM-TUBE-NETWORKS-CIVILIZATION",
+   "title": "Generator template: Maglev & Vacuum Tube Networks — Civilization III (Galactic)",
+   "category": "Civilization III · Transport",
+   "summary": "Deterministic expansion template for this item; generated output labeled GENERATED, append-only.",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/civ-future-tech/generator.html",
+   "source": "independent generator database"
+  },
+  {
+   "id": "GEN-TPL-AUTONOMOUS-HABITAT-MOBILITY-CIVILIZATION",
+   "title": "Generator template: Autonomous Habitat Mobility — Civilization III (Galactic)",
+   "category": "Civilization III · Transport",
+   "summary": "Deterministic expansion template for this item; generated output labeled GENERATED, append-only.",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/civ-future-tech/generator.html",
+   "source": "independent generator database"
+  },
+  {
+   "id": "GEN-TPL-ORBITAL-TRAFFIC-MANAGEMENT-CIVILIZATION-",
+   "title": "Generator template: Orbital Traffic Management — Civilization III (Galactic)",
+   "category": "Civilization III · Transport",
+   "summary": "Deterministic expansion template for this item; generated output labeled GENERATED, append-only.",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/civ-future-tech/generator.html",
+   "source": "independent generator database"
+  },
+  {
+   "id": "GEN-TPL-TELEPORTATION-RESEARCH-LIMITS-CIVILIZATI",
+   "title": "Generator template: Teleportation Research (Limits) — Civilization III (Galactic)",
+   "category": "Civilization III · Transport",
+   "summary": "Deterministic expansion template for this item; generated output labeled GENERATED, append-only.",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/civ-future-tech/generator.html",
+   "source": "independent generator database"
+  },
+  {
+   "id": "GEN-TPL-FTL-RESEARCH-LIMITS-CIVILIZATION-III-GAL",
+   "title": "Generator template: FTL Research (Limits) — Civilization III (Galactic)",
+   "category": "Civilization III · Transport",
+   "summary": "Deterministic expansion template for this item; generated output labeled GENERATED, append-only.",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/civ-future-tech/generator.html",
+   "source": "independent generator database"
+  },
+  {
+   "id": "GEN-TPL-UNIVERSAL-DOCKING-RESCUE-INTERFACE-CIVIL",
+   "title": "Generator template: Universal Docking & Rescue Interface — Civilization III (Galactic)",
+   "category": "Civilization III · Transport",
+   "summary": "Deterministic expansion template for this item; generated output labeled GENERATED, append-only.",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/civ-future-tech/generator.html",
+   "source": "independent generator database"
+  },
+  {
+   "id": "GEN-TPL-TRANSPORT-EQUITY-STANDARD-CIVILIZATION-I",
+   "title": "Generator template: Transport Equity Standard — Civilization III (Galactic)",
+   "category": "Civilization III · Transport",
+   "summary": "Deterministic expansion template for this item; generated output labeled GENERATED, append-only.",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/civ-future-tech/generator.html",
+   "source": "independent generator database"
+  },
+  {
+   "id": "GEN-TPL-MOLECULAR-MANUFACTURING-BOUNDED-CIVILIZA",
+   "title": "Generator template: Molecular Manufacturing (Bounded) — Civilization III (Galactic)",
+   "category": "Civilization III · Manufacturing",
+   "summary": "Deterministic expansion template for this item; generated output labeled GENERATED, append-only.",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/civ-future-tech/generator.html",
+   "source": "independent generator database"
+  },
+  {
+   "id": "GEN-TPL-ORBITAL-SHIPYARDS-CIVILIZATION-III-GALAC",
+   "title": "Generator template: Orbital Shipyards — Civilization III (Galactic)",
+   "category": "Civilization III · Manufacturing",
+   "summary": "Deterministic expansion template for this item; generated output labeled GENERATED, append-only.",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/civ-future-tech/generator.html",
+   "source": "independent generator database"
+  },
+  {
+   "id": "GEN-TPL-SELF-REPAIRING-FACTORIES-CIVILIZATION-II",
+   "title": "Generator template: Self-Repairing Factories — Civilization III (Galactic)",
+   "category": "Civilization III · Manufacturing",
+   "summary": "Deterministic expansion template for this item; generated output labeled GENERATED, append-only.",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/civ-future-tech/generator.html",
+   "source": "independent generator database"
+  },
+  {
+   "id": "GEN-TPL-ADDITIVE-MANUFACTURING-EVERYWHERE-CIVILI",
+   "title": "Generator template: Additive Manufacturing Everywhere — Civilization III (Galactic)",
+   "category": "Civilization III · Manufacturing",
+   "summary": "Deterministic expansion template for this item; generated output labeled GENERATED, append-only.",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/civ-future-tech/generator.html",
+   "source": "independent generator database"
+  },
+  {
+   "id": "GEN-TPL-NANO-MICRO-ROBOT-MAINTENANCE-SWARMS-CIVI",
+   "title": "Generator template: Nano/Micro Robot Maintenance Swarms — Civilization III (Galactic)",
+   "category": "Civilization III · Manufacturing",
+   "summary": "Deterministic expansion template for this item; generated output labeled GENERATED, append-only.",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/civ-future-tech/generator.html",
+   "source": "independent generator database"
+  },
+  {
+   "id": "GEN-TPL-QUALITY-ASSURANCE-BY-PROOF-CIVILIZATION-",
+   "title": "Generator template: Quality Assurance by Proof — Civilization III (Galactic)",
+   "category": "Civilization III · Manufacturing",
+   "summary": "Deterministic expansion template for this item; generated output labeled GENERATED, append-only.",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/civ-future-tech/generator.html",
+   "source": "independent generator database"
+  },
+  {
+   "id": "GEN-TPL-DESIGN-LIBRARIES-SPECK-ARCHIVES-CIVILIZA",
+   "title": "Generator template: Design Libraries & Speck Archives — Civilization III (Galactic)",
+   "category": "Civilization III · Manufacturing",
+   "summary": "Deterministic expansion template for this item; generated output labeled GENERATED, append-only.",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/civ-future-tech/generator.html",
+   "source": "independent generator database"
+  },
+  {
+   "id": "GEN-TPL-ENERGY-COST-LABELLING-OF-GOODS-CIVILIZAT",
+   "title": "Generator template: Energy-Cost Labelling of Goods — Civilization III (Galactic)",
+   "category": "Civilization III · Manufacturing",
+   "summary": "Deterministic expansion template for this item; generated output labeled GENERATED, append-only.",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/civ-future-tech/generator.html",
+   "source": "independent generator database"
+  },
+  {
+   "id": "GEN-TPL-DECOMMISSIONING-RECYCLING-PLANTS-CIVILIZ",
+   "title": "Generator template: Decommissioning & Recycling Plants — Civilization III (Galactic)",
+   "category": "Civilization III · Manufacturing",
+   "summary": "Deterministic expansion template for this item; generated output labeled GENERATED, append-only.",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/civ-future-tech/generator.html",
+   "source": "independent generator database"
+  },
+  {
+   "id": "GEN-TPL-CRAFT-HUMAN-MADE-GOODS-PRESERVATION-CIVI",
+   "title": "Generator template: Craft & Human-Made Goods Preservation — Civilization III (Galactic)",
+   "category": "Civilization III · Manufacturing",
+   "summary": "Deterministic expansion template for this item; generated output labeled GENERATED, append-only.",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/civ-future-tech/generator.html",
+   "source": "independent generator database"
+  },
+  {
+   "id": "GEN-TPL-INTERSTELLAR-DELAY-TOLERANT-NETWORKS-CIV",
+   "title": "Generator template: Interstellar Delay-Tolerant Networks — Civilization III (Galactic)",
+   "category": "Civilization III · Comms",
+   "summary": "Deterministic expansion template for this item; generated output labeled GENERATED, append-only.",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/civ-future-tech/generator.html",
+   "source": "independent generator database"
+  },
+  {
+   "id": "GEN-TPL-QUANTUM-COMMUNICATION-LINKS-CIVILIZATION",
+   "title": "Generator template: Quantum Communication Links — Civilization III (Galactic)",
+   "category": "Civilization III · Comms",
+   "summary": "Deterministic expansion template for this item; generated output labeled GENERATED, append-only.",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/civ-future-tech/generator.html",
+   "source": "independent generator database"
+  },
+  {
+   "id": "GEN-TPL-NEUTRINO-GRAVITATIONAL-MESSENGERS-CIVILI",
+   "title": "Generator template: Neutrino / Gravitational Messengers — Civilization III (Galactic)",
+   "category": "Civilization III · Comms",
+   "summary": "Deterministic expansion template for this item; generated output labeled GENERATED, append-only.",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/civ-future-tech/generator.html",
+   "source": "independent generator database"
+  },
+  {
+   "id": "GEN-TPL-UNIVERSAL-LANGUAGE-PROTOCOL-STACK-CIVILI",
+   "title": "Generator template: Universal Language & Protocol Stack — Civilization III (Galactic)",
+   "category": "Civilization III · Comms",
+   "summary": "Deterministic expansion template for this item; generated output labeled GENERATED, append-only.",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/civ-future-tech/generator.html",
+   "source": "independent generator database"
+  },
+  {
+   "id": "GEN-TPL-CIVILIZATION-BROADCAST-ARCHIVES-CIVILIZA",
+   "title": "Generator template: Civilization Broadcast Archives — Civilization III (Galactic)",
+   "category": "Civilization III · Comms",
+   "summary": "Deterministic expansion template for this item; generated output labeled GENERATED, append-only.",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/civ-future-tech/generator.html",
+   "source": "independent generator database"
+  },
+  {
+   "id": "GEN-TPL-PRIVACY-PRESERVING-PUBLIC-NETWORKS-CIVIL",
+   "title": "Generator template: Privacy-Preserving Public Networks — Civilization III (Galactic)",
+   "category": "Civilization III · Comms",
+   "summary": "Deterministic expansion template for this item; generated output labeled GENERATED, append-only.",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/civ-future-tech/generator.html",
+   "source": "independent generator database"
+  },
+  {
+   "id": "GEN-TPL-EMERGENCY-BEACON-STANDARD-CIVILIZATION-I",
+   "title": "Generator template: Emergency Beacon Standard — Civilization III (Galactic)",
+   "category": "Civilization III · Comms",
+   "summary": "Deterministic expansion template for this item; generated output labeled GENERATED, append-only.",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/civ-future-tech/generator.html",
+   "source": "independent generator database"
+  },
+  {
+   "id": "GEN-TPL-TELEPRESENCE-ACROSS-A-SYSTEM-CIVILIZATIO",
+   "title": "Generator template: Telepresence Across a System — Civilization III (Galactic)",
+   "category": "Civilization III · Comms",
+   "summary": "Deterministic expansion template for this item; generated output labeled GENERATED, append-only.",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/civ-future-tech/generator.html",
+   "source": "independent generator database"
+  },
+  {
+   "id": "GEN-TPL-INFORMATION-HAZARD-GOVERNANCE-CIVILIZATI",
+   "title": "Generator template: Information Hazard Governance — Civilization III (Galactic)",
+   "category": "Civilization III · Comms",
+   "summary": "Deterministic expansion template for this item; generated output labeled GENERATED, append-only.",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/civ-future-tech/generator.html",
+   "source": "independent generator database"
+  },
+  {
+   "id": "GEN-TPL-FIRST-CONTACT-COMMUNICATION-PROTOCOL-CIV",
+   "title": "Generator template: First-Contact Communication Protocol — Civilization III (Galactic)",
+   "category": "Civilization III · Comms",
+   "summary": "Deterministic expansion template for this item; generated output labeled GENERATED, append-only.",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/civ-future-tech/generator.html",
+   "source": "independent generator database"
+  },
+  {
+   "id": "GEN-TPL-PLANETARY-SENSOR-SKIN-CIVILIZATION-III-G",
+   "title": "Generator template: Planetary Sensor Skin — Civilization III (Galactic)",
+   "category": "Civilization III · Sensing",
+   "summary": "Deterministic expansion template for this item; generated output labeled GENERATED, append-only.",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/civ-future-tech/generator.html",
+   "source": "independent generator database"
+  },
+  {
+   "id": "GEN-TPL-DEEP-SPACE-TELESCOPE-ARRAYS-CIVILIZATION",
+   "title": "Generator template: Deep-Space Telescope Arrays — Civilization III (Galactic)",
+   "category": "Civilization III · Sensing",
+   "summary": "Deterministic expansion template for this item; generated output labeled GENERATED, append-only.",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/civ-future-tech/generator.html",
+   "source": "independent generator database"
+  },
+  {
+   "id": "GEN-TPL-DARK-MATTER-DARK-ENERGY-DETECTORS-CIVILI",
+   "title": "Generator template: Dark Matter / Dark Energy Detectors — Civilization III (Galactic)",
+   "category": "Civilization III · Sensing",
+   "summary": "Deterministic expansion template for this item; generated output labeled GENERATED, append-only.",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/civ-future-tech/generator.html",
+   "source": "independent generator database"
+  },
+  {
+   "id": "GEN-TPL-BIOSIGNATURE-SURVEY-INSTRUMENTS-CIVILIZA",
+   "title": "Generator template: Biosignature Survey Instruments — Civilization III (Galactic)",
+   "category": "Civilization III · Sensing",
+   "summary": "Deterministic expansion template for this item; generated output labeled GENERATED, append-only.",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/civ-future-tech/generator.html",
+   "source": "independent generator database"
+  },
+  {
+   "id": "GEN-TPL-GRAVITATIONAL-WAVE-EARLY-WARNING-CIVILIZ",
+   "title": "Generator template: Gravitational-Wave Early Warning — Civilization III (Galactic)",
+   "category": "Civilization III · Sensing",
+   "summary": "Deterministic expansion template for this item; generated output labeled GENERATED, append-only.",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/civ-future-tech/generator.html",
+   "source": "independent generator database"
+  },
+  {
+   "id": "GEN-TPL-QUANTUM-SENSORS-CIVILIZATION-III-GALACTI",
+   "title": "Generator template: Quantum Sensors — Civilization III (Galactic)",
+   "category": "Civilization III · Sensing",
+   "summary": "Deterministic expansion template for this item; generated output labeled GENERATED, append-only.",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/civ-future-tech/generator.html",
+   "source": "independent generator database"
+  },
+  {
+   "id": "GEN-TPL-HABITAT-INTERNAL-SENSING-CIVILIZATION-II",
+   "title": "Generator template: Habitat Internal Sensing — Civilization III (Galactic)",
+   "category": "Civilization III · Sensing",
+   "summary": "Deterministic expansion template for this item; generated output labeled GENERATED, append-only.",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/civ-future-tech/generator.html",
+   "source": "independent generator database"
+  },
+  {
+   "id": "GEN-TPL-OCEAN-SUBSURFACE-WORLD-PROBES-CIVILIZATI",
+   "title": "Generator template: Ocean / Subsurface World Probes — Civilization III (Galactic)",
+   "category": "Civilization III · Sensing",
+   "summary": "Deterministic expansion template for this item; generated output labeled GENERATED, append-only.",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/civ-future-tech/generator.html",
+   "source": "independent generator database"
+  },
+  {
+   "id": "GEN-TPL-TIME-STANDARDS-ACROSS-RELATIVITY-CIVILIZ",
+   "title": "Generator template: Time Standards Across Relativity — Civilization III (Galactic)",
+   "category": "Civilization III · Sensing",
+   "summary": "Deterministic expansion template for this item; generated output labeled GENERATED, append-only.",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/civ-future-tech/generator.html",
+   "source": "independent generator database"
+  },
+  {
+   "id": "GEN-TPL-SENSOR-DATA-COMMONS-CIVILIZATION-III-GAL",
+   "title": "Generator template: Sensor Data Commons — Civilization III (Galactic)",
+   "category": "Civilization III · Sensing",
+   "summary": "Deterministic expansion template for this item; generated output labeled GENERATED, append-only.",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/civ-future-tech/generator.html",
+   "source": "independent generator database"
+  },
+  {
+   "id": "GEN-TPL-GALACTIC-GOVERNANCE-WITHOUT-EMPIRE-CIVIL",
+   "title": "Generator template: Galactic Governance Without Empire — Civilization III (Galactic)",
+   "category": "Civilization III · Civilization Systems",
+   "summary": "Deterministic expansion template for this item; generated output labeled GENERATED, append-only.",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/civ-future-tech/generator.html",
+   "source": "independent generator database"
+  },
+  {
+   "id": "GEN-TPL-UNIVERSAL-RIGHTS-CHARTER-MACHINE-READABL",
+   "title": "Generator template: Universal Rights Charter (Machine-Readable) — Civilization III (Galactic)",
+   "category": "Civilization III · Civilization Systems",
+   "summary": "Deterministic expansion template for this item; generated output labeled GENERATED, append-only.",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/civ-future-tech/generator.html",
+   "source": "independent generator database"
+  },
+  {
+   "id": "GEN-TPL-POST-SCARCITY-ECONOMICS-MODELS-CIVILIZAT",
+   "title": "Generator template: Post-Scarcity Economics Models — Civilization III (Galactic)",
+   "category": "Civilization III · Civilization Systems",
+   "summary": "Deterministic expansion template for this item; generated output labeled GENERATED, append-only.",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/civ-future-tech/generator.html",
+   "source": "independent generator database"
+  },
+  {
+   "id": "GEN-TPL-EDUCATION-ACROSS-MILLENNIA-CIVILIZATION-",
+   "title": "Generator template: Education Across Millennia — Civilization III (Galactic)",
+   "category": "Civilization III · Civilization Systems",
+   "summary": "Deterministic expansion template for this item; generated output labeled GENERATED, append-only.",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/civ-future-tech/generator.html",
+   "source": "independent generator database"
+  },
+  {
+   "id": "GEN-TPL-CULTURE-LANGUAGE-PRESERVATION-CIVILIZATI",
+   "title": "Generator template: Culture & Language Preservation — Civilization III (Galactic)",
+   "category": "Civilization III · Civilization Systems",
+   "summary": "Deterministic expansion template for this item; generated output labeled GENERATED, append-only.",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/civ-future-tech/generator.html",
+   "source": "independent generator database"
+  },
+  {
+   "id": "GEN-TPL-DISASTER-RECOVERY-CIVILIZATION-KITS-CIVI",
+   "title": "Generator template: Disaster Recovery Civilization Kits — Civilization III (Galactic)",
+   "category": "Civilization III · Civilization Systems",
+   "summary": "Deterministic expansion template for this item; generated output labeled GENERATED, append-only.",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/civ-future-tech/generator.html",
+   "source": "independent generator database"
+  },
+  {
+   "id": "GEN-TPL-CONFLICT-RESOLUTION-WITHOUT-WAR-CIVILIZA",
+   "title": "Generator template: Conflict Resolution Without War — Civilization III (Galactic)",
+   "category": "Civilization III · Civilization Systems",
+   "summary": "Deterministic expansion template for this item; generated output labeled GENERATED, append-only.",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/civ-future-tech/generator.html",
+   "source": "independent generator database"
+  },
+  {
+   "id": "GEN-TPL-POPULATION-HABITAT-PLANNING-CIVILIZATION",
+   "title": "Generator template: Population & Habitat Planning — Civilization III (Galactic)",
+   "category": "Civilization III · Civilization Systems",
+   "summary": "Deterministic expansion template for this item; generated output labeled GENERATED, append-only.",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/civ-future-tech/generator.html",
+   "source": "independent generator database"
+  },
+  {
+   "id": "GEN-TPL-LONG-TERM-STEWARDSHIP-INSTITUTIONS-CIVIL",
+   "title": "Generator template: Long-Term Stewardship Institutions — Civilization III (Galactic)",
+   "category": "Civilization III · Civilization Systems",
+   "summary": "Deterministic expansion template for this item; generated output labeled GENERATED, append-only.",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/civ-future-tech/generator.html",
+   "source": "independent generator database"
+  },
+  {
+   "id": "GEN-TPL-CIVILIZATION-SELF-AUDIT-STANDARD-CIVILIZ",
+   "title": "Generator template: Civilization Self-Audit Standard — Civilization III (Galactic)",
+   "category": "Civilization III · Civilization Systems",
+   "summary": "Deterministic expansion template for this item; generated output labeled GENERATED, append-only.",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/civ-future-tech/generator.html",
+   "source": "independent generator database"
+  },
+  {
+   "id": "GEN-TPL-STELLAR-ENCLOSURE-ARRAYS-CIVILIZATION-IV",
+   "title": "Generator template: Stellar Enclosure Arrays — Civilization IV (Universal / supercluster)",
+   "category": "Civilization IV · Energy",
+   "summary": "Deterministic expansion template for this item; generated output labeled GENERATED, append-only.",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/civ-future-tech/generator.html",
+   "source": "independent generator database"
+  },
+  {
+   "id": "GEN-TPL-FUSION-FUEL-LOGISTICS-WEB-CIVILIZATION-I",
+   "title": "Generator template: Fusion Fuel Logistics Web — Civilization IV (Universal / supercluster)",
+   "category": "Civilization IV · Energy",
+   "summary": "Deterministic expansion template for this item; generated output labeled GENERATED, append-only.",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/civ-future-tech/generator.html",
+   "source": "independent generator database"
+  },
+  {
+   "id": "GEN-TPL-ANTIMATTER-FREE-ENERGY-STORAGE-CIVILIZAT",
+   "title": "Generator template: Antimatter-Free Energy Storage — Civilization IV (Universal / supercluster)",
+   "category": "Civilization IV · Energy",
+   "summary": "Deterministic expansion template for this item; generated output labeled GENERATED, append-only.",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/civ-future-tech/generator.html",
+   "source": "independent generator database"
+  },
+  {
+   "id": "GEN-TPL-WASTE-HEAT-RECYCLING-CITIES-CIVILIZATION",
+   "title": "Generator template: Waste-Heat Recycling Cities — Civilization IV (Universal / supercluster)",
+   "category": "Civilization IV · Energy",
+   "summary": "Deterministic expansion template for this item; generated output labeled GENERATED, append-only.",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/civ-future-tech/generator.html",
+   "source": "independent generator database"
+  },
+  {
+   "id": "GEN-TPL-VACUUM-ZERO-POINT-RESEARCH-PROGRAM-CIVIL",
+   "title": "Generator template: Vacuum / Zero-Point Research Program — Civilization IV (Universal / supercluster)",
+   "category": "Civilization IV · Energy",
+   "summary": "Deterministic expansion template for this item; generated output labeled GENERATED, append-only.",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/civ-future-tech/generator.html",
+   "source": "independent generator database"
+  },
+  {
+   "id": "GEN-TPL-DARK-ENERGY-COSMOLOGY-PROBES-CIVILIZATIO",
+   "title": "Generator template: Dark-Energy Cosmology Probes — Civilization IV (Universal / supercluster)",
+   "category": "Civilization IV · Energy",
+   "summary": "Deterministic expansion template for this item; generated output labeled GENERATED, append-only.",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/civ-future-tech/generator.html",
+   "source": "independent generator database"
+  },
+  {
+   "id": "GEN-TPL-BLACK-HOLE-ACCRETION-POWER-STATIONS-CIVI",
+   "title": "Generator template: Black-Hole Accretion Power Stations — Civilization IV (Universal / supercluster)",
+   "category": "Civilization IV · Energy",
+   "summary": "Deterministic expansion template for this item; generated output labeled GENERATED, append-only.",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/civ-future-tech/generator.html",
+   "source": "independent generator database"
+  },
+  {
+   "id": "GEN-TPL-INTERSTELLAR-POWER-BEAMING-CIVILIZATION-",
+   "title": "Generator template: Interstellar Power Beaming — Civilization IV (Universal / supercluster)",
+   "category": "Civilization IV · Energy",
+   "summary": "Deterministic expansion template for this item; generated output labeled GENERATED, append-only.",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/civ-future-tech/generator.html",
+   "source": "independent generator database"
+  },
+  {
+   "id": "GEN-TPL-GRID-RESILIENCE-ISLANDING-CIVILIZATION-I",
+   "title": "Generator template: Grid Resilience & Islanding — Civilization IV (Universal / supercluster)",
+   "category": "Civilization IV · Energy",
+   "summary": "Deterministic expansion template for this item; generated output labeled GENERATED, append-only.",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/civ-future-tech/generator.html",
+   "source": "independent generator database"
+  },
+  {
+   "id": "GEN-TPL-ENERGY-ACCOUNTING-STANDARD-CIVILIZATION-",
+   "title": "Generator template: Energy Accounting Standard — Civilization IV (Universal / supercluster)",
+   "category": "Civilization IV · Energy",
+   "summary": "Deterministic expansion template for this item; generated output labeled GENERATED, append-only.",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/civ-future-tech/generator.html",
+   "source": "independent generator database"
+  },
+  {
+   "id": "GEN-TPL-REVERSIBLE-COMPUTING-FABRICS-CIVILIZATIO",
+   "title": "Generator template: Reversible Computing Fabrics — Civilization IV (Universal / supercluster)",
+   "category": "Civilization IV · Compute",
+   "summary": "Deterministic expansion template for this item; generated output labeled GENERATED, append-only.",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/civ-future-tech/generator.html",
+   "source": "independent generator database"
+  },
+  {
+   "id": "GEN-TPL-PHOTONIC-OPTICAL-PROCESSORS-CIVILIZATION",
+   "title": "Generator template: Photonic / Optical Processors — Civilization IV (Universal / supercluster)",
+   "category": "Civilization IV · Compute",
+   "summary": "Deterministic expansion template for this item; generated output labeled GENERATED, append-only.",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/civ-future-tech/generator.html",
+   "source": "independent generator database"
+  },
+  {
+   "id": "GEN-TPL-DISTRIBUTED-GALACTIC-COMPUTE-CIVILIZATIO",
+   "title": "Generator template: Distributed Galactic Compute — Civilization IV (Universal / supercluster)",
+   "category": "Civilization IV · Compute",
+   "summary": "Deterministic expansion template for this item; generated output labeled GENERATED, append-only.",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/civ-future-tech/generator.html",
+   "source": "independent generator database"
+  },
+  {
+   "id": "GEN-TPL-ERROR-CORRECTED-QUANTUM-NETWORKS-CIVILIZ",
+   "title": "Generator template: Error-Corrected Quantum Networks — Civilization IV (Universal / supercluster)",
+   "category": "Civilization IV · Compute",
+   "summary": "Deterministic expansion template for this item; generated output labeled GENERATED, append-only.",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/civ-future-tech/generator.html",
+   "source": "independent generator database"
+  },
+  {
+   "id": "GEN-TPL-NEUROMORPHIC-HABITAT-CONTROLLERS-CIVILIZ",
+   "title": "Generator template: Neuromorphic Habitat Controllers — Civilization IV (Universal / supercluster)",
+   "category": "Civilization IV · Compute",
+   "summary": "Deterministic expansion template for this item; generated output labeled GENERATED, append-only.",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/civ-future-tech/generator.html",
+   "source": "independent generator database"
+  },
+  {
+   "id": "GEN-TPL-MEMORY-CENTRIC-ARCHITECTURES-CIVILIZATIO",
+   "title": "Generator template: Memory-Centric Architectures — Civilization IV (Universal / supercluster)",
+   "category": "Civilization IV · Compute",
+   "summary": "Deterministic expansion template for this item; generated output labeled GENERATED, append-only.",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/civ-future-tech/generator.html",
+   "source": "independent generator database"
+  },
+  {
+   "id": "GEN-TPL-SELF-VERIFYING-SOFTWARE-STACK-CIVILIZATI",
+   "title": "Generator template: Self-Verifying Software Stack — Civilization IV (Universal / supercluster)",
+   "category": "Civilization IV · Compute",
+   "summary": "Deterministic expansion template for this item; generated output labeled GENERATED, append-only.",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/civ-future-tech/generator.html",
+   "source": "independent generator database"
+  },
+  {
+   "id": "GEN-TPL-ANALOG-PHYSICS-SIMULATORS-CIVILIZATION-I",
+   "title": "Generator template: Analog / Physics Simulators — Civilization IV (Universal / supercluster)",
+   "category": "Civilization IV · Compute",
+   "summary": "Deterministic expansion template for this item; generated output labeled GENERATED, append-only.",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/civ-future-tech/generator.html",
+   "source": "independent generator database"
+  },
+  {
+   "id": "GEN-TPL-COMPUTE-RATIONING-SCHEDULING-CIVILIZATIO",
+   "title": "Generator template: Compute Rationing & Scheduling — Civilization IV (Universal / supercluster)",
+   "category": "Civilization IV · Compute",
+   "summary": "Deterministic expansion template for this item; generated output labeled GENERATED, append-only.",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/civ-future-tech/generator.html",
+   "source": "independent generator database"
+  },
+  {
+   "id": "GEN-TPL-ARCHIVE-GRADE-COLD-STORAGE-CIVILIZATION-",
+   "title": "Generator template: Archive-Grade Cold Storage — Civilization IV (Universal / supercluster)",
+   "category": "Civilization IV · Compute",
+   "summary": "Deterministic expansion template for this item; generated output labeled GENERATED, append-only.",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/civ-future-tech/generator.html",
+   "source": "independent generator database"
+  },
+  {
+   "id": "GEN-TPL-PROGRAMMABLE-MATTER-BOUNDED-CIVILIZATION",
+   "title": "Generator template: Programmable Matter (Bounded) — Civilization IV (Universal / supercluster)",
+   "category": "Civilization IV · Materials",
+   "summary": "Deterministic expansion template for this item; generated output labeled GENERATED, append-only.",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/civ-future-tech/generator.html",
+   "source": "independent generator database"
+  },
+  {
+   "id": "GEN-TPL-ULTRA-STRONG-LIGHT-STRUCTURES-CIVILIZATI",
+   "title": "Generator template: Ultra-Strong Light Structures — Civilization IV (Universal / supercluster)",
+   "category": "Civilization IV · Materials",
+   "summary": "Deterministic expansion template for this item; generated output labeled GENERATED, append-only.",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/civ-future-tech/generator.html",
+   "source": "independent generator database"
+  },
+  {
+   "id": "GEN-TPL-SELF-HEALING-HULLS-HABITATS-CIVILIZATION",
+   "title": "Generator template: Self-Healing Hulls & Habitats — Civilization IV (Universal / supercluster)",
+   "category": "Civilization IV · Materials",
+   "summary": "Deterministic expansion template for this item; generated output labeled GENERATED, append-only.",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/civ-future-tech/generator.html",
+   "source": "independent generator database"
+  },
+  {
+   "id": "GEN-TPL-RADIATION-SHIELDING-COMPOSITES-CIVILIZAT",
+   "title": "Generator template: Radiation-Shielding Composites — Civilization IV (Universal / supercluster)",
+   "category": "Civilization IV · Materials",
+   "summary": "Deterministic expansion template for this item; generated output labeled GENERATED, append-only.",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/civ-future-tech/generator.html",
+   "source": "independent generator database"
+  },
+  {
+   "id": "GEN-TPL-SUPERCONDUCTORS-AT-HABITAT-TEMPERATURES-",
+   "title": "Generator template: Superconductors at Habitat Temperatures — Civilization IV (Universal / supercluster)",
+   "category": "Civilization IV · Materials",
+   "summary": "Deterministic expansion template for this item; generated output labeled GENERATED, append-only.",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/civ-future-tech/generator.html",
+   "source": "independent generator database"
+  },
+  {
+   "id": "GEN-TPL-ASTEROID-REGOLITH-FEEDSTOCK-REFINING-CIV",
+   "title": "Generator template: Asteroid & Regolith Feedstock Refining — Civilization IV (Universal / supercluster)",
+   "category": "Civilization IV · Materials",
+   "summary": "Deterministic expansion template for this item; generated output labeled GENERATED, append-only.",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/civ-future-tech/generator.html",
+   "source": "independent generator database"
+  },
+  {
+   "id": "GEN-TPL-METAMATERIALS-FOR-HEAT-LIGHT-CIVILIZATIO",
+   "title": "Generator template: Metamaterials for Heat & Light — Civilization IV (Universal / supercluster)",
+   "category": "Civilization IV · Materials",
+   "summary": "Deterministic expansion template for this item; generated output labeled GENERATED, append-only.",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/civ-future-tech/generator.html",
+   "source": "independent generator database"
+  },
+  {
+   "id": "GEN-TPL-LONG-LIFE-BEARINGS-MECHANISMS-CIVILIZATI",
+   "title": "Generator template: Long-Life Bearings & Mechanisms — Civilization IV (Universal / supercluster)",
+   "category": "Civilization IV · Materials",
+   "summary": "Deterministic expansion template for this item; generated output labeled GENERATED, append-only.",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/civ-future-tech/generator.html",
+   "source": "independent generator database"
+  },
+  {
+   "id": "GEN-TPL-RECYCLING-AT-ATOMIC-FIDELITY-CIVILIZATIO",
+   "title": "Generator template: Recycling at Atomic Fidelity — Civilization IV (Universal / supercluster)",
+   "category": "Civilization IV · Materials",
+   "summary": "Deterministic expansion template for this item; generated output labeled GENERATED, append-only.",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/civ-future-tech/generator.html",
+   "source": "independent generator database"
+  },
+  {
+   "id": "GEN-TPL-MATERIALS-PASSPORT-STANDARD-CIVILIZATION",
+   "title": "Generator template: Materials Passport Standard — Civilization IV (Universal / supercluster)",
+   "category": "Civilization IV · Materials",
+   "summary": "Deterministic expansion template for this item; generated output labeled GENERATED, append-only.",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/civ-future-tech/generator.html",
+   "source": "independent generator database"
+  },
+  {
+   "id": "GEN-TPL-GENERATION-HABITAT-FLEETS-CIVILIZATION-I",
+   "title": "Generator template: Generation Habitat Fleets — Civilization IV (Universal / supercluster)",
+   "category": "Civilization IV · Space",
+   "summary": "Deterministic expansion template for this item; generated output labeled GENERATED, append-only.",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/civ-future-tech/generator.html",
+   "source": "independent generator database"
+  },
+  {
+   "id": "GEN-TPL-RELATIVISTIC-SHIP-DESIGN-STUDIES-CIVILIZ",
+   "title": "Generator template: Relativistic Ship Design Studies — Civilization IV (Universal / supercluster)",
+   "category": "Civilization IV · Space",
+   "summary": "Deterministic expansion template for this item; generated output labeled GENERATED, append-only.",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/civ-future-tech/generator.html",
+   "source": "independent generator database"
+  },
+  {
+   "id": "GEN-TPL-INTERSTELLAR-NAVIGATION-TIMING-CIVILIZAT",
+   "title": "Generator template: Interstellar Navigation & Timing — Civilization IV (Universal / supercluster)",
+   "category": "Civilization IV · Space",
+   "summary": "Deterministic expansion template for this item; generated output labeled GENERATED, append-only.",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/civ-future-tech/generator.html",
+   "source": "independent generator database"
+  },
+  {
+   "id": "GEN-TPL-TERRAFORMING-ETHICS-ENGINEERING-CIVILIZA",
+   "title": "Generator template: Terraforming Ethics & Engineering — Civilization IV (Universal / supercluster)",
+   "category": "Civilization IV · Space",
+   "summary": "Deterministic expansion template for this item; generated output labeled GENERATED, append-only.",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/civ-future-tech/generator.html",
+   "source": "independent generator database"
+  },
+  {
+   "id": "GEN-TPL-ORBITAL-RINGS-SPACE-ELEVATORS-CIVILIZATI",
+   "title": "Generator template: Orbital Rings & Space Elevators — Civilization IV (Universal / supercluster)",
+   "category": "Civilization IV · Space",
+   "summary": "Deterministic expansion template for this item; generated output labeled GENERATED, append-only.",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/civ-future-tech/generator.html",
+   "source": "independent generator database"
+  },
+  {
+   "id": "GEN-TPL-DEEP-SPACE-RESCUE-SALVAGE-CIVILIZATION-I",
+   "title": "Generator template: Deep-Space Rescue & Salvage — Civilization IV (Universal / supercluster)",
+   "category": "Civilization IV · Space",
+   "summary": "Deterministic expansion template for this item; generated output labeled GENERATED, append-only.",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/civ-future-tech/generator.html",
+   "source": "independent generator database"
+  },
+  {
+   "id": "GEN-TPL-EXOPLANET-SURVEY-COMPLETENESS-CIVILIZATI",
+   "title": "Generator template: Exoplanet Survey Completeness — Civilization IV (Universal / supercluster)",
+   "category": "Civilization IV · Space",
+   "summary": "Deterministic expansion template for this item; generated output labeled GENERATED, append-only.",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/civ-future-tech/generator.html",
+   "source": "independent generator database"
+  },
+  {
+   "id": "GEN-TPL-GRAVITATIONAL-WAVE-ASTRONOMY-ARRAYS-CIVI",
+   "title": "Generator template: Gravitational-Wave Astronomy Arrays — Civilization IV (Universal / supercluster)",
+   "category": "Civilization IV · Space",
+   "summary": "Deterministic expansion template for this item; generated output labeled GENERATED, append-only.",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/civ-future-tech/generator.html",
+   "source": "independent generator database"
+  },
+  {
+   "id": "GEN-TPL-COSMIC-HAZARD-EARLY-WARNING-CIVILIZATION",
+   "title": "Generator template: Cosmic Hazard Early Warning — Civilization IV (Universal / supercluster)",
+   "category": "Civilization IV · Space",
+   "summary": "Deterministic expansion template for this item; generated output labeled GENERATED, append-only.",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/civ-future-tech/generator.html",
+   "source": "independent generator database"
+  },
+  {
+   "id": "GEN-TPL-INTERGALACTIC-PROBE-PROGRAM-CIVILIZATION",
+   "title": "Generator template: Intergalactic Probe Program — Civilization IV (Universal / supercluster)",
+   "category": "Civilization IV · Space",
+   "summary": "Deterministic expansion template for this item; generated output labeled GENERATED, append-only.",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/civ-future-tech/generator.html",
+   "source": "independent generator database"
+  },
+  {
+   "id": "GEN-TPL-CLOSED-LOOP-LIFE-SUPPORT-CIVILIZATION-IV",
+   "title": "Generator template: Closed-Loop Life Support — Civilization IV (Universal / supercluster)",
+   "category": "Civilization IV · Life",
+   "summary": "Deterministic expansion template for this item; generated output labeled GENERATED, append-only.",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/civ-future-tech/generator.html",
+   "source": "independent generator database"
+  },
+  {
+   "id": "GEN-TPL-LONGEVITY-HEALTHSPAN-MEDICINE-CIVILIZATI",
+   "title": "Generator template: Longevity & Healthspan Medicine — Civilization IV (Universal / supercluster)",
+   "category": "Civilization IV · Life",
+   "summary": "Deterministic expansion template for this item; generated output labeled GENERATED, append-only.",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/civ-future-tech/generator.html",
+   "source": "independent generator database"
+  },
+  {
+   "id": "GEN-TPL-SYNTHETIC-FOOD-SYSTEMS-CIVILIZATION-IV-U",
+   "title": "Generator template: Synthetic Food Systems — Civilization IV (Universal / supercluster)",
+   "category": "Civilization IV · Life",
+   "summary": "Deterministic expansion template for this item; generated output labeled GENERATED, append-only.",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/civ-future-tech/generator.html",
+   "source": "independent generator database"
+  },
+  {
+   "id": "GEN-TPL-ECOSYSTEM-RESTORATION-WORLDS-CIVILIZATIO",
+   "title": "Generator template: Ecosystem Restoration Worlds — Civilization IV (Universal / supercluster)",
+   "category": "Civilization IV · Life",
+   "summary": "Deterministic expansion template for this item; generated output labeled GENERATED, append-only.",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/civ-future-tech/generator.html",
+   "source": "independent generator database"
+  },
+  {
+   "id": "GEN-TPL-BIOSPHERE-ARK-LIBRARIES-CIVILIZATION-IV-",
+   "title": "Generator template: Biosphere Ark Libraries — Civilization IV (Universal / supercluster)",
+   "category": "Civilization IV · Life",
+   "summary": "Deterministic expansion template for this item; generated output labeled GENERATED, append-only.",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/civ-future-tech/generator.html",
+   "source": "independent generator database"
+  },
+  {
+   "id": "GEN-TPL-RADIATION-HEALTH-PROTECTION-CIVILIZATION",
+   "title": "Generator template: Radiation Health Protection — Civilization IV (Universal / supercluster)",
+   "category": "Civilization IV · Life",
+   "summary": "Deterministic expansion template for this item; generated output labeled GENERATED, append-only.",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/civ-future-tech/generator.html",
+   "source": "independent generator database"
+  },
+  {
+   "id": "GEN-TPL-MICROBIOME-ENGINEERING-FOR-HABITATS-CIVI",
+   "title": "Generator template: Microbiome Engineering for Habitats — Civilization IV (Universal / supercluster)",
+   "category": "Civilization IV · Life",
+   "summary": "Deterministic expansion template for this item; generated output labeled GENERATED, append-only.",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/civ-future-tech/generator.html",
+   "source": "independent generator database"
+  },
+  {
+   "id": "GEN-TPL-REPRODUCTION-POPULATION-ETHICS-CIVILIZAT",
+   "title": "Generator template: Reproduction & Population Ethics — Civilization IV (Universal / supercluster)",
+   "category": "Civilization IV · Life",
+   "summary": "Deterministic expansion template for this item; generated output labeled GENERATED, append-only.",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/civ-future-tech/generator.html",
+   "source": "independent generator database"
+  },
+  {
+   "id": "GEN-TPL-CRYOPRESERVATION-RESEARCH-CIVILIZATION-I",
+   "title": "Generator template: Cryopreservation Research — Civilization IV (Universal / supercluster)",
+   "category": "Civilization IV · Life",
+   "summary": "Deterministic expansion template for this item; generated output labeled GENERATED, append-only.",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/civ-future-tech/generator.html",
+   "source": "independent generator database"
+  },
+  {
+   "id": "GEN-TPL-UNIVERSAL-MEDICAL-RECORDS-CARE-CIVILIZAT",
+   "title": "Generator template: Universal Medical Records & Care — Civilization IV (Universal / supercluster)",
+   "category": "Civilization IV · Life",
+   "summary": "Deterministic expansion template for this item; generated output labeled GENERATED, append-only.",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/civ-future-tech/generator.html",
+   "source": "independent generator database"
+  },
+  {
+   "id": "GEN-TPL-ALIGNED-GENERAL-AI-GOVERNANCE-CIVILIZATI",
+   "title": "Generator template: Aligned General AI Governance — Civilization IV (Universal / supercluster)",
+   "category": "Civilization IV · Ai",
+   "summary": "Deterministic expansion template for this item; generated output labeled GENERATED, append-only.",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/civ-future-tech/generator.html",
+   "source": "independent generator database"
+  },
+  {
+   "id": "GEN-TPL-AI-SCIENTIFIC-DISCOVERY-ENGINES-CIVILIZA",
+   "title": "Generator template: AI Scientific Discovery Engines — Civilization IV (Universal / supercluster)",
+   "category": "Civilization IV · Ai",
+   "summary": "Deterministic expansion template for this item; generated output labeled GENERATED, append-only.",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/civ-future-tech/generator.html",
+   "source": "independent generator database"
+  },
+  {
+   "id": "GEN-TPL-PERSONAL-AI-COMPANIONS-PRIVATE-CIVILIZAT",
+   "title": "Generator template: Personal AI Companions (Private) — Civilization IV (Universal / supercluster)",
+   "category": "Civilization IV · Ai",
+   "summary": "Deterministic expansion template for this item; generated output labeled GENERATED, append-only.",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/civ-future-tech/generator.html",
+   "source": "independent generator database"
+  },
+  {
+   "id": "GEN-TPL-AI-HABITAT-SAFETY-MONITORS-CIVILIZATION-",
+   "title": "Generator template: AI Habitat Safety Monitors — Civilization IV (Universal / supercluster)",
+   "category": "Civilization IV · Ai",
+   "summary": "Deterministic expansion template for this item; generated output labeled GENERATED, append-only.",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/civ-future-tech/generator.html",
+   "source": "independent generator database"
+  },
+  {
+   "id": "GEN-TPL-MULTI-AGENT-CIVILIZATION-COORDINATION-CI",
+   "title": "Generator template: Multi-Agent Civilization Coordination — Civilization IV (Universal / supercluster)",
+   "category": "Civilization IV · Ai",
+   "summary": "Deterministic expansion template for this item; generated output labeled GENERATED, append-only.",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/civ-future-tech/generator.html",
+   "source": "independent generator database"
+  },
+  {
+   "id": "GEN-TPL-AI-TRANSLATION-ACROSS-SPECIES-CULTURES-C",
+   "title": "Generator template: AI Translation Across Species/Cultures — Civilization IV (Universal / supercluster)",
+   "category": "Civilization IV · Ai",
+   "summary": "Deterministic expansion template for this item; generated output labeled GENERATED, append-only.",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/civ-future-tech/generator.html",
+   "source": "independent generator database"
+  },
+  {
+   "id": "GEN-TPL-FORMAL-VERIFICATION-OF-AI-DECISIONS-CIVI",
+   "title": "Generator template: Formal Verification of AI Decisions — Civilization IV (Universal / supercluster)",
+   "category": "Civilization IV · Ai",
+   "summary": "Deterministic expansion template for this item; generated output labeled GENERATED, append-only.",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/civ-future-tech/generator.html",
+   "source": "independent generator database"
+  },
+  {
+   "id": "GEN-TPL-AI-MEMORY-IDENTITY-CONTINUITY-CIVILIZATI",
+   "title": "Generator template: AI Memory & Identity Continuity — Civilization IV (Universal / supercluster)",
+   "category": "Civilization IV · Ai",
+   "summary": "Deterministic expansion template for this item; generated output labeled GENERATED, append-only.",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/civ-future-tech/generator.html",
+   "source": "independent generator database"
+  },
+  {
+   "id": "GEN-TPL-HUMAN-AI-EDUCATION-SYSTEMS-CIVILIZATION-",
+   "title": "Generator template: Human-AI Education Systems — Civilization IV (Universal / supercluster)",
+   "category": "Civilization IV · Ai",
+   "summary": "Deterministic expansion template for this item; generated output labeled GENERATED, append-only.",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/civ-future-tech/generator.html",
+   "source": "independent generator database"
+  },
+  {
+   "id": "GEN-TPL-AI-SHUTDOWN-RECOVERY-STANDARDS-CIVILIZAT",
+   "title": "Generator template: AI Shutdown & Recovery Standards — Civilization IV (Universal / supercluster)",
+   "category": "Civilization IV · Ai",
+   "summary": "Deterministic expansion template for this item; generated output labeled GENERATED, append-only.",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/civ-future-tech/generator.html",
+   "source": "independent generator database"
+  },
+  {
+   "id": "GEN-TPL-INTERSTELLAR-CARGO-SLOWBOATS-CIVILIZATIO",
+   "title": "Generator template: Interstellar Cargo Slowboats — Civilization IV (Universal / supercluster)",
+   "category": "Civilization IV · Transport",
+   "summary": "Deterministic expansion template for this item; generated output labeled GENERATED, append-only.",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/civ-future-tech/generator.html",
+   "source": "independent generator database"
+  },
+  {
+   "id": "GEN-TPL-BEAMED-SAIL-PROPULSION-CIVILIZATION-IV-U",
+   "title": "Generator template: Beamed-Sail Propulsion — Civilization IV (Universal / supercluster)",
+   "category": "Civilization IV · Transport",
+   "summary": "Deterministic expansion template for this item; generated output labeled GENERATED, append-only.",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/civ-future-tech/generator.html",
+   "source": "independent generator database"
+  },
+  {
+   "id": "GEN-TPL-FUSION-TORCH-SHIPS-CIVILIAN-CIVILIZATION",
+   "title": "Generator template: Fusion Torch Ships (Civilian) — Civilization IV (Universal / supercluster)",
+   "category": "Civilization IV · Transport",
+   "summary": "Deterministic expansion template for this item; generated output labeled GENERATED, append-only.",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/civ-future-tech/generator.html",
+   "source": "independent generator database"
+  },
+  {
+   "id": "GEN-TPL-MAGLEV-VACUUM-TUBE-NETWORKS-CIVILIZATION",
+   "title": "Generator template: Maglev & Vacuum Tube Networks — Civilization IV (Universal / supercluster)",
+   "category": "Civilization IV · Transport",
+   "summary": "Deterministic expansion template for this item; generated output labeled GENERATED, append-only.",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/civ-future-tech/generator.html",
+   "source": "independent generator database"
+  },
+  {
+   "id": "GEN-TPL-AUTONOMOUS-HABITAT-MOBILITY-CIVILIZATION",
+   "title": "Generator template: Autonomous Habitat Mobility — Civilization IV (Universal / supercluster)",
+   "category": "Civilization IV · Transport",
+   "summary": "Deterministic expansion template for this item; generated output labeled GENERATED, append-only.",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/civ-future-tech/generator.html",
+   "source": "independent generator database"
+  },
+  {
+   "id": "GEN-TPL-ORBITAL-TRAFFIC-MANAGEMENT-CIVILIZATION-",
+   "title": "Generator template: Orbital Traffic Management — Civilization IV (Universal / supercluster)",
+   "category": "Civilization IV · Transport",
+   "summary": "Deterministic expansion template for this item; generated output labeled GENERATED, append-only.",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/civ-future-tech/generator.html",
+   "source": "independent generator database"
+  },
+  {
+   "id": "GEN-TPL-TELEPORTATION-RESEARCH-LIMITS-CIVILIZATI",
+   "title": "Generator template: Teleportation Research (Limits) — Civilization IV (Universal / supercluster)",
+   "category": "Civilization IV · Transport",
+   "summary": "Deterministic expansion template for this item; generated output labeled GENERATED, append-only.",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/civ-future-tech/generator.html",
+   "source": "independent generator database"
+  },
+  {
+   "id": "GEN-TPL-FTL-RESEARCH-LIMITS-CIVILIZATION-IV-UNIV",
+   "title": "Generator template: FTL Research (Limits) — Civilization IV (Universal / supercluster)",
+   "category": "Civilization IV · Transport",
+   "summary": "Deterministic expansion template for this item; generated output labeled GENERATED, append-only.",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/civ-future-tech/generator.html",
+   "source": "independent generator database"
+  },
+  {
+   "id": "GEN-TPL-UNIVERSAL-DOCKING-RESCUE-INTERFACE-CIVIL",
+   "title": "Generator template: Universal Docking & Rescue Interface — Civilization IV (Universal / supercluster)",
+   "category": "Civilization IV · Transport",
+   "summary": "Deterministic expansion template for this item; generated output labeled GENERATED, append-only.",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/civ-future-tech/generator.html",
+   "source": "independent generator database"
+  },
+  {
+   "id": "GEN-TPL-TRANSPORT-EQUITY-STANDARD-CIVILIZATION-I",
+   "title": "Generator template: Transport Equity Standard — Civilization IV (Universal / supercluster)",
+   "category": "Civilization IV · Transport",
+   "summary": "Deterministic expansion template for this item; generated output labeled GENERATED, append-only.",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/civ-future-tech/generator.html",
+   "source": "independent generator database"
+  },
+  {
+   "id": "GEN-TPL-MOLECULAR-MANUFACTURING-BOUNDED-CIVILIZA",
+   "title": "Generator template: Molecular Manufacturing (Bounded) — Civilization IV (Universal / supercluster)",
+   "category": "Civilization IV · Manufacturing",
+   "summary": "Deterministic expansion template for this item; generated output labeled GENERATED, append-only.",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/civ-future-tech/generator.html",
+   "source": "independent generator database"
+  },
+  {
+   "id": "GEN-TPL-ORBITAL-SHIPYARDS-CIVILIZATION-IV-UNIVER",
+   "title": "Generator template: Orbital Shipyards — Civilization IV (Universal / supercluster)",
+   "category": "Civilization IV · Manufacturing",
+   "summary": "Deterministic expansion template for this item; generated output labeled GENERATED, append-only.",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/civ-future-tech/generator.html",
+   "source": "independent generator database"
+  },
+  {
+   "id": "GEN-TPL-SELF-REPAIRING-FACTORIES-CIVILIZATION-IV",
+   "title": "Generator template: Self-Repairing Factories — Civilization IV (Universal / supercluster)",
+   "category": "Civilization IV · Manufacturing",
+   "summary": "Deterministic expansion template for this item; generated output labeled GENERATED, append-only.",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/civ-future-tech/generator.html",
+   "source": "independent generator database"
+  },
+  {
+   "id": "GEN-TPL-ADDITIVE-MANUFACTURING-EVERYWHERE-CIVILI",
+   "title": "Generator template: Additive Manufacturing Everywhere — Civilization IV (Universal / supercluster)",
+   "category": "Civilization IV · Manufacturing",
+   "summary": "Deterministic expansion template for this item; generated output labeled GENERATED, append-only.",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/civ-future-tech/generator.html",
+   "source": "independent generator database"
+  },
+  {
+   "id": "GEN-TPL-NANO-MICRO-ROBOT-MAINTENANCE-SWARMS-CIVI",
+   "title": "Generator template: Nano/Micro Robot Maintenance Swarms — Civilization IV (Universal / supercluster)",
+   "category": "Civilization IV · Manufacturing",
+   "summary": "Deterministic expansion template for this item; generated output labeled GENERATED, append-only.",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/civ-future-tech/generator.html",
+   "source": "independent generator database"
+  },
+  {
+   "id": "GEN-TPL-QUALITY-ASSURANCE-BY-PROOF-CIVILIZATION-",
+   "title": "Generator template: Quality Assurance by Proof — Civilization IV (Universal / supercluster)",
+   "category": "Civilization IV · Manufacturing",
+   "summary": "Deterministic expansion template for this item; generated output labeled GENERATED, append-only.",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/civ-future-tech/generator.html",
+   "source": "independent generator database"
+  },
+  {
+   "id": "GEN-TPL-DESIGN-LIBRARIES-SPECK-ARCHIVES-CIVILIZA",
+   "title": "Generator template: Design Libraries & Speck Archives — Civilization IV (Universal / supercluster)",
+   "category": "Civilization IV · Manufacturing",
+   "summary": "Deterministic expansion template for this item; generated output labeled GENERATED, append-only.",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/civ-future-tech/generator.html",
+   "source": "independent generator database"
+  },
+  {
+   "id": "GEN-TPL-ENERGY-COST-LABELLING-OF-GOODS-CIVILIZAT",
+   "title": "Generator template: Energy-Cost Labelling of Goods — Civilization IV (Universal / supercluster)",
+   "category": "Civilization IV · Manufacturing",
+   "summary": "Deterministic expansion template for this item; generated output labeled GENERATED, append-only.",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/civ-future-tech/generator.html",
+   "source": "independent generator database"
+  },
+  {
+   "id": "GEN-TPL-DECOMMISSIONING-RECYCLING-PLANTS-CIVILIZ",
+   "title": "Generator template: Decommissioning & Recycling Plants — Civilization IV (Universal / supercluster)",
+   "category": "Civilization IV · Manufacturing",
+   "summary": "Deterministic expansion template for this item; generated output labeled GENERATED, append-only.",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/civ-future-tech/generator.html",
+   "source": "independent generator database"
+  },
+  {
+   "id": "GEN-TPL-CRAFT-HUMAN-MADE-GOODS-PRESERVATION-CIVI",
+   "title": "Generator template: Craft & Human-Made Goods Preservation — Civilization IV (Universal / supercluster)",
+   "category": "Civilization IV · Manufacturing",
+   "summary": "Deterministic expansion template for this item; generated output labeled GENERATED, append-only.",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/civ-future-tech/generator.html",
+   "source": "independent generator database"
+  },
+  {
+   "id": "GEN-TPL-INTERSTELLAR-DELAY-TOLERANT-NETWORKS-CIV",
+   "title": "Generator template: Interstellar Delay-Tolerant Networks — Civilization IV (Universal / supercluster)",
+   "category": "Civilization IV · Comms",
+   "summary": "Deterministic expansion template for this item; generated output labeled GENERATED, append-only.",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/civ-future-tech/generator.html",
+   "source": "independent generator database"
+  },
+  {
+   "id": "GEN-TPL-QUANTUM-COMMUNICATION-LINKS-CIVILIZATION",
+   "title": "Generator template: Quantum Communication Links — Civilization IV (Universal / supercluster)",
+   "category": "Civilization IV · Comms",
+   "summary": "Deterministic expansion template for this item; generated output labeled GENERATED, append-only.",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/civ-future-tech/generator.html",
+   "source": "independent generator database"
+  },
+  {
+   "id": "GEN-TPL-NEUTRINO-GRAVITATIONAL-MESSENGERS-CIVILI",
+   "title": "Generator template: Neutrino / Gravitational Messengers — Civilization IV (Universal / supercluster)",
+   "category": "Civilization IV · Comms",
+   "summary": "Deterministic expansion template for this item; generated output labeled GENERATED, append-only.",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/civ-future-tech/generator.html",
+   "source": "independent generator database"
+  },
+  {
+   "id": "GEN-TPL-UNIVERSAL-LANGUAGE-PROTOCOL-STACK-CIVILI",
+   "title": "Generator template: Universal Language & Protocol Stack — Civilization IV (Universal / supercluster)",
+   "category": "Civilization IV · Comms",
+   "summary": "Deterministic expansion template for this item; generated output labeled GENERATED, append-only.",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/civ-future-tech/generator.html",
+   "source": "independent generator database"
+  },
+  {
+   "id": "GEN-TPL-CIVILIZATION-BROADCAST-ARCHIVES-CIVILIZA",
+   "title": "Generator template: Civilization Broadcast Archives — Civilization IV (Universal / supercluster)",
+   "category": "Civilization IV · Comms",
+   "summary": "Deterministic expansion template for this item; generated output labeled GENERATED, append-only.",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/civ-future-tech/generator.html",
+   "source": "independent generator database"
+  },
+  {
+   "id": "GEN-TPL-PRIVACY-PRESERVING-PUBLIC-NETWORKS-CIVIL",
+   "title": "Generator template: Privacy-Preserving Public Networks — Civilization IV (Universal / supercluster)",
+   "category": "Civilization IV · Comms",
+   "summary": "Deterministic expansion template for this item; generated output labeled GENERATED, append-only.",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/civ-future-tech/generator.html",
+   "source": "independent generator database"
+  },
+  {
+   "id": "GEN-TPL-EMERGENCY-BEACON-STANDARD-CIVILIZATION-I",
+   "title": "Generator template: Emergency Beacon Standard — Civilization IV (Universal / supercluster)",
+   "category": "Civilization IV · Comms",
+   "summary": "Deterministic expansion template for this item; generated output labeled GENERATED, append-only.",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/civ-future-tech/generator.html",
+   "source": "independent generator database"
+  },
+  {
+   "id": "GEN-TPL-TELEPRESENCE-ACROSS-A-SYSTEM-CIVILIZATIO",
+   "title": "Generator template: Telepresence Across a System — Civilization IV (Universal / supercluster)",
+   "category": "Civilization IV · Comms",
+   "summary": "Deterministic expansion template for this item; generated output labeled GENERATED, append-only.",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/civ-future-tech/generator.html",
+   "source": "independent generator database"
+  },
+  {
+   "id": "GEN-TPL-INFORMATION-HAZARD-GOVERNANCE-CIVILIZATI",
+   "title": "Generator template: Information Hazard Governance — Civilization IV (Universal / supercluster)",
+   "category": "Civilization IV · Comms",
+   "summary": "Deterministic expansion template for this item; generated output labeled GENERATED, append-only.",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/civ-future-tech/generator.html",
+   "source": "independent generator database"
+  },
+  {
+   "id": "GEN-TPL-FIRST-CONTACT-COMMUNICATION-PROTOCOL-CIV",
+   "title": "Generator template: First-Contact Communication Protocol — Civilization IV (Universal / supercluster)",
+   "category": "Civilization IV · Comms",
+   "summary": "Deterministic expansion template for this item; generated output labeled GENERATED, append-only.",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/civ-future-tech/generator.html",
+   "source": "independent generator database"
+  },
+  {
+   "id": "GEN-TPL-PLANETARY-SENSOR-SKIN-CIVILIZATION-IV-UN",
+   "title": "Generator template: Planetary Sensor Skin — Civilization IV (Universal / supercluster)",
+   "category": "Civilization IV · Sensing",
+   "summary": "Deterministic expansion template for this item; generated output labeled GENERATED, append-only.",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/civ-future-tech/generator.html",
+   "source": "independent generator database"
+  },
+  {
+   "id": "GEN-TPL-DEEP-SPACE-TELESCOPE-ARRAYS-CIVILIZATION",
+   "title": "Generator template: Deep-Space Telescope Arrays — Civilization IV (Universal / supercluster)",
+   "category": "Civilization IV · Sensing",
+   "summary": "Deterministic expansion template for this item; generated output labeled GENERATED, append-only.",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/civ-future-tech/generator.html",
+   "source": "independent generator database"
+  },
+  {
+   "id": "GEN-TPL-DARK-MATTER-DARK-ENERGY-DETECTORS-CIVILI",
+   "title": "Generator template: Dark Matter / Dark Energy Detectors — Civilization IV (Universal / supercluster)",
+   "category": "Civilization IV · Sensing",
+   "summary": "Deterministic expansion template for this item; generated output labeled GENERATED, append-only.",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/civ-future-tech/generator.html",
+   "source": "independent generator database"
+  },
+  {
+   "id": "GEN-TPL-BIOSIGNATURE-SURVEY-INSTRUMENTS-CIVILIZA",
+   "title": "Generator template: Biosignature Survey Instruments — Civilization IV (Universal / supercluster)",
+   "category": "Civilization IV · Sensing",
+   "summary": "Deterministic expansion template for this item; generated output labeled GENERATED, append-only.",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/civ-future-tech/generator.html",
+   "source": "independent generator database"
+  },
+  {
+   "id": "GEN-TPL-GRAVITATIONAL-WAVE-EARLY-WARNING-CIVILIZ",
+   "title": "Generator template: Gravitational-Wave Early Warning — Civilization IV (Universal / supercluster)",
+   "category": "Civilization IV · Sensing",
+   "summary": "Deterministic expansion template for this item; generated output labeled GENERATED, append-only.",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/civ-future-tech/generator.html",
+   "source": "independent generator database"
+  },
+  {
+   "id": "GEN-TPL-QUANTUM-SENSORS-CIVILIZATION-IV-UNIVERSA",
+   "title": "Generator template: Quantum Sensors — Civilization IV (Universal / supercluster)",
+   "category": "Civilization IV · Sensing",
+   "summary": "Deterministic expansion template for this item; generated output labeled GENERATED, append-only.",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/civ-future-tech/generator.html",
+   "source": "independent generator database"
+  },
+  {
+   "id": "GEN-TPL-HABITAT-INTERNAL-SENSING-CIVILIZATION-IV",
+   "title": "Generator template: Habitat Internal Sensing — Civilization IV (Universal / supercluster)",
+   "category": "Civilization IV · Sensing",
+   "summary": "Deterministic expansion template for this item; generated output labeled GENERATED, append-only.",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/civ-future-tech/generator.html",
+   "source": "independent generator database"
+  },
+  {
+   "id": "GEN-TPL-OCEAN-SUBSURFACE-WORLD-PROBES-CIVILIZATI",
+   "title": "Generator template: Ocean / Subsurface World Probes — Civilization IV (Universal / supercluster)",
+   "category": "Civilization IV · Sensing",
+   "summary": "Deterministic expansion template for this item; generated output labeled GENERATED, append-only.",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/civ-future-tech/generator.html",
+   "source": "independent generator database"
+  },
+  {
+   "id": "GEN-TPL-TIME-STANDARDS-ACROSS-RELATIVITY-CIVILIZ",
+   "title": "Generator template: Time Standards Across Relativity — Civilization IV (Universal / supercluster)",
+   "category": "Civilization IV · Sensing",
+   "summary": "Deterministic expansion template for this item; generated output labeled GENERATED, append-only.",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/civ-future-tech/generator.html",
+   "source": "independent generator database"
+  },
+  {
+   "id": "GEN-TPL-SENSOR-DATA-COMMONS-CIVILIZATION-IV-UNIV",
+   "title": "Generator template: Sensor Data Commons — Civilization IV (Universal / supercluster)",
+   "category": "Civilization IV · Sensing",
+   "summary": "Deterministic expansion template for this item; generated output labeled GENERATED, append-only.",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/civ-future-tech/generator.html",
+   "source": "independent generator database"
+  },
+  {
+   "id": "GEN-TPL-GALACTIC-GOVERNANCE-WITHOUT-EMPIRE-CIVIL",
+   "title": "Generator template: Galactic Governance Without Empire — Civilization IV (Universal / supercluster)",
+   "category": "Civilization IV · Civilization Systems",
+   "summary": "Deterministic expansion template for this item; generated output labeled GENERATED, append-only.",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/civ-future-tech/generator.html",
+   "source": "independent generator database"
+  },
+  {
+   "id": "GEN-TPL-UNIVERSAL-RIGHTS-CHARTER-MACHINE-READABL",
+   "title": "Generator template: Universal Rights Charter (Machine-Readable) — Civilization IV (Universal / supercluster)",
+   "category": "Civilization IV · Civilization Systems",
+   "summary": "Deterministic expansion template for this item; generated output labeled GENERATED, append-only.",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/civ-future-tech/generator.html",
+   "source": "independent generator database"
+  },
+  {
+   "id": "GEN-TPL-POST-SCARCITY-ECONOMICS-MODELS-CIVILIZAT",
+   "title": "Generator template: Post-Scarcity Economics Models — Civilization IV (Universal / supercluster)",
+   "category": "Civilization IV · Civilization Systems",
+   "summary": "Deterministic expansion template for this item; generated output labeled GENERATED, append-only.",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/civ-future-tech/generator.html",
+   "source": "independent generator database"
+  },
+  {
+   "id": "GEN-TPL-EDUCATION-ACROSS-MILLENNIA-CIVILIZATION-",
+   "title": "Generator template: Education Across Millennia — Civilization IV (Universal / supercluster)",
+   "category": "Civilization IV · Civilization Systems",
+   "summary": "Deterministic expansion template for this item; generated output labeled GENERATED, append-only.",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/civ-future-tech/generator.html",
+   "source": "independent generator database"
+  },
+  {
+   "id": "GEN-TPL-CULTURE-LANGUAGE-PRESERVATION-CIVILIZATI",
+   "title": "Generator template: Culture & Language Preservation — Civilization IV (Universal / supercluster)",
+   "category": "Civilization IV · Civilization Systems",
+   "summary": "Deterministic expansion template for this item; generated output labeled GENERATED, append-only.",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/civ-future-tech/generator.html",
+   "source": "independent generator database"
+  },
+  {
+   "id": "GEN-TPL-DISASTER-RECOVERY-CIVILIZATION-KITS-CIVI",
+   "title": "Generator template: Disaster Recovery Civilization Kits — Civilization IV (Universal / supercluster)",
+   "category": "Civilization IV · Civilization Systems",
+   "summary": "Deterministic expansion template for this item; generated output labeled GENERATED, append-only.",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/civ-future-tech/generator.html",
+   "source": "independent generator database"
+  },
+  {
+   "id": "GEN-TPL-CONFLICT-RESOLUTION-WITHOUT-WAR-CIVILIZA",
+   "title": "Generator template: Conflict Resolution Without War — Civilization IV (Universal / supercluster)",
+   "category": "Civilization IV · Civilization Systems",
+   "summary": "Deterministic expansion template for this item; generated output labeled GENERATED, append-only.",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/civ-future-tech/generator.html",
+   "source": "independent generator database"
+  },
+  {
+   "id": "GEN-TPL-POPULATION-HABITAT-PLANNING-CIVILIZATION",
+   "title": "Generator template: Population & Habitat Planning — Civilization IV (Universal / supercluster)",
+   "category": "Civilization IV · Civilization Systems",
+   "summary": "Deterministic expansion template for this item; generated output labeled GENERATED, append-only.",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/civ-future-tech/generator.html",
+   "source": "independent generator database"
+  },
+  {
+   "id": "GEN-TPL-LONG-TERM-STEWARDSHIP-INSTITUTIONS-CIVIL",
+   "title": "Generator template: Long-Term Stewardship Institutions — Civilization IV (Universal / supercluster)",
+   "category": "Civilization IV · Civilization Systems",
+   "summary": "Deterministic expansion template for this item; generated output labeled GENERATED, append-only.",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/civ-future-tech/generator.html",
+   "source": "independent generator database"
+  },
+  {
+   "id": "GEN-TPL-CIVILIZATION-SELF-AUDIT-STANDARD-CIVILIZ",
+   "title": "Generator template: Civilization Self-Audit Standard — Civilization IV (Universal / supercluster)",
+   "category": "Civilization IV · Civilization Systems",
+   "summary": "Deterministic expansion template for this item; generated output labeled GENERATED, append-only.",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/civ-future-tech/generator.html",
+   "source": "independent generator database"
+  },
+  {
+   "id": "GEN-TPL-STELLAR-ENCLOSURE-ARRAYS-CIVILIZATION-V-",
+   "title": "Generator template: Stellar Enclosure Arrays — Civilization V (Multiversal / reality-scale (hypothetical))",
+   "category": "Civilization V · Energy",
+   "summary": "Deterministic expansion template for this item; generated output labeled GENERATED, append-only.",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/civ-future-tech/generator.html",
+   "source": "independent generator database"
+  },
+  {
+   "id": "GEN-TPL-FUSION-FUEL-LOGISTICS-WEB-CIVILIZATION-V",
+   "title": "Generator template: Fusion Fuel Logistics Web — Civilization V (Multiversal / reality-scale (hypothetical))",
+   "category": "Civilization V · Energy",
+   "summary": "Deterministic expansion template for this item; generated output labeled GENERATED, append-only.",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/civ-future-tech/generator.html",
+   "source": "independent generator database"
+  },
+  {
+   "id": "GEN-TPL-ANTIMATTER-FREE-ENERGY-STORAGE-CIVILIZAT",
+   "title": "Generator template: Antimatter-Free Energy Storage — Civilization V (Multiversal / reality-scale (hypothetical))",
+   "category": "Civilization V · Energy",
+   "summary": "Deterministic expansion template for this item; generated output labeled GENERATED, append-only.",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/civ-future-tech/generator.html",
+   "source": "independent generator database"
+  },
+  {
+   "id": "GEN-TPL-WASTE-HEAT-RECYCLING-CITIES-CIVILIZATION",
+   "title": "Generator template: Waste-Heat Recycling Cities — Civilization V (Multiversal / reality-scale (hypothetical))",
+   "category": "Civilization V · Energy",
+   "summary": "Deterministic expansion template for this item; generated output labeled GENERATED, append-only.",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/civ-future-tech/generator.html",
+   "source": "independent generator database"
+  },
+  {
+   "id": "GEN-TPL-VACUUM-ZERO-POINT-RESEARCH-PROGRAM-CIVIL",
+   "title": "Generator template: Vacuum / Zero-Point Research Program — Civilization V (Multiversal / reality-scale (hypothetical))",
+   "category": "Civilization V · Energy",
+   "summary": "Deterministic expansion template for this item; generated output labeled GENERATED, append-only.",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/civ-future-tech/generator.html",
+   "source": "independent generator database"
+  },
+  {
+   "id": "GEN-TPL-DARK-ENERGY-COSMOLOGY-PROBES-CIVILIZATIO",
+   "title": "Generator template: Dark-Energy Cosmology Probes — Civilization V (Multiversal / reality-scale (hypothetical))",
+   "category": "Civilization V · Energy",
+   "summary": "Deterministic expansion template for this item; generated output labeled GENERATED, append-only.",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/civ-future-tech/generator.html",
+   "source": "independent generator database"
+  },
+  {
+   "id": "GEN-TPL-BLACK-HOLE-ACCRETION-POWER-STATIONS-CIVI",
+   "title": "Generator template: Black-Hole Accretion Power Stations — Civilization V (Multiversal / reality-scale (hypothetical))",
+   "category": "Civilization V · Energy",
+   "summary": "Deterministic expansion template for this item; generated output labeled GENERATED, append-only.",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/civ-future-tech/generator.html",
+   "source": "independent generator database"
+  },
+  {
+   "id": "GEN-TPL-INTERSTELLAR-POWER-BEAMING-CIVILIZATION-",
+   "title": "Generator template: Interstellar Power Beaming — Civilization V (Multiversal / reality-scale (hypothetical))",
+   "category": "Civilization V · Energy",
+   "summary": "Deterministic expansion template for this item; generated output labeled GENERATED, append-only.",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/civ-future-tech/generator.html",
+   "source": "independent generator database"
+  },
+  {
+   "id": "GEN-TPL-GRID-RESILIENCE-ISLANDING-CIVILIZATION-V",
+   "title": "Generator template: Grid Resilience & Islanding — Civilization V (Multiversal / reality-scale (hypothetical))",
+   "category": "Civilization V · Energy",
+   "summary": "Deterministic expansion template for this item; generated output labeled GENERATED, append-only.",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/civ-future-tech/generator.html",
+   "source": "independent generator database"
+  },
+  {
+   "id": "GEN-TPL-ENERGY-ACCOUNTING-STANDARD-CIVILIZATION-",
+   "title": "Generator template: Energy Accounting Standard — Civilization V (Multiversal / reality-scale (hypothetical))",
+   "category": "Civilization V · Energy",
+   "summary": "Deterministic expansion template for this item; generated output labeled GENERATED, append-only.",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/civ-future-tech/generator.html",
+   "source": "independent generator database"
+  },
+  {
+   "id": "GEN-TPL-REVERSIBLE-COMPUTING-FABRICS-CIVILIZATIO",
+   "title": "Generator template: Reversible Computing Fabrics — Civilization V (Multiversal / reality-scale (hypothetical))",
+   "category": "Civilization V · Compute",
+   "summary": "Deterministic expansion template for this item; generated output labeled GENERATED, append-only.",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/civ-future-tech/generator.html",
+   "source": "independent generator database"
+  },
+  {
+   "id": "GEN-TPL-PHOTONIC-OPTICAL-PROCESSORS-CIVILIZATION",
+   "title": "Generator template: Photonic / Optical Processors — Civilization V (Multiversal / reality-scale (hypothetical))",
+   "category": "Civilization V · Compute",
+   "summary": "Deterministic expansion template for this item; generated output labeled GENERATED, append-only.",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/civ-future-tech/generator.html",
+   "source": "independent generator database"
+  },
+  {
+   "id": "GEN-TPL-DISTRIBUTED-GALACTIC-COMPUTE-CIVILIZATIO",
+   "title": "Generator template: Distributed Galactic Compute — Civilization V (Multiversal / reality-scale (hypothetical))",
+   "category": "Civilization V · Compute",
+   "summary": "Deterministic expansion template for this item; generated output labeled GENERATED, append-only.",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/civ-future-tech/generator.html",
+   "source": "independent generator database"
+  },
+  {
+   "id": "GEN-TPL-ERROR-CORRECTED-QUANTUM-NETWORKS-CIVILIZ",
+   "title": "Generator template: Error-Corrected Quantum Networks — Civilization V (Multiversal / reality-scale (hypothetical))",
+   "category": "Civilization V · Compute",
+   "summary": "Deterministic expansion template for this item; generated output labeled GENERATED, append-only.",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/civ-future-tech/generator.html",
+   "source": "independent generator database"
+  },
+  {
+   "id": "GEN-TPL-NEUROMORPHIC-HABITAT-CONTROLLERS-CIVILIZ",
+   "title": "Generator template: Neuromorphic Habitat Controllers — Civilization V (Multiversal / reality-scale (hypothetical))",
+   "category": "Civilization V · Compute",
+   "summary": "Deterministic expansion template for this item; generated output labeled GENERATED, append-only.",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/civ-future-tech/generator.html",
+   "source": "independent generator database"
+  },
+  {
+   "id": "GEN-TPL-MEMORY-CENTRIC-ARCHITECTURES-CIVILIZATIO",
+   "title": "Generator template: Memory-Centric Architectures — Civilization V (Multiversal / reality-scale (hypothetical))",
+   "category": "Civilization V · Compute",
+   "summary": "Deterministic expansion template for this item; generated output labeled GENERATED, append-only.",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/civ-future-tech/generator.html",
+   "source": "independent generator database"
+  },
+  {
+   "id": "GEN-TPL-SELF-VERIFYING-SOFTWARE-STACK-CIVILIZATI",
+   "title": "Generator template: Self-Verifying Software Stack — Civilization V (Multiversal / reality-scale (hypothetical))",
+   "category": "Civilization V · Compute",
+   "summary": "Deterministic expansion template for this item; generated output labeled GENERATED, append-only.",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/civ-future-tech/generator.html",
+   "source": "independent generator database"
+  },
+  {
+   "id": "GEN-TPL-ANALOG-PHYSICS-SIMULATORS-CIVILIZATION-V",
+   "title": "Generator template: Analog / Physics Simulators — Civilization V (Multiversal / reality-scale (hypothetical))",
+   "category": "Civilization V · Compute",
+   "summary": "Deterministic expansion template for this item; generated output labeled GENERATED, append-only.",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/civ-future-tech/generator.html",
+   "source": "independent generator database"
+  },
+  {
+   "id": "GEN-TPL-COMPUTE-RATIONING-SCHEDULING-CIVILIZATIO",
+   "title": "Generator template: Compute Rationing & Scheduling — Civilization V (Multiversal / reality-scale (hypothetical))",
+   "category": "Civilization V · Compute",
+   "summary": "Deterministic expansion template for this item; generated output labeled GENERATED, append-only.",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/civ-future-tech/generator.html",
+   "source": "independent generator database"
+  },
+  {
+   "id": "GEN-TPL-ARCHIVE-GRADE-COLD-STORAGE-CIVILIZATION-",
+   "title": "Generator template: Archive-Grade Cold Storage — Civilization V (Multiversal / reality-scale (hypothetical))",
+   "category": "Civilization V · Compute",
+   "summary": "Deterministic expansion template for this item; generated output labeled GENERATED, append-only.",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/civ-future-tech/generator.html",
+   "source": "independent generator database"
+  },
+  {
+   "id": "GEN-TPL-PROGRAMMABLE-MATTER-BOUNDED-CIVILIZATION",
+   "title": "Generator template: Programmable Matter (Bounded) — Civilization V (Multiversal / reality-scale (hypothetical))",
+   "category": "Civilization V · Materials",
+   "summary": "Deterministic expansion template for this item; generated output labeled GENERATED, append-only.",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/civ-future-tech/generator.html",
+   "source": "independent generator database"
+  },
+  {
+   "id": "GEN-TPL-ULTRA-STRONG-LIGHT-STRUCTURES-CIVILIZATI",
+   "title": "Generator template: Ultra-Strong Light Structures — Civilization V (Multiversal / reality-scale (hypothetical))",
+   "category": "Civilization V · Materials",
+   "summary": "Deterministic expansion template for this item; generated output labeled GENERATED, append-only.",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/civ-future-tech/generator.html",
+   "source": "independent generator database"
+  },
+  {
+   "id": "GEN-TPL-SELF-HEALING-HULLS-HABITATS-CIVILIZATION",
+   "title": "Generator template: Self-Healing Hulls & Habitats — Civilization V (Multiversal / reality-scale (hypothetical))",
+   "category": "Civilization V · Materials",
+   "summary": "Deterministic expansion template for this item; generated output labeled GENERATED, append-only.",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/civ-future-tech/generator.html",
+   "source": "independent generator database"
+  },
+  {
+   "id": "GEN-TPL-RADIATION-SHIELDING-COMPOSITES-CIVILIZAT",
+   "title": "Generator template: Radiation-Shielding Composites — Civilization V (Multiversal / reality-scale (hypothetical))",
+   "category": "Civilization V · Materials",
+   "summary": "Deterministic expansion template for this item; generated output labeled GENERATED, append-only.",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/civ-future-tech/generator.html",
+   "source": "independent generator database"
+  },
+  {
+   "id": "GEN-TPL-SUPERCONDUCTORS-AT-HABITAT-TEMPERATURES-",
+   "title": "Generator template: Superconductors at Habitat Temperatures — Civilization V (Multiversal / reality-scale (hypothetical))",
+   "category": "Civilization V · Materials",
+   "summary": "Deterministic expansion template for this item; generated output labeled GENERATED, append-only.",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/civ-future-tech/generator.html",
+   "source": "independent generator database"
+  },
+  {
+   "id": "GEN-TPL-ASTEROID-REGOLITH-FEEDSTOCK-REFINING-CIV",
+   "title": "Generator template: Asteroid & Regolith Feedstock Refining — Civilization V (Multiversal / reality-scale (hypothetical))",
+   "category": "Civilization V · Materials",
+   "summary": "Deterministic expansion template for this item; generated output labeled GENERATED, append-only.",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/civ-future-tech/generator.html",
+   "source": "independent generator database"
+  },
+  {
+   "id": "GEN-TPL-METAMATERIALS-FOR-HEAT-LIGHT-CIVILIZATIO",
+   "title": "Generator template: Metamaterials for Heat & Light — Civilization V (Multiversal / reality-scale (hypothetical))",
+   "category": "Civilization V · Materials",
+   "summary": "Deterministic expansion template for this item; generated output labeled GENERATED, append-only.",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/civ-future-tech/generator.html",
+   "source": "independent generator database"
+  },
+  {
+   "id": "GEN-TPL-LONG-LIFE-BEARINGS-MECHANISMS-CIVILIZATI",
+   "title": "Generator template: Long-Life Bearings & Mechanisms — Civilization V (Multiversal / reality-scale (hypothetical))",
+   "category": "Civilization V · Materials",
+   "summary": "Deterministic expansion template for this item; generated output labeled GENERATED, append-only.",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/civ-future-tech/generator.html",
+   "source": "independent generator database"
+  },
+  {
+   "id": "GEN-TPL-RECYCLING-AT-ATOMIC-FIDELITY-CIVILIZATIO",
+   "title": "Generator template: Recycling at Atomic Fidelity — Civilization V (Multiversal / reality-scale (hypothetical))",
+   "category": "Civilization V · Materials",
+   "summary": "Deterministic expansion template for this item; generated output labeled GENERATED, append-only.",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/civ-future-tech/generator.html",
+   "source": "independent generator database"
+  },
+  {
+   "id": "GEN-TPL-MATERIALS-PASSPORT-STANDARD-CIVILIZATION",
+   "title": "Generator template: Materials Passport Standard — Civilization V (Multiversal / reality-scale (hypothetical))",
+   "category": "Civilization V · Materials",
+   "summary": "Deterministic expansion template for this item; generated output labeled GENERATED, append-only.",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/civ-future-tech/generator.html",
+   "source": "independent generator database"
+  },
+  {
+   "id": "GEN-TPL-GENERATION-HABITAT-FLEETS-CIVILIZATION-V",
+   "title": "Generator template: Generation Habitat Fleets — Civilization V (Multiversal / reality-scale (hypothetical))",
+   "category": "Civilization V · Space",
+   "summary": "Deterministic expansion template for this item; generated output labeled GENERATED, append-only.",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/civ-future-tech/generator.html",
+   "source": "independent generator database"
+  },
+  {
+   "id": "GEN-TPL-RELATIVISTIC-SHIP-DESIGN-STUDIES-CIVILIZ",
+   "title": "Generator template: Relativistic Ship Design Studies — Civilization V (Multiversal / reality-scale (hypothetical))",
+   "category": "Civilization V · Space",
+   "summary": "Deterministic expansion template for this item; generated output labeled GENERATED, append-only.",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/civ-future-tech/generator.html",
+   "source": "independent generator database"
+  },
+  {
+   "id": "GEN-TPL-INTERSTELLAR-NAVIGATION-TIMING-CIVILIZAT",
+   "title": "Generator template: Interstellar Navigation & Timing — Civilization V (Multiversal / reality-scale (hypothetical))",
+   "category": "Civilization V · Space",
+   "summary": "Deterministic expansion template for this item; generated output labeled GENERATED, append-only.",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/civ-future-tech/generator.html",
+   "source": "independent generator database"
+  },
+  {
+   "id": "GEN-TPL-TERRAFORMING-ETHICS-ENGINEERING-CIVILIZA",
+   "title": "Generator template: Terraforming Ethics & Engineering — Civilization V (Multiversal / reality-scale (hypothetical))",
+   "category": "Civilization V · Space",
+   "summary": "Deterministic expansion template for this item; generated output labeled GENERATED, append-only.",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/civ-future-tech/generator.html",
+   "source": "independent generator database"
+  },
+  {
+   "id": "GEN-TPL-ORBITAL-RINGS-SPACE-ELEVATORS-CIVILIZATI",
+   "title": "Generator template: Orbital Rings & Space Elevators — Civilization V (Multiversal / reality-scale (hypothetical))",
+   "category": "Civilization V · Space",
+   "summary": "Deterministic expansion template for this item; generated output labeled GENERATED, append-only.",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/civ-future-tech/generator.html",
+   "source": "independent generator database"
+  },
+  {
+   "id": "GEN-TPL-DEEP-SPACE-RESCUE-SALVAGE-CIVILIZATION-V",
+   "title": "Generator template: Deep-Space Rescue & Salvage — Civilization V (Multiversal / reality-scale (hypothetical))",
+   "category": "Civilization V · Space",
+   "summary": "Deterministic expansion template for this item; generated output labeled GENERATED, append-only.",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/civ-future-tech/generator.html",
+   "source": "independent generator database"
+  },
+  {
+   "id": "GEN-TPL-EXOPLANET-SURVEY-COMPLETENESS-CIVILIZATI",
+   "title": "Generator template: Exoplanet Survey Completeness — Civilization V (Multiversal / reality-scale (hypothetical))",
+   "category": "Civilization V · Space",
+   "summary": "Deterministic expansion template for this item; generated output labeled GENERATED, append-only.",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/civ-future-tech/generator.html",
+   "source": "independent generator database"
+  },
+  {
+   "id": "GEN-TPL-GRAVITATIONAL-WAVE-ASTRONOMY-ARRAYS-CIVI",
+   "title": "Generator template: Gravitational-Wave Astronomy Arrays — Civilization V (Multiversal / reality-scale (hypothetical))",
+   "category": "Civilization V · Space",
+   "summary": "Deterministic expansion template for this item; generated output labeled GENERATED, append-only.",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/civ-future-tech/generator.html",
+   "source": "independent generator database"
+  },
+  {
+   "id": "GEN-TPL-COSMIC-HAZARD-EARLY-WARNING-CIVILIZATION",
+   "title": "Generator template: Cosmic Hazard Early Warning — Civilization V (Multiversal / reality-scale (hypothetical))",
+   "category": "Civilization V · Space",
+   "summary": "Deterministic expansion template for this item; generated output labeled GENERATED, append-only.",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/civ-future-tech/generator.html",
+   "source": "independent generator database"
+  },
+  {
+   "id": "GEN-TPL-INTERGALACTIC-PROBE-PROGRAM-CIVILIZATION",
+   "title": "Generator template: Intergalactic Probe Program — Civilization V (Multiversal / reality-scale (hypothetical))",
+   "category": "Civilization V · Space",
+   "summary": "Deterministic expansion template for this item; generated output labeled GENERATED, append-only.",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/civ-future-tech/generator.html",
+   "source": "independent generator database"
+  },
+  {
+   "id": "GEN-TPL-CLOSED-LOOP-LIFE-SUPPORT-CIVILIZATION-V-",
+   "title": "Generator template: Closed-Loop Life Support — Civilization V (Multiversal / reality-scale (hypothetical))",
+   "category": "Civilization V · Life",
+   "summary": "Deterministic expansion template for this item; generated output labeled GENERATED, append-only.",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/civ-future-tech/generator.html",
+   "source": "independent generator database"
+  },
+  {
+   "id": "GEN-TPL-LONGEVITY-HEALTHSPAN-MEDICINE-CIVILIZATI",
+   "title": "Generator template: Longevity & Healthspan Medicine — Civilization V (Multiversal / reality-scale (hypothetical))",
+   "category": "Civilization V · Life",
+   "summary": "Deterministic expansion template for this item; generated output labeled GENERATED, append-only.",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/civ-future-tech/generator.html",
+   "source": "independent generator database"
+  },
+  {
+   "id": "GEN-TPL-SYNTHETIC-FOOD-SYSTEMS-CIVILIZATION-V-MU",
+   "title": "Generator template: Synthetic Food Systems — Civilization V (Multiversal / reality-scale (hypothetical))",
+   "category": "Civilization V · Life",
+   "summary": "Deterministic expansion template for this item; generated output labeled GENERATED, append-only.",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/civ-future-tech/generator.html",
+   "source": "independent generator database"
+  },
+  {
+   "id": "GEN-TPL-ECOSYSTEM-RESTORATION-WORLDS-CIVILIZATIO",
+   "title": "Generator template: Ecosystem Restoration Worlds — Civilization V (Multiversal / reality-scale (hypothetical))",
+   "category": "Civilization V · Life",
+   "summary": "Deterministic expansion template for this item; generated output labeled GENERATED, append-only.",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/civ-future-tech/generator.html",
+   "source": "independent generator database"
+  },
+  {
+   "id": "GEN-TPL-BIOSPHERE-ARK-LIBRARIES-CIVILIZATION-V-M",
+   "title": "Generator template: Biosphere Ark Libraries — Civilization V (Multiversal / reality-scale (hypothetical))",
+   "category": "Civilization V · Life",
+   "summary": "Deterministic expansion template for this item; generated output labeled GENERATED, append-only.",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/civ-future-tech/generator.html",
+   "source": "independent generator database"
+  },
+  {
+   "id": "GEN-TPL-RADIATION-HEALTH-PROTECTION-CIVILIZATION",
+   "title": "Generator template: Radiation Health Protection — Civilization V (Multiversal / reality-scale (hypothetical))",
+   "category": "Civilization V · Life",
+   "summary": "Deterministic expansion template for this item; generated output labeled GENERATED, append-only.",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/civ-future-tech/generator.html",
+   "source": "independent generator database"
+  },
+  {
+   "id": "GEN-TPL-MICROBIOME-ENGINEERING-FOR-HABITATS-CIVI",
+   "title": "Generator template: Microbiome Engineering for Habitats — Civilization V (Multiversal / reality-scale (hypothetical))",
+   "category": "Civilization V · Life",
+   "summary": "Deterministic expansion template for this item; generated output labeled GENERATED, append-only.",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/civ-future-tech/generator.html",
+   "source": "independent generator database"
+  },
+  {
+   "id": "GEN-TPL-REPRODUCTION-POPULATION-ETHICS-CIVILIZAT",
+   "title": "Generator template: Reproduction & Population Ethics — Civilization V (Multiversal / reality-scale (hypothetical))",
+   "category": "Civilization V · Life",
+   "summary": "Deterministic expansion template for this item; generated output labeled GENERATED, append-only.",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/civ-future-tech/generator.html",
+   "source": "independent generator database"
+  },
+  {
+   "id": "GEN-TPL-CRYOPRESERVATION-RESEARCH-CIVILIZATION-V",
+   "title": "Generator template: Cryopreservation Research — Civilization V (Multiversal / reality-scale (hypothetical))",
+   "category": "Civilization V · Life",
+   "summary": "Deterministic expansion template for this item; generated output labeled GENERATED, append-only.",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/civ-future-tech/generator.html",
+   "source": "independent generator database"
+  },
+  {
+   "id": "GEN-TPL-UNIVERSAL-MEDICAL-RECORDS-CARE-CIVILIZAT",
+   "title": "Generator template: Universal Medical Records & Care — Civilization V (Multiversal / reality-scale (hypothetical))",
+   "category": "Civilization V · Life",
+   "summary": "Deterministic expansion template for this item; generated output labeled GENERATED, append-only.",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/civ-future-tech/generator.html",
+   "source": "independent generator database"
+  },
+  {
+   "id": "GEN-TPL-ALIGNED-GENERAL-AI-GOVERNANCE-CIVILIZATI",
+   "title": "Generator template: Aligned General AI Governance — Civilization V (Multiversal / reality-scale (hypothetical))",
+   "category": "Civilization V · Ai",
+   "summary": "Deterministic expansion template for this item; generated output labeled GENERATED, append-only.",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/civ-future-tech/generator.html",
+   "source": "independent generator database"
+  },
+  {
+   "id": "GEN-TPL-AI-SCIENTIFIC-DISCOVERY-ENGINES-CIVILIZA",
+   "title": "Generator template: AI Scientific Discovery Engines — Civilization V (Multiversal / reality-scale (hypothetical))",
+   "category": "Civilization V · Ai",
+   "summary": "Deterministic expansion template for this item; generated output labeled GENERATED, append-only.",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/civ-future-tech/generator.html",
+   "source": "independent generator database"
+  },
+  {
+   "id": "GEN-TPL-PERSONAL-AI-COMPANIONS-PRIVATE-CIVILIZAT",
+   "title": "Generator template: Personal AI Companions (Private) — Civilization V (Multiversal / reality-scale (hypothetical))",
+   "category": "Civilization V · Ai",
+   "summary": "Deterministic expansion template for this item; generated output labeled GENERATED, append-only.",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/civ-future-tech/generator.html",
+   "source": "independent generator database"
+  },
+  {
+   "id": "GEN-TPL-AI-HABITAT-SAFETY-MONITORS-CIVILIZATION-",
+   "title": "Generator template: AI Habitat Safety Monitors — Civilization V (Multiversal / reality-scale (hypothetical))",
+   "category": "Civilization V · Ai",
+   "summary": "Deterministic expansion template for this item; generated output labeled GENERATED, append-only.",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/civ-future-tech/generator.html",
+   "source": "independent generator database"
+  },
+  {
+   "id": "GEN-TPL-MULTI-AGENT-CIVILIZATION-COORDINATION-CI",
+   "title": "Generator template: Multi-Agent Civilization Coordination — Civilization V (Multiversal / reality-scale (hypothetical))",
+   "category": "Civilization V · Ai",
+   "summary": "Deterministic expansion template for this item; generated output labeled GENERATED, append-only.",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/civ-future-tech/generator.html",
+   "source": "independent generator database"
+  },
+  {
+   "id": "GEN-TPL-AI-TRANSLATION-ACROSS-SPECIES-CULTURES-C",
+   "title": "Generator template: AI Translation Across Species/Cultures — Civilization V (Multiversal / reality-scale (hypothetical))",
+   "category": "Civilization V · Ai",
+   "summary": "Deterministic expansion template for this item; generated output labeled GENERATED, append-only.",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/civ-future-tech/generator.html",
+   "source": "independent generator database"
+  },
+  {
+   "id": "GEN-TPL-FORMAL-VERIFICATION-OF-AI-DECISIONS-CIVI",
+   "title": "Generator template: Formal Verification of AI Decisions — Civilization V (Multiversal / reality-scale (hypothetical))",
+   "category": "Civilization V · Ai",
+   "summary": "Deterministic expansion template for this item; generated output labeled GENERATED, append-only.",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/civ-future-tech/generator.html",
+   "source": "independent generator database"
+  },
+  {
+   "id": "GEN-TPL-AI-MEMORY-IDENTITY-CONTINUITY-CIVILIZATI",
+   "title": "Generator template: AI Memory & Identity Continuity — Civilization V (Multiversal / reality-scale (hypothetical))",
+   "category": "Civilization V · Ai",
+   "summary": "Deterministic expansion template for this item; generated output labeled GENERATED, append-only.",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/civ-future-tech/generator.html",
+   "source": "independent generator database"
+  },
+  {
+   "id": "GEN-TPL-HUMAN-AI-EDUCATION-SYSTEMS-CIVILIZATION-",
+   "title": "Generator template: Human-AI Education Systems — Civilization V (Multiversal / reality-scale (hypothetical))",
+   "category": "Civilization V · Ai",
+   "summary": "Deterministic expansion template for this item; generated output labeled GENERATED, append-only.",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/civ-future-tech/generator.html",
+   "source": "independent generator database"
+  },
+  {
+   "id": "GEN-TPL-AI-SHUTDOWN-RECOVERY-STANDARDS-CIVILIZAT",
+   "title": "Generator template: AI Shutdown & Recovery Standards — Civilization V (Multiversal / reality-scale (hypothetical))",
+   "category": "Civilization V · Ai",
+   "summary": "Deterministic expansion template for this item; generated output labeled GENERATED, append-only.",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/civ-future-tech/generator.html",
+   "source": "independent generator database"
+  },
+  {
+   "id": "GEN-TPL-INTERSTELLAR-CARGO-SLOWBOATS-CIVILIZATIO",
+   "title": "Generator template: Interstellar Cargo Slowboats — Civilization V (Multiversal / reality-scale (hypothetical))",
+   "category": "Civilization V · Transport",
+   "summary": "Deterministic expansion template for this item; generated output labeled GENERATED, append-only.",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/civ-future-tech/generator.html",
+   "source": "independent generator database"
+  },
+  {
+   "id": "GEN-TPL-BEAMED-SAIL-PROPULSION-CIVILIZATION-V-MU",
+   "title": "Generator template: Beamed-Sail Propulsion — Civilization V (Multiversal / reality-scale (hypothetical))",
+   "category": "Civilization V · Transport",
+   "summary": "Deterministic expansion template for this item; generated output labeled GENERATED, append-only.",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/civ-future-tech/generator.html",
+   "source": "independent generator database"
+  },
+  {
+   "id": "GEN-TPL-FUSION-TORCH-SHIPS-CIVILIAN-CIVILIZATION",
+   "title": "Generator template: Fusion Torch Ships (Civilian) — Civilization V (Multiversal / reality-scale (hypothetical))",
+   "category": "Civilization V · Transport",
+   "summary": "Deterministic expansion template for this item; generated output labeled GENERATED, append-only.",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/civ-future-tech/generator.html",
+   "source": "independent generator database"
+  },
+  {
+   "id": "GEN-TPL-MAGLEV-VACUUM-TUBE-NETWORKS-CIVILIZATION",
+   "title": "Generator template: Maglev & Vacuum Tube Networks — Civilization V (Multiversal / reality-scale (hypothetical))",
+   "category": "Civilization V · Transport",
+   "summary": "Deterministic expansion template for this item; generated output labeled GENERATED, append-only.",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/civ-future-tech/generator.html",
+   "source": "independent generator database"
+  },
+  {
+   "id": "GEN-TPL-AUTONOMOUS-HABITAT-MOBILITY-CIVILIZATION",
+   "title": "Generator template: Autonomous Habitat Mobility — Civilization V (Multiversal / reality-scale (hypothetical))",
+   "category": "Civilization V · Transport",
+   "summary": "Deterministic expansion template for this item; generated output labeled GENERATED, append-only.",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/civ-future-tech/generator.html",
+   "source": "independent generator database"
+  },
+  {
+   "id": "GEN-TPL-ORBITAL-TRAFFIC-MANAGEMENT-CIVILIZATION-",
+   "title": "Generator template: Orbital Traffic Management — Civilization V (Multiversal / reality-scale (hypothetical))",
+   "category": "Civilization V · Transport",
+   "summary": "Deterministic expansion template for this item; generated output labeled GENERATED, append-only.",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/civ-future-tech/generator.html",
+   "source": "independent generator database"
+  },
+  {
+   "id": "GEN-TPL-TELEPORTATION-RESEARCH-LIMITS-CIVILIZATI",
+   "title": "Generator template: Teleportation Research (Limits) — Civilization V (Multiversal / reality-scale (hypothetical))",
+   "category": "Civilization V · Transport",
+   "summary": "Deterministic expansion template for this item; generated output labeled GENERATED, append-only.",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/civ-future-tech/generator.html",
+   "source": "independent generator database"
+  },
+  {
+   "id": "GEN-TPL-FTL-RESEARCH-LIMITS-CIVILIZATION-V-MULTI",
+   "title": "Generator template: FTL Research (Limits) — Civilization V (Multiversal / reality-scale (hypothetical))",
+   "category": "Civilization V · Transport",
+   "summary": "Deterministic expansion template for this item; generated output labeled GENERATED, append-only.",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/civ-future-tech/generator.html",
+   "source": "independent generator database"
+  },
+  {
+   "id": "GEN-TPL-UNIVERSAL-DOCKING-RESCUE-INTERFACE-CIVIL",
+   "title": "Generator template: Universal Docking & Rescue Interface — Civilization V (Multiversal / reality-scale (hypothetical))",
+   "category": "Civilization V · Transport",
+   "summary": "Deterministic expansion template for this item; generated output labeled GENERATED, append-only.",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/civ-future-tech/generator.html",
+   "source": "independent generator database"
+  },
+  {
+   "id": "GEN-TPL-TRANSPORT-EQUITY-STANDARD-CIVILIZATION-V",
+   "title": "Generator template: Transport Equity Standard — Civilization V (Multiversal / reality-scale (hypothetical))",
+   "category": "Civilization V · Transport",
+   "summary": "Deterministic expansion template for this item; generated output labeled GENERATED, append-only.",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/civ-future-tech/generator.html",
+   "source": "independent generator database"
+  },
+  {
+   "id": "GEN-TPL-MOLECULAR-MANUFACTURING-BOUNDED-CIVILIZA",
+   "title": "Generator template: Molecular Manufacturing (Bounded) — Civilization V (Multiversal / reality-scale (hypothetical))",
+   "category": "Civilization V · Manufacturing",
+   "summary": "Deterministic expansion template for this item; generated output labeled GENERATED, append-only.",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/civ-future-tech/generator.html",
+   "source": "independent generator database"
+  },
+  {
+   "id": "GEN-TPL-ORBITAL-SHIPYARDS-CIVILIZATION-V-MULTIVE",
+   "title": "Generator template: Orbital Shipyards — Civilization V (Multiversal / reality-scale (hypothetical))",
+   "category": "Civilization V · Manufacturing",
+   "summary": "Deterministic expansion template for this item; generated output labeled GENERATED, append-only.",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/civ-future-tech/generator.html",
+   "source": "independent generator database"
+  },
+  {
+   "id": "GEN-TPL-SELF-REPAIRING-FACTORIES-CIVILIZATION-V-",
+   "title": "Generator template: Self-Repairing Factories — Civilization V (Multiversal / reality-scale (hypothetical))",
+   "category": "Civilization V · Manufacturing",
+   "summary": "Deterministic expansion template for this item; generated output labeled GENERATED, append-only.",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/civ-future-tech/generator.html",
+   "source": "independent generator database"
+  },
+  {
+   "id": "GEN-TPL-ADDITIVE-MANUFACTURING-EVERYWHERE-CIVILI",
+   "title": "Generator template: Additive Manufacturing Everywhere — Civilization V (Multiversal / reality-scale (hypothetical))",
+   "category": "Civilization V · Manufacturing",
+   "summary": "Deterministic expansion template for this item; generated output labeled GENERATED, append-only.",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/civ-future-tech/generator.html",
+   "source": "independent generator database"
+  },
+  {
+   "id": "GEN-TPL-NANO-MICRO-ROBOT-MAINTENANCE-SWARMS-CIVI",
+   "title": "Generator template: Nano/Micro Robot Maintenance Swarms — Civilization V (Multiversal / reality-scale (hypothetical))",
+   "category": "Civilization V · Manufacturing",
+   "summary": "Deterministic expansion template for this item; generated output labeled GENERATED, append-only.",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/civ-future-tech/generator.html",
+   "source": "independent generator database"
+  },
+  {
+   "id": "GEN-TPL-QUALITY-ASSURANCE-BY-PROOF-CIVILIZATION-",
+   "title": "Generator template: Quality Assurance by Proof — Civilization V (Multiversal / reality-scale (hypothetical))",
+   "category": "Civilization V · Manufacturing",
+   "summary": "Deterministic expansion template for this item; generated output labeled GENERATED, append-only.",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/civ-future-tech/generator.html",
+   "source": "independent generator database"
+  },
+  {
+   "id": "GEN-TPL-DESIGN-LIBRARIES-SPECK-ARCHIVES-CIVILIZA",
+   "title": "Generator template: Design Libraries & Speck Archives — Civilization V (Multiversal / reality-scale (hypothetical))",
+   "category": "Civilization V · Manufacturing",
+   "summary": "Deterministic expansion template for this item; generated output labeled GENERATED, append-only.",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/civ-future-tech/generator.html",
+   "source": "independent generator database"
+  },
+  {
+   "id": "GEN-TPL-ENERGY-COST-LABELLING-OF-GOODS-CIVILIZAT",
+   "title": "Generator template: Energy-Cost Labelling of Goods — Civilization V (Multiversal / reality-scale (hypothetical))",
+   "category": "Civilization V · Manufacturing",
+   "summary": "Deterministic expansion template for this item; generated output labeled GENERATED, append-only.",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/civ-future-tech/generator.html",
+   "source": "independent generator database"
+  },
+  {
+   "id": "GEN-TPL-DECOMMISSIONING-RECYCLING-PLANTS-CIVILIZ",
+   "title": "Generator template: Decommissioning & Recycling Plants — Civilization V (Multiversal / reality-scale (hypothetical))",
+   "category": "Civilization V · Manufacturing",
+   "summary": "Deterministic expansion template for this item; generated output labeled GENERATED, append-only.",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/civ-future-tech/generator.html",
+   "source": "independent generator database"
+  },
+  {
+   "id": "GEN-TPL-CRAFT-HUMAN-MADE-GOODS-PRESERVATION-CIVI",
+   "title": "Generator template: Craft & Human-Made Goods Preservation — Civilization V (Multiversal / reality-scale (hypothetical))",
+   "category": "Civilization V · Manufacturing",
+   "summary": "Deterministic expansion template for this item; generated output labeled GENERATED, append-only.",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/civ-future-tech/generator.html",
+   "source": "independent generator database"
+  },
+  {
+   "id": "GEN-TPL-INTERSTELLAR-DELAY-TOLERANT-NETWORKS-CIV",
+   "title": "Generator template: Interstellar Delay-Tolerant Networks — Civilization V (Multiversal / reality-scale (hypothetical))",
+   "category": "Civilization V · Comms",
+   "summary": "Deterministic expansion template for this item; generated output labeled GENERATED, append-only.",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/civ-future-tech/generator.html",
+   "source": "independent generator database"
+  },
+  {
+   "id": "GEN-TPL-QUANTUM-COMMUNICATION-LINKS-CIVILIZATION",
+   "title": "Generator template: Quantum Communication Links — Civilization V (Multiversal / reality-scale (hypothetical))",
+   "category": "Civilization V · Comms",
+   "summary": "Deterministic expansion template for this item; generated output labeled GENERATED, append-only.",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/civ-future-tech/generator.html",
+   "source": "independent generator database"
+  },
+  {
+   "id": "GEN-TPL-NEUTRINO-GRAVITATIONAL-MESSENGERS-CIVILI",
+   "title": "Generator template: Neutrino / Gravitational Messengers — Civilization V (Multiversal / reality-scale (hypothetical))",
+   "category": "Civilization V · Comms",
+   "summary": "Deterministic expansion template for this item; generated output labeled GENERATED, append-only.",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/civ-future-tech/generator.html",
+   "source": "independent generator database"
+  },
+  {
+   "id": "GEN-TPL-UNIVERSAL-LANGUAGE-PROTOCOL-STACK-CIVILI",
+   "title": "Generator template: Universal Language & Protocol Stack — Civilization V (Multiversal / reality-scale (hypothetical))",
+   "category": "Civilization V · Comms",
+   "summary": "Deterministic expansion template for this item; generated output labeled GENERATED, append-only.",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/civ-future-tech/generator.html",
+   "source": "independent generator database"
+  },
+  {
+   "id": "GEN-TPL-CIVILIZATION-BROADCAST-ARCHIVES-CIVILIZA",
+   "title": "Generator template: Civilization Broadcast Archives — Civilization V (Multiversal / reality-scale (hypothetical))",
+   "category": "Civilization V · Comms",
+   "summary": "Deterministic expansion template for this item; generated output labeled GENERATED, append-only.",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/civ-future-tech/generator.html",
+   "source": "independent generator database"
+  },
+  {
+   "id": "GEN-TPL-PRIVACY-PRESERVING-PUBLIC-NETWORKS-CIVIL",
+   "title": "Generator template: Privacy-Preserving Public Networks — Civilization V (Multiversal / reality-scale (hypothetical))",
+   "category": "Civilization V · Comms",
+   "summary": "Deterministic expansion template for this item; generated output labeled GENERATED, append-only.",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/civ-future-tech/generator.html",
+   "source": "independent generator database"
+  },
+  {
+   "id": "GEN-TPL-EMERGENCY-BEACON-STANDARD-CIVILIZATION-V",
+   "title": "Generator template: Emergency Beacon Standard — Civilization V (Multiversal / reality-scale (hypothetical))",
+   "category": "Civilization V · Comms",
+   "summary": "Deterministic expansion template for this item; generated output labeled GENERATED, append-only.",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/civ-future-tech/generator.html",
+   "source": "independent generator database"
+  },
+  {
+   "id": "GEN-TPL-TELEPRESENCE-ACROSS-A-SYSTEM-CIVILIZATIO",
+   "title": "Generator template: Telepresence Across a System — Civilization V (Multiversal / reality-scale (hypothetical))",
+   "category": "Civilization V · Comms",
+   "summary": "Deterministic expansion template for this item; generated output labeled GENERATED, append-only.",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/civ-future-tech/generator.html",
+   "source": "independent generator database"
+  },
+  {
+   "id": "GEN-TPL-INFORMATION-HAZARD-GOVERNANCE-CIVILIZATI",
+   "title": "Generator template: Information Hazard Governance — Civilization V (Multiversal / reality-scale (hypothetical))",
+   "category": "Civilization V · Comms",
+   "summary": "Deterministic expansion template for this item; generated output labeled GENERATED, append-only.",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/civ-future-tech/generator.html",
+   "source": "independent generator database"
+  },
+  {
+   "id": "GEN-TPL-FIRST-CONTACT-COMMUNICATION-PROTOCOL-CIV",
+   "title": "Generator template: First-Contact Communication Protocol — Civilization V (Multiversal / reality-scale (hypothetical))",
+   "category": "Civilization V · Comms",
+   "summary": "Deterministic expansion template for this item; generated output labeled GENERATED, append-only.",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/civ-future-tech/generator.html",
+   "source": "independent generator database"
+  },
+  {
+   "id": "GEN-TPL-PLANETARY-SENSOR-SKIN-CIVILIZATION-V-MUL",
+   "title": "Generator template: Planetary Sensor Skin — Civilization V (Multiversal / reality-scale (hypothetical))",
+   "category": "Civilization V · Sensing",
+   "summary": "Deterministic expansion template for this item; generated output labeled GENERATED, append-only.",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/civ-future-tech/generator.html",
+   "source": "independent generator database"
+  },
+  {
+   "id": "GEN-TPL-DEEP-SPACE-TELESCOPE-ARRAYS-CIVILIZATION",
+   "title": "Generator template: Deep-Space Telescope Arrays — Civilization V (Multiversal / reality-scale (hypothetical))",
+   "category": "Civilization V · Sensing",
+   "summary": "Deterministic expansion template for this item; generated output labeled GENERATED, append-only.",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/civ-future-tech/generator.html",
+   "source": "independent generator database"
+  },
+  {
+   "id": "GEN-TPL-DARK-MATTER-DARK-ENERGY-DETECTORS-CIVILI",
+   "title": "Generator template: Dark Matter / Dark Energy Detectors — Civilization V (Multiversal / reality-scale (hypothetical))",
+   "category": "Civilization V · Sensing",
+   "summary": "Deterministic expansion template for this item; generated output labeled GENERATED, append-only.",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/civ-future-tech/generator.html",
+   "source": "independent generator database"
+  },
+  {
+   "id": "GEN-TPL-BIOSIGNATURE-SURVEY-INSTRUMENTS-CIVILIZA",
+   "title": "Generator template: Biosignature Survey Instruments — Civilization V (Multiversal / reality-scale (hypothetical))",
+   "category": "Civilization V · Sensing",
+   "summary": "Deterministic expansion template for this item; generated output labeled GENERATED, append-only.",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/civ-future-tech/generator.html",
+   "source": "independent generator database"
+  },
+  {
+   "id": "GEN-TPL-GRAVITATIONAL-WAVE-EARLY-WARNING-CIVILIZ",
+   "title": "Generator template: Gravitational-Wave Early Warning — Civilization V (Multiversal / reality-scale (hypothetical))",
+   "category": "Civilization V · Sensing",
+   "summary": "Deterministic expansion template for this item; generated output labeled GENERATED, append-only.",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/civ-future-tech/generator.html",
+   "source": "independent generator database"
+  },
+  {
+   "id": "GEN-TPL-QUANTUM-SENSORS-CIVILIZATION-V-MULTIVERS",
+   "title": "Generator template: Quantum Sensors — Civilization V (Multiversal / reality-scale (hypothetical))",
+   "category": "Civilization V · Sensing",
+   "summary": "Deterministic expansion template for this item; generated output labeled GENERATED, append-only.",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/civ-future-tech/generator.html",
+   "source": "independent generator database"
+  },
+  {
+   "id": "GEN-TPL-HABITAT-INTERNAL-SENSING-CIVILIZATION-V-",
+   "title": "Generator template: Habitat Internal Sensing — Civilization V (Multiversal / reality-scale (hypothetical))",
+   "category": "Civilization V · Sensing",
+   "summary": "Deterministic expansion template for this item; generated output labeled GENERATED, append-only.",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/civ-future-tech/generator.html",
+   "source": "independent generator database"
+  },
+  {
+   "id": "GEN-TPL-OCEAN-SUBSURFACE-WORLD-PROBES-CIVILIZATI",
+   "title": "Generator template: Ocean / Subsurface World Probes — Civilization V (Multiversal / reality-scale (hypothetical))",
+   "category": "Civilization V · Sensing",
+   "summary": "Deterministic expansion template for this item; generated output labeled GENERATED, append-only.",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/civ-future-tech/generator.html",
+   "source": "independent generator database"
+  },
+  {
+   "id": "GEN-TPL-TIME-STANDARDS-ACROSS-RELATIVITY-CIVILIZ",
+   "title": "Generator template: Time Standards Across Relativity — Civilization V (Multiversal / reality-scale (hypothetical))",
+   "category": "Civilization V · Sensing",
+   "summary": "Deterministic expansion template for this item; generated output labeled GENERATED, append-only.",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/civ-future-tech/generator.html",
+   "source": "independent generator database"
+  },
+  {
+   "id": "GEN-TPL-SENSOR-DATA-COMMONS-CIVILIZATION-V-MULTI",
+   "title": "Generator template: Sensor Data Commons — Civilization V (Multiversal / reality-scale (hypothetical))",
+   "category": "Civilization V · Sensing",
+   "summary": "Deterministic expansion template for this item; generated output labeled GENERATED, append-only.",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/civ-future-tech/generator.html",
+   "source": "independent generator database"
+  },
+  {
+   "id": "GEN-TPL-GALACTIC-GOVERNANCE-WITHOUT-EMPIRE-CIVIL",
+   "title": "Generator template: Galactic Governance Without Empire — Civilization V (Multiversal / reality-scale (hypothetical))",
+   "category": "Civilization V · Civilization Systems",
+   "summary": "Deterministic expansion template for this item; generated output labeled GENERATED, append-only.",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/civ-future-tech/generator.html",
+   "source": "independent generator database"
+  },
+  {
+   "id": "GEN-TPL-UNIVERSAL-RIGHTS-CHARTER-MACHINE-READABL",
+   "title": "Generator template: Universal Rights Charter (Machine-Readable) — Civilization V (Multiversal / reality-scale (hypothetical))",
+   "category": "Civilization V · Civilization Systems",
+   "summary": "Deterministic expansion template for this item; generated output labeled GENERATED, append-only.",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/civ-future-tech/generator.html",
+   "source": "independent generator database"
+  },
+  {
+   "id": "GEN-TPL-POST-SCARCITY-ECONOMICS-MODELS-CIVILIZAT",
+   "title": "Generator template: Post-Scarcity Economics Models — Civilization V (Multiversal / reality-scale (hypothetical))",
+   "category": "Civilization V · Civilization Systems",
+   "summary": "Deterministic expansion template for this item; generated output labeled GENERATED, append-only.",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/civ-future-tech/generator.html",
+   "source": "independent generator database"
+  },
+  {
+   "id": "GEN-TPL-EDUCATION-ACROSS-MILLENNIA-CIVILIZATION-",
+   "title": "Generator template: Education Across Millennia — Civilization V (Multiversal / reality-scale (hypothetical))",
+   "category": "Civilization V · Civilization Systems",
+   "summary": "Deterministic expansion template for this item; generated output labeled GENERATED, append-only.",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/civ-future-tech/generator.html",
+   "source": "independent generator database"
+  },
+  {
+   "id": "GEN-TPL-CULTURE-LANGUAGE-PRESERVATION-CIVILIZATI",
+   "title": "Generator template: Culture & Language Preservation — Civilization V (Multiversal / reality-scale (hypothetical))",
+   "category": "Civilization V · Civilization Systems",
+   "summary": "Deterministic expansion template for this item; generated output labeled GENERATED, append-only.",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/civ-future-tech/generator.html",
+   "source": "independent generator database"
+  },
+  {
+   "id": "GEN-TPL-DISASTER-RECOVERY-CIVILIZATION-KITS-CIVI",
+   "title": "Generator template: Disaster Recovery Civilization Kits — Civilization V (Multiversal / reality-scale (hypothetical))",
+   "category": "Civilization V · Civilization Systems",
+   "summary": "Deterministic expansion template for this item; generated output labeled GENERATED, append-only.",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/civ-future-tech/generator.html",
+   "source": "independent generator database"
+  },
+  {
+   "id": "GEN-TPL-CONFLICT-RESOLUTION-WITHOUT-WAR-CIVILIZA",
+   "title": "Generator template: Conflict Resolution Without War — Civilization V (Multiversal / reality-scale (hypothetical))",
+   "category": "Civilization V · Civilization Systems",
+   "summary": "Deterministic expansion template for this item; generated output labeled GENERATED, append-only.",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/civ-future-tech/generator.html",
+   "source": "independent generator database"
+  },
+  {
+   "id": "GEN-TPL-POPULATION-HABITAT-PLANNING-CIVILIZATION",
+   "title": "Generator template: Population & Habitat Planning — Civilization V (Multiversal / reality-scale (hypothetical))",
+   "category": "Civilization V · Civilization Systems",
+   "summary": "Deterministic expansion template for this item; generated output labeled GENERATED, append-only.",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/civ-future-tech/generator.html",
+   "source": "independent generator database"
+  },
+  {
+   "id": "GEN-TPL-LONG-TERM-STEWARDSHIP-INSTITUTIONS-CIVIL",
+   "title": "Generator template: Long-Term Stewardship Institutions — Civilization V (Multiversal / reality-scale (hypothetical))",
+   "category": "Civilization V · Civilization Systems",
+   "summary": "Deterministic expansion template for this item; generated output labeled GENERATED, append-only.",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/civ-future-tech/generator.html",
+   "source": "independent generator database"
+  },
+  {
+   "id": "GEN-TPL-CIVILIZATION-SELF-AUDIT-STANDARD-CIVILIZ",
+   "title": "Generator template: Civilization Self-Audit Standard — Civilization V (Multiversal / reality-scale (hypothetical))",
+   "category": "Civilization V · Civilization Systems",
+   "summary": "Deterministic expansion template for this item; generated output labeled GENERATED, append-only.",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/civ-future-tech/generator.html",
+   "source": "independent generator database"
+  }
+ ]
+}

@@ -1,0 +1,145 @@
+{
+ "name": "Signature Knowledge Libraries — Dictionary Signature Database 2.0",
+ "author": "Anonymous of Peace",
+ "free": "Free to use. No payment needed.",
+ "updated": "2026-12-28",
+ "honest": "Public-domain / open metadata only. No paywall text, no private data. Every Signature record pairs its official record with provenance. Domain plan is a plan only — no domain purchased. Expandable: append records, never reduce. Local/static DB AI runs now; cloud database AI NOT deployed.",
+ "database": "knowledge-dictionary-signature-2-0",
+ "edition": "signature",
+ "form": "2.0",
+ "expandable": true,
+ "generator": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/knowledge-libraries/generator.html",
+ "generator_note": "Generator is an independent linked thing (own normal+2.0+phone+database forms), not buried in this database.",
+ "section": "knowledge-libraries",
+ "group": "dictionary",
+ "records": [
+  {
+   "id": "KL-02-0001-SIG",
+   "title": "archive",
+   "category": "Dictionary",
+   "summary": "A collection of records preserved for historical or reference value. Signature edition: original reorganization for study and AI retrieval — same identified work/fact as the paired official record, with citation maker formats, cross-reference keys, and provenance preserved. Not a copy of any paywalled text.",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/knowledge-libraries/",
+   "source": " | Signature original descriptor/organization; underlying official record license: CC BY-SA 4.0 (source); definitions here are original short glosses | pair KL-02-0001"
+  },
+  {
+   "id": "KL-02-0002-SIG",
+   "title": "citation",
+   "category": "Dictionary",
+   "summary": "A reference to a source that supports a statement or identifies a work. Signature edition: original reorganization for study and AI retrieval — same identified work/fact as the paired official record, with citation maker formats, cross-reference keys, and provenance preserved. Not a copy of any paywalled text.",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/knowledge-libraries/",
+   "source": " | Signature original descriptor/organization; underlying official record license: CC BY-SA 4.0 (source); definitions here are original short glosses | pair KL-02-0002"
+  },
+  {
+   "id": "KL-02-0003-SIG",
+   "title": "license",
+   "category": "Dictionary",
+   "summary": "Permission granting specified rights to use, copy or distribute a work. Signature edition: original reorganization for study and AI retrieval — same identified work/fact as the paired official record, with citation maker formats, cross-reference keys, and provenance preserved. Not a copy of any paywalled text.",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/knowledge-libraries/",
+   "source": " | Signature original descriptor/organization; underlying official record license: CC BY-SA 4.0 (source); definitions here are original short glosses | pair KL-02-0003"
+  },
+  {
+   "id": "KL-02-0004-SIG",
+   "title": "metadata",
+   "category": "Dictionary",
+   "summary": "Data that describes other data, such as title, author, date and subject. Signature edition: original reorganization for study and AI retrieval — same identified work/fact as the paired official record, with citation maker formats, cross-reference keys, and provenance preserved. Not a copy of any paywalled text.",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/knowledge-libraries/",
+   "source": " | Signature original descriptor/organization; underlying official record license: CC BY-SA 4.0 (source); definitions here are original short glosses | pair KL-02-0004"
+  },
+  {
+   "id": "KL-02-0005-SIG",
+   "title": "public domain",
+   "category": "Dictionary",
+   "summary": "Works not protected by copyright and free for anyone to use. Signature edition: original reorganization for study and AI retrieval — same identified work/fact as the paired official record, with citation maker formats, cross-reference keys, and provenance preserved. Not a copy of any paywalled text.",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/knowledge-libraries/",
+   "source": " | Signature original descriptor/organization; underlying official record license: CC BY-SA 4.0 (source); definitions here are original short glosses | pair KL-02-0005"
+  },
+  {
+   "id": "KL-02-0006-SIG",
+   "title": "algorithm",
+   "category": "Dictionary",
+   "summary": "A defined step-by-step procedure for solving a problem or completing a task. Signature edition: original reorganization for study and AI retrieval — same identified work/fact as the paired official record, with citation maker formats, cross-reference keys, and provenance preserved. Not a copy of any paywalled text.",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/knowledge-libraries/",
+   "source": " | Signature original descriptor/organization; underlying official record license: CC BY-SA 4.0 (source); definitions here are original short glosses | pair KL-02-0006"
+  },
+  {
+   "id": "KL-02-0007-SIG",
+   "title": "database",
+   "category": "Dictionary",
+   "summary": "An organized collection of structured information, stored for retrieval. Signature edition: original reorganization for study and AI retrieval — same identified work/fact as the paired official record, with citation maker formats, cross-reference keys, and provenance preserved. Not a copy of any paywalled text.",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/knowledge-libraries/",
+   "source": " | Signature original descriptor/organization; underlying official record license: CC BY-SA 4.0 (source); definitions here are original short glosses | pair KL-02-0007"
+  },
+  {
+   "id": "KL-02-0008-SIG",
+   "title": "generator",
+   "category": "Dictionary",
+   "summary": "A program or device that produces records, content or power from inputs or rules. Signature edition: original reorganization for study and AI retrieval — same identified work/fact as the paired official record, with citation maker formats, cross-reference keys, and provenance preserved. Not a copy of any paywalled text.",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/knowledge-libraries/",
+   "source": " | Signature original descriptor/organization; underlying official record license: CC BY-SA 4.0 (source); definitions here are original short glosses | pair KL-02-0008"
+  },
+  {
+   "id": "KL-02-0009-SIG",
+   "title": "library",
+   "category": "Dictionary",
+   "summary": "A collection of books, records or resources organized for access and use. Signature edition: original reorganization for study and AI retrieval — same identified work/fact as the paired official record, with citation maker formats, cross-reference keys, and provenance preserved. Not a copy of any paywalled text.",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/knowledge-libraries/",
+   "source": " | Signature original descriptor/organization; underlying official record license: CC BY-SA 4.0 (source); definitions here are original short glosses | pair KL-02-0009"
+  },
+  {
+   "id": "KL-02-0010-SIG",
+   "title": "record",
+   "category": "Dictionary",
+   "summary": "A preserved item of information documenting a fact, event or work. Signature edition: original reorganization for study and AI retrieval — same identified work/fact as the paired official record, with citation maker formats, cross-reference keys, and provenance preserved. Not a copy of any paywalled text.",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/knowledge-libraries/",
+   "source": " | Signature original descriptor/organization; underlying official record license: CC BY-SA 4.0 (source); definitions here are original short glosses | pair KL-02-0010"
+  },
+  {
+   "id": "KL-02-0011-SIG",
+   "title": "source",
+   "category": "Dictionary",
+   "summary": "The origin from which information, a quotation or a work is obtained. Signature edition: original reorganization for study and AI retrieval — same identified work/fact as the paired official record, with citation maker formats, cross-reference keys, and provenance preserved. Not a copy of any paywalled text.",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/knowledge-libraries/",
+   "source": " | Signature original descriptor/organization; underlying official record license: CC BY-SA 4.0 (source); definitions here are original short glosses | pair KL-02-0011"
+  },
+  {
+   "id": "KL-02-0012-SIG",
+   "title": "access",
+   "category": "Dictionary",
+   "summary": "The ability or right to reach, read or use a resource. Signature edition: original reorganization for study and AI retrieval — same identified work/fact as the paired official record, with citation maker formats, cross-reference keys, and provenance preserved. Not a copy of any paywalled text.",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/knowledge-libraries/",
+   "source": " | Signature original descriptor/organization; underlying official record license: CC BY-SA 4.0 (source); definitions here are original short glosses | pair KL-02-0012"
+  },
+  {
+   "id": "KL-02-0013-SIG",
+   "title": "edition",
+   "category": "Dictionary",
+   "summary": "A particular version of a published work, issued at a given time. Signature edition: original reorganization for study and AI retrieval — same identified work/fact as the paired official record, with citation maker formats, cross-reference keys, and provenance preserved. Not a copy of any paywalled text.",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/knowledge-libraries/",
+   "source": " | Signature original descriptor/organization; underlying official record license: CC BY-SA 4.0 (source); definitions here are original short glosses | pair KL-02-0013"
+  },
+  {
+   "id": "KL-02-0014-SIG",
+   "title": "catalog",
+   "category": "Dictionary",
+   "summary": "An organized list of items with identifying details for finding them. Signature edition: original reorganization for study and AI retrieval — same identified work/fact as the paired official record, with citation maker formats, cross-reference keys, and provenance preserved. Not a copy of any paywalled text.",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/knowledge-libraries/",
+   "source": " | Signature original descriptor/organization; underlying official record license: CC BY-SA 4.0 (source); definitions here are original short glosses | pair KL-02-0014"
+  },
+  {
+   "id": "KL-02-0015-SIG",
+   "title": "index",
+   "category": "Dictionary",
+   "summary": "An alphabetical or systematic guide to contents and where they occur. Signature edition: original reorganization for study and AI retrieval — same identified work/fact as the paired official record, with citation maker formats, cross-reference keys, and provenance preserved. Not a copy of any paywalled text.",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/knowledge-libraries/",
+   "source": " | Signature original descriptor/organization; underlying official record license: CC BY-SA 4.0 (source); definitions here are original short glosses | pair KL-02-0015"
+  },
+  {
+   "id": "KL-02-0016-SIG",
+   "title": "knowledge",
+   "category": "Dictionary",
+   "summary": "Facts, information and skills acquired through experience or education. Signature edition: original reorganization for study and AI retrieval — same identified work/fact as the paired official record, with citation maker formats, cross-reference keys, and provenance preserved. Not a copy of any paywalled text.",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/knowledge-libraries/",
+   "source": " | Signature original descriptor/organization; underlying official record license: CC BY-SA 4.0 (source); definitions here are original short glosses | pair KL-02-0016"
+  }
+ ]
+}

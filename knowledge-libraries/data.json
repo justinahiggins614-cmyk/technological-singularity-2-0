@@ -1,0 +1,3081 @@
+{
+ "name": "Signature Knowledge Libraries Database (aggregate index)",
+ "author": "Anonymous of Peace",
+ "free": true,
+ "updated": "2026-12-28",
+ "honest": "Public-domain / open metadata only. No paywall text, no private data. Every Signature record pairs its official record with provenance. Domain plan is a plan only — no domain purchased.",
+ "records": [
+  {
+   "id": "KL-24-0001-OFF",
+   "title": "Crossref REST API",
+   "category": "APIs Catalog",
+   "summary": "Scholarly metadata lookup by DOI and query; no key required for basic use. ",
+   "url": "https://api.data.gov/",
+   "source": "Each provider's public API documentation (identification metadata) | Metadata only; API terms at provider; no keys included | pair KL-24-0001"
+  },
+  {
+   "id": "KL-24-0002-OFF",
+   "title": "OpenAlex API",
+   "category": "APIs Catalog",
+   "summary": "Scholarly works, authors and concepts; open access. ",
+   "url": "https://api.data.gov/",
+   "source": "Each provider's public API documentation (identification metadata) | Metadata only; API terms at provider; no keys included | pair KL-24-0002"
+  },
+  {
+   "id": "KL-24-0003-OFF",
+   "title": "GBIF API",
+   "category": "APIs Catalog",
+   "summary": "Species and occurrence data; open access. ",
+   "url": "https://api.data.gov/",
+   "source": "Each provider's public API documentation (identification metadata) | Metadata only; API terms at provider; no keys included | pair KL-24-0003"
+  },
+  {
+   "id": "KL-24-0004-OFF",
+   "title": "NASA APIs",
+   "category": "APIs Catalog",
+   "summary": "Space and Earth data endpoints; free API key from NASA. ",
+   "url": "https://api.data.gov/",
+   "source": "Each provider's public API documentation (identification metadata) | Metadata only; API terms at provider; no keys included | pair KL-24-0004"
+  },
+  {
+   "id": "KL-24-0005-OFF",
+   "title": "OpenStreetMap Overpass API",
+   "category": "APIs Catalog",
+   "summary": "Query OSM map data; open access with fair-use limits. ",
+   "url": "https://api.data.gov/",
+   "source": "Each provider's public API documentation (identification metadata) | Metadata only; API terms at provider; no keys included | pair KL-24-0005"
+  },
+  {
+   "id": "KL-24-0006-OFF",
+   "title": "Wikidata SPARQL Service",
+   "category": "APIs Catalog",
+   "summary": "Query Wikidata knowledge graph; open access. ",
+   "url": "https://api.data.gov/",
+   "source": "Each provider's public API documentation (identification metadata) | Metadata only; API terms at provider; no keys included | pair KL-24-0006"
+  },
+  {
+   "id": "KL-24-0007-OFF",
+   "title": "PubChem PUG REST",
+   "category": "APIs Catalog",
+   "summary": "Chemical compound data; open access. ",
+   "url": "https://api.data.gov/",
+   "source": "Each provider's public API documentation (identification metadata) | Metadata only; API terms at provider; no keys included | pair KL-24-0007"
+  },
+  {
+   "id": "KL-24-0008-OFF",
+   "title": "data.gov CKAN API",
+   "category": "APIs Catalog",
+   "summary": "Catalog search for US open datasets; open access. ",
+   "url": "https://api.data.gov/",
+   "source": "Each provider's public API documentation (identification metadata) | Metadata only; API terms at provider; no keys included | pair KL-24-0008"
+  },
+  {
+   "id": "KL-24-0009-OFF",
+   "title": "Library of Congress API",
+   "category": "APIs Catalog",
+   "summary": "Catalog and digital collections metadata; open access. ",
+   "url": "https://api.data.gov/",
+   "source": "Each provider's public API documentation (identification metadata) | Metadata only; API terms at provider; no keys included | pair KL-24-0009"
+  },
+  {
+   "id": "KL-24-0010-OFF",
+   "title": "Internet Archive API",
+   "category": "APIs Catalog",
+   "summary": "Item metadata and advanced search; open access. ",
+   "url": "https://api.data.gov/",
+   "source": "Each provider's public API documentation (identification metadata) | Metadata only; API terms at provider; no keys included | pair KL-24-0010"
+  },
+  {
+   "id": "KL-24-0011-OFF",
+   "title": "Open Library API",
+   "category": "APIs Catalog",
+   "summary": "Book and author metadata; open access. ",
+   "url": "https://api.data.gov/",
+   "source": "Each provider's public API documentation (identification metadata) | Metadata only; API terms at provider; no keys included | pair KL-24-0011"
+  },
+  {
+   "id": "KL-24-0012-OFF",
+   "title": "Europe PMC API",
+   "category": "APIs Catalog",
+   "summary": "Life-science literature metadata and full texts; open access. ",
+   "url": "https://api.data.gov/",
+   "source": "Each provider's public API documentation (identification metadata) | Metadata only; API terms at provider; no keys included | pair KL-24-0012"
+  },
+  {
+   "id": "KL-24-0013-OFF",
+   "title": "Semantic Scholar API",
+   "category": "APIs Catalog",
+   "summary": "Paper and author metadata; open access with rate limits. ",
+   "url": "https://api.data.gov/",
+   "source": "Each provider's public API documentation (identification metadata) | Metadata only; API terms at provider; no keys included | pair KL-24-0013"
+  },
+  {
+   "id": "KL-24-0014-OFF",
+   "title": "USGS Water Services API",
+   "category": "APIs Catalog",
+   "summary": "Streamflow and water data; open access. ",
+   "url": "https://api.data.gov/",
+   "source": "Each provider's public API documentation (identification metadata) | Metadata only; API terms at provider; no keys included | pair KL-24-0014"
+  },
+  {
+   "id": "KL-24-0015-OFF",
+   "title": "NOAA CDO API",
+   "category": "APIs Catalog",
+   "summary": "Climate data online; free token from NOAA. ",
+   "url": "https://api.data.gov/",
+   "source": "Each provider's public API documentation (identification metadata) | Metadata only; API terms at provider; no keys included | pair KL-24-0015"
+  },
+  {
+   "id": "KL-24-0016-OFF",
+   "title": "REST Countries API",
+   "category": "APIs Catalog",
+   "summary": "Country metadata; open access. ",
+   "url": "https://api.data.gov/",
+   "source": "Each provider's public API documentation (identification metadata) | Metadata only; API terms at provider; no keys included | pair KL-24-0016"
+  },
+  {
+   "id": "KL-20-0001-OFF",
+   "title": "Sun",
+   "category": "Astronomy",
+   "summary": "Star at the center of the Solar System; G-type main-sequence star. ",
+   "url": "https://science.nasa.gov/",
+   "source": "NASA public resources | Public domain (NASA); descriptors original | pair KL-20-0001"
+  },
+  {
+   "id": "KL-20-0002-OFF",
+   "title": "Moon",
+   "category": "Astronomy",
+   "summary": "Earth's natural satellite; tidally locked, phases from orbital geometry. ",
+   "url": "https://science.nasa.gov/",
+   "source": "NASA public resources | Public domain (NASA); descriptors original | pair KL-20-0002"
+  },
+  {
+   "id": "KL-20-0003-OFF",
+   "title": "Mercury",
+   "category": "Astronomy",
+   "summary": "Smallest planet, closest to the Sun. ",
+   "url": "https://science.nasa.gov/",
+   "source": "NASA public resources | Public domain (NASA); descriptors original | pair KL-20-0003"
+  },
+  {
+   "id": "KL-20-0004-OFF",
+   "title": "Venus",
+   "category": "Astronomy",
+   "summary": "Second planet; dense atmosphere, hottest planetary surface. ",
+   "url": "https://science.nasa.gov/",
+   "source": "NASA public resources | Public domain (NASA); descriptors original | pair KL-20-0004"
+  },
+  {
+   "id": "KL-20-0005-OFF",
+   "title": "Earth",
+   "category": "Astronomy",
+   "summary": "Third planet; only known world with life. ",
+   "url": "https://science.nasa.gov/",
+   "source": "NASA public resources | Public domain (NASA); descriptors original | pair KL-20-0005"
+  },
+  {
+   "id": "KL-20-0006-OFF",
+   "title": "Mars",
+   "category": "Astronomy",
+   "summary": "Fourth planet; cold desert with polar ice caps. ",
+   "url": "https://science.nasa.gov/",
+   "source": "NASA public resources | Public domain (NASA); descriptors original | pair KL-20-0006"
+  },
+  {
+   "id": "KL-20-0007-OFF",
+   "title": "Jupiter",
+   "category": "Astronomy",
+   "summary": "Largest planet; gas giant with the Great Red Spot storm. ",
+   "url": "https://science.nasa.gov/",
+   "source": "NASA public resources | Public domain (NASA); descriptors original | pair KL-20-0007"
+  },
+  {
+   "id": "KL-20-0008-OFF",
+   "title": "Saturn",
+   "category": "Astronomy",
+   "summary": "Gas giant known for its prominent ring system. ",
+   "url": "https://science.nasa.gov/",
+   "source": "NASA public resources | Public domain (NASA); descriptors original | pair KL-20-0008"
+  },
+  {
+   "id": "KL-20-0009-OFF",
+   "title": "Uranus",
+   "category": "Astronomy",
+   "summary": "Ice giant rotating on its side. ",
+   "url": "https://science.nasa.gov/",
+   "source": "NASA public resources | Public domain (NASA); descriptors original | pair KL-20-0009"
+  },
+  {
+   "id": "KL-20-0010-OFF",
+   "title": "Neptune",
+   "category": "Astronomy",
+   "summary": "Most distant planet; deep blue ice giant. ",
+   "url": "https://science.nasa.gov/",
+   "source": "NASA public resources | Public domain (NASA); descriptors original | pair KL-20-0010"
+  },
+  {
+   "id": "KL-20-0011-OFF",
+   "title": "Milky Way",
+   "category": "Astronomy",
+   "summary": "Barred spiral galaxy containing the Solar System. ",
+   "url": "https://science.nasa.gov/",
+   "source": "NASA public resources | Public domain (NASA); descriptors original | pair KL-20-0011"
+  },
+  {
+   "id": "KL-20-0012-OFF",
+   "title": "Andromeda Galaxy",
+   "category": "Astronomy",
+   "summary": "Nearest large spiral galaxy, about 2.5 million light-years away. ",
+   "url": "https://science.nasa.gov/",
+   "source": "NASA public resources | Public domain (NASA); descriptors original | pair KL-20-0012"
+  },
+  {
+   "id": "KL-20-0013-OFF",
+   "title": "Orion",
+   "category": "Astronomy",
+   "summary": "Prominent constellation with the three-star Belt. ",
+   "url": "https://science.nasa.gov/",
+   "source": "NASA public resources | Public domain (NASA); descriptors original | pair KL-20-0013"
+  },
+  {
+   "id": "KL-20-0014-OFF",
+   "title": "Polaris",
+   "category": "Astronomy",
+   "summary": "North Star, near the north celestial pole. ",
+   "url": "https://science.nasa.gov/",
+   "source": "NASA public resources | Public domain (NASA); descriptors original | pair KL-20-0014"
+  },
+  {
+   "id": "KL-20-0015-OFF",
+   "title": "Comet Halley",
+   "category": "Astronomy",
+   "summary": "Periodic comet visible from Earth roughly every 76 years. ",
+   "url": "https://science.nasa.gov/",
+   "source": "NASA public resources | Public domain (NASA); descriptors original | pair KL-20-0015"
+  },
+  {
+   "id": "KL-20-0016-OFF",
+   "title": "International Space Station",
+   "category": "Astronomy",
+   "summary": "Crewed orbital laboratory in low Earth orbit since 2000. ",
+   "url": "https://science.nasa.gov/",
+   "source": "NASA public resources | Public domain (NASA); descriptors original | pair KL-20-0016"
+  },
+  {
+   "id": "KL-11-0001-OFF",
+   "title": "Marie Curie (1867-1934)",
+   "category": "Biographies",
+   "summary": "Physicist and chemist, pioneer of radioactivity research, two Nobel Prizes. ",
+   "url": "https://en.wikipedia.org/",
+   "source": "Public biographical record / Wikipedia (person identification) | CC BY-SA 4.0 (source); life descriptors original, deceased persons only | pair KL-11-0001"
+  },
+  {
+   "id": "KL-11-0002-OFF",
+   "title": "Isaac Newton (1643-1727)",
+   "category": "Biographies",
+   "summary": "Physicist and mathematician; laws of motion and universal gravitation. ",
+   "url": "https://en.wikipedia.org/",
+   "source": "Public biographical record / Wikipedia (person identification) | CC BY-SA 4.0 (source); life descriptors original, deceased persons only | pair KL-11-0002"
+  },
+  {
+   "id": "KL-11-0003-OFF",
+   "title": "Ada Lovelace (1815-1852)",
+   "category": "Biographies",
+   "summary": "Mathematician, wrote an early algorithm for Babbage's Analytical Engine. ",
+   "url": "https://en.wikipedia.org/",
+   "source": "Public biographical record / Wikipedia (person identification) | CC BY-SA 4.0 (source); life descriptors original, deceased persons only | pair KL-11-0003"
+  },
+  {
+   "id": "KL-11-0004-OFF",
+   "title": "Leonardo da Vinci (1452-1519)",
+   "category": "Biographies",
+   "summary": "Renaissance artist and polymath; painting, anatomy and engineering studies. ",
+   "url": "https://en.wikipedia.org/",
+   "source": "Public biographical record / Wikipedia (person identification) | CC BY-SA 4.0 (source); life descriptors original, deceased persons only | pair KL-11-0004"
+  },
+  {
+   "id": "KL-11-0005-OFF",
+   "title": "Charles Darwin (1809-1882)",
+   "category": "Biographies",
+   "summary": "Naturalist; evolution by natural selection, On the Origin of Species (1859). ",
+   "url": "https://en.wikipedia.org/",
+   "source": "Public biographical record / Wikipedia (person identification) | CC BY-SA 4.0 (source); life descriptors original, deceased persons only | pair KL-11-0005"
+  },
+  {
+   "id": "KL-11-0006-OFF",
+   "title": "Nikola Tesla (1856-1943)",
+   "category": "Biographies",
+   "summary": "Inventor and electrical engineer; alternating-current systems. ",
+   "url": "https://en.wikipedia.org/",
+   "source": "Public biographical record / Wikipedia (person identification) | CC BY-SA 4.0 (source); life descriptors original, deceased persons only | pair KL-11-0006"
+  },
+  {
+   "id": "KL-11-0007-OFF",
+   "title": "Alan Turing (1912-1954)",
+   "category": "Biographies",
+   "summary": "Mathematician and computer-science pioneer; Turing machine and codebreaking. ",
+   "url": "https://en.wikipedia.org/",
+   "source": "Public biographical record / Wikipedia (person identification) | CC BY-SA 4.0 (source); life descriptors original, deceased persons only | pair KL-11-0007"
+  },
+  {
+   "id": "KL-11-0008-OFF",
+   "title": "Katherine Johnson (1918-2020)",
+   "category": "Biographies",
+   "summary": "NASA mathematician whose orbital calculations supported early US spaceflight. ",
+   "url": "https://en.wikipedia.org/",
+   "source": "Public biographical record / Wikipedia (person identification) | CC BY-SA 4.0 (source); life descriptors original, deceased persons only | pair KL-11-0008"
+  },
+  {
+   "id": "KL-11-0009-OFF",
+   "title": "Aristotle (384-322 BCE)",
+   "category": "Biographies",
+   "summary": "Greek philosopher; logic, ethics, politics and natural philosophy. ",
+   "url": "https://en.wikipedia.org/",
+   "source": "Public biographical record / Wikipedia (person identification) | CC BY-SA 4.0 (source); life descriptors original, deceased persons only | pair KL-11-0009"
+  },
+  {
+   "id": "KL-11-0010-OFF",
+   "title": "Galileo Galilei (1564-1642)",
+   "category": "Biographies",
+   "summary": "Astronomer and physicist; telescopic observations and motion studies. ",
+   "url": "https://en.wikipedia.org/",
+   "source": "Public biographical record / Wikipedia (person identification) | CC BY-SA 4.0 (source); life descriptors original, deceased persons only | pair KL-11-0010"
+  },
+  {
+   "id": "KL-11-0011-OFF",
+   "title": "Florence Nightingale (1820-1910)",
+   "category": "Biographies",
+   "summary": "Nurse and statistician; founder of modern nursing practice. ",
+   "url": "https://en.wikipedia.org/",
+   "source": "Public biographical record / Wikipedia (person identification) | CC BY-SA 4.0 (source); life descriptors original, deceased persons only | pair KL-11-0011"
+  },
+  {
+   "id": "KL-11-0012-OFF",
+   "title": "Frederick Douglass (c.1818-1895)",
+   "category": "Biographies",
+   "summary": "Abolitionist, orator and author; Narrative of his life (1845). ",
+   "url": "https://en.wikipedia.org/",
+   "source": "Public biographical record / Wikipedia (person identification) | CC BY-SA 4.0 (source); life descriptors original, deceased persons only | pair KL-11-0012"
+  },
+  {
+   "id": "KL-11-0013-OFF",
+   "title": "Amelia Earhart (1897-1937)",
+   "category": "Biographies",
+   "summary": "Aviator; first woman to fly solo across the Atlantic (1932). ",
+   "url": "https://en.wikipedia.org/",
+   "source": "Public biographical record / Wikipedia (person identification) | CC BY-SA 4.0 (source); life descriptors original, deceased persons only | pair KL-11-0013"
+  },
+  {
+   "id": "KL-11-0014-OFF",
+   "title": "Albert Einstein (1879-1955)",
+   "category": "Biographies",
+   "summary": "Physicist; relativity and photoelectric effect, Nobel Prize 1921. ",
+   "url": "https://en.wikipedia.org/",
+   "source": "Public biographical record / Wikipedia (person identification) | CC BY-SA 4.0 (source); life descriptors original, deceased persons only | pair KL-11-0014"
+  },
+  {
+   "id": "KL-11-0015-OFF",
+   "title": "Jane Austen (1775-1817)",
+   "category": "Biographies",
+   "summary": "Novelist; Pride and Prejudice, Emma and other works of social observation. ",
+   "url": "https://en.wikipedia.org/",
+   "source": "Public biographical record / Wikipedia (person identification) | CC BY-SA 4.0 (source); life descriptors original, deceased persons only | pair KL-11-0015"
+  },
+  {
+   "id": "KL-11-0016-OFF",
+   "title": "Leonardo Fibonacci (c.1170-c.1250)",
+   "category": "Biographies",
+   "summary": "Mathematician who popularized Hindu-Arabic numerals in Europe. ",
+   "url": "https://en.wikipedia.org/",
+   "source": "Public biographical record / Wikipedia (person identification) | CC BY-SA 4.0 (source); life descriptors original, deceased persons only | pair KL-11-0016"
+  },
+  {
+   "id": "KL-22-0001-OFF",
+   "title": "Python Standard Library",
+   "category": "Code Libraries",
+   "summary": "Built-in modules for files, data, networking and more; PSF License. ",
+   "url": "https://github.com/",
+   "source": "Each project's official repository (identification metadata) | Open-source licenses as noted per record; metadata only, no code copied | pair KL-22-0001"
+  },
+  {
+   "id": "KL-22-0002-OFF",
+   "title": "NumPy",
+   "category": "Code Libraries",
+   "summary": "Numerical computing arrays for Python; BSD-3-Clause. ",
+   "url": "https://github.com/",
+   "source": "Each project's official repository (identification metadata) | Open-source licenses as noted per record; metadata only, no code copied | pair KL-22-0002"
+  },
+  {
+   "id": "KL-22-0003-OFF",
+   "title": "pandas",
+   "category": "Code Libraries",
+   "summary": "Data analysis and manipulation for Python; BSD-3-Clause. ",
+   "url": "https://github.com/",
+   "source": "Each project's official repository (identification metadata) | Open-source licenses as noted per record; metadata only, no code copied | pair KL-22-0003"
+  },
+  {
+   "id": "KL-22-0004-OFF",
+   "title": "React",
+   "category": "Code Libraries",
+   "summary": "JavaScript library for building user interfaces; MIT License. ",
+   "url": "https://github.com/",
+   "source": "Each project's official repository (identification metadata) | Open-source licenses as noted per record; metadata only, no code copied | pair KL-22-0004"
+  },
+  {
+   "id": "KL-22-0005-OFF",
+   "title": "D3.js",
+   "category": "Code Libraries",
+   "summary": "JavaScript library for data-driven documents and visualization; ISC License. ",
+   "url": "https://github.com/",
+   "source": "Each project's official repository (identification metadata) | Open-source licenses as noted per record; metadata only, no code copied | pair KL-22-0005"
+  },
+  {
+   "id": "KL-22-0006-OFF",
+   "title": "SQLite",
+   "category": "Code Libraries",
+   "summary": "Embedded relational database engine; public domain. ",
+   "url": "https://github.com/",
+   "source": "Each project's official repository (identification metadata) | Open-source licenses as noted per record; metadata only, no code copied | pair KL-22-0006"
+  },
+  {
+   "id": "KL-22-0007-OFF",
+   "title": "OpenSSL",
+   "category": "Code Libraries",
+   "summary": "TLS and cryptography toolkit; Apache License 2.0 (3.x). ",
+   "url": "https://github.com/",
+   "source": "Each project's official repository (identification metadata) | Open-source licenses as noted per record; metadata only, no code copied | pair KL-22-0007"
+  },
+  {
+   "id": "KL-22-0008-OFF",
+   "title": "curl",
+   "category": "Code Libraries",
+   "summary": "Command-line tool and library for transferring data with URLs; curl license (MIT-like). ",
+   "url": "https://github.com/",
+   "source": "Each project's official repository (identification metadata) | Open-source licenses as noted per record; metadata only, no code copied | pair KL-22-0008"
+  },
+  {
+   "id": "KL-22-0009-OFF",
+   "title": "TensorFlow",
+   "category": "Code Libraries",
+   "summary": "Machine-learning framework; Apache License 2.0. ",
+   "url": "https://github.com/",
+   "source": "Each project's official repository (identification metadata) | Open-source licenses as noted per record; metadata only, no code copied | pair KL-22-0009"
+  },
+  {
+   "id": "KL-22-0010-OFF",
+   "title": "PyTorch",
+   "category": "Code Libraries",
+   "summary": "Machine-learning framework; BSD-style license. ",
+   "url": "https://github.com/",
+   "source": "Each project's official repository (identification metadata) | Open-source licenses as noted per record; metadata only, no code copied | pair KL-22-0010"
+  },
+  {
+   "id": "KL-22-0011-OFF",
+   "title": "scikit-learn",
+   "category": "Code Libraries",
+   "summary": "Machine-learning library for Python; BSD-3-Clause. ",
+   "url": "https://github.com/",
+   "source": "Each project's official repository (identification metadata) | Open-source licenses as noted per record; metadata only, no code copied | pair KL-22-0011"
+  },
+  {
+   "id": "KL-22-0012-OFF",
+   "title": "Matplotlib",
+   "category": "Code Libraries",
+   "summary": "Plotting library for Python; PSF-based license. ",
+   "url": "https://github.com/",
+   "source": "Each project's official repository (identification metadata) | Open-source licenses as noted per record; metadata only, no code copied | pair KL-22-0012"
+  },
+  {
+   "id": "KL-22-0013-OFF",
+   "title": "Requests",
+   "category": "Code Libraries",
+   "summary": "HTTP library for Python; Apache License 2.0. ",
+   "url": "https://github.com/",
+   "source": "Each project's official repository (identification metadata) | Open-source licenses as noted per record; metadata only, no code copied | pair KL-22-0013"
+  },
+  {
+   "id": "KL-22-0014-OFF",
+   "title": "Flask",
+   "category": "Code Libraries",
+   "summary": "Web microframework for Python; BSD-3-Clause. ",
+   "url": "https://github.com/",
+   "source": "Each project's official repository (identification metadata) | Open-source licenses as noted per record; metadata only, no code copied | pair KL-22-0014"
+  },
+  {
+   "id": "KL-22-0015-OFF",
+   "title": "PostgreSQL",
+   "category": "Code Libraries",
+   "summary": "Relational database system; PostgreSQL License (permissive). ",
+   "url": "https://github.com/",
+   "source": "Each project's official repository (identification metadata) | Open-source licenses as noted per record; metadata only, no code copied | pair KL-22-0015"
+  },
+  {
+   "id": "KL-22-0016-OFF",
+   "title": "Git",
+   "category": "Code Libraries",
+   "summary": "Distributed version-control system; GPL-2.0. ",
+   "url": "https://github.com/",
+   "source": "Each project's official repository (identification metadata) | Open-source licenses as noted per record; metadata only, no code copied | pair KL-22-0016"
+  },
+  {
+   "id": "KL-07-0001-OFF",
+   "title": "Speed of Light (c)",
+   "category": "Constants",
+   "summary": "299,792,458 m/s exactly (SI definition). ",
+   "url": "https://physics.nist.gov/cuu/Constants/",
+   "source": "CODATA / NIST reference values | Public reference data (NIST); values are facts | pair KL-07-0001"
+  },
+  {
+   "id": "KL-07-0002-OFF",
+   "title": "Gravitational Constant (G)",
+   "category": "Constants",
+   "summary": "Approximately 6.67430e-11 m^3 kg^-1 s^-2 (CODATA). ",
+   "url": "https://physics.nist.gov/cuu/Constants/",
+   "source": "CODATA / NIST reference values | Public reference data (NIST); values are facts | pair KL-07-0002"
+  },
+  {
+   "id": "KL-07-0003-OFF",
+   "title": "Planck Constant (h)",
+   "category": "Constants",
+   "summary": "6.62607015e-34 J s exactly (SI definition). ",
+   "url": "https://physics.nist.gov/cuu/Constants/",
+   "source": "CODATA / NIST reference values | Public reference data (NIST); values are facts | pair KL-07-0003"
+  },
+  {
+   "id": "KL-07-0004-OFF",
+   "title": "Elementary Charge (e)",
+   "category": "Constants",
+   "summary": "1.602176634e-19 C exactly (SI definition). ",
+   "url": "https://physics.nist.gov/cuu/Constants/",
+   "source": "CODATA / NIST reference values | Public reference data (NIST); values are facts | pair KL-07-0004"
+  },
+  {
+   "id": "KL-07-0005-OFF",
+   "title": "Avogadro Constant (N_A)",
+   "category": "Constants",
+   "summary": "6.02214076e23 mol^-1 exactly (SI definition). ",
+   "url": "https://physics.nist.gov/cuu/Constants/",
+   "source": "CODATA / NIST reference values | Public reference data (NIST); values are facts | pair KL-07-0005"
+  },
+  {
+   "id": "KL-07-0006-OFF",
+   "title": "Boltzmann Constant (k)",
+   "category": "Constants",
+   "summary": "1.380649e-23 J/K exactly (SI definition). ",
+   "url": "https://physics.nist.gov/cuu/Constants/",
+   "source": "CODATA / NIST reference values | Public reference data (NIST); values are facts | pair KL-07-0006"
+  },
+  {
+   "id": "KL-07-0007-OFF",
+   "title": "Reduced Planck Constant (hbar)",
+   "category": "Constants",
+   "summary": "h / (2 pi), approximately 1.054571817e-34 J s. ",
+   "url": "https://physics.nist.gov/cuu/Constants/",
+   "source": "CODATA / NIST reference values | Public reference data (NIST); values are facts | pair KL-07-0007"
+  },
+  {
+   "id": "KL-07-0008-OFF",
+   "title": "Standard Gravity (g)",
+   "category": "Constants",
+   "summary": "9.80665 m/s^2 by definition. ",
+   "url": "https://physics.nist.gov/cuu/Constants/",
+   "source": "CODATA / NIST reference values | Public reference data (NIST); values are facts | pair KL-07-0008"
+  },
+  {
+   "id": "KL-07-0009-OFF",
+   "title": "Gas Constant (R)",
+   "category": "Constants",
+   "summary": "Approximately 8.314462618 J mol^-1 K^-1. ",
+   "url": "https://physics.nist.gov/cuu/Constants/",
+   "source": "CODATA / NIST reference values | Public reference data (NIST); values are facts | pair KL-07-0009"
+  },
+  {
+   "id": "KL-07-0010-OFF",
+   "title": "Electron Mass",
+   "category": "Constants",
+   "summary": "Approximately 9.1093837e-31 kg (CODATA). ",
+   "url": "https://physics.nist.gov/cuu/Constants/",
+   "source": "CODATA / NIST reference values | Public reference data (NIST); values are facts | pair KL-07-0010"
+  },
+  {
+   "id": "KL-07-0011-OFF",
+   "title": "Proton Mass",
+   "category": "Constants",
+   "summary": "Approximately 1.67262192e-27 kg (CODATA). ",
+   "url": "https://physics.nist.gov/cuu/Constants/",
+   "source": "CODATA / NIST reference values | Public reference data (NIST); values are facts | pair KL-07-0011"
+  },
+  {
+   "id": "KL-07-0012-OFF",
+   "title": "Fine-Structure Constant (alpha)",
+   "category": "Constants",
+   "summary": "Approximately 1/137.036, dimensionless. ",
+   "url": "https://physics.nist.gov/cuu/Constants/",
+   "source": "CODATA / NIST reference values | Public reference data (NIST); values are facts | pair KL-07-0012"
+  },
+  {
+   "id": "KL-07-0013-OFF",
+   "title": "Vacuum Permittivity (epsilon_0)",
+   "category": "Constants",
+   "summary": "Approximately 8.8541878128e-12 F/m. ",
+   "url": "https://physics.nist.gov/cuu/Constants/",
+   "source": "CODATA / NIST reference values | Public reference data (NIST); values are facts | pair KL-07-0013"
+  },
+  {
+   "id": "KL-07-0014-OFF",
+   "title": "Vacuum Permeability (mu_0)",
+   "category": "Constants",
+   "summary": "Approximately 1.25663706212e-6 H/m. ",
+   "url": "https://physics.nist.gov/cuu/Constants/",
+   "source": "CODATA / NIST reference values | Public reference data (NIST); values are facts | pair KL-07-0014"
+  },
+  {
+   "id": "KL-07-0015-OFF",
+   "title": "Stefan-Boltzmann Constant",
+   "category": "Constants",
+   "summary": "Approximately 5.670374419e-8 W m^-2 K^-4. ",
+   "url": "https://physics.nist.gov/cuu/Constants/",
+   "source": "CODATA / NIST reference values | Public reference data (NIST); values are facts | pair KL-07-0015"
+  },
+  {
+   "id": "KL-07-0016-OFF",
+   "title": "Pi (pi)",
+   "category": "Constants",
+   "summary": "Approximately 3.14159265358979, ratio of circumference to diameter. ",
+   "url": "https://physics.nist.gov/cuu/Constants/",
+   "source": "CODATA / NIST reference values | Public reference data (NIST); values are facts | pair KL-07-0016"
+  },
+  {
+   "id": "KL-23-0001-OFF",
+   "title": "data.gov",
+   "category": "Datasets Catalog",
+   "summary": "US federal open-data catalog; per-dataset licenses at source. ",
+   "url": "https://data.gov/",
+   "source": "data.gov and open-data portals (catalog metadata) | Open catalog metadata; per-dataset license at source | pair KL-23-0001"
+  },
+  {
+   "id": "KL-23-0002-OFF",
+   "title": "NASA Open Data Portal",
+   "category": "Datasets Catalog",
+   "summary": "NASA datasets and APIs catalog; generally public domain. ",
+   "url": "https://data.gov/",
+   "source": "data.gov and open-data portals (catalog metadata) | Open catalog metadata; per-dataset license at source | pair KL-23-0002"
+  },
+  {
+   "id": "KL-23-0003-OFF",
+   "title": "GBIF Occurrence Data",
+   "category": "Datasets Catalog",
+   "summary": "Species occurrence records; CC BY / CC0 per dataset. ",
+   "url": "https://data.gov/",
+   "source": "data.gov and open-data portals (catalog metadata) | Open catalog metadata; per-dataset license at source | pair KL-23-0003"
+  },
+  {
+   "id": "KL-23-0004-OFF",
+   "title": "OpenStreetMap Data",
+   "category": "Datasets Catalog",
+   "summary": "Crowd-sourced world map data; ODbL. ",
+   "url": "https://data.gov/",
+   "source": "data.gov and open-data portals (catalog metadata) | Open catalog metadata; per-dataset license at source | pair KL-23-0004"
+  },
+  {
+   "id": "KL-23-0005-OFF",
+   "title": "Common Crawl",
+   "category": "Datasets Catalog",
+   "summary": "Open web-crawl corpus; terms at source. ",
+   "url": "https://data.gov/",
+   "source": "data.gov and open-data portals (catalog metadata) | Open catalog metadata; per-dataset license at source | pair KL-23-0005"
+  },
+  {
+   "id": "KL-23-0006-OFF",
+   "title": "Wikidata",
+   "category": "Datasets Catalog",
+   "summary": "Structured knowledge base; CC0. ",
+   "url": "https://data.gov/",
+   "source": "data.gov and open-data portals (catalog metadata) | Open catalog metadata; per-dataset license at source | pair KL-23-0006"
+  },
+  {
+   "id": "KL-23-0007-OFF",
+   "title": "DBpedia",
+   "category": "Datasets Catalog",
+   "summary": "Structured data extracted from Wikipedia; CC BY-SA. ",
+   "url": "https://data.gov/",
+   "source": "data.gov and open-data portals (catalog metadata) | Open catalog metadata; per-dataset license at source | pair KL-23-0007"
+  },
+  {
+   "id": "KL-23-0008-OFF",
+   "title": "Project Gutenberg Catalog",
+   "category": "Datasets Catalog",
+   "summary": "Public-domain book catalog and texts. ",
+   "url": "https://data.gov/",
+   "source": "data.gov and open-data portals (catalog metadata) | Open catalog metadata; per-dataset license at source | pair KL-23-0008"
+  },
+  {
+   "id": "KL-23-0009-OFF",
+   "title": "Crossref Metadata",
+   "category": "Datasets Catalog",
+   "summary": "Scholarly work metadata; CC0. ",
+   "url": "https://data.gov/",
+   "source": "data.gov and open-data portals (catalog metadata) | Open catalog metadata; per-dataset license at source | pair KL-23-0009"
+  },
+  {
+   "id": "KL-23-0010-OFF",
+   "title": "OpenAlex",
+   "category": "Datasets Catalog",
+   "summary": "Open catalog of scholarly works and authors; CC0. ",
+   "url": "https://data.gov/",
+   "source": "data.gov and open-data portals (catalog metadata) | Open catalog metadata; per-dataset license at source | pair KL-23-0010"
+  },
+  {
+   "id": "KL-23-0011-OFF",
+   "title": "PubChem",
+   "category": "Datasets Catalog",
+   "summary": "Chemical information database; public access, terms at source. ",
+   "url": "https://data.gov/",
+   "source": "data.gov and open-data portals (catalog metadata) | Open catalog metadata; per-dataset license at source | pair KL-23-0011"
+  },
+  {
+   "id": "KL-23-0012-OFF",
+   "title": "NOAA Climate Data",
+   "category": "Datasets Catalog",
+   "summary": "Weather and climate records; public access. ",
+   "url": "https://data.gov/",
+   "source": "data.gov and open-data portals (catalog metadata) | Open catalog metadata; per-dataset license at source | pair KL-23-0012"
+  },
+  {
+   "id": "KL-23-0013-OFF",
+   "title": "USGS Data",
+   "category": "Datasets Catalog",
+   "summary": "Geological and geographic data; public domain (USGS). ",
+   "url": "https://data.gov/",
+   "source": "data.gov and open-data portals (catalog metadata) | Open catalog metadata; per-dataset license at source | pair KL-23-0013"
+  },
+  {
+   "id": "KL-23-0014-OFF",
+   "title": "World Bank Open Data",
+   "category": "Datasets Catalog",
+   "summary": "Development indicators; CC BY 4.0. ",
+   "url": "https://data.gov/",
+   "source": "data.gov and open-data portals (catalog metadata) | Open catalog metadata; per-dataset license at source | pair KL-23-0014"
+  },
+  {
+   "id": "KL-23-0015-OFF",
+   "title": "EU Open Data Portal",
+   "category": "Datasets Catalog",
+   "summary": "European Union institution datasets; per-dataset licenses. ",
+   "url": "https://data.gov/",
+   "source": "data.gov and open-data portals (catalog metadata) | Open catalog metadata; per-dataset license at source | pair KL-23-0015"
+  },
+  {
+   "id": "KL-23-0016-OFF",
+   "title": "Internet Archive Metadata",
+   "category": "Datasets Catalog",
+   "summary": "Catalog metadata for archived items; per-item rights. ",
+   "url": "https://data.gov/",
+   "source": "data.gov and open-data portals (catalog metadata) | Open catalog metadata; per-dataset license at source | pair KL-23-0016"
+  },
+  {
+   "id": "KL-02-0001-OFF",
+   "title": "archive",
+   "category": "Dictionary",
+   "summary": "A collection of records preserved for historical or reference value. ",
+   "url": "https://en.wiktionary.org/",
+   "source": "Wiktionary / public-domain dictionaries (headword identification) | CC BY-SA 4.0 (source); definitions here are original short glosses | pair KL-02-0001"
+  },
+  {
+   "id": "KL-02-0002-OFF",
+   "title": "citation",
+   "category": "Dictionary",
+   "summary": "A reference to a source that supports a statement or identifies a work. ",
+   "url": "https://en.wiktionary.org/",
+   "source": "Wiktionary / public-domain dictionaries (headword identification) | CC BY-SA 4.0 (source); definitions here are original short glosses | pair KL-02-0002"
+  },
+  {
+   "id": "KL-02-0003-OFF",
+   "title": "license",
+   "category": "Dictionary",
+   "summary": "Permission granting specified rights to use, copy or distribute a work. ",
+   "url": "https://en.wiktionary.org/",
+   "source": "Wiktionary / public-domain dictionaries (headword identification) | CC BY-SA 4.0 (source); definitions here are original short glosses | pair KL-02-0003"
+  },
+  {
+   "id": "KL-02-0004-OFF",
+   "title": "metadata",
+   "category": "Dictionary",
+   "summary": "Data that describes other data, such as title, author, date and subject. ",
+   "url": "https://en.wiktionary.org/",
+   "source": "Wiktionary / public-domain dictionaries (headword identification) | CC BY-SA 4.0 (source); definitions here are original short glosses | pair KL-02-0004"
+  },
+  {
+   "id": "KL-02-0005-OFF",
+   "title": "public domain",
+   "category": "Dictionary",
+   "summary": "Works not protected by copyright and free for anyone to use. ",
+   "url": "https://en.wiktionary.org/",
+   "source": "Wiktionary / public-domain dictionaries (headword identification) | CC BY-SA 4.0 (source); definitions here are original short glosses | pair KL-02-0005"
+  },
+  {
+   "id": "KL-02-0006-OFF",
+   "title": "algorithm",
+   "category": "Dictionary",
+   "summary": "A defined step-by-step procedure for solving a problem or completing a task. ",
+   "url": "https://en.wiktionary.org/",
+   "source": "Wiktionary / public-domain dictionaries (headword identification) | CC BY-SA 4.0 (source); definitions here are original short glosses | pair KL-02-0006"
+  },
+  {
+   "id": "KL-02-0007-OFF",
+   "title": "database",
+   "category": "Dictionary",
+   "summary": "An organized collection of structured information, stored for retrieval. ",
+   "url": "https://en.wiktionary.org/",
+   "source": "Wiktionary / public-domain dictionaries (headword identification) | CC BY-SA 4.0 (source); definitions here are original short glosses | pair KL-02-0007"
+  },
+  {
+   "id": "KL-02-0008-OFF",
+   "title": "generator",
+   "category": "Dictionary",
+   "summary": "A program or device that produces records, content or power from inputs or rules. ",
+   "url": "https://en.wiktionary.org/",
+   "source": "Wiktionary / public-domain dictionaries (headword identification) | CC BY-SA 4.0 (source); definitions here are original short glosses | pair KL-02-0008"
+  },
+  {
+   "id": "KL-02-0009-OFF",
+   "title": "library",
+   "category": "Dictionary",
+   "summary": "A collection of books, records or resources organized for access and use. ",
+   "url": "https://en.wiktionary.org/",
+   "source": "Wiktionary / public-domain dictionaries (headword identification) | CC BY-SA 4.0 (source); definitions here are original short glosses | pair KL-02-0009"
+  },
+  {
+   "id": "KL-02-0010-OFF",
+   "title": "record",
+   "category": "Dictionary",
+   "summary": "A preserved item of information documenting a fact, event or work. ",
+   "url": "https://en.wiktionary.org/",
+   "source": "Wiktionary / public-domain dictionaries (headword identification) | CC BY-SA 4.0 (source); definitions here are original short glosses | pair KL-02-0010"
+  },
+  {
+   "id": "KL-02-0011-OFF",
+   "title": "source",
+   "category": "Dictionary",
+   "summary": "The origin from which information, a quotation or a work is obtained. ",
+   "url": "https://en.wiktionary.org/",
+   "source": "Wiktionary / public-domain dictionaries (headword identification) | CC BY-SA 4.0 (source); definitions here are original short glosses | pair KL-02-0011"
+  },
+  {
+   "id": "KL-02-0012-OFF",
+   "title": "access",
+   "category": "Dictionary",
+   "summary": "The ability or right to reach, read or use a resource. ",
+   "url": "https://en.wiktionary.org/",
+   "source": "Wiktionary / public-domain dictionaries (headword identification) | CC BY-SA 4.0 (source); definitions here are original short glosses | pair KL-02-0012"
+  },
+  {
+   "id": "KL-02-0013-OFF",
+   "title": "edition",
+   "category": "Dictionary",
+   "summary": "A particular version of a published work, issued at a given time. ",
+   "url": "https://en.wiktionary.org/",
+   "source": "Wiktionary / public-domain dictionaries (headword identification) | CC BY-SA 4.0 (source); definitions here are original short glosses | pair KL-02-0013"
+  },
+  {
+   "id": "KL-02-0014-OFF",
+   "title": "catalog",
+   "category": "Dictionary",
+   "summary": "An organized list of items with identifying details for finding them. ",
+   "url": "https://en.wiktionary.org/",
+   "source": "Wiktionary / public-domain dictionaries (headword identification) | CC BY-SA 4.0 (source); definitions here are original short glosses | pair KL-02-0014"
+  },
+  {
+   "id": "KL-02-0015-OFF",
+   "title": "index",
+   "category": "Dictionary",
+   "summary": "An alphabetical or systematic guide to contents and where they occur. ",
+   "url": "https://en.wiktionary.org/",
+   "source": "Wiktionary / public-domain dictionaries (headword identification) | CC BY-SA 4.0 (source); definitions here are original short glosses | pair KL-02-0015"
+  },
+  {
+   "id": "KL-02-0016-OFF",
+   "title": "knowledge",
+   "category": "Dictionary",
+   "summary": "Facts, information and skills acquired through experience or education. ",
+   "url": "https://en.wiktionary.org/",
+   "source": "Wiktionary / public-domain dictionaries (headword identification) | CC BY-SA 4.0 (source); definitions here are original short glosses | pair KL-02-0016"
+  },
+  {
+   "id": "KL-19-0001-OFF",
+   "title": "Hydrogen (H, 1)",
+   "category": "Elements",
+   "summary": "Lightest element; gas, atomic number 1. ",
+   "url": "https://pubchem.ncbi.nlm.nih.gov/",
+   "source": "PubChem / standard periodic table data | Public reference data; element facts | pair KL-19-0001"
+  },
+  {
+   "id": "KL-19-0002-OFF",
+   "title": "Helium (He, 2)",
+   "category": "Elements",
+   "summary": "Noble gas, atomic number 2; used in balloons and cryogenics. ",
+   "url": "https://pubchem.ncbi.nlm.nih.gov/",
+   "source": "PubChem / standard periodic table data | Public reference data; element facts | pair KL-19-0002"
+  },
+  {
+   "id": "KL-19-0003-OFF",
+   "title": "Lithium (Li, 3)",
+   "category": "Elements",
+   "summary": "Alkali metal, atomic number 3; lightest metal. ",
+   "url": "https://pubchem.ncbi.nlm.nih.gov/",
+   "source": "PubChem / standard periodic table data | Public reference data; element facts | pair KL-19-0003"
+  },
+  {
+   "id": "KL-19-0004-OFF",
+   "title": "Beryllium (Be, 4)",
+   "category": "Elements",
+   "summary": "Alkaline earth metal, atomic number 4. ",
+   "url": "https://pubchem.ncbi.nlm.nih.gov/",
+   "source": "PubChem / standard periodic table data | Public reference data; element facts | pair KL-19-0004"
+  },
+  {
+   "id": "KL-19-0005-OFF",
+   "title": "Boron (B, 5)",
+   "category": "Elements",
+   "summary": "Metalloid, atomic number 5. ",
+   "url": "https://pubchem.ncbi.nlm.nih.gov/",
+   "source": "PubChem / standard periodic table data | Public reference data; element facts | pair KL-19-0005"
+  },
+  {
+   "id": "KL-19-0006-OFF",
+   "title": "Carbon (C, 6)",
+   "category": "Elements",
+   "summary": "Nonmetal, atomic number 6; basis of organic chemistry. ",
+   "url": "https://pubchem.ncbi.nlm.nih.gov/",
+   "source": "PubChem / standard periodic table data | Public reference data; element facts | pair KL-19-0006"
+  },
+  {
+   "id": "KL-19-0007-OFF",
+   "title": "Nitrogen (N, 7)",
+   "category": "Elements",
+   "summary": "Gas, atomic number 7; main component of Earth's air. ",
+   "url": "https://pubchem.ncbi.nlm.nih.gov/",
+   "source": "PubChem / standard periodic table data | Public reference data; element facts | pair KL-19-0007"
+  },
+  {
+   "id": "KL-19-0008-OFF",
+   "title": "Oxygen (O, 8)",
+   "category": "Elements",
+   "summary": "Gas, atomic number 8; essential for respiration and combustion. ",
+   "url": "https://pubchem.ncbi.nlm.nih.gov/",
+   "source": "PubChem / standard periodic table data | Public reference data; element facts | pair KL-19-0008"
+  },
+  {
+   "id": "KL-19-0009-OFF",
+   "title": "Fluorine (F, 9)",
+   "category": "Elements",
+   "summary": "Halogen gas, atomic number 9; most electronegative element. ",
+   "url": "https://pubchem.ncbi.nlm.nih.gov/",
+   "source": "PubChem / standard periodic table data | Public reference data; element facts | pair KL-19-0009"
+  },
+  {
+   "id": "KL-19-0010-OFF",
+   "title": "Neon (Ne, 10)",
+   "category": "Elements",
+   "summary": "Noble gas, atomic number 10; used in lighting. ",
+   "url": "https://pubchem.ncbi.nlm.nih.gov/",
+   "source": "PubChem / standard periodic table data | Public reference data; element facts | pair KL-19-0010"
+  },
+  {
+   "id": "KL-19-0011-OFF",
+   "title": "Sodium (Na, 11)",
+   "category": "Elements",
+   "summary": "Alkali metal, atomic number 11; component of table salt. ",
+   "url": "https://pubchem.ncbi.nlm.nih.gov/",
+   "source": "PubChem / standard periodic table data | Public reference data; element facts | pair KL-19-0011"
+  },
+  {
+   "id": "KL-19-0012-OFF",
+   "title": "Magnesium (Mg, 12)",
+   "category": "Elements",
+   "summary": "Alkaline earth metal, atomic number 12. ",
+   "url": "https://pubchem.ncbi.nlm.nih.gov/",
+   "source": "PubChem / standard periodic table data | Public reference data; element facts | pair KL-19-0012"
+  },
+  {
+   "id": "KL-19-0013-OFF",
+   "title": "Aluminium (Al, 13)",
+   "category": "Elements",
+   "summary": "Light metal, atomic number 13. ",
+   "url": "https://pubchem.ncbi.nlm.nih.gov/",
+   "source": "PubChem / standard periodic table data | Public reference data; element facts | pair KL-19-0013"
+  },
+  {
+   "id": "KL-19-0014-OFF",
+   "title": "Silicon (Si, 14)",
+   "category": "Elements",
+   "summary": "Metalloid, atomic number 14; basis of semiconductors. ",
+   "url": "https://pubchem.ncbi.nlm.nih.gov/",
+   "source": "PubChem / standard periodic table data | Public reference data; element facts | pair KL-19-0014"
+  },
+  {
+   "id": "KL-19-0015-OFF",
+   "title": "Phosphorus (P, 15)",
+   "category": "Elements",
+   "summary": "Nonmetal, atomic number 15; essential in DNA and bones. ",
+   "url": "https://pubchem.ncbi.nlm.nih.gov/",
+   "source": "PubChem / standard periodic table data | Public reference data; element facts | pair KL-19-0015"
+  },
+  {
+   "id": "KL-19-0016-OFF",
+   "title": "Sulfur (S, 16)",
+   "category": "Elements",
+   "summary": "Nonmetal, atomic number 16; yellow solid in elemental form. ",
+   "url": "https://pubchem.ncbi.nlm.nih.gov/",
+   "source": "PubChem / standard periodic table data | Public reference data; element facts | pair KL-19-0016"
+  },
+  {
+   "id": "KL-01-0001-OFF",
+   "title": "Photosynthesis",
+   "category": "Encyclopedia",
+   "summary": "Process by which green plants convert light, water and carbon dioxide into oxygen and energy-rich sugars. ",
+   "url": "https://en.wikipedia.org/",
+   "source": "Wikipedia (metadata + topic identification) | CC BY-SA 4.0 (source articles); descriptors here are original | pair KL-01-0001"
+  },
+  {
+   "id": "KL-01-0002-OFF",
+   "title": "Gravity",
+   "category": "Encyclopedia",
+   "summary": "Attraction between masses; on Earth it gives objects weight and holds orbits together. ",
+   "url": "https://en.wikipedia.org/",
+   "source": "Wikipedia (metadata + topic identification) | CC BY-SA 4.0 (source articles); descriptors here are original | pair KL-01-0002"
+  },
+  {
+   "id": "KL-01-0003-OFF",
+   "title": "Evolution",
+   "category": "Encyclopedia",
+   "summary": "Change in inherited traits of populations over generations, driven by variation and selection. ",
+   "url": "https://en.wikipedia.org/",
+   "source": "Wikipedia (metadata + topic identification) | CC BY-SA 4.0 (source articles); descriptors here are original | pair KL-01-0003"
+  },
+  {
+   "id": "KL-01-0004-OFF",
+   "title": "Electricity",
+   "category": "Encyclopedia",
+   "summary": "Flow and effects of electric charge, powering circuits, motors and lighting. ",
+   "url": "https://en.wikipedia.org/",
+   "source": "Wikipedia (metadata + topic identification) | CC BY-SA 4.0 (source articles); descriptors here are original | pair KL-01-0004"
+  },
+  {
+   "id": "KL-01-0005-OFF",
+   "title": "Water Cycle",
+   "category": "Encyclopedia",
+   "summary": "Continuous movement of water through evaporation, condensation, precipitation and collection. ",
+   "url": "https://en.wikipedia.org/",
+   "source": "Wikipedia (metadata + topic identification) | CC BY-SA 4.0 (source articles); descriptors here are original | pair KL-01-0005"
+  },
+  {
+   "id": "KL-01-0006-OFF",
+   "title": "Plate Tectonics",
+   "category": "Encyclopedia",
+   "summary": "Movement of Earth's lithospheric plates, shaping continents, mountains and earthquakes. ",
+   "url": "https://en.wikipedia.org/",
+   "source": "Wikipedia (metadata + topic identification) | CC BY-SA 4.0 (source articles); descriptors here are original | pair KL-01-0006"
+  },
+  {
+   "id": "KL-01-0007-OFF",
+   "title": "Human Brain",
+   "category": "Encyclopedia",
+   "summary": "Organ of the nervous system responsible for thought, memory, emotion and control of the body. ",
+   "url": "https://en.wikipedia.org/",
+   "source": "Wikipedia (metadata + topic identification) | CC BY-SA 4.0 (source articles); descriptors here are original | pair KL-01-0007"
+  },
+  {
+   "id": "KL-01-0008-OFF",
+   "title": "Internet",
+   "category": "Encyclopedia",
+   "summary": "Global network of interconnected computers exchanging data using standard protocols. ",
+   "url": "https://en.wikipedia.org/",
+   "source": "Wikipedia (metadata + topic identification) | CC BY-SA 4.0 (source articles); descriptors here are original | pair KL-01-0008"
+  },
+  {
+   "id": "KL-01-0009-OFF",
+   "title": "Democracy",
+   "category": "Encyclopedia",
+   "summary": "System of government in which citizens exercise power, typically through elections. ",
+   "url": "https://en.wikipedia.org/",
+   "source": "Wikipedia (metadata + topic identification) | CC BY-SA 4.0 (source articles); descriptors here are original | pair KL-01-0009"
+  },
+  {
+   "id": "KL-01-0010-OFF",
+   "title": "Climate",
+   "category": "Encyclopedia",
+   "summary": "Long-term pattern of weather in a region, distinct from day-to-day weather. ",
+   "url": "https://en.wikipedia.org/",
+   "source": "Wikipedia (metadata + topic identification) | CC BY-SA 4.0 (source articles); descriptors here are original | pair KL-01-0010"
+  },
+  {
+   "id": "KL-01-0011-OFF",
+   "title": "Atom",
+   "category": "Encyclopedia",
+   "summary": "Smallest unit of an element, composed of protons, neutrons and electrons. ",
+   "url": "https://en.wikipedia.org/",
+   "source": "Wikipedia (metadata + topic identification) | CC BY-SA 4.0 (source articles); descriptors here are original | pair KL-01-0011"
+  },
+  {
+   "id": "KL-01-0012-OFF",
+   "title": "Cell",
+   "category": "Encyclopedia",
+   "summary": "Basic structural and functional unit of living organisms. ",
+   "url": "https://en.wikipedia.org/",
+   "source": "Wikipedia (metadata + topic identification) | CC BY-SA 4.0 (source articles); descriptors here are original | pair KL-01-0012"
+  },
+  {
+   "id": "KL-01-0013-OFF",
+   "title": "Ocean",
+   "category": "Encyclopedia",
+   "summary": "Vast body of salt water covering most of Earth's surface, divided into named basins. ",
+   "url": "https://en.wikipedia.org/",
+   "source": "Wikipedia (metadata + topic identification) | CC BY-SA 4.0 (source articles); descriptors here are original | pair KL-01-0013"
+  },
+  {
+   "id": "KL-01-0014-OFF",
+   "title": "Solar System",
+   "category": "Encyclopedia",
+   "summary": "The Sun and the objects gravitationally bound to it, including eight planets. ",
+   "url": "https://en.wikipedia.org/",
+   "source": "Wikipedia (metadata + topic identification) | CC BY-SA 4.0 (source articles); descriptors here are original | pair KL-01-0014"
+  },
+  {
+   "id": "KL-01-0015-OFF",
+   "title": "Language",
+   "category": "Encyclopedia",
+   "summary": "System of communication using sounds, signs or symbols with shared rules. ",
+   "url": "https://en.wikipedia.org/",
+   "source": "Wikipedia (metadata + topic identification) | CC BY-SA 4.0 (source articles); descriptors here are original | pair KL-01-0015"
+  },
+  {
+   "id": "KL-01-0016-OFF",
+   "title": "Mathematics",
+   "category": "Encyclopedia",
+   "summary": "Study of number, quantity, structure, space and change using logic and proof. ",
+   "url": "https://en.wikipedia.org/",
+   "source": "Wikipedia (metadata + topic identification) | CC BY-SA 4.0 (source articles); descriptors here are original | pair KL-01-0016"
+  },
+  {
+   "id": "KL-06-0001-OFF",
+   "title": "Area of a Circle",
+   "category": "Formulas",
+   "summary": "A = pi r^2, where r is the radius. ",
+   "url": "https://openstax.org/",
+   "source": "Open textbooks (OpenStax) / standard mathematics | CC BY 4.0 (OpenStax); formulas are facts, stated originally | pair KL-06-0001"
+  },
+  {
+   "id": "KL-06-0002-OFF",
+   "title": "Pythagorean Theorem",
+   "category": "Formulas",
+   "summary": "a^2 + b^2 = c^2 for a right triangle with hypotenuse c. ",
+   "url": "https://openstax.org/",
+   "source": "Open textbooks (OpenStax) / standard mathematics | CC BY 4.0 (OpenStax); formulas are facts, stated originally | pair KL-06-0002"
+  },
+  {
+   "id": "KL-06-0003-OFF",
+   "title": "Ohm's Law",
+   "category": "Formulas",
+   "summary": "V = I R: voltage equals current times resistance. ",
+   "url": "https://openstax.org/",
+   "source": "Open textbooks (OpenStax) / standard mathematics | CC BY 4.0 (OpenStax); formulas are facts, stated originally | pair KL-06-0003"
+  },
+  {
+   "id": "KL-06-0004-OFF",
+   "title": "Newton's Second Law",
+   "category": "Formulas",
+   "summary": "F = m a: force equals mass times acceleration. ",
+   "url": "https://openstax.org/",
+   "source": "Open textbooks (OpenStax) / standard mathematics | CC BY 4.0 (OpenStax); formulas are facts, stated originally | pair KL-06-0004"
+  },
+  {
+   "id": "KL-06-0005-OFF",
+   "title": "Mass-Energy Equivalence",
+   "category": "Formulas",
+   "summary": "E = m c^2: energy equals mass times the speed of light squared. ",
+   "url": "https://openstax.org/",
+   "source": "Open textbooks (OpenStax) / standard mathematics | CC BY 4.0 (OpenStax); formulas are facts, stated originally | pair KL-06-0005"
+  },
+  {
+   "id": "KL-06-0006-OFF",
+   "title": "Quadratic Formula",
+   "category": "Formulas",
+   "summary": "x = (-b +/- sqrt(b^2 - 4ac)) / (2a) solves ax^2 + bx + c = 0. ",
+   "url": "https://openstax.org/",
+   "source": "Open textbooks (OpenStax) / standard mathematics | CC BY 4.0 (OpenStax); formulas are facts, stated originally | pair KL-06-0006"
+  },
+  {
+   "id": "KL-06-0007-OFF",
+   "title": "Distance (constant speed)",
+   "category": "Formulas",
+   "summary": "d = v t: distance equals speed times time. ",
+   "url": "https://openstax.org/",
+   "source": "Open textbooks (OpenStax) / standard mathematics | CC BY 4.0 (OpenStax); formulas are facts, stated originally | pair KL-06-0007"
+  },
+  {
+   "id": "KL-06-0008-OFF",
+   "title": "Density",
+   "category": "Formulas",
+   "summary": "rho = m / V: mass per unit volume. ",
+   "url": "https://openstax.org/",
+   "source": "Open textbooks (OpenStax) / standard mathematics | CC BY 4.0 (OpenStax); formulas are facts, stated originally | pair KL-06-0008"
+  },
+  {
+   "id": "KL-06-0009-OFF",
+   "title": "Velocity",
+   "category": "Formulas",
+   "summary": "v = d / t: displacement per unit time. ",
+   "url": "https://openstax.org/",
+   "source": "Open textbooks (OpenStax) / standard mathematics | CC BY 4.0 (OpenStax); formulas are facts, stated originally | pair KL-06-0009"
+  },
+  {
+   "id": "KL-06-0010-OFF",
+   "title": "Circumference of a Circle",
+   "category": "Formulas",
+   "summary": "C = 2 pi r. ",
+   "url": "https://openstax.org/",
+   "source": "Open textbooks (OpenStax) / standard mathematics | CC BY 4.0 (OpenStax); formulas are facts, stated originally | pair KL-06-0010"
+  },
+  {
+   "id": "KL-06-0011-OFF",
+   "title": "Area of a Triangle",
+   "category": "Formulas",
+   "summary": "A = (1/2) b h: half base times height. ",
+   "url": "https://openstax.org/",
+   "source": "Open textbooks (OpenStax) / standard mathematics | CC BY 4.0 (OpenStax); formulas are facts, stated originally | pair KL-06-0011"
+  },
+  {
+   "id": "KL-06-0012-OFF",
+   "title": "Slope of a Line",
+   "category": "Formulas",
+   "summary": "m = (y2 - y1) / (x2 - x1). ",
+   "url": "https://openstax.org/",
+   "source": "Open textbooks (OpenStax) / standard mathematics | CC BY 4.0 (OpenStax); formulas are facts, stated originally | pair KL-06-0012"
+  },
+  {
+   "id": "KL-06-0013-OFF",
+   "title": "Compound Interest",
+   "category": "Formulas",
+   "summary": "A = P (1 + r/n)^(n t). ",
+   "url": "https://openstax.org/",
+   "source": "Open textbooks (OpenStax) / standard mathematics | CC BY 4.0 (OpenStax); formulas are facts, stated originally | pair KL-06-0013"
+  },
+  {
+   "id": "KL-06-0014-OFF",
+   "title": "Ideal Gas Law",
+   "category": "Formulas",
+   "summary": "P V = n R T. ",
+   "url": "https://openstax.org/",
+   "source": "Open textbooks (OpenStax) / standard mathematics | CC BY 4.0 (OpenStax); formulas are facts, stated originally | pair KL-06-0014"
+  },
+  {
+   "id": "KL-06-0015-OFF",
+   "title": "Kinetic Energy",
+   "category": "Formulas",
+   "summary": "KE = (1/2) m v^2. ",
+   "url": "https://openstax.org/",
+   "source": "Open textbooks (OpenStax) / standard mathematics | CC BY 4.0 (OpenStax); formulas are facts, stated originally | pair KL-06-0015"
+  },
+  {
+   "id": "KL-06-0016-OFF",
+   "title": "Gravitational Potential Energy",
+   "category": "Formulas",
+   "summary": "PE = m g h near Earth's surface. ",
+   "url": "https://openstax.org/",
+   "source": "Open textbooks (OpenStax) / standard mathematics | CC BY 4.0 (OpenStax); formulas are facts, stated originally | pair KL-06-0016"
+  },
+  {
+   "id": "KL-21-0001-OFF",
+   "title": "English",
+   "category": "Languages",
+   "summary": "Germanic language; Latin script; global lingua franca. ",
+   "url": "https://glottolog.org/",
+   "source": "Glottolog (language identification) | CC BY 4.0 (Glottolog); descriptors original | pair KL-21-0001"
+  },
+  {
+   "id": "KL-21-0002-OFF",
+   "title": "Spanish",
+   "category": "Languages",
+   "summary": "Romance language; Latin script; official in Spain and much of Latin America. ",
+   "url": "https://glottolog.org/",
+   "source": "Glottolog (language identification) | CC BY 4.0 (Glottolog); descriptors original | pair KL-21-0002"
+  },
+  {
+   "id": "KL-21-0003-OFF",
+   "title": "Mandarin Chinese",
+   "category": "Languages",
+   "summary": "Sinitic language; Chinese characters; most spoken native language. ",
+   "url": "https://glottolog.org/",
+   "source": "Glottolog (language identification) | CC BY 4.0 (Glottolog); descriptors original | pair KL-21-0003"
+  },
+  {
+   "id": "KL-21-0004-OFF",
+   "title": "Hindi",
+   "category": "Languages",
+   "summary": "Indo-Aryan language; Devanagari script; widely spoken in India. ",
+   "url": "https://glottolog.org/",
+   "source": "Glottolog (language identification) | CC BY 4.0 (Glottolog); descriptors original | pair KL-21-0004"
+  },
+  {
+   "id": "KL-21-0005-OFF",
+   "title": "Arabic",
+   "category": "Languages",
+   "summary": "Semitic language; Arabic script; official across North Africa and West Asia. ",
+   "url": "https://glottolog.org/",
+   "source": "Glottolog (language identification) | CC BY 4.0 (Glottolog); descriptors original | pair KL-21-0005"
+  },
+  {
+   "id": "KL-21-0006-OFF",
+   "title": "French",
+   "category": "Languages",
+   "summary": "Romance language; Latin script; official in France and many other countries. ",
+   "url": "https://glottolog.org/",
+   "source": "Glottolog (language identification) | CC BY 4.0 (Glottolog); descriptors original | pair KL-21-0006"
+  },
+  {
+   "id": "KL-21-0007-OFF",
+   "title": "Bengali",
+   "category": "Languages",
+   "summary": "Indo-Aryan language; Bengali script; spoken in Bangladesh and West Bengal. ",
+   "url": "https://glottolog.org/",
+   "source": "Glottolog (language identification) | CC BY 4.0 (Glottolog); descriptors original | pair KL-21-0007"
+  },
+  {
+   "id": "KL-21-0008-OFF",
+   "title": "Portuguese",
+   "category": "Languages",
+   "summary": "Romance language; Latin script; official in Portugal and Brazil. ",
+   "url": "https://glottolog.org/",
+   "source": "Glottolog (language identification) | CC BY 4.0 (Glottolog); descriptors original | pair KL-21-0008"
+  },
+  {
+   "id": "KL-21-0009-OFF",
+   "title": "Russian",
+   "category": "Languages",
+   "summary": "Slavic language; Cyrillic script; widely spoken across Eurasia. ",
+   "url": "https://glottolog.org/",
+   "source": "Glottolog (language identification) | CC BY 4.0 (Glottolog); descriptors original | pair KL-21-0009"
+  },
+  {
+   "id": "KL-21-0010-OFF",
+   "title": "Urdu",
+   "category": "Languages",
+   "summary": "Indo-Aryan language; Perso-Arabic script; national language of Pakistan. ",
+   "url": "https://glottolog.org/",
+   "source": "Glottolog (language identification) | CC BY 4.0 (Glottolog); descriptors original | pair KL-21-0010"
+  },
+  {
+   "id": "KL-21-0011-OFF",
+   "title": "Indonesian",
+   "category": "Languages",
+   "summary": "Austronesian language; Latin script; official language of Indonesia. ",
+   "url": "https://glottolog.org/",
+   "source": "Glottolog (language identification) | CC BY 4.0 (Glottolog); descriptors original | pair KL-21-0011"
+  },
+  {
+   "id": "KL-21-0012-OFF",
+   "title": "German",
+   "category": "Languages",
+   "summary": "Germanic language; Latin script; official in Germany, Austria, Switzerland. ",
+   "url": "https://glottolog.org/",
+   "source": "Glottolog (language identification) | CC BY 4.0 (Glottolog); descriptors original | pair KL-21-0012"
+  },
+  {
+   "id": "KL-21-0013-OFF",
+   "title": "Japanese",
+   "category": "Languages",
+   "summary": "Japonic language; kanji and kana scripts; official in Japan. ",
+   "url": "https://glottolog.org/",
+   "source": "Glottolog (language identification) | CC BY 4.0 (Glottolog); descriptors original | pair KL-21-0013"
+  },
+  {
+   "id": "KL-21-0014-OFF",
+   "title": "Swahili",
+   "category": "Languages",
+   "summary": "Bantu language; Latin script; lingua franca of East Africa. ",
+   "url": "https://glottolog.org/",
+   "source": "Glottolog (language identification) | CC BY 4.0 (Glottolog); descriptors original | pair KL-21-0014"
+  },
+  {
+   "id": "KL-21-0015-OFF",
+   "title": "Italian",
+   "category": "Languages",
+   "summary": "Romance language; Latin script; official in Italy. ",
+   "url": "https://glottolog.org/",
+   "source": "Glottolog (language identification) | CC BY 4.0 (Glottolog); descriptors original | pair KL-21-0015"
+  },
+  {
+   "id": "KL-21-0016-OFF",
+   "title": "Korean",
+   "category": "Languages",
+   "summary": "Koreanic language; Hangul script; official in North and South Korea. ",
+   "url": "https://glottolog.org/",
+   "source": "Glottolog (language identification) | CC BY 4.0 (Glottolog); descriptors original | pair KL-21-0016"
+  },
+  {
+   "id": "KL-16-0001-OFF",
+   "title": "US Constitution (1788)",
+   "category": "Laws & Public Codes",
+   "summary": "Supreme law of the United States; public-domain government text. ",
+   "url": "https://www.govinfo.gov/",
+   "source": "Official government publications (US) | Public domain (US federal government works); summaries original, not legal advice | pair KL-16-0001"
+  },
+  {
+   "id": "KL-16-0002-OFF",
+   "title": "Bill of Rights (1791)",
+   "category": "Laws & Public Codes",
+   "summary": "First ten amendments to the US Constitution; public domain. ",
+   "url": "https://www.govinfo.gov/",
+   "source": "Official government publications (US) | Public domain (US federal government works); summaries original, not legal advice | pair KL-16-0002"
+  },
+  {
+   "id": "KL-16-0003-OFF",
+   "title": "Declaration of Independence (1776)",
+   "category": "Laws & Public Codes",
+   "summary": "Founding document of the United States; public domain. ",
+   "url": "https://www.govinfo.gov/",
+   "source": "Official government publications (US) | Public domain (US federal government works); summaries original, not legal advice | pair KL-16-0003"
+  },
+  {
+   "id": "KL-16-0004-OFF",
+   "title": "Copyright Act — 17 USC",
+   "category": "Laws & Public Codes",
+   "summary": "Federal copyright law; public-domain government text, summarized here only. ",
+   "url": "https://www.govinfo.gov/",
+   "source": "Official government publications (US) | Public domain (US federal government works); summaries original, not legal advice | pair KL-16-0004"
+  },
+  {
+   "id": "KL-16-0005-OFF",
+   "title": "Freedom of Information Act (1966)",
+   "category": "Laws & Public Codes",
+   "summary": "Law granting public access to federal agency records; public domain text. ",
+   "url": "https://www.govinfo.gov/",
+   "source": "Official government publications (US) | Public domain (US federal government works); summaries original, not legal advice | pair KL-16-0005"
+  },
+  {
+   "id": "KL-16-0006-OFF",
+   "title": "Civil Rights Act of 1964",
+   "category": "Laws & Public Codes",
+   "summary": "Federal law prohibiting discrimination; public domain text. ",
+   "url": "https://www.govinfo.gov/",
+   "source": "Official government publications (US) | Public domain (US federal government works); summaries original, not legal advice | pair KL-16-0006"
+  },
+  {
+   "id": "KL-16-0007-OFF",
+   "title": "Americans with Disabilities Act (1990)",
+   "category": "Laws & Public Codes",
+   "summary": "Federal civil-rights law on disability access; public domain text. ",
+   "url": "https://www.govinfo.gov/",
+   "source": "Official government publications (US) | Public domain (US federal government works); summaries original, not legal advice | pair KL-16-0007"
+  },
+  {
+   "id": "KL-16-0008-OFF",
+   "title": "Clean Air Act",
+   "category": "Laws & Public Codes",
+   "summary": "Federal law regulating air emissions; public domain text. ",
+   "url": "https://www.govinfo.gov/",
+   "source": "Official government publications (US) | Public domain (US federal government works); summaries original, not legal advice | pair KL-16-0008"
+  },
+  {
+   "id": "KL-16-0009-OFF",
+   "title": "Voting Rights Act of 1965",
+   "category": "Laws & Public Codes",
+   "summary": "Federal law protecting voting rights; public domain text. ",
+   "url": "https://www.govinfo.gov/",
+   "source": "Official government publications (US) | Public domain (US federal government works); summaries original, not legal advice | pair KL-16-0009"
+  },
+  {
+   "id": "KL-16-0010-OFF",
+   "title": "Federal Rules of Civil Procedure",
+   "category": "Laws & Public Codes",
+   "summary": "Rules governing US federal civil cases; public domain text. ",
+   "url": "https://www.govinfo.gov/",
+   "source": "Official government publications (US) | Public domain (US federal government works); summaries original, not legal advice | pair KL-16-0010"
+  },
+  {
+   "id": "KL-16-0011-OFF",
+   "title": "Uniform Commercial Code (overview)",
+   "category": "Laws & Public Codes",
+   "summary": "Model commercial law adopted by states; overview metadata only. ",
+   "url": "https://www.govinfo.gov/",
+   "source": "Official government publications (US) | Public domain (US federal government works); summaries original, not legal advice | pair KL-16-0011"
+  },
+  {
+   "id": "KL-16-0012-OFF",
+   "title": "Geneva Conventions (1949)",
+   "category": "Laws & Public Codes",
+   "summary": "International humanitarian law treaties; official texts via ICRC. ",
+   "url": "https://www.govinfo.gov/",
+   "source": "Official government publications (US) | Public domain (US federal government works); summaries original, not legal advice | pair KL-16-0012"
+  },
+  {
+   "id": "KL-16-0013-OFF",
+   "title": "Universal Declaration of Human Rights (1948)",
+   "category": "Laws & Public Codes",
+   "summary": "UN declaration of fundamental human rights; freely available. ",
+   "url": "https://www.govinfo.gov/",
+   "source": "Official government publications (US) | Public domain (US federal government works); summaries original, not legal advice | pair KL-16-0013"
+  },
+  {
+   "id": "KL-16-0014-OFF",
+   "title": "Patent Act — 35 USC",
+   "category": "Laws & Public Codes",
+   "summary": "Federal patent law; public-domain government text. ",
+   "url": "https://www.govinfo.gov/",
+   "source": "Official government publications (US) | Public domain (US federal government works); summaries original, not legal advice | pair KL-16-0014"
+  },
+  {
+   "id": "KL-16-0015-OFF",
+   "title": "Trademark Act (Lanham Act) — 15 USC",
+   "category": "Laws & Public Codes",
+   "summary": "Federal trademark law; public-domain government text. ",
+   "url": "https://www.govinfo.gov/",
+   "source": "Official government publications (US) | Public domain (US federal government works); summaries original, not legal advice | pair KL-16-0015"
+  },
+  {
+   "id": "KL-16-0016-OFF",
+   "title": "Social Security Act (1935)",
+   "category": "Laws & Public Codes",
+   "summary": "Federal law establishing Social Security programs; public domain text. ",
+   "url": "https://www.govinfo.gov/",
+   "source": "Official government publications (US) | Public domain (US federal government works); summaries original, not legal advice | pair KL-16-0016"
+  },
+  {
+   "id": "KL-09-0001-OFF",
+   "title": "Africa",
+   "category": "Maps, Gazetteer & Geography",
+   "summary": "Second-largest continent, spanning both hemispheres, bordered by the Atlantic and Indian Oceans. ",
+   "url": "https://www.naturalearthdata.com/",
+   "source": "Natural Earth / OpenStreetMap (place identification) | Public domain (Natural Earth) / ODbL (OSM); place descriptors original | pair KL-09-0001"
+  },
+  {
+   "id": "KL-09-0002-OFF",
+   "title": "Asia",
+   "category": "Maps, Gazetteer & Geography",
+   "summary": "Largest continent, from the Pacific to Europe, containing the Himalayas and Siberian plain. ",
+   "url": "https://www.naturalearthdata.com/",
+   "source": "Natural Earth / OpenStreetMap (place identification) | Public domain (Natural Earth) / ODbL (OSM); place descriptors original | pair KL-09-0002"
+  },
+  {
+   "id": "KL-09-0003-OFF",
+   "title": "Europe",
+   "category": "Maps, Gazetteer & Geography",
+   "summary": "Continent of the western Eurasian landmass, bordered by the Atlantic and Arctic Oceans. ",
+   "url": "https://www.naturalearthdata.com/",
+   "source": "Natural Earth / OpenStreetMap (place identification) | Public domain (Natural Earth) / ODbL (OSM); place descriptors original | pair KL-09-0003"
+  },
+  {
+   "id": "KL-09-0004-OFF",
+   "title": "North America",
+   "category": "Maps, Gazetteer & Geography",
+   "summary": "Continent containing Canada, the United States and Mexico, between Atlantic and Pacific. ",
+   "url": "https://www.naturalearthdata.com/",
+   "source": "Natural Earth / OpenStreetMap (place identification) | Public domain (Natural Earth) / ODbL (OSM); place descriptors original | pair KL-09-0004"
+  },
+  {
+   "id": "KL-09-0005-OFF",
+   "title": "South America",
+   "category": "Maps, Gazetteer & Geography",
+   "summary": "Continent south of Panama, containing the Amazon Basin and Andes. ",
+   "url": "https://www.naturalearthdata.com/",
+   "source": "Natural Earth / OpenStreetMap (place identification) | Public domain (Natural Earth) / ODbL (OSM); place descriptors original | pair KL-09-0005"
+  },
+  {
+   "id": "KL-09-0006-OFF",
+   "title": "Oceania",
+   "category": "Maps, Gazetteer & Geography",
+   "summary": "Region of Pacific islands including Australia, New Zealand and Polynesia. ",
+   "url": "https://www.naturalearthdata.com/",
+   "source": "Natural Earth / OpenStreetMap (place identification) | Public domain (Natural Earth) / ODbL (OSM); place descriptors original | pair KL-09-0006"
+  },
+  {
+   "id": "KL-09-0007-OFF",
+   "title": "Antarctica",
+   "category": "Maps, Gazetteer & Geography",
+   "summary": "Ice-covered continent around the South Pole, governed by treaty for peaceful research. ",
+   "url": "https://www.naturalearthdata.com/",
+   "source": "Natural Earth / OpenStreetMap (place identification) | Public domain (Natural Earth) / ODbL (OSM); place descriptors original | pair KL-09-0007"
+  },
+  {
+   "id": "KL-09-0008-OFF",
+   "title": "Pacific Ocean",
+   "category": "Maps, Gazetteer & Geography",
+   "summary": "Largest ocean, between Asia/Oceania and the Americas. ",
+   "url": "https://www.naturalearthdata.com/",
+   "source": "Natural Earth / OpenStreetMap (place identification) | Public domain (Natural Earth) / ODbL (OSM); place descriptors original | pair KL-09-0008"
+  },
+  {
+   "id": "KL-09-0009-OFF",
+   "title": "Atlantic Ocean",
+   "category": "Maps, Gazetteer & Geography",
+   "summary": "Ocean between the Americas and Europe/Africa. ",
+   "url": "https://www.naturalearthdata.com/",
+   "source": "Natural Earth / OpenStreetMap (place identification) | Public domain (Natural Earth) / ODbL (OSM); place descriptors original | pair KL-09-0009"
+  },
+  {
+   "id": "KL-09-0010-OFF",
+   "title": "Indian Ocean",
+   "category": "Maps, Gazetteer & Geography",
+   "summary": "Ocean between Africa, Asia and Australia. ",
+   "url": "https://www.naturalearthdata.com/",
+   "source": "Natural Earth / OpenStreetMap (place identification) | Public domain (Natural Earth) / ODbL (OSM); place descriptors original | pair KL-09-0010"
+  },
+  {
+   "id": "KL-09-0011-OFF",
+   "title": "Arctic Ocean",
+   "category": "Maps, Gazetteer & Geography",
+   "summary": "Smallest ocean, around the North Pole, largely ice-covered. ",
+   "url": "https://www.naturalearthdata.com/",
+   "source": "Natural Earth / OpenStreetMap (place identification) | Public domain (Natural Earth) / ODbL (OSM); place descriptors original | pair KL-09-0011"
+  },
+  {
+   "id": "KL-09-0012-OFF",
+   "title": "Sahara",
+   "category": "Maps, Gazetteer & Geography",
+   "summary": "Largest hot desert, across northern Africa. ",
+   "url": "https://www.naturalearthdata.com/",
+   "source": "Natural Earth / OpenStreetMap (place identification) | Public domain (Natural Earth) / ODbL (OSM); place descriptors original | pair KL-09-0012"
+  },
+  {
+   "id": "KL-09-0013-OFF",
+   "title": "Amazon Basin",
+   "category": "Maps, Gazetteer & Geography",
+   "summary": "South American drainage basin of the Amazon River, largely rainforest. ",
+   "url": "https://www.naturalearthdata.com/",
+   "source": "Natural Earth / OpenStreetMap (place identification) | Public domain (Natural Earth) / ODbL (OSM); place descriptors original | pair KL-09-0013"
+  },
+  {
+   "id": "KL-09-0014-OFF",
+   "title": "Himalayas",
+   "category": "Maps, Gazetteer & Geography",
+   "summary": "Mountain range in Asia containing Mount Everest, the highest peak on Earth. ",
+   "url": "https://www.naturalearthdata.com/",
+   "source": "Natural Earth / OpenStreetMap (place identification) | Public domain (Natural Earth) / ODbL (OSM); place descriptors original | pair KL-09-0014"
+  },
+  {
+   "id": "KL-09-0015-OFF",
+   "title": "Nile River",
+   "category": "Maps, Gazetteer & Geography",
+   "summary": "Major northeastern African river, among the longest in the world. ",
+   "url": "https://www.naturalearthdata.com/",
+   "source": "Natural Earth / OpenStreetMap (place identification) | Public domain (Natural Earth) / ODbL (OSM); place descriptors original | pair KL-09-0015"
+  },
+  {
+   "id": "KL-09-0016-OFF",
+   "title": "Mississippi River",
+   "category": "Maps, Gazetteer & Geography",
+   "summary": "Major North American river flowing from Minnesota to the Gulf of Mexico. ",
+   "url": "https://www.naturalearthdata.com/",
+   "source": "Natural Earth / OpenStreetMap (place identification) | Public domain (Natural Earth) / ODbL (OSM); place descriptors original | pair KL-09-0016"
+  },
+  {
+   "id": "KL-13-0001-OFF",
+   "title": "Einstein (1905) Photoelectric Effect",
+   "category": "Papers — Metadata & Citations",
+   "summary": "Annalen der Physik paper on light quanta; citation metadata only. ",
+   "url": "https://www.crossref.org/",
+   "source": "Crossref / OpenAlex open metadata | Open metadata (CC0 Crossref); citation metadata only, no paper full text | pair KL-13-0001"
+  },
+  {
+   "id": "KL-13-0002-OFF",
+   "title": "Watson & Crick (1953) DNA Structure",
+   "category": "Papers — Metadata & Citations",
+   "summary": "Nature paper proposing the double-helix structure of DNA; metadata only. ",
+   "url": "https://www.crossref.org/",
+   "source": "Crossref / OpenAlex open metadata | Open metadata (CC0 Crossref); citation metadata only, no paper full text | pair KL-13-0002"
+  },
+  {
+   "id": "KL-13-0003-OFF",
+   "title": "Turing (1950) Computing Machinery and Intelligence",
+   "category": "Papers — Metadata & Citations",
+   "summary": "Mind paper proposing the imitation game; metadata only. ",
+   "url": "https://www.crossref.org/",
+   "source": "Crossref / OpenAlex open metadata | Open metadata (CC0 Crossref); citation metadata only, no paper full text | pair KL-13-0003"
+  },
+  {
+   "id": "KL-13-0004-OFF",
+   "title": "Shannon (1948) A Mathematical Theory of Communication",
+   "category": "Papers — Metadata & Citations",
+   "summary": "Bell System Technical Journal; foundation of information theory; metadata only. ",
+   "url": "https://www.crossref.org/",
+   "source": "Crossref / OpenAlex open metadata | Open metadata (CC0 Crossref); citation metadata only, no paper full text | pair KL-13-0004"
+  },
+  {
+   "id": "KL-13-0005-OFF",
+   "title": "Mendel (1866) Plant Hybridization",
+   "category": "Papers — Metadata & Citations",
+   "summary": "Proceedings paper founding genetics; public-domain era, metadata + citation. ",
+   "url": "https://www.crossref.org/",
+   "source": "Crossref / OpenAlex open metadata | Open metadata (CC0 Crossref); citation metadata only, no paper full text | pair KL-13-0005"
+  },
+  {
+   "id": "KL-13-0006-OFF",
+   "title": "Darwin & Wallace (1858) On the Tendency of Species",
+   "category": "Papers — Metadata & Citations",
+   "summary": "Linnean Society papers presenting natural selection; metadata only. ",
+   "url": "https://www.crossref.org/",
+   "source": "Crossref / OpenAlex open metadata | Open metadata (CC0 Crossref); citation metadata only, no paper full text | pair KL-13-0006"
+  },
+  {
+   "id": "KL-13-0007-OFF",
+   "title": "Bohr (1913) Constitution of Atoms and Molecules",
+   "category": "Papers — Metadata & Citations",
+   "summary": "Philosophical Magazine atomic-model paper; metadata only. ",
+   "url": "https://www.crossref.org/",
+   "source": "Crossref / OpenAlex open metadata | Open metadata (CC0 Crossref); citation metadata only, no paper full text | pair KL-13-0007"
+  },
+  {
+   "id": "KL-13-0008-OFF",
+   "title": "Heisenberg (1927) Uncertainty Principle",
+   "category": "Papers — Metadata & Citations",
+   "summary": "Zeitschrift fur Physik paper; metadata only. ",
+   "url": "https://www.crossref.org/",
+   "source": "Crossref / OpenAlex open metadata | Open metadata (CC0 Crossref); citation metadata only, no paper full text | pair KL-13-0008"
+  },
+  {
+   "id": "KL-13-0009-OFF",
+   "title": "Berners-Lee (1989) Information Management: A Proposal",
+   "category": "Papers — Metadata & Citations",
+   "summary": "CERN proposal for the World Wide Web; metadata only. ",
+   "url": "https://www.crossref.org/",
+   "source": "Crossref / OpenAlex open metadata | Open metadata (CC0 Crossref); citation metadata only, no paper full text | pair KL-13-0009"
+  },
+  {
+   "id": "KL-13-0010-OFF",
+   "title": "Curie & Curie (1898) Polonium and Radium",
+   "category": "Papers — Metadata & Citations",
+   "summary": "Comptes Rendus notes announcing new radioactive elements; metadata only. ",
+   "url": "https://www.crossref.org/",
+   "source": "Crossref / OpenAlex open metadata | Open metadata (CC0 Crossref); citation metadata only, no paper full text | pair KL-13-0010"
+  },
+  {
+   "id": "KL-13-0011-OFF",
+   "title": "Roentgen (1895) On a New Kind of Rays",
+   "category": "Papers — Metadata & Citations",
+   "summary": "Paper announcing X-rays; metadata only. ",
+   "url": "https://www.crossref.org/",
+   "source": "Crossref / OpenAlex open metadata | Open metadata (CC0 Crossref); citation metadata only, no paper full text | pair KL-13-0011"
+  },
+  {
+   "id": "KL-13-0012-OFF",
+   "title": "Fleming (1929) Penicillin",
+   "category": "Papers — Metadata & Citations",
+   "summary": "British Journal of Experimental Pathology paper; metadata only. ",
+   "url": "https://www.crossref.org/",
+   "source": "Crossref / OpenAlex open metadata | Open metadata (CC0 Crossref); citation metadata only, no paper full text | pair KL-13-0012"
+  },
+  {
+   "id": "KL-13-0013-OFF",
+   "title": "Hawking (1974) Black Hole Explosions?",
+   "category": "Papers — Metadata & Citations",
+   "summary": "Nature letter on black-hole radiation; metadata only. ",
+   "url": "https://www.crossref.org/",
+   "source": "Crossref / OpenAlex open metadata | Open metadata (CC0 Crossref); citation metadata only, no paper full text | pair KL-13-0013"
+  },
+  {
+   "id": "KL-13-0014-OFF",
+   "title": "Franklin, Gosling (1953) DNA Diffraction",
+   "category": "Papers — Metadata & Citations",
+   "summary": "Nature paper on DNA molecular configuration; metadata only. ",
+   "url": "https://www.crossref.org/",
+   "source": "Crossref / OpenAlex open metadata | Open metadata (CC0 Crossref); citation metadata only, no paper full text | pair KL-13-0014"
+  },
+  {
+   "id": "KL-13-0015-OFF",
+   "title": "McCulloch & Pitts (1943) Logical Calculus of Nervous Activity",
+   "category": "Papers — Metadata & Citations",
+   "summary": "Bulletin of Mathematical Biophysics; early neural-network model; metadata only. ",
+   "url": "https://www.crossref.org/",
+   "source": "Crossref / OpenAlex open metadata | Open metadata (CC0 Crossref); citation metadata only, no paper full text | pair KL-13-0015"
+  },
+  {
+   "id": "KL-13-0016-OFF",
+   "title": "Dijkstra (1959) Shortest Path",
+   "category": "Papers — Metadata & Citations",
+   "summary": "Numerische Mathematik note on graph shortest paths; metadata only. ",
+   "url": "https://www.crossref.org/",
+   "source": "Crossref / OpenAlex open metadata | Open metadata (CC0 Crossref); citation metadata only, no paper full text | pair KL-13-0016"
+  },
+  {
+   "id": "KL-14-0001-OFF",
+   "title": "Edison Electric Lamp — US223898 (1880)",
+   "category": "Patents",
+   "summary": "Thomas Edison's incandescent lamp patent; expired, public record. ",
+   "url": "https://patents.google.com/",
+   "source": "USPTO / Google Patents public patent records | Public patent records (expired patents noted); metadata + original descriptor only | pair KL-14-0001"
+  },
+  {
+   "id": "KL-14-0002-OFF",
+   "title": "Bell Telephone — US174465 (1876)",
+   "category": "Patents",
+   "summary": "Alexander Graham Bell's telephone patent; expired, public record. ",
+   "url": "https://patents.google.com/",
+   "source": "USPTO / Google Patents public patent records | Public patent records (expired patents noted); metadata + original descriptor only | pair KL-14-0002"
+  },
+  {
+   "id": "KL-14-0003-OFF",
+   "title": "Wright Flying Machine — US821393 (1906)",
+   "category": "Patents",
+   "summary": "Wright brothers' flying-machine patent; expired, public record. ",
+   "url": "https://patents.google.com/",
+   "source": "USPTO / Google Patents public patent records | Public patent records (expired patents noted); metadata + original descriptor only | pair KL-14-0003"
+  },
+  {
+   "id": "KL-14-0004-OFF",
+   "title": "Tesla Electro-Magnetic Motor — US381968 (1888)",
+   "category": "Patents",
+   "summary": "Nikola Tesla's AC induction motor patent; expired, public record. ",
+   "url": "https://patents.google.com/",
+   "source": "USPTO / Google Patents public patent records | Public patent records (expired patents noted); metadata + original descriptor only | pair KL-14-0004"
+  },
+  {
+   "id": "KL-14-0005-OFF",
+   "title": "Marconi Wireless Telegraphy (1896-1900)",
+   "category": "Patents",
+   "summary": "Early radio patents by Guglielmo Marconi; expired, public records. ",
+   "url": "https://patents.google.com/",
+   "source": "USPTO / Google Patents public patent records | Public patent records (expired patents noted); metadata + original descriptor only | pair KL-14-0005"
+  },
+  {
+   "id": "KL-14-0006-OFF",
+   "title": "Benz Motorwagen Patent (1886)",
+   "category": "Patents",
+   "summary": "Karl Benz's automobile patent DRP 37435; expired, public record. ",
+   "url": "https://patents.google.com/",
+   "source": "USPTO / Google Patents public patent records | Public patent records (expired patents noted); metadata + original descriptor only | pair KL-14-0006"
+  },
+  {
+   "id": "KL-14-0007-OFF",
+   "title": "Dunlop Pneumatic Tyre (1888)",
+   "category": "Patents",
+   "summary": "John Boyd Dunlop's pneumatic tire patent; expired, public record. ",
+   "url": "https://patents.google.com/",
+   "source": "USPTO / Google Patents public patent records | Public patent records (expired patents noted); metadata + original descriptor only | pair KL-14-0007"
+  },
+  {
+   "id": "KL-14-0008-OFF",
+   "title": "Singer Sewing Machine Patents (1851)",
+   "category": "Patents",
+   "summary": "Isaac Singer's sewing-machine improvements; expired, public records. ",
+   "url": "https://patents.google.com/",
+   "source": "USPTO / Google Patents public patent records | Public patent records (expired patents noted); metadata + original descriptor only | pair KL-14-0008"
+  },
+  {
+   "id": "KL-14-0009-OFF",
+   "title": "Morse Telegraph Patents (1840s)",
+   "category": "Patents",
+   "summary": "Samuel Morse's telegraph patents; expired, public records. ",
+   "url": "https://patents.google.com/",
+   "source": "USPTO / Google Patents public patent records | Public patent records (expired patents noted); metadata + original descriptor only | pair KL-14-0009"
+  },
+  {
+   "id": "KL-14-0010-OFF",
+   "title": "Whitney Cotton Gin (1794)",
+   "category": "Patents",
+   "summary": "Eli Whitney's cotton gin patent; expired, public record. ",
+   "url": "https://patents.google.com/",
+   "source": "USPTO / Google Patents public patent records | Public patent records (expired patents noted); metadata + original descriptor only | pair KL-14-0010"
+  },
+  {
+   "id": "KL-14-0011-OFF",
+   "title": "Goodyear Vulcanized Rubber (1844)",
+   "category": "Patents",
+   "summary": "Charles Goodyear's rubber vulcanization patent; expired, public record. ",
+   "url": "https://patents.google.com/",
+   "source": "USPTO / Google Patents public patent records | Public patent records (expired patents noted); metadata + original descriptor only | pair KL-14-0011"
+  },
+  {
+   "id": "KL-14-0012-OFF",
+   "title": "Nobel Dynamite (1867)",
+   "category": "Patents",
+   "summary": "Alfred Nobel's dynamite patent; expired, public record. ",
+   "url": "https://patents.google.com/",
+   "source": "USPTO / Google Patents public patent records | Public patent records (expired patents noted); metadata + original descriptor only | pair KL-14-0012"
+  },
+  {
+   "id": "KL-14-0013-OFF",
+   "title": "Diesel Engine Patent (1893)",
+   "category": "Patents",
+   "summary": "Rudolf Diesel's internal-combustion engine patent; expired, public record. ",
+   "url": "https://patents.google.com/",
+   "source": "USPTO / Google Patents public patent records | Public patent records (expired patents noted); metadata + original descriptor only | pair KL-14-0013"
+  },
+  {
+   "id": "KL-14-0014-OFF",
+   "title": "Eastman Roll Film Patents (1880s)",
+   "category": "Patents",
+   "summary": "George Eastman's photographic film patents; expired, public records. ",
+   "url": "https://patents.google.com/",
+   "source": "USPTO / Google Patents public patent records | Public patent records (expired patents noted); metadata + original descriptor only | pair KL-14-0014"
+  },
+  {
+   "id": "KL-14-0015-OFF",
+   "title": "Farnsworth Television Patents (1930)",
+   "category": "Patents",
+   "summary": "Philo Farnsworth's electronic television patents; expired, public records. ",
+   "url": "https://patents.google.com/",
+   "source": "USPTO / Google Patents public patent records | Public patent records (expired patents noted); metadata + original descriptor only | pair KL-14-0015"
+  },
+  {
+   "id": "KL-14-0016-OFF",
+   "title": "Land Polaroid Instant Photography (1948)",
+   "category": "Patents",
+   "summary": "Edwin Land's instant-camera patents; expired, public records. ",
+   "url": "https://patents.google.com/",
+   "source": "USPTO / Google Patents public patent records | Public patent records (expired patents noted); metadata + original descriptor only | pair KL-14-0016"
+  },
+  {
+   "id": "KL-05-0001-OFF",
+   "title": "A stitch in time saves nine.",
+   "category": "Proverbs",
+   "summary": "Fix a small problem early before it grows. ",
+   "url": "https://www.gutenberg.org/",
+   "source": "Public-domain proverb collections | Public domain; traditional sayings | pair KL-05-0001"
+  },
+  {
+   "id": "KL-05-0002-OFF",
+   "title": "Actions speak louder than words.",
+   "category": "Proverbs",
+   "summary": "What people do matters more than what they say. ",
+   "url": "https://www.gutenberg.org/",
+   "source": "Public-domain proverb collections | Public domain; traditional sayings | pair KL-05-0002"
+  },
+  {
+   "id": "KL-05-0003-OFF",
+   "title": "Better late than never.",
+   "category": "Proverbs",
+   "summary": "Arriving or acting late is better than not at all. ",
+   "url": "https://www.gutenberg.org/",
+   "source": "Public-domain proverb collections | Public domain; traditional sayings | pair KL-05-0003"
+  },
+  {
+   "id": "KL-05-0004-OFF",
+   "title": "Don't count your chickens before they hatch.",
+   "category": "Proverbs",
+   "summary": "Do not assume success before it happens. ",
+   "url": "https://www.gutenberg.org/",
+   "source": "Public-domain proverb collections | Public domain; traditional sayings | pair KL-05-0004"
+  },
+  {
+   "id": "KL-05-0005-OFF",
+   "title": "Every cloud has a silver lining.",
+   "category": "Proverbs",
+   "summary": "Hard situations contain some hopeful aspect. ",
+   "url": "https://www.gutenberg.org/",
+   "source": "Public-domain proverb collections | Public domain; traditional sayings | pair KL-05-0005"
+  },
+  {
+   "id": "KL-05-0006-OFF",
+   "title": "Honesty is the best policy.",
+   "category": "Proverbs",
+   "summary": "Telling the truth is the wisest course. ",
+   "url": "https://www.gutenberg.org/",
+   "source": "Public-domain proverb collections | Public domain; traditional sayings | pair KL-05-0006"
+  },
+  {
+   "id": "KL-05-0007-OFF",
+   "title": "Knowledge is power.",
+   "category": "Proverbs",
+   "summary": "Understanding gives capability and advantage. ",
+   "url": "https://www.gutenberg.org/",
+   "source": "Public-domain proverb collections | Public domain; traditional sayings | pair KL-05-0007"
+  },
+  {
+   "id": "KL-05-0008-OFF",
+   "title": "Look before you leap.",
+   "category": "Proverbs",
+   "summary": "Consider consequences before acting. ",
+   "url": "https://www.gutenberg.org/",
+   "source": "Public-domain proverb collections | Public domain; traditional sayings | pair KL-05-0008"
+  },
+  {
+   "id": "KL-05-0009-OFF",
+   "title": "Necessity is the mother of invention.",
+   "category": "Proverbs",
+   "summary": "Need drives people to create solutions. ",
+   "url": "https://www.gutenberg.org/",
+   "source": "Public-domain proverb collections | Public domain; traditional sayings | pair KL-05-0009"
+  },
+  {
+   "id": "KL-05-0010-OFF",
+   "title": "Practice makes perfect.",
+   "category": "Proverbs",
+   "summary": "Repeated effort builds skill. ",
+   "url": "https://www.gutenberg.org/",
+   "source": "Public-domain proverb collections | Public domain; traditional sayings | pair KL-05-0010"
+  },
+  {
+   "id": "KL-05-0011-OFF",
+   "title": "The early bird catches the worm.",
+   "category": "Proverbs",
+   "summary": "Those who start early gain advantage. ",
+   "url": "https://www.gutenberg.org/",
+   "source": "Public-domain proverb collections | Public domain; traditional sayings | pair KL-05-0011"
+  },
+  {
+   "id": "KL-05-0012-OFF",
+   "title": "Time is money.",
+   "category": "Proverbs",
+   "summary": "Time is a valuable resource; do not waste it. ",
+   "url": "https://www.gutenberg.org/",
+   "source": "Public-domain proverb collections | Public domain; traditional sayings | pair KL-05-0012"
+  },
+  {
+   "id": "KL-05-0013-OFF",
+   "title": "Two heads are better than one.",
+   "category": "Proverbs",
+   "summary": "Collaboration improves problem-solving. ",
+   "url": "https://www.gutenberg.org/",
+   "source": "Public-domain proverb collections | Public domain; traditional sayings | pair KL-05-0013"
+  },
+  {
+   "id": "KL-05-0014-OFF",
+   "title": "Where there's a will, there's a way.",
+   "category": "Proverbs",
+   "summary": "Determination finds a path through obstacles. ",
+   "url": "https://www.gutenberg.org/",
+   "source": "Public-domain proverb collections | Public domain; traditional sayings | pair KL-05-0014"
+  },
+  {
+   "id": "KL-05-0015-OFF",
+   "title": "You can't judge a book by its cover.",
+   "category": "Proverbs",
+   "summary": "Do not judge by outward appearance alone. ",
+   "url": "https://www.gutenberg.org/",
+   "source": "Public-domain proverb collections | Public domain; traditional sayings | pair KL-05-0015"
+  },
+  {
+   "id": "KL-05-0016-OFF",
+   "title": "A journey of a thousand miles begins with a single step.",
+   "category": "Proverbs",
+   "summary": "Large undertakings start with one small action. ",
+   "url": "https://www.gutenberg.org/",
+   "source": "Public-domain proverb collections | Public domain; traditional sayings | pair KL-05-0016"
+  },
+  {
+   "id": "KL-12-0001-OFF",
+   "title": "Pride and Prejudice — Jane Austen (1813)",
+   "category": "Public Books & Public-Domain Metadata",
+   "summary": "Novel of manners; Project Gutenberg public-domain edition. ",
+   "url": "https://www.gutenberg.org/",
+   "source": "Project Gutenberg catalog | Public domain texts (US); catalog metadata free | pair KL-12-0001"
+  },
+  {
+   "id": "KL-12-0002-OFF",
+   "title": "Moby-Dick — Herman Melville (1851)",
+   "category": "Public Books & Public-Domain Metadata",
+   "summary": "Novel of a whaling voyage and Captain Ahab's obsession; public domain. ",
+   "url": "https://www.gutenberg.org/",
+   "source": "Project Gutenberg catalog | Public domain texts (US); catalog metadata free | pair KL-12-0002"
+  },
+  {
+   "id": "KL-12-0003-OFF",
+   "title": "Frankenstein — Mary Shelley (1818)",
+   "category": "Public Books & Public-Domain Metadata",
+   "summary": "Gothic novel of Victor Frankenstein and his creature; public domain. ",
+   "url": "https://www.gutenberg.org/",
+   "source": "Project Gutenberg catalog | Public domain texts (US); catalog metadata free | pair KL-12-0003"
+  },
+  {
+   "id": "KL-12-0004-OFF",
+   "title": "Alice's Adventures in Wonderland — Lewis Carroll (1865)",
+   "category": "Public Books & Public-Domain Metadata",
+   "summary": "Fantasy novel of Alice's journey through Wonderland; public domain. ",
+   "url": "https://www.gutenberg.org/",
+   "source": "Project Gutenberg catalog | Public domain texts (US); catalog metadata free | pair KL-12-0004"
+  },
+  {
+   "id": "KL-12-0005-OFF",
+   "title": "Great Expectations — Charles Dickens (1861)",
+   "category": "Public Books & Public-Domain Metadata",
+   "summary": "Novel of Pip's rise and moral education; public domain. ",
+   "url": "https://www.gutenberg.org/",
+   "source": "Project Gutenberg catalog | Public domain texts (US); catalog metadata free | pair KL-12-0005"
+  },
+  {
+   "id": "KL-12-0006-OFF",
+   "title": "Adventures of Tom Sawyer — Mark Twain (1876)",
+   "category": "Public Books & Public-Domain Metadata",
+   "summary": "Novel of boyhood along the Mississippi River; public domain. ",
+   "url": "https://www.gutenberg.org/",
+   "source": "Project Gutenberg catalog | Public domain texts (US); catalog metadata free | pair KL-12-0006"
+  },
+  {
+   "id": "KL-12-0007-OFF",
+   "title": "The Odyssey — Homer (trans. Samuel Butler)",
+   "category": "Public Books & Public-Domain Metadata",
+   "summary": "Epic of Odysseus's return from Troy; public-domain translation. ",
+   "url": "https://www.gutenberg.org/",
+   "source": "Project Gutenberg catalog | Public domain texts (US); catalog metadata free | pair KL-12-0007"
+  },
+  {
+   "id": "KL-12-0008-OFF",
+   "title": "Meditations — Marcus Aurelius (trans.)",
+   "category": "Public Books & Public-Domain Metadata",
+   "summary": "Stoic reflections of the Roman emperor; public-domain translations available. ",
+   "url": "https://www.gutenberg.org/",
+   "source": "Project Gutenberg catalog | Public domain texts (US); catalog metadata free | pair KL-12-0008"
+  },
+  {
+   "id": "KL-12-0009-OFF",
+   "title": "Walden — Henry David Thoreau (1854)",
+   "category": "Public Books & Public-Domain Metadata",
+   "summary": "Account of simple living at Walden Pond; public domain. ",
+   "url": "https://www.gutenberg.org/",
+   "source": "Project Gutenberg catalog | Public domain texts (US); catalog metadata free | pair KL-12-0009"
+  },
+  {
+   "id": "KL-12-0010-OFF",
+   "title": "Dracula — Bram Stoker (1897)",
+   "category": "Public Books & Public-Domain Metadata",
+   "summary": "Gothic horror novel in epistolary form; public domain. ",
+   "url": "https://www.gutenberg.org/",
+   "source": "Project Gutenberg catalog | Public domain texts (US); catalog metadata free | pair KL-12-0010"
+  },
+  {
+   "id": "KL-12-0011-OFF",
+   "title": "Jane Eyre — Charlotte Bronte (1847)",
+   "category": "Public Books & Public-Domain Metadata",
+   "summary": "Novel of Jane Eyre's independence and love; public domain. ",
+   "url": "https://www.gutenberg.org/",
+   "source": "Project Gutenberg catalog | Public domain texts (US); catalog metadata free | pair KL-12-0011"
+  },
+  {
+   "id": "KL-12-0012-OFF",
+   "title": "Wuthering Heights — Emily Bronte (1847)",
+   "category": "Public Books & Public-Domain Metadata",
+   "summary": "Novel of passion and revenge on the Yorkshire moors; public domain. ",
+   "url": "https://www.gutenberg.org/",
+   "source": "Project Gutenberg catalog | Public domain texts (US); catalog metadata free | pair KL-12-0012"
+  },
+  {
+   "id": "KL-12-0013-OFF",
+   "title": "Little Women — Louisa May Alcott (1868)",
+   "category": "Public Books & Public-Domain Metadata",
+   "summary": "Novel of the March sisters growing up; public domain. ",
+   "url": "https://www.gutenberg.org/",
+   "source": "Project Gutenberg catalog | Public domain texts (US); catalog metadata free | pair KL-12-0013"
+  },
+  {
+   "id": "KL-12-0014-OFF",
+   "title": "Treasure Island — Robert Louis Stevenson (1883)",
+   "category": "Public Books & Public-Domain Metadata",
+   "summary": "Adventure novel of pirates and buried treasure; public domain. ",
+   "url": "https://www.gutenberg.org/",
+   "source": "Project Gutenberg catalog | Public domain texts (US); catalog metadata free | pair KL-12-0014"
+  },
+  {
+   "id": "KL-12-0015-OFF",
+   "title": "The Adventures of Sherlock Holmes — Arthur Conan Doyle (1892)",
+   "category": "Public Books & Public-Domain Metadata",
+   "summary": "Detective short-story collection; public domain. ",
+   "url": "https://www.gutenberg.org/",
+   "source": "Project Gutenberg catalog | Public domain texts (US); catalog metadata free | pair KL-12-0015"
+  },
+  {
+   "id": "KL-12-0016-OFF",
+   "title": "On the Origin of Species — Charles Darwin (1859)",
+   "category": "Public Books & Public-Domain Metadata",
+   "summary": "Foundational work on evolution by natural selection; public domain. ",
+   "url": "https://www.gutenberg.org/",
+   "source": "Project Gutenberg catalog | Public domain texts (US); catalog metadata free | pair KL-12-0016"
+  },
+  {
+   "id": "KL-04-0001-OFF",
+   "title": "Knowledge is power.",
+   "category": "Quotes",
+   "summary": "Francis Bacon (1597), short form of a longer Latin/English passage; public domain. ",
+   "url": "https://www.gutenberg.org/",
+   "source": "Public-domain authors' published works | Public domain (pre-1930 authors); short quotations with attribution | pair KL-04-0001"
+  },
+  {
+   "id": "KL-04-0002-OFF",
+   "title": "To be, or not to be, that is the question.",
+   "category": "Quotes",
+   "summary": "William Shakespeare, Hamlet (c.1603); public domain. ",
+   "url": "https://www.gutenberg.org/",
+   "source": "Public-domain authors' published works | Public domain (pre-1930 authors); short quotations with attribution | pair KL-04-0002"
+  },
+  {
+   "id": "KL-04-0003-OFF",
+   "title": "It is a truth universally acknowledged...",
+   "category": "Quotes",
+   "summary": "Jane Austen, Pride and Prejudice (1813), opening line; public domain. ",
+   "url": "https://www.gutenberg.org/",
+   "source": "Public-domain authors' published works | Public domain (pre-1930 authors); short quotations with attribution | pair KL-04-0003"
+  },
+  {
+   "id": "KL-04-0004-OFF",
+   "title": "Call me Ishmael.",
+   "category": "Quotes",
+   "summary": "Herman Melville, Moby-Dick (1851), opening line; public domain. ",
+   "url": "https://www.gutenberg.org/",
+   "source": "Public-domain authors' published works | Public domain (pre-1930 authors); short quotations with attribution | pair KL-04-0004"
+  },
+  {
+   "id": "KL-04-0005-OFF",
+   "title": "The only true wisdom is in knowing you know nothing.",
+   "category": "Quotes",
+   "summary": "Attributed to Socrates via Plato; public domain tradition. ",
+   "url": "https://www.gutenberg.org/",
+   "source": "Public-domain authors' published works | Public domain (pre-1930 authors); short quotations with attribution | pair KL-04-0005"
+  },
+  {
+   "id": "KL-04-0006-OFF",
+   "title": "Imagination is more important than knowledge.",
+   "category": "Quotes",
+   "summary": "Albert Einstein, interview remark (1929); short quotation with attribution. ",
+   "url": "https://www.gutenberg.org/",
+   "source": "Public-domain authors' published works | Public domain (pre-1930 authors); short quotations with attribution | pair KL-04-0006"
+  },
+  {
+   "id": "KL-04-0007-OFF",
+   "title": "Whether you think you can or you think you can't, you're right.",
+   "category": "Quotes",
+   "summary": "Attributed to Henry Ford; short quotation with attribution. ",
+   "url": "https://www.gutenberg.org/",
+   "source": "Public-domain authors' published works | Public domain (pre-1930 authors); short quotations with attribution | pair KL-04-0007"
+  },
+  {
+   "id": "KL-04-0008-OFF",
+   "title": "In the middle of difficulty lies opportunity.",
+   "category": "Quotes",
+   "summary": "Attributed to Albert Einstein; short quotation with attribution. ",
+   "url": "https://www.gutenberg.org/",
+   "source": "Public-domain authors' published works | Public domain (pre-1930 authors); short quotations with attribution | pair KL-04-0008"
+  },
+  {
+   "id": "KL-04-0009-OFF",
+   "title": "That which does not kill us makes us stronger.",
+   "category": "Quotes",
+   "summary": "Friedrich Nietzsche, Twilight of the Idols (1888), in translation; public domain original. ",
+   "url": "https://www.gutenberg.org/",
+   "source": "Public-domain authors' published works | Public domain (pre-1930 authors); short quotations with attribution | pair KL-04-0009"
+  },
+  {
+   "id": "KL-04-0010-OFF",
+   "title": "Life is really simple, but we insist on making it complicated.",
+   "category": "Quotes",
+   "summary": "Attributed to Confucius; traditional attribution. ",
+   "url": "https://www.gutenberg.org/",
+   "source": "Public-domain authors' published works | Public domain (pre-1930 authors); short quotations with attribution | pair KL-04-0010"
+  },
+  {
+   "id": "KL-04-0011-OFF",
+   "title": "The journey of a thousand miles begins with one step.",
+   "category": "Quotes",
+   "summary": "Laozi, Tao Te Ching, ch.64, in translation; public domain original. ",
+   "url": "https://www.gutenberg.org/",
+   "source": "Public-domain authors' published works | Public domain (pre-1930 authors); short quotations with attribution | pair KL-04-0011"
+  },
+  {
+   "id": "KL-04-0012-OFF",
+   "title": "I think, therefore I am.",
+   "category": "Quotes",
+   "summary": "Rene Descartes, Discourse on the Method (1637); public domain. ",
+   "url": "https://www.gutenberg.org/",
+   "source": "Public-domain authors' published works | Public domain (pre-1930 authors); short quotations with attribution | pair KL-04-0012"
+  },
+  {
+   "id": "KL-04-0013-OFF",
+   "title": "Man is born free, and everywhere he is in chains.",
+   "category": "Quotes",
+   "summary": "Jean-Jacques Rousseau, The Social Contract (1762); public domain. ",
+   "url": "https://www.gutenberg.org/",
+   "source": "Public-domain authors' published works | Public domain (pre-1930 authors); short quotations with attribution | pair KL-04-0013"
+  },
+  {
+   "id": "KL-04-0014-OFF",
+   "title": "Two roads diverged in a wood, and I took the one less traveled by.",
+   "category": "Quotes",
+   "summary": "Robert Frost, 'The Road Not Taken' (1916); public domain in the US. ",
+   "url": "https://www.gutenberg.org/",
+   "source": "Public-domain authors' published works | Public domain (pre-1930 authors); short quotations with attribution | pair KL-04-0014"
+  },
+  {
+   "id": "KL-04-0015-OFF",
+   "title": "It was the best of times, it was the worst of times.",
+   "category": "Quotes",
+   "summary": "Charles Dickens, A Tale of Two Cities (1859), opening; public domain. ",
+   "url": "https://www.gutenberg.org/",
+   "source": "Public-domain authors' published works | Public domain (pre-1930 authors); short quotations with attribution | pair KL-04-0015"
+  },
+  {
+   "id": "KL-04-0016-OFF",
+   "title": "Stay hungry, stay foolish.",
+   "category": "Quotes",
+   "summary": "Stewart Brand's Whole Earth Catalog farewell, popularized by Steve Jobs (2005); short quotation with attribution. ",
+   "url": "https://www.gutenberg.org/",
+   "source": "Public-domain authors' published works | Public domain (pre-1930 authors); short quotations with attribution | pair KL-04-0016"
+  },
+  {
+   "id": "KL-17-0001-OFF",
+   "title": "Basic White Bread",
+   "category": "Recipes",
+   "summary": "Flour, water, yeast, salt; knead, rise, shape, bake until golden. Original summary. ",
+   "url": "https://www.gutenberg.org/",
+   "source": "Public-domain cookbooks / USDA resources | Public domain sources; method summaries here are original | pair KL-17-0001"
+  },
+  {
+   "id": "KL-17-0002-OFF",
+   "title": "Vegetable Soup",
+   "category": "Recipes",
+   "summary": "Simmer mixed vegetables in stock with herbs until tender. Original summary. ",
+   "url": "https://www.gutenberg.org/",
+   "source": "Public-domain cookbooks / USDA resources | Public domain sources; method summaries here are original | pair KL-17-0002"
+  },
+  {
+   "id": "KL-17-0003-OFF",
+   "title": "Pancakes",
+   "category": "Recipes",
+   "summary": "Batter of flour, egg, milk and leavening; griddle until bubbles form, flip. Original summary. ",
+   "url": "https://www.gutenberg.org/",
+   "source": "Public-domain cookbooks / USDA resources | Public domain sources; method summaries here are original | pair KL-17-0003"
+  },
+  {
+   "id": "KL-17-0004-OFF",
+   "title": "Oatmeal",
+   "category": "Recipes",
+   "summary": "Simmer oats in water or milk; sweeten and top as desired. Original summary. ",
+   "url": "https://www.gutenberg.org/",
+   "source": "Public-domain cookbooks / USDA resources | Public domain sources; method summaries here are original | pair KL-17-0004"
+  },
+  {
+   "id": "KL-17-0005-OFF",
+   "title": "Scrambled Eggs",
+   "category": "Recipes",
+   "summary": "Whisk eggs with salt; cook gently in butter, stirring, until just set. Original summary. ",
+   "url": "https://www.gutenberg.org/",
+   "source": "Public-domain cookbooks / USDA resources | Public domain sources; method summaries here are original | pair KL-17-0005"
+  },
+  {
+   "id": "KL-17-0006-OFF",
+   "title": "Rice Pilaf",
+   "category": "Recipes",
+   "summary": "Toast rice in oil, add stock, cover and steam until tender. Original summary. ",
+   "url": "https://www.gutenberg.org/",
+   "source": "Public-domain cookbooks / USDA resources | Public domain sources; method summaries here are original | pair KL-17-0006"
+  },
+  {
+   "id": "KL-17-0007-OFF",
+   "title": "Bean Chili",
+   "category": "Recipes",
+   "summary": "Simmer beans, tomatoes, onion and spices until thick. Original summary. ",
+   "url": "https://www.gutenberg.org/",
+   "source": "Public-domain cookbooks / USDA resources | Public domain sources; method summaries here are original | pair KL-17-0007"
+  },
+  {
+   "id": "KL-17-0008-OFF",
+   "title": "Garden Salad",
+   "category": "Recipes",
+   "summary": "Chopped greens and vegetables with a simple oil-and-vinegar dressing. Original summary. ",
+   "url": "https://www.gutenberg.org/",
+   "source": "Public-domain cookbooks / USDA resources | Public domain sources; method summaries here are original | pair KL-17-0008"
+  },
+  {
+   "id": "KL-17-0009-OFF",
+   "title": "Roast Potatoes",
+   "category": "Recipes",
+   "summary": "Cube potatoes, toss with oil and salt, roast until crisp. Original summary. ",
+   "url": "https://www.gutenberg.org/",
+   "source": "Public-domain cookbooks / USDA resources | Public domain sources; method summaries here are original | pair KL-17-0009"
+  },
+  {
+   "id": "KL-17-0010-OFF",
+   "title": "Tomato Sauce",
+   "category": "Recipes",
+   "summary": "Simmer tomatoes with garlic, olive oil and basil. Original summary. ",
+   "url": "https://www.gutenberg.org/",
+   "source": "Public-domain cookbooks / USDA resources | Public domain sources; method summaries here are original | pair KL-17-0010"
+  },
+  {
+   "id": "KL-17-0011-OFF",
+   "title": "Lentil Curry",
+   "category": "Recipes",
+   "summary": "Simmer lentils with onion, spices and coconut milk or stock. Original summary. ",
+   "url": "https://www.gutenberg.org/",
+   "source": "Public-domain cookbooks / USDA resources | Public domain sources; method summaries here are original | pair KL-17-0011"
+  },
+  {
+   "id": "KL-17-0012-OFF",
+   "title": "Cornbread",
+   "category": "Recipes",
+   "summary": "Cornmeal batter baked in a hot skillet until golden. Original summary. ",
+   "url": "https://www.gutenberg.org/",
+   "source": "Public-domain cookbooks / USDA resources | Public domain sources; method summaries here are original | pair KL-17-0012"
+  },
+  {
+   "id": "KL-17-0013-OFF",
+   "title": "Apple Pie",
+   "category": "Recipes",
+   "summary": "Spiced apple filling in pastry, baked until bubbling. Original summary. ",
+   "url": "https://www.gutenberg.org/",
+   "source": "Public-domain cookbooks / USDA resources | Public domain sources; method summaries here are original | pair KL-17-0013"
+  },
+  {
+   "id": "KL-17-0014-OFF",
+   "title": "Chicken Stock",
+   "category": "Recipes",
+   "summary": "Simmer chicken bones and vegetables in water; strain. Original summary. ",
+   "url": "https://www.gutenberg.org/",
+   "source": "Public-domain cookbooks / USDA resources | Public domain sources; method summaries here are original | pair KL-17-0014"
+  },
+  {
+   "id": "KL-17-0015-OFF",
+   "title": "Guacamole",
+   "category": "Recipes",
+   "summary": "Mashed avocado with lime, salt, onion and cilantro. Original summary. ",
+   "url": "https://www.gutenberg.org/",
+   "source": "Public-domain cookbooks / USDA resources | Public domain sources; method summaries here are original | pair KL-17-0015"
+  },
+  {
+   "id": "KL-17-0016-OFF",
+   "title": "Shortbread",
+   "category": "Recipes",
+   "summary": "Butter, sugar and flour dough, baked low until pale gold. Original summary. ",
+   "url": "https://www.gutenberg.org/",
+   "source": "Public-domain cookbooks / USDA resources | Public domain sources; method summaries here are original | pair KL-17-0016"
+  },
+  {
+   "id": "KL-18-0001-OFF",
+   "title": "Homo sapiens",
+   "category": "Species",
+   "summary": "Human; primate species, family Hominidae. ",
+   "url": "https://www.gbif.org/",
+   "source": "GBIF / Catalogue of Life (taxon identification) | CC BY 4.0 (GBIF-mediated data); taxon descriptors original | pair KL-18-0001"
+  },
+  {
+   "id": "KL-18-0002-OFF",
+   "title": "Panthera leo",
+   "category": "Species",
+   "summary": "Lion; large cat native to Africa and a small population in India. ",
+   "url": "https://www.gbif.org/",
+   "source": "GBIF / Catalogue of Life (taxon identification) | CC BY 4.0 (GBIF-mediated data); taxon descriptors original | pair KL-18-0002"
+  },
+  {
+   "id": "KL-18-0003-OFF",
+   "title": "Loxodonta africana",
+   "category": "Species",
+   "summary": "African bush elephant; largest living land animal. ",
+   "url": "https://www.gbif.org/",
+   "source": "GBIF / Catalogue of Life (taxon identification) | CC BY 4.0 (GBIF-mediated data); taxon descriptors original | pair KL-18-0003"
+  },
+  {
+   "id": "KL-18-0004-OFF",
+   "title": "Balaenoptera musculus",
+   "category": "Species",
+   "summary": "Blue whale; largest known animal to have lived. ",
+   "url": "https://www.gbif.org/",
+   "source": "GBIF / Catalogue of Life (taxon identification) | CC BY 4.0 (GBIF-mediated data); taxon descriptors original | pair KL-18-0004"
+  },
+  {
+   "id": "KL-18-0005-OFF",
+   "title": "Quercus robur",
+   "category": "Species",
+   "summary": "English oak; long-lived deciduous tree of Europe. ",
+   "url": "https://www.gbif.org/",
+   "source": "GBIF / Catalogue of Life (taxon identification) | CC BY 4.0 (GBIF-mediated data); taxon descriptors original | pair KL-18-0005"
+  },
+  {
+   "id": "KL-18-0006-OFF",
+   "title": "Apis mellifera",
+   "category": "Species",
+   "summary": "Western honey bee; pollinator kept for honey production. ",
+   "url": "https://www.gbif.org/",
+   "source": "GBIF / Catalogue of Life (taxon identification) | CC BY 4.0 (GBIF-mediated data); taxon descriptors original | pair KL-18-0006"
+  },
+  {
+   "id": "KL-18-0007-OFF",
+   "title": "Falco peregrinus",
+   "category": "Species",
+   "summary": "Peregrine falcon; fast-diving bird of prey found worldwide. ",
+   "url": "https://www.gbif.org/",
+   "source": "GBIF / Catalogue of Life (taxon identification) | CC BY 4.0 (GBIF-mediated data); taxon descriptors original | pair KL-18-0007"
+  },
+  {
+   "id": "KL-18-0008-OFF",
+   "title": "Canis lupus",
+   "category": "Species",
+   "summary": "Gray wolf; wild ancestor of the domestic dog. ",
+   "url": "https://www.gbif.org/",
+   "source": "GBIF / Catalogue of Life (taxon identification) | CC BY 4.0 (GBIF-mediated data); taxon descriptors original | pair KL-18-0008"
+  },
+  {
+   "id": "KL-18-0009-OFF",
+   "title": "Felis catus",
+   "category": "Species",
+   "summary": "Domestic cat; small carnivorous mammal kept worldwide. ",
+   "url": "https://www.gbif.org/",
+   "source": "GBIF / Catalogue of Life (taxon identification) | CC BY 4.0 (GBIF-mediated data); taxon descriptors original | pair KL-18-0009"
+  },
+  {
+   "id": "KL-18-0010-OFF",
+   "title": "Ailuropoda melanoleuca",
+   "category": "Species",
+   "summary": "Giant panda; bear native to central China, bamboo specialist. ",
+   "url": "https://www.gbif.org/",
+   "source": "GBIF / Catalogue of Life (taxon identification) | CC BY 4.0 (GBIF-mediated data); taxon descriptors original | pair KL-18-0010"
+  },
+  {
+   "id": "KL-18-0011-OFF",
+   "title": "Danaus plexippus",
+   "category": "Species",
+   "summary": "Monarch butterfly; known for long-distance migration in North America. ",
+   "url": "https://www.gbif.org/",
+   "source": "GBIF / Catalogue of Life (taxon identification) | CC BY 4.0 (GBIF-mediated data); taxon descriptors original | pair KL-18-0011"
+  },
+  {
+   "id": "KL-18-0012-OFF",
+   "title": "Sequoiadendron giganteum",
+   "category": "Species",
+   "summary": "Giant sequoia; massive conifer of California's Sierra Nevada. ",
+   "url": "https://www.gbif.org/",
+   "source": "GBIF / Catalogue of Life (taxon identification) | CC BY 4.0 (GBIF-mediated data); taxon descriptors original | pair KL-18-0012"
+  },
+  {
+   "id": "KL-18-0013-OFF",
+   "title": "Carcharodon carcharias",
+   "category": "Species",
+   "summary": "Great white shark; large predatory shark of coastal oceans. ",
+   "url": "https://www.gbif.org/",
+   "source": "GBIF / Catalogue of Life (taxon identification) | CC BY 4.0 (GBIF-mediated data); taxon descriptors original | pair KL-18-0013"
+  },
+  {
+   "id": "KL-18-0014-OFF",
+   "title": "Chelonia mydas",
+   "category": "Species",
+   "summary": "Green sea turtle; herbivorous marine turtle of warm seas. ",
+   "url": "https://www.gbif.org/",
+   "source": "GBIF / Catalogue of Life (taxon identification) | CC BY 4.0 (GBIF-mediated data); taxon descriptors original | pair KL-18-0014"
+  },
+  {
+   "id": "KL-18-0015-OFF",
+   "title": "Pinus sylvestris",
+   "category": "Species",
+   "summary": "Scots pine; widely distributed conifer across Eurasia. ",
+   "url": "https://www.gbif.org/",
+   "source": "GBIF / Catalogue of Life (taxon identification) | CC BY 4.0 (GBIF-mediated data); taxon descriptors original | pair KL-18-0015"
+  },
+  {
+   "id": "KL-18-0016-OFF",
+   "title": "Octopus vulgaris",
+   "category": "Species",
+   "summary": "Common octopus; intelligent cephalopod of temperate and tropical seas. ",
+   "url": "https://www.gbif.org/",
+   "source": "GBIF / Catalogue of Life (taxon identification) | CC BY 4.0 (GBIF-mediated data); taxon descriptors original | pair KL-18-0016"
+  },
+  {
+   "id": "KL-15-0001-OFF",
+   "title": "ISO 8601",
+   "category": "Standards",
+   "summary": "Date and time representation format (metadata only; standard text not reproduced). ",
+   "url": "https://www.rfc-editor.org/",
+   "source": "Standards bodies / IETF RFCs (identification metadata only) | Metadata only; RFCs are freely available; ISO text is NOT reproduced (copyrighted/paywalled) | pair KL-15-0001"
+  },
+  {
+   "id": "KL-15-0002-OFF",
+   "title": "ISO 3166",
+   "category": "Standards",
+   "summary": "Country and subdivision codes (metadata only). ",
+   "url": "https://www.rfc-editor.org/",
+   "source": "Standards bodies / IETF RFCs (identification metadata only) | Metadata only; RFCs are freely available; ISO text is NOT reproduced (copyrighted/paywalled) | pair KL-15-0002"
+  },
+  {
+   "id": "KL-15-0003-OFF",
+   "title": "Unicode / UTF-8",
+   "category": "Standards",
+   "summary": "Character encoding standard; UTF-8 defined in RFC 3629, freely available. ",
+   "url": "https://www.rfc-editor.org/",
+   "source": "Standards bodies / IETF RFCs (identification metadata only) | Metadata only; RFCs are freely available; ISO text is NOT reproduced (copyrighted/paywalled) | pair KL-15-0003"
+  },
+  {
+   "id": "KL-15-0004-OFF",
+   "title": "HTTP — RFC 9110",
+   "category": "Standards",
+   "summary": "Hypertext Transfer Protocol semantics; IETF RFC, freely available. ",
+   "url": "https://www.rfc-editor.org/",
+   "source": "Standards bodies / IETF RFCs (identification metadata only) | Metadata only; RFCs are freely available; ISO text is NOT reproduced (copyrighted/paywalled) | pair KL-15-0004"
+  },
+  {
+   "id": "KL-15-0005-OFF",
+   "title": "HTML — WHATWG Living Standard",
+   "category": "Standards",
+   "summary": "Web page markup standard; freely available online. ",
+   "url": "https://www.rfc-editor.org/",
+   "source": "Standards bodies / IETF RFCs (identification metadata only) | Metadata only; RFCs are freely available; ISO text is NOT reproduced (copyrighted/paywalled) | pair KL-15-0005"
+  },
+  {
+   "id": "KL-15-0006-OFF",
+   "title": "JSON — RFC 8259",
+   "category": "Standards",
+   "summary": "JavaScript Object Notation data format; IETF RFC, freely available. ",
+   "url": "https://www.rfc-editor.org/",
+   "source": "Standards bodies / IETF RFCs (identification metadata only) | Metadata only; RFCs are freely available; ISO text is NOT reproduced (copyrighted/paywalled) | pair KL-15-0006"
+  },
+  {
+   "id": "KL-15-0007-OFF",
+   "title": "SI Brochure (BIPM)",
+   "category": "Standards",
+   "summary": "Definitions of SI units; freely available from BIPM. ",
+   "url": "https://www.rfc-editor.org/",
+   "source": "Standards bodies / IETF RFCs (identification metadata only) | Metadata only; RFCs are freely available; ISO text is NOT reproduced (copyrighted/paywalled) | pair KL-15-0007"
+  },
+  {
+   "id": "KL-15-0008-OFF",
+   "title": "DOI System",
+   "category": "Standards",
+   "summary": "Digital Object Identifier system for persistent identification of works. ",
+   "url": "https://www.rfc-editor.org/",
+   "source": "Standards bodies / IETF RFCs (identification metadata only) | Metadata only; RFCs are freely available; ISO text is NOT reproduced (copyrighted/paywalled) | pair KL-15-0008"
+  },
+  {
+   "id": "KL-15-0009-OFF",
+   "title": "ISBN",
+   "category": "Standards",
+   "summary": "International Standard Book Number for identifying book editions. ",
+   "url": "https://www.rfc-editor.org/",
+   "source": "Standards bodies / IETF RFCs (identification metadata only) | Metadata only; RFCs are freely available; ISO text is NOT reproduced (copyrighted/paywalled) | pair KL-15-0009"
+  },
+  {
+   "id": "KL-15-0010-OFF",
+   "title": "ISSN",
+   "category": "Standards",
+   "summary": "International Standard Serial Number for identifying serials. ",
+   "url": "https://www.rfc-editor.org/",
+   "source": "Standards bodies / IETF RFCs (identification metadata only) | Metadata only; RFCs are freely available; ISO text is NOT reproduced (copyrighted/paywalled) | pair KL-15-0010"
+  },
+  {
+   "id": "KL-15-0011-OFF",
+   "title": "ORCID",
+   "category": "Standards",
+   "summary": "Persistent identifiers for researchers and contributors. ",
+   "url": "https://www.rfc-editor.org/",
+   "source": "Standards bodies / IETF RFCs (identification metadata only) | Metadata only; RFCs are freely available; ISO text is NOT reproduced (copyrighted/paywalled) | pair KL-15-0011"
+  },
+  {
+   "id": "KL-15-0012-OFF",
+   "title": "Dublin Core",
+   "category": "Standards",
+   "summary": "Metadata element set for describing resources (DCMI). ",
+   "url": "https://www.rfc-editor.org/",
+   "source": "Standards bodies / IETF RFCs (identification metadata only) | Metadata only; RFCs are freely available; ISO text is NOT reproduced (copyrighted/paywalled) | pair KL-15-0012"
+  },
+  {
+   "id": "KL-15-0013-OFF",
+   "title": "WCAG",
+   "category": "Standards",
+   "summary": "Web Content Accessibility Guidelines (W3C), freely available. ",
+   "url": "https://www.rfc-editor.org/",
+   "source": "Standards bodies / IETF RFCs (identification metadata only) | Metadata only; RFCs are freely available; ISO text is NOT reproduced (copyrighted/paywalled) | pair KL-15-0013"
+  },
+  {
+   "id": "KL-15-0014-OFF",
+   "title": "PDF — ISO 32000",
+   "category": "Standards",
+   "summary": "Portable Document Format specification (metadata only; text not reproduced). ",
+   "url": "https://www.rfc-editor.org/",
+   "source": "Standards bodies / IETF RFCs (identification metadata only) | Metadata only; RFCs are freely available; ISO text is NOT reproduced (copyrighted/paywalled) | pair KL-15-0014"
+  },
+  {
+   "id": "KL-15-0015-OFF",
+   "title": "CSV — RFC 4180",
+   "category": "Standards",
+   "summary": "Common format for comma-separated values; IETF RFC, freely available. ",
+   "url": "https://www.rfc-editor.org/",
+   "source": "Standards bodies / IETF RFCs (identification metadata only) | Metadata only; RFCs are freely available; ISO text is NOT reproduced (copyrighted/paywalled) | pair KL-15-0015"
+  },
+  {
+   "id": "KL-15-0016-OFF",
+   "title": "URI — RFC 3986",
+   "category": "Standards",
+   "summary": "Uniform Resource Identifier generic syntax; IETF RFC, freely available. ",
+   "url": "https://www.rfc-editor.org/",
+   "source": "Standards bodies / IETF RFCs (identification metadata only) | Metadata only; RFCs are freely available; ISO text is NOT reproduced (copyrighted/paywalled) | pair KL-15-0016"
+  },
+  {
+   "id": "KL-03-0001-OFF",
+   "title": "big",
+   "category": "Thesaurus",
+   "summary": "large, huge, vast, immense, enormous, grand ",
+   "url": "https://www.gutenberg.org/",
+   "source": "Roget's Thesaurus (public domain) / WordNet | Public domain (Roget 1911) / WordNet license; synonym sets here are original groupings | pair KL-03-0001"
+  },
+  {
+   "id": "KL-03-0002-OFF",
+   "title": "fast",
+   "category": "Thesaurus",
+   "summary": "quick, rapid, swift, speedy, brisk, hasty ",
+   "url": "https://www.gutenberg.org/",
+   "source": "Roget's Thesaurus (public domain) / WordNet | Public domain (Roget 1911) / WordNet license; synonym sets here are original groupings | pair KL-03-0002"
+  },
+  {
+   "id": "KL-03-0003-OFF",
+   "title": "happy",
+   "category": "Thesaurus",
+   "summary": "glad, joyful, cheerful, content, delighted, merry ",
+   "url": "https://www.gutenberg.org/",
+   "source": "Roget's Thesaurus (public domain) / WordNet | Public domain (Roget 1911) / WordNet license; synonym sets here are original groupings | pair KL-03-0003"
+  },
+  {
+   "id": "KL-03-0004-OFF",
+   "title": "smart",
+   "category": "Thesaurus",
+   "summary": "clever, bright, intelligent, sharp, astute, wise ",
+   "url": "https://www.gutenberg.org/",
+   "source": "Roget's Thesaurus (public domain) / WordNet | Public domain (Roget 1911) / WordNet license; synonym sets here are original groupings | pair KL-03-0004"
+  },
+  {
+   "id": "KL-03-0005-OFF",
+   "title": "build",
+   "category": "Thesaurus",
+   "summary": "construct, assemble, erect, create, make, form ",
+   "url": "https://www.gutenberg.org/",
+   "source": "Roget's Thesaurus (public domain) / WordNet | Public domain (Roget 1911) / WordNet license; synonym sets here are original groupings | pair KL-03-0005"
+  },
+  {
+   "id": "KL-03-0006-OFF",
+   "title": "search",
+   "category": "Thesaurus",
+   "summary": "seek, hunt, explore, scan, investigate, look for ",
+   "url": "https://www.gutenberg.org/",
+   "source": "Roget's Thesaurus (public domain) / WordNet | Public domain (Roget 1911) / WordNet license; synonym sets here are original groupings | pair KL-03-0006"
+  },
+  {
+   "id": "KL-03-0007-OFF",
+   "title": "record (noun)",
+   "category": "Thesaurus",
+   "summary": "account, log, register, file, chronicle, archive ",
+   "url": "https://www.gutenberg.org/",
+   "source": "Roget's Thesaurus (public domain) / WordNet | Public domain (Roget 1911) / WordNet license; synonym sets here are original groupings | pair KL-03-0007"
+  },
+  {
+   "id": "KL-03-0008-OFF",
+   "title": "library",
+   "category": "Thesaurus",
+   "summary": "collection, archive, repository, athenaeum, stacks ",
+   "url": "https://www.gutenberg.org/",
+   "source": "Roget's Thesaurus (public domain) / WordNet | Public domain (Roget 1911) / WordNet license; synonym sets here are original groupings | pair KL-03-0008"
+  },
+  {
+   "id": "KL-03-0009-OFF",
+   "title": "begin",
+   "category": "Thesaurus",
+   "summary": "start, commence, launch, initiate, open, originate ",
+   "url": "https://www.gutenberg.org/",
+   "source": "Roget's Thesaurus (public domain) / WordNet | Public domain (Roget 1911) / WordNet license; synonym sets here are original groupings | pair KL-03-0009"
+  },
+  {
+   "id": "KL-03-0010-OFF",
+   "title": "end",
+   "category": "Thesaurus",
+   "summary": "finish, close, conclude, complete, terminate, final ",
+   "url": "https://www.gutenberg.org/",
+   "source": "Roget's Thesaurus (public domain) / WordNet | Public domain (Roget 1911) / WordNet license; synonym sets here are original groupings | pair KL-03-0010"
+  },
+  {
+   "id": "KL-03-0011-OFF",
+   "title": "strong",
+   "category": "Thesaurus",
+   "summary": "sturdy, robust, powerful, tough, solid, mighty ",
+   "url": "https://www.gutenberg.org/",
+   "source": "Roget's Thesaurus (public domain) / WordNet | Public domain (Roget 1911) / WordNet license; synonym sets here are original groupings | pair KL-03-0011"
+  },
+  {
+   "id": "KL-03-0012-OFF",
+   "title": "calm",
+   "category": "Thesaurus",
+   "summary": "peaceful, serene, tranquil, composed, still, quiet ",
+   "url": "https://www.gutenberg.org/",
+   "source": "Roget's Thesaurus (public domain) / WordNet | Public domain (Roget 1911) / WordNet license; synonym sets here are original groupings | pair KL-03-0012"
+  },
+  {
+   "id": "KL-03-0013-OFF",
+   "title": "bright",
+   "category": "Thesaurus",
+   "summary": "vivid, radiant, brilliant, luminous, shining, clear ",
+   "url": "https://www.gutenberg.org/",
+   "source": "Roget's Thesaurus (public domain) / WordNet | Public domain (Roget 1911) / WordNet license; synonym sets here are original groupings | pair KL-03-0013"
+  },
+  {
+   "id": "KL-03-0014-OFF",
+   "title": "quick decision",
+   "category": "Thesaurus",
+   "summary": "prompt choice, snap judgment, swift call, instant verdict ",
+   "url": "https://www.gutenberg.org/",
+   "source": "Roget's Thesaurus (public domain) / WordNet | Public domain (Roget 1911) / WordNet license; synonym sets here are original groupings | pair KL-03-0014"
+  },
+  {
+   "id": "KL-03-0015-OFF",
+   "title": "knowledge",
+   "category": "Thesaurus",
+   "summary": "learning, wisdom, understanding, scholarship, erudition ",
+   "url": "https://www.gutenberg.org/",
+   "source": "Roget's Thesaurus (public domain) / WordNet | Public domain (Roget 1911) / WordNet license; synonym sets here are original groupings | pair KL-03-0015"
+  },
+  {
+   "id": "KL-03-0016-OFF",
+   "title": "free",
+   "category": "Thesaurus",
+   "summary": "open, unrestricted, independent, liberated, complimentary (no cost) ",
+   "url": "https://www.gutenberg.org/",
+   "source": "Roget's Thesaurus (public domain) / WordNet | Public domain (Roget 1911) / WordNet license; synonym sets here are original groupings | pair KL-03-0016"
+  },
+  {
+   "id": "KL-10-0001-OFF",
+   "title": "Printing Press (c.1440)",
+   "category": "Timeline & History",
+   "summary": "Johannes Gutenberg's movable-type press spreads book production in Europe. ",
+   "url": "https://en.wikipedia.org/",
+   "source": "Public historical record / Wikipedia (event identification) | CC BY-SA 4.0 (source); event descriptors original | pair KL-10-0001"
+  },
+  {
+   "id": "KL-10-0002-OFF",
+   "title": "Fall of Constantinople (1453)",
+   "category": "Timeline & History",
+   "summary": "Ottoman capture of Constantinople ends the Byzantine Empire. ",
+   "url": "https://en.wikipedia.org/",
+   "source": "Public historical record / Wikipedia (event identification) | CC BY-SA 4.0 (source); event descriptors original | pair KL-10-0002"
+  },
+  {
+   "id": "KL-10-0003-OFF",
+   "title": "Declaration of Independence (1776)",
+   "category": "Timeline & History",
+   "summary": "Thirteen American colonies declare independence from Britain on July 4. ",
+   "url": "https://en.wikipedia.org/",
+   "source": "Public historical record / Wikipedia (event identification) | CC BY-SA 4.0 (source); event descriptors original | pair KL-10-0003"
+  },
+  {
+   "id": "KL-10-0004-OFF",
+   "title": "French Revolution Begins (1789)",
+   "category": "Timeline & History",
+   "summary": "Storming of the Bastille and upheaval reshaping French society. ",
+   "url": "https://en.wikipedia.org/",
+   "source": "Public historical record / Wikipedia (event identification) | CC BY-SA 4.0 (source); event descriptors original | pair KL-10-0004"
+  },
+  {
+   "id": "KL-10-0005-OFF",
+   "title": "Abolition of Slavery in the US (1865)",
+   "category": "Timeline & History",
+   "summary": "Thirteenth Amendment abolishes slavery in the United States. ",
+   "url": "https://en.wikipedia.org/",
+   "source": "Public historical record / Wikipedia (event identification) | CC BY-SA 4.0 (source); event descriptors original | pair KL-10-0005"
+  },
+  {
+   "id": "KL-10-0006-OFF",
+   "title": "First Powered Flight (1903)",
+   "category": "Timeline & History",
+   "summary": "Wright brothers' first sustained powered airplane flights at Kitty Hawk. ",
+   "url": "https://en.wikipedia.org/",
+   "source": "Public historical record / Wikipedia (event identification) | CC BY-SA 4.0 (source); event descriptors original | pair KL-10-0006"
+  },
+  {
+   "id": "KL-10-0007-OFF",
+   "title": "World War I (1914-1918)",
+   "category": "Timeline & History",
+   "summary": "Global conflict centered in Europe, ending with armistice in 1918. ",
+   "url": "https://en.wikipedia.org/",
+   "source": "Public historical record / Wikipedia (event identification) | CC BY-SA 4.0 (source); event descriptors original | pair KL-10-0007"
+  },
+  {
+   "id": "KL-10-0008-OFF",
+   "title": "World War II (1939-1945)",
+   "category": "Timeline & History",
+   "summary": "Global conflict ending in 1945 with the defeat of the Axis powers. ",
+   "url": "https://en.wikipedia.org/",
+   "source": "Public historical record / Wikipedia (event identification) | CC BY-SA 4.0 (source); event descriptors original | pair KL-10-0008"
+  },
+  {
+   "id": "KL-10-0009-OFF",
+   "title": "United Nations Founded (1945)",
+   "category": "Timeline & History",
+   "summary": "UN Charter signed in San Francisco to promote peace and cooperation. ",
+   "url": "https://en.wikipedia.org/",
+   "source": "Public historical record / Wikipedia (event identification) | CC BY-SA 4.0 (source); event descriptors original | pair KL-10-0009"
+  },
+  {
+   "id": "KL-10-0010-OFF",
+   "title": "Moon Landing (1969)",
+   "category": "Timeline & History",
+   "summary": "Apollo 11 lands humans on the Moon on July 20, 1969. ",
+   "url": "https://en.wikipedia.org/",
+   "source": "Public historical record / Wikipedia (event identification) | CC BY-SA 4.0 (source); event descriptors original | pair KL-10-0010"
+  },
+  {
+   "id": "KL-10-0011-OFF",
+   "title": "World Wide Web (1989)",
+   "category": "Timeline & History",
+   "summary": "Tim Berners-Lee proposes the Web at CERN; first website follows in 1991. ",
+   "url": "https://en.wikipedia.org/",
+   "source": "Public historical record / Wikipedia (event identification) | CC BY-SA 4.0 (source); event descriptors original | pair KL-10-0011"
+  },
+  {
+   "id": "KL-10-0012-OFF",
+   "title": "Fall of the Berlin Wall (1989)",
+   "category": "Timeline & History",
+   "summary": "Wall dividing Berlin falls on November 9, 1989, symbolizing Cold War's end. ",
+   "url": "https://en.wikipedia.org/",
+   "source": "Public historical record / Wikipedia (event identification) | CC BY-SA 4.0 (source); event descriptors original | pair KL-10-0012"
+  },
+  {
+   "id": "KL-10-0013-OFF",
+   "title": "Human Genome Project Completed (2003)",
+   "category": "Timeline & History",
+   "summary": "International project announces completion of human genome sequencing. ",
+   "url": "https://en.wikipedia.org/",
+   "source": "Public historical record / Wikipedia (event identification) | CC BY-SA 4.0 (source); event descriptors original | pair KL-10-0013"
+  },
+  {
+   "id": "KL-10-0014-OFF",
+   "title": "First iPhone Released (2007)",
+   "category": "Timeline & History",
+   "summary": "Apple releases the iPhone, popularizing the modern smartphone era. ",
+   "url": "https://en.wikipedia.org/",
+   "source": "Public historical record / Wikipedia (event identification) | CC BY-SA 4.0 (source); event descriptors original | pair KL-10-0014"
+  },
+  {
+   "id": "KL-10-0015-OFF",
+   "title": "Paris Agreement (2015)",
+   "category": "Timeline & History",
+   "summary": "International climate agreement adopted to limit global warming. ",
+   "url": "https://en.wikipedia.org/",
+   "source": "Public historical record / Wikipedia (event identification) | CC BY-SA 4.0 (source); event descriptors original | pair KL-10-0015"
+  },
+  {
+   "id": "KL-10-0016-OFF",
+   "title": "COVID-19 Pandemic Declared (2020)",
+   "category": "Timeline & History",
+   "summary": "WHO characterizes COVID-19 as a pandemic in March 2020. ",
+   "url": "https://en.wikipedia.org/",
+   "source": "Public historical record / Wikipedia (event identification) | CC BY-SA 4.0 (source); event descriptors original | pair KL-10-0016"
+  },
+  {
+   "id": "KL-08-0001-OFF",
+   "title": "Metre (m)",
+   "category": "Units",
+   "summary": "SI base unit of length. ",
+   "url": "https://www.bipm.org/en/publications/si-brochure",
+   "source": "SI Brochure (BIPM) — unit definitions | Public reference (BIPM); definitions summarized originally | pair KL-08-0001"
+  },
+  {
+   "id": "KL-08-0002-OFF",
+   "title": "Kilogram (kg)",
+   "category": "Units",
+   "summary": "SI base unit of mass. ",
+   "url": "https://www.bipm.org/en/publications/si-brochure",
+   "source": "SI Brochure (BIPM) — unit definitions | Public reference (BIPM); definitions summarized originally | pair KL-08-0002"
+  },
+  {
+   "id": "KL-08-0003-OFF",
+   "title": "Second (s)",
+   "category": "Units",
+   "summary": "SI base unit of time. ",
+   "url": "https://www.bipm.org/en/publications/si-brochure",
+   "source": "SI Brochure (BIPM) — unit definitions | Public reference (BIPM); definitions summarized originally | pair KL-08-0003"
+  },
+  {
+   "id": "KL-08-0004-OFF",
+   "title": "Ampere (A)",
+   "category": "Units",
+   "summary": "SI base unit of electric current. ",
+   "url": "https://www.bipm.org/en/publications/si-brochure",
+   "source": "SI Brochure (BIPM) — unit definitions | Public reference (BIPM); definitions summarized originally | pair KL-08-0004"
+  },
+  {
+   "id": "KL-08-0005-OFF",
+   "title": "Kelvin (K)",
+   "category": "Units",
+   "summary": "SI base unit of thermodynamic temperature. ",
+   "url": "https://www.bipm.org/en/publications/si-brochure",
+   "source": "SI Brochure (BIPM) — unit definitions | Public reference (BIPM); definitions summarized originally | pair KL-08-0005"
+  },
+  {
+   "id": "KL-08-0006-OFF",
+   "title": "Mole (mol)",
+   "category": "Units",
+   "summary": "SI base unit of amount of substance. ",
+   "url": "https://www.bipm.org/en/publications/si-brochure",
+   "source": "SI Brochure (BIPM) — unit definitions | Public reference (BIPM); definitions summarized originally | pair KL-08-0006"
+  },
+  {
+   "id": "KL-08-0007-OFF",
+   "title": "Candela (cd)",
+   "category": "Units",
+   "summary": "SI base unit of luminous intensity. ",
+   "url": "https://www.bipm.org/en/publications/si-brochure",
+   "source": "SI Brochure (BIPM) — unit definitions | Public reference (BIPM); definitions summarized originally | pair KL-08-0007"
+  },
+  {
+   "id": "KL-08-0008-OFF",
+   "title": "Hertz (Hz)",
+   "category": "Units",
+   "summary": "SI derived unit of frequency: one cycle per second. ",
+   "url": "https://www.bipm.org/en/publications/si-brochure",
+   "source": "SI Brochure (BIPM) — unit definitions | Public reference (BIPM); definitions summarized originally | pair KL-08-0008"
+  },
+  {
+   "id": "KL-08-0009-OFF",
+   "title": "Newton (N)",
+   "category": "Units",
+   "summary": "SI derived unit of force: kg m s^-2. ",
+   "url": "https://www.bipm.org/en/publications/si-brochure",
+   "source": "SI Brochure (BIPM) — unit definitions | Public reference (BIPM); definitions summarized originally | pair KL-08-0009"
+  },
+  {
+   "id": "KL-08-0010-OFF",
+   "title": "Joule (J)",
+   "category": "Units",
+   "summary": "SI derived unit of energy: N m. ",
+   "url": "https://www.bipm.org/en/publications/si-brochure",
+   "source": "SI Brochure (BIPM) — unit definitions | Public reference (BIPM); definitions summarized originally | pair KL-08-0010"
+  },
+  {
+   "id": "KL-08-0011-OFF",
+   "title": "Watt (W)",
+   "category": "Units",
+   "summary": "SI derived unit of power: J/s. ",
+   "url": "https://www.bipm.org/en/publications/si-brochure",
+   "source": "SI Brochure (BIPM) — unit definitions | Public reference (BIPM); definitions summarized originally | pair KL-08-0011"
+  },
+  {
+   "id": "KL-08-0012-OFF",
+   "title": "Pascal (Pa)",
+   "category": "Units",
+   "summary": "SI derived unit of pressure: N/m^2. ",
+   "url": "https://www.bipm.org/en/publications/si-brochure",
+   "source": "SI Brochure (BIPM) — unit definitions | Public reference (BIPM); definitions summarized originally | pair KL-08-0012"
+  },
+  {
+   "id": "KL-08-0013-OFF",
+   "title": "Volt (V)",
+   "category": "Units",
+   "summary": "SI derived unit of electric potential. ",
+   "url": "https://www.bipm.org/en/publications/si-brochure",
+   "source": "SI Brochure (BIPM) — unit definitions | Public reference (BIPM); definitions summarized originally | pair KL-08-0013"
+  },
+  {
+   "id": "KL-08-0014-OFF",
+   "title": "Ohm",
+   "category": "Units",
+   "summary": "SI derived unit of electrical resistance. ",
+   "url": "https://www.bipm.org/en/publications/si-brochure",
+   "source": "SI Brochure (BIPM) — unit definitions | Public reference (BIPM); definitions summarized originally | pair KL-08-0014"
+  },
+  {
+   "id": "KL-08-0015-OFF",
+   "title": "Litre (L)",
+   "category": "Units",
+   "summary": "Unit of volume: 0.001 cubic metres. ",
+   "url": "https://www.bipm.org/en/publications/si-brochure",
+   "source": "SI Brochure (BIPM) — unit definitions | Public reference (BIPM); definitions summarized originally | pair KL-08-0015"
+  },
+  {
+   "id": "KL-08-0016-OFF",
+   "title": "Byte (B)",
+   "category": "Units",
+   "summary": "Unit of digital information: 8 bits. ",
+   "url": "https://www.bipm.org/en/publications/si-brochure",
+   "source": "SI Brochure (BIPM) — unit definitions | Public reference (BIPM); definitions summarized originally | pair KL-08-0016"
+  }
+ ]
+}

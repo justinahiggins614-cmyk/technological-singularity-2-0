@@ -1,0 +1,121 @@
+{
+ "name": "AI Additions — Tool Calling In-Page Database (normal)",
+ "author": "Anonymous of Peace",
+ "free": "Free to use. No payment needed.",
+ "updated": "2026-12-28",
+ "honest": "Local/static pieces run now on Pages. Embeddings are hashing/TF-IDF, NOT neural. Tool planner is rule-based, NOT an LLM. Vision is metadata/pixel stats, NO recognition/OCR. Cloud backend is code-ready, NOT deployed (owner token tap owed); no key in any page. Expandable: append records, never reduce. Local/static DB AI runs now; cloud database AI NOT deployed.",
+ "database": "ai-add-tool-calling-in-page",
+ "edition": "public",
+ "form": "normal",
+ "expandable": true,
+ "generator": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/ai-additions/generator.html",
+ "generator_note": "Generator is an independent linked thing (own normal+2.0+phone+database forms), not buried in this database.",
+ "section": "ai-additions",
+ "group": "tool-calling-in-page",
+ "records": [
+  {
+   "id": "mod-tool-calling",
+   "title": "Tool Calling In-Page",
+   "category": "module",
+   "summary": "12-tool registry, rule-based planner, executed trace. Honest limit: planner is not an LLM Path: core/tools.js",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/ai-additions/",
+   "source": "AI Additions 2026-12-28 package record, stored"
+  },
+  {
+   "id": "tool-calculator",
+   "title": "calculator",
+   "category": "tool",
+   "summary": "Local tool executed in-page by the rule-based planner (labeled not-LLM). Honest limit: local/static; cloud not deployed Path: ",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/ai-additions/",
+   "source": "AI Additions 2026-12-28 package record, stored"
+  },
+  {
+   "id": "tool-word_count",
+   "title": "word_count",
+   "category": "tool",
+   "summary": "Local tool executed in-page by the rule-based planner (labeled not-LLM). Honest limit: local/static; cloud not deployed Path: ",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/ai-additions/",
+   "source": "AI Additions 2026-12-28 package record, stored"
+  },
+  {
+   "id": "tool-summarize_extract",
+   "title": "summarize_extract",
+   "category": "tool",
+   "summary": "Local tool executed in-page by the rule-based planner (labeled not-LLM). Honest limit: local/static; cloud not deployed Path: ",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/ai-additions/",
+   "source": "AI Additions 2026-12-28 package record, stored"
+  },
+  {
+   "id": "tool-hash_text",
+   "title": "hash_text",
+   "category": "tool",
+   "summary": "Local tool executed in-page by the rule-based planner (labeled not-LLM). Honest limit: local/static; cloud not deployed Path: ",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/ai-additions/",
+   "source": "AI Additions 2026-12-28 package record, stored"
+  },
+  {
+   "id": "tool-slugify",
+   "title": "slugify",
+   "category": "tool",
+   "summary": "Local tool executed in-page by the rule-based planner (labeled not-LLM). Honest limit: local/static; cloud not deployed Path: ",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/ai-additions/",
+   "source": "AI Additions 2026-12-28 package record, stored"
+  },
+  {
+   "id": "tool-unit_convert",
+   "title": "unit_convert",
+   "category": "tool",
+   "summary": "Local tool executed in-page by the rule-based planner (labeled not-LLM). Honest limit: local/static; cloud not deployed Path: ",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/ai-additions/",
+   "source": "AI Additions 2026-12-28 package record, stored"
+  },
+  {
+   "id": "tool-date_diff",
+   "title": "date_diff",
+   "category": "tool",
+   "summary": "Local tool executed in-page by the rule-based planner (labeled not-LLM). Honest limit: local/static; cloud not deployed Path: ",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/ai-additions/",
+   "source": "AI Additions 2026-12-28 package record, stored"
+  },
+  {
+   "id": "tool-json_format",
+   "title": "json_format",
+   "category": "tool",
+   "summary": "Local tool executed in-page by the rule-based planner (labeled not-LLM). Honest limit: local/static; cloud not deployed Path: ",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/ai-additions/",
+   "source": "AI Additions 2026-12-28 package record, stored"
+  },
+  {
+   "id": "tool-checklist_make",
+   "title": "checklist_make",
+   "category": "tool",
+   "summary": "Local tool executed in-page by the rule-based planner (labeled not-LLM). Honest limit: local/static; cloud not deployed Path: ",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/ai-additions/",
+   "source": "AI Additions 2026-12-28 package record, stored"
+  },
+  {
+   "id": "tool-search_corpus",
+   "title": "search_corpus",
+   "category": "tool",
+   "summary": "Local tool executed in-page by the rule-based planner (labeled not-LLM). Honest limit: local/static; cloud not deployed Path: ",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/ai-additions/",
+   "source": "AI Additions 2026-12-28 package record, stored"
+  },
+  {
+   "id": "tool-memory_store",
+   "title": "memory_store",
+   "category": "tool",
+   "summary": "Local tool executed in-page by the rule-based planner (labeled not-LLM). Honest limit: local/static; cloud not deployed Path: ",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/ai-additions/",
+   "source": "AI Additions 2026-12-28 package record, stored"
+  },
+  {
+   "id": "tool-memory_pull",
+   "title": "memory_pull",
+   "category": "tool",
+   "summary": "Local tool executed in-page by the rule-based planner (labeled not-LLM). Honest limit: local/static; cloud not deployed Path: ",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/ai-additions/",
+   "source": "AI Additions 2026-12-28 package record, stored"
+  }
+ ]
+}

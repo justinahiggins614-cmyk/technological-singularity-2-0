@@ -1,0 +1,97 @@
+{
+ "name": "Civilization Future Tech — Civilization IV · Comms Signature Database (normal)",
+ "author": "Anonymous of Peace",
+ "free": "Free to use. No payment needed.",
+ "updated": "2026-12-28",
+ "honest": "SPECULATIVE design studies, GENERATED from 110 hand-written field concepts scaled across civs — not harvested fact, not proven buildable. Kardashev III is the classic scale; IV/V are proposed extensions. No weapons/defense-defeat/pathogen/toxin/explosive/ballistics/gene-drive content. Expandable: append records, never reduce. Local/static DB AI runs now; cloud database AI NOT deployed.",
+ "database": "civ-civilization-iv-comms-signature",
+ "edition": "signature",
+ "form": "normal",
+ "expandable": true,
+ "generator": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/civ-future-tech/generator.html",
+ "generator_note": "Generator is an independent linked thing (own normal+2.0+phone+database forms), not buried in this database.",
+ "section": "civ-future-tech",
+ "group": "civilization-iv-comms",
+ "records": [
+  {
+   "id": "CIV4-COMMS-01",
+   "title": "Interstellar Delay-Tolerant Networks — Civilization IV (Universal / supercluster)",
+   "category": "Civilization IV · Comms",
+   "summary": "At Civilization IV scale (Universal / supercluster, observable-universe / supercluster (10^9+ light-years)), store-and-forward messaging across light-years. Sized for 10^24+ sophonts / habitats (speculative) with an order-of-magnitude power context of 1e+46 W (Proposed Type IV extension (universal energy scale; NOT part of Kardashev's original I-III)). Problems: Latency years; no conversation in real time; Scale problem: coordination across observable-universe / supercluster (10^9+ light-years) — light-speed delay forbids real-time central control.; Evidence problem: no observed example exists; every number here is a model assumption, not a measurement.; Safety/governance problem: failure or misuse at this scale harms many people; bounded design, audit, and shutdown are required. Solve attempts: simulator; calculator; spec; replacement Worked example: {'demand': 1e+34, 'unit': 'bits/s', 'efficiency': 0.43, 'required_capacity': 2.325581395348837e+34, 'waste_or_loss': 1.325581395348837e+34, 'note': 'Illustrative arithmetic only. Demand = field base x civ scale factor (x10^10 per civ step in this model) x index. Not a measurement or forecast.'}",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/civ-future-tech/",
+   "source": "Speculative design study, GENERATED. SPECULATIVE / DESIGN STUDY. Extension used in later literature. No evidence such a civilization exists or is physically reachable. Kardashev framing is an energy-scale thought experiment, not evidence."
+  },
+  {
+   "id": "CIV4-COMMS-02",
+   "title": "Quantum Communication Links — Civilization IV (Universal / supercluster)",
+   "category": "Civilization IV · Comms",
+   "summary": "At Civilization IV scale (Universal / supercluster, observable-universe / supercluster (10^9+ light-years)), entanglement-assisted secure comms (no FTL signalling). Sized for 10^24+ sophonts / habitats (speculative) with an order-of-magnitude power context of 1e+46 W (Proposed Type IV extension (universal energy scale; NOT part of Kardashev's original I-III)). Problems: Repeater distance, fidelity; Scale problem: coordination across observable-universe / supercluster (10^9+ light-years) — light-speed delay forbids real-time central control.; Evidence problem: no observed example exists; every number here is a model assumption, not a measurement.; Safety/governance problem: failure or misuse at this scale harms many people; bounded design, audit, and shutdown are required. Solve attempts: simulator; calculator; spec; replacement Worked example: {'demand': 2e+34, 'unit': 'bits/s', 'efficiency': 0.48, 'required_capacity': 4.1666666666666665e+34, 'waste_or_loss': 2.1666666666666664e+34, 'note': 'Illustrative arithmetic only. Demand = field base x civ scale factor (x10^10 per civ step in this model) x index. Not a measurement or forecast.'}",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/civ-future-tech/",
+   "source": "Speculative design study, GENERATED. SPECULATIVE / DESIGN STUDY. Extension used in later literature. No evidence such a civilization exists or is physically reachable. Kardashev framing is an energy-scale thought experiment, not evidence."
+  },
+  {
+   "id": "CIV4-COMMS-03",
+   "title": "Neutrino / Gravitational Messengers — Civilization IV (Universal / supercluster)",
+   "category": "Civilization IV · Comms",
+   "summary": "At Civilization IV scale (Universal / supercluster, observable-universe / supercluster (10^9+ light-years)), messengers that pass through matter. Sized for 10^24+ sophonts / habitats (speculative) with an order-of-magnitude power context of 1e+46 W (Proposed Type IV extension (universal energy scale; NOT part of Kardashev's original I-III)). Problems: Detection is extremely hard; Scale problem: coordination across observable-universe / supercluster (10^9+ light-years) — light-speed delay forbids real-time central control.; Evidence problem: no observed example exists; every number here is a model assumption, not a measurement.; Safety/governance problem: failure or misuse at this scale harms many people; bounded design, audit, and shutdown are required. Solve attempts: simulator; calculator; spec; replacement Worked example: {'demand': 2.9999999999999997e+34, 'unit': 'bits/s', 'efficiency': 0.53, 'required_capacity': 5.660377358490565e+34, 'waste_or_loss': 2.6603773584905657e+34, 'note': 'Illustrative arithmetic only. Demand = field base x civ scale factor (x10^10 per civ step in this model) x index. Not a measurement or forecast.'}",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/civ-future-tech/",
+   "source": "Speculative design study, GENERATED. SPECULATIVE / DESIGN STUDY. Extension used in later literature. No evidence such a civilization exists or is physically reachable. Kardashev framing is an energy-scale thought experiment, not evidence."
+  },
+  {
+   "id": "CIV4-COMMS-04",
+   "title": "Universal Language & Protocol Stack — Civilization IV (Universal / supercluster)",
+   "category": "Civilization IV · Comms",
+   "summary": "At Civilization IV scale (Universal / supercluster, observable-universe / supercluster (10^9+ light-years)), protocols readable after millennia. Sized for 10^24+ sophonts / habitats (speculative) with an order-of-magnitude power context of 1e+46 W (Proposed Type IV extension (universal energy scale; NOT part of Kardashev's original I-III)). Problems: Format rot, semantic drift; Scale problem: coordination across observable-universe / supercluster (10^9+ light-years) — light-speed delay forbids real-time central control.; Evidence problem: no observed example exists; every number here is a model assumption, not a measurement.; Safety/governance problem: failure or misuse at this scale harms many people; bounded design, audit, and shutdown are required. Solve attempts: simulator; calculator; spec; replacement Worked example: {'demand': 4e+34, 'unit': 'bits/s', 'efficiency': 0.58, 'required_capacity': 6.896551724137931e+34, 'waste_or_loss': 2.896551724137931e+34, 'note': 'Illustrative arithmetic only. Demand = field base x civ scale factor (x10^10 per civ step in this model) x index. Not a measurement or forecast.'}",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/civ-future-tech/",
+   "source": "Speculative design study, GENERATED. SPECULATIVE / DESIGN STUDY. Extension used in later literature. No evidence such a civilization exists or is physically reachable. Kardashev framing is an energy-scale thought experiment, not evidence."
+  },
+  {
+   "id": "CIV4-COMMS-05",
+   "title": "Civilization Broadcast Archives — Civilization IV (Universal / supercluster)",
+   "category": "Civilization IV · Comms",
+   "summary": "At Civilization IV scale (Universal / supercluster, observable-universe / supercluster (10^9+ light-years)), beacons carrying culture/science to future. Sized for 10^24+ sophonts / habitats (speculative) with an order-of-magnitude power context of 1e+46 W (Proposed Type IV extension (universal energy scale; NOT part of Kardashev's original I-III)). Problems: Power, pointing, who listens; Scale problem: coordination across observable-universe / supercluster (10^9+ light-years) — light-speed delay forbids real-time central control.; Evidence problem: no observed example exists; every number here is a model assumption, not a measurement.; Safety/governance problem: failure or misuse at this scale harms many people; bounded design, audit, and shutdown are required. Solve attempts: simulator; calculator; spec; replacement Worked example: {'demand': 5e+34, 'unit': 'bits/s', 'efficiency': 0.63, 'required_capacity': 7.936507936507936e+34, 'waste_or_loss': 2.936507936507936e+34, 'note': 'Illustrative arithmetic only. Demand = field base x civ scale factor (x10^10 per civ step in this model) x index. Not a measurement or forecast.'}",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/civ-future-tech/",
+   "source": "Speculative design study, GENERATED. SPECULATIVE / DESIGN STUDY. Extension used in later literature. No evidence such a civilization exists or is physically reachable. Kardashev framing is an energy-scale thought experiment, not evidence."
+  },
+  {
+   "id": "CIV4-COMMS-06",
+   "title": "Privacy-Preserving Public Networks — Civilization IV (Universal / supercluster)",
+   "category": "Civilization IV · Comms",
+   "summary": "At Civilization IV scale (Universal / supercluster, observable-universe / supercluster (10^9+ light-years)), anonymous, censorship-resistant civil comms. Sized for 10^24+ sophonts / habitats (speculative) with an order-of-magnitude power context of 1e+46 W (Proposed Type IV extension (universal energy scale; NOT part of Kardashev's original I-III)). Problems: Abuse vs privacy balance; Scale problem: coordination across observable-universe / supercluster (10^9+ light-years) — light-speed delay forbids real-time central control.; Evidence problem: no observed example exists; every number here is a model assumption, not a measurement.; Safety/governance problem: failure or misuse at this scale harms many people; bounded design, audit, and shutdown are required. Solve attempts: simulator; calculator; spec; replacement Worked example: {'demand': 5.999999999999999e+34, 'unit': 'bits/s', 'efficiency': 0.68, 'required_capacity': 8.823529411764705e+34, 'waste_or_loss': 2.8235294117647054e+34, 'note': 'Illustrative arithmetic only. Demand = field base x civ scale factor (x10^10 per civ step in this model) x index. Not a measurement or forecast.'}",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/civ-future-tech/",
+   "source": "Speculative design study, GENERATED. SPECULATIVE / DESIGN STUDY. Extension used in later literature. No evidence such a civilization exists or is physically reachable. Kardashev framing is an energy-scale thought experiment, not evidence."
+  },
+  {
+   "id": "CIV4-COMMS-07",
+   "title": "Emergency Beacon Standard — Civilization IV (Universal / supercluster)",
+   "category": "Civilization IV · Comms",
+   "summary": "At Civilization IV scale (Universal / supercluster, observable-universe / supercluster (10^9+ light-years)), distress signals any ship/habitat can send/hear. Sized for 10^24+ sophonts / habitats (speculative) with an order-of-magnitude power context of 1e+46 W (Proposed Type IV extension (universal energy scale; NOT part of Kardashev's original I-III)). Problems: False alarms, power limits; Scale problem: coordination across observable-universe / supercluster (10^9+ light-years) — light-speed delay forbids real-time central control.; Evidence problem: no observed example exists; every number here is a model assumption, not a measurement.; Safety/governance problem: failure or misuse at this scale harms many people; bounded design, audit, and shutdown are required. Solve attempts: simulator; calculator; spec; replacement Worked example: {'demand': 7e+34, 'unit': 'bits/s', 'efficiency': 0.73, 'required_capacity': 9.589041095890411e+34, 'waste_or_loss': 2.589041095890411e+34, 'note': 'Illustrative arithmetic only. Demand = field base x civ scale factor (x10^10 per civ step in this model) x index. Not a measurement or forecast.'}",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/civ-future-tech/",
+   "source": "Speculative design study, GENERATED. SPECULATIVE / DESIGN STUDY. Extension used in later literature. No evidence such a civilization exists or is physically reachable. Kardashev framing is an energy-scale thought experiment, not evidence."
+  },
+  {
+   "id": "CIV4-COMMS-08",
+   "title": "Telepresence Across a System — Civilization IV (Universal / supercluster)",
+   "category": "Civilization IV · Comms",
+   "summary": "At Civilization IV scale (Universal / supercluster, observable-universe / supercluster (10^9+ light-years)), remote presence with light-delay honesty. Sized for 10^24+ sophonts / habitats (speculative) with an order-of-magnitude power context of 1e+46 W (Proposed Type IV extension (universal energy scale; NOT part of Kardashev's original I-III)). Problems: Delay breaks immersion in-system too; Scale problem: coordination across observable-universe / supercluster (10^9+ light-years) — light-speed delay forbids real-time central control.; Evidence problem: no observed example exists; every number here is a model assumption, not a measurement.; Safety/governance problem: failure or misuse at this scale harms many people; bounded design, audit, and shutdown are required. Solve attempts: simulator; calculator; spec; replacement Worked example: {'demand': 8e+34, 'unit': 'bits/s', 'efficiency': 0.78, 'required_capacity': 1.0256410256410255e+35, 'waste_or_loss': 2.2564102564102554e+34, 'note': 'Illustrative arithmetic only. Demand = field base x civ scale factor (x10^10 per civ step in this model) x index. Not a measurement or forecast.'}",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/civ-future-tech/",
+   "source": "Speculative design study, GENERATED. SPECULATIVE / DESIGN STUDY. Extension used in later literature. No evidence such a civilization exists or is physically reachable. Kardashev framing is an energy-scale thought experiment, not evidence."
+  },
+  {
+   "id": "CIV4-COMMS-09",
+   "title": "Information Hazard Governance — Civilization IV (Universal / supercluster)",
+   "category": "Civilization IV · Comms",
+   "summary": "At Civilization IV scale (Universal / supercluster, observable-universe / supercluster (10^9+ light-years)), sharing knowledge without enabling harm. Sized for 10^24+ sophonts / habitats (speculative) with an order-of-magnitude power context of 1e+46 W (Proposed Type IV extension (universal energy scale; NOT part of Kardashev's original I-III)). Problems: Dual-use boundary — safety review; Scale problem: coordination across observable-universe / supercluster (10^9+ light-years) — light-speed delay forbids real-time central control.; Evidence problem: no observed example exists; every number here is a model assumption, not a measurement.; Safety/governance problem: failure or misuse at this scale harms many people; bounded design, audit, and shutdown are required. Solve attempts: simulator; calculator; spec; replacement Worked example: {'demand': 9e+34, 'unit': 'bits/s', 'efficiency': 0.83, 'required_capacity': 1.0843373493975904e+35, 'waste_or_loss': 1.843373493975904e+34, 'note': 'Illustrative arithmetic only. Demand = field base x civ scale factor (x10^10 per civ step in this model) x index. Not a measurement or forecast.'}",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/civ-future-tech/",
+   "source": "Speculative design study, GENERATED. SPECULATIVE / DESIGN STUDY. Extension used in later literature. No evidence such a civilization exists or is physically reachable. Kardashev framing is an energy-scale thought experiment, not evidence."
+  },
+  {
+   "id": "CIV4-COMMS-10",
+   "title": "First-Contact Communication Protocol — Civilization IV (Universal / supercluster)",
+   "category": "Civilization IV · Comms",
+   "summary": "At Civilization IV scale (Universal / supercluster, observable-universe / supercluster (10^9+ light-years)), how to signal/listen responsibly. Sized for 10^24+ sophonts / habitats (speculative) with an order-of-magnitude power context of 1e+46 W (Proposed Type IV extension (universal energy scale; NOT part of Kardashev's original I-III)). Problems: Unknown receiver; planetary protection; Scale problem: coordination across observable-universe / supercluster (10^9+ light-years) — light-speed delay forbids real-time central control.; Evidence problem: no observed example exists; every number here is a model assumption, not a measurement.; Safety/governance problem: failure or misuse at this scale harms many people; bounded design, audit, and shutdown are required. Solve attempts: simulator; calculator; spec; replacement Worked example: {'demand': 1e+35, 'unit': 'bits/s', 'efficiency': 0.88, 'required_capacity': 1.1363636363636363e+35, 'waste_or_loss': 1.363636363636363e+34, 'note': 'Illustrative arithmetic only. Demand = field base x civ scale factor (x10^10 per civ step in this model) x index. Not a measurement or forecast.'}",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/civ-future-tech/",
+   "source": "Speculative design study, GENERATED. SPECULATIVE / DESIGN STUDY. Extension used in later literature. No evidence such a civilization exists or is physically reachable. Kardashev framing is an energy-scale thought experiment, not evidence."
+  }
+ ]
+}

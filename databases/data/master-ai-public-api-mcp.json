@@ -1,0 +1,25 @@
+{
+ "name": "Master AI Upgrades — Public API / MCP for Other AIs Database (normal)",
+ "author": "Anonymous of Peace",
+ "free": "Free to use. No payment needed.",
+ "updated": "2026-12-28",
+ "honest": "Live-local means it runs on your phone on static Pages today. Ready-for-tap means code/wiring ready, backend NOT deployed, owner tap owed — never claimed live. No fake cloud vision, no fake LLM, no consciousness claim. Expandable: append records, never reduce. Local/static DB AI runs now; cloud database AI NOT deployed.",
+ "database": "master-ai-public-api-mcp",
+ "edition": "public",
+ "form": "normal",
+ "expandable": true,
+ "generator": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/master-ai-upgrades/generator.html",
+ "generator_note": "Generator is an independent linked thing (own normal+2.0+phone+database forms), not buried in this database.",
+ "section": "master-ai-upgrades",
+ "group": "public-api-mcp",
+ "records": [
+  {
+   "id": "MAU-public-api-mcp",
+   "title": "Public API / MCP for Other AIs",
+   "category": "master AI capability",
+   "summary": "LIVE: api.json + llms.txt + capabilities API + per-section data.json published for any public AI to read. MCP server spec-ready, NOT hosted until cloud tap.",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/master-ai-upgrades/",
+   "source": "Master AI Upgrades 2026-12-28, stored record, status labeled live-local vs ready-for-tap"
+  }
+ ]
+}

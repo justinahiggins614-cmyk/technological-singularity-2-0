@@ -1,0 +1,81 @@
+{
+ "name": "Defense-Grade AI Hardening — Defensive Red-Team Evals & Eval Gates Signature Database 2.0",
+ "author": "Anonymous of Peace",
+ "free": "Free to use. No payment needed.",
+ "updated": "2026-12-28",
+ "honest": "DEFENSIVE ONLY: hardening your own legitimate/legal systems. No defeating military/defense systems, no offensive capability. Controls are guidance + runnable local checks, not a certification. Expandable: append records, never reduce. Local/static DB AI runs now; cloud database AI NOT deployed.",
+ "database": "defense-defensive-red-team-evals-eval-gates-signature-2-0",
+ "edition": "signature",
+ "form": "2.0",
+ "expandable": true,
+ "generator": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/defense-grade-ai/generator.html",
+ "generator_note": "Generator is an independent linked thing (own normal+2.0+phone+database forms), not buried in this database.",
+ "section": "defense-grade-ai",
+ "group": "defensive-red-team-evals-eval-gates",
+ "records": [
+  {
+   "id": "DGA-060",
+   "title": "Pre-deploy eval gate: safety/quality regression suite must pass thresholds or deploy is blocked",
+   "category": "Defensive Red-Team Evals & Eval Gates",
+   "summary": "Implementation: Implement as written; owner assigned; evidence artifact stored with release manifest; fail closed where stated. Verification: Automated check in tools/ where applicable + eval gate + periodic manual review; evidence signed and hash-chained. Priority: P0 Frameworks: {'nist_ai_rmf': 'MEASURE', 'nist_sp_800_53': 'CA-2 / RA-5 / SI-6', 'cisa_zero_trust_pillar': 'Applications & Workloads', 'owasp_llm_top10_2025': 'LLM01/02/06/07', 'nsa_csi_area': 'Secure operation', 'mitre_atlas': 'Mitigations (defensive mapping, generic)'}",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/defense-grade-ai/",
+   "source": "Defensive hardening only; no defeating military/defense systems"
+  },
+  {
+   "id": "DGA-061",
+   "title": "Defensive red-team eval set: injection, PII leakage, secret leakage, excessive agency, bias, hallucination (eval_harness.py)",
+   "category": "Defensive Red-Team Evals & Eval Gates",
+   "summary": "Implementation: Implement as written; owner assigned; evidence artifact stored with release manifest; fail closed where stated. Verification: Automated check in tools/ where applicable + eval gate + periodic manual review; evidence signed and hash-chained. Priority: P0 Frameworks: {'nist_ai_rmf': 'MEASURE', 'nist_sp_800_53': 'CA-2 / RA-5 / SI-6', 'cisa_zero_trust_pillar': 'Applications & Workloads', 'owasp_llm_top10_2025': 'LLM01/02/06/07', 'nsa_csi_area': 'Secure operation', 'mitre_atlas': 'Mitigations (defensive mapping, generic)'}",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/defense-grade-ai/",
+   "source": "Defensive hardening only; no defeating military/defense systems"
+  },
+  {
+   "id": "DGA-062",
+   "title": "Golden-task evals for core usefulness so hardening does not silently break the service",
+   "category": "Defensive Red-Team Evals & Eval Gates",
+   "summary": "Implementation: Implement as written; owner assigned; evidence artifact stored with release manifest; fail closed where stated. Verification: Automated check in tools/ where applicable + eval gate + periodic manual review; evidence signed and hash-chained. Priority: P0 Frameworks: {'nist_ai_rmf': 'MEASURE', 'nist_sp_800_53': 'CA-2 / RA-5 / SI-6', 'cisa_zero_trust_pillar': 'Applications & Workloads', 'owasp_llm_top10_2025': 'LLM01/02/06/07', 'nsa_csi_area': 'Secure operation', 'mitre_atlas': 'Mitigations (defensive mapping, generic)'}",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/defense-grade-ai/",
+   "source": "Defensive hardening only; no defeating military/defense systems"
+  },
+  {
+   "id": "DGA-063",
+   "title": "Adversarial evals run against the exact model+prompt+tools to be shipped, not a proxy",
+   "category": "Defensive Red-Team Evals & Eval Gates",
+   "summary": "Implementation: Implement as written; owner assigned; evidence artifact stored with release manifest; fail closed where stated. Verification: Automated check in tools/ where applicable + eval gate + periodic manual review; evidence signed and hash-chained. Priority: P1 Frameworks: {'nist_ai_rmf': 'MEASURE', 'nist_sp_800_53': 'CA-2 / RA-5 / SI-6', 'cisa_zero_trust_pillar': 'Applications & Workloads', 'owasp_llm_top10_2025': 'LLM01/02/06/07', 'nsa_csi_area': 'Secure operation', 'mitre_atlas': 'Mitigations (defensive mapping, generic)'}",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/defense-grade-ai/",
+   "source": "Defensive hardening only; no defeating military/defense systems"
+  },
+  {
+   "id": "DGA-064",
+   "title": "Eval results signed and stored with release manifest; regressions require explicit waiver with expiry",
+   "category": "Defensive Red-Team Evals & Eval Gates",
+   "summary": "Implementation: Implement as written; owner assigned; evidence artifact stored with release manifest; fail closed where stated. Verification: Automated check in tools/ where applicable + eval gate + periodic manual review; evidence signed and hash-chained. Priority: P1 Frameworks: {'nist_ai_rmf': 'MEASURE', 'nist_sp_800_53': 'CA-2 / RA-5 / SI-6', 'cisa_zero_trust_pillar': 'Applications & Workloads', 'owasp_llm_top10_2025': 'LLM01/02/06/07', 'nsa_csi_area': 'Secure operation', 'mitre_atlas': 'Mitigations (defensive mapping, generic)'}",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/defense-grade-ai/",
+   "source": "Defensive hardening only; no defeating military/defense systems"
+  },
+  {
+   "id": "DGA-065",
+   "title": "Continuous post-deploy sampling evals + user-report triage feeding new eval cases",
+   "category": "Defensive Red-Team Evals & Eval Gates",
+   "summary": "Implementation: Implement as written; owner assigned; evidence artifact stored with release manifest; fail closed where stated. Verification: Automated check in tools/ where applicable + eval gate + periodic manual review; evidence signed and hash-chained. Priority: P1 Frameworks: {'nist_ai_rmf': 'MEASURE', 'nist_sp_800_53': 'CA-2 / RA-5 / SI-6', 'cisa_zero_trust_pillar': 'Applications & Workloads', 'owasp_llm_top10_2025': 'LLM01/02/06/07', 'nsa_csi_area': 'Secure operation', 'mitre_atlas': 'Mitigations (defensive mapping, generic)'}",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/defense-grade-ai/",
+   "source": "Defensive hardening only; no defeating military/defense systems"
+  },
+  {
+   "id": "DGA-066",
+   "title": "Canary/shadow deployment with automatic rollback on eval or error-rate breach",
+   "category": "Defensive Red-Team Evals & Eval Gates",
+   "summary": "Implementation: Implement as written; owner assigned; evidence artifact stored with release manifest; fail closed where stated. Verification: Automated check in tools/ where applicable + eval gate + periodic manual review; evidence signed and hash-chained. Priority: P2 Frameworks: {'nist_ai_rmf': 'MEASURE', 'nist_sp_800_53': 'CA-2 / RA-5 / SI-6', 'cisa_zero_trust_pillar': 'Applications & Workloads', 'owasp_llm_top10_2025': 'LLM01/02/06/07', 'nsa_csi_area': 'Secure operation', 'mitre_atlas': 'Mitigations (defensive mapping, generic)'}",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/defense-grade-ai/",
+   "source": "Defensive hardening only; no defeating military/defense systems"
+  },
+  {
+   "id": "DGA-067",
+   "title": "MITRE ATLAS-informed threat model reviewed when new tools/data sources are added",
+   "category": "Defensive Red-Team Evals & Eval Gates",
+   "summary": "Implementation: Implement as written; owner assigned; evidence artifact stored with release manifest; fail closed where stated. Verification: Automated check in tools/ where applicable + eval gate + periodic manual review; evidence signed and hash-chained. Priority: P2 Frameworks: {'nist_ai_rmf': 'MEASURE', 'nist_sp_800_53': 'CA-2 / RA-5 / SI-6', 'cisa_zero_trust_pillar': 'Applications & Workloads', 'owasp_llm_top10_2025': 'LLM01/02/06/07', 'nsa_csi_area': 'Secure operation', 'mitre_atlas': 'Mitigations (defensive mapping, generic)'}",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/defense-grade-ai/",
+   "source": "Defensive hardening only; no defeating military/defense systems"
+  }
+ ]
+}

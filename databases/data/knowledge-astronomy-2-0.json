@@ -1,0 +1,145 @@
+{
+ "name": "Signature Knowledge Libraries — Astronomy Database 2.0",
+ "author": "Anonymous of Peace",
+ "free": "Free to use. No payment needed.",
+ "updated": "2026-12-28",
+ "honest": "Public-domain / open metadata only. No paywall text, no private data. Every Signature record pairs its official record with provenance. Domain plan is a plan only — no domain purchased. Expandable: append records, never reduce. Local/static DB AI runs now; cloud database AI NOT deployed.",
+ "database": "knowledge-astronomy-2-0",
+ "edition": "public",
+ "form": "2.0",
+ "expandable": true,
+ "generator": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/knowledge-libraries/generator.html",
+ "generator_note": "Generator is an independent linked thing (own normal+2.0+phone+database forms), not buried in this database.",
+ "section": "knowledge-libraries",
+ "group": "astronomy",
+ "records": [
+  {
+   "id": "KL-20-0001-OFF",
+   "title": "Sun",
+   "category": "Astronomy",
+   "summary": "Star at the center of the Solar System; G-type main-sequence star. ",
+   "url": "https://science.nasa.gov/",
+   "source": "NASA public resources | Public domain (NASA); descriptors original | pair KL-20-0001"
+  },
+  {
+   "id": "KL-20-0002-OFF",
+   "title": "Moon",
+   "category": "Astronomy",
+   "summary": "Earth's natural satellite; tidally locked, phases from orbital geometry. ",
+   "url": "https://science.nasa.gov/",
+   "source": "NASA public resources | Public domain (NASA); descriptors original | pair KL-20-0002"
+  },
+  {
+   "id": "KL-20-0003-OFF",
+   "title": "Mercury",
+   "category": "Astronomy",
+   "summary": "Smallest planet, closest to the Sun. ",
+   "url": "https://science.nasa.gov/",
+   "source": "NASA public resources | Public domain (NASA); descriptors original | pair KL-20-0003"
+  },
+  {
+   "id": "KL-20-0004-OFF",
+   "title": "Venus",
+   "category": "Astronomy",
+   "summary": "Second planet; dense atmosphere, hottest planetary surface. ",
+   "url": "https://science.nasa.gov/",
+   "source": "NASA public resources | Public domain (NASA); descriptors original | pair KL-20-0004"
+  },
+  {
+   "id": "KL-20-0005-OFF",
+   "title": "Earth",
+   "category": "Astronomy",
+   "summary": "Third planet; only known world with life. ",
+   "url": "https://science.nasa.gov/",
+   "source": "NASA public resources | Public domain (NASA); descriptors original | pair KL-20-0005"
+  },
+  {
+   "id": "KL-20-0006-OFF",
+   "title": "Mars",
+   "category": "Astronomy",
+   "summary": "Fourth planet; cold desert with polar ice caps. ",
+   "url": "https://science.nasa.gov/",
+   "source": "NASA public resources | Public domain (NASA); descriptors original | pair KL-20-0006"
+  },
+  {
+   "id": "KL-20-0007-OFF",
+   "title": "Jupiter",
+   "category": "Astronomy",
+   "summary": "Largest planet; gas giant with the Great Red Spot storm. ",
+   "url": "https://science.nasa.gov/",
+   "source": "NASA public resources | Public domain (NASA); descriptors original | pair KL-20-0007"
+  },
+  {
+   "id": "KL-20-0008-OFF",
+   "title": "Saturn",
+   "category": "Astronomy",
+   "summary": "Gas giant known for its prominent ring system. ",
+   "url": "https://science.nasa.gov/",
+   "source": "NASA public resources | Public domain (NASA); descriptors original | pair KL-20-0008"
+  },
+  {
+   "id": "KL-20-0009-OFF",
+   "title": "Uranus",
+   "category": "Astronomy",
+   "summary": "Ice giant rotating on its side. ",
+   "url": "https://science.nasa.gov/",
+   "source": "NASA public resources | Public domain (NASA); descriptors original | pair KL-20-0009"
+  },
+  {
+   "id": "KL-20-0010-OFF",
+   "title": "Neptune",
+   "category": "Astronomy",
+   "summary": "Most distant planet; deep blue ice giant. ",
+   "url": "https://science.nasa.gov/",
+   "source": "NASA public resources | Public domain (NASA); descriptors original | pair KL-20-0010"
+  },
+  {
+   "id": "KL-20-0011-OFF",
+   "title": "Milky Way",
+   "category": "Astronomy",
+   "summary": "Barred spiral galaxy containing the Solar System. ",
+   "url": "https://science.nasa.gov/",
+   "source": "NASA public resources | Public domain (NASA); descriptors original | pair KL-20-0011"
+  },
+  {
+   "id": "KL-20-0012-OFF",
+   "title": "Andromeda Galaxy",
+   "category": "Astronomy",
+   "summary": "Nearest large spiral galaxy, about 2.5 million light-years away. ",
+   "url": "https://science.nasa.gov/",
+   "source": "NASA public resources | Public domain (NASA); descriptors original | pair KL-20-0012"
+  },
+  {
+   "id": "KL-20-0013-OFF",
+   "title": "Orion",
+   "category": "Astronomy",
+   "summary": "Prominent constellation with the three-star Belt. ",
+   "url": "https://science.nasa.gov/",
+   "source": "NASA public resources | Public domain (NASA); descriptors original | pair KL-20-0013"
+  },
+  {
+   "id": "KL-20-0014-OFF",
+   "title": "Polaris",
+   "category": "Astronomy",
+   "summary": "North Star, near the north celestial pole. ",
+   "url": "https://science.nasa.gov/",
+   "source": "NASA public resources | Public domain (NASA); descriptors original | pair KL-20-0014"
+  },
+  {
+   "id": "KL-20-0015-OFF",
+   "title": "Comet Halley",
+   "category": "Astronomy",
+   "summary": "Periodic comet visible from Earth roughly every 76 years. ",
+   "url": "https://science.nasa.gov/",
+   "source": "NASA public resources | Public domain (NASA); descriptors original | pair KL-20-0015"
+  },
+  {
+   "id": "KL-20-0016-OFF",
+   "title": "International Space Station",
+   "category": "Astronomy",
+   "summary": "Crewed orbital laboratory in low Earth orbit since 2000. ",
+   "url": "https://science.nasa.gov/",
+   "source": "NASA public resources | Public domain (NASA); descriptors original | pair KL-20-0016"
+  }
+ ]
+}

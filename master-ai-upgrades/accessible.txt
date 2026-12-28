@@ -1,0 +1,59 @@
+Master AI Upgrades
+By Anonymous of Peace. Free to use. No claim of consciousness or self-awareness is made.
+
+What else increases the master Singularity AI — built live where safe, ready-for-tap where cloud is owed.
+Live-local means it runs on your phone on static Pages today. Ready-for-tap means code/wiring ready, backend NOT deployed, owner tap owed — never claimed live. No fake cloud vision, no fake LLM, no consciousness claim.
+
+Items/groups: 16  Databases: 64 (public+Signature pair each)  Stored records: 32
+Live: https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/master-ai-upgrades/  Original: https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/master-ai-upgrades/original.html  Phone app: https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/master-ai-upgrades/app.html
+
+ITEM Cloud Backend Wiring (ready-for-tap): 1 public + 1 Signature records
+  DB 2.0+AI: https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/databases/database.html?db=master-ai-cloud-backend-wiring  Signature: https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/databases/database.html?db=master-ai-cloud-backend-wiring-signature
+ITEM Embeddings + Semantic Search over Databases: 1 public + 1 Signature records
+  DB 2.0+AI: https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/databases/database.html?db=master-ai-embeddings-semantic-search  Signature: https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/databases/database.html?db=master-ai-embeddings-semantic-search-signature
+ITEM Tool-Calling to Generators/Calculators: 1 public + 1 Signature records
+  DB 2.0+AI: https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/databases/database.html?db=master-ai-tool-calling  Signature: https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/databases/database.html?db=master-ai-tool-calling-signature
+ITEM Shared Brain Memory: 1 public + 1 Signature records
+  DB 2.0+AI: https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/databases/database.html?db=master-ai-shared-brain-memory  Signature: https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/databases/database.html?db=master-ai-shared-brain-memory-signature
+ITEM Vision + Voice Intake: 1 public + 1 Signature records
+  DB 2.0+AI: https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/databases/database.html?db=master-ai-vision-voice-intake  Signature: https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/databases/database.html?db=master-ai-vision-voice-intake-signature
+ITEM Agent Fleet Checker: 1 public + 1 Signature records
+  DB 2.0+AI: https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/databases/database.html?db=master-ai-agent-fleet-checker  Signature: https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/databases/database.html?db=master-ai-agent-fleet-checker-signature
+ITEM Real-Time Web Research (cite-or-abstain): 1 public + 1 Signature records
+  DB 2.0+AI: https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/databases/database.html?db=master-ai-realtime-web-research  Signature: https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/databases/database.html?db=master-ai-realtime-web-research-signature
+ITEM Code Sandbox (in-page safe): 1 public + 1 Signature records
+  DB 2.0+AI: https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/databases/database.html?db=master-ai-code-sandbox  Signature: https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/databases/database.html?db=master-ai-code-sandbox-signature
+ITEM Image/Video Generation Wiring: 1 public + 1 Signature records
+  DB 2.0+AI: https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/databases/database.html?db=master-ai-image-video-generation  Signature: https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/databases/database.html?db=master-ai-image-video-generation-signature
+ITEM Offline Model: 1 public + 1 Signature records
+  DB 2.0+AI: https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/databases/database.html?db=master-ai-offline-model  Signature: https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/databases/database.html?db=master-ai-offline-model-signature
+ITEM Multi-AI Debate Checker: 1 public + 1 Signature records
+  DB 2.0+AI: https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/databases/database.html?db=master-ai-multi-ai-debate-checker  Signature: https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/databases/database.html?db=master-ai-multi-ai-debate-checker-signature
+ITEM Self-Improving Gap Loop: 1 public + 1 Signature records
+  DB 2.0+AI: https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/databases/database.html?db=master-ai-self-improving-gap-loop  Signature: https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/databases/database.html?db=master-ai-self-improving-gap-loop-signature
+ITEM Public API / MCP for Other AIs: 1 public + 1 Signature records
+  DB 2.0+AI: https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/databases/database.html?db=master-ai-public-api-mcp  Signature: https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/databases/database.html?db=master-ai-public-api-mcp-signature
+ITEM Translation: 1 public + 1 Signature records
+  DB 2.0+AI: https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/databases/database.html?db=master-ai-translation  Signature: https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/databases/database.html?db=master-ai-translation-signature
+ITEM Provenance Receipts: 1 public + 1 Signature records
+  DB 2.0+AI: https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/databases/database.html?db=master-ai-provenance-receipts  Signature: https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/databases/database.html?db=master-ai-provenance-receipts-signature
+ITEM Eval Gates: 1 public + 1 Signature records
+  DB 2.0+AI: https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/databases/database.html?db=master-ai-eval-gates  Signature: https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/databases/database.html?db=master-ai-eval-gates-signature
+
+RECORDS (aggregate index; full records in each database pair file):
+MAU-cloud-backend-wiring Cloud Backend Wiring (ready-for-tap) [master AI capability] READY-FOR-TAP: Worker/D1/Workers-AI wiring code-ready in AI Additions cloud package; NOT deployed, owner token tap owed, key encrypted server-side only, daily limit server-enforced, local fallback always.
+MAU-embeddings-semantic-search Embeddings + Semantic Search over Databases [master AI capability] LIVE-LOCAL: hashing/TF-IDF 128-dim signed hashing search over stored records runs on device. Honest: not neural; unseen synonyms may not match. Neural embeddings ready-for-tap via cloud.
+MAU-tool-calling Tool-Calling to Generators/Calculators [master AI capability] LIVE-LOCAL: 12 local tools execute in-page (calculator safe-parser, hash, slugify, unit convert, checklist, search, memory) with trace per run. Planner rule-based, labeled not-LLM.
+MAU-shared-brain-memory Shared Brain Memory [master AI capability] LIVE-LOCAL: vault store/pull/context-pack with budget+citations, same format across sites, export/import JSON, on-device only. Cloud sync ready-for-tap, NOT deployed.
+MAU-vision-voice-intake Vision + Voice Intake [master AI capability] LIVE-LOCAL: upload/preview/metadata/pixel stats; speech recognition/synthesis feature-detected. NO fake cloud vision: recognition/OCR/caption NOT available until cloud tap, queued honestly.
+MAU-agent-fleet-checker Agent Fleet Checker [master AI capability] LIVE-LOCAL: 48-agent fleet simulation with budgets/trace, legitimate-only; checker bots pass/fail/gap, nobody grades own homework. Hosted runtime NOT deployed.
+MAU-realtime-web-research Real-Time Web Research (cite-or-abstain) [master AI capability] LIVE-LOCAL ROUTING: keywords-only outbound, cite retrieved sources or abstain — never invent sources. Full live fetch depends on browser/cloud path; labeled per answer.
+MAU-code-sandbox Code Sandbox (in-page safe) [master AI capability] LIVE-LOCAL: deterministic in-page execution of generated calculators/tools with tests; no arbitrary remote code, no eval of untrusted input beyond safe parsers.
+MAU-image-video-generation Image/Video Generation Wiring [master AI capability] READY-FOR-TAP: intake + wiring honest; generation backend NOT deployed on static Pages. On-device canvas/SVG graphics live; cloud image/video needs owner tap/provider.
+MAU-offline-model Offline Model [master AI capability] LIVE-LOCAL: deterministic solver/router/records/generators run offline (PWA cache). WebLLM on-device only on explicit enable + model download; never claimed running until tested.
+MAU-multi-ai-debate-checker Multi-AI Debate Checker [master AI capability] LIVE-LOCAL: checker fleet + debate-style claim-vs-source checks, pass/fail/gap. Public-AI review actual-vs-blocked labeled; no fake consensus.
+MAU-self-improving-gap-loop Self-Improving Gap Loop [master AI capability] LIVE-LOCAL: gap naming, capability registration/reuse, proposals with approval gate. User questions NEVER rewrite Singularity; changes via checked fixes/direct order, recorded for rewind.
+MAU-public-api-mcp Public API / MCP for Other AIs [master AI capability] LIVE: api.json + llms.txt + capabilities API + per-section data.json published for any public AI to read. MCP server spec-ready, NOT hosted until cloud tap.
+MAU-translation Translation [master AI capability] LIVE-LOCAL ROUTING: plain-language + accessible versions live; full machine translation ready-for-tap via cloud/browser APIs where available, labeled.
+MAU-provenance-receipts Provenance Receipts [master AI capability] LIVE: answers carry router-lane receipts, records carry source/pair/hash stamps, signed-manifest + audit-chain tools in Defense-Grade section.
+MAU-eval-gates Eval Gates [master AI capability] LIVE-LOCAL: executed tests per wave, eval harness pass/block gates, policy good/bad checks. Frontier evals need cloud; labeled.

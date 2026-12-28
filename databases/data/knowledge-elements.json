@@ -1,0 +1,145 @@
+{
+ "name": "Signature Knowledge Libraries — Elements Database (normal)",
+ "author": "Anonymous of Peace",
+ "free": "Free to use. No payment needed.",
+ "updated": "2026-12-28",
+ "honest": "Public-domain / open metadata only. No paywall text, no private data. Every Signature record pairs its official record with provenance. Domain plan is a plan only — no domain purchased. Expandable: append records, never reduce. Local/static DB AI runs now; cloud database AI NOT deployed.",
+ "database": "knowledge-elements",
+ "edition": "public",
+ "form": "normal",
+ "expandable": true,
+ "generator": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/knowledge-libraries/generator.html",
+ "generator_note": "Generator is an independent linked thing (own normal+2.0+phone+database forms), not buried in this database.",
+ "section": "knowledge-libraries",
+ "group": "elements",
+ "records": [
+  {
+   "id": "KL-19-0001-OFF",
+   "title": "Hydrogen (H, 1)",
+   "category": "Elements",
+   "summary": "Lightest element; gas, atomic number 1. ",
+   "url": "https://pubchem.ncbi.nlm.nih.gov/",
+   "source": "PubChem / standard periodic table data | Public reference data; element facts | pair KL-19-0001"
+  },
+  {
+   "id": "KL-19-0002-OFF",
+   "title": "Helium (He, 2)",
+   "category": "Elements",
+   "summary": "Noble gas, atomic number 2; used in balloons and cryogenics. ",
+   "url": "https://pubchem.ncbi.nlm.nih.gov/",
+   "source": "PubChem / standard periodic table data | Public reference data; element facts | pair KL-19-0002"
+  },
+  {
+   "id": "KL-19-0003-OFF",
+   "title": "Lithium (Li, 3)",
+   "category": "Elements",
+   "summary": "Alkali metal, atomic number 3; lightest metal. ",
+   "url": "https://pubchem.ncbi.nlm.nih.gov/",
+   "source": "PubChem / standard periodic table data | Public reference data; element facts | pair KL-19-0003"
+  },
+  {
+   "id": "KL-19-0004-OFF",
+   "title": "Beryllium (Be, 4)",
+   "category": "Elements",
+   "summary": "Alkaline earth metal, atomic number 4. ",
+   "url": "https://pubchem.ncbi.nlm.nih.gov/",
+   "source": "PubChem / standard periodic table data | Public reference data; element facts | pair KL-19-0004"
+  },
+  {
+   "id": "KL-19-0005-OFF",
+   "title": "Boron (B, 5)",
+   "category": "Elements",
+   "summary": "Metalloid, atomic number 5. ",
+   "url": "https://pubchem.ncbi.nlm.nih.gov/",
+   "source": "PubChem / standard periodic table data | Public reference data; element facts | pair KL-19-0005"
+  },
+  {
+   "id": "KL-19-0006-OFF",
+   "title": "Carbon (C, 6)",
+   "category": "Elements",
+   "summary": "Nonmetal, atomic number 6; basis of organic chemistry. ",
+   "url": "https://pubchem.ncbi.nlm.nih.gov/",
+   "source": "PubChem / standard periodic table data | Public reference data; element facts | pair KL-19-0006"
+  },
+  {
+   "id": "KL-19-0007-OFF",
+   "title": "Nitrogen (N, 7)",
+   "category": "Elements",
+   "summary": "Gas, atomic number 7; main component of Earth's air. ",
+   "url": "https://pubchem.ncbi.nlm.nih.gov/",
+   "source": "PubChem / standard periodic table data | Public reference data; element facts | pair KL-19-0007"
+  },
+  {
+   "id": "KL-19-0008-OFF",
+   "title": "Oxygen (O, 8)",
+   "category": "Elements",
+   "summary": "Gas, atomic number 8; essential for respiration and combustion. ",
+   "url": "https://pubchem.ncbi.nlm.nih.gov/",
+   "source": "PubChem / standard periodic table data | Public reference data; element facts | pair KL-19-0008"
+  },
+  {
+   "id": "KL-19-0009-OFF",
+   "title": "Fluorine (F, 9)",
+   "category": "Elements",
+   "summary": "Halogen gas, atomic number 9; most electronegative element. ",
+   "url": "https://pubchem.ncbi.nlm.nih.gov/",
+   "source": "PubChem / standard periodic table data | Public reference data; element facts | pair KL-19-0009"
+  },
+  {
+   "id": "KL-19-0010-OFF",
+   "title": "Neon (Ne, 10)",
+   "category": "Elements",
+   "summary": "Noble gas, atomic number 10; used in lighting. ",
+   "url": "https://pubchem.ncbi.nlm.nih.gov/",
+   "source": "PubChem / standard periodic table data | Public reference data; element facts | pair KL-19-0010"
+  },
+  {
+   "id": "KL-19-0011-OFF",
+   "title": "Sodium (Na, 11)",
+   "category": "Elements",
+   "summary": "Alkali metal, atomic number 11; component of table salt. ",
+   "url": "https://pubchem.ncbi.nlm.nih.gov/",
+   "source": "PubChem / standard periodic table data | Public reference data; element facts | pair KL-19-0011"
+  },
+  {
+   "id": "KL-19-0012-OFF",
+   "title": "Magnesium (Mg, 12)",
+   "category": "Elements",
+   "summary": "Alkaline earth metal, atomic number 12. ",
+   "url": "https://pubchem.ncbi.nlm.nih.gov/",
+   "source": "PubChem / standard periodic table data | Public reference data; element facts | pair KL-19-0012"
+  },
+  {
+   "id": "KL-19-0013-OFF",
+   "title": "Aluminium (Al, 13)",
+   "category": "Elements",
+   "summary": "Light metal, atomic number 13. ",
+   "url": "https://pubchem.ncbi.nlm.nih.gov/",
+   "source": "PubChem / standard periodic table data | Public reference data; element facts | pair KL-19-0013"
+  },
+  {
+   "id": "KL-19-0014-OFF",
+   "title": "Silicon (Si, 14)",
+   "category": "Elements",
+   "summary": "Metalloid, atomic number 14; basis of semiconductors. ",
+   "url": "https://pubchem.ncbi.nlm.nih.gov/",
+   "source": "PubChem / standard periodic table data | Public reference data; element facts | pair KL-19-0014"
+  },
+  {
+   "id": "KL-19-0015-OFF",
+   "title": "Phosphorus (P, 15)",
+   "category": "Elements",
+   "summary": "Nonmetal, atomic number 15; essential in DNA and bones. ",
+   "url": "https://pubchem.ncbi.nlm.nih.gov/",
+   "source": "PubChem / standard periodic table data | Public reference data; element facts | pair KL-19-0015"
+  },
+  {
+   "id": "KL-19-0016-OFF",
+   "title": "Sulfur (S, 16)",
+   "category": "Elements",
+   "summary": "Nonmetal, atomic number 16; yellow solid in elemental form. ",
+   "url": "https://pubchem.ncbi.nlm.nih.gov/",
+   "source": "PubChem / standard periodic table data | Public reference data; element facts | pair KL-19-0016"
+  }
+ ]
+}

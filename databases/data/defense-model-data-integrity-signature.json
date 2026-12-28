@@ -1,0 +1,65 @@
+{
+ "name": "Defense-Grade AI Hardening — Model & Data Integrity Signature Database (normal)",
+ "author": "Anonymous of Peace",
+ "free": "Free to use. No payment needed.",
+ "updated": "2026-12-28",
+ "honest": "DEFENSIVE ONLY: hardening your own legitimate/legal systems. No defeating military/defense systems, no offensive capability. Controls are guidance + runnable local checks, not a certification. Expandable: append records, never reduce. Local/static DB AI runs now; cloud database AI NOT deployed.",
+ "database": "defense-model-data-integrity-signature",
+ "edition": "signature",
+ "form": "normal",
+ "expandable": true,
+ "generator": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/defense-grade-ai/generator.html",
+ "generator_note": "Generator is an independent linked thing (own normal+2.0+phone+database forms), not buried in this database.",
+ "section": "defense-grade-ai",
+ "group": "model-data-integrity",
+ "records": [
+  {
+   "id": "DGA-089",
+   "title": "Hash and sign datasets and model artifacts; verify before training/serving",
+   "category": "Model & Data Integrity",
+   "summary": "Implementation: Implement as written; owner assigned; evidence artifact stored with release manifest; fail closed where stated. Verification: Automated check in tools/ where applicable + eval gate + periodic manual review; evidence signed and hash-chained. Priority: P0 Frameworks: {'nist_ai_rmf': 'MAP', 'nist_sp_800_53': 'SI-7 / CM-3', 'cisa_zero_trust_pillar': 'Data', 'owasp_llm_top10_2025': 'LLM04 Data/Model Poisoning', 'nsa_csi_area': 'Secure development', 'mitre_atlas': 'Mitigations (defensive mapping, generic)'}",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/defense-grade-ai/",
+   "source": "Defensive hardening only; no defeating military/defense systems"
+  },
+  {
+   "id": "DGA-090",
+   "title": "Data poisoning defenses: provenance, anomaly/outlier review, held-out validation, sandbox untrusted data",
+   "category": "Model & Data Integrity",
+   "summary": "Implementation: Implement as written; owner assigned; evidence artifact stored with release manifest; fail closed where stated. Verification: Automated check in tools/ where applicable + eval gate + periodic manual review; evidence signed and hash-chained. Priority: P0 Frameworks: {'nist_ai_rmf': 'MAP', 'nist_sp_800_53': 'SI-7 / CM-3', 'cisa_zero_trust_pillar': 'Data', 'owasp_llm_top10_2025': 'LLM04 Data/Model Poisoning', 'nsa_csi_area': 'Secure development', 'mitre_atlas': 'Mitigations (defensive mapping, generic)'}",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/defense-grade-ai/",
+   "source": "Defensive hardening only; no defeating military/defense systems"
+  },
+  {
+   "id": "DGA-091",
+   "title": "Embedding/vector store access control and cross-tenant retrieval tests (LLM08)",
+   "category": "Model & Data Integrity",
+   "summary": "Implementation: Implement as written; owner assigned; evidence artifact stored with release manifest; fail closed where stated. Verification: Automated check in tools/ where applicable + eval gate + periodic manual review; evidence signed and hash-chained. Priority: P0 Frameworks: {'nist_ai_rmf': 'MAP', 'nist_sp_800_53': 'SI-7 / CM-3', 'cisa_zero_trust_pillar': 'Data', 'owasp_llm_top10_2025': 'LLM04 Data/Model Poisoning', 'nsa_csi_area': 'Secure development', 'mitre_atlas': 'Mitigations (defensive mapping, generic)'}",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/defense-grade-ai/",
+   "source": "Defensive hardening only; no defeating military/defense systems"
+  },
+  {
+   "id": "DGA-092",
+   "title": "Model extraction/abuse monitoring: query patterns, rate limits, watermarking where appropriate",
+   "category": "Model & Data Integrity",
+   "summary": "Implementation: Implement as written; owner assigned; evidence artifact stored with release manifest; fail closed where stated. Verification: Automated check in tools/ where applicable + eval gate + periodic manual review; evidence signed and hash-chained. Priority: P1 Frameworks: {'nist_ai_rmf': 'MAP', 'nist_sp_800_53': 'SI-7 / CM-3', 'cisa_zero_trust_pillar': 'Data', 'owasp_llm_top10_2025': 'LLM04 Data/Model Poisoning', 'nsa_csi_area': 'Secure development', 'mitre_atlas': 'Mitigations (defensive mapping, generic)'}",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/defense-grade-ai/",
+   "source": "Defensive hardening only; no defeating military/defense systems"
+  },
+  {
+   "id": "DGA-093",
+   "title": "Fine-tune/adapter intake: scan, eval, sign - adapters are code",
+   "category": "Model & Data Integrity",
+   "summary": "Implementation: Implement as written; owner assigned; evidence artifact stored with release manifest; fail closed where stated. Verification: Automated check in tools/ where applicable + eval gate + periodic manual review; evidence signed and hash-chained. Priority: P1 Frameworks: {'nist_ai_rmf': 'MAP', 'nist_sp_800_53': 'SI-7 / CM-3', 'cisa_zero_trust_pillar': 'Data', 'owasp_llm_top10_2025': 'LLM04 Data/Model Poisoning', 'nsa_csi_area': 'Secure development', 'mitre_atlas': 'Mitigations (defensive mapping, generic)'}",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/defense-grade-ai/",
+   "source": "Defensive hardening only; no defeating military/defense systems"
+  },
+  {
+   "id": "DGA-094",
+   "title": "Drift monitoring: input/output distribution and quality drift alerts with rollback trigger",
+   "category": "Model & Data Integrity",
+   "summary": "Implementation: Implement as written; owner assigned; evidence artifact stored with release manifest; fail closed where stated. Verification: Automated check in tools/ where applicable + eval gate + periodic manual review; evidence signed and hash-chained. Priority: P1 Frameworks: {'nist_ai_rmf': 'MAP', 'nist_sp_800_53': 'SI-7 / CM-3', 'cisa_zero_trust_pillar': 'Data', 'owasp_llm_top10_2025': 'LLM04 Data/Model Poisoning', 'nsa_csi_area': 'Secure development', 'mitre_atlas': 'Mitigations (defensive mapping, generic)'}",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/defense-grade-ai/",
+   "source": "Defensive hardening only; no defeating military/defense systems"
+  }
+ ]
+}

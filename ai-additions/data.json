@@ -1,0 +1,737 @@
+{
+ "name": "AI Additions Database (aggregate index)",
+ "author": "Anonymous of Peace",
+ "free": true,
+ "updated": "2026-12-28",
+ "honest": "Local/static pieces run now on Pages. Embeddings are hashing/TF-IDF, NOT neural. Tool planner is rule-based, NOT an LLM. Vision is metadata/pixel stats, NO recognition/OCR. Cloud backend is code-ready, NOT deployed (owner token tap owed); no key in any page.",
+ "records": [
+  {
+   "id": "mod-local-embeddings",
+   "title": "Local Embeddings",
+   "category": "module",
+   "summary": "Hashing/TF-IDF vector search, JS and Python mirrors cross-checked. Honest limit: not neural Path: core/embeddings.js + core/embeddings.py",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/ai-additions/",
+   "source": "AI Additions 2026-12-28 package record, stored"
+  },
+  {
+   "id": "mod-tool-calling",
+   "title": "Tool Calling In-Page",
+   "category": "module",
+   "summary": "12-tool registry, rule-based planner, executed trace. Honest limit: planner is not an LLM Path: core/tools.js",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/ai-additions/",
+   "source": "AI Additions 2026-12-28 package record, stored"
+  },
+  {
+   "id": "mod-shared-brain",
+   "title": "Shared Brain Memory",
+   "category": "module",
+   "summary": "Vault store/pull/context pack shared across sites on device. Honest limit: no cloud sync until tap Path: core/memory-vault.js",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/ai-additions/",
+   "source": "AI Additions 2026-12-28 package record, stored"
+  },
+  {
+   "id": "mod-vision-intake",
+   "title": "Vision Intake",
+   "category": "module",
+   "summary": "Upload/preview/metadata/pixel statistics. Honest limit: no recognition/OCR/caption Path: core/vision.js",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/ai-additions/",
+   "source": "AI Additions 2026-12-28 package record, stored"
+  },
+  {
+   "id": "mod-voice-io",
+   "title": "Voice In/Out",
+   "category": "module",
+   "summary": "SpeechRecognition + speechSynthesis, feature-detected. Honest limit: browser support varies Path: core/voice.js",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/ai-additions/",
+   "source": "AI Additions 2026-12-28 package record, stored"
+  },
+  {
+   "id": "mod-agent-fleet",
+   "title": "Agent Fleet 48",
+   "category": "module",
+   "summary": "Orchestrator simulation, budgets, trace, legitimate-only. Honest limit: simulation, not cloud LLMs Path: core/fleet.js",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/ai-additions/",
+   "source": "AI Additions 2026-12-28 package record, stored"
+  },
+  {
+   "id": "mod-cloud-backend",
+   "title": "Cloud Backend Ready-For-Tap",
+   "category": "module",
+   "summary": "Worker + D1 + Workers AI checklist, gate 20. Honest limit: not deployed; token vault only Path: cloud/",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/ai-additions/",
+   "source": "AI Additions 2026-12-28 package record, stored"
+  },
+  {
+   "id": "doc-embeddings",
+   "title": "Local embeddings hashing TF-IDF",
+   "category": "corpus-doc",
+   "summary": "Hashing and TF-IDF vectors give offline vector search over a local corpus. Deterministic 128 dimension signed hashing with term frequency and inverse document frequency weighting. Not a neural embedding model; unseen synonyms do not match. Honest limit: local/static; cloud not deployed Path: ",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/ai-additions/",
+   "source": "AI Additions 2026-12-28 package record, stored"
+  },
+  {
+   "id": "doc-tool-calling",
+   "title": "Tool calling in page",
+   "category": "corpus-doc",
+   "summary": "A registry of tools that actually execute locally: calculator, word count, extractive summary, unit conversion, date difference, corpus search, memory store and pull. A rule based planner chooses tools and every run returns a trace. Honest limit: local/static; cloud not deployed Path: ",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/ai-additions/",
+   "source": "AI Additions 2026-12-28 package record, stored"
+  },
+  {
+   "id": "doc-shared-brain",
+   "title": "Shared brain memory vault",
+   "category": "corpus-doc",
+   "summary": "Every site reads and writes the same local vault key and format. Notes are stamped with their source site. Any site can pull a budget bounded context pack with citations for an AI to read. Cloud sync needs the backend. Honest limit: local/static; cloud not deployed Path: ",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/ai-additions/",
+   "source": "AI Additions 2026-12-28 package record, stored"
+  },
+  {
+   "id": "doc-vision",
+   "title": "Vision intake honest",
+   "category": "corpus-doc",
+   "summary": "Upload preview and metadata plus real pixel statistics: average color, brightness, contrast, edge density computed locally. No object recognition, no OCR, no captioning is claimed. Cloud vision waits for the backend tap. Honest limit: local/static; cloud not deployed Path: ",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/ai-additions/",
+   "source": "AI Additions 2026-12-28 package record, stored"
+  },
+  {
+   "id": "doc-voice",
+   "title": "Voice in and out browser APIs",
+   "category": "corpus-doc",
+   "summary": "SpeechRecognition for voice input and speechSynthesis for voice output, feature detected per browser. Support varies; some browsers send recognition audio to the browser vendor service, disclosed not hidden. Honest limit: local/static; cloud not deployed Path: ",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/ai-additions/",
+   "source": "AI Additions 2026-12-28 package record, stored"
+  },
+  {
+   "id": "doc-fleet",
+   "title": "Agent fleet 48 orchestrator simulation",
+   "category": "corpus-doc",
+   "summary": "Eight squads of six agents: research, writing, data, code, design, QA, memory, ops. The orchestrator decomposes a task, assigns agents by skill, enforces budgets and stop conditions, and records a trace. Legitimate work only. Honest limit: local/static; cloud not deployed Path: ",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/ai-additions/",
+   "source": "AI Additions 2026-12-28 package record, stored"
+  },
+  {
+   "id": "doc-cloud",
+   "title": "Cloud backend ready for tap",
+   "category": "corpus-doc",
+   "summary": "Cloudflare Worker with D1 database and Workers AI binding gives real LLM chat, neural embeddings, and vision. Token lives only in the secure vault, never in code or chat. Gate 20 is the cloud gate. Honest limit: local/static; cloud not deployed Path: ",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/ai-additions/",
+   "source": "AI Additions 2026-12-28 package record, stored"
+  },
+  {
+   "id": "doc-rag",
+   "title": "Retrieval augmented generation",
+   "category": "corpus-doc",
+   "summary": "Retrieve relevant records first, pack them into context with citations, then let the model answer from evidence. Local retrieval works today with hashing vectors; neural retrieval improves recall after the cloud tap. Honest limit: local/static; cloud not deployed Path: ",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/ai-additions/",
+   "source": "AI Additions 2026-12-28 package record, stored"
+  },
+  {
+   "id": "doc-calculator",
+   "title": "Calculator tool",
+   "category": "corpus-doc",
+   "summary": "A safe arithmetic parser with no eval: addition, subtraction, multiplication, division, modulo, parentheses. Division by zero is an explicit error in the trace. Honest limit: local/static; cloud not deployed Path: ",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/ai-additions/",
+   "source": "AI Additions 2026-12-28 package record, stored"
+  },
+  {
+   "id": "doc-accessibility",
+   "title": "Accessible plain version",
+   "category": "corpus-doc",
+   "summary": "Every website ships an accessible plain version: large text, labeled controls, keyboard friendly, screen reader announcements, reduced motion respected, core content readable without JavaScript. Honest limit: local/static; cloud not deployed Path: ",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/ai-additions/",
+   "source": "AI Additions 2026-12-28 package record, stored"
+  },
+  {
+   "id": "doc-pwa",
+   "title": "Phone app package",
+   "category": "corpus-doc",
+   "summary": "A progressive web app package with manifest and service worker caches the shell for offline use on the phone. Installable where the browser supports it; honest where it does not. Honest limit: local/static; cloud not deployed Path: ",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/ai-additions/",
+   "source": "AI Additions 2026-12-28 package record, stored"
+  },
+  {
+   "id": "doc-database-pair",
+   "title": "Database pair original and Signature",
+   "category": "corpus-doc",
+   "summary": "Each subject gets an expandable database plus a Signature edition with deterministic stamps per record. Records are added, never reduced. Generated records are labeled generated. Honest limit: local/static; cloud not deployed Path: ",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/ai-additions/",
+   "source": "AI Additions 2026-12-28 package record, stored"
+  },
+  {
+   "id": "doc-generator",
+   "title": "Boundless generator",
+   "category": "corpus-doc",
+   "summary": "Generators produce records deterministically, dedupe, verify counts, and label generated content. Hard stop at one billion per file or genuinely complete, marked as such. Honest limit: local/static; cloud not deployed Path: ",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/ai-additions/",
+   "source": "AI Additions 2026-12-28 package record, stored"
+  },
+  {
+   "id": "doc-signature-math",
+   "title": "Signature Math deterministic",
+   "category": "corpus-doc",
+   "summary": "Signature Math is deterministic and proven by executed tests. It either works or it does not; test it. No claim of consciousness or self-awareness is made. Honest limit: local/static; cloud not deployed Path: ",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/ai-additions/",
+   "source": "AI Additions 2026-12-28 package record, stored"
+  },
+  {
+   "id": "doc-speck",
+   "title": "Make a speck specification",
+   "category": "corpus-doc",
+   "summary": "A general capability for any subject: full specification first, measurements, materials, circuits, manufacture, sizes, build directions, patent ready, filed in the system with patent and Singularity versions. Honest limit: local/static; cloud not deployed Path: ",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/ai-additions/",
+   "source": "AI Additions 2026-12-28 package record, stored"
+  },
+  {
+   "id": "doc-elf",
+   "title": "ELF legal aids AI",
+   "category": "corpus-doc",
+   "summary": "Empire Pre Law Firm, the Legal AIDS AI: chat first intake, evidence vault, hierarchical law, unbiased organization behind the conversation. Legal only; separate from the builder and from Singularity. Honest limit: local/static; cloud not deployed Path: ",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/ai-additions/",
+   "source": "AI Additions 2026-12-28 package record, stored"
+  },
+  {
+   "id": "doc-singularity",
+   "title": "Technological Singularity solver",
+   "category": "corpus-doc",
+   "summary": "Solver first chat with LLM able adapters. User questions are read only and never rewrite Singularity; changes come through checked fixes or direct order, recorded for rewind. Honest limit: local/static; cloud not deployed Path: ",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/ai-additions/",
+   "source": "AI Additions 2026-12-28 package record, stored"
+  },
+  {
+   "id": "doc-maker",
+   "title": "Anything Maker 2.0 website standard",
+   "category": "corpus-doc",
+   "summary": "The standalone website builder and design standard: glass navy blue gold, original graphics, charts from real counts, mobile first, reduced motion, service first screens. Honest limit: local/static; cloud not deployed Path: ",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/ai-additions/",
+   "source": "AI Additions 2026-12-28 package record, stored"
+  },
+  {
+   "id": "doc-boundaries",
+   "title": "Legitimate agents boundaries",
+   "category": "corpus-doc",
+   "summary": "Agent fleets do legitimate work only. Never denial of service, spam, credential stuffing, astroturf, captcha bypass, malware, or unauthorized access and scraping. Demos are local simulations. Honest limit: local/static; cloud not deployed Path: ",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/ai-additions/",
+   "source": "AI Additions 2026-12-28 package record, stored"
+  },
+  {
+   "id": "doc-honest-labels",
+   "title": "Honest labels built tested listed planned",
+   "category": "corpus-doc",
+   "summary": "Every capability is labeled built, tested, listed, planned, experimental, sourced, or Signature generated. A subset is never called all. Merged is not served; package only is not live. Honest limit: local/static; cloud not deployed Path: ",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/ai-additions/",
+   "source": "AI Additions 2026-12-28 package record, stored"
+  },
+  {
+   "id": "doc-context-pack",
+   "title": "Context pack citations budget",
+   "category": "corpus-doc",
+   "summary": "A context pack is budget bounded retrieved text with citation ids, ready to feed a local or cloud model. If nothing matches, the pack says so instead of fabricating. Honest limit: local/static; cloud not deployed Path: ",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/ai-additions/",
+   "source": "AI Additions 2026-12-28 package record, stored"
+  },
+  {
+   "id": "doc-trace",
+   "title": "Execution trace",
+   "category": "corpus-doc",
+   "summary": "Tool calls and fleet steps return a trace: what was selected, validated, executed, how long it took, and any error. The trace is the proof, not an echo of the request. Honest limit: local/static; cloud not deployed Path: ",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/ai-additions/",
+   "source": "AI Additions 2026-12-28 package record, stored"
+  },
+  {
+   "id": "doc-offline",
+   "title": "Offline local first",
+   "category": "corpus-doc",
+   "summary": "Local first means the demos work with no network, no key, and no cost. Cloud adds model quality; it is not required for the local tools, search, vault, or fleet simulation. Honest limit: local/static; cloud not deployed Path: ",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/ai-additions/",
+   "source": "AI Additions 2026-12-28 package record, stored"
+  },
+  {
+   "id": "doc-eval",
+   "title": "Evaluation harness",
+   "category": "corpus-doc",
+   "summary": "Executed tests count what passes and name what fails. Phone verdict is the final proof; test counts alone never substitute for it working on the phone. Honest limit: local/static; cloud not deployed Path: ",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/ai-additions/",
+   "source": "AI Additions 2026-12-28 package record, stored"
+  },
+  {
+   "id": "agent-01",
+   "title": "Research source-finder",
+   "category": "agent",
+   "summary": "Research source-finder legitimate-only agent Honest limit: local/static; cloud not deployed Path: ",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/ai-additions/",
+   "source": "AI Additions 2026-12-28 package record, stored"
+  },
+  {
+   "id": "agent-02",
+   "title": "Research fact-checker",
+   "category": "agent",
+   "summary": "Research fact-checker legitimate-only agent Honest limit: local/static; cloud not deployed Path: ",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/ai-additions/",
+   "source": "AI Additions 2026-12-28 package record, stored"
+  },
+  {
+   "id": "agent-03",
+   "title": "Research summarizer",
+   "category": "agent",
+   "summary": "Research summarizer legitimate-only agent Honest limit: local/static; cloud not deployed Path: ",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/ai-additions/",
+   "source": "AI Additions 2026-12-28 package record, stored"
+  },
+  {
+   "id": "agent-04",
+   "title": "Research citation-keeper",
+   "category": "agent",
+   "summary": "Research citation-keeper legitimate-only agent Honest limit: local/static; cloud not deployed Path: ",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/ai-additions/",
+   "source": "AI Additions 2026-12-28 package record, stored"
+  },
+  {
+   "id": "agent-05",
+   "title": "Research gap-spotter",
+   "category": "agent",
+   "summary": "Research gap-spotter legitimate-only agent Honest limit: local/static; cloud not deployed Path: ",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/ai-additions/",
+   "source": "AI Additions 2026-12-28 package record, stored"
+  },
+  {
+   "id": "agent-06",
+   "title": "Research archivist",
+   "category": "agent",
+   "summary": "Research archivist legitimate-only agent Honest limit: local/static; cloud not deployed Path: ",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/ai-additions/",
+   "source": "AI Additions 2026-12-28 package record, stored"
+  },
+  {
+   "id": "agent-07",
+   "title": "Writing outliner",
+   "category": "agent",
+   "summary": "Writing outliner legitimate-only agent Honest limit: local/static; cloud not deployed Path: ",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/ai-additions/",
+   "source": "AI Additions 2026-12-28 package record, stored"
+  },
+  {
+   "id": "agent-08",
+   "title": "Writing drafter",
+   "category": "agent",
+   "summary": "Writing drafter legitimate-only agent Honest limit: local/static; cloud not deployed Path: ",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/ai-additions/",
+   "source": "AI Additions 2026-12-28 package record, stored"
+  },
+  {
+   "id": "agent-09",
+   "title": "Writing editor",
+   "category": "agent",
+   "summary": "Writing editor legitimate-only agent Honest limit: local/static; cloud not deployed Path: ",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/ai-additions/",
+   "source": "AI Additions 2026-12-28 package record, stored"
+  },
+  {
+   "id": "agent-10",
+   "title": "Writing plain-language",
+   "category": "agent",
+   "summary": "Writing plain-language legitimate-only agent Honest limit: local/static; cloud not deployed Path: ",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/ai-additions/",
+   "source": "AI Additions 2026-12-28 package record, stored"
+  },
+  {
+   "id": "agent-11",
+   "title": "Writing headline",
+   "category": "agent",
+   "summary": "Writing headline legitimate-only agent Honest limit: local/static; cloud not deployed Path: ",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/ai-additions/",
+   "source": "AI Additions 2026-12-28 package record, stored"
+  },
+  {
+   "id": "agent-12",
+   "title": "Writing proofreader",
+   "category": "agent",
+   "summary": "Writing proofreader legitimate-only agent Honest limit: local/static; cloud not deployed Path: ",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/ai-additions/",
+   "source": "AI Additions 2026-12-28 package record, stored"
+  },
+  {
+   "id": "agent-13",
+   "title": "Data collector",
+   "category": "agent",
+   "summary": "Data collector legitimate-only agent Honest limit: local/static; cloud not deployed Path: ",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/ai-additions/",
+   "source": "AI Additions 2026-12-28 package record, stored"
+  },
+  {
+   "id": "agent-14",
+   "title": "Data cleaner",
+   "category": "agent",
+   "summary": "Data cleaner legitimate-only agent Honest limit: local/static; cloud not deployed Path: ",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/ai-additions/",
+   "source": "AI Additions 2026-12-28 package record, stored"
+  },
+  {
+   "id": "agent-15",
+   "title": "Data counter",
+   "category": "agent",
+   "summary": "Data counter legitimate-only agent Honest limit: local/static; cloud not deployed Path: ",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/ai-additions/",
+   "source": "AI Additions 2026-12-28 package record, stored"
+  },
+  {
+   "id": "agent-16",
+   "title": "Data chart-maker",
+   "category": "agent",
+   "summary": "Data chart-maker legitimate-only agent Honest limit: local/static; cloud not deployed Path: ",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/ai-additions/",
+   "source": "AI Additions 2026-12-28 package record, stored"
+  },
+  {
+   "id": "agent-17",
+   "title": "Data dedupe",
+   "category": "agent",
+   "summary": "Data dedupe legitimate-only agent Honest limit: local/static; cloud not deployed Path: ",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/ai-additions/",
+   "source": "AI Additions 2026-12-28 package record, stored"
+  },
+  {
+   "id": "agent-18",
+   "title": "Data validator",
+   "category": "agent",
+   "summary": "Data validator legitimate-only agent Honest limit: local/static; cloud not deployed Path: ",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/ai-additions/",
+   "source": "AI Additions 2026-12-28 package record, stored"
+  },
+  {
+   "id": "agent-19",
+   "title": "Code planner",
+   "category": "agent",
+   "summary": "Code planner legitimate-only agent Honest limit: local/static; cloud not deployed Path: ",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/ai-additions/",
+   "source": "AI Additions 2026-12-28 package record, stored"
+  },
+  {
+   "id": "agent-20",
+   "title": "Code implementer",
+   "category": "agent",
+   "summary": "Code implementer legitimate-only agent Honest limit: local/static; cloud not deployed Path: ",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/ai-additions/",
+   "source": "AI Additions 2026-12-28 package record, stored"
+  },
+  {
+   "id": "agent-21",
+   "title": "Code reviewer",
+   "category": "agent",
+   "summary": "Code reviewer legitimate-only agent Honest limit: local/static; cloud not deployed Path: ",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/ai-additions/",
+   "source": "AI Additions 2026-12-28 package record, stored"
+  },
+  {
+   "id": "agent-22",
+   "title": "Code tester",
+   "category": "agent",
+   "summary": "Code tester legitimate-only agent Honest limit: local/static; cloud not deployed Path: ",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/ai-additions/",
+   "source": "AI Additions 2026-12-28 package record, stored"
+  },
+  {
+   "id": "agent-23",
+   "title": "Code debugger",
+   "category": "agent",
+   "summary": "Code debugger legitimate-only agent Honest limit: local/static; cloud not deployed Path: ",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/ai-additions/",
+   "source": "AI Additions 2026-12-28 package record, stored"
+  },
+  {
+   "id": "agent-24",
+   "title": "Code documenter",
+   "category": "agent",
+   "summary": "Code documenter legitimate-only agent Honest limit: local/static; cloud not deployed Path: ",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/ai-additions/",
+   "source": "AI Additions 2026-12-28 package record, stored"
+  },
+  {
+   "id": "agent-25",
+   "title": "Design layout",
+   "category": "agent",
+   "summary": "Design layout legitimate-only agent Honest limit: local/static; cloud not deployed Path: ",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/ai-additions/",
+   "source": "AI Additions 2026-12-28 package record, stored"
+  },
+  {
+   "id": "agent-26",
+   "title": "Design color",
+   "category": "agent",
+   "summary": "Design color legitimate-only agent Honest limit: local/static; cloud not deployed Path: ",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/ai-additions/",
+   "source": "AI Additions 2026-12-28 package record, stored"
+  },
+  {
+   "id": "agent-27",
+   "title": "Design typography",
+   "category": "agent",
+   "summary": "Design typography legitimate-only agent Honest limit: local/static; cloud not deployed Path: ",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/ai-additions/",
+   "source": "AI Additions 2026-12-28 package record, stored"
+  },
+  {
+   "id": "agent-28",
+   "title": "Design accessibility",
+   "category": "agent",
+   "summary": "Design accessibility legitimate-only agent Honest limit: local/static; cloud not deployed Path: ",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/ai-additions/",
+   "source": "AI Additions 2026-12-28 package record, stored"
+  },
+  {
+   "id": "agent-29",
+   "title": "Design mobile",
+   "category": "agent",
+   "summary": "Design mobile legitimate-only agent Honest limit: local/static; cloud not deployed Path: ",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/ai-additions/",
+   "source": "AI Additions 2026-12-28 package record, stored"
+  },
+  {
+   "id": "agent-30",
+   "title": "Design icon",
+   "category": "agent",
+   "summary": "Design icon legitimate-only agent Honest limit: local/static; cloud not deployed Path: ",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/ai-additions/",
+   "source": "AI Additions 2026-12-28 package record, stored"
+  },
+  {
+   "id": "agent-31",
+   "title": "QA smoke-test",
+   "category": "agent",
+   "summary": "QA smoke-test legitimate-only agent Honest limit: local/static; cloud not deployed Path: ",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/ai-additions/",
+   "source": "AI Additions 2026-12-28 package record, stored"
+  },
+  {
+   "id": "agent-32",
+   "title": "QA edge-cases",
+   "category": "agent",
+   "summary": "QA edge-cases legitimate-only agent Honest limit: local/static; cloud not deployed Path: ",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/ai-additions/",
+   "source": "AI Additions 2026-12-28 package record, stored"
+  },
+  {
+   "id": "agent-33",
+   "title": "QA regression",
+   "category": "agent",
+   "summary": "QA regression legitimate-only agent Honest limit: local/static; cloud not deployed Path: ",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/ai-additions/",
+   "source": "AI Additions 2026-12-28 package record, stored"
+  },
+  {
+   "id": "agent-34",
+   "title": "QA link-check",
+   "category": "agent",
+   "summary": "QA link-check legitimate-only agent Honest limit: local/static; cloud not deployed Path: ",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/ai-additions/",
+   "source": "AI Additions 2026-12-28 package record, stored"
+  },
+  {
+   "id": "agent-35",
+   "title": "QA count-verify",
+   "category": "agent",
+   "summary": "QA count-verify legitimate-only agent Honest limit: local/static; cloud not deployed Path: ",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/ai-additions/",
+   "source": "AI Additions 2026-12-28 package record, stored"
+  },
+  {
+   "id": "agent-36",
+   "title": "QA honest-labels",
+   "category": "agent",
+   "summary": "QA honest-labels legitimate-only agent Honest limit: local/static; cloud not deployed Path: ",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/ai-additions/",
+   "source": "AI Additions 2026-12-28 package record, stored"
+  },
+  {
+   "id": "agent-37",
+   "title": "Memory vault-keeper",
+   "category": "agent",
+   "summary": "Memory vault-keeper legitimate-only agent Honest limit: local/static; cloud not deployed Path: ",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/ai-additions/",
+   "source": "AI Additions 2026-12-28 package record, stored"
+  },
+  {
+   "id": "agent-38",
+   "title": "Memory context-packer",
+   "category": "agent",
+   "summary": "Memory context-packer legitimate-only agent Honest limit: local/static; cloud not deployed Path: ",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/ai-additions/",
+   "source": "AI Additions 2026-12-28 package record, stored"
+  },
+  {
+   "id": "agent-39",
+   "title": "Memory tagger",
+   "category": "agent",
+   "summary": "Memory tagger legitimate-only agent Honest limit: local/static; cloud not deployed Path: ",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/ai-additions/",
+   "source": "AI Additions 2026-12-28 package record, stored"
+  },
+  {
+   "id": "agent-40",
+   "title": "Memory retriever",
+   "category": "agent",
+   "summary": "Memory retriever legitimate-only agent Honest limit: local/static; cloud not deployed Path: ",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/ai-additions/",
+   "source": "AI Additions 2026-12-28 package record, stored"
+  },
+  {
+   "id": "agent-41",
+   "title": "Memory compactor",
+   "category": "agent",
+   "summary": "Memory compactor legitimate-only agent Honest limit: local/static; cloud not deployed Path: ",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/ai-additions/",
+   "source": "AI Additions 2026-12-28 package record, stored"
+  },
+  {
+   "id": "agent-42",
+   "title": "Memory exporter",
+   "category": "agent",
+   "summary": "Memory exporter legitimate-only agent Honest limit: local/static; cloud not deployed Path: ",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/ai-additions/",
+   "source": "AI Additions 2026-12-28 package record, stored"
+  },
+  {
+   "id": "agent-43",
+   "title": "Ops orchestrator",
+   "category": "agent",
+   "summary": "Ops orchestrator legitimate-only agent Honest limit: local/static; cloud not deployed Path: ",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/ai-additions/",
+   "source": "AI Additions 2026-12-28 package record, stored"
+  },
+  {
+   "id": "agent-44",
+   "title": "Ops scheduler",
+   "category": "agent",
+   "summary": "Ops scheduler legitimate-only agent Honest limit: local/static; cloud not deployed Path: ",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/ai-additions/",
+   "source": "AI Additions 2026-12-28 package record, stored"
+  },
+  {
+   "id": "agent-45",
+   "title": "Ops budget-watch",
+   "category": "agent",
+   "summary": "Ops budget-watch legitimate-only agent Honest limit: local/static; cloud not deployed Path: ",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/ai-additions/",
+   "source": "AI Additions 2026-12-28 package record, stored"
+  },
+  {
+   "id": "agent-46",
+   "title": "Ops trace-keeper",
+   "category": "agent",
+   "summary": "Ops trace-keeper legitimate-only agent Honest limit: local/static; cloud not deployed Path: ",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/ai-additions/",
+   "source": "AI Additions 2026-12-28 package record, stored"
+  },
+  {
+   "id": "agent-47",
+   "title": "Ops reporter",
+   "category": "agent",
+   "summary": "Ops reporter legitimate-only agent Honest limit: local/static; cloud not deployed Path: ",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/ai-additions/",
+   "source": "AI Additions 2026-12-28 package record, stored"
+  },
+  {
+   "id": "agent-48",
+   "title": "Ops gatekeeper",
+   "category": "agent",
+   "summary": "Ops gatekeeper legitimate-only agent Honest limit: local/static; cloud not deployed Path: ",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/ai-additions/",
+   "source": "AI Additions 2026-12-28 package record, stored"
+  },
+  {
+   "id": "tool-calculator",
+   "title": "calculator",
+   "category": "tool",
+   "summary": "Local tool executed in-page by the rule-based planner (labeled not-LLM). Honest limit: local/static; cloud not deployed Path: ",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/ai-additions/",
+   "source": "AI Additions 2026-12-28 package record, stored"
+  },
+  {
+   "id": "tool-word_count",
+   "title": "word_count",
+   "category": "tool",
+   "summary": "Local tool executed in-page by the rule-based planner (labeled not-LLM). Honest limit: local/static; cloud not deployed Path: ",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/ai-additions/",
+   "source": "AI Additions 2026-12-28 package record, stored"
+  },
+  {
+   "id": "tool-summarize_extract",
+   "title": "summarize_extract",
+   "category": "tool",
+   "summary": "Local tool executed in-page by the rule-based planner (labeled not-LLM). Honest limit: local/static; cloud not deployed Path: ",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/ai-additions/",
+   "source": "AI Additions 2026-12-28 package record, stored"
+  },
+  {
+   "id": "tool-hash_text",
+   "title": "hash_text",
+   "category": "tool",
+   "summary": "Local tool executed in-page by the rule-based planner (labeled not-LLM). Honest limit: local/static; cloud not deployed Path: ",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/ai-additions/",
+   "source": "AI Additions 2026-12-28 package record, stored"
+  },
+  {
+   "id": "tool-slugify",
+   "title": "slugify",
+   "category": "tool",
+   "summary": "Local tool executed in-page by the rule-based planner (labeled not-LLM). Honest limit: local/static; cloud not deployed Path: ",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/ai-additions/",
+   "source": "AI Additions 2026-12-28 package record, stored"
+  },
+  {
+   "id": "tool-unit_convert",
+   "title": "unit_convert",
+   "category": "tool",
+   "summary": "Local tool executed in-page by the rule-based planner (labeled not-LLM). Honest limit: local/static; cloud not deployed Path: ",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/ai-additions/",
+   "source": "AI Additions 2026-12-28 package record, stored"
+  },
+  {
+   "id": "tool-date_diff",
+   "title": "date_diff",
+   "category": "tool",
+   "summary": "Local tool executed in-page by the rule-based planner (labeled not-LLM). Honest limit: local/static; cloud not deployed Path: ",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/ai-additions/",
+   "source": "AI Additions 2026-12-28 package record, stored"
+  },
+  {
+   "id": "tool-json_format",
+   "title": "json_format",
+   "category": "tool",
+   "summary": "Local tool executed in-page by the rule-based planner (labeled not-LLM). Honest limit: local/static; cloud not deployed Path: ",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/ai-additions/",
+   "source": "AI Additions 2026-12-28 package record, stored"
+  },
+  {
+   "id": "tool-checklist_make",
+   "title": "checklist_make",
+   "category": "tool",
+   "summary": "Local tool executed in-page by the rule-based planner (labeled not-LLM). Honest limit: local/static; cloud not deployed Path: ",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/ai-additions/",
+   "source": "AI Additions 2026-12-28 package record, stored"
+  },
+  {
+   "id": "tool-search_corpus",
+   "title": "search_corpus",
+   "category": "tool",
+   "summary": "Local tool executed in-page by the rule-based planner (labeled not-LLM). Honest limit: local/static; cloud not deployed Path: ",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/ai-additions/",
+   "source": "AI Additions 2026-12-28 package record, stored"
+  },
+  {
+   "id": "tool-memory_store",
+   "title": "memory_store",
+   "category": "tool",
+   "summary": "Local tool executed in-page by the rule-based planner (labeled not-LLM). Honest limit: local/static; cloud not deployed Path: ",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/ai-additions/",
+   "source": "AI Additions 2026-12-28 package record, stored"
+  },
+  {
+   "id": "tool-memory_pull",
+   "title": "memory_pull",
+   "category": "tool",
+   "summary": "Local tool executed in-page by the rule-based planner (labeled not-LLM). Honest limit: local/static; cloud not deployed Path: ",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/ai-additions/",
+   "source": "AI Additions 2026-12-28 package record, stored"
+  }
+ ]
+}

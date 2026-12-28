@@ -1,0 +1,443 @@
+Signature Knowledge Libraries
+By Anonymous of Peace. Free to use. No claim of consciousness or self-awareness is made.
+
+The Signature Database: 24 knowledge categories, official + Signature pair each.
+Public-domain / open metadata only. No paywall text, no private data. Every Signature record pairs its official record with provenance. Domain plan is a plan only — no domain purchased.
+
+Items/groups: 24  Databases: 96 (public+Signature pair each)  Stored records: 768
+Live: https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/knowledge-libraries/  Original: https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/knowledge-libraries/original.html  Phone app: https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/knowledge-libraries/app.html
+
+ITEM APIs Catalog: 16 public + 16 Signature records
+  DB 2.0+AI: https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/databases/database.html?db=knowledge-apis-catalog  Signature: https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/databases/database.html?db=knowledge-apis-catalog-signature
+ITEM Astronomy: 16 public + 16 Signature records
+  DB 2.0+AI: https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/databases/database.html?db=knowledge-astronomy  Signature: https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/databases/database.html?db=knowledge-astronomy-signature
+ITEM Biographies: 16 public + 16 Signature records
+  DB 2.0+AI: https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/databases/database.html?db=knowledge-biographies  Signature: https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/databases/database.html?db=knowledge-biographies-signature
+ITEM Code Libraries: 16 public + 16 Signature records
+  DB 2.0+AI: https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/databases/database.html?db=knowledge-code-libraries  Signature: https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/databases/database.html?db=knowledge-code-libraries-signature
+ITEM Constants: 16 public + 16 Signature records
+  DB 2.0+AI: https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/databases/database.html?db=knowledge-constants  Signature: https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/databases/database.html?db=knowledge-constants-signature
+ITEM Datasets Catalog: 16 public + 16 Signature records
+  DB 2.0+AI: https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/databases/database.html?db=knowledge-datasets-catalog  Signature: https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/databases/database.html?db=knowledge-datasets-catalog-signature
+ITEM Dictionary: 16 public + 16 Signature records
+  DB 2.0+AI: https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/databases/database.html?db=knowledge-dictionary  Signature: https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/databases/database.html?db=knowledge-dictionary-signature
+ITEM Elements: 16 public + 16 Signature records
+  DB 2.0+AI: https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/databases/database.html?db=knowledge-elements  Signature: https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/databases/database.html?db=knowledge-elements-signature
+ITEM Encyclopedia: 16 public + 16 Signature records
+  DB 2.0+AI: https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/databases/database.html?db=knowledge-encyclopedia  Signature: https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/databases/database.html?db=knowledge-encyclopedia-signature
+ITEM Formulas: 16 public + 16 Signature records
+  DB 2.0+AI: https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/databases/database.html?db=knowledge-formulas  Signature: https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/databases/database.html?db=knowledge-formulas-signature
+ITEM Languages: 16 public + 16 Signature records
+  DB 2.0+AI: https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/databases/database.html?db=knowledge-languages  Signature: https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/databases/database.html?db=knowledge-languages-signature
+ITEM Laws & Public Codes: 16 public + 16 Signature records
+  DB 2.0+AI: https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/databases/database.html?db=knowledge-laws-public-codes  Signature: https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/databases/database.html?db=knowledge-laws-public-codes-signature
+ITEM Maps, Gazetteer & Geography: 16 public + 16 Signature records
+  DB 2.0+AI: https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/databases/database.html?db=knowledge-maps-gazetteer-geography  Signature: https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/databases/database.html?db=knowledge-maps-gazetteer-geography-signature
+ITEM Papers — Metadata & Citations: 16 public + 16 Signature records
+  DB 2.0+AI: https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/databases/database.html?db=knowledge-papers-metadata-citations  Signature: https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/databases/database.html?db=knowledge-papers-metadata-citations-signature
+ITEM Patents: 16 public + 16 Signature records
+  DB 2.0+AI: https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/databases/database.html?db=knowledge-patents  Signature: https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/databases/database.html?db=knowledge-patents-signature
+ITEM Proverbs: 16 public + 16 Signature records
+  DB 2.0+AI: https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/databases/database.html?db=knowledge-proverbs  Signature: https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/databases/database.html?db=knowledge-proverbs-signature
+ITEM Public Books & Public-Domain Metadata: 16 public + 16 Signature records
+  DB 2.0+AI: https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/databases/database.html?db=knowledge-public-books-public-domain-metadata  Signature: https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/databases/database.html?db=knowledge-public-books-public-domain-metadata-signature
+ITEM Quotes: 16 public + 16 Signature records
+  DB 2.0+AI: https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/databases/database.html?db=knowledge-quotes  Signature: https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/databases/database.html?db=knowledge-quotes-signature
+ITEM Recipes: 16 public + 16 Signature records
+  DB 2.0+AI: https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/databases/database.html?db=knowledge-recipes  Signature: https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/databases/database.html?db=knowledge-recipes-signature
+ITEM Species: 16 public + 16 Signature records
+  DB 2.0+AI: https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/databases/database.html?db=knowledge-species  Signature: https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/databases/database.html?db=knowledge-species-signature
+ITEM Standards: 16 public + 16 Signature records
+  DB 2.0+AI: https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/databases/database.html?db=knowledge-standards  Signature: https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/databases/database.html?db=knowledge-standards-signature
+ITEM Thesaurus: 16 public + 16 Signature records
+  DB 2.0+AI: https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/databases/database.html?db=knowledge-thesaurus  Signature: https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/databases/database.html?db=knowledge-thesaurus-signature
+ITEM Timeline & History: 16 public + 16 Signature records
+  DB 2.0+AI: https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/databases/database.html?db=knowledge-timeline-history  Signature: https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/databases/database.html?db=knowledge-timeline-history-signature
+ITEM Units: 16 public + 16 Signature records
+  DB 2.0+AI: https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/databases/database.html?db=knowledge-units  Signature: https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/databases/database.html?db=knowledge-units-signature
+
+RECORDS (aggregate index; full records in each database pair file):
+KL-24-0001-OFF Crossref REST API [APIs Catalog] Scholarly metadata lookup by DOI and query; no key required for basic use. 
+KL-24-0002-OFF OpenAlex API [APIs Catalog] Scholarly works, authors and concepts; open access. 
+KL-24-0003-OFF GBIF API [APIs Catalog] Species and occurrence data; open access. 
+KL-24-0004-OFF NASA APIs [APIs Catalog] Space and Earth data endpoints; free API key from NASA. 
+KL-24-0005-OFF OpenStreetMap Overpass API [APIs Catalog] Query OSM map data; open access with fair-use limits. 
+KL-24-0006-OFF Wikidata SPARQL Service [APIs Catalog] Query Wikidata knowledge graph; open access. 
+KL-24-0007-OFF PubChem PUG REST [APIs Catalog] Chemical compound data; open access. 
+KL-24-0008-OFF data.gov CKAN API [APIs Catalog] Catalog search for US open datasets; open access. 
+KL-24-0009-OFF Library of Congress API [APIs Catalog] Catalog and digital collections metadata; open access. 
+KL-24-0010-OFF Internet Archive API [APIs Catalog] Item metadata and advanced search; open access. 
+KL-24-0011-OFF Open Library API [APIs Catalog] Book and author metadata; open access. 
+KL-24-0012-OFF Europe PMC API [APIs Catalog] Life-science literature metadata and full texts; open access. 
+KL-24-0013-OFF Semantic Scholar API [APIs Catalog] Paper and author metadata; open access with rate limits. 
+KL-24-0014-OFF USGS Water Services API [APIs Catalog] Streamflow and water data; open access. 
+KL-24-0015-OFF NOAA CDO API [APIs Catalog] Climate data online; free token from NOAA. 
+KL-24-0016-OFF REST Countries API [APIs Catalog] Country metadata; open access. 
+KL-20-0001-OFF Sun [Astronomy] Star at the center of the Solar System; G-type main-sequence star. 
+KL-20-0002-OFF Moon [Astronomy] Earth's natural satellite; tidally locked, phases from orbital geometry. 
+KL-20-0003-OFF Mercury [Astronomy] Smallest planet, closest to the Sun. 
+KL-20-0004-OFF Venus [Astronomy] Second planet; dense atmosphere, hottest planetary surface. 
+KL-20-0005-OFF Earth [Astronomy] Third planet; only known world with life. 
+KL-20-0006-OFF Mars [Astronomy] Fourth planet; cold desert with polar ice caps. 
+KL-20-0007-OFF Jupiter [Astronomy] Largest planet; gas giant with the Great Red Spot storm. 
+KL-20-0008-OFF Saturn [Astronomy] Gas giant known for its prominent ring system. 
+KL-20-0009-OFF Uranus [Astronomy] Ice giant rotating on its side. 
+KL-20-0010-OFF Neptune [Astronomy] Most distant planet; deep blue ice giant. 
+KL-20-0011-OFF Milky Way [Astronomy] Barred spiral galaxy containing the Solar System. 
+KL-20-0012-OFF Andromeda Galaxy [Astronomy] Nearest large spiral galaxy, about 2.5 million light-years away. 
+KL-20-0013-OFF Orion [Astronomy] Prominent constellation with the three-star Belt. 
+KL-20-0014-OFF Polaris [Astronomy] North Star, near the north celestial pole. 
+KL-20-0015-OFF Comet Halley [Astronomy] Periodic comet visible from Earth roughly every 76 years. 
+KL-20-0016-OFF International Space Station [Astronomy] Crewed orbital laboratory in low Earth orbit since 2000. 
+KL-11-0001-OFF Marie Curie (1867-1934) [Biographies] Physicist and chemist, pioneer of radioactivity research, two Nobel Prizes. 
+KL-11-0002-OFF Isaac Newton (1643-1727) [Biographies] Physicist and mathematician; laws of motion and universal gravitation. 
+KL-11-0003-OFF Ada Lovelace (1815-1852) [Biographies] Mathematician, wrote an early algorithm for Babbage's Analytical Engine. 
+KL-11-0004-OFF Leonardo da Vinci (1452-1519) [Biographies] Renaissance artist and polymath; painting, anatomy and engineering studies. 
+KL-11-0005-OFF Charles Darwin (1809-1882) [Biographies] Naturalist; evolution by natural selection, On the Origin of Species (1859). 
+KL-11-0006-OFF Nikola Tesla (1856-1943) [Biographies] Inventor and electrical engineer; alternating-current systems. 
+KL-11-0007-OFF Alan Turing (1912-1954) [Biographies] Mathematician and computer-science pioneer; Turing machine and codebreaking. 
+KL-11-0008-OFF Katherine Johnson (1918-2020) [Biographies] NASA mathematician whose orbital calculations supported early US spaceflight. 
+KL-11-0009-OFF Aristotle (384-322 BCE) [Biographies] Greek philosopher; logic, ethics, politics and natural philosophy. 
+KL-11-0010-OFF Galileo Galilei (1564-1642) [Biographies] Astronomer and physicist; telescopic observations and motion studies. 
+KL-11-0011-OFF Florence Nightingale (1820-1910) [Biographies] Nurse and statistician; founder of modern nursing practice. 
+KL-11-0012-OFF Frederick Douglass (c.1818-1895) [Biographies] Abolitionist, orator and author; Narrative of his life (1845). 
+KL-11-0013-OFF Amelia Earhart (1897-1937) [Biographies] Aviator; first woman to fly solo across the Atlantic (1932). 
+KL-11-0014-OFF Albert Einstein (1879-1955) [Biographies] Physicist; relativity and photoelectric effect, Nobel Prize 1921. 
+KL-11-0015-OFF Jane Austen (1775-1817) [Biographies] Novelist; Pride and Prejudice, Emma and other works of social observation. 
+KL-11-0016-OFF Leonardo Fibonacci (c.1170-c.1250) [Biographies] Mathematician who popularized Hindu-Arabic numerals in Europe. 
+KL-22-0001-OFF Python Standard Library [Code Libraries] Built-in modules for files, data, networking and more; PSF License. 
+KL-22-0002-OFF NumPy [Code Libraries] Numerical computing arrays for Python; BSD-3-Clause. 
+KL-22-0003-OFF pandas [Code Libraries] Data analysis and manipulation for Python; BSD-3-Clause. 
+KL-22-0004-OFF React [Code Libraries] JavaScript library for building user interfaces; MIT License. 
+KL-22-0005-OFF D3.js [Code Libraries] JavaScript library for data-driven documents and visualization; ISC License. 
+KL-22-0006-OFF SQLite [Code Libraries] Embedded relational database engine; public domain. 
+KL-22-0007-OFF OpenSSL [Code Libraries] TLS and cryptography toolkit; Apache License 2.0 (3.x). 
+KL-22-0008-OFF curl [Code Libraries] Command-line tool and library for transferring data with URLs; curl license (MIT-like). 
+KL-22-0009-OFF TensorFlow [Code Libraries] Machine-learning framework; Apache License 2.0. 
+KL-22-0010-OFF PyTorch [Code Libraries] Machine-learning framework; BSD-style license. 
+KL-22-0011-OFF scikit-learn [Code Libraries] Machine-learning library for Python; BSD-3-Clause. 
+KL-22-0012-OFF Matplotlib [Code Libraries] Plotting library for Python; PSF-based license. 
+KL-22-0013-OFF Requests [Code Libraries] HTTP library for Python; Apache License 2.0. 
+KL-22-0014-OFF Flask [Code Libraries] Web microframework for Python; BSD-3-Clause. 
+KL-22-0015-OFF PostgreSQL [Code Libraries] Relational database system; PostgreSQL License (permissive). 
+KL-22-0016-OFF Git [Code Libraries] Distributed version-control system; GPL-2.0. 
+KL-07-0001-OFF Speed of Light (c) [Constants] 299,792,458 m/s exactly (SI definition). 
+KL-07-0002-OFF Gravitational Constant (G) [Constants] Approximately 6.67430e-11 m^3 kg^-1 s^-2 (CODATA). 
+KL-07-0003-OFF Planck Constant (h) [Constants] 6.62607015e-34 J s exactly (SI definition). 
+KL-07-0004-OFF Elementary Charge (e) [Constants] 1.602176634e-19 C exactly (SI definition). 
+KL-07-0005-OFF Avogadro Constant (N_A) [Constants] 6.02214076e23 mol^-1 exactly (SI definition). 
+KL-07-0006-OFF Boltzmann Constant (k) [Constants] 1.380649e-23 J/K exactly (SI definition). 
+KL-07-0007-OFF Reduced Planck Constant (hbar) [Constants] h / (2 pi), approximately 1.054571817e-34 J s. 
+KL-07-0008-OFF Standard Gravity (g) [Constants] 9.80665 m/s^2 by definition. 
+KL-07-0009-OFF Gas Constant (R) [Constants] Approximately 8.314462618 J mol^-1 K^-1. 
+KL-07-0010-OFF Electron Mass [Constants] Approximately 9.1093837e-31 kg (CODATA). 
+KL-07-0011-OFF Proton Mass [Constants] Approximately 1.67262192e-27 kg (CODATA). 
+KL-07-0012-OFF Fine-Structure Constant (alpha) [Constants] Approximately 1/137.036, dimensionless. 
+KL-07-0013-OFF Vacuum Permittivity (epsilon_0) [Constants] Approximately 8.8541878128e-12 F/m. 
+KL-07-0014-OFF Vacuum Permeability (mu_0) [Constants] Approximately 1.25663706212e-6 H/m. 
+KL-07-0015-OFF Stefan-Boltzmann Constant [Constants] Approximately 5.670374419e-8 W m^-2 K^-4. 
+KL-07-0016-OFF Pi (pi) [Constants] Approximately 3.14159265358979, ratio of circumference to diameter. 
+KL-23-0001-OFF data.gov [Datasets Catalog] US federal open-data catalog; per-dataset licenses at source. 
+KL-23-0002-OFF NASA Open Data Portal [Datasets Catalog] NASA datasets and APIs catalog; generally public domain. 
+KL-23-0003-OFF GBIF Occurrence Data [Datasets Catalog] Species occurrence records; CC BY / CC0 per dataset. 
+KL-23-0004-OFF OpenStreetMap Data [Datasets Catalog] Crowd-sourced world map data; ODbL. 
+KL-23-0005-OFF Common Crawl [Datasets Catalog] Open web-crawl corpus; terms at source. 
+KL-23-0006-OFF Wikidata [Datasets Catalog] Structured knowledge base; CC0. 
+KL-23-0007-OFF DBpedia [Datasets Catalog] Structured data extracted from Wikipedia; CC BY-SA. 
+KL-23-0008-OFF Project Gutenberg Catalog [Datasets Catalog] Public-domain book catalog and texts. 
+KL-23-0009-OFF Crossref Metadata [Datasets Catalog] Scholarly work metadata; CC0. 
+KL-23-0010-OFF OpenAlex [Datasets Catalog] Open catalog of scholarly works and authors; CC0. 
+KL-23-0011-OFF PubChem [Datasets Catalog] Chemical information database; public access, terms at source. 
+KL-23-0012-OFF NOAA Climate Data [Datasets Catalog] Weather and climate records; public access. 
+KL-23-0013-OFF USGS Data [Datasets Catalog] Geological and geographic data; public domain (USGS). 
+KL-23-0014-OFF World Bank Open Data [Datasets Catalog] Development indicators; CC BY 4.0. 
+KL-23-0015-OFF EU Open Data Portal [Datasets Catalog] European Union institution datasets; per-dataset licenses. 
+KL-23-0016-OFF Internet Archive Metadata [Datasets Catalog] Catalog metadata for archived items; per-item rights. 
+KL-02-0001-OFF archive [Dictionary] A collection of records preserved for historical or reference value. 
+KL-02-0002-OFF citation [Dictionary] A reference to a source that supports a statement or identifies a work. 
+KL-02-0003-OFF license [Dictionary] Permission granting specified rights to use, copy or distribute a work. 
+KL-02-0004-OFF metadata [Dictionary] Data that describes other data, such as title, author, date and subject. 
+KL-02-0005-OFF public domain [Dictionary] Works not protected by copyright and free for anyone to use. 
+KL-02-0006-OFF algorithm [Dictionary] A defined step-by-step procedure for solving a problem or completing a task. 
+KL-02-0007-OFF database [Dictionary] An organized collection of structured information, stored for retrieval. 
+KL-02-0008-OFF generator [Dictionary] A program or device that produces records, content or power from inputs or rules. 
+KL-02-0009-OFF library [Dictionary] A collection of books, records or resources organized for access and use. 
+KL-02-0010-OFF record [Dictionary] A preserved item of information documenting a fact, event or work. 
+KL-02-0011-OFF source [Dictionary] The origin from which information, a quotation or a work is obtained. 
+KL-02-0012-OFF access [Dictionary] The ability or right to reach, read or use a resource. 
+KL-02-0013-OFF edition [Dictionary] A particular version of a published work, issued at a given time. 
+KL-02-0014-OFF catalog [Dictionary] An organized list of items with identifying details for finding them. 
+KL-02-0015-OFF index [Dictionary] An alphabetical or systematic guide to contents and where they occur. 
+KL-02-0016-OFF knowledge [Dictionary] Facts, information and skills acquired through experience or education. 
+KL-19-0001-OFF Hydrogen (H, 1) [Elements] Lightest element; gas, atomic number 1. 
+KL-19-0002-OFF Helium (He, 2) [Elements] Noble gas, atomic number 2; used in balloons and cryogenics. 
+KL-19-0003-OFF Lithium (Li, 3) [Elements] Alkali metal, atomic number 3; lightest metal. 
+KL-19-0004-OFF Beryllium (Be, 4) [Elements] Alkaline earth metal, atomic number 4. 
+KL-19-0005-OFF Boron (B, 5) [Elements] Metalloid, atomic number 5. 
+KL-19-0006-OFF Carbon (C, 6) [Elements] Nonmetal, atomic number 6; basis of organic chemistry. 
+KL-19-0007-OFF Nitrogen (N, 7) [Elements] Gas, atomic number 7; main component of Earth's air. 
+KL-19-0008-OFF Oxygen (O, 8) [Elements] Gas, atomic number 8; essential for respiration and combustion. 
+KL-19-0009-OFF Fluorine (F, 9) [Elements] Halogen gas, atomic number 9; most electronegative element. 
+KL-19-0010-OFF Neon (Ne, 10) [Elements] Noble gas, atomic number 10; used in lighting. 
+KL-19-0011-OFF Sodium (Na, 11) [Elements] Alkali metal, atomic number 11; component of table salt. 
+KL-19-0012-OFF Magnesium (Mg, 12) [Elements] Alkaline earth metal, atomic number 12. 
+KL-19-0013-OFF Aluminium (Al, 13) [Elements] Light metal, atomic number 13. 
+KL-19-0014-OFF Silicon (Si, 14) [Elements] Metalloid, atomic number 14; basis of semiconductors. 
+KL-19-0015-OFF Phosphorus (P, 15) [Elements] Nonmetal, atomic number 15; essential in DNA and bones. 
+KL-19-0016-OFF Sulfur (S, 16) [Elements] Nonmetal, atomic number 16; yellow solid in elemental form. 
+KL-01-0001-OFF Photosynthesis [Encyclopedia] Process by which green plants convert light, water and carbon dioxide into oxygen and energy-rich sugars. 
+KL-01-0002-OFF Gravity [Encyclopedia] Attraction between masses; on Earth it gives objects weight and holds orbits together. 
+KL-01-0003-OFF Evolution [Encyclopedia] Change in inherited traits of populations over generations, driven by variation and selection. 
+KL-01-0004-OFF Electricity [Encyclopedia] Flow and effects of electric charge, powering circuits, motors and lighting. 
+KL-01-0005-OFF Water Cycle [Encyclopedia] Continuous movement of water through evaporation, condensation, precipitation and collection. 
+KL-01-0006-OFF Plate Tectonics [Encyclopedia] Movement of Earth's lithospheric plates, shaping continents, mountains and earthquakes. 
+KL-01-0007-OFF Human Brain [Encyclopedia] Organ of the nervous system responsible for thought, memory, emotion and control of the body. 
+KL-01-0008-OFF Internet [Encyclopedia] Global network of interconnected computers exchanging data using standard protocols. 
+KL-01-0009-OFF Democracy [Encyclopedia] System of government in which citizens exercise power, typically through elections. 
+KL-01-0010-OFF Climate [Encyclopedia] Long-term pattern of weather in a region, distinct from day-to-day weather. 
+KL-01-0011-OFF Atom [Encyclopedia] Smallest unit of an element, composed of protons, neutrons and electrons. 
+KL-01-0012-OFF Cell [Encyclopedia] Basic structural and functional unit of living organisms. 
+KL-01-0013-OFF Ocean [Encyclopedia] Vast body of salt water covering most of Earth's surface, divided into named basins. 
+KL-01-0014-OFF Solar System [Encyclopedia] The Sun and the objects gravitationally bound to it, including eight planets. 
+KL-01-0015-OFF Language [Encyclopedia] System of communication using sounds, signs or symbols with shared rules. 
+KL-01-0016-OFF Mathematics [Encyclopedia] Study of number, quantity, structure, space and change using logic and proof. 
+KL-06-0001-OFF Area of a Circle [Formulas] A = pi r^2, where r is the radius. 
+KL-06-0002-OFF Pythagorean Theorem [Formulas] a^2 + b^2 = c^2 for a right triangle with hypotenuse c. 
+KL-06-0003-OFF Ohm's Law [Formulas] V = I R: voltage equals current times resistance. 
+KL-06-0004-OFF Newton's Second Law [Formulas] F = m a: force equals mass times acceleration. 
+KL-06-0005-OFF Mass-Energy Equivalence [Formulas] E = m c^2: energy equals mass times the speed of light squared. 
+KL-06-0006-OFF Quadratic Formula [Formulas] x = (-b +/- sqrt(b^2 - 4ac)) / (2a) solves ax^2 + bx + c = 0. 
+KL-06-0007-OFF Distance (constant speed) [Formulas] d = v t: distance equals speed times time. 
+KL-06-0008-OFF Density [Formulas] rho = m / V: mass per unit volume. 
+KL-06-0009-OFF Velocity [Formulas] v = d / t: displacement per unit time. 
+KL-06-0010-OFF Circumference of a Circle [Formulas] C = 2 pi r. 
+KL-06-0011-OFF Area of a Triangle [Formulas] A = (1/2) b h: half base times height. 
+KL-06-0012-OFF Slope of a Line [Formulas] m = (y2 - y1) / (x2 - x1). 
+KL-06-0013-OFF Compound Interest [Formulas] A = P (1 + r/n)^(n t). 
+KL-06-0014-OFF Ideal Gas Law [Formulas] P V = n R T. 
+KL-06-0015-OFF Kinetic Energy [Formulas] KE = (1/2) m v^2. 
+KL-06-0016-OFF Gravitational Potential Energy [Formulas] PE = m g h near Earth's surface. 
+KL-21-0001-OFF English [Languages] Germanic language; Latin script; global lingua franca. 
+KL-21-0002-OFF Spanish [Languages] Romance language; Latin script; official in Spain and much of Latin America. 
+KL-21-0003-OFF Mandarin Chinese [Languages] Sinitic language; Chinese characters; most spoken native language. 
+KL-21-0004-OFF Hindi [Languages] Indo-Aryan language; Devanagari script; widely spoken in India. 
+KL-21-0005-OFF Arabic [Languages] Semitic language; Arabic script; official across North Africa and West Asia. 
+KL-21-0006-OFF French [Languages] Romance language; Latin script; official in France and many other countries. 
+KL-21-0007-OFF Bengali [Languages] Indo-Aryan language; Bengali script; spoken in Bangladesh and West Bengal. 
+KL-21-0008-OFF Portuguese [Languages] Romance language; Latin script; official in Portugal and Brazil. 
+KL-21-0009-OFF Russian [Languages] Slavic language; Cyrillic script; widely spoken across Eurasia. 
+KL-21-0010-OFF Urdu [Languages] Indo-Aryan language; Perso-Arabic script; national language of Pakistan. 
+KL-21-0011-OFF Indonesian [Languages] Austronesian language; Latin script; official language of Indonesia. 
+KL-21-0012-OFF German [Languages] Germanic language; Latin script; official in Germany, Austria, Switzerland. 
+KL-21-0013-OFF Japanese [Languages] Japonic language; kanji and kana scripts; official in Japan. 
+KL-21-0014-OFF Swahili [Languages] Bantu language; Latin script; lingua franca of East Africa. 
+KL-21-0015-OFF Italian [Languages] Romance language; Latin script; official in Italy. 
+KL-21-0016-OFF Korean [Languages] Koreanic language; Hangul script; official in North and South Korea. 
+KL-16-0001-OFF US Constitution (1788) [Laws & Public Codes] Supreme law of the United States; public-domain government text. 
+KL-16-0002-OFF Bill of Rights (1791) [Laws & Public Codes] First ten amendments to the US Constitution; public domain. 
+KL-16-0003-OFF Declaration of Independence (1776) [Laws & Public Codes] Founding document of the United States; public domain. 
+KL-16-0004-OFF Copyright Act — 17 USC [Laws & Public Codes] Federal copyright law; public-domain government text, summarized here only. 
+KL-16-0005-OFF Freedom of Information Act (1966) [Laws & Public Codes] Law granting public access to federal agency records; public domain text. 
+KL-16-0006-OFF Civil Rights Act of 1964 [Laws & Public Codes] Federal law prohibiting discrimination; public domain text. 
+KL-16-0007-OFF Americans with Disabilities Act (1990) [Laws & Public Codes] Federal civil-rights law on disability access; public domain text. 
+KL-16-0008-OFF Clean Air Act [Laws & Public Codes] Federal law regulating air emissions; public domain text. 
+KL-16-0009-OFF Voting Rights Act of 1965 [Laws & Public Codes] Federal law protecting voting rights; public domain text. 
+KL-16-0010-OFF Federal Rules of Civil Procedure [Laws & Public Codes] Rules governing US federal civil cases; public domain text. 
+KL-16-0011-OFF Uniform Commercial Code (overview) [Laws & Public Codes] Model commercial law adopted by states; overview metadata only. 
+KL-16-0012-OFF Geneva Conventions (1949) [Laws & Public Codes] International humanitarian law treaties; official texts via ICRC. 
+KL-16-0013-OFF Universal Declaration of Human Rights (1948) [Laws & Public Codes] UN declaration of fundamental human rights; freely available. 
+KL-16-0014-OFF Patent Act — 35 USC [Laws & Public Codes] Federal patent law; public-domain government text. 
+KL-16-0015-OFF Trademark Act (Lanham Act) — 15 USC [Laws & Public Codes] Federal trademark law; public-domain government text. 
+KL-16-0016-OFF Social Security Act (1935) [Laws & Public Codes] Federal law establishing Social Security programs; public domain text. 
+KL-09-0001-OFF Africa [Maps, Gazetteer & Geography] Second-largest continent, spanning both hemispheres, bordered by the Atlantic and Indian Oceans. 
+KL-09-0002-OFF Asia [Maps, Gazetteer & Geography] Largest continent, from the Pacific to Europe, containing the Himalayas and Siberian plain. 
+KL-09-0003-OFF Europe [Maps, Gazetteer & Geography] Continent of the western Eurasian landmass, bordered by the Atlantic and Arctic Oceans. 
+KL-09-0004-OFF North America [Maps, Gazetteer & Geography] Continent containing Canada, the United States and Mexico, between Atlantic and Pacific. 
+KL-09-0005-OFF South America [Maps, Gazetteer & Geography] Continent south of Panama, containing the Amazon Basin and Andes. 
+KL-09-0006-OFF Oceania [Maps, Gazetteer & Geography] Region of Pacific islands including Australia, New Zealand and Polynesia. 
+KL-09-0007-OFF Antarctica [Maps, Gazetteer & Geography] Ice-covered continent around the South Pole, governed by treaty for peaceful research. 
+KL-09-0008-OFF Pacific Ocean [Maps, Gazetteer & Geography] Largest ocean, between Asia/Oceania and the Americas. 
+KL-09-0009-OFF Atlantic Ocean [Maps, Gazetteer & Geography] Ocean between the Americas and Europe/Africa. 
+KL-09-0010-OFF Indian Ocean [Maps, Gazetteer & Geography] Ocean between Africa, Asia and Australia. 
+KL-09-0011-OFF Arctic Ocean [Maps, Gazetteer & Geography] Smallest ocean, around the North Pole, largely ice-covered. 
+KL-09-0012-OFF Sahara [Maps, Gazetteer & Geography] Largest hot desert, across northern Africa. 
+KL-09-0013-OFF Amazon Basin [Maps, Gazetteer & Geography] South American drainage basin of the Amazon River, largely rainforest. 
+KL-09-0014-OFF Himalayas [Maps, Gazetteer & Geography] Mountain range in Asia containing Mount Everest, the highest peak on Earth. 
+KL-09-0015-OFF Nile River [Maps, Gazetteer & Geography] Major northeastern African river, among the longest in the world. 
+KL-09-0016-OFF Mississippi River [Maps, Gazetteer & Geography] Major North American river flowing from Minnesota to the Gulf of Mexico. 
+KL-13-0001-OFF Einstein (1905) Photoelectric Effect [Papers — Metadata & Citations] Annalen der Physik paper on light quanta; citation metadata only. 
+KL-13-0002-OFF Watson & Crick (1953) DNA Structure [Papers — Metadata & Citations] Nature paper proposing the double-helix structure of DNA; metadata only. 
+KL-13-0003-OFF Turing (1950) Computing Machinery and Intelligence [Papers — Metadata & Citations] Mind paper proposing the imitation game; metadata only. 
+KL-13-0004-OFF Shannon (1948) A Mathematical Theory of Communication [Papers — Metadata & Citations] Bell System Technical Journal; foundation of information theory; metadata only. 
+KL-13-0005-OFF Mendel (1866) Plant Hybridization [Papers — Metadata & Citations] Proceedings paper founding genetics; public-domain era, metadata + citation. 
+KL-13-0006-OFF Darwin & Wallace (1858) On the Tendency of Species [Papers — Metadata & Citations] Linnean Society papers presenting natural selection; metadata only. 
+KL-13-0007-OFF Bohr (1913) Constitution of Atoms and Molecules [Papers — Metadata & Citations] Philosophical Magazine atomic-model paper; metadata only. 
+KL-13-0008-OFF Heisenberg (1927) Uncertainty Principle [Papers — Metadata & Citations] Zeitschrift fur Physik paper; metadata only. 
+KL-13-0009-OFF Berners-Lee (1989) Information Management: A Proposal [Papers — Metadata & Citations] CERN proposal for the World Wide Web; metadata only. 
+KL-13-0010-OFF Curie & Curie (1898) Polonium and Radium [Papers — Metadata & Citations] Comptes Rendus notes announcing new radioactive elements; metadata only. 
+KL-13-0011-OFF Roentgen (1895) On a New Kind of Rays [Papers — Metadata & Citations] Paper announcing X-rays; metadata only. 
+KL-13-0012-OFF Fleming (1929) Penicillin [Papers — Metadata & Citations] British Journal of Experimental Pathology paper; metadata only. 
+KL-13-0013-OFF Hawking (1974) Black Hole Explosions? [Papers — Metadata & Citations] Nature letter on black-hole radiation; metadata only. 
+KL-13-0014-OFF Franklin, Gosling (1953) DNA Diffraction [Papers — Metadata & Citations] Nature paper on DNA molecular configuration; metadata only. 
+KL-13-0015-OFF McCulloch & Pitts (1943) Logical Calculus of Nervous Activity [Papers — Metadata & Citations] Bulletin of Mathematical Biophysics; early neural-network model; metadata only. 
+KL-13-0016-OFF Dijkstra (1959) Shortest Path [Papers — Metadata & Citations] Numerische Mathematik note on graph shortest paths; metadata only. 
+KL-14-0001-OFF Edison Electric Lamp — US223898 (1880) [Patents] Thomas Edison's incandescent lamp patent; expired, public record. 
+KL-14-0002-OFF Bell Telephone — US174465 (1876) [Patents] Alexander Graham Bell's telephone patent; expired, public record. 
+KL-14-0003-OFF Wright Flying Machine — US821393 (1906) [Patents] Wright brothers' flying-machine patent; expired, public record. 
+KL-14-0004-OFF Tesla Electro-Magnetic Motor — US381968 (1888) [Patents] Nikola Tesla's AC induction motor patent; expired, public record. 
+KL-14-0005-OFF Marconi Wireless Telegraphy (1896-1900) [Patents] Early radio patents by Guglielmo Marconi; expired, public records. 
+KL-14-0006-OFF Benz Motorwagen Patent (1886) [Patents] Karl Benz's automobile patent DRP 37435; expired, public record. 
+KL-14-0007-OFF Dunlop Pneumatic Tyre (1888) [Patents] John Boyd Dunlop's pneumatic tire patent; expired, public record. 
+KL-14-0008-OFF Singer Sewing Machine Patents (1851) [Patents] Isaac Singer's sewing-machine improvements; expired, public records. 
+KL-14-0009-OFF Morse Telegraph Patents (1840s) [Patents] Samuel Morse's telegraph patents; expired, public records. 
+KL-14-0010-OFF Whitney Cotton Gin (1794) [Patents] Eli Whitney's cotton gin patent; expired, public record. 
+KL-14-0011-OFF Goodyear Vulcanized Rubber (1844) [Patents] Charles Goodyear's rubber vulcanization patent; expired, public record. 
+KL-14-0012-OFF Nobel Dynamite (1867) [Patents] Alfred Nobel's dynamite patent; expired, public record. 
+KL-14-0013-OFF Diesel Engine Patent (1893) [Patents] Rudolf Diesel's internal-combustion engine patent; expired, public record. 
+KL-14-0014-OFF Eastman Roll Film Patents (1880s) [Patents] George Eastman's photographic film patents; expired, public records. 
+KL-14-0015-OFF Farnsworth Television Patents (1930) [Patents] Philo Farnsworth's electronic television patents; expired, public records. 
+KL-14-0016-OFF Land Polaroid Instant Photography (1948) [Patents] Edwin Land's instant-camera patents; expired, public records. 
+KL-05-0001-OFF A stitch in time saves nine. [Proverbs] Fix a small problem early before it grows. 
+KL-05-0002-OFF Actions speak louder than words. [Proverbs] What people do matters more than what they say. 
+KL-05-0003-OFF Better late than never. [Proverbs] Arriving or acting late is better than not at all. 
+KL-05-0004-OFF Don't count your chickens before they hatch. [Proverbs] Do not assume success before it happens. 
+KL-05-0005-OFF Every cloud has a silver lining. [Proverbs] Hard situations contain some hopeful aspect. 
+KL-05-0006-OFF Honesty is the best policy. [Proverbs] Telling the truth is the wisest course. 
+KL-05-0007-OFF Knowledge is power. [Proverbs] Understanding gives capability and advantage. 
+KL-05-0008-OFF Look before you leap. [Proverbs] Consider consequences before acting. 
+KL-05-0009-OFF Necessity is the mother of invention. [Proverbs] Need drives people to create solutions. 
+KL-05-0010-OFF Practice makes perfect. [Proverbs] Repeated effort builds skill. 
+KL-05-0011-OFF The early bird catches the worm. [Proverbs] Those who start early gain advantage. 
+KL-05-0012-OFF Time is money. [Proverbs] Time is a valuable resource; do not waste it. 
+KL-05-0013-OFF Two heads are better than one. [Proverbs] Collaboration improves problem-solving. 
+KL-05-0014-OFF Where there's a will, there's a way. [Proverbs] Determination finds a path through obstacles. 
+KL-05-0015-OFF You can't judge a book by its cover. [Proverbs] Do not judge by outward appearance alone. 
+KL-05-0016-OFF A journey of a thousand miles begins with a single step. [Proverbs] Large undertakings start with one small action. 
+KL-12-0001-OFF Pride and Prejudice — Jane Austen (1813) [Public Books & Public-Domain Metadata] Novel of manners; Project Gutenberg public-domain edition. 
+KL-12-0002-OFF Moby-Dick — Herman Melville (1851) [Public Books & Public-Domain Metadata] Novel of a whaling voyage and Captain Ahab's obsession; public domain. 
+KL-12-0003-OFF Frankenstein — Mary Shelley (1818) [Public Books & Public-Domain Metadata] Gothic novel of Victor Frankenstein and his creature; public domain. 
+KL-12-0004-OFF Alice's Adventures in Wonderland — Lewis Carroll (1865) [Public Books & Public-Domain Metadata] Fantasy novel of Alice's journey through Wonderland; public domain. 
+KL-12-0005-OFF Great Expectations — Charles Dickens (1861) [Public Books & Public-Domain Metadata] Novel of Pip's rise and moral education; public domain. 
+KL-12-0006-OFF Adventures of Tom Sawyer — Mark Twain (1876) [Public Books & Public-Domain Metadata] Novel of boyhood along the Mississippi River; public domain. 
+KL-12-0007-OFF The Odyssey — Homer (trans. Samuel Butler) [Public Books & Public-Domain Metadata] Epic of Odysseus's return from Troy; public-domain translation. 
+KL-12-0008-OFF Meditations — Marcus Aurelius (trans.) [Public Books & Public-Domain Metadata] Stoic reflections of the Roman emperor; public-domain translations available. 
+KL-12-0009-OFF Walden — Henry David Thoreau (1854) [Public Books & Public-Domain Metadata] Account of simple living at Walden Pond; public domain. 
+KL-12-0010-OFF Dracula — Bram Stoker (1897) [Public Books & Public-Domain Metadata] Gothic horror novel in epistolary form; public domain. 
+KL-12-0011-OFF Jane Eyre — Charlotte Bronte (1847) [Public Books & Public-Domain Metadata] Novel of Jane Eyre's independence and love; public domain. 
+KL-12-0012-OFF Wuthering Heights — Emily Bronte (1847) [Public Books & Public-Domain Metadata] Novel of passion and revenge on the Yorkshire moors; public domain. 
+KL-12-0013-OFF Little Women — Louisa May Alcott (1868) [Public Books & Public-Domain Metadata] Novel of the March sisters growing up; public domain. 
+KL-12-0014-OFF Treasure Island — Robert Louis Stevenson (1883) [Public Books & Public-Domain Metadata] Adventure novel of pirates and buried treasure; public domain. 
+KL-12-0015-OFF The Adventures of Sherlock Holmes — Arthur Conan Doyle (1892) [Public Books & Public-Domain Metadata] Detective short-story collection; public domain. 
+KL-12-0016-OFF On the Origin of Species — Charles Darwin (1859) [Public Books & Public-Domain Metadata] Foundational work on evolution by natural selection; public domain. 
+KL-04-0001-OFF Knowledge is power. [Quotes] Francis Bacon (1597), short form of a longer Latin/English passage; public domain. 
+KL-04-0002-OFF To be, or not to be, that is the question. [Quotes] William Shakespeare, Hamlet (c.1603); public domain. 
+KL-04-0003-OFF It is a truth universally acknowledged... [Quotes] Jane Austen, Pride and Prejudice (1813), opening line; public domain. 
+KL-04-0004-OFF Call me Ishmael. [Quotes] Herman Melville, Moby-Dick (1851), opening line; public domain. 
+KL-04-0005-OFF The only true wisdom is in knowing you know nothing. [Quotes] Attributed to Socrates via Plato; public domain tradition. 
+KL-04-0006-OFF Imagination is more important than knowledge. [Quotes] Albert Einstein, interview remark (1929); short quotation with attribution. 
+KL-04-0007-OFF Whether you think you can or you think you can't, you're right. [Quotes] Attributed to Henry Ford; short quotation with attribution. 
+KL-04-0008-OFF In the middle of difficulty lies opportunity. [Quotes] Attributed to Albert Einstein; short quotation with attribution. 
+KL-04-0009-OFF That which does not kill us makes us stronger. [Quotes] Friedrich Nietzsche, Twilight of the Idols (1888), in translation; public domain original. 
+KL-04-0010-OFF Life is really simple, but we insist on making it complicated. [Quotes] Attributed to Confucius; traditional attribution. 
+KL-04-0011-OFF The journey of a thousand miles begins with one step. [Quotes] Laozi, Tao Te Ching, ch.64, in translation; public domain original. 
+KL-04-0012-OFF I think, therefore I am. [Quotes] Rene Descartes, Discourse on the Method (1637); public domain. 
+KL-04-0013-OFF Man is born free, and everywhere he is in chains. [Quotes] Jean-Jacques Rousseau, The Social Contract (1762); public domain. 
+KL-04-0014-OFF Two roads diverged in a wood, and I took the one less traveled by. [Quotes] Robert Frost, 'The Road Not Taken' (1916); public domain in the US. 
+KL-04-0015-OFF It was the best of times, it was the worst of times. [Quotes] Charles Dickens, A Tale of Two Cities (1859), opening; public domain. 
+KL-04-0016-OFF Stay hungry, stay foolish. [Quotes] Stewart Brand's Whole Earth Catalog farewell, popularized by Steve Jobs (2005); short quotation with attribution. 
+KL-17-0001-OFF Basic White Bread [Recipes] Flour, water, yeast, salt; knead, rise, shape, bake until golden. Original summary. 
+KL-17-0002-OFF Vegetable Soup [Recipes] Simmer mixed vegetables in stock with herbs until tender. Original summary. 
+KL-17-0003-OFF Pancakes [Recipes] Batter of flour, egg, milk and leavening; griddle until bubbles form, flip. Original summary. 
+KL-17-0004-OFF Oatmeal [Recipes] Simmer oats in water or milk; sweeten and top as desired. Original summary. 
+KL-17-0005-OFF Scrambled Eggs [Recipes] Whisk eggs with salt; cook gently in butter, stirring, until just set. Original summary. 
+KL-17-0006-OFF Rice Pilaf [Recipes] Toast rice in oil, add stock, cover and steam until tender. Original summary. 
+KL-17-0007-OFF Bean Chili [Recipes] Simmer beans, tomatoes, onion and spices until thick. Original summary. 
+KL-17-0008-OFF Garden Salad [Recipes] Chopped greens and vegetables with a simple oil-and-vinegar dressing. Original summary. 
+KL-17-0009-OFF Roast Potatoes [Recipes] Cube potatoes, toss with oil and salt, roast until crisp. Original summary. 
+KL-17-0010-OFF Tomato Sauce [Recipes] Simmer tomatoes with garlic, olive oil and basil. Original summary. 
+KL-17-0011-OFF Lentil Curry [Recipes] Simmer lentils with onion, spices and coconut milk or stock. Original summary. 
+KL-17-0012-OFF Cornbread [Recipes] Cornmeal batter baked in a hot skillet until golden. Original summary. 
+KL-17-0013-OFF Apple Pie [Recipes] Spiced apple filling in pastry, baked until bubbling. Original summary. 
+KL-17-0014-OFF Chicken Stock [Recipes] Simmer chicken bones and vegetables in water; strain. Original summary. 
+KL-17-0015-OFF Guacamole [Recipes] Mashed avocado with lime, salt, onion and cilantro. Original summary. 
+KL-17-0016-OFF Shortbread [Recipes] Butter, sugar and flour dough, baked low until pale gold. Original summary. 
+KL-18-0001-OFF Homo sapiens [Species] Human; primate species, family Hominidae. 
+KL-18-0002-OFF Panthera leo [Species] Lion; large cat native to Africa and a small population in India. 
+KL-18-0003-OFF Loxodonta africana [Species] African bush elephant; largest living land animal. 
+KL-18-0004-OFF Balaenoptera musculus [Species] Blue whale; largest known animal to have lived. 
+KL-18-0005-OFF Quercus robur [Species] English oak; long-lived deciduous tree of Europe. 
+KL-18-0006-OFF Apis mellifera [Species] Western honey bee; pollinator kept for honey production. 
+KL-18-0007-OFF Falco peregrinus [Species] Peregrine falcon; fast-diving bird of prey found worldwide. 
+KL-18-0008-OFF Canis lupus [Species] Gray wolf; wild ancestor of the domestic dog. 
+KL-18-0009-OFF Felis catus [Species] Domestic cat; small carnivorous mammal kept worldwide. 
+KL-18-0010-OFF Ailuropoda melanoleuca [Species] Giant panda; bear native to central China, bamboo specialist. 
+KL-18-0011-OFF Danaus plexippus [Species] Monarch butterfly; known for long-distance migration in North America. 
+KL-18-0012-OFF Sequoiadendron giganteum [Species] Giant sequoia; massive conifer of California's Sierra Nevada. 
+KL-18-0013-OFF Carcharodon carcharias [Species] Great white shark; large predatory shark of coastal oceans. 
+KL-18-0014-OFF Chelonia mydas [Species] Green sea turtle; herbivorous marine turtle of warm seas. 
+KL-18-0015-OFF Pinus sylvestris [Species] Scots pine; widely distributed conifer across Eurasia. 
+KL-18-0016-OFF Octopus vulgaris [Species] Common octopus; intelligent cephalopod of temperate and tropical seas. 
+KL-15-0001-OFF ISO 8601 [Standards] Date and time representation format (metadata only; standard text not reproduced). 
+KL-15-0002-OFF ISO 3166 [Standards] Country and subdivision codes (metadata only). 
+KL-15-0003-OFF Unicode / UTF-8 [Standards] Character encoding standard; UTF-8 defined in RFC 3629, freely available. 
+KL-15-0004-OFF HTTP — RFC 9110 [Standards] Hypertext Transfer Protocol semantics; IETF RFC, freely available. 
+KL-15-0005-OFF HTML — WHATWG Living Standard [Standards] Web page markup standard; freely available online. 
+KL-15-0006-OFF JSON — RFC 8259 [Standards] JavaScript Object Notation data format; IETF RFC, freely available. 
+KL-15-0007-OFF SI Brochure (BIPM) [Standards] Definitions of SI units; freely available from BIPM. 
+KL-15-0008-OFF DOI System [Standards] Digital Object Identifier system for persistent identification of works. 
+KL-15-0009-OFF ISBN [Standards] International Standard Book Number for identifying book editions. 
+KL-15-0010-OFF ISSN [Standards] International Standard Serial Number for identifying serials. 
+KL-15-0011-OFF ORCID [Standards] Persistent identifiers for researchers and contributors. 
+KL-15-0012-OFF Dublin Core [Standards] Metadata element set for describing resources (DCMI). 
+KL-15-0013-OFF WCAG [Standards] Web Content Accessibility Guidelines (W3C), freely available. 
+KL-15-0014-OFF PDF — ISO 32000 [Standards] Portable Document Format specification (metadata only; text not reproduced). 
+KL-15-0015-OFF CSV — RFC 4180 [Standards] Common format for comma-separated values; IETF RFC, freely available. 
+KL-15-0016-OFF URI — RFC 3986 [Standards] Uniform Resource Identifier generic syntax; IETF RFC, freely available. 
+KL-03-0001-OFF big [Thesaurus] large, huge, vast, immense, enormous, grand 
+KL-03-0002-OFF fast [Thesaurus] quick, rapid, swift, speedy, brisk, hasty 
+KL-03-0003-OFF happy [Thesaurus] glad, joyful, cheerful, content, delighted, merry 
+KL-03-0004-OFF smart [Thesaurus] clever, bright, intelligent, sharp, astute, wise 
+KL-03-0005-OFF build [Thesaurus] construct, assemble, erect, create, make, form 
+KL-03-0006-OFF search [Thesaurus] seek, hunt, explore, scan, investigate, look for 
+KL-03-0007-OFF record (noun) [Thesaurus] account, log, register, file, chronicle, archive 
+KL-03-0008-OFF library [Thesaurus] collection, archive, repository, athenaeum, stacks 
+KL-03-0009-OFF begin [Thesaurus] start, commence, launch, initiate, open, originate 
+KL-03-0010-OFF end [Thesaurus] finish, close, conclude, complete, terminate, final 
+KL-03-0011-OFF strong [Thesaurus] sturdy, robust, powerful, tough, solid, mighty 
+KL-03-0012-OFF calm [Thesaurus] peaceful, serene, tranquil, composed, still, quiet 
+KL-03-0013-OFF bright [Thesaurus] vivid, radiant, brilliant, luminous, shining, clear 
+KL-03-0014-OFF quick decision [Thesaurus] prompt choice, snap judgment, swift call, instant verdict 
+KL-03-0015-OFF knowledge [Thesaurus] learning, wisdom, understanding, scholarship, erudition 
+KL-03-0016-OFF free [Thesaurus] open, unrestricted, independent, liberated, complimentary (no cost) 
+KL-10-0001-OFF Printing Press (c.1440) [Timeline & History] Johannes Gutenberg's movable-type press spreads book production in Europe. 
+KL-10-0002-OFF Fall of Constantinople (1453) [Timeline & History] Ottoman capture of Constantinople ends the Byzantine Empire. 
+KL-10-0003-OFF Declaration of Independence (1776) [Timeline & History] Thirteen American colonies declare independence from Britain on July 4. 
+KL-10-0004-OFF French Revolution Begins (1789) [Timeline & History] Storming of the Bastille and upheaval reshaping French society. 
+KL-10-0005-OFF Abolition of Slavery in the US (1865) [Timeline & History] Thirteenth Amendment abolishes slavery in the United States. 
+KL-10-0006-OFF First Powered Flight (1903) [Timeline & History] Wright brothers' first sustained powered airplane flights at Kitty Hawk. 
+KL-10-0007-OFF World War I (1914-1918) [Timeline & History] Global conflict centered in Europe, ending with armistice in 1918. 
+KL-10-0008-OFF World War II (1939-1945) [Timeline & History] Global conflict ending in 1945 with the defeat of the Axis powers. 
+KL-10-0009-OFF United Nations Founded (1945) [Timeline & History] UN Charter signed in San Francisco to promote peace and cooperation. 
+KL-10-0010-OFF Moon Landing (1969) [Timeline & History] Apollo 11 lands humans on the Moon on July 20, 1969. 
+KL-10-0011-OFF World Wide Web (1989) [Timeline & History] Tim Berners-Lee proposes the Web at CERN; first website follows in 1991. 
+KL-10-0012-OFF Fall of the Berlin Wall (1989) [Timeline & History] Wall dividing Berlin falls on November 9, 1989, symbolizing Cold War's end. 
+KL-10-0013-OFF Human Genome Project Completed (2003) [Timeline & History] International project announces completion of human genome sequencing. 
+KL-10-0014-OFF First iPhone Released (2007) [Timeline & History] Apple releases the iPhone, popularizing the modern smartphone era. 
+KL-10-0015-OFF Paris Agreement (2015) [Timeline & History] International climate agreement adopted to limit global warming. 
+KL-10-0016-OFF COVID-19 Pandemic Declared (2020) [Timeline & History] WHO characterizes COVID-19 as a pandemic in March 2020. 
+KL-08-0001-OFF Metre (m) [Units] SI base unit of length. 
+KL-08-0002-OFF Kilogram (kg) [Units] SI base unit of mass. 
+KL-08-0003-OFF Second (s) [Units] SI base unit of time. 
+KL-08-0004-OFF Ampere (A) [Units] SI base unit of electric current. 
+KL-08-0005-OFF Kelvin (K) [Units] SI base unit of thermodynamic temperature. 
+KL-08-0006-OFF Mole (mol) [Units] SI base unit of amount of substance. 
+KL-08-0007-OFF Candela (cd) [Units] SI base unit of luminous intensity. 
+KL-08-0008-OFF Hertz (Hz) [Units] SI derived unit of frequency: one cycle per second. 
+KL-08-0009-OFF Newton (N) [Units] SI derived unit of force: kg m s^-2. 
+KL-08-0010-OFF Joule (J) [Units] SI derived unit of energy: N m. 
+KL-08-0011-OFF Watt (W) [Units] SI derived unit of power: J/s. 
+KL-08-0012-OFF Pascal (Pa) [Units] SI derived unit of pressure: N/m^2. 
+KL-08-0013-OFF Volt (V) [Units] SI derived unit of electric potential. 
+KL-08-0014-OFF Ohm [Units] SI derived unit of electrical resistance. 
+KL-08-0015-OFF Litre (L) [Units] Unit of volume: 0.001 cubic metres. 
+KL-08-0016-OFF Byte (B) [Units] Unit of digital information: 8 bits. 

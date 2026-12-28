@@ -7,7 +7,7 @@
  "regions": [
   {
    "name": "Perception",
-   "does": "Image/video chat intake, file/photo capture, research keywords \u2014 files stay on device, cloud vision NOT deployed.",
+   "does": "Image/video chat intake, file/photo capture, research keywords — files stay on device, cloud vision NOT deployed.",
    "links": [
     "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/jobs/",
     "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/agents/"
@@ -15,16 +15,23 @@
   },
   {
    "name": "Memory",
-   "does": "1,941 databases, links library 4,577,377, capability registry \u2014 checked and pulled, never invented.",
+   "does": "4,123 databases, links library 4,577,377, capability registry — checked and pulled, never invented.",
    "links": [
     "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/databases/",
     "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/links/",
-    "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/capabilities/"
+    "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/capabilities/",
+    "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/civ-future-tech/",
+    "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/ai-additions/",
+    "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/knowledge-libraries/",
+    "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/defense-grade-ai/",
+    "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/mind-blowing/",
+    "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/master-ai-upgrades/",
+    "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/grand-list/"
    ]
   },
   {
    "name": "Reasoning",
-   "does": "Solver lanes: speck, calculate, research, build, legal-prep routing \u2014 show-work math.",
+   "does": "Solver lanes: speck, calculate, research, build, legal-prep routing — show-work math.",
    "links": [
     "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/",
     "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/capabilities/acceptance.html"
@@ -35,12 +42,19 @@
    "does": "Generators, makers, story/theme, website types 453, universal makers for new needs.",
    "links": [
     "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/agents/",
-    "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/jobs/"
+    "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/jobs/",
+    "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/civ-future-tech/",
+    "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/ai-additions/",
+    "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/knowledge-libraries/",
+    "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/defense-grade-ai/",
+    "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/mind-blowing/",
+    "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/master-ai-upgrades/",
+    "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/grand-list/"
    ]
   },
   {
    "name": "Action",
-   "does": "Guided fix, downloadable plans/ZIPs, consent-gated drafts \u2014 never auto-send, no fake employees.",
+   "does": "Guided fix, downloadable plans/ZIPs, consent-gated drafts — never auto-send, no fake employees.",
    "links": [
     "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/jobs/",
     "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/activation/"
@@ -67,21 +81,21 @@
    "id": "BRAIN-R1",
    "title": "Perception region",
    "category": "Brain regions",
-   "summary": "Image/video chat intake, file/photo capture, research keywords \u2014 files stay on device, cloud vision NOT deployed.",
+   "summary": "Image/video chat intake, file/photo capture, research keywords — files stay on device, cloud vision NOT deployed.",
    "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/jobs/"
   },
   {
    "id": "BRAIN-R2",
    "title": "Memory region",
    "category": "Brain regions",
-   "summary": "1,935 databases, links library 4,577,377, capability registry \u2014 checked and pulled, never invented.",
+   "summary": "1,935 databases, links library 4,577,377, capability registry — checked and pulled, never invented.",
    "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/databases/"
   },
   {
    "id": "BRAIN-R3",
    "title": "Reasoning region",
    "category": "Brain regions",
-   "summary": "Solver lanes: speck, calculate, research, build, legal-prep routing \u2014 show-work math.",
+   "summary": "Solver lanes: speck, calculate, research, build, legal-prep routing — show-work math.",
    "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/"
   },
   {
@@ -95,7 +109,7 @@
    "id": "BRAIN-R5",
    "title": "Action region",
    "category": "Brain regions",
-   "summary": "Guided fix, downloadable plans/ZIPs, consent-gated drafts \u2014 never auto-send, no fake employees.",
+   "summary": "Guided fix, downloadable plans/ZIPs, consent-gated drafts — never auto-send, no fake employees.",
    "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/jobs/"
   },
   {
@@ -188,6 +202,55 @@
    "category": "Weekly",
    "summary": "45 systems, body-shaped data dots, public + Signature databases. System self-model only; no consciousness or self-awareness claim is made.",
    "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/self-model/"
+  },
+  {
+   "id": "WAVE-civ-future-tech",
+   "title": "Civilization Future Tech",
+   "category": "Live wave 2026-12-28",
+   "summary": "Civilization Future Tech live: normal+2.0+phone, per-item normal+2.0 database pairs + DB AI, independent linked generator, linked master Singularity AI. Cloud NOT deployed where named.",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/civ-future-tech/"
+  },
+  {
+   "id": "WAVE-ai-additions",
+   "title": "AI Additions",
+   "category": "Live wave 2026-12-28",
+   "summary": "AI Additions live: normal+2.0+phone, per-item normal+2.0 database pairs + DB AI, independent linked generator, linked master Singularity AI. Cloud NOT deployed where named.",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/ai-additions/"
+  },
+  {
+   "id": "WAVE-knowledge-libraries",
+   "title": "Signature Knowledge Libraries",
+   "category": "Live wave 2026-12-28",
+   "summary": "Signature Knowledge Libraries live: normal+2.0+phone, per-item normal+2.0 database pairs + DB AI, independent linked generator, linked master Singularity AI. Cloud NOT deployed where named.",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/knowledge-libraries/"
+  },
+  {
+   "id": "WAVE-defense-grade-ai",
+   "title": "Defense-Grade AI Hardening",
+   "category": "Live wave 2026-12-28",
+   "summary": "Defense-Grade AI Hardening live: normal+2.0+phone, per-item normal+2.0 database pairs + DB AI, independent linked generator, linked master Singularity AI. Cloud NOT deployed where named.",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/defense-grade-ai/"
+  },
+  {
+   "id": "WAVE-mind-blowing",
+   "title": "Mind-Blowing AI Category",
+   "category": "Live wave 2026-12-28",
+   "summary": "Mind-Blowing AI Category live: normal+2.0+phone, per-item normal+2.0 database pairs + DB AI, independent linked generator, linked master Singularity AI. Cloud NOT deployed where named.",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/mind-blowing/"
+  },
+  {
+   "id": "WAVE-master-ai-upgrades",
+   "title": "Master AI Upgrades",
+   "category": "Live wave 2026-12-28",
+   "summary": "Master AI Upgrades live: normal+2.0+phone, per-item normal+2.0 database pairs + DB AI, independent linked generator, linked master Singularity AI. Cloud NOT deployed where named.",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/master-ai-upgrades/"
+  },
+  {
+   "id": "WAVE-grand-list",
+   "title": "Grand Master AI Capability List",
+   "category": "Live wave 2026-12-28",
+   "summary": "Grand Master AI Capability List live: normal+2.0+phone, per-item normal+2.0 database pairs + DB AI, independent linked generator, linked master Singularity AI. Cloud NOT deployed where named.",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/grand-list/"
   }
  ]
 }

@@ -1,0 +1,145 @@
+{
+ "name": "Signature Knowledge Libraries — Public Books & Public-Domain Metadata Signature Database 2.0",
+ "author": "Anonymous of Peace",
+ "free": "Free to use. No payment needed.",
+ "updated": "2026-12-28",
+ "honest": "Public-domain / open metadata only. No paywall text, no private data. Every Signature record pairs its official record with provenance. Domain plan is a plan only — no domain purchased. Expandable: append records, never reduce. Local/static DB AI runs now; cloud database AI NOT deployed.",
+ "database": "knowledge-public-books-public-domain-metadata-signature-2-0",
+ "edition": "signature",
+ "form": "2.0",
+ "expandable": true,
+ "generator": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/knowledge-libraries/generator.html",
+ "generator_note": "Generator is an independent linked thing (own normal+2.0+phone+database forms), not buried in this database.",
+ "section": "knowledge-libraries",
+ "group": "public-books-public-domain-metadata",
+ "records": [
+  {
+   "id": "KL-12-0001-SIG",
+   "title": "Pride and Prejudice — Jane Austen (1813)",
+   "category": "Public Books & Public-Domain Metadata",
+   "summary": "Novel of manners; Project Gutenberg public-domain edition. Signature edition: original reorganization for study and AI retrieval — same identified work/fact as the paired official record, with citation maker formats, cross-reference keys, and provenance preserved. Not a copy of any paywalled text.",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/knowledge-libraries/",
+   "source": " | Signature original descriptor/organization; underlying official record license: Public domain texts (US); catalog metadata free | pair KL-12-0001"
+  },
+  {
+   "id": "KL-12-0002-SIG",
+   "title": "Moby-Dick — Herman Melville (1851)",
+   "category": "Public Books & Public-Domain Metadata",
+   "summary": "Novel of a whaling voyage and Captain Ahab's obsession; public domain. Signature edition: original reorganization for study and AI retrieval — same identified work/fact as the paired official record, with citation maker formats, cross-reference keys, and provenance preserved. Not a copy of any paywalled text.",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/knowledge-libraries/",
+   "source": " | Signature original descriptor/organization; underlying official record license: Public domain texts (US); catalog metadata free | pair KL-12-0002"
+  },
+  {
+   "id": "KL-12-0003-SIG",
+   "title": "Frankenstein — Mary Shelley (1818)",
+   "category": "Public Books & Public-Domain Metadata",
+   "summary": "Gothic novel of Victor Frankenstein and his creature; public domain. Signature edition: original reorganization for study and AI retrieval — same identified work/fact as the paired official record, with citation maker formats, cross-reference keys, and provenance preserved. Not a copy of any paywalled text.",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/knowledge-libraries/",
+   "source": " | Signature original descriptor/organization; underlying official record license: Public domain texts (US); catalog metadata free | pair KL-12-0003"
+  },
+  {
+   "id": "KL-12-0004-SIG",
+   "title": "Alice's Adventures in Wonderland — Lewis Carroll (1865)",
+   "category": "Public Books & Public-Domain Metadata",
+   "summary": "Fantasy novel of Alice's journey through Wonderland; public domain. Signature edition: original reorganization for study and AI retrieval — same identified work/fact as the paired official record, with citation maker formats, cross-reference keys, and provenance preserved. Not a copy of any paywalled text.",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/knowledge-libraries/",
+   "source": " | Signature original descriptor/organization; underlying official record license: Public domain texts (US); catalog metadata free | pair KL-12-0004"
+  },
+  {
+   "id": "KL-12-0005-SIG",
+   "title": "Great Expectations — Charles Dickens (1861)",
+   "category": "Public Books & Public-Domain Metadata",
+   "summary": "Novel of Pip's rise and moral education; public domain. Signature edition: original reorganization for study and AI retrieval — same identified work/fact as the paired official record, with citation maker formats, cross-reference keys, and provenance preserved. Not a copy of any paywalled text.",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/knowledge-libraries/",
+   "source": " | Signature original descriptor/organization; underlying official record license: Public domain texts (US); catalog metadata free | pair KL-12-0005"
+  },
+  {
+   "id": "KL-12-0006-SIG",
+   "title": "Adventures of Tom Sawyer — Mark Twain (1876)",
+   "category": "Public Books & Public-Domain Metadata",
+   "summary": "Novel of boyhood along the Mississippi River; public domain. Signature edition: original reorganization for study and AI retrieval — same identified work/fact as the paired official record, with citation maker formats, cross-reference keys, and provenance preserved. Not a copy of any paywalled text.",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/knowledge-libraries/",
+   "source": " | Signature original descriptor/organization; underlying official record license: Public domain texts (US); catalog metadata free | pair KL-12-0006"
+  },
+  {
+   "id": "KL-12-0007-SIG",
+   "title": "The Odyssey — Homer (trans. Samuel Butler)",
+   "category": "Public Books & Public-Domain Metadata",
+   "summary": "Epic of Odysseus's return from Troy; public-domain translation. Signature edition: original reorganization for study and AI retrieval — same identified work/fact as the paired official record, with citation maker formats, cross-reference keys, and provenance preserved. Not a copy of any paywalled text.",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/knowledge-libraries/",
+   "source": " | Signature original descriptor/organization; underlying official record license: Public domain texts (US); catalog metadata free | pair KL-12-0007"
+  },
+  {
+   "id": "KL-12-0008-SIG",
+   "title": "Meditations — Marcus Aurelius (trans.)",
+   "category": "Public Books & Public-Domain Metadata",
+   "summary": "Stoic reflections of the Roman emperor; public-domain translations available. Signature edition: original reorganization for study and AI retrieval — same identified work/fact as the paired official record, with citation maker formats, cross-reference keys, and provenance preserved. Not a copy of any paywalled text.",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/knowledge-libraries/",
+   "source": " | Signature original descriptor/organization; underlying official record license: Public domain texts (US); catalog metadata free | pair KL-12-0008"
+  },
+  {
+   "id": "KL-12-0009-SIG",
+   "title": "Walden — Henry David Thoreau (1854)",
+   "category": "Public Books & Public-Domain Metadata",
+   "summary": "Account of simple living at Walden Pond; public domain. Signature edition: original reorganization for study and AI retrieval — same identified work/fact as the paired official record, with citation maker formats, cross-reference keys, and provenance preserved. Not a copy of any paywalled text.",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/knowledge-libraries/",
+   "source": " | Signature original descriptor/organization; underlying official record license: Public domain texts (US); catalog metadata free | pair KL-12-0009"
+  },
+  {
+   "id": "KL-12-0010-SIG",
+   "title": "Dracula — Bram Stoker (1897)",
+   "category": "Public Books & Public-Domain Metadata",
+   "summary": "Gothic horror novel in epistolary form; public domain. Signature edition: original reorganization for study and AI retrieval — same identified work/fact as the paired official record, with citation maker formats, cross-reference keys, and provenance preserved. Not a copy of any paywalled text.",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/knowledge-libraries/",
+   "source": " | Signature original descriptor/organization; underlying official record license: Public domain texts (US); catalog metadata free | pair KL-12-0010"
+  },
+  {
+   "id": "KL-12-0011-SIG",
+   "title": "Jane Eyre — Charlotte Bronte (1847)",
+   "category": "Public Books & Public-Domain Metadata",
+   "summary": "Novel of Jane Eyre's independence and love; public domain. Signature edition: original reorganization for study and AI retrieval — same identified work/fact as the paired official record, with citation maker formats, cross-reference keys, and provenance preserved. Not a copy of any paywalled text.",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/knowledge-libraries/",
+   "source": " | Signature original descriptor/organization; underlying official record license: Public domain texts (US); catalog metadata free | pair KL-12-0011"
+  },
+  {
+   "id": "KL-12-0012-SIG",
+   "title": "Wuthering Heights — Emily Bronte (1847)",
+   "category": "Public Books & Public-Domain Metadata",
+   "summary": "Novel of passion and revenge on the Yorkshire moors; public domain. Signature edition: original reorganization for study and AI retrieval — same identified work/fact as the paired official record, with citation maker formats, cross-reference keys, and provenance preserved. Not a copy of any paywalled text.",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/knowledge-libraries/",
+   "source": " | Signature original descriptor/organization; underlying official record license: Public domain texts (US); catalog metadata free | pair KL-12-0012"
+  },
+  {
+   "id": "KL-12-0013-SIG",
+   "title": "Little Women — Louisa May Alcott (1868)",
+   "category": "Public Books & Public-Domain Metadata",
+   "summary": "Novel of the March sisters growing up; public domain. Signature edition: original reorganization for study and AI retrieval — same identified work/fact as the paired official record, with citation maker formats, cross-reference keys, and provenance preserved. Not a copy of any paywalled text.",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/knowledge-libraries/",
+   "source": " | Signature original descriptor/organization; underlying official record license: Public domain texts (US); catalog metadata free | pair KL-12-0013"
+  },
+  {
+   "id": "KL-12-0014-SIG",
+   "title": "Treasure Island — Robert Louis Stevenson (1883)",
+   "category": "Public Books & Public-Domain Metadata",
+   "summary": "Adventure novel of pirates and buried treasure; public domain. Signature edition: original reorganization for study and AI retrieval — same identified work/fact as the paired official record, with citation maker formats, cross-reference keys, and provenance preserved. Not a copy of any paywalled text.",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/knowledge-libraries/",
+   "source": " | Signature original descriptor/organization; underlying official record license: Public domain texts (US); catalog metadata free | pair KL-12-0014"
+  },
+  {
+   "id": "KL-12-0015-SIG",
+   "title": "The Adventures of Sherlock Holmes — Arthur Conan Doyle (1892)",
+   "category": "Public Books & Public-Domain Metadata",
+   "summary": "Detective short-story collection; public domain. Signature edition: original reorganization for study and AI retrieval — same identified work/fact as the paired official record, with citation maker formats, cross-reference keys, and provenance preserved. Not a copy of any paywalled text.",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/knowledge-libraries/",
+   "source": " | Signature original descriptor/organization; underlying official record license: Public domain texts (US); catalog metadata free | pair KL-12-0015"
+  },
+  {
+   "id": "KL-12-0016-SIG",
+   "title": "On the Origin of Species — Charles Darwin (1859)",
+   "category": "Public Books & Public-Domain Metadata",
+   "summary": "Foundational work on evolution by natural selection; public domain. Signature edition: original reorganization for study and AI retrieval — same identified work/fact as the paired official record, with citation maker formats, cross-reference keys, and provenance preserved. Not a copy of any paywalled text.",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/knowledge-libraries/",
+   "source": " | Signature original descriptor/organization; underlying official record license: Public domain texts (US); catalog metadata free | pair KL-12-0016"
+  }
+ ]
+}

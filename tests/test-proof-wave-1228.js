@@ -6,7 +6,7 @@ t('reproducible',()=>assert(P.reproducibility(5).identical));
 t('scenarios 10 pass',()=>assert(P.scenarios().every(s=>s.pass)));
 t('checklist 21, 9 pass',()=>{assert(P.CHECKLIST.length===21);assert(P.CHECKLIST.filter(c=>c[1]==='PASS').length===9)});
 t('engines 20',()=>assert(P.ENGINES.length===20));
-t('capability api 925 schema',()=>{const a=JSON.parse(fs.readFileSync(__dirname+'/../capabilities/api.json'));assert(a.capabilities.length===925);assert(a.capabilities.every(c=>c.id&&c.status&&'offline' in c&&c.test_report))});
+t('capability api 946 schema',()=>{const a=JSON.parse(fs.readFileSync(__dirname+'/../capabilities/api.json'));assert(a.capabilities.length===946);assert(a.capabilities.every(c=>c.id&&c.status&&'offline' in c&&c.test_report))});
 t('health 329',()=>{const h=JSON.parse(fs.readFileSync(__dirname+'/../links/health.json'));assert(h.total===329)});
 t('pages exist',()=>['proof/index.html','proof/original.html','proof/accessible.txt','links/health.html','upgrades/proposals/index.html'].forEach(f=>assert(fs.existsSync(__dirname+'/../'+f))));
 t('router lane',()=>assert(fs.readFileSync(__dirname+'/../abilities.js','utf8').includes("return 'proof'")));

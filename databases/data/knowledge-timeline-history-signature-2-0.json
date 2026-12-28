@@ -1,0 +1,145 @@
+{
+ "name": "Signature Knowledge Libraries — Timeline & History Signature Database 2.0",
+ "author": "Anonymous of Peace",
+ "free": "Free to use. No payment needed.",
+ "updated": "2026-12-28",
+ "honest": "Public-domain / open metadata only. No paywall text, no private data. Every Signature record pairs its official record with provenance. Domain plan is a plan only — no domain purchased. Expandable: append records, never reduce. Local/static DB AI runs now; cloud database AI NOT deployed.",
+ "database": "knowledge-timeline-history-signature-2-0",
+ "edition": "signature",
+ "form": "2.0",
+ "expandable": true,
+ "generator": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/knowledge-libraries/generator.html",
+ "generator_note": "Generator is an independent linked thing (own normal+2.0+phone+database forms), not buried in this database.",
+ "section": "knowledge-libraries",
+ "group": "timeline-history",
+ "records": [
+  {
+   "id": "KL-10-0001-SIG",
+   "title": "Printing Press (c.1440)",
+   "category": "Timeline & History",
+   "summary": "Johannes Gutenberg's movable-type press spreads book production in Europe. Signature edition: original reorganization for study and AI retrieval — same identified work/fact as the paired official record, with citation maker formats, cross-reference keys, and provenance preserved. Not a copy of any paywalled text.",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/knowledge-libraries/",
+   "source": " | Signature original descriptor/organization; underlying official record license: CC BY-SA 4.0 (source); event descriptors original | pair KL-10-0001"
+  },
+  {
+   "id": "KL-10-0002-SIG",
+   "title": "Fall of Constantinople (1453)",
+   "category": "Timeline & History",
+   "summary": "Ottoman capture of Constantinople ends the Byzantine Empire. Signature edition: original reorganization for study and AI retrieval — same identified work/fact as the paired official record, with citation maker formats, cross-reference keys, and provenance preserved. Not a copy of any paywalled text.",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/knowledge-libraries/",
+   "source": " | Signature original descriptor/organization; underlying official record license: CC BY-SA 4.0 (source); event descriptors original | pair KL-10-0002"
+  },
+  {
+   "id": "KL-10-0003-SIG",
+   "title": "Declaration of Independence (1776)",
+   "category": "Timeline & History",
+   "summary": "Thirteen American colonies declare independence from Britain on July 4. Signature edition: original reorganization for study and AI retrieval — same identified work/fact as the paired official record, with citation maker formats, cross-reference keys, and provenance preserved. Not a copy of any paywalled text.",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/knowledge-libraries/",
+   "source": " | Signature original descriptor/organization; underlying official record license: CC BY-SA 4.0 (source); event descriptors original | pair KL-10-0003"
+  },
+  {
+   "id": "KL-10-0004-SIG",
+   "title": "French Revolution Begins (1789)",
+   "category": "Timeline & History",
+   "summary": "Storming of the Bastille and upheaval reshaping French society. Signature edition: original reorganization for study and AI retrieval — same identified work/fact as the paired official record, with citation maker formats, cross-reference keys, and provenance preserved. Not a copy of any paywalled text.",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/knowledge-libraries/",
+   "source": " | Signature original descriptor/organization; underlying official record license: CC BY-SA 4.0 (source); event descriptors original | pair KL-10-0004"
+  },
+  {
+   "id": "KL-10-0005-SIG",
+   "title": "Abolition of Slavery in the US (1865)",
+   "category": "Timeline & History",
+   "summary": "Thirteenth Amendment abolishes slavery in the United States. Signature edition: original reorganization for study and AI retrieval — same identified work/fact as the paired official record, with citation maker formats, cross-reference keys, and provenance preserved. Not a copy of any paywalled text.",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/knowledge-libraries/",
+   "source": " | Signature original descriptor/organization; underlying official record license: CC BY-SA 4.0 (source); event descriptors original | pair KL-10-0005"
+  },
+  {
+   "id": "KL-10-0006-SIG",
+   "title": "First Powered Flight (1903)",
+   "category": "Timeline & History",
+   "summary": "Wright brothers' first sustained powered airplane flights at Kitty Hawk. Signature edition: original reorganization for study and AI retrieval — same identified work/fact as the paired official record, with citation maker formats, cross-reference keys, and provenance preserved. Not a copy of any paywalled text.",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/knowledge-libraries/",
+   "source": " | Signature original descriptor/organization; underlying official record license: CC BY-SA 4.0 (source); event descriptors original | pair KL-10-0006"
+  },
+  {
+   "id": "KL-10-0007-SIG",
+   "title": "World War I (1914-1918)",
+   "category": "Timeline & History",
+   "summary": "Global conflict centered in Europe, ending with armistice in 1918. Signature edition: original reorganization for study and AI retrieval — same identified work/fact as the paired official record, with citation maker formats, cross-reference keys, and provenance preserved. Not a copy of any paywalled text.",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/knowledge-libraries/",
+   "source": " | Signature original descriptor/organization; underlying official record license: CC BY-SA 4.0 (source); event descriptors original | pair KL-10-0007"
+  },
+  {
+   "id": "KL-10-0008-SIG",
+   "title": "World War II (1939-1945)",
+   "category": "Timeline & History",
+   "summary": "Global conflict ending in 1945 with the defeat of the Axis powers. Signature edition: original reorganization for study and AI retrieval — same identified work/fact as the paired official record, with citation maker formats, cross-reference keys, and provenance preserved. Not a copy of any paywalled text.",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/knowledge-libraries/",
+   "source": " | Signature original descriptor/organization; underlying official record license: CC BY-SA 4.0 (source); event descriptors original | pair KL-10-0008"
+  },
+  {
+   "id": "KL-10-0009-SIG",
+   "title": "United Nations Founded (1945)",
+   "category": "Timeline & History",
+   "summary": "UN Charter signed in San Francisco to promote peace and cooperation. Signature edition: original reorganization for study and AI retrieval — same identified work/fact as the paired official record, with citation maker formats, cross-reference keys, and provenance preserved. Not a copy of any paywalled text.",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/knowledge-libraries/",
+   "source": " | Signature original descriptor/organization; underlying official record license: CC BY-SA 4.0 (source); event descriptors original | pair KL-10-0009"
+  },
+  {
+   "id": "KL-10-0010-SIG",
+   "title": "Moon Landing (1969)",
+   "category": "Timeline & History",
+   "summary": "Apollo 11 lands humans on the Moon on July 20, 1969. Signature edition: original reorganization for study and AI retrieval — same identified work/fact as the paired official record, with citation maker formats, cross-reference keys, and provenance preserved. Not a copy of any paywalled text.",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/knowledge-libraries/",
+   "source": " | Signature original descriptor/organization; underlying official record license: CC BY-SA 4.0 (source); event descriptors original | pair KL-10-0010"
+  },
+  {
+   "id": "KL-10-0011-SIG",
+   "title": "World Wide Web (1989)",
+   "category": "Timeline & History",
+   "summary": "Tim Berners-Lee proposes the Web at CERN; first website follows in 1991. Signature edition: original reorganization for study and AI retrieval — same identified work/fact as the paired official record, with citation maker formats, cross-reference keys, and provenance preserved. Not a copy of any paywalled text.",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/knowledge-libraries/",
+   "source": " | Signature original descriptor/organization; underlying official record license: CC BY-SA 4.0 (source); event descriptors original | pair KL-10-0011"
+  },
+  {
+   "id": "KL-10-0012-SIG",
+   "title": "Fall of the Berlin Wall (1989)",
+   "category": "Timeline & History",
+   "summary": "Wall dividing Berlin falls on November 9, 1989, symbolizing Cold War's end. Signature edition: original reorganization for study and AI retrieval — same identified work/fact as the paired official record, with citation maker formats, cross-reference keys, and provenance preserved. Not a copy of any paywalled text.",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/knowledge-libraries/",
+   "source": " | Signature original descriptor/organization; underlying official record license: CC BY-SA 4.0 (source); event descriptors original | pair KL-10-0012"
+  },
+  {
+   "id": "KL-10-0013-SIG",
+   "title": "Human Genome Project Completed (2003)",
+   "category": "Timeline & History",
+   "summary": "International project announces completion of human genome sequencing. Signature edition: original reorganization for study and AI retrieval — same identified work/fact as the paired official record, with citation maker formats, cross-reference keys, and provenance preserved. Not a copy of any paywalled text.",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/knowledge-libraries/",
+   "source": " | Signature original descriptor/organization; underlying official record license: CC BY-SA 4.0 (source); event descriptors original | pair KL-10-0013"
+  },
+  {
+   "id": "KL-10-0014-SIG",
+   "title": "First iPhone Released (2007)",
+   "category": "Timeline & History",
+   "summary": "Apple releases the iPhone, popularizing the modern smartphone era. Signature edition: original reorganization for study and AI retrieval — same identified work/fact as the paired official record, with citation maker formats, cross-reference keys, and provenance preserved. Not a copy of any paywalled text.",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/knowledge-libraries/",
+   "source": " | Signature original descriptor/organization; underlying official record license: CC BY-SA 4.0 (source); event descriptors original | pair KL-10-0014"
+  },
+  {
+   "id": "KL-10-0015-SIG",
+   "title": "Paris Agreement (2015)",
+   "category": "Timeline & History",
+   "summary": "International climate agreement adopted to limit global warming. Signature edition: original reorganization for study and AI retrieval — same identified work/fact as the paired official record, with citation maker formats, cross-reference keys, and provenance preserved. Not a copy of any paywalled text.",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/knowledge-libraries/",
+   "source": " | Signature original descriptor/organization; underlying official record license: CC BY-SA 4.0 (source); event descriptors original | pair KL-10-0015"
+  },
+  {
+   "id": "KL-10-0016-SIG",
+   "title": "COVID-19 Pandemic Declared (2020)",
+   "category": "Timeline & History",
+   "summary": "WHO characterizes COVID-19 as a pandemic in March 2020. Signature edition: original reorganization for study and AI retrieval — same identified work/fact as the paired official record, with citation maker formats, cross-reference keys, and provenance preserved. Not a copy of any paywalled text.",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/knowledge-libraries/",
+   "source": " | Signature original descriptor/organization; underlying official record license: CC BY-SA 4.0 (source); event descriptors original | pair KL-10-0016"
+  }
+ ]
+}

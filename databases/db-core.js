@@ -9,6 +9,7 @@
     db = String(db || 'jobs');
     if (db.indexOf('job:') === 0) return 'data/jobs/' + db.slice(4) + '.json';
     if (db.indexOf('agent:') === 0) return 'data/agents/' + db.slice(6) + '.json';
+    if (db.indexOf('mind:') === 0) return 'data/mind-blowing/' + db.slice(5) + '.json';
     return 'data/' + db + '.json';
   }
   function searchRecords(records, q) {

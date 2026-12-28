@@ -1,0 +1,137 @@
+{
+ "name": "Master AI Upgrades Signature Database (aggregate index)",
+ "author": "Anonymous of Peace",
+ "free": true,
+ "updated": "2026-12-28",
+ "honest": "Live-local means it runs on your phone on static Pages today. Ready-for-tap means code/wiring ready, backend NOT deployed, owner tap owed — never claimed live. No fake cloud vision, no fake LLM, no consciousness claim.",
+ "records": [
+  {
+   "id": "MAU-cloud-backend-wiring-SIG",
+   "title": "Cloud Backend Wiring (ready-for-tap) (Signature)",
+   "category": "master AI capability",
+   "summary": "READY-FOR-TAP: Worker/D1/Workers-AI wiring code-ready in AI Additions cloud package; NOT deployed, owner token tap owed, key encrypted server-side only, daily limit server-enforced, local fallback always. Signature edition: paired, seed-stamped, honest label.",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/master-ai-upgrades/",
+   "source": "Master AI Upgrades 2026-12-28, stored record, status labeled live-local vs ready-for-tap"
+  },
+  {
+   "id": "MAU-embeddings-semantic-search-SIG",
+   "title": "Embeddings + Semantic Search over Databases (Signature)",
+   "category": "master AI capability",
+   "summary": "LIVE-LOCAL: hashing/TF-IDF 128-dim signed hashing search over stored records runs on device. Honest: not neural; unseen synonyms may not match. Neural embeddings ready-for-tap via cloud. Signature edition: paired, seed-stamped, honest label.",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/master-ai-upgrades/",
+   "source": "Master AI Upgrades 2026-12-28, stored record, status labeled live-local vs ready-for-tap"
+  },
+  {
+   "id": "MAU-tool-calling-SIG",
+   "title": "Tool-Calling to Generators/Calculators (Signature)",
+   "category": "master AI capability",
+   "summary": "LIVE-LOCAL: 12 local tools execute in-page (calculator safe-parser, hash, slugify, unit convert, checklist, search, memory) with trace per run. Planner rule-based, labeled not-LLM. Signature edition: paired, seed-stamped, honest label.",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/master-ai-upgrades/",
+   "source": "Master AI Upgrades 2026-12-28, stored record, status labeled live-local vs ready-for-tap"
+  },
+  {
+   "id": "MAU-shared-brain-memory-SIG",
+   "title": "Shared Brain Memory (Signature)",
+   "category": "master AI capability",
+   "summary": "LIVE-LOCAL: vault store/pull/context-pack with budget+citations, same format across sites, export/import JSON, on-device only. Cloud sync ready-for-tap, NOT deployed. Signature edition: paired, seed-stamped, honest label.",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/master-ai-upgrades/",
+   "source": "Master AI Upgrades 2026-12-28, stored record, status labeled live-local vs ready-for-tap"
+  },
+  {
+   "id": "MAU-vision-voice-intake-SIG",
+   "title": "Vision + Voice Intake (Signature)",
+   "category": "master AI capability",
+   "summary": "LIVE-LOCAL: upload/preview/metadata/pixel stats; speech recognition/synthesis feature-detected. NO fake cloud vision: recognition/OCR/caption NOT available until cloud tap, queued honestly. Signature edition: paired, seed-stamped, honest label.",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/master-ai-upgrades/",
+   "source": "Master AI Upgrades 2026-12-28, stored record, status labeled live-local vs ready-for-tap"
+  },
+  {
+   "id": "MAU-agent-fleet-checker-SIG",
+   "title": "Agent Fleet Checker (Signature)",
+   "category": "master AI capability",
+   "summary": "LIVE-LOCAL: 48-agent fleet simulation with budgets/trace, legitimate-only; checker bots pass/fail/gap, nobody grades own homework. Hosted runtime NOT deployed. Signature edition: paired, seed-stamped, honest label.",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/master-ai-upgrades/",
+   "source": "Master AI Upgrades 2026-12-28, stored record, status labeled live-local vs ready-for-tap"
+  },
+  {
+   "id": "MAU-realtime-web-research-SIG",
+   "title": "Real-Time Web Research (cite-or-abstain) (Signature)",
+   "category": "master AI capability",
+   "summary": "LIVE-LOCAL ROUTING: keywords-only outbound, cite retrieved sources or abstain — never invent sources. Full live fetch depends on browser/cloud path; labeled per answer. Signature edition: paired, seed-stamped, honest label.",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/master-ai-upgrades/",
+   "source": "Master AI Upgrades 2026-12-28, stored record, status labeled live-local vs ready-for-tap"
+  },
+  {
+   "id": "MAU-code-sandbox-SIG",
+   "title": "Code Sandbox (in-page safe) (Signature)",
+   "category": "master AI capability",
+   "summary": "LIVE-LOCAL: deterministic in-page execution of generated calculators/tools with tests; no arbitrary remote code, no eval of untrusted input beyond safe parsers. Signature edition: paired, seed-stamped, honest label.",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/master-ai-upgrades/",
+   "source": "Master AI Upgrades 2026-12-28, stored record, status labeled live-local vs ready-for-tap"
+  },
+  {
+   "id": "MAU-image-video-generation-SIG",
+   "title": "Image/Video Generation Wiring (Signature)",
+   "category": "master AI capability",
+   "summary": "READY-FOR-TAP: intake + wiring honest; generation backend NOT deployed on static Pages. On-device canvas/SVG graphics live; cloud image/video needs owner tap/provider. Signature edition: paired, seed-stamped, honest label.",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/master-ai-upgrades/",
+   "source": "Master AI Upgrades 2026-12-28, stored record, status labeled live-local vs ready-for-tap"
+  },
+  {
+   "id": "MAU-offline-model-SIG",
+   "title": "Offline Model (Signature)",
+   "category": "master AI capability",
+   "summary": "LIVE-LOCAL: deterministic solver/router/records/generators run offline (PWA cache). WebLLM on-device only on explicit enable + model download; never claimed running until tested. Signature edition: paired, seed-stamped, honest label.",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/master-ai-upgrades/",
+   "source": "Master AI Upgrades 2026-12-28, stored record, status labeled live-local vs ready-for-tap"
+  },
+  {
+   "id": "MAU-multi-ai-debate-checker-SIG",
+   "title": "Multi-AI Debate Checker (Signature)",
+   "category": "master AI capability",
+   "summary": "LIVE-LOCAL: checker fleet + debate-style claim-vs-source checks, pass/fail/gap. Public-AI review actual-vs-blocked labeled; no fake consensus. Signature edition: paired, seed-stamped, honest label.",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/master-ai-upgrades/",
+   "source": "Master AI Upgrades 2026-12-28, stored record, status labeled live-local vs ready-for-tap"
+  },
+  {
+   "id": "MAU-self-improving-gap-loop-SIG",
+   "title": "Self-Improving Gap Loop (Signature)",
+   "category": "master AI capability",
+   "summary": "LIVE-LOCAL: gap naming, capability registration/reuse, proposals with approval gate. User questions NEVER rewrite Singularity; changes via checked fixes/direct order, recorded for rewind. Signature edition: paired, seed-stamped, honest label.",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/master-ai-upgrades/",
+   "source": "Master AI Upgrades 2026-12-28, stored record, status labeled live-local vs ready-for-tap"
+  },
+  {
+   "id": "MAU-public-api-mcp-SIG",
+   "title": "Public API / MCP for Other AIs (Signature)",
+   "category": "master AI capability",
+   "summary": "LIVE: api.json + llms.txt + capabilities API + per-section data.json published for any public AI to read. MCP server spec-ready, NOT hosted until cloud tap. Signature edition: paired, seed-stamped, honest label.",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/master-ai-upgrades/",
+   "source": "Master AI Upgrades 2026-12-28, stored record, status labeled live-local vs ready-for-tap"
+  },
+  {
+   "id": "MAU-translation-SIG",
+   "title": "Translation (Signature)",
+   "category": "master AI capability",
+   "summary": "LIVE-LOCAL ROUTING: plain-language + accessible versions live; full machine translation ready-for-tap via cloud/browser APIs where available, labeled. Signature edition: paired, seed-stamped, honest label.",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/master-ai-upgrades/",
+   "source": "Master AI Upgrades 2026-12-28, stored record, status labeled live-local vs ready-for-tap"
+  },
+  {
+   "id": "MAU-provenance-receipts-SIG",
+   "title": "Provenance Receipts (Signature)",
+   "category": "master AI capability",
+   "summary": "LIVE: answers carry router-lane receipts, records carry source/pair/hash stamps, signed-manifest + audit-chain tools in Defense-Grade section. Signature edition: paired, seed-stamped, honest label.",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/master-ai-upgrades/",
+   "source": "Master AI Upgrades 2026-12-28, stored record, status labeled live-local vs ready-for-tap"
+  },
+  {
+   "id": "MAU-eval-gates-SIG",
+   "title": "Eval Gates (Signature)",
+   "category": "master AI capability",
+   "summary": "LIVE-LOCAL: executed tests per wave, eval harness pass/block gates, policy good/bad checks. Frontier evals need cloud; labeled. Signature edition: paired, seed-stamped, honest label.",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/master-ai-upgrades/",
+   "source": "Master AI Upgrades 2026-12-28, stored record, status labeled live-local vs ready-for-tap"
+  }
+ ]
+}

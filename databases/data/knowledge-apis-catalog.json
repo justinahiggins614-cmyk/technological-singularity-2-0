@@ -1,0 +1,145 @@
+{
+ "name": "Signature Knowledge Libraries — APIs Catalog Database (normal)",
+ "author": "Anonymous of Peace",
+ "free": "Free to use. No payment needed.",
+ "updated": "2026-12-28",
+ "honest": "Public-domain / open metadata only. No paywall text, no private data. Every Signature record pairs its official record with provenance. Domain plan is a plan only — no domain purchased. Expandable: append records, never reduce. Local/static DB AI runs now; cloud database AI NOT deployed.",
+ "database": "knowledge-apis-catalog",
+ "edition": "public",
+ "form": "normal",
+ "expandable": true,
+ "generator": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/knowledge-libraries/generator.html",
+ "generator_note": "Generator is an independent linked thing (own normal+2.0+phone+database forms), not buried in this database.",
+ "section": "knowledge-libraries",
+ "group": "apis-catalog",
+ "records": [
+  {
+   "id": "KL-24-0001-OFF",
+   "title": "Crossref REST API",
+   "category": "APIs Catalog",
+   "summary": "Scholarly metadata lookup by DOI and query; no key required for basic use. ",
+   "url": "https://api.data.gov/",
+   "source": "Each provider's public API documentation (identification metadata) | Metadata only; API terms at provider; no keys included | pair KL-24-0001"
+  },
+  {
+   "id": "KL-24-0002-OFF",
+   "title": "OpenAlex API",
+   "category": "APIs Catalog",
+   "summary": "Scholarly works, authors and concepts; open access. ",
+   "url": "https://api.data.gov/",
+   "source": "Each provider's public API documentation (identification metadata) | Metadata only; API terms at provider; no keys included | pair KL-24-0002"
+  },
+  {
+   "id": "KL-24-0003-OFF",
+   "title": "GBIF API",
+   "category": "APIs Catalog",
+   "summary": "Species and occurrence data; open access. ",
+   "url": "https://api.data.gov/",
+   "source": "Each provider's public API documentation (identification metadata) | Metadata only; API terms at provider; no keys included | pair KL-24-0003"
+  },
+  {
+   "id": "KL-24-0004-OFF",
+   "title": "NASA APIs",
+   "category": "APIs Catalog",
+   "summary": "Space and Earth data endpoints; free API key from NASA. ",
+   "url": "https://api.data.gov/",
+   "source": "Each provider's public API documentation (identification metadata) | Metadata only; API terms at provider; no keys included | pair KL-24-0004"
+  },
+  {
+   "id": "KL-24-0005-OFF",
+   "title": "OpenStreetMap Overpass API",
+   "category": "APIs Catalog",
+   "summary": "Query OSM map data; open access with fair-use limits. ",
+   "url": "https://api.data.gov/",
+   "source": "Each provider's public API documentation (identification metadata) | Metadata only; API terms at provider; no keys included | pair KL-24-0005"
+  },
+  {
+   "id": "KL-24-0006-OFF",
+   "title": "Wikidata SPARQL Service",
+   "category": "APIs Catalog",
+   "summary": "Query Wikidata knowledge graph; open access. ",
+   "url": "https://api.data.gov/",
+   "source": "Each provider's public API documentation (identification metadata) | Metadata only; API terms at provider; no keys included | pair KL-24-0006"
+  },
+  {
+   "id": "KL-24-0007-OFF",
+   "title": "PubChem PUG REST",
+   "category": "APIs Catalog",
+   "summary": "Chemical compound data; open access. ",
+   "url": "https://api.data.gov/",
+   "source": "Each provider's public API documentation (identification metadata) | Metadata only; API terms at provider; no keys included | pair KL-24-0007"
+  },
+  {
+   "id": "KL-24-0008-OFF",
+   "title": "data.gov CKAN API",
+   "category": "APIs Catalog",
+   "summary": "Catalog search for US open datasets; open access. ",
+   "url": "https://api.data.gov/",
+   "source": "Each provider's public API documentation (identification metadata) | Metadata only; API terms at provider; no keys included | pair KL-24-0008"
+  },
+  {
+   "id": "KL-24-0009-OFF",
+   "title": "Library of Congress API",
+   "category": "APIs Catalog",
+   "summary": "Catalog and digital collections metadata; open access. ",
+   "url": "https://api.data.gov/",
+   "source": "Each provider's public API documentation (identification metadata) | Metadata only; API terms at provider; no keys included | pair KL-24-0009"
+  },
+  {
+   "id": "KL-24-0010-OFF",
+   "title": "Internet Archive API",
+   "category": "APIs Catalog",
+   "summary": "Item metadata and advanced search; open access. ",
+   "url": "https://api.data.gov/",
+   "source": "Each provider's public API documentation (identification metadata) | Metadata only; API terms at provider; no keys included | pair KL-24-0010"
+  },
+  {
+   "id": "KL-24-0011-OFF",
+   "title": "Open Library API",
+   "category": "APIs Catalog",
+   "summary": "Book and author metadata; open access. ",
+   "url": "https://api.data.gov/",
+   "source": "Each provider's public API documentation (identification metadata) | Metadata only; API terms at provider; no keys included | pair KL-24-0011"
+  },
+  {
+   "id": "KL-24-0012-OFF",
+   "title": "Europe PMC API",
+   "category": "APIs Catalog",
+   "summary": "Life-science literature metadata and full texts; open access. ",
+   "url": "https://api.data.gov/",
+   "source": "Each provider's public API documentation (identification metadata) | Metadata only; API terms at provider; no keys included | pair KL-24-0012"
+  },
+  {
+   "id": "KL-24-0013-OFF",
+   "title": "Semantic Scholar API",
+   "category": "APIs Catalog",
+   "summary": "Paper and author metadata; open access with rate limits. ",
+   "url": "https://api.data.gov/",
+   "source": "Each provider's public API documentation (identification metadata) | Metadata only; API terms at provider; no keys included | pair KL-24-0013"
+  },
+  {
+   "id": "KL-24-0014-OFF",
+   "title": "USGS Water Services API",
+   "category": "APIs Catalog",
+   "summary": "Streamflow and water data; open access. ",
+   "url": "https://api.data.gov/",
+   "source": "Each provider's public API documentation (identification metadata) | Metadata only; API terms at provider; no keys included | pair KL-24-0014"
+  },
+  {
+   "id": "KL-24-0015-OFF",
+   "title": "NOAA CDO API",
+   "category": "APIs Catalog",
+   "summary": "Climate data online; free token from NOAA. ",
+   "url": "https://api.data.gov/",
+   "source": "Each provider's public API documentation (identification metadata) | Metadata only; API terms at provider; no keys included | pair KL-24-0015"
+  },
+  {
+   "id": "KL-24-0016-OFF",
+   "title": "REST Countries API",
+   "category": "APIs Catalog",
+   "summary": "Country metadata; open access. ",
+   "url": "https://api.data.gov/",
+   "source": "Each provider's public API documentation (identification metadata) | Metadata only; API terms at provider; no keys included | pair KL-24-0016"
+  }
+ ]
+}

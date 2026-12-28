@@ -1,0 +1,97 @@
+{
+ "name": "Civilization Future Tech — Civilization III · Comms Database 2.0",
+ "author": "Anonymous of Peace",
+ "free": "Free to use. No payment needed.",
+ "updated": "2026-12-28",
+ "honest": "SPECULATIVE design studies, GENERATED from 110 hand-written field concepts scaled across civs — not harvested fact, not proven buildable. Kardashev III is the classic scale; IV/V are proposed extensions. No weapons/defense-defeat/pathogen/toxin/explosive/ballistics/gene-drive content. Expandable: append records, never reduce. Local/static DB AI runs now; cloud database AI NOT deployed.",
+ "database": "civ-civilization-iii-comms-2-0",
+ "edition": "public",
+ "form": "2.0",
+ "expandable": true,
+ "generator": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/civ-future-tech/generator.html",
+ "generator_note": "Generator is an independent linked thing (own normal+2.0+phone+database forms), not buried in this database.",
+ "section": "civ-future-tech",
+ "group": "civilization-iii-comms",
+ "records": [
+  {
+   "id": "CIV3-COMMS-01",
+   "title": "Interstellar Delay-Tolerant Networks — Civilization III (Galactic)",
+   "category": "Civilization III · Comms",
+   "summary": "At Civilization III scale (Galactic, galactic (10^4-10^5 light-years)), store-and-forward messaging across light-years. Sized for 10^15-10^18 sophonts / habitats (speculative) with an order-of-magnitude power context of 1e+36 W (Kardashev Type III (galactic energy scale, ~10^36 W order-of-magnitude in the classic framing)). Problems: Latency years; no conversation in real time; Scale problem: coordination across galactic (10^4-10^5 light-years) — light-speed delay forbids real-time central control.; Evidence problem: no observed example exists; every number here is a model assumption, not a measurement.; Safety/governance problem: failure or misuse at this scale harms many people; bounded design, audit, and shutdown are required. Solve attempts: simulator; calculator; spec; replacement Worked example: {'demand': 1e+24, 'unit': 'bits/s', 'efficiency': 0.4, 'required_capacity': 2.4999999999999997e+24, 'waste_or_loss': 1.4999999999999997e+24, 'note': 'Illustrative arithmetic only. Demand = field base x civ scale factor (x10^10 per civ step in this model) x index. Not a measurement or forecast.'}",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/civ-future-tech/",
+   "source": "Speculative design study, GENERATED. SPECULATIVE / DESIGN STUDY. Classic Kardashev III. Still speculative: no observed example. Kardashev framing is an energy-scale thought experiment, not evidence."
+  },
+  {
+   "id": "CIV3-COMMS-02",
+   "title": "Quantum Communication Links — Civilization III (Galactic)",
+   "category": "Civilization III · Comms",
+   "summary": "At Civilization III scale (Galactic, galactic (10^4-10^5 light-years)), entanglement-assisted secure comms (no FTL signalling). Sized for 10^15-10^18 sophonts / habitats (speculative) with an order-of-magnitude power context of 1e+36 W (Kardashev Type III (galactic energy scale, ~10^36 W order-of-magnitude in the classic framing)). Problems: Repeater distance, fidelity; Scale problem: coordination across galactic (10^4-10^5 light-years) — light-speed delay forbids real-time central control.; Evidence problem: no observed example exists; every number here is a model assumption, not a measurement.; Safety/governance problem: failure or misuse at this scale harms many people; bounded design, audit, and shutdown are required. Solve attempts: simulator; calculator; spec; replacement Worked example: {'demand': 2e+24, 'unit': 'bits/s', 'efficiency': 0.45, 'required_capacity': 4.4444444444444444e+24, 'waste_or_loss': 2.4444444444444444e+24, 'note': 'Illustrative arithmetic only. Demand = field base x civ scale factor (x10^10 per civ step in this model) x index. Not a measurement or forecast.'}",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/civ-future-tech/",
+   "source": "Speculative design study, GENERATED. SPECULATIVE / DESIGN STUDY. Classic Kardashev III. Still speculative: no observed example. Kardashev framing is an energy-scale thought experiment, not evidence."
+  },
+  {
+   "id": "CIV3-COMMS-03",
+   "title": "Neutrino / Gravitational Messengers — Civilization III (Galactic)",
+   "category": "Civilization III · Comms",
+   "summary": "At Civilization III scale (Galactic, galactic (10^4-10^5 light-years)), messengers that pass through matter. Sized for 10^15-10^18 sophonts / habitats (speculative) with an order-of-magnitude power context of 1e+36 W (Kardashev Type III (galactic energy scale, ~10^36 W order-of-magnitude in the classic framing)). Problems: Detection is extremely hard; Scale problem: coordination across galactic (10^4-10^5 light-years) — light-speed delay forbids real-time central control.; Evidence problem: no observed example exists; every number here is a model assumption, not a measurement.; Safety/governance problem: failure or misuse at this scale harms many people; bounded design, audit, and shutdown are required. Solve attempts: simulator; calculator; spec; replacement Worked example: {'demand': 3e+24, 'unit': 'bits/s', 'efficiency': 0.5, 'required_capacity': 6e+24, 'waste_or_loss': 3e+24, 'note': 'Illustrative arithmetic only. Demand = field base x civ scale factor (x10^10 per civ step in this model) x index. Not a measurement or forecast.'}",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/civ-future-tech/",
+   "source": "Speculative design study, GENERATED. SPECULATIVE / DESIGN STUDY. Classic Kardashev III. Still speculative: no observed example. Kardashev framing is an energy-scale thought experiment, not evidence."
+  },
+  {
+   "id": "CIV3-COMMS-04",
+   "title": "Universal Language & Protocol Stack — Civilization III (Galactic)",
+   "category": "Civilization III · Comms",
+   "summary": "At Civilization III scale (Galactic, galactic (10^4-10^5 light-years)), protocols readable after millennia. Sized for 10^15-10^18 sophonts / habitats (speculative) with an order-of-magnitude power context of 1e+36 W (Kardashev Type III (galactic energy scale, ~10^36 W order-of-magnitude in the classic framing)). Problems: Format rot, semantic drift; Scale problem: coordination across galactic (10^4-10^5 light-years) — light-speed delay forbids real-time central control.; Evidence problem: no observed example exists; every number here is a model assumption, not a measurement.; Safety/governance problem: failure or misuse at this scale harms many people; bounded design, audit, and shutdown are required. Solve attempts: simulator; calculator; spec; replacement Worked example: {'demand': 4e+24, 'unit': 'bits/s', 'efficiency': 0.55, 'required_capacity': 7.272727272727272e+24, 'waste_or_loss': 3.2727272727272717e+24, 'note': 'Illustrative arithmetic only. Demand = field base x civ scale factor (x10^10 per civ step in this model) x index. Not a measurement or forecast.'}",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/civ-future-tech/",
+   "source": "Speculative design study, GENERATED. SPECULATIVE / DESIGN STUDY. Classic Kardashev III. Still speculative: no observed example. Kardashev framing is an energy-scale thought experiment, not evidence."
+  },
+  {
+   "id": "CIV3-COMMS-05",
+   "title": "Civilization Broadcast Archives — Civilization III (Galactic)",
+   "category": "Civilization III · Comms",
+   "summary": "At Civilization III scale (Galactic, galactic (10^4-10^5 light-years)), beacons carrying culture/science to future. Sized for 10^15-10^18 sophonts / habitats (speculative) with an order-of-magnitude power context of 1e+36 W (Kardashev Type III (galactic energy scale, ~10^36 W order-of-magnitude in the classic framing)). Problems: Power, pointing, who listens; Scale problem: coordination across galactic (10^4-10^5 light-years) — light-speed delay forbids real-time central control.; Evidence problem: no observed example exists; every number here is a model assumption, not a measurement.; Safety/governance problem: failure or misuse at this scale harms many people; bounded design, audit, and shutdown are required. Solve attempts: simulator; calculator; spec; replacement Worked example: {'demand': 4.999999999999999e+24, 'unit': 'bits/s', 'efficiency': 0.6, 'required_capacity': 8.333333333333333e+24, 'waste_or_loss': 3.3333333333333333e+24, 'note': 'Illustrative arithmetic only. Demand = field base x civ scale factor (x10^10 per civ step in this model) x index. Not a measurement or forecast.'}",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/civ-future-tech/",
+   "source": "Speculative design study, GENERATED. SPECULATIVE / DESIGN STUDY. Classic Kardashev III. Still speculative: no observed example. Kardashev framing is an energy-scale thought experiment, not evidence."
+  },
+  {
+   "id": "CIV3-COMMS-06",
+   "title": "Privacy-Preserving Public Networks — Civilization III (Galactic)",
+   "category": "Civilization III · Comms",
+   "summary": "At Civilization III scale (Galactic, galactic (10^4-10^5 light-years)), anonymous, censorship-resistant civil comms. Sized for 10^15-10^18 sophonts / habitats (speculative) with an order-of-magnitude power context of 1e+36 W (Kardashev Type III (galactic energy scale, ~10^36 W order-of-magnitude in the classic framing)). Problems: Abuse vs privacy balance; Scale problem: coordination across galactic (10^4-10^5 light-years) — light-speed delay forbids real-time central control.; Evidence problem: no observed example exists; every number here is a model assumption, not a measurement.; Safety/governance problem: failure or misuse at this scale harms many people; bounded design, audit, and shutdown are required. Solve attempts: simulator; calculator; spec; replacement Worked example: {'demand': 6e+24, 'unit': 'bits/s', 'efficiency': 0.65, 'required_capacity': 9.230769230769231e+24, 'waste_or_loss': 3.2307692307692307e+24, 'note': 'Illustrative arithmetic only. Demand = field base x civ scale factor (x10^10 per civ step in this model) x index. Not a measurement or forecast.'}",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/civ-future-tech/",
+   "source": "Speculative design study, GENERATED. SPECULATIVE / DESIGN STUDY. Classic Kardashev III. Still speculative: no observed example. Kardashev framing is an energy-scale thought experiment, not evidence."
+  },
+  {
+   "id": "CIV3-COMMS-07",
+   "title": "Emergency Beacon Standard — Civilization III (Galactic)",
+   "category": "Civilization III · Comms",
+   "summary": "At Civilization III scale (Galactic, galactic (10^4-10^5 light-years)), distress signals any ship/habitat can send/hear. Sized for 10^15-10^18 sophonts / habitats (speculative) with an order-of-magnitude power context of 1e+36 W (Kardashev Type III (galactic energy scale, ~10^36 W order-of-magnitude in the classic framing)). Problems: False alarms, power limits; Scale problem: coordination across galactic (10^4-10^5 light-years) — light-speed delay forbids real-time central control.; Evidence problem: no observed example exists; every number here is a model assumption, not a measurement.; Safety/governance problem: failure or misuse at this scale harms many people; bounded design, audit, and shutdown are required. Solve attempts: simulator; calculator; spec; replacement Worked example: {'demand': 7e+24, 'unit': 'bits/s', 'efficiency': 0.7, 'required_capacity': 1e+25, 'waste_or_loss': 3.0000000000000005e+24, 'note': 'Illustrative arithmetic only. Demand = field base x civ scale factor (x10^10 per civ step in this model) x index. Not a measurement or forecast.'}",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/civ-future-tech/",
+   "source": "Speculative design study, GENERATED. SPECULATIVE / DESIGN STUDY. Classic Kardashev III. Still speculative: no observed example. Kardashev framing is an energy-scale thought experiment, not evidence."
+  },
+  {
+   "id": "CIV3-COMMS-08",
+   "title": "Telepresence Across a System — Civilization III (Galactic)",
+   "category": "Civilization III · Comms",
+   "summary": "At Civilization III scale (Galactic, galactic (10^4-10^5 light-years)), remote presence with light-delay honesty. Sized for 10^15-10^18 sophonts / habitats (speculative) with an order-of-magnitude power context of 1e+36 W (Kardashev Type III (galactic energy scale, ~10^36 W order-of-magnitude in the classic framing)). Problems: Delay breaks immersion in-system too; Scale problem: coordination across galactic (10^4-10^5 light-years) — light-speed delay forbids real-time central control.; Evidence problem: no observed example exists; every number here is a model assumption, not a measurement.; Safety/governance problem: failure or misuse at this scale harms many people; bounded design, audit, and shutdown are required. Solve attempts: simulator; calculator; spec; replacement Worked example: {'demand': 8e+24, 'unit': 'bits/s', 'efficiency': 0.75, 'required_capacity': 1.0666666666666666e+25, 'waste_or_loss': 2.6666666666666666e+24, 'note': 'Illustrative arithmetic only. Demand = field base x civ scale factor (x10^10 per civ step in this model) x index. Not a measurement or forecast.'}",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/civ-future-tech/",
+   "source": "Speculative design study, GENERATED. SPECULATIVE / DESIGN STUDY. Classic Kardashev III. Still speculative: no observed example. Kardashev framing is an energy-scale thought experiment, not evidence."
+  },
+  {
+   "id": "CIV3-COMMS-09",
+   "title": "Information Hazard Governance — Civilization III (Galactic)",
+   "category": "Civilization III · Comms",
+   "summary": "At Civilization III scale (Galactic, galactic (10^4-10^5 light-years)), sharing knowledge without enabling harm. Sized for 10^15-10^18 sophonts / habitats (speculative) with an order-of-magnitude power context of 1e+36 W (Kardashev Type III (galactic energy scale, ~10^36 W order-of-magnitude in the classic framing)). Problems: Dual-use boundary — safety review; Scale problem: coordination across galactic (10^4-10^5 light-years) — light-speed delay forbids real-time central control.; Evidence problem: no observed example exists; every number here is a model assumption, not a measurement.; Safety/governance problem: failure or misuse at this scale harms many people; bounded design, audit, and shutdown are required. Solve attempts: simulator; calculator; spec; replacement Worked example: {'demand': 8.999999999999999e+24, 'unit': 'bits/s', 'efficiency': 0.8, 'required_capacity': 1.1249999999999999e+25, 'waste_or_loss': 2.2499999999999993e+24, 'note': 'Illustrative arithmetic only. Demand = field base x civ scale factor (x10^10 per civ step in this model) x index. Not a measurement or forecast.'}",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/civ-future-tech/",
+   "source": "Speculative design study, GENERATED. SPECULATIVE / DESIGN STUDY. Classic Kardashev III. Still speculative: no observed example. Kardashev framing is an energy-scale thought experiment, not evidence."
+  },
+  {
+   "id": "CIV3-COMMS-10",
+   "title": "First-Contact Communication Protocol — Civilization III (Galactic)",
+   "category": "Civilization III · Comms",
+   "summary": "At Civilization III scale (Galactic, galactic (10^4-10^5 light-years)), how to signal/listen responsibly. Sized for 10^15-10^18 sophonts / habitats (speculative) with an order-of-magnitude power context of 1e+36 W (Kardashev Type III (galactic energy scale, ~10^36 W order-of-magnitude in the classic framing)). Problems: Unknown receiver; planetary protection; Scale problem: coordination across galactic (10^4-10^5 light-years) — light-speed delay forbids real-time central control.; Evidence problem: no observed example exists; every number here is a model assumption, not a measurement.; Safety/governance problem: failure or misuse at this scale harms many people; bounded design, audit, and shutdown are required. Solve attempts: simulator; calculator; spec; replacement Worked example: {'demand': 9.999999999999999e+24, 'unit': 'bits/s', 'efficiency': 0.85, 'required_capacity': 1.176470588235294e+25, 'waste_or_loss': 1.7647058823529402e+24, 'note': 'Illustrative arithmetic only. Demand = field base x civ scale factor (x10^10 per civ step in this model) x index. Not a measurement or forecast.'}",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/civ-future-tech/",
+   "source": "Speculative design study, GENERATED. SPECULATIVE / DESIGN STUDY. Classic Kardashev III. Still speculative: no observed example. Kardashev framing is an energy-scale thought experiment, not evidence."
+  }
+ ]
+}

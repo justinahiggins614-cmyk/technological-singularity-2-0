@@ -1,0 +1,21 @@
+{
+ "name": "Grand Master AI Capability List Generator Original",
+ "short_name": "Grand Master AI Ca",
+ "display": "standalone",
+ "start_url": "./generator-original.html",
+ "scope": "./",
+ "background_color": "#08122e",
+ "theme_color": "#08122e",
+ "icons": [
+  {
+   "src": "../icon-192.png",
+   "sizes": "192x192",
+   "type": "image/png"
+  },
+  {
+   "src": "../icon-512.png",
+   "sizes": "512x512",
+   "type": "image/png"
+  }
+ ]
+}

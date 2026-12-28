@@ -1,0 +1,145 @@
+{
+ "name": "Signature Knowledge Libraries — Astronomy Signature Database (normal)",
+ "author": "Anonymous of Peace",
+ "free": "Free to use. No payment needed.",
+ "updated": "2026-12-28",
+ "honest": "Public-domain / open metadata only. No paywall text, no private data. Every Signature record pairs its official record with provenance. Domain plan is a plan only — no domain purchased. Expandable: append records, never reduce. Local/static DB AI runs now; cloud database AI NOT deployed.",
+ "database": "knowledge-astronomy-signature",
+ "edition": "signature",
+ "form": "normal",
+ "expandable": true,
+ "generator": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/knowledge-libraries/generator.html",
+ "generator_note": "Generator is an independent linked thing (own normal+2.0+phone+database forms), not buried in this database.",
+ "section": "knowledge-libraries",
+ "group": "astronomy",
+ "records": [
+  {
+   "id": "KL-20-0001-SIG",
+   "title": "Sun",
+   "category": "Astronomy",
+   "summary": "Star at the center of the Solar System; G-type main-sequence star. Signature edition: original reorganization for study and AI retrieval — same identified work/fact as the paired official record, with citation maker formats, cross-reference keys, and provenance preserved. Not a copy of any paywalled text.",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/knowledge-libraries/",
+   "source": " | Signature original descriptor/organization; underlying official record license: Public domain (NASA); descriptors original | pair KL-20-0001"
+  },
+  {
+   "id": "KL-20-0002-SIG",
+   "title": "Moon",
+   "category": "Astronomy",
+   "summary": "Earth's natural satellite; tidally locked, phases from orbital geometry. Signature edition: original reorganization for study and AI retrieval — same identified work/fact as the paired official record, with citation maker formats, cross-reference keys, and provenance preserved. Not a copy of any paywalled text.",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/knowledge-libraries/",
+   "source": " | Signature original descriptor/organization; underlying official record license: Public domain (NASA); descriptors original | pair KL-20-0002"
+  },
+  {
+   "id": "KL-20-0003-SIG",
+   "title": "Mercury",
+   "category": "Astronomy",
+   "summary": "Smallest planet, closest to the Sun. Signature edition: original reorganization for study and AI retrieval — same identified work/fact as the paired official record, with citation maker formats, cross-reference keys, and provenance preserved. Not a copy of any paywalled text.",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/knowledge-libraries/",
+   "source": " | Signature original descriptor/organization; underlying official record license: Public domain (NASA); descriptors original | pair KL-20-0003"
+  },
+  {
+   "id": "KL-20-0004-SIG",
+   "title": "Venus",
+   "category": "Astronomy",
+   "summary": "Second planet; dense atmosphere, hottest planetary surface. Signature edition: original reorganization for study and AI retrieval — same identified work/fact as the paired official record, with citation maker formats, cross-reference keys, and provenance preserved. Not a copy of any paywalled text.",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/knowledge-libraries/",
+   "source": " | Signature original descriptor/organization; underlying official record license: Public domain (NASA); descriptors original | pair KL-20-0004"
+  },
+  {
+   "id": "KL-20-0005-SIG",
+   "title": "Earth",
+   "category": "Astronomy",
+   "summary": "Third planet; only known world with life. Signature edition: original reorganization for study and AI retrieval — same identified work/fact as the paired official record, with citation maker formats, cross-reference keys, and provenance preserved. Not a copy of any paywalled text.",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/knowledge-libraries/",
+   "source": " | Signature original descriptor/organization; underlying official record license: Public domain (NASA); descriptors original | pair KL-20-0005"
+  },
+  {
+   "id": "KL-20-0006-SIG",
+   "title": "Mars",
+   "category": "Astronomy",
+   "summary": "Fourth planet; cold desert with polar ice caps. Signature edition: original reorganization for study and AI retrieval — same identified work/fact as the paired official record, with citation maker formats, cross-reference keys, and provenance preserved. Not a copy of any paywalled text.",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/knowledge-libraries/",
+   "source": " | Signature original descriptor/organization; underlying official record license: Public domain (NASA); descriptors original | pair KL-20-0006"
+  },
+  {
+   "id": "KL-20-0007-SIG",
+   "title": "Jupiter",
+   "category": "Astronomy",
+   "summary": "Largest planet; gas giant with the Great Red Spot storm. Signature edition: original reorganization for study and AI retrieval — same identified work/fact as the paired official record, with citation maker formats, cross-reference keys, and provenance preserved. Not a copy of any paywalled text.",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/knowledge-libraries/",
+   "source": " | Signature original descriptor/organization; underlying official record license: Public domain (NASA); descriptors original | pair KL-20-0007"
+  },
+  {
+   "id": "KL-20-0008-SIG",
+   "title": "Saturn",
+   "category": "Astronomy",
+   "summary": "Gas giant known for its prominent ring system. Signature edition: original reorganization for study and AI retrieval — same identified work/fact as the paired official record, with citation maker formats, cross-reference keys, and provenance preserved. Not a copy of any paywalled text.",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/knowledge-libraries/",
+   "source": " | Signature original descriptor/organization; underlying official record license: Public domain (NASA); descriptors original | pair KL-20-0008"
+  },
+  {
+   "id": "KL-20-0009-SIG",
+   "title": "Uranus",
+   "category": "Astronomy",
+   "summary": "Ice giant rotating on its side. Signature edition: original reorganization for study and AI retrieval — same identified work/fact as the paired official record, with citation maker formats, cross-reference keys, and provenance preserved. Not a copy of any paywalled text.",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/knowledge-libraries/",
+   "source": " | Signature original descriptor/organization; underlying official record license: Public domain (NASA); descriptors original | pair KL-20-0009"
+  },
+  {
+   "id": "KL-20-0010-SIG",
+   "title": "Neptune",
+   "category": "Astronomy",
+   "summary": "Most distant planet; deep blue ice giant. Signature edition: original reorganization for study and AI retrieval — same identified work/fact as the paired official record, with citation maker formats, cross-reference keys, and provenance preserved. Not a copy of any paywalled text.",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/knowledge-libraries/",
+   "source": " | Signature original descriptor/organization; underlying official record license: Public domain (NASA); descriptors original | pair KL-20-0010"
+  },
+  {
+   "id": "KL-20-0011-SIG",
+   "title": "Milky Way",
+   "category": "Astronomy",
+   "summary": "Barred spiral galaxy containing the Solar System. Signature edition: original reorganization for study and AI retrieval — same identified work/fact as the paired official record, with citation maker formats, cross-reference keys, and provenance preserved. Not a copy of any paywalled text.",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/knowledge-libraries/",
+   "source": " | Signature original descriptor/organization; underlying official record license: Public domain (NASA); descriptors original | pair KL-20-0011"
+  },
+  {
+   "id": "KL-20-0012-SIG",
+   "title": "Andromeda Galaxy",
+   "category": "Astronomy",
+   "summary": "Nearest large spiral galaxy, about 2.5 million light-years away. Signature edition: original reorganization for study and AI retrieval — same identified work/fact as the paired official record, with citation maker formats, cross-reference keys, and provenance preserved. Not a copy of any paywalled text.",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/knowledge-libraries/",
+   "source": " | Signature original descriptor/organization; underlying official record license: Public domain (NASA); descriptors original | pair KL-20-0012"
+  },
+  {
+   "id": "KL-20-0013-SIG",
+   "title": "Orion",
+   "category": "Astronomy",
+   "summary": "Prominent constellation with the three-star Belt. Signature edition: original reorganization for study and AI retrieval — same identified work/fact as the paired official record, with citation maker formats, cross-reference keys, and provenance preserved. Not a copy of any paywalled text.",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/knowledge-libraries/",
+   "source": " | Signature original descriptor/organization; underlying official record license: Public domain (NASA); descriptors original | pair KL-20-0013"
+  },
+  {
+   "id": "KL-20-0014-SIG",
+   "title": "Polaris",
+   "category": "Astronomy",
+   "summary": "North Star, near the north celestial pole. Signature edition: original reorganization for study and AI retrieval — same identified work/fact as the paired official record, with citation maker formats, cross-reference keys, and provenance preserved. Not a copy of any paywalled text.",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/knowledge-libraries/",
+   "source": " | Signature original descriptor/organization; underlying official record license: Public domain (NASA); descriptors original | pair KL-20-0014"
+  },
+  {
+   "id": "KL-20-0015-SIG",
+   "title": "Comet Halley",
+   "category": "Astronomy",
+   "summary": "Periodic comet visible from Earth roughly every 76 years. Signature edition: original reorganization for study and AI retrieval — same identified work/fact as the paired official record, with citation maker formats, cross-reference keys, and provenance preserved. Not a copy of any paywalled text.",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/knowledge-libraries/",
+   "source": " | Signature original descriptor/organization; underlying official record license: Public domain (NASA); descriptors original | pair KL-20-0015"
+  },
+  {
+   "id": "KL-20-0016-SIG",
+   "title": "International Space Station",
+   "category": "Astronomy",
+   "summary": "Crewed orbital laboratory in low Earth orbit since 2000. Signature edition: original reorganization for study and AI retrieval — same identified work/fact as the paired official record, with citation maker formats, cross-reference keys, and provenance preserved. Not a copy of any paywalled text.",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/knowledge-libraries/",
+   "source": " | Signature original descriptor/organization; underlying official record license: Public domain (NASA); descriptors original | pair KL-20-0016"
+  }
+ ]
+}

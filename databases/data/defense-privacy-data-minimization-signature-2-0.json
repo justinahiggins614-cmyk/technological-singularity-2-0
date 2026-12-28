@@ -1,0 +1,73 @@
+{
+ "name": "Defense-Grade AI Hardening — Privacy & Data Minimization Signature Database 2.0",
+ "author": "Anonymous of Peace",
+ "free": "Free to use. No payment needed.",
+ "updated": "2026-12-28",
+ "honest": "DEFENSIVE ONLY: hardening your own legitimate/legal systems. No defeating military/defense systems, no offensive capability. Controls are guidance + runnable local checks, not a certification. Expandable: append records, never reduce. Local/static DB AI runs now; cloud database AI NOT deployed.",
+ "database": "defense-privacy-data-minimization-signature-2-0",
+ "edition": "signature",
+ "form": "2.0",
+ "expandable": true,
+ "generator": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/defense-grade-ai/generator.html",
+ "generator_note": "Generator is an independent linked thing (own normal+2.0+phone+database forms), not buried in this database.",
+ "section": "defense-grade-ai",
+ "group": "privacy-data-minimization",
+ "records": [
+  {
+   "id": "DGA-068",
+   "title": "Collect minimum data for purpose; purpose limitation documented per data class",
+   "category": "Privacy & Data Minimization",
+   "summary": "Implementation: Implement as written; owner assigned; evidence artifact stored with release manifest; fail closed where stated. Verification: Automated check in tools/ where applicable + eval gate + periodic manual review; evidence signed and hash-chained. Priority: P0 Frameworks: {'nist_ai_rmf': 'MAP', 'nist_sp_800_53': 'PT-1 / SI-12', 'cisa_zero_trust_pillar': 'Data', 'owasp_llm_top10_2025': 'LLM02 Sensitive Disclosure', 'nsa_csi_area': 'Secure design', 'mitre_atlas': 'Mitigations (defensive mapping, generic)'}",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/defense-grade-ai/",
+   "source": "Defensive hardening only; no defeating military/defense systems"
+  },
+  {
+   "id": "DGA-069",
+   "title": "Differential privacy evaluated where aggregate/model release could reveal individuals (NIST SP 800-226)",
+   "category": "Privacy & Data Minimization",
+   "summary": "Implementation: Implement as written; owner assigned; evidence artifact stored with release manifest; fail closed where stated. Verification: Automated check in tools/ where applicable + eval gate + periodic manual review; evidence signed and hash-chained. Priority: P0 Frameworks: {'nist_ai_rmf': 'MAP', 'nist_sp_800_53': 'PT-1 / SI-12', 'cisa_zero_trust_pillar': 'Data', 'owasp_llm_top10_2025': 'LLM02 Sensitive Disclosure', 'nsa_csi_area': 'Secure design', 'mitre_atlas': 'Mitigations (defensive mapping, generic)'}",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/defense-grade-ai/",
+   "source": "Defensive hardening only; no defeating military/defense systems"
+  },
+  {
+   "id": "DGA-070",
+   "title": "Training-data consent/license review; no training on user data without explicit opt-in",
+   "category": "Privacy & Data Minimization",
+   "summary": "Implementation: Implement as written; owner assigned; evidence artifact stored with release manifest; fail closed where stated. Verification: Automated check in tools/ where applicable + eval gate + periodic manual review; evidence signed and hash-chained. Priority: P0 Frameworks: {'nist_ai_rmf': 'MAP', 'nist_sp_800_53': 'PT-1 / SI-12', 'cisa_zero_trust_pillar': 'Data', 'owasp_llm_top10_2025': 'LLM02 Sensitive Disclosure', 'nsa_csi_area': 'Secure design', 'mitre_atlas': 'Mitigations (defensive mapping, generic)'}",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/defense-grade-ai/",
+   "source": "Defensive hardening only; no defeating military/defense systems"
+  },
+  {
+   "id": "DGA-071",
+   "title": "Right to deletion/export implemented and tested, including embeddings and backups expiry",
+   "category": "Privacy & Data Minimization",
+   "summary": "Implementation: Implement as written; owner assigned; evidence artifact stored with release manifest; fail closed where stated. Verification: Automated check in tools/ where applicable + eval gate + periodic manual review; evidence signed and hash-chained. Priority: P1 Frameworks: {'nist_ai_rmf': 'MAP', 'nist_sp_800_53': 'PT-1 / SI-12', 'cisa_zero_trust_pillar': 'Data', 'owasp_llm_top10_2025': 'LLM02 Sensitive Disclosure', 'nsa_csi_area': 'Secure design', 'mitre_atlas': 'Mitigations (defensive mapping, generic)'}",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/defense-grade-ai/",
+   "source": "Defensive hardening only; no defeating military/defense systems"
+  },
+  {
+   "id": "DGA-072",
+   "title": "Data residency and retention limits enforced by policy checker, not convention",
+   "category": "Privacy & Data Minimization",
+   "summary": "Implementation: Implement as written; owner assigned; evidence artifact stored with release manifest; fail closed where stated. Verification: Automated check in tools/ where applicable + eval gate + periodic manual review; evidence signed and hash-chained. Priority: P1 Frameworks: {'nist_ai_rmf': 'MAP', 'nist_sp_800_53': 'PT-1 / SI-12', 'cisa_zero_trust_pillar': 'Data', 'owasp_llm_top10_2025': 'LLM02 Sensitive Disclosure', 'nsa_csi_area': 'Secure design', 'mitre_atlas': 'Mitigations (defensive mapping, generic)'}",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/defense-grade-ai/",
+   "source": "Defensive hardening only; no defeating military/defense systems"
+  },
+  {
+   "id": "DGA-073",
+   "title": "Federated/on-device processing preferred for sensitive data where quality allows",
+   "category": "Privacy & Data Minimization",
+   "summary": "Implementation: Implement as written; owner assigned; evidence artifact stored with release manifest; fail closed where stated. Verification: Automated check in tools/ where applicable + eval gate + periodic manual review; evidence signed and hash-chained. Priority: P1 Frameworks: {'nist_ai_rmf': 'MAP', 'nist_sp_800_53': 'PT-1 / SI-12', 'cisa_zero_trust_pillar': 'Data', 'owasp_llm_top10_2025': 'LLM02 Sensitive Disclosure', 'nsa_csi_area': 'Secure design', 'mitre_atlas': 'Mitigations (defensive mapping, generic)'}",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/defense-grade-ai/",
+   "source": "Defensive hardening only; no defeating military/defense systems"
+  },
+  {
+   "id": "DGA-074",
+   "title": "Privacy impact assessment before new data source or model capability ships",
+   "category": "Privacy & Data Minimization",
+   "summary": "Implementation: Implement as written; owner assigned; evidence artifact stored with release manifest; fail closed where stated. Verification: Automated check in tools/ where applicable + eval gate + periodic manual review; evidence signed and hash-chained. Priority: P2 Frameworks: {'nist_ai_rmf': 'MAP', 'nist_sp_800_53': 'PT-1 / SI-12', 'cisa_zero_trust_pillar': 'Data', 'owasp_llm_top10_2025': 'LLM02 Sensitive Disclosure', 'nsa_csi_area': 'Secure design', 'mitre_atlas': 'Mitigations (defensive mapping, generic)'}",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/defense-grade-ai/",
+   "source": "Defensive hardening only; no defeating military/defense systems"
+  }
+ ]
+}

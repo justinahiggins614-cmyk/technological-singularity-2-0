@@ -1,0 +1,3088 @@
+{
+ "name": "Signature Knowledge Libraries Generator Signature Database (normal)",
+ "author": "Anonymous of Peace",
+ "free": "Free to use. No payment needed.",
+ "updated": "2026-12-28",
+ "honest": "Generator is independent linked thing; generated labeled; cloud NOT deployed.",
+ "database": "knowledge-generator-signature",
+ "edition": "signature",
+ "form": "normal",
+ "expandable": true,
+ "generator": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/knowledge-libraries/generator.html",
+ "section": "knowledge-libraries",
+ "group": "generator",
+ "records": [
+  {
+   "id": "GEN-TPL-CROSSREF-REST-API",
+   "title": "Generator template: Crossref REST API",
+   "category": "APIs Catalog",
+   "summary": "Deterministic expansion template for this item; generated output labeled GENERATED, append-only.",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/knowledge-libraries/generator.html",
+   "source": "independent generator database"
+  },
+  {
+   "id": "GEN-TPL-OPENALEX-API",
+   "title": "Generator template: OpenAlex API",
+   "category": "APIs Catalog",
+   "summary": "Deterministic expansion template for this item; generated output labeled GENERATED, append-only.",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/knowledge-libraries/generator.html",
+   "source": "independent generator database"
+  },
+  {
+   "id": "GEN-TPL-GBIF-API",
+   "title": "Generator template: GBIF API",
+   "category": "APIs Catalog",
+   "summary": "Deterministic expansion template for this item; generated output labeled GENERATED, append-only.",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/knowledge-libraries/generator.html",
+   "source": "independent generator database"
+  },
+  {
+   "id": "GEN-TPL-NASA-APIS",
+   "title": "Generator template: NASA APIs",
+   "category": "APIs Catalog",
+   "summary": "Deterministic expansion template for this item; generated output labeled GENERATED, append-only.",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/knowledge-libraries/generator.html",
+   "source": "independent generator database"
+  },
+  {
+   "id": "GEN-TPL-OPENSTREETMAP-OVERPASS-API",
+   "title": "Generator template: OpenStreetMap Overpass API",
+   "category": "APIs Catalog",
+   "summary": "Deterministic expansion template for this item; generated output labeled GENERATED, append-only.",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/knowledge-libraries/generator.html",
+   "source": "independent generator database"
+  },
+  {
+   "id": "GEN-TPL-WIKIDATA-SPARQL-SERVICE",
+   "title": "Generator template: Wikidata SPARQL Service",
+   "category": "APIs Catalog",
+   "summary": "Deterministic expansion template for this item; generated output labeled GENERATED, append-only.",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/knowledge-libraries/generator.html",
+   "source": "independent generator database"
+  },
+  {
+   "id": "GEN-TPL-PUBCHEM-PUG-REST",
+   "title": "Generator template: PubChem PUG REST",
+   "category": "APIs Catalog",
+   "summary": "Deterministic expansion template for this item; generated output labeled GENERATED, append-only.",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/knowledge-libraries/generator.html",
+   "source": "independent generator database"
+  },
+  {
+   "id": "GEN-TPL-DATA-GOV-CKAN-API",
+   "title": "Generator template: data.gov CKAN API",
+   "category": "APIs Catalog",
+   "summary": "Deterministic expansion template for this item; generated output labeled GENERATED, append-only.",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/knowledge-libraries/generator.html",
+   "source": "independent generator database"
+  },
+  {
+   "id": "GEN-TPL-LIBRARY-OF-CONGRESS-API",
+   "title": "Generator template: Library of Congress API",
+   "category": "APIs Catalog",
+   "summary": "Deterministic expansion template for this item; generated output labeled GENERATED, append-only.",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/knowledge-libraries/generator.html",
+   "source": "independent generator database"
+  },
+  {
+   "id": "GEN-TPL-INTERNET-ARCHIVE-API",
+   "title": "Generator template: Internet Archive API",
+   "category": "APIs Catalog",
+   "summary": "Deterministic expansion template for this item; generated output labeled GENERATED, append-only.",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/knowledge-libraries/generator.html",
+   "source": "independent generator database"
+  },
+  {
+   "id": "GEN-TPL-OPEN-LIBRARY-API",
+   "title": "Generator template: Open Library API",
+   "category": "APIs Catalog",
+   "summary": "Deterministic expansion template for this item; generated output labeled GENERATED, append-only.",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/knowledge-libraries/generator.html",
+   "source": "independent generator database"
+  },
+  {
+   "id": "GEN-TPL-EUROPE-PMC-API",
+   "title": "Generator template: Europe PMC API",
+   "category": "APIs Catalog",
+   "summary": "Deterministic expansion template for this item; generated output labeled GENERATED, append-only.",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/knowledge-libraries/generator.html",
+   "source": "independent generator database"
+  },
+  {
+   "id": "GEN-TPL-SEMANTIC-SCHOLAR-API",
+   "title": "Generator template: Semantic Scholar API",
+   "category": "APIs Catalog",
+   "summary": "Deterministic expansion template for this item; generated output labeled GENERATED, append-only.",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/knowledge-libraries/generator.html",
+   "source": "independent generator database"
+  },
+  {
+   "id": "GEN-TPL-USGS-WATER-SERVICES-API",
+   "title": "Generator template: USGS Water Services API",
+   "category": "APIs Catalog",
+   "summary": "Deterministic expansion template for this item; generated output labeled GENERATED, append-only.",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/knowledge-libraries/generator.html",
+   "source": "independent generator database"
+  },
+  {
+   "id": "GEN-TPL-NOAA-CDO-API",
+   "title": "Generator template: NOAA CDO API",
+   "category": "APIs Catalog",
+   "summary": "Deterministic expansion template for this item; generated output labeled GENERATED, append-only.",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/knowledge-libraries/generator.html",
+   "source": "independent generator database"
+  },
+  {
+   "id": "GEN-TPL-REST-COUNTRIES-API",
+   "title": "Generator template: REST Countries API",
+   "category": "APIs Catalog",
+   "summary": "Deterministic expansion template for this item; generated output labeled GENERATED, append-only.",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/knowledge-libraries/generator.html",
+   "source": "independent generator database"
+  },
+  {
+   "id": "GEN-TPL-SUN",
+   "title": "Generator template: Sun",
+   "category": "Astronomy",
+   "summary": "Deterministic expansion template for this item; generated output labeled GENERATED, append-only.",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/knowledge-libraries/generator.html",
+   "source": "independent generator database"
+  },
+  {
+   "id": "GEN-TPL-MOON",
+   "title": "Generator template: Moon",
+   "category": "Astronomy",
+   "summary": "Deterministic expansion template for this item; generated output labeled GENERATED, append-only.",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/knowledge-libraries/generator.html",
+   "source": "independent generator database"
+  },
+  {
+   "id": "GEN-TPL-MERCURY",
+   "title": "Generator template: Mercury",
+   "category": "Astronomy",
+   "summary": "Deterministic expansion template for this item; generated output labeled GENERATED, append-only.",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/knowledge-libraries/generator.html",
+   "source": "independent generator database"
+  },
+  {
+   "id": "GEN-TPL-VENUS",
+   "title": "Generator template: Venus",
+   "category": "Astronomy",
+   "summary": "Deterministic expansion template for this item; generated output labeled GENERATED, append-only.",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/knowledge-libraries/generator.html",
+   "source": "independent generator database"
+  },
+  {
+   "id": "GEN-TPL-EARTH",
+   "title": "Generator template: Earth",
+   "category": "Astronomy",
+   "summary": "Deterministic expansion template for this item; generated output labeled GENERATED, append-only.",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/knowledge-libraries/generator.html",
+   "source": "independent generator database"
+  },
+  {
+   "id": "GEN-TPL-MARS",
+   "title": "Generator template: Mars",
+   "category": "Astronomy",
+   "summary": "Deterministic expansion template for this item; generated output labeled GENERATED, append-only.",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/knowledge-libraries/generator.html",
+   "source": "independent generator database"
+  },
+  {
+   "id": "GEN-TPL-JUPITER",
+   "title": "Generator template: Jupiter",
+   "category": "Astronomy",
+   "summary": "Deterministic expansion template for this item; generated output labeled GENERATED, append-only.",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/knowledge-libraries/generator.html",
+   "source": "independent generator database"
+  },
+  {
+   "id": "GEN-TPL-SATURN",
+   "title": "Generator template: Saturn",
+   "category": "Astronomy",
+   "summary": "Deterministic expansion template for this item; generated output labeled GENERATED, append-only.",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/knowledge-libraries/generator.html",
+   "source": "independent generator database"
+  },
+  {
+   "id": "GEN-TPL-URANUS",
+   "title": "Generator template: Uranus",
+   "category": "Astronomy",
+   "summary": "Deterministic expansion template for this item; generated output labeled GENERATED, append-only.",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/knowledge-libraries/generator.html",
+   "source": "independent generator database"
+  },
+  {
+   "id": "GEN-TPL-NEPTUNE",
+   "title": "Generator template: Neptune",
+   "category": "Astronomy",
+   "summary": "Deterministic expansion template for this item; generated output labeled GENERATED, append-only.",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/knowledge-libraries/generator.html",
+   "source": "independent generator database"
+  },
+  {
+   "id": "GEN-TPL-MILKY-WAY",
+   "title": "Generator template: Milky Way",
+   "category": "Astronomy",
+   "summary": "Deterministic expansion template for this item; generated output labeled GENERATED, append-only.",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/knowledge-libraries/generator.html",
+   "source": "independent generator database"
+  },
+  {
+   "id": "GEN-TPL-ANDROMEDA-GALAXY",
+   "title": "Generator template: Andromeda Galaxy",
+   "category": "Astronomy",
+   "summary": "Deterministic expansion template for this item; generated output labeled GENERATED, append-only.",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/knowledge-libraries/generator.html",
+   "source": "independent generator database"
+  },
+  {
+   "id": "GEN-TPL-ORION",
+   "title": "Generator template: Orion",
+   "category": "Astronomy",
+   "summary": "Deterministic expansion template for this item; generated output labeled GENERATED, append-only.",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/knowledge-libraries/generator.html",
+   "source": "independent generator database"
+  },
+  {
+   "id": "GEN-TPL-POLARIS",
+   "title": "Generator template: Polaris",
+   "category": "Astronomy",
+   "summary": "Deterministic expansion template for this item; generated output labeled GENERATED, append-only.",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/knowledge-libraries/generator.html",
+   "source": "independent generator database"
+  },
+  {
+   "id": "GEN-TPL-COMET-HALLEY",
+   "title": "Generator template: Comet Halley",
+   "category": "Astronomy",
+   "summary": "Deterministic expansion template for this item; generated output labeled GENERATED, append-only.",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/knowledge-libraries/generator.html",
+   "source": "independent generator database"
+  },
+  {
+   "id": "GEN-TPL-INTERNATIONAL-SPACE-STATION",
+   "title": "Generator template: International Space Station",
+   "category": "Astronomy",
+   "summary": "Deterministic expansion template for this item; generated output labeled GENERATED, append-only.",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/knowledge-libraries/generator.html",
+   "source": "independent generator database"
+  },
+  {
+   "id": "GEN-TPL-MARIE-CURIE-1867-1934-",
+   "title": "Generator template: Marie Curie (1867-1934)",
+   "category": "Biographies",
+   "summary": "Deterministic expansion template for this item; generated output labeled GENERATED, append-only.",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/knowledge-libraries/generator.html",
+   "source": "independent generator database"
+  },
+  {
+   "id": "GEN-TPL-ISAAC-NEWTON-1643-1727-",
+   "title": "Generator template: Isaac Newton (1643-1727)",
+   "category": "Biographies",
+   "summary": "Deterministic expansion template for this item; generated output labeled GENERATED, append-only.",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/knowledge-libraries/generator.html",
+   "source": "independent generator database"
+  },
+  {
+   "id": "GEN-TPL-ADA-LOVELACE-1815-1852-",
+   "title": "Generator template: Ada Lovelace (1815-1852)",
+   "category": "Biographies",
+   "summary": "Deterministic expansion template for this item; generated output labeled GENERATED, append-only.",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/knowledge-libraries/generator.html",
+   "source": "independent generator database"
+  },
+  {
+   "id": "GEN-TPL-LEONARDO-DA-VINCI-1452-1519-",
+   "title": "Generator template: Leonardo da Vinci (1452-1519)",
+   "category": "Biographies",
+   "summary": "Deterministic expansion template for this item; generated output labeled GENERATED, append-only.",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/knowledge-libraries/generator.html",
+   "source": "independent generator database"
+  },
+  {
+   "id": "GEN-TPL-CHARLES-DARWIN-1809-1882-",
+   "title": "Generator template: Charles Darwin (1809-1882)",
+   "category": "Biographies",
+   "summary": "Deterministic expansion template for this item; generated output labeled GENERATED, append-only.",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/knowledge-libraries/generator.html",
+   "source": "independent generator database"
+  },
+  {
+   "id": "GEN-TPL-NIKOLA-TESLA-1856-1943-",
+   "title": "Generator template: Nikola Tesla (1856-1943)",
+   "category": "Biographies",
+   "summary": "Deterministic expansion template for this item; generated output labeled GENERATED, append-only.",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/knowledge-libraries/generator.html",
+   "source": "independent generator database"
+  },
+  {
+   "id": "GEN-TPL-ALAN-TURING-1912-1954-",
+   "title": "Generator template: Alan Turing (1912-1954)",
+   "category": "Biographies",
+   "summary": "Deterministic expansion template for this item; generated output labeled GENERATED, append-only.",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/knowledge-libraries/generator.html",
+   "source": "independent generator database"
+  },
+  {
+   "id": "GEN-TPL-KATHERINE-JOHNSON-1918-2020-",
+   "title": "Generator template: Katherine Johnson (1918-2020)",
+   "category": "Biographies",
+   "summary": "Deterministic expansion template for this item; generated output labeled GENERATED, append-only.",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/knowledge-libraries/generator.html",
+   "source": "independent generator database"
+  },
+  {
+   "id": "GEN-TPL-ARISTOTLE-384-322-BCE-",
+   "title": "Generator template: Aristotle (384-322 BCE)",
+   "category": "Biographies",
+   "summary": "Deterministic expansion template for this item; generated output labeled GENERATED, append-only.",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/knowledge-libraries/generator.html",
+   "source": "independent generator database"
+  },
+  {
+   "id": "GEN-TPL-GALILEO-GALILEI-1564-1642-",
+   "title": "Generator template: Galileo Galilei (1564-1642)",
+   "category": "Biographies",
+   "summary": "Deterministic expansion template for this item; generated output labeled GENERATED, append-only.",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/knowledge-libraries/generator.html",
+   "source": "independent generator database"
+  },
+  {
+   "id": "GEN-TPL-FLORENCE-NIGHTINGALE-1820-1910-",
+   "title": "Generator template: Florence Nightingale (1820-1910)",
+   "category": "Biographies",
+   "summary": "Deterministic expansion template for this item; generated output labeled GENERATED, append-only.",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/knowledge-libraries/generator.html",
+   "source": "independent generator database"
+  },
+  {
+   "id": "GEN-TPL-FREDERICK-DOUGLASS-C-1818-1895-",
+   "title": "Generator template: Frederick Douglass (c.1818-1895)",
+   "category": "Biographies",
+   "summary": "Deterministic expansion template for this item; generated output labeled GENERATED, append-only.",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/knowledge-libraries/generator.html",
+   "source": "independent generator database"
+  },
+  {
+   "id": "GEN-TPL-AMELIA-EARHART-1897-1937-",
+   "title": "Generator template: Amelia Earhart (1897-1937)",
+   "category": "Biographies",
+   "summary": "Deterministic expansion template for this item; generated output labeled GENERATED, append-only.",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/knowledge-libraries/generator.html",
+   "source": "independent generator database"
+  },
+  {
+   "id": "GEN-TPL-ALBERT-EINSTEIN-1879-1955-",
+   "title": "Generator template: Albert Einstein (1879-1955)",
+   "category": "Biographies",
+   "summary": "Deterministic expansion template for this item; generated output labeled GENERATED, append-only.",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/knowledge-libraries/generator.html",
+   "source": "independent generator database"
+  },
+  {
+   "id": "GEN-TPL-JANE-AUSTEN-1775-1817-",
+   "title": "Generator template: Jane Austen (1775-1817)",
+   "category": "Biographies",
+   "summary": "Deterministic expansion template for this item; generated output labeled GENERATED, append-only.",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/knowledge-libraries/generator.html",
+   "source": "independent generator database"
+  },
+  {
+   "id": "GEN-TPL-LEONARDO-FIBONACCI-C-1170-C-1250-",
+   "title": "Generator template: Leonardo Fibonacci (c.1170-c.1250)",
+   "category": "Biographies",
+   "summary": "Deterministic expansion template for this item; generated output labeled GENERATED, append-only.",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/knowledge-libraries/generator.html",
+   "source": "independent generator database"
+  },
+  {
+   "id": "GEN-TPL-PYTHON-STANDARD-LIBRARY",
+   "title": "Generator template: Python Standard Library",
+   "category": "Code Libraries",
+   "summary": "Deterministic expansion template for this item; generated output labeled GENERATED, append-only.",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/knowledge-libraries/generator.html",
+   "source": "independent generator database"
+  },
+  {
+   "id": "GEN-TPL-NUMPY",
+   "title": "Generator template: NumPy",
+   "category": "Code Libraries",
+   "summary": "Deterministic expansion template for this item; generated output labeled GENERATED, append-only.",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/knowledge-libraries/generator.html",
+   "source": "independent generator database"
+  },
+  {
+   "id": "GEN-TPL-PANDAS",
+   "title": "Generator template: pandas",
+   "category": "Code Libraries",
+   "summary": "Deterministic expansion template for this item; generated output labeled GENERATED, append-only.",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/knowledge-libraries/generator.html",
+   "source": "independent generator database"
+  },
+  {
+   "id": "GEN-TPL-REACT",
+   "title": "Generator template: React",
+   "category": "Code Libraries",
+   "summary": "Deterministic expansion template for this item; generated output labeled GENERATED, append-only.",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/knowledge-libraries/generator.html",
+   "source": "independent generator database"
+  },
+  {
+   "id": "GEN-TPL-D3-JS",
+   "title": "Generator template: D3.js",
+   "category": "Code Libraries",
+   "summary": "Deterministic expansion template for this item; generated output labeled GENERATED, append-only.",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/knowledge-libraries/generator.html",
+   "source": "independent generator database"
+  },
+  {
+   "id": "GEN-TPL-SQLITE",
+   "title": "Generator template: SQLite",
+   "category": "Code Libraries",
+   "summary": "Deterministic expansion template for this item; generated output labeled GENERATED, append-only.",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/knowledge-libraries/generator.html",
+   "source": "independent generator database"
+  },
+  {
+   "id": "GEN-TPL-OPENSSL",
+   "title": "Generator template: OpenSSL",
+   "category": "Code Libraries",
+   "summary": "Deterministic expansion template for this item; generated output labeled GENERATED, append-only.",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/knowledge-libraries/generator.html",
+   "source": "independent generator database"
+  },
+  {
+   "id": "GEN-TPL-CURL",
+   "title": "Generator template: curl",
+   "category": "Code Libraries",
+   "summary": "Deterministic expansion template for this item; generated output labeled GENERATED, append-only.",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/knowledge-libraries/generator.html",
+   "source": "independent generator database"
+  },
+  {
+   "id": "GEN-TPL-TENSORFLOW",
+   "title": "Generator template: TensorFlow",
+   "category": "Code Libraries",
+   "summary": "Deterministic expansion template for this item; generated output labeled GENERATED, append-only.",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/knowledge-libraries/generator.html",
+   "source": "independent generator database"
+  },
+  {
+   "id": "GEN-TPL-PYTORCH",
+   "title": "Generator template: PyTorch",
+   "category": "Code Libraries",
+   "summary": "Deterministic expansion template for this item; generated output labeled GENERATED, append-only.",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/knowledge-libraries/generator.html",
+   "source": "independent generator database"
+  },
+  {
+   "id": "GEN-TPL-SCIKIT-LEARN",
+   "title": "Generator template: scikit-learn",
+   "category": "Code Libraries",
+   "summary": "Deterministic expansion template for this item; generated output labeled GENERATED, append-only.",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/knowledge-libraries/generator.html",
+   "source": "independent generator database"
+  },
+  {
+   "id": "GEN-TPL-MATPLOTLIB",
+   "title": "Generator template: Matplotlib",
+   "category": "Code Libraries",
+   "summary": "Deterministic expansion template for this item; generated output labeled GENERATED, append-only.",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/knowledge-libraries/generator.html",
+   "source": "independent generator database"
+  },
+  {
+   "id": "GEN-TPL-REQUESTS",
+   "title": "Generator template: Requests",
+   "category": "Code Libraries",
+   "summary": "Deterministic expansion template for this item; generated output labeled GENERATED, append-only.",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/knowledge-libraries/generator.html",
+   "source": "independent generator database"
+  },
+  {
+   "id": "GEN-TPL-FLASK",
+   "title": "Generator template: Flask",
+   "category": "Code Libraries",
+   "summary": "Deterministic expansion template for this item; generated output labeled GENERATED, append-only.",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/knowledge-libraries/generator.html",
+   "source": "independent generator database"
+  },
+  {
+   "id": "GEN-TPL-POSTGRESQL",
+   "title": "Generator template: PostgreSQL",
+   "category": "Code Libraries",
+   "summary": "Deterministic expansion template for this item; generated output labeled GENERATED, append-only.",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/knowledge-libraries/generator.html",
+   "source": "independent generator database"
+  },
+  {
+   "id": "GEN-TPL-GIT",
+   "title": "Generator template: Git",
+   "category": "Code Libraries",
+   "summary": "Deterministic expansion template for this item; generated output labeled GENERATED, append-only.",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/knowledge-libraries/generator.html",
+   "source": "independent generator database"
+  },
+  {
+   "id": "GEN-TPL-SPEED-OF-LIGHT-C-",
+   "title": "Generator template: Speed of Light (c)",
+   "category": "Constants",
+   "summary": "Deterministic expansion template for this item; generated output labeled GENERATED, append-only.",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/knowledge-libraries/generator.html",
+   "source": "independent generator database"
+  },
+  {
+   "id": "GEN-TPL-GRAVITATIONAL-CONSTANT-G-",
+   "title": "Generator template: Gravitational Constant (G)",
+   "category": "Constants",
+   "summary": "Deterministic expansion template for this item; generated output labeled GENERATED, append-only.",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/knowledge-libraries/generator.html",
+   "source": "independent generator database"
+  },
+  {
+   "id": "GEN-TPL-PLANCK-CONSTANT-H-",
+   "title": "Generator template: Planck Constant (h)",
+   "category": "Constants",
+   "summary": "Deterministic expansion template for this item; generated output labeled GENERATED, append-only.",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/knowledge-libraries/generator.html",
+   "source": "independent generator database"
+  },
+  {
+   "id": "GEN-TPL-ELEMENTARY-CHARGE-E-",
+   "title": "Generator template: Elementary Charge (e)",
+   "category": "Constants",
+   "summary": "Deterministic expansion template for this item; generated output labeled GENERATED, append-only.",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/knowledge-libraries/generator.html",
+   "source": "independent generator database"
+  },
+  {
+   "id": "GEN-TPL-AVOGADRO-CONSTANT-N-A-",
+   "title": "Generator template: Avogadro Constant (N_A)",
+   "category": "Constants",
+   "summary": "Deterministic expansion template for this item; generated output labeled GENERATED, append-only.",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/knowledge-libraries/generator.html",
+   "source": "independent generator database"
+  },
+  {
+   "id": "GEN-TPL-BOLTZMANN-CONSTANT-K-",
+   "title": "Generator template: Boltzmann Constant (k)",
+   "category": "Constants",
+   "summary": "Deterministic expansion template for this item; generated output labeled GENERATED, append-only.",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/knowledge-libraries/generator.html",
+   "source": "independent generator database"
+  },
+  {
+   "id": "GEN-TPL-REDUCED-PLANCK-CONSTANT-HBAR-",
+   "title": "Generator template: Reduced Planck Constant (hbar)",
+   "category": "Constants",
+   "summary": "Deterministic expansion template for this item; generated output labeled GENERATED, append-only.",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/knowledge-libraries/generator.html",
+   "source": "independent generator database"
+  },
+  {
+   "id": "GEN-TPL-STANDARD-GRAVITY-G-",
+   "title": "Generator template: Standard Gravity (g)",
+   "category": "Constants",
+   "summary": "Deterministic expansion template for this item; generated output labeled GENERATED, append-only.",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/knowledge-libraries/generator.html",
+   "source": "independent generator database"
+  },
+  {
+   "id": "GEN-TPL-GAS-CONSTANT-R-",
+   "title": "Generator template: Gas Constant (R)",
+   "category": "Constants",
+   "summary": "Deterministic expansion template for this item; generated output labeled GENERATED, append-only.",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/knowledge-libraries/generator.html",
+   "source": "independent generator database"
+  },
+  {
+   "id": "GEN-TPL-ELECTRON-MASS",
+   "title": "Generator template: Electron Mass",
+   "category": "Constants",
+   "summary": "Deterministic expansion template for this item; generated output labeled GENERATED, append-only.",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/knowledge-libraries/generator.html",
+   "source": "independent generator database"
+  },
+  {
+   "id": "GEN-TPL-PROTON-MASS",
+   "title": "Generator template: Proton Mass",
+   "category": "Constants",
+   "summary": "Deterministic expansion template for this item; generated output labeled GENERATED, append-only.",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/knowledge-libraries/generator.html",
+   "source": "independent generator database"
+  },
+  {
+   "id": "GEN-TPL-FINE-STRUCTURE-CONSTANT-ALPHA-",
+   "title": "Generator template: Fine-Structure Constant (alpha)",
+   "category": "Constants",
+   "summary": "Deterministic expansion template for this item; generated output labeled GENERATED, append-only.",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/knowledge-libraries/generator.html",
+   "source": "independent generator database"
+  },
+  {
+   "id": "GEN-TPL-VACUUM-PERMITTIVITY-EPSILON-0-",
+   "title": "Generator template: Vacuum Permittivity (epsilon_0)",
+   "category": "Constants",
+   "summary": "Deterministic expansion template for this item; generated output labeled GENERATED, append-only.",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/knowledge-libraries/generator.html",
+   "source": "independent generator database"
+  },
+  {
+   "id": "GEN-TPL-VACUUM-PERMEABILITY-MU-0-",
+   "title": "Generator template: Vacuum Permeability (mu_0)",
+   "category": "Constants",
+   "summary": "Deterministic expansion template for this item; generated output labeled GENERATED, append-only.",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/knowledge-libraries/generator.html",
+   "source": "independent generator database"
+  },
+  {
+   "id": "GEN-TPL-STEFAN-BOLTZMANN-CONSTANT",
+   "title": "Generator template: Stefan-Boltzmann Constant",
+   "category": "Constants",
+   "summary": "Deterministic expansion template for this item; generated output labeled GENERATED, append-only.",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/knowledge-libraries/generator.html",
+   "source": "independent generator database"
+  },
+  {
+   "id": "GEN-TPL-PI-PI-",
+   "title": "Generator template: Pi (pi)",
+   "category": "Constants",
+   "summary": "Deterministic expansion template for this item; generated output labeled GENERATED, append-only.",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/knowledge-libraries/generator.html",
+   "source": "independent generator database"
+  },
+  {
+   "id": "GEN-TPL-DATA-GOV",
+   "title": "Generator template: data.gov",
+   "category": "Datasets Catalog",
+   "summary": "Deterministic expansion template for this item; generated output labeled GENERATED, append-only.",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/knowledge-libraries/generator.html",
+   "source": "independent generator database"
+  },
+  {
+   "id": "GEN-TPL-NASA-OPEN-DATA-PORTAL",
+   "title": "Generator template: NASA Open Data Portal",
+   "category": "Datasets Catalog",
+   "summary": "Deterministic expansion template for this item; generated output labeled GENERATED, append-only.",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/knowledge-libraries/generator.html",
+   "source": "independent generator database"
+  },
+  {
+   "id": "GEN-TPL-GBIF-OCCURRENCE-DATA",
+   "title": "Generator template: GBIF Occurrence Data",
+   "category": "Datasets Catalog",
+   "summary": "Deterministic expansion template for this item; generated output labeled GENERATED, append-only.",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/knowledge-libraries/generator.html",
+   "source": "independent generator database"
+  },
+  {
+   "id": "GEN-TPL-OPENSTREETMAP-DATA",
+   "title": "Generator template: OpenStreetMap Data",
+   "category": "Datasets Catalog",
+   "summary": "Deterministic expansion template for this item; generated output labeled GENERATED, append-only.",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/knowledge-libraries/generator.html",
+   "source": "independent generator database"
+  },
+  {
+   "id": "GEN-TPL-COMMON-CRAWL",
+   "title": "Generator template: Common Crawl",
+   "category": "Datasets Catalog",
+   "summary": "Deterministic expansion template for this item; generated output labeled GENERATED, append-only.",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/knowledge-libraries/generator.html",
+   "source": "independent generator database"
+  },
+  {
+   "id": "GEN-TPL-WIKIDATA",
+   "title": "Generator template: Wikidata",
+   "category": "Datasets Catalog",
+   "summary": "Deterministic expansion template for this item; generated output labeled GENERATED, append-only.",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/knowledge-libraries/generator.html",
+   "source": "independent generator database"
+  },
+  {
+   "id": "GEN-TPL-DBPEDIA",
+   "title": "Generator template: DBpedia",
+   "category": "Datasets Catalog",
+   "summary": "Deterministic expansion template for this item; generated output labeled GENERATED, append-only.",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/knowledge-libraries/generator.html",
+   "source": "independent generator database"
+  },
+  {
+   "id": "GEN-TPL-PROJECT-GUTENBERG-CATALOG",
+   "title": "Generator template: Project Gutenberg Catalog",
+   "category": "Datasets Catalog",
+   "summary": "Deterministic expansion template for this item; generated output labeled GENERATED, append-only.",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/knowledge-libraries/generator.html",
+   "source": "independent generator database"
+  },
+  {
+   "id": "GEN-TPL-CROSSREF-METADATA",
+   "title": "Generator template: Crossref Metadata",
+   "category": "Datasets Catalog",
+   "summary": "Deterministic expansion template for this item; generated output labeled GENERATED, append-only.",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/knowledge-libraries/generator.html",
+   "source": "independent generator database"
+  },
+  {
+   "id": "GEN-TPL-OPENALEX",
+   "title": "Generator template: OpenAlex",
+   "category": "Datasets Catalog",
+   "summary": "Deterministic expansion template for this item; generated output labeled GENERATED, append-only.",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/knowledge-libraries/generator.html",
+   "source": "independent generator database"
+  },
+  {
+   "id": "GEN-TPL-PUBCHEM",
+   "title": "Generator template: PubChem",
+   "category": "Datasets Catalog",
+   "summary": "Deterministic expansion template for this item; generated output labeled GENERATED, append-only.",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/knowledge-libraries/generator.html",
+   "source": "independent generator database"
+  },
+  {
+   "id": "GEN-TPL-NOAA-CLIMATE-DATA",
+   "title": "Generator template: NOAA Climate Data",
+   "category": "Datasets Catalog",
+   "summary": "Deterministic expansion template for this item; generated output labeled GENERATED, append-only.",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/knowledge-libraries/generator.html",
+   "source": "independent generator database"
+  },
+  {
+   "id": "GEN-TPL-USGS-DATA",
+   "title": "Generator template: USGS Data",
+   "category": "Datasets Catalog",
+   "summary": "Deterministic expansion template for this item; generated output labeled GENERATED, append-only.",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/knowledge-libraries/generator.html",
+   "source": "independent generator database"
+  },
+  {
+   "id": "GEN-TPL-WORLD-BANK-OPEN-DATA",
+   "title": "Generator template: World Bank Open Data",
+   "category": "Datasets Catalog",
+   "summary": "Deterministic expansion template for this item; generated output labeled GENERATED, append-only.",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/knowledge-libraries/generator.html",
+   "source": "independent generator database"
+  },
+  {
+   "id": "GEN-TPL-EU-OPEN-DATA-PORTAL",
+   "title": "Generator template: EU Open Data Portal",
+   "category": "Datasets Catalog",
+   "summary": "Deterministic expansion template for this item; generated output labeled GENERATED, append-only.",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/knowledge-libraries/generator.html",
+   "source": "independent generator database"
+  },
+  {
+   "id": "GEN-TPL-INTERNET-ARCHIVE-METADATA",
+   "title": "Generator template: Internet Archive Metadata",
+   "category": "Datasets Catalog",
+   "summary": "Deterministic expansion template for this item; generated output labeled GENERATED, append-only.",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/knowledge-libraries/generator.html",
+   "source": "independent generator database"
+  },
+  {
+   "id": "GEN-TPL-ARCHIVE",
+   "title": "Generator template: archive",
+   "category": "Dictionary",
+   "summary": "Deterministic expansion template for this item; generated output labeled GENERATED, append-only.",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/knowledge-libraries/generator.html",
+   "source": "independent generator database"
+  },
+  {
+   "id": "GEN-TPL-CITATION",
+   "title": "Generator template: citation",
+   "category": "Dictionary",
+   "summary": "Deterministic expansion template for this item; generated output labeled GENERATED, append-only.",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/knowledge-libraries/generator.html",
+   "source": "independent generator database"
+  },
+  {
+   "id": "GEN-TPL-LICENSE",
+   "title": "Generator template: license",
+   "category": "Dictionary",
+   "summary": "Deterministic expansion template for this item; generated output labeled GENERATED, append-only.",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/knowledge-libraries/generator.html",
+   "source": "independent generator database"
+  },
+  {
+   "id": "GEN-TPL-METADATA",
+   "title": "Generator template: metadata",
+   "category": "Dictionary",
+   "summary": "Deterministic expansion template for this item; generated output labeled GENERATED, append-only.",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/knowledge-libraries/generator.html",
+   "source": "independent generator database"
+  },
+  {
+   "id": "GEN-TPL-PUBLIC-DOMAIN",
+   "title": "Generator template: public domain",
+   "category": "Dictionary",
+   "summary": "Deterministic expansion template for this item; generated output labeled GENERATED, append-only.",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/knowledge-libraries/generator.html",
+   "source": "independent generator database"
+  },
+  {
+   "id": "GEN-TPL-ALGORITHM",
+   "title": "Generator template: algorithm",
+   "category": "Dictionary",
+   "summary": "Deterministic expansion template for this item; generated output labeled GENERATED, append-only.",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/knowledge-libraries/generator.html",
+   "source": "independent generator database"
+  },
+  {
+   "id": "GEN-TPL-DATABASE",
+   "title": "Generator template: database",
+   "category": "Dictionary",
+   "summary": "Deterministic expansion template for this item; generated output labeled GENERATED, append-only.",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/knowledge-libraries/generator.html",
+   "source": "independent generator database"
+  },
+  {
+   "id": "GEN-TPL-GENERATOR",
+   "title": "Generator template: generator",
+   "category": "Dictionary",
+   "summary": "Deterministic expansion template for this item; generated output labeled GENERATED, append-only.",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/knowledge-libraries/generator.html",
+   "source": "independent generator database"
+  },
+  {
+   "id": "GEN-TPL-LIBRARY",
+   "title": "Generator template: library",
+   "category": "Dictionary",
+   "summary": "Deterministic expansion template for this item; generated output labeled GENERATED, append-only.",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/knowledge-libraries/generator.html",
+   "source": "independent generator database"
+  },
+  {
+   "id": "GEN-TPL-RECORD",
+   "title": "Generator template: record",
+   "category": "Dictionary",
+   "summary": "Deterministic expansion template for this item; generated output labeled GENERATED, append-only.",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/knowledge-libraries/generator.html",
+   "source": "independent generator database"
+  },
+  {
+   "id": "GEN-TPL-SOURCE",
+   "title": "Generator template: source",
+   "category": "Dictionary",
+   "summary": "Deterministic expansion template for this item; generated output labeled GENERATED, append-only.",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/knowledge-libraries/generator.html",
+   "source": "independent generator database"
+  },
+  {
+   "id": "GEN-TPL-ACCESS",
+   "title": "Generator template: access",
+   "category": "Dictionary",
+   "summary": "Deterministic expansion template for this item; generated output labeled GENERATED, append-only.",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/knowledge-libraries/generator.html",
+   "source": "independent generator database"
+  },
+  {
+   "id": "GEN-TPL-EDITION",
+   "title": "Generator template: edition",
+   "category": "Dictionary",
+   "summary": "Deterministic expansion template for this item; generated output labeled GENERATED, append-only.",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/knowledge-libraries/generator.html",
+   "source": "independent generator database"
+  },
+  {
+   "id": "GEN-TPL-CATALOG",
+   "title": "Generator template: catalog",
+   "category": "Dictionary",
+   "summary": "Deterministic expansion template for this item; generated output labeled GENERATED, append-only.",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/knowledge-libraries/generator.html",
+   "source": "independent generator database"
+  },
+  {
+   "id": "GEN-TPL-INDEX",
+   "title": "Generator template: index",
+   "category": "Dictionary",
+   "summary": "Deterministic expansion template for this item; generated output labeled GENERATED, append-only.",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/knowledge-libraries/generator.html",
+   "source": "independent generator database"
+  },
+  {
+   "id": "GEN-TPL-KNOWLEDGE",
+   "title": "Generator template: knowledge",
+   "category": "Dictionary",
+   "summary": "Deterministic expansion template for this item; generated output labeled GENERATED, append-only.",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/knowledge-libraries/generator.html",
+   "source": "independent generator database"
+  },
+  {
+   "id": "GEN-TPL-HYDROGEN-H-1-",
+   "title": "Generator template: Hydrogen (H, 1)",
+   "category": "Elements",
+   "summary": "Deterministic expansion template for this item; generated output labeled GENERATED, append-only.",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/knowledge-libraries/generator.html",
+   "source": "independent generator database"
+  },
+  {
+   "id": "GEN-TPL-HELIUM-HE-2-",
+   "title": "Generator template: Helium (He, 2)",
+   "category": "Elements",
+   "summary": "Deterministic expansion template for this item; generated output labeled GENERATED, append-only.",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/knowledge-libraries/generator.html",
+   "source": "independent generator database"
+  },
+  {
+   "id": "GEN-TPL-LITHIUM-LI-3-",
+   "title": "Generator template: Lithium (Li, 3)",
+   "category": "Elements",
+   "summary": "Deterministic expansion template for this item; generated output labeled GENERATED, append-only.",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/knowledge-libraries/generator.html",
+   "source": "independent generator database"
+  },
+  {
+   "id": "GEN-TPL-BERYLLIUM-BE-4-",
+   "title": "Generator template: Beryllium (Be, 4)",
+   "category": "Elements",
+   "summary": "Deterministic expansion template for this item; generated output labeled GENERATED, append-only.",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/knowledge-libraries/generator.html",
+   "source": "independent generator database"
+  },
+  {
+   "id": "GEN-TPL-BORON-B-5-",
+   "title": "Generator template: Boron (B, 5)",
+   "category": "Elements",
+   "summary": "Deterministic expansion template for this item; generated output labeled GENERATED, append-only.",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/knowledge-libraries/generator.html",
+   "source": "independent generator database"
+  },
+  {
+   "id": "GEN-TPL-CARBON-C-6-",
+   "title": "Generator template: Carbon (C, 6)",
+   "category": "Elements",
+   "summary": "Deterministic expansion template for this item; generated output labeled GENERATED, append-only.",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/knowledge-libraries/generator.html",
+   "source": "independent generator database"
+  },
+  {
+   "id": "GEN-TPL-NITROGEN-N-7-",
+   "title": "Generator template: Nitrogen (N, 7)",
+   "category": "Elements",
+   "summary": "Deterministic expansion template for this item; generated output labeled GENERATED, append-only.",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/knowledge-libraries/generator.html",
+   "source": "independent generator database"
+  },
+  {
+   "id": "GEN-TPL-OXYGEN-O-8-",
+   "title": "Generator template: Oxygen (O, 8)",
+   "category": "Elements",
+   "summary": "Deterministic expansion template for this item; generated output labeled GENERATED, append-only.",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/knowledge-libraries/generator.html",
+   "source": "independent generator database"
+  },
+  {
+   "id": "GEN-TPL-FLUORINE-F-9-",
+   "title": "Generator template: Fluorine (F, 9)",
+   "category": "Elements",
+   "summary": "Deterministic expansion template for this item; generated output labeled GENERATED, append-only.",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/knowledge-libraries/generator.html",
+   "source": "independent generator database"
+  },
+  {
+   "id": "GEN-TPL-NEON-NE-10-",
+   "title": "Generator template: Neon (Ne, 10)",
+   "category": "Elements",
+   "summary": "Deterministic expansion template for this item; generated output labeled GENERATED, append-only.",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/knowledge-libraries/generator.html",
+   "source": "independent generator database"
+  },
+  {
+   "id": "GEN-TPL-SODIUM-NA-11-",
+   "title": "Generator template: Sodium (Na, 11)",
+   "category": "Elements",
+   "summary": "Deterministic expansion template for this item; generated output labeled GENERATED, append-only.",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/knowledge-libraries/generator.html",
+   "source": "independent generator database"
+  },
+  {
+   "id": "GEN-TPL-MAGNESIUM-MG-12-",
+   "title": "Generator template: Magnesium (Mg, 12)",
+   "category": "Elements",
+   "summary": "Deterministic expansion template for this item; generated output labeled GENERATED, append-only.",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/knowledge-libraries/generator.html",
+   "source": "independent generator database"
+  },
+  {
+   "id": "GEN-TPL-ALUMINIUM-AL-13-",
+   "title": "Generator template: Aluminium (Al, 13)",
+   "category": "Elements",
+   "summary": "Deterministic expansion template for this item; generated output labeled GENERATED, append-only.",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/knowledge-libraries/generator.html",
+   "source": "independent generator database"
+  },
+  {
+   "id": "GEN-TPL-SILICON-SI-14-",
+   "title": "Generator template: Silicon (Si, 14)",
+   "category": "Elements",
+   "summary": "Deterministic expansion template for this item; generated output labeled GENERATED, append-only.",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/knowledge-libraries/generator.html",
+   "source": "independent generator database"
+  },
+  {
+   "id": "GEN-TPL-PHOSPHORUS-P-15-",
+   "title": "Generator template: Phosphorus (P, 15)",
+   "category": "Elements",
+   "summary": "Deterministic expansion template for this item; generated output labeled GENERATED, append-only.",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/knowledge-libraries/generator.html",
+   "source": "independent generator database"
+  },
+  {
+   "id": "GEN-TPL-SULFUR-S-16-",
+   "title": "Generator template: Sulfur (S, 16)",
+   "category": "Elements",
+   "summary": "Deterministic expansion template for this item; generated output labeled GENERATED, append-only.",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/knowledge-libraries/generator.html",
+   "source": "independent generator database"
+  },
+  {
+   "id": "GEN-TPL-PHOTOSYNTHESIS",
+   "title": "Generator template: Photosynthesis",
+   "category": "Encyclopedia",
+   "summary": "Deterministic expansion template for this item; generated output labeled GENERATED, append-only.",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/knowledge-libraries/generator.html",
+   "source": "independent generator database"
+  },
+  {
+   "id": "GEN-TPL-GRAVITY",
+   "title": "Generator template: Gravity",
+   "category": "Encyclopedia",
+   "summary": "Deterministic expansion template for this item; generated output labeled GENERATED, append-only.",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/knowledge-libraries/generator.html",
+   "source": "independent generator database"
+  },
+  {
+   "id": "GEN-TPL-EVOLUTION",
+   "title": "Generator template: Evolution",
+   "category": "Encyclopedia",
+   "summary": "Deterministic expansion template for this item; generated output labeled GENERATED, append-only.",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/knowledge-libraries/generator.html",
+   "source": "independent generator database"
+  },
+  {
+   "id": "GEN-TPL-ELECTRICITY",
+   "title": "Generator template: Electricity",
+   "category": "Encyclopedia",
+   "summary": "Deterministic expansion template for this item; generated output labeled GENERATED, append-only.",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/knowledge-libraries/generator.html",
+   "source": "independent generator database"
+  },
+  {
+   "id": "GEN-TPL-WATER-CYCLE",
+   "title": "Generator template: Water Cycle",
+   "category": "Encyclopedia",
+   "summary": "Deterministic expansion template for this item; generated output labeled GENERATED, append-only.",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/knowledge-libraries/generator.html",
+   "source": "independent generator database"
+  },
+  {
+   "id": "GEN-TPL-PLATE-TECTONICS",
+   "title": "Generator template: Plate Tectonics",
+   "category": "Encyclopedia",
+   "summary": "Deterministic expansion template for this item; generated output labeled GENERATED, append-only.",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/knowledge-libraries/generator.html",
+   "source": "independent generator database"
+  },
+  {
+   "id": "GEN-TPL-HUMAN-BRAIN",
+   "title": "Generator template: Human Brain",
+   "category": "Encyclopedia",
+   "summary": "Deterministic expansion template for this item; generated output labeled GENERATED, append-only.",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/knowledge-libraries/generator.html",
+   "source": "independent generator database"
+  },
+  {
+   "id": "GEN-TPL-INTERNET",
+   "title": "Generator template: Internet",
+   "category": "Encyclopedia",
+   "summary": "Deterministic expansion template for this item; generated output labeled GENERATED, append-only.",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/knowledge-libraries/generator.html",
+   "source": "independent generator database"
+  },
+  {
+   "id": "GEN-TPL-DEMOCRACY",
+   "title": "Generator template: Democracy",
+   "category": "Encyclopedia",
+   "summary": "Deterministic expansion template for this item; generated output labeled GENERATED, append-only.",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/knowledge-libraries/generator.html",
+   "source": "independent generator database"
+  },
+  {
+   "id": "GEN-TPL-CLIMATE",
+   "title": "Generator template: Climate",
+   "category": "Encyclopedia",
+   "summary": "Deterministic expansion template for this item; generated output labeled GENERATED, append-only.",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/knowledge-libraries/generator.html",
+   "source": "independent generator database"
+  },
+  {
+   "id": "GEN-TPL-ATOM",
+   "title": "Generator template: Atom",
+   "category": "Encyclopedia",
+   "summary": "Deterministic expansion template for this item; generated output labeled GENERATED, append-only.",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/knowledge-libraries/generator.html",
+   "source": "independent generator database"
+  },
+  {
+   "id": "GEN-TPL-CELL",
+   "title": "Generator template: Cell",
+   "category": "Encyclopedia",
+   "summary": "Deterministic expansion template for this item; generated output labeled GENERATED, append-only.",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/knowledge-libraries/generator.html",
+   "source": "independent generator database"
+  },
+  {
+   "id": "GEN-TPL-OCEAN",
+   "title": "Generator template: Ocean",
+   "category": "Encyclopedia",
+   "summary": "Deterministic expansion template for this item; generated output labeled GENERATED, append-only.",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/knowledge-libraries/generator.html",
+   "source": "independent generator database"
+  },
+  {
+   "id": "GEN-TPL-SOLAR-SYSTEM",
+   "title": "Generator template: Solar System",
+   "category": "Encyclopedia",
+   "summary": "Deterministic expansion template for this item; generated output labeled GENERATED, append-only.",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/knowledge-libraries/generator.html",
+   "source": "independent generator database"
+  },
+  {
+   "id": "GEN-TPL-LANGUAGE",
+   "title": "Generator template: Language",
+   "category": "Encyclopedia",
+   "summary": "Deterministic expansion template for this item; generated output labeled GENERATED, append-only.",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/knowledge-libraries/generator.html",
+   "source": "independent generator database"
+  },
+  {
+   "id": "GEN-TPL-MATHEMATICS",
+   "title": "Generator template: Mathematics",
+   "category": "Encyclopedia",
+   "summary": "Deterministic expansion template for this item; generated output labeled GENERATED, append-only.",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/knowledge-libraries/generator.html",
+   "source": "independent generator database"
+  },
+  {
+   "id": "GEN-TPL-AREA-OF-A-CIRCLE",
+   "title": "Generator template: Area of a Circle",
+   "category": "Formulas",
+   "summary": "Deterministic expansion template for this item; generated output labeled GENERATED, append-only.",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/knowledge-libraries/generator.html",
+   "source": "independent generator database"
+  },
+  {
+   "id": "GEN-TPL-PYTHAGOREAN-THEOREM",
+   "title": "Generator template: Pythagorean Theorem",
+   "category": "Formulas",
+   "summary": "Deterministic expansion template for this item; generated output labeled GENERATED, append-only.",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/knowledge-libraries/generator.html",
+   "source": "independent generator database"
+  },
+  {
+   "id": "GEN-TPL-OHM-S-LAW",
+   "title": "Generator template: Ohm's Law",
+   "category": "Formulas",
+   "summary": "Deterministic expansion template for this item; generated output labeled GENERATED, append-only.",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/knowledge-libraries/generator.html",
+   "source": "independent generator database"
+  },
+  {
+   "id": "GEN-TPL-NEWTON-S-SECOND-LAW",
+   "title": "Generator template: Newton's Second Law",
+   "category": "Formulas",
+   "summary": "Deterministic expansion template for this item; generated output labeled GENERATED, append-only.",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/knowledge-libraries/generator.html",
+   "source": "independent generator database"
+  },
+  {
+   "id": "GEN-TPL-MASS-ENERGY-EQUIVALENCE",
+   "title": "Generator template: Mass-Energy Equivalence",
+   "category": "Formulas",
+   "summary": "Deterministic expansion template for this item; generated output labeled GENERATED, append-only.",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/knowledge-libraries/generator.html",
+   "source": "independent generator database"
+  },
+  {
+   "id": "GEN-TPL-QUADRATIC-FORMULA",
+   "title": "Generator template: Quadratic Formula",
+   "category": "Formulas",
+   "summary": "Deterministic expansion template for this item; generated output labeled GENERATED, append-only.",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/knowledge-libraries/generator.html",
+   "source": "independent generator database"
+  },
+  {
+   "id": "GEN-TPL-DISTANCE-CONSTANT-SPEED-",
+   "title": "Generator template: Distance (constant speed)",
+   "category": "Formulas",
+   "summary": "Deterministic expansion template for this item; generated output labeled GENERATED, append-only.",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/knowledge-libraries/generator.html",
+   "source": "independent generator database"
+  },
+  {
+   "id": "GEN-TPL-DENSITY",
+   "title": "Generator template: Density",
+   "category": "Formulas",
+   "summary": "Deterministic expansion template for this item; generated output labeled GENERATED, append-only.",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/knowledge-libraries/generator.html",
+   "source": "independent generator database"
+  },
+  {
+   "id": "GEN-TPL-VELOCITY",
+   "title": "Generator template: Velocity",
+   "category": "Formulas",
+   "summary": "Deterministic expansion template for this item; generated output labeled GENERATED, append-only.",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/knowledge-libraries/generator.html",
+   "source": "independent generator database"
+  },
+  {
+   "id": "GEN-TPL-CIRCUMFERENCE-OF-A-CIRCLE",
+   "title": "Generator template: Circumference of a Circle",
+   "category": "Formulas",
+   "summary": "Deterministic expansion template for this item; generated output labeled GENERATED, append-only.",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/knowledge-libraries/generator.html",
+   "source": "independent generator database"
+  },
+  {
+   "id": "GEN-TPL-AREA-OF-A-TRIANGLE",
+   "title": "Generator template: Area of a Triangle",
+   "category": "Formulas",
+   "summary": "Deterministic expansion template for this item; generated output labeled GENERATED, append-only.",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/knowledge-libraries/generator.html",
+   "source": "independent generator database"
+  },
+  {
+   "id": "GEN-TPL-SLOPE-OF-A-LINE",
+   "title": "Generator template: Slope of a Line",
+   "category": "Formulas",
+   "summary": "Deterministic expansion template for this item; generated output labeled GENERATED, append-only.",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/knowledge-libraries/generator.html",
+   "source": "independent generator database"
+  },
+  {
+   "id": "GEN-TPL-COMPOUND-INTEREST",
+   "title": "Generator template: Compound Interest",
+   "category": "Formulas",
+   "summary": "Deterministic expansion template for this item; generated output labeled GENERATED, append-only.",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/knowledge-libraries/generator.html",
+   "source": "independent generator database"
+  },
+  {
+   "id": "GEN-TPL-IDEAL-GAS-LAW",
+   "title": "Generator template: Ideal Gas Law",
+   "category": "Formulas",
+   "summary": "Deterministic expansion template for this item; generated output labeled GENERATED, append-only.",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/knowledge-libraries/generator.html",
+   "source": "independent generator database"
+  },
+  {
+   "id": "GEN-TPL-KINETIC-ENERGY",
+   "title": "Generator template: Kinetic Energy",
+   "category": "Formulas",
+   "summary": "Deterministic expansion template for this item; generated output labeled GENERATED, append-only.",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/knowledge-libraries/generator.html",
+   "source": "independent generator database"
+  },
+  {
+   "id": "GEN-TPL-GRAVITATIONAL-POTENTIAL-ENERGY",
+   "title": "Generator template: Gravitational Potential Energy",
+   "category": "Formulas",
+   "summary": "Deterministic expansion template for this item; generated output labeled GENERATED, append-only.",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/knowledge-libraries/generator.html",
+   "source": "independent generator database"
+  },
+  {
+   "id": "GEN-TPL-ENGLISH",
+   "title": "Generator template: English",
+   "category": "Languages",
+   "summary": "Deterministic expansion template for this item; generated output labeled GENERATED, append-only.",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/knowledge-libraries/generator.html",
+   "source": "independent generator database"
+  },
+  {
+   "id": "GEN-TPL-SPANISH",
+   "title": "Generator template: Spanish",
+   "category": "Languages",
+   "summary": "Deterministic expansion template for this item; generated output labeled GENERATED, append-only.",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/knowledge-libraries/generator.html",
+   "source": "independent generator database"
+  },
+  {
+   "id": "GEN-TPL-MANDARIN-CHINESE",
+   "title": "Generator template: Mandarin Chinese",
+   "category": "Languages",
+   "summary": "Deterministic expansion template for this item; generated output labeled GENERATED, append-only.",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/knowledge-libraries/generator.html",
+   "source": "independent generator database"
+  },
+  {
+   "id": "GEN-TPL-HINDI",
+   "title": "Generator template: Hindi",
+   "category": "Languages",
+   "summary": "Deterministic expansion template for this item; generated output labeled GENERATED, append-only.",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/knowledge-libraries/generator.html",
+   "source": "independent generator database"
+  },
+  {
+   "id": "GEN-TPL-ARABIC",
+   "title": "Generator template: Arabic",
+   "category": "Languages",
+   "summary": "Deterministic expansion template for this item; generated output labeled GENERATED, append-only.",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/knowledge-libraries/generator.html",
+   "source": "independent generator database"
+  },
+  {
+   "id": "GEN-TPL-FRENCH",
+   "title": "Generator template: French",
+   "category": "Languages",
+   "summary": "Deterministic expansion template for this item; generated output labeled GENERATED, append-only.",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/knowledge-libraries/generator.html",
+   "source": "independent generator database"
+  },
+  {
+   "id": "GEN-TPL-BENGALI",
+   "title": "Generator template: Bengali",
+   "category": "Languages",
+   "summary": "Deterministic expansion template for this item; generated output labeled GENERATED, append-only.",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/knowledge-libraries/generator.html",
+   "source": "independent generator database"
+  },
+  {
+   "id": "GEN-TPL-PORTUGUESE",
+   "title": "Generator template: Portuguese",
+   "category": "Languages",
+   "summary": "Deterministic expansion template for this item; generated output labeled GENERATED, append-only.",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/knowledge-libraries/generator.html",
+   "source": "independent generator database"
+  },
+  {
+   "id": "GEN-TPL-RUSSIAN",
+   "title": "Generator template: Russian",
+   "category": "Languages",
+   "summary": "Deterministic expansion template for this item; generated output labeled GENERATED, append-only.",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/knowledge-libraries/generator.html",
+   "source": "independent generator database"
+  },
+  {
+   "id": "GEN-TPL-URDU",
+   "title": "Generator template: Urdu",
+   "category": "Languages",
+   "summary": "Deterministic expansion template for this item; generated output labeled GENERATED, append-only.",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/knowledge-libraries/generator.html",
+   "source": "independent generator database"
+  },
+  {
+   "id": "GEN-TPL-INDONESIAN",
+   "title": "Generator template: Indonesian",
+   "category": "Languages",
+   "summary": "Deterministic expansion template for this item; generated output labeled GENERATED, append-only.",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/knowledge-libraries/generator.html",
+   "source": "independent generator database"
+  },
+  {
+   "id": "GEN-TPL-GERMAN",
+   "title": "Generator template: German",
+   "category": "Languages",
+   "summary": "Deterministic expansion template for this item; generated output labeled GENERATED, append-only.",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/knowledge-libraries/generator.html",
+   "source": "independent generator database"
+  },
+  {
+   "id": "GEN-TPL-JAPANESE",
+   "title": "Generator template: Japanese",
+   "category": "Languages",
+   "summary": "Deterministic expansion template for this item; generated output labeled GENERATED, append-only.",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/knowledge-libraries/generator.html",
+   "source": "independent generator database"
+  },
+  {
+   "id": "GEN-TPL-SWAHILI",
+   "title": "Generator template: Swahili",
+   "category": "Languages",
+   "summary": "Deterministic expansion template for this item; generated output labeled GENERATED, append-only.",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/knowledge-libraries/generator.html",
+   "source": "independent generator database"
+  },
+  {
+   "id": "GEN-TPL-ITALIAN",
+   "title": "Generator template: Italian",
+   "category": "Languages",
+   "summary": "Deterministic expansion template for this item; generated output labeled GENERATED, append-only.",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/knowledge-libraries/generator.html",
+   "source": "independent generator database"
+  },
+  {
+   "id": "GEN-TPL-KOREAN",
+   "title": "Generator template: Korean",
+   "category": "Languages",
+   "summary": "Deterministic expansion template for this item; generated output labeled GENERATED, append-only.",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/knowledge-libraries/generator.html",
+   "source": "independent generator database"
+  },
+  {
+   "id": "GEN-TPL-US-CONSTITUTION-1788-",
+   "title": "Generator template: US Constitution (1788)",
+   "category": "Laws & Public Codes",
+   "summary": "Deterministic expansion template for this item; generated output labeled GENERATED, append-only.",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/knowledge-libraries/generator.html",
+   "source": "independent generator database"
+  },
+  {
+   "id": "GEN-TPL-BILL-OF-RIGHTS-1791-",
+   "title": "Generator template: Bill of Rights (1791)",
+   "category": "Laws & Public Codes",
+   "summary": "Deterministic expansion template for this item; generated output labeled GENERATED, append-only.",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/knowledge-libraries/generator.html",
+   "source": "independent generator database"
+  },
+  {
+   "id": "GEN-TPL-DECLARATION-OF-INDEPENDENCE-1776-",
+   "title": "Generator template: Declaration of Independence (1776)",
+   "category": "Laws & Public Codes",
+   "summary": "Deterministic expansion template for this item; generated output labeled GENERATED, append-only.",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/knowledge-libraries/generator.html",
+   "source": "independent generator database"
+  },
+  {
+   "id": "GEN-TPL-COPYRIGHT-ACT-17-USC",
+   "title": "Generator template: Copyright Act — 17 USC",
+   "category": "Laws & Public Codes",
+   "summary": "Deterministic expansion template for this item; generated output labeled GENERATED, append-only.",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/knowledge-libraries/generator.html",
+   "source": "independent generator database"
+  },
+  {
+   "id": "GEN-TPL-FREEDOM-OF-INFORMATION-ACT-1966-",
+   "title": "Generator template: Freedom of Information Act (1966)",
+   "category": "Laws & Public Codes",
+   "summary": "Deterministic expansion template for this item; generated output labeled GENERATED, append-only.",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/knowledge-libraries/generator.html",
+   "source": "independent generator database"
+  },
+  {
+   "id": "GEN-TPL-CIVIL-RIGHTS-ACT-OF-1964",
+   "title": "Generator template: Civil Rights Act of 1964",
+   "category": "Laws & Public Codes",
+   "summary": "Deterministic expansion template for this item; generated output labeled GENERATED, append-only.",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/knowledge-libraries/generator.html",
+   "source": "independent generator database"
+  },
+  {
+   "id": "GEN-TPL-AMERICANS-WITH-DISABILITIES-ACT-1990-",
+   "title": "Generator template: Americans with Disabilities Act (1990)",
+   "category": "Laws & Public Codes",
+   "summary": "Deterministic expansion template for this item; generated output labeled GENERATED, append-only.",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/knowledge-libraries/generator.html",
+   "source": "independent generator database"
+  },
+  {
+   "id": "GEN-TPL-CLEAN-AIR-ACT",
+   "title": "Generator template: Clean Air Act",
+   "category": "Laws & Public Codes",
+   "summary": "Deterministic expansion template for this item; generated output labeled GENERATED, append-only.",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/knowledge-libraries/generator.html",
+   "source": "independent generator database"
+  },
+  {
+   "id": "GEN-TPL-VOTING-RIGHTS-ACT-OF-1965",
+   "title": "Generator template: Voting Rights Act of 1965",
+   "category": "Laws & Public Codes",
+   "summary": "Deterministic expansion template for this item; generated output labeled GENERATED, append-only.",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/knowledge-libraries/generator.html",
+   "source": "independent generator database"
+  },
+  {
+   "id": "GEN-TPL-FEDERAL-RULES-OF-CIVIL-PROCEDURE",
+   "title": "Generator template: Federal Rules of Civil Procedure",
+   "category": "Laws & Public Codes",
+   "summary": "Deterministic expansion template for this item; generated output labeled GENERATED, append-only.",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/knowledge-libraries/generator.html",
+   "source": "independent generator database"
+  },
+  {
+   "id": "GEN-TPL-UNIFORM-COMMERCIAL-CODE-OVERVIEW-",
+   "title": "Generator template: Uniform Commercial Code (overview)",
+   "category": "Laws & Public Codes",
+   "summary": "Deterministic expansion template for this item; generated output labeled GENERATED, append-only.",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/knowledge-libraries/generator.html",
+   "source": "independent generator database"
+  },
+  {
+   "id": "GEN-TPL-GENEVA-CONVENTIONS-1949-",
+   "title": "Generator template: Geneva Conventions (1949)",
+   "category": "Laws & Public Codes",
+   "summary": "Deterministic expansion template for this item; generated output labeled GENERATED, append-only.",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/knowledge-libraries/generator.html",
+   "source": "independent generator database"
+  },
+  {
+   "id": "GEN-TPL-UNIVERSAL-DECLARATION-OF-HUMAN-RIGHTS-19",
+   "title": "Generator template: Universal Declaration of Human Rights (1948)",
+   "category": "Laws & Public Codes",
+   "summary": "Deterministic expansion template for this item; generated output labeled GENERATED, append-only.",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/knowledge-libraries/generator.html",
+   "source": "independent generator database"
+  },
+  {
+   "id": "GEN-TPL-PATENT-ACT-35-USC",
+   "title": "Generator template: Patent Act — 35 USC",
+   "category": "Laws & Public Codes",
+   "summary": "Deterministic expansion template for this item; generated output labeled GENERATED, append-only.",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/knowledge-libraries/generator.html",
+   "source": "independent generator database"
+  },
+  {
+   "id": "GEN-TPL-TRADEMARK-ACT-LANHAM-ACT-15-USC",
+   "title": "Generator template: Trademark Act (Lanham Act) — 15 USC",
+   "category": "Laws & Public Codes",
+   "summary": "Deterministic expansion template for this item; generated output labeled GENERATED, append-only.",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/knowledge-libraries/generator.html",
+   "source": "independent generator database"
+  },
+  {
+   "id": "GEN-TPL-SOCIAL-SECURITY-ACT-1935-",
+   "title": "Generator template: Social Security Act (1935)",
+   "category": "Laws & Public Codes",
+   "summary": "Deterministic expansion template for this item; generated output labeled GENERATED, append-only.",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/knowledge-libraries/generator.html",
+   "source": "independent generator database"
+  },
+  {
+   "id": "GEN-TPL-AFRICA",
+   "title": "Generator template: Africa",
+   "category": "Maps, Gazetteer & Geography",
+   "summary": "Deterministic expansion template for this item; generated output labeled GENERATED, append-only.",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/knowledge-libraries/generator.html",
+   "source": "independent generator database"
+  },
+  {
+   "id": "GEN-TPL-ASIA",
+   "title": "Generator template: Asia",
+   "category": "Maps, Gazetteer & Geography",
+   "summary": "Deterministic expansion template for this item; generated output labeled GENERATED, append-only.",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/knowledge-libraries/generator.html",
+   "source": "independent generator database"
+  },
+  {
+   "id": "GEN-TPL-EUROPE",
+   "title": "Generator template: Europe",
+   "category": "Maps, Gazetteer & Geography",
+   "summary": "Deterministic expansion template for this item; generated output labeled GENERATED, append-only.",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/knowledge-libraries/generator.html",
+   "source": "independent generator database"
+  },
+  {
+   "id": "GEN-TPL-NORTH-AMERICA",
+   "title": "Generator template: North America",
+   "category": "Maps, Gazetteer & Geography",
+   "summary": "Deterministic expansion template for this item; generated output labeled GENERATED, append-only.",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/knowledge-libraries/generator.html",
+   "source": "independent generator database"
+  },
+  {
+   "id": "GEN-TPL-SOUTH-AMERICA",
+   "title": "Generator template: South America",
+   "category": "Maps, Gazetteer & Geography",
+   "summary": "Deterministic expansion template for this item; generated output labeled GENERATED, append-only.",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/knowledge-libraries/generator.html",
+   "source": "independent generator database"
+  },
+  {
+   "id": "GEN-TPL-OCEANIA",
+   "title": "Generator template: Oceania",
+   "category": "Maps, Gazetteer & Geography",
+   "summary": "Deterministic expansion template for this item; generated output labeled GENERATED, append-only.",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/knowledge-libraries/generator.html",
+   "source": "independent generator database"
+  },
+  {
+   "id": "GEN-TPL-ANTARCTICA",
+   "title": "Generator template: Antarctica",
+   "category": "Maps, Gazetteer & Geography",
+   "summary": "Deterministic expansion template for this item; generated output labeled GENERATED, append-only.",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/knowledge-libraries/generator.html",
+   "source": "independent generator database"
+  },
+  {
+   "id": "GEN-TPL-PACIFIC-OCEAN",
+   "title": "Generator template: Pacific Ocean",
+   "category": "Maps, Gazetteer & Geography",
+   "summary": "Deterministic expansion template for this item; generated output labeled GENERATED, append-only.",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/knowledge-libraries/generator.html",
+   "source": "independent generator database"
+  },
+  {
+   "id": "GEN-TPL-ATLANTIC-OCEAN",
+   "title": "Generator template: Atlantic Ocean",
+   "category": "Maps, Gazetteer & Geography",
+   "summary": "Deterministic expansion template for this item; generated output labeled GENERATED, append-only.",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/knowledge-libraries/generator.html",
+   "source": "independent generator database"
+  },
+  {
+   "id": "GEN-TPL-INDIAN-OCEAN",
+   "title": "Generator template: Indian Ocean",
+   "category": "Maps, Gazetteer & Geography",
+   "summary": "Deterministic expansion template for this item; generated output labeled GENERATED, append-only.",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/knowledge-libraries/generator.html",
+   "source": "independent generator database"
+  },
+  {
+   "id": "GEN-TPL-ARCTIC-OCEAN",
+   "title": "Generator template: Arctic Ocean",
+   "category": "Maps, Gazetteer & Geography",
+   "summary": "Deterministic expansion template for this item; generated output labeled GENERATED, append-only.",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/knowledge-libraries/generator.html",
+   "source": "independent generator database"
+  },
+  {
+   "id": "GEN-TPL-SAHARA",
+   "title": "Generator template: Sahara",
+   "category": "Maps, Gazetteer & Geography",
+   "summary": "Deterministic expansion template for this item; generated output labeled GENERATED, append-only.",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/knowledge-libraries/generator.html",
+   "source": "independent generator database"
+  },
+  {
+   "id": "GEN-TPL-AMAZON-BASIN",
+   "title": "Generator template: Amazon Basin",
+   "category": "Maps, Gazetteer & Geography",
+   "summary": "Deterministic expansion template for this item; generated output labeled GENERATED, append-only.",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/knowledge-libraries/generator.html",
+   "source": "independent generator database"
+  },
+  {
+   "id": "GEN-TPL-HIMALAYAS",
+   "title": "Generator template: Himalayas",
+   "category": "Maps, Gazetteer & Geography",
+   "summary": "Deterministic expansion template for this item; generated output labeled GENERATED, append-only.",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/knowledge-libraries/generator.html",
+   "source": "independent generator database"
+  },
+  {
+   "id": "GEN-TPL-NILE-RIVER",
+   "title": "Generator template: Nile River",
+   "category": "Maps, Gazetteer & Geography",
+   "summary": "Deterministic expansion template for this item; generated output labeled GENERATED, append-only.",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/knowledge-libraries/generator.html",
+   "source": "independent generator database"
+  },
+  {
+   "id": "GEN-TPL-MISSISSIPPI-RIVER",
+   "title": "Generator template: Mississippi River",
+   "category": "Maps, Gazetteer & Geography",
+   "summary": "Deterministic expansion template for this item; generated output labeled GENERATED, append-only.",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/knowledge-libraries/generator.html",
+   "source": "independent generator database"
+  },
+  {
+   "id": "GEN-TPL-EINSTEIN-1905-PHOTOELECTRIC-EFFECT",
+   "title": "Generator template: Einstein (1905) Photoelectric Effect",
+   "category": "Papers — Metadata & Citations",
+   "summary": "Deterministic expansion template for this item; generated output labeled GENERATED, append-only.",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/knowledge-libraries/generator.html",
+   "source": "independent generator database"
+  },
+  {
+   "id": "GEN-TPL-WATSON-CRICK-1953-DNA-STRUCTURE",
+   "title": "Generator template: Watson & Crick (1953) DNA Structure",
+   "category": "Papers — Metadata & Citations",
+   "summary": "Deterministic expansion template for this item; generated output labeled GENERATED, append-only.",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/knowledge-libraries/generator.html",
+   "source": "independent generator database"
+  },
+  {
+   "id": "GEN-TPL-TURING-1950-COMPUTING-MACHINERY-AND-INTE",
+   "title": "Generator template: Turing (1950) Computing Machinery and Intelligence",
+   "category": "Papers — Metadata & Citations",
+   "summary": "Deterministic expansion template for this item; generated output labeled GENERATED, append-only.",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/knowledge-libraries/generator.html",
+   "source": "independent generator database"
+  },
+  {
+   "id": "GEN-TPL-SHANNON-1948-A-MATHEMATICAL-THEORY-OF-CO",
+   "title": "Generator template: Shannon (1948) A Mathematical Theory of Communication",
+   "category": "Papers — Metadata & Citations",
+   "summary": "Deterministic expansion template for this item; generated output labeled GENERATED, append-only.",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/knowledge-libraries/generator.html",
+   "source": "independent generator database"
+  },
+  {
+   "id": "GEN-TPL-MENDEL-1866-PLANT-HYBRIDIZATION",
+   "title": "Generator template: Mendel (1866) Plant Hybridization",
+   "category": "Papers — Metadata & Citations",
+   "summary": "Deterministic expansion template for this item; generated output labeled GENERATED, append-only.",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/knowledge-libraries/generator.html",
+   "source": "independent generator database"
+  },
+  {
+   "id": "GEN-TPL-DARWIN-WALLACE-1858-ON-THE-TENDENCY-OF-S",
+   "title": "Generator template: Darwin & Wallace (1858) On the Tendency of Species",
+   "category": "Papers — Metadata & Citations",
+   "summary": "Deterministic expansion template for this item; generated output labeled GENERATED, append-only.",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/knowledge-libraries/generator.html",
+   "source": "independent generator database"
+  },
+  {
+   "id": "GEN-TPL-BOHR-1913-CONSTITUTION-OF-ATOMS-AND-MOLE",
+   "title": "Generator template: Bohr (1913) Constitution of Atoms and Molecules",
+   "category": "Papers — Metadata & Citations",
+   "summary": "Deterministic expansion template for this item; generated output labeled GENERATED, append-only.",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/knowledge-libraries/generator.html",
+   "source": "independent generator database"
+  },
+  {
+   "id": "GEN-TPL-HEISENBERG-1927-UNCERTAINTY-PRINCIPLE",
+   "title": "Generator template: Heisenberg (1927) Uncertainty Principle",
+   "category": "Papers — Metadata & Citations",
+   "summary": "Deterministic expansion template for this item; generated output labeled GENERATED, append-only.",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/knowledge-libraries/generator.html",
+   "source": "independent generator database"
+  },
+  {
+   "id": "GEN-TPL-BERNERS-LEE-1989-INFORMATION-MANAGEMENT-",
+   "title": "Generator template: Berners-Lee (1989) Information Management: A Proposal",
+   "category": "Papers — Metadata & Citations",
+   "summary": "Deterministic expansion template for this item; generated output labeled GENERATED, append-only.",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/knowledge-libraries/generator.html",
+   "source": "independent generator database"
+  },
+  {
+   "id": "GEN-TPL-CURIE-CURIE-1898-POLONIUM-AND-RADIUM",
+   "title": "Generator template: Curie & Curie (1898) Polonium and Radium",
+   "category": "Papers — Metadata & Citations",
+   "summary": "Deterministic expansion template for this item; generated output labeled GENERATED, append-only.",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/knowledge-libraries/generator.html",
+   "source": "independent generator database"
+  },
+  {
+   "id": "GEN-TPL-ROENTGEN-1895-ON-A-NEW-KIND-OF-RAYS",
+   "title": "Generator template: Roentgen (1895) On a New Kind of Rays",
+   "category": "Papers — Metadata & Citations",
+   "summary": "Deterministic expansion template for this item; generated output labeled GENERATED, append-only.",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/knowledge-libraries/generator.html",
+   "source": "independent generator database"
+  },
+  {
+   "id": "GEN-TPL-FLEMING-1929-PENICILLIN",
+   "title": "Generator template: Fleming (1929) Penicillin",
+   "category": "Papers — Metadata & Citations",
+   "summary": "Deterministic expansion template for this item; generated output labeled GENERATED, append-only.",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/knowledge-libraries/generator.html",
+   "source": "independent generator database"
+  },
+  {
+   "id": "GEN-TPL-HAWKING-1974-BLACK-HOLE-EXPLOSIONS-",
+   "title": "Generator template: Hawking (1974) Black Hole Explosions?",
+   "category": "Papers — Metadata & Citations",
+   "summary": "Deterministic expansion template for this item; generated output labeled GENERATED, append-only.",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/knowledge-libraries/generator.html",
+   "source": "independent generator database"
+  },
+  {
+   "id": "GEN-TPL-FRANKLIN-GOSLING-1953-DNA-DIFFRACTION",
+   "title": "Generator template: Franklin, Gosling (1953) DNA Diffraction",
+   "category": "Papers — Metadata & Citations",
+   "summary": "Deterministic expansion template for this item; generated output labeled GENERATED, append-only.",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/knowledge-libraries/generator.html",
+   "source": "independent generator database"
+  },
+  {
+   "id": "GEN-TPL-MCCULLOCH-PITTS-1943-LOGICAL-CALCULUS-OF",
+   "title": "Generator template: McCulloch & Pitts (1943) Logical Calculus of Nervous Activity",
+   "category": "Papers — Metadata & Citations",
+   "summary": "Deterministic expansion template for this item; generated output labeled GENERATED, append-only.",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/knowledge-libraries/generator.html",
+   "source": "independent generator database"
+  },
+  {
+   "id": "GEN-TPL-DIJKSTRA-1959-SHORTEST-PATH",
+   "title": "Generator template: Dijkstra (1959) Shortest Path",
+   "category": "Papers — Metadata & Citations",
+   "summary": "Deterministic expansion template for this item; generated output labeled GENERATED, append-only.",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/knowledge-libraries/generator.html",
+   "source": "independent generator database"
+  },
+  {
+   "id": "GEN-TPL-EDISON-ELECTRIC-LAMP-US223898-1880-",
+   "title": "Generator template: Edison Electric Lamp — US223898 (1880)",
+   "category": "Patents",
+   "summary": "Deterministic expansion template for this item; generated output labeled GENERATED, append-only.",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/knowledge-libraries/generator.html",
+   "source": "independent generator database"
+  },
+  {
+   "id": "GEN-TPL-BELL-TELEPHONE-US174465-1876-",
+   "title": "Generator template: Bell Telephone — US174465 (1876)",
+   "category": "Patents",
+   "summary": "Deterministic expansion template for this item; generated output labeled GENERATED, append-only.",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/knowledge-libraries/generator.html",
+   "source": "independent generator database"
+  },
+  {
+   "id": "GEN-TPL-WRIGHT-FLYING-MACHINE-US821393-1906-",
+   "title": "Generator template: Wright Flying Machine — US821393 (1906)",
+   "category": "Patents",
+   "summary": "Deterministic expansion template for this item; generated output labeled GENERATED, append-only.",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/knowledge-libraries/generator.html",
+   "source": "independent generator database"
+  },
+  {
+   "id": "GEN-TPL-TESLA-ELECTRO-MAGNETIC-MOTOR-US381968-18",
+   "title": "Generator template: Tesla Electro-Magnetic Motor — US381968 (1888)",
+   "category": "Patents",
+   "summary": "Deterministic expansion template for this item; generated output labeled GENERATED, append-only.",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/knowledge-libraries/generator.html",
+   "source": "independent generator database"
+  },
+  {
+   "id": "GEN-TPL-MARCONI-WIRELESS-TELEGRAPHY-1896-1900-",
+   "title": "Generator template: Marconi Wireless Telegraphy (1896-1900)",
+   "category": "Patents",
+   "summary": "Deterministic expansion template for this item; generated output labeled GENERATED, append-only.",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/knowledge-libraries/generator.html",
+   "source": "independent generator database"
+  },
+  {
+   "id": "GEN-TPL-BENZ-MOTORWAGEN-PATENT-1886-",
+   "title": "Generator template: Benz Motorwagen Patent (1886)",
+   "category": "Patents",
+   "summary": "Deterministic expansion template for this item; generated output labeled GENERATED, append-only.",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/knowledge-libraries/generator.html",
+   "source": "independent generator database"
+  },
+  {
+   "id": "GEN-TPL-DUNLOP-PNEUMATIC-TYRE-1888-",
+   "title": "Generator template: Dunlop Pneumatic Tyre (1888)",
+   "category": "Patents",
+   "summary": "Deterministic expansion template for this item; generated output labeled GENERATED, append-only.",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/knowledge-libraries/generator.html",
+   "source": "independent generator database"
+  },
+  {
+   "id": "GEN-TPL-SINGER-SEWING-MACHINE-PATENTS-1851-",
+   "title": "Generator template: Singer Sewing Machine Patents (1851)",
+   "category": "Patents",
+   "summary": "Deterministic expansion template for this item; generated output labeled GENERATED, append-only.",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/knowledge-libraries/generator.html",
+   "source": "independent generator database"
+  },
+  {
+   "id": "GEN-TPL-MORSE-TELEGRAPH-PATENTS-1840S-",
+   "title": "Generator template: Morse Telegraph Patents (1840s)",
+   "category": "Patents",
+   "summary": "Deterministic expansion template for this item; generated output labeled GENERATED, append-only.",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/knowledge-libraries/generator.html",
+   "source": "independent generator database"
+  },
+  {
+   "id": "GEN-TPL-WHITNEY-COTTON-GIN-1794-",
+   "title": "Generator template: Whitney Cotton Gin (1794)",
+   "category": "Patents",
+   "summary": "Deterministic expansion template for this item; generated output labeled GENERATED, append-only.",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/knowledge-libraries/generator.html",
+   "source": "independent generator database"
+  },
+  {
+   "id": "GEN-TPL-GOODYEAR-VULCANIZED-RUBBER-1844-",
+   "title": "Generator template: Goodyear Vulcanized Rubber (1844)",
+   "category": "Patents",
+   "summary": "Deterministic expansion template for this item; generated output labeled GENERATED, append-only.",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/knowledge-libraries/generator.html",
+   "source": "independent generator database"
+  },
+  {
+   "id": "GEN-TPL-NOBEL-DYNAMITE-1867-",
+   "title": "Generator template: Nobel Dynamite (1867)",
+   "category": "Patents",
+   "summary": "Deterministic expansion template for this item; generated output labeled GENERATED, append-only.",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/knowledge-libraries/generator.html",
+   "source": "independent generator database"
+  },
+  {
+   "id": "GEN-TPL-DIESEL-ENGINE-PATENT-1893-",
+   "title": "Generator template: Diesel Engine Patent (1893)",
+   "category": "Patents",
+   "summary": "Deterministic expansion template for this item; generated output labeled GENERATED, append-only.",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/knowledge-libraries/generator.html",
+   "source": "independent generator database"
+  },
+  {
+   "id": "GEN-TPL-EASTMAN-ROLL-FILM-PATENTS-1880S-",
+   "title": "Generator template: Eastman Roll Film Patents (1880s)",
+   "category": "Patents",
+   "summary": "Deterministic expansion template for this item; generated output labeled GENERATED, append-only.",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/knowledge-libraries/generator.html",
+   "source": "independent generator database"
+  },
+  {
+   "id": "GEN-TPL-FARNSWORTH-TELEVISION-PATENTS-1930-",
+   "title": "Generator template: Farnsworth Television Patents (1930)",
+   "category": "Patents",
+   "summary": "Deterministic expansion template for this item; generated output labeled GENERATED, append-only.",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/knowledge-libraries/generator.html",
+   "source": "independent generator database"
+  },
+  {
+   "id": "GEN-TPL-LAND-POLAROID-INSTANT-PHOTOGRAPHY-1948-",
+   "title": "Generator template: Land Polaroid Instant Photography (1948)",
+   "category": "Patents",
+   "summary": "Deterministic expansion template for this item; generated output labeled GENERATED, append-only.",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/knowledge-libraries/generator.html",
+   "source": "independent generator database"
+  },
+  {
+   "id": "GEN-TPL-A-STITCH-IN-TIME-SAVES-NINE-",
+   "title": "Generator template: A stitch in time saves nine.",
+   "category": "Proverbs",
+   "summary": "Deterministic expansion template for this item; generated output labeled GENERATED, append-only.",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/knowledge-libraries/generator.html",
+   "source": "independent generator database"
+  },
+  {
+   "id": "GEN-TPL-ACTIONS-SPEAK-LOUDER-THAN-WORDS-",
+   "title": "Generator template: Actions speak louder than words.",
+   "category": "Proverbs",
+   "summary": "Deterministic expansion template for this item; generated output labeled GENERATED, append-only.",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/knowledge-libraries/generator.html",
+   "source": "independent generator database"
+  },
+  {
+   "id": "GEN-TPL-BETTER-LATE-THAN-NEVER-",
+   "title": "Generator template: Better late than never.",
+   "category": "Proverbs",
+   "summary": "Deterministic expansion template for this item; generated output labeled GENERATED, append-only.",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/knowledge-libraries/generator.html",
+   "source": "independent generator database"
+  },
+  {
+   "id": "GEN-TPL-DON-T-COUNT-YOUR-CHICKENS-BEFORE-THEY-HA",
+   "title": "Generator template: Don't count your chickens before they hatch.",
+   "category": "Proverbs",
+   "summary": "Deterministic expansion template for this item; generated output labeled GENERATED, append-only.",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/knowledge-libraries/generator.html",
+   "source": "independent generator database"
+  },
+  {
+   "id": "GEN-TPL-EVERY-CLOUD-HAS-A-SILVER-LINING-",
+   "title": "Generator template: Every cloud has a silver lining.",
+   "category": "Proverbs",
+   "summary": "Deterministic expansion template for this item; generated output labeled GENERATED, append-only.",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/knowledge-libraries/generator.html",
+   "source": "independent generator database"
+  },
+  {
+   "id": "GEN-TPL-HONESTY-IS-THE-BEST-POLICY-",
+   "title": "Generator template: Honesty is the best policy.",
+   "category": "Proverbs",
+   "summary": "Deterministic expansion template for this item; generated output labeled GENERATED, append-only.",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/knowledge-libraries/generator.html",
+   "source": "independent generator database"
+  },
+  {
+   "id": "GEN-TPL-KNOWLEDGE-IS-POWER-",
+   "title": "Generator template: Knowledge is power.",
+   "category": "Proverbs",
+   "summary": "Deterministic expansion template for this item; generated output labeled GENERATED, append-only.",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/knowledge-libraries/generator.html",
+   "source": "independent generator database"
+  },
+  {
+   "id": "GEN-TPL-LOOK-BEFORE-YOU-LEAP-",
+   "title": "Generator template: Look before you leap.",
+   "category": "Proverbs",
+   "summary": "Deterministic expansion template for this item; generated output labeled GENERATED, append-only.",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/knowledge-libraries/generator.html",
+   "source": "independent generator database"
+  },
+  {
+   "id": "GEN-TPL-NECESSITY-IS-THE-MOTHER-OF-INVENTION-",
+   "title": "Generator template: Necessity is the mother of invention.",
+   "category": "Proverbs",
+   "summary": "Deterministic expansion template for this item; generated output labeled GENERATED, append-only.",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/knowledge-libraries/generator.html",
+   "source": "independent generator database"
+  },
+  {
+   "id": "GEN-TPL-PRACTICE-MAKES-PERFECT-",
+   "title": "Generator template: Practice makes perfect.",
+   "category": "Proverbs",
+   "summary": "Deterministic expansion template for this item; generated output labeled GENERATED, append-only.",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/knowledge-libraries/generator.html",
+   "source": "independent generator database"
+  },
+  {
+   "id": "GEN-TPL-THE-EARLY-BIRD-CATCHES-THE-WORM-",
+   "title": "Generator template: The early bird catches the worm.",
+   "category": "Proverbs",
+   "summary": "Deterministic expansion template for this item; generated output labeled GENERATED, append-only.",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/knowledge-libraries/generator.html",
+   "source": "independent generator database"
+  },
+  {
+   "id": "GEN-TPL-TIME-IS-MONEY-",
+   "title": "Generator template: Time is money.",
+   "category": "Proverbs",
+   "summary": "Deterministic expansion template for this item; generated output labeled GENERATED, append-only.",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/knowledge-libraries/generator.html",
+   "source": "independent generator database"
+  },
+  {
+   "id": "GEN-TPL-TWO-HEADS-ARE-BETTER-THAN-ONE-",
+   "title": "Generator template: Two heads are better than one.",
+   "category": "Proverbs",
+   "summary": "Deterministic expansion template for this item; generated output labeled GENERATED, append-only.",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/knowledge-libraries/generator.html",
+   "source": "independent generator database"
+  },
+  {
+   "id": "GEN-TPL-WHERE-THERE-S-A-WILL-THERE-S-A-WAY-",
+   "title": "Generator template: Where there's a will, there's a way.",
+   "category": "Proverbs",
+   "summary": "Deterministic expansion template for this item; generated output labeled GENERATED, append-only.",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/knowledge-libraries/generator.html",
+   "source": "independent generator database"
+  },
+  {
+   "id": "GEN-TPL-YOU-CAN-T-JUDGE-A-BOOK-BY-ITS-COVER-",
+   "title": "Generator template: You can't judge a book by its cover.",
+   "category": "Proverbs",
+   "summary": "Deterministic expansion template for this item; generated output labeled GENERATED, append-only.",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/knowledge-libraries/generator.html",
+   "source": "independent generator database"
+  },
+  {
+   "id": "GEN-TPL-A-JOURNEY-OF-A-THOUSAND-MILES-BEGINS-WIT",
+   "title": "Generator template: A journey of a thousand miles begins with a single step.",
+   "category": "Proverbs",
+   "summary": "Deterministic expansion template for this item; generated output labeled GENERATED, append-only.",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/knowledge-libraries/generator.html",
+   "source": "independent generator database"
+  },
+  {
+   "id": "GEN-TPL-PRIDE-AND-PREJUDICE-JANE-AUSTEN-1813-",
+   "title": "Generator template: Pride and Prejudice — Jane Austen (1813)",
+   "category": "Public Books & Public-Domain Metadata",
+   "summary": "Deterministic expansion template for this item; generated output labeled GENERATED, append-only.",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/knowledge-libraries/generator.html",
+   "source": "independent generator database"
+  },
+  {
+   "id": "GEN-TPL-MOBY-DICK-HERMAN-MELVILLE-1851-",
+   "title": "Generator template: Moby-Dick — Herman Melville (1851)",
+   "category": "Public Books & Public-Domain Metadata",
+   "summary": "Deterministic expansion template for this item; generated output labeled GENERATED, append-only.",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/knowledge-libraries/generator.html",
+   "source": "independent generator database"
+  },
+  {
+   "id": "GEN-TPL-FRANKENSTEIN-MARY-SHELLEY-1818-",
+   "title": "Generator template: Frankenstein — Mary Shelley (1818)",
+   "category": "Public Books & Public-Domain Metadata",
+   "summary": "Deterministic expansion template for this item; generated output labeled GENERATED, append-only.",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/knowledge-libraries/generator.html",
+   "source": "independent generator database"
+  },
+  {
+   "id": "GEN-TPL-ALICE-S-ADVENTURES-IN-WONDERLAND-LEWIS-C",
+   "title": "Generator template: Alice's Adventures in Wonderland — Lewis Carroll (1865)",
+   "category": "Public Books & Public-Domain Metadata",
+   "summary": "Deterministic expansion template for this item; generated output labeled GENERATED, append-only.",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/knowledge-libraries/generator.html",
+   "source": "independent generator database"
+  },
+  {
+   "id": "GEN-TPL-GREAT-EXPECTATIONS-CHARLES-DICKENS-1861-",
+   "title": "Generator template: Great Expectations — Charles Dickens (1861)",
+   "category": "Public Books & Public-Domain Metadata",
+   "summary": "Deterministic expansion template for this item; generated output labeled GENERATED, append-only.",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/knowledge-libraries/generator.html",
+   "source": "independent generator database"
+  },
+  {
+   "id": "GEN-TPL-ADVENTURES-OF-TOM-SAWYER-MARK-TWAIN-1876",
+   "title": "Generator template: Adventures of Tom Sawyer — Mark Twain (1876)",
+   "category": "Public Books & Public-Domain Metadata",
+   "summary": "Deterministic expansion template for this item; generated output labeled GENERATED, append-only.",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/knowledge-libraries/generator.html",
+   "source": "independent generator database"
+  },
+  {
+   "id": "GEN-TPL-THE-ODYSSEY-HOMER-TRANS-SAMUEL-BUTLER-",
+   "title": "Generator template: The Odyssey — Homer (trans. Samuel Butler)",
+   "category": "Public Books & Public-Domain Metadata",
+   "summary": "Deterministic expansion template for this item; generated output labeled GENERATED, append-only.",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/knowledge-libraries/generator.html",
+   "source": "independent generator database"
+  },
+  {
+   "id": "GEN-TPL-MEDITATIONS-MARCUS-AURELIUS-TRANS-",
+   "title": "Generator template: Meditations — Marcus Aurelius (trans.)",
+   "category": "Public Books & Public-Domain Metadata",
+   "summary": "Deterministic expansion template for this item; generated output labeled GENERATED, append-only.",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/knowledge-libraries/generator.html",
+   "source": "independent generator database"
+  },
+  {
+   "id": "GEN-TPL-WALDEN-HENRY-DAVID-THOREAU-1854-",
+   "title": "Generator template: Walden — Henry David Thoreau (1854)",
+   "category": "Public Books & Public-Domain Metadata",
+   "summary": "Deterministic expansion template for this item; generated output labeled GENERATED, append-only.",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/knowledge-libraries/generator.html",
+   "source": "independent generator database"
+  },
+  {
+   "id": "GEN-TPL-DRACULA-BRAM-STOKER-1897-",
+   "title": "Generator template: Dracula — Bram Stoker (1897)",
+   "category": "Public Books & Public-Domain Metadata",
+   "summary": "Deterministic expansion template for this item; generated output labeled GENERATED, append-only.",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/knowledge-libraries/generator.html",
+   "source": "independent generator database"
+  },
+  {
+   "id": "GEN-TPL-JANE-EYRE-CHARLOTTE-BRONTE-1847-",
+   "title": "Generator template: Jane Eyre — Charlotte Bronte (1847)",
+   "category": "Public Books & Public-Domain Metadata",
+   "summary": "Deterministic expansion template for this item; generated output labeled GENERATED, append-only.",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/knowledge-libraries/generator.html",
+   "source": "independent generator database"
+  },
+  {
+   "id": "GEN-TPL-WUTHERING-HEIGHTS-EMILY-BRONTE-1847-",
+   "title": "Generator template: Wuthering Heights — Emily Bronte (1847)",
+   "category": "Public Books & Public-Domain Metadata",
+   "summary": "Deterministic expansion template for this item; generated output labeled GENERATED, append-only.",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/knowledge-libraries/generator.html",
+   "source": "independent generator database"
+  },
+  {
+   "id": "GEN-TPL-LITTLE-WOMEN-LOUISA-MAY-ALCOTT-1868-",
+   "title": "Generator template: Little Women — Louisa May Alcott (1868)",
+   "category": "Public Books & Public-Domain Metadata",
+   "summary": "Deterministic expansion template for this item; generated output labeled GENERATED, append-only.",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/knowledge-libraries/generator.html",
+   "source": "independent generator database"
+  },
+  {
+   "id": "GEN-TPL-TREASURE-ISLAND-ROBERT-LOUIS-STEVENSON-1",
+   "title": "Generator template: Treasure Island — Robert Louis Stevenson (1883)",
+   "category": "Public Books & Public-Domain Metadata",
+   "summary": "Deterministic expansion template for this item; generated output labeled GENERATED, append-only.",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/knowledge-libraries/generator.html",
+   "source": "independent generator database"
+  },
+  {
+   "id": "GEN-TPL-THE-ADVENTURES-OF-SHERLOCK-HOLMES-ARTHUR",
+   "title": "Generator template: The Adventures of Sherlock Holmes — Arthur Conan Doyle (1892)",
+   "category": "Public Books & Public-Domain Metadata",
+   "summary": "Deterministic expansion template for this item; generated output labeled GENERATED, append-only.",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/knowledge-libraries/generator.html",
+   "source": "independent generator database"
+  },
+  {
+   "id": "GEN-TPL-ON-THE-ORIGIN-OF-SPECIES-CHARLES-DARWIN-",
+   "title": "Generator template: On the Origin of Species — Charles Darwin (1859)",
+   "category": "Public Books & Public-Domain Metadata",
+   "summary": "Deterministic expansion template for this item; generated output labeled GENERATED, append-only.",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/knowledge-libraries/generator.html",
+   "source": "independent generator database"
+  },
+  {
+   "id": "GEN-TPL-KNOWLEDGE-IS-POWER-",
+   "title": "Generator template: Knowledge is power.",
+   "category": "Quotes",
+   "summary": "Deterministic expansion template for this item; generated output labeled GENERATED, append-only.",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/knowledge-libraries/generator.html",
+   "source": "independent generator database"
+  },
+  {
+   "id": "GEN-TPL-TO-BE-OR-NOT-TO-BE-THAT-IS-THE-QUESTION-",
+   "title": "Generator template: To be, or not to be, that is the question.",
+   "category": "Quotes",
+   "summary": "Deterministic expansion template for this item; generated output labeled GENERATED, append-only.",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/knowledge-libraries/generator.html",
+   "source": "independent generator database"
+  },
+  {
+   "id": "GEN-TPL-IT-IS-A-TRUTH-UNIVERSALLY-ACKNOWLEDGED-",
+   "title": "Generator template: It is a truth universally acknowledged...",
+   "category": "Quotes",
+   "summary": "Deterministic expansion template for this item; generated output labeled GENERATED, append-only.",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/knowledge-libraries/generator.html",
+   "source": "independent generator database"
+  },
+  {
+   "id": "GEN-TPL-CALL-ME-ISHMAEL-",
+   "title": "Generator template: Call me Ishmael.",
+   "category": "Quotes",
+   "summary": "Deterministic expansion template for this item; generated output labeled GENERATED, append-only.",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/knowledge-libraries/generator.html",
+   "source": "independent generator database"
+  },
+  {
+   "id": "GEN-TPL-THE-ONLY-TRUE-WISDOM-IS-IN-KNOWING-YOU-K",
+   "title": "Generator template: The only true wisdom is in knowing you know nothing.",
+   "category": "Quotes",
+   "summary": "Deterministic expansion template for this item; generated output labeled GENERATED, append-only.",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/knowledge-libraries/generator.html",
+   "source": "independent generator database"
+  },
+  {
+   "id": "GEN-TPL-IMAGINATION-IS-MORE-IMPORTANT-THAN-KNOWL",
+   "title": "Generator template: Imagination is more important than knowledge.",
+   "category": "Quotes",
+   "summary": "Deterministic expansion template for this item; generated output labeled GENERATED, append-only.",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/knowledge-libraries/generator.html",
+   "source": "independent generator database"
+  },
+  {
+   "id": "GEN-TPL-WHETHER-YOU-THINK-YOU-CAN-OR-YOU-THINK-Y",
+   "title": "Generator template: Whether you think you can or you think you can't, you're right.",
+   "category": "Quotes",
+   "summary": "Deterministic expansion template for this item; generated output labeled GENERATED, append-only.",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/knowledge-libraries/generator.html",
+   "source": "independent generator database"
+  },
+  {
+   "id": "GEN-TPL-IN-THE-MIDDLE-OF-DIFFICULTY-LIES-OPPORTU",
+   "title": "Generator template: In the middle of difficulty lies opportunity.",
+   "category": "Quotes",
+   "summary": "Deterministic expansion template for this item; generated output labeled GENERATED, append-only.",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/knowledge-libraries/generator.html",
+   "source": "independent generator database"
+  },
+  {
+   "id": "GEN-TPL-THAT-WHICH-DOES-NOT-KILL-US-MAKES-US-STR",
+   "title": "Generator template: That which does not kill us makes us stronger.",
+   "category": "Quotes",
+   "summary": "Deterministic expansion template for this item; generated output labeled GENERATED, append-only.",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/knowledge-libraries/generator.html",
+   "source": "independent generator database"
+  },
+  {
+   "id": "GEN-TPL-LIFE-IS-REALLY-SIMPLE-BUT-WE-INSIST-ON-M",
+   "title": "Generator template: Life is really simple, but we insist on making it complicated.",
+   "category": "Quotes",
+   "summary": "Deterministic expansion template for this item; generated output labeled GENERATED, append-only.",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/knowledge-libraries/generator.html",
+   "source": "independent generator database"
+  },
+  {
+   "id": "GEN-TPL-THE-JOURNEY-OF-A-THOUSAND-MILES-BEGINS-W",
+   "title": "Generator template: The journey of a thousand miles begins with one step.",
+   "category": "Quotes",
+   "summary": "Deterministic expansion template for this item; generated output labeled GENERATED, append-only.",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/knowledge-libraries/generator.html",
+   "source": "independent generator database"
+  },
+  {
+   "id": "GEN-TPL-I-THINK-THEREFORE-I-AM-",
+   "title": "Generator template: I think, therefore I am.",
+   "category": "Quotes",
+   "summary": "Deterministic expansion template for this item; generated output labeled GENERATED, append-only.",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/knowledge-libraries/generator.html",
+   "source": "independent generator database"
+  },
+  {
+   "id": "GEN-TPL-MAN-IS-BORN-FREE-AND-EVERYWHERE-HE-IS-IN",
+   "title": "Generator template: Man is born free, and everywhere he is in chains.",
+   "category": "Quotes",
+   "summary": "Deterministic expansion template for this item; generated output labeled GENERATED, append-only.",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/knowledge-libraries/generator.html",
+   "source": "independent generator database"
+  },
+  {
+   "id": "GEN-TPL-TWO-ROADS-DIVERGED-IN-A-WOOD-AND-I-TOOK-",
+   "title": "Generator template: Two roads diverged in a wood, and I took the one less traveled by.",
+   "category": "Quotes",
+   "summary": "Deterministic expansion template for this item; generated output labeled GENERATED, append-only.",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/knowledge-libraries/generator.html",
+   "source": "independent generator database"
+  },
+  {
+   "id": "GEN-TPL-IT-WAS-THE-BEST-OF-TIMES-IT-WAS-THE-WORS",
+   "title": "Generator template: It was the best of times, it was the worst of times.",
+   "category": "Quotes",
+   "summary": "Deterministic expansion template for this item; generated output labeled GENERATED, append-only.",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/knowledge-libraries/generator.html",
+   "source": "independent generator database"
+  },
+  {
+   "id": "GEN-TPL-STAY-HUNGRY-STAY-FOOLISH-",
+   "title": "Generator template: Stay hungry, stay foolish.",
+   "category": "Quotes",
+   "summary": "Deterministic expansion template for this item; generated output labeled GENERATED, append-only.",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/knowledge-libraries/generator.html",
+   "source": "independent generator database"
+  },
+  {
+   "id": "GEN-TPL-BASIC-WHITE-BREAD",
+   "title": "Generator template: Basic White Bread",
+   "category": "Recipes",
+   "summary": "Deterministic expansion template for this item; generated output labeled GENERATED, append-only.",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/knowledge-libraries/generator.html",
+   "source": "independent generator database"
+  },
+  {
+   "id": "GEN-TPL-VEGETABLE-SOUP",
+   "title": "Generator template: Vegetable Soup",
+   "category": "Recipes",
+   "summary": "Deterministic expansion template for this item; generated output labeled GENERATED, append-only.",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/knowledge-libraries/generator.html",
+   "source": "independent generator database"
+  },
+  {
+   "id": "GEN-TPL-PANCAKES",
+   "title": "Generator template: Pancakes",
+   "category": "Recipes",
+   "summary": "Deterministic expansion template for this item; generated output labeled GENERATED, append-only.",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/knowledge-libraries/generator.html",
+   "source": "independent generator database"
+  },
+  {
+   "id": "GEN-TPL-OATMEAL",
+   "title": "Generator template: Oatmeal",
+   "category": "Recipes",
+   "summary": "Deterministic expansion template for this item; generated output labeled GENERATED, append-only.",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/knowledge-libraries/generator.html",
+   "source": "independent generator database"
+  },
+  {
+   "id": "GEN-TPL-SCRAMBLED-EGGS",
+   "title": "Generator template: Scrambled Eggs",
+   "category": "Recipes",
+   "summary": "Deterministic expansion template for this item; generated output labeled GENERATED, append-only.",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/knowledge-libraries/generator.html",
+   "source": "independent generator database"
+  },
+  {
+   "id": "GEN-TPL-RICE-PILAF",
+   "title": "Generator template: Rice Pilaf",
+   "category": "Recipes",
+   "summary": "Deterministic expansion template for this item; generated output labeled GENERATED, append-only.",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/knowledge-libraries/generator.html",
+   "source": "independent generator database"
+  },
+  {
+   "id": "GEN-TPL-BEAN-CHILI",
+   "title": "Generator template: Bean Chili",
+   "category": "Recipes",
+   "summary": "Deterministic expansion template for this item; generated output labeled GENERATED, append-only.",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/knowledge-libraries/generator.html",
+   "source": "independent generator database"
+  },
+  {
+   "id": "GEN-TPL-GARDEN-SALAD",
+   "title": "Generator template: Garden Salad",
+   "category": "Recipes",
+   "summary": "Deterministic expansion template for this item; generated output labeled GENERATED, append-only.",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/knowledge-libraries/generator.html",
+   "source": "independent generator database"
+  },
+  {
+   "id": "GEN-TPL-ROAST-POTATOES",
+   "title": "Generator template: Roast Potatoes",
+   "category": "Recipes",
+   "summary": "Deterministic expansion template for this item; generated output labeled GENERATED, append-only.",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/knowledge-libraries/generator.html",
+   "source": "independent generator database"
+  },
+  {
+   "id": "GEN-TPL-TOMATO-SAUCE",
+   "title": "Generator template: Tomato Sauce",
+   "category": "Recipes",
+   "summary": "Deterministic expansion template for this item; generated output labeled GENERATED, append-only.",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/knowledge-libraries/generator.html",
+   "source": "independent generator database"
+  },
+  {
+   "id": "GEN-TPL-LENTIL-CURRY",
+   "title": "Generator template: Lentil Curry",
+   "category": "Recipes",
+   "summary": "Deterministic expansion template for this item; generated output labeled GENERATED, append-only.",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/knowledge-libraries/generator.html",
+   "source": "independent generator database"
+  },
+  {
+   "id": "GEN-TPL-CORNBREAD",
+   "title": "Generator template: Cornbread",
+   "category": "Recipes",
+   "summary": "Deterministic expansion template for this item; generated output labeled GENERATED, append-only.",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/knowledge-libraries/generator.html",
+   "source": "independent generator database"
+  },
+  {
+   "id": "GEN-TPL-APPLE-PIE",
+   "title": "Generator template: Apple Pie",
+   "category": "Recipes",
+   "summary": "Deterministic expansion template for this item; generated output labeled GENERATED, append-only.",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/knowledge-libraries/generator.html",
+   "source": "independent generator database"
+  },
+  {
+   "id": "GEN-TPL-CHICKEN-STOCK",
+   "title": "Generator template: Chicken Stock",
+   "category": "Recipes",
+   "summary": "Deterministic expansion template for this item; generated output labeled GENERATED, append-only.",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/knowledge-libraries/generator.html",
+   "source": "independent generator database"
+  },
+  {
+   "id": "GEN-TPL-GUACAMOLE",
+   "title": "Generator template: Guacamole",
+   "category": "Recipes",
+   "summary": "Deterministic expansion template for this item; generated output labeled GENERATED, append-only.",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/knowledge-libraries/generator.html",
+   "source": "independent generator database"
+  },
+  {
+   "id": "GEN-TPL-SHORTBREAD",
+   "title": "Generator template: Shortbread",
+   "category": "Recipes",
+   "summary": "Deterministic expansion template for this item; generated output labeled GENERATED, append-only.",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/knowledge-libraries/generator.html",
+   "source": "independent generator database"
+  },
+  {
+   "id": "GEN-TPL-HOMO-SAPIENS",
+   "title": "Generator template: Homo sapiens",
+   "category": "Species",
+   "summary": "Deterministic expansion template for this item; generated output labeled GENERATED, append-only.",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/knowledge-libraries/generator.html",
+   "source": "independent generator database"
+  },
+  {
+   "id": "GEN-TPL-PANTHERA-LEO",
+   "title": "Generator template: Panthera leo",
+   "category": "Species",
+   "summary": "Deterministic expansion template for this item; generated output labeled GENERATED, append-only.",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/knowledge-libraries/generator.html",
+   "source": "independent generator database"
+  },
+  {
+   "id": "GEN-TPL-LOXODONTA-AFRICANA",
+   "title": "Generator template: Loxodonta africana",
+   "category": "Species",
+   "summary": "Deterministic expansion template for this item; generated output labeled GENERATED, append-only.",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/knowledge-libraries/generator.html",
+   "source": "independent generator database"
+  },
+  {
+   "id": "GEN-TPL-BALAENOPTERA-MUSCULUS",
+   "title": "Generator template: Balaenoptera musculus",
+   "category": "Species",
+   "summary": "Deterministic expansion template for this item; generated output labeled GENERATED, append-only.",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/knowledge-libraries/generator.html",
+   "source": "independent generator database"
+  },
+  {
+   "id": "GEN-TPL-QUERCUS-ROBUR",
+   "title": "Generator template: Quercus robur",
+   "category": "Species",
+   "summary": "Deterministic expansion template for this item; generated output labeled GENERATED, append-only.",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/knowledge-libraries/generator.html",
+   "source": "independent generator database"
+  },
+  {
+   "id": "GEN-TPL-APIS-MELLIFERA",
+   "title": "Generator template: Apis mellifera",
+   "category": "Species",
+   "summary": "Deterministic expansion template for this item; generated output labeled GENERATED, append-only.",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/knowledge-libraries/generator.html",
+   "source": "independent generator database"
+  },
+  {
+   "id": "GEN-TPL-FALCO-PEREGRINUS",
+   "title": "Generator template: Falco peregrinus",
+   "category": "Species",
+   "summary": "Deterministic expansion template for this item; generated output labeled GENERATED, append-only.",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/knowledge-libraries/generator.html",
+   "source": "independent generator database"
+  },
+  {
+   "id": "GEN-TPL-CANIS-LUPUS",
+   "title": "Generator template: Canis lupus",
+   "category": "Species",
+   "summary": "Deterministic expansion template for this item; generated output labeled GENERATED, append-only.",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/knowledge-libraries/generator.html",
+   "source": "independent generator database"
+  },
+  {
+   "id": "GEN-TPL-FELIS-CATUS",
+   "title": "Generator template: Felis catus",
+   "category": "Species",
+   "summary": "Deterministic expansion template for this item; generated output labeled GENERATED, append-only.",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/knowledge-libraries/generator.html",
+   "source": "independent generator database"
+  },
+  {
+   "id": "GEN-TPL-AILUROPODA-MELANOLEUCA",
+   "title": "Generator template: Ailuropoda melanoleuca",
+   "category": "Species",
+   "summary": "Deterministic expansion template for this item; generated output labeled GENERATED, append-only.",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/knowledge-libraries/generator.html",
+   "source": "independent generator database"
+  },
+  {
+   "id": "GEN-TPL-DANAUS-PLEXIPPUS",
+   "title": "Generator template: Danaus plexippus",
+   "category": "Species",
+   "summary": "Deterministic expansion template for this item; generated output labeled GENERATED, append-only.",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/knowledge-libraries/generator.html",
+   "source": "independent generator database"
+  },
+  {
+   "id": "GEN-TPL-SEQUOIADENDRON-GIGANTEUM",
+   "title": "Generator template: Sequoiadendron giganteum",
+   "category": "Species",
+   "summary": "Deterministic expansion template for this item; generated output labeled GENERATED, append-only.",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/knowledge-libraries/generator.html",
+   "source": "independent generator database"
+  },
+  {
+   "id": "GEN-TPL-CARCHARODON-CARCHARIAS",
+   "title": "Generator template: Carcharodon carcharias",
+   "category": "Species",
+   "summary": "Deterministic expansion template for this item; generated output labeled GENERATED, append-only.",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/knowledge-libraries/generator.html",
+   "source": "independent generator database"
+  },
+  {
+   "id": "GEN-TPL-CHELONIA-MYDAS",
+   "title": "Generator template: Chelonia mydas",
+   "category": "Species",
+   "summary": "Deterministic expansion template for this item; generated output labeled GENERATED, append-only.",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/knowledge-libraries/generator.html",
+   "source": "independent generator database"
+  },
+  {
+   "id": "GEN-TPL-PINUS-SYLVESTRIS",
+   "title": "Generator template: Pinus sylvestris",
+   "category": "Species",
+   "summary": "Deterministic expansion template for this item; generated output labeled GENERATED, append-only.",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/knowledge-libraries/generator.html",
+   "source": "independent generator database"
+  },
+  {
+   "id": "GEN-TPL-OCTOPUS-VULGARIS",
+   "title": "Generator template: Octopus vulgaris",
+   "category": "Species",
+   "summary": "Deterministic expansion template for this item; generated output labeled GENERATED, append-only.",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/knowledge-libraries/generator.html",
+   "source": "independent generator database"
+  },
+  {
+   "id": "GEN-TPL-ISO-8601",
+   "title": "Generator template: ISO 8601",
+   "category": "Standards",
+   "summary": "Deterministic expansion template for this item; generated output labeled GENERATED, append-only.",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/knowledge-libraries/generator.html",
+   "source": "independent generator database"
+  },
+  {
+   "id": "GEN-TPL-ISO-3166",
+   "title": "Generator template: ISO 3166",
+   "category": "Standards",
+   "summary": "Deterministic expansion template for this item; generated output labeled GENERATED, append-only.",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/knowledge-libraries/generator.html",
+   "source": "independent generator database"
+  },
+  {
+   "id": "GEN-TPL-UNICODE-UTF-8",
+   "title": "Generator template: Unicode / UTF-8",
+   "category": "Standards",
+   "summary": "Deterministic expansion template for this item; generated output labeled GENERATED, append-only.",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/knowledge-libraries/generator.html",
+   "source": "independent generator database"
+  },
+  {
+   "id": "GEN-TPL-HTTP-RFC-9110",
+   "title": "Generator template: HTTP — RFC 9110",
+   "category": "Standards",
+   "summary": "Deterministic expansion template for this item; generated output labeled GENERATED, append-only.",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/knowledge-libraries/generator.html",
+   "source": "independent generator database"
+  },
+  {
+   "id": "GEN-TPL-HTML-WHATWG-LIVING-STANDARD",
+   "title": "Generator template: HTML — WHATWG Living Standard",
+   "category": "Standards",
+   "summary": "Deterministic expansion template for this item; generated output labeled GENERATED, append-only.",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/knowledge-libraries/generator.html",
+   "source": "independent generator database"
+  },
+  {
+   "id": "GEN-TPL-JSON-RFC-8259",
+   "title": "Generator template: JSON — RFC 8259",
+   "category": "Standards",
+   "summary": "Deterministic expansion template for this item; generated output labeled GENERATED, append-only.",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/knowledge-libraries/generator.html",
+   "source": "independent generator database"
+  },
+  {
+   "id": "GEN-TPL-SI-BROCHURE-BIPM-",
+   "title": "Generator template: SI Brochure (BIPM)",
+   "category": "Standards",
+   "summary": "Deterministic expansion template for this item; generated output labeled GENERATED, append-only.",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/knowledge-libraries/generator.html",
+   "source": "independent generator database"
+  },
+  {
+   "id": "GEN-TPL-DOI-SYSTEM",
+   "title": "Generator template: DOI System",
+   "category": "Standards",
+   "summary": "Deterministic expansion template for this item; generated output labeled GENERATED, append-only.",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/knowledge-libraries/generator.html",
+   "source": "independent generator database"
+  },
+  {
+   "id": "GEN-TPL-ISBN",
+   "title": "Generator template: ISBN",
+   "category": "Standards",
+   "summary": "Deterministic expansion template for this item; generated output labeled GENERATED, append-only.",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/knowledge-libraries/generator.html",
+   "source": "independent generator database"
+  },
+  {
+   "id": "GEN-TPL-ISSN",
+   "title": "Generator template: ISSN",
+   "category": "Standards",
+   "summary": "Deterministic expansion template for this item; generated output labeled GENERATED, append-only.",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/knowledge-libraries/generator.html",
+   "source": "independent generator database"
+  },
+  {
+   "id": "GEN-TPL-ORCID",
+   "title": "Generator template: ORCID",
+   "category": "Standards",
+   "summary": "Deterministic expansion template for this item; generated output labeled GENERATED, append-only.",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/knowledge-libraries/generator.html",
+   "source": "independent generator database"
+  },
+  {
+   "id": "GEN-TPL-DUBLIN-CORE",
+   "title": "Generator template: Dublin Core",
+   "category": "Standards",
+   "summary": "Deterministic expansion template for this item; generated output labeled GENERATED, append-only.",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/knowledge-libraries/generator.html",
+   "source": "independent generator database"
+  },
+  {
+   "id": "GEN-TPL-WCAG",
+   "title": "Generator template: WCAG",
+   "category": "Standards",
+   "summary": "Deterministic expansion template for this item; generated output labeled GENERATED, append-only.",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/knowledge-libraries/generator.html",
+   "source": "independent generator database"
+  },
+  {
+   "id": "GEN-TPL-PDF-ISO-32000",
+   "title": "Generator template: PDF — ISO 32000",
+   "category": "Standards",
+   "summary": "Deterministic expansion template for this item; generated output labeled GENERATED, append-only.",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/knowledge-libraries/generator.html",
+   "source": "independent generator database"
+  },
+  {
+   "id": "GEN-TPL-CSV-RFC-4180",
+   "title": "Generator template: CSV — RFC 4180",
+   "category": "Standards",
+   "summary": "Deterministic expansion template for this item; generated output labeled GENERATED, append-only.",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/knowledge-libraries/generator.html",
+   "source": "independent generator database"
+  },
+  {
+   "id": "GEN-TPL-URI-RFC-3986",
+   "title": "Generator template: URI — RFC 3986",
+   "category": "Standards",
+   "summary": "Deterministic expansion template for this item; generated output labeled GENERATED, append-only.",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/knowledge-libraries/generator.html",
+   "source": "independent generator database"
+  },
+  {
+   "id": "GEN-TPL-BIG",
+   "title": "Generator template: big",
+   "category": "Thesaurus",
+   "summary": "Deterministic expansion template for this item; generated output labeled GENERATED, append-only.",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/knowledge-libraries/generator.html",
+   "source": "independent generator database"
+  },
+  {
+   "id": "GEN-TPL-FAST",
+   "title": "Generator template: fast",
+   "category": "Thesaurus",
+   "summary": "Deterministic expansion template for this item; generated output labeled GENERATED, append-only.",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/knowledge-libraries/generator.html",
+   "source": "independent generator database"
+  },
+  {
+   "id": "GEN-TPL-HAPPY",
+   "title": "Generator template: happy",
+   "category": "Thesaurus",
+   "summary": "Deterministic expansion template for this item; generated output labeled GENERATED, append-only.",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/knowledge-libraries/generator.html",
+   "source": "independent generator database"
+  },
+  {
+   "id": "GEN-TPL-SMART",
+   "title": "Generator template: smart",
+   "category": "Thesaurus",
+   "summary": "Deterministic expansion template for this item; generated output labeled GENERATED, append-only.",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/knowledge-libraries/generator.html",
+   "source": "independent generator database"
+  },
+  {
+   "id": "GEN-TPL-BUILD",
+   "title": "Generator template: build",
+   "category": "Thesaurus",
+   "summary": "Deterministic expansion template for this item; generated output labeled GENERATED, append-only.",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/knowledge-libraries/generator.html",
+   "source": "independent generator database"
+  },
+  {
+   "id": "GEN-TPL-SEARCH",
+   "title": "Generator template: search",
+   "category": "Thesaurus",
+   "summary": "Deterministic expansion template for this item; generated output labeled GENERATED, append-only.",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/knowledge-libraries/generator.html",
+   "source": "independent generator database"
+  },
+  {
+   "id": "GEN-TPL-RECORD-NOUN-",
+   "title": "Generator template: record (noun)",
+   "category": "Thesaurus",
+   "summary": "Deterministic expansion template for this item; generated output labeled GENERATED, append-only.",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/knowledge-libraries/generator.html",
+   "source": "independent generator database"
+  },
+  {
+   "id": "GEN-TPL-LIBRARY",
+   "title": "Generator template: library",
+   "category": "Thesaurus",
+   "summary": "Deterministic expansion template for this item; generated output labeled GENERATED, append-only.",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/knowledge-libraries/generator.html",
+   "source": "independent generator database"
+  },
+  {
+   "id": "GEN-TPL-BEGIN",
+   "title": "Generator template: begin",
+   "category": "Thesaurus",
+   "summary": "Deterministic expansion template for this item; generated output labeled GENERATED, append-only.",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/knowledge-libraries/generator.html",
+   "source": "independent generator database"
+  },
+  {
+   "id": "GEN-TPL-END",
+   "title": "Generator template: end",
+   "category": "Thesaurus",
+   "summary": "Deterministic expansion template for this item; generated output labeled GENERATED, append-only.",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/knowledge-libraries/generator.html",
+   "source": "independent generator database"
+  },
+  {
+   "id": "GEN-TPL-STRONG",
+   "title": "Generator template: strong",
+   "category": "Thesaurus",
+   "summary": "Deterministic expansion template for this item; generated output labeled GENERATED, append-only.",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/knowledge-libraries/generator.html",
+   "source": "independent generator database"
+  },
+  {
+   "id": "GEN-TPL-CALM",
+   "title": "Generator template: calm",
+   "category": "Thesaurus",
+   "summary": "Deterministic expansion template for this item; generated output labeled GENERATED, append-only.",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/knowledge-libraries/generator.html",
+   "source": "independent generator database"
+  },
+  {
+   "id": "GEN-TPL-BRIGHT",
+   "title": "Generator template: bright",
+   "category": "Thesaurus",
+   "summary": "Deterministic expansion template for this item; generated output labeled GENERATED, append-only.",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/knowledge-libraries/generator.html",
+   "source": "independent generator database"
+  },
+  {
+   "id": "GEN-TPL-QUICK-DECISION",
+   "title": "Generator template: quick decision",
+   "category": "Thesaurus",
+   "summary": "Deterministic expansion template for this item; generated output labeled GENERATED, append-only.",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/knowledge-libraries/generator.html",
+   "source": "independent generator database"
+  },
+  {
+   "id": "GEN-TPL-KNOWLEDGE",
+   "title": "Generator template: knowledge",
+   "category": "Thesaurus",
+   "summary": "Deterministic expansion template for this item; generated output labeled GENERATED, append-only.",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/knowledge-libraries/generator.html",
+   "source": "independent generator database"
+  },
+  {
+   "id": "GEN-TPL-FREE",
+   "title": "Generator template: free",
+   "category": "Thesaurus",
+   "summary": "Deterministic expansion template for this item; generated output labeled GENERATED, append-only.",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/knowledge-libraries/generator.html",
+   "source": "independent generator database"
+  },
+  {
+   "id": "GEN-TPL-PRINTING-PRESS-C-1440-",
+   "title": "Generator template: Printing Press (c.1440)",
+   "category": "Timeline & History",
+   "summary": "Deterministic expansion template for this item; generated output labeled GENERATED, append-only.",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/knowledge-libraries/generator.html",
+   "source": "independent generator database"
+  },
+  {
+   "id": "GEN-TPL-FALL-OF-CONSTANTINOPLE-1453-",
+   "title": "Generator template: Fall of Constantinople (1453)",
+   "category": "Timeline & History",
+   "summary": "Deterministic expansion template for this item; generated output labeled GENERATED, append-only.",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/knowledge-libraries/generator.html",
+   "source": "independent generator database"
+  },
+  {
+   "id": "GEN-TPL-DECLARATION-OF-INDEPENDENCE-1776-",
+   "title": "Generator template: Declaration of Independence (1776)",
+   "category": "Timeline & History",
+   "summary": "Deterministic expansion template for this item; generated output labeled GENERATED, append-only.",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/knowledge-libraries/generator.html",
+   "source": "independent generator database"
+  },
+  {
+   "id": "GEN-TPL-FRENCH-REVOLUTION-BEGINS-1789-",
+   "title": "Generator template: French Revolution Begins (1789)",
+   "category": "Timeline & History",
+   "summary": "Deterministic expansion template for this item; generated output labeled GENERATED, append-only.",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/knowledge-libraries/generator.html",
+   "source": "independent generator database"
+  },
+  {
+   "id": "GEN-TPL-ABOLITION-OF-SLAVERY-IN-THE-US-1865-",
+   "title": "Generator template: Abolition of Slavery in the US (1865)",
+   "category": "Timeline & History",
+   "summary": "Deterministic expansion template for this item; generated output labeled GENERATED, append-only.",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/knowledge-libraries/generator.html",
+   "source": "independent generator database"
+  },
+  {
+   "id": "GEN-TPL-FIRST-POWERED-FLIGHT-1903-",
+   "title": "Generator template: First Powered Flight (1903)",
+   "category": "Timeline & History",
+   "summary": "Deterministic expansion template for this item; generated output labeled GENERATED, append-only.",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/knowledge-libraries/generator.html",
+   "source": "independent generator database"
+  },
+  {
+   "id": "GEN-TPL-WORLD-WAR-I-1914-1918-",
+   "title": "Generator template: World War I (1914-1918)",
+   "category": "Timeline & History",
+   "summary": "Deterministic expansion template for this item; generated output labeled GENERATED, append-only.",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/knowledge-libraries/generator.html",
+   "source": "independent generator database"
+  },
+  {
+   "id": "GEN-TPL-WORLD-WAR-II-1939-1945-",
+   "title": "Generator template: World War II (1939-1945)",
+   "category": "Timeline & History",
+   "summary": "Deterministic expansion template for this item; generated output labeled GENERATED, append-only.",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/knowledge-libraries/generator.html",
+   "source": "independent generator database"
+  },
+  {
+   "id": "GEN-TPL-UNITED-NATIONS-FOUNDED-1945-",
+   "title": "Generator template: United Nations Founded (1945)",
+   "category": "Timeline & History",
+   "summary": "Deterministic expansion template for this item; generated output labeled GENERATED, append-only.",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/knowledge-libraries/generator.html",
+   "source": "independent generator database"
+  },
+  {
+   "id": "GEN-TPL-MOON-LANDING-1969-",
+   "title": "Generator template: Moon Landing (1969)",
+   "category": "Timeline & History",
+   "summary": "Deterministic expansion template for this item; generated output labeled GENERATED, append-only.",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/knowledge-libraries/generator.html",
+   "source": "independent generator database"
+  },
+  {
+   "id": "GEN-TPL-WORLD-WIDE-WEB-1989-",
+   "title": "Generator template: World Wide Web (1989)",
+   "category": "Timeline & History",
+   "summary": "Deterministic expansion template for this item; generated output labeled GENERATED, append-only.",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/knowledge-libraries/generator.html",
+   "source": "independent generator database"
+  },
+  {
+   "id": "GEN-TPL-FALL-OF-THE-BERLIN-WALL-1989-",
+   "title": "Generator template: Fall of the Berlin Wall (1989)",
+   "category": "Timeline & History",
+   "summary": "Deterministic expansion template for this item; generated output labeled GENERATED, append-only.",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/knowledge-libraries/generator.html",
+   "source": "independent generator database"
+  },
+  {
+   "id": "GEN-TPL-HUMAN-GENOME-PROJECT-COMPLETED-2003-",
+   "title": "Generator template: Human Genome Project Completed (2003)",
+   "category": "Timeline & History",
+   "summary": "Deterministic expansion template for this item; generated output labeled GENERATED, append-only.",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/knowledge-libraries/generator.html",
+   "source": "independent generator database"
+  },
+  {
+   "id": "GEN-TPL-FIRST-IPHONE-RELEASED-2007-",
+   "title": "Generator template: First iPhone Released (2007)",
+   "category": "Timeline & History",
+   "summary": "Deterministic expansion template for this item; generated output labeled GENERATED, append-only.",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/knowledge-libraries/generator.html",
+   "source": "independent generator database"
+  },
+  {
+   "id": "GEN-TPL-PARIS-AGREEMENT-2015-",
+   "title": "Generator template: Paris Agreement (2015)",
+   "category": "Timeline & History",
+   "summary": "Deterministic expansion template for this item; generated output labeled GENERATED, append-only.",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/knowledge-libraries/generator.html",
+   "source": "independent generator database"
+  },
+  {
+   "id": "GEN-TPL-COVID-19-PANDEMIC-DECLARED-2020-",
+   "title": "Generator template: COVID-19 Pandemic Declared (2020)",
+   "category": "Timeline & History",
+   "summary": "Deterministic expansion template for this item; generated output labeled GENERATED, append-only.",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/knowledge-libraries/generator.html",
+   "source": "independent generator database"
+  },
+  {
+   "id": "GEN-TPL-METRE-M-",
+   "title": "Generator template: Metre (m)",
+   "category": "Units",
+   "summary": "Deterministic expansion template for this item; generated output labeled GENERATED, append-only.",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/knowledge-libraries/generator.html",
+   "source": "independent generator database"
+  },
+  {
+   "id": "GEN-TPL-KILOGRAM-KG-",
+   "title": "Generator template: Kilogram (kg)",
+   "category": "Units",
+   "summary": "Deterministic expansion template for this item; generated output labeled GENERATED, append-only.",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/knowledge-libraries/generator.html",
+   "source": "independent generator database"
+  },
+  {
+   "id": "GEN-TPL-SECOND-S-",
+   "title": "Generator template: Second (s)",
+   "category": "Units",
+   "summary": "Deterministic expansion template for this item; generated output labeled GENERATED, append-only.",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/knowledge-libraries/generator.html",
+   "source": "independent generator database"
+  },
+  {
+   "id": "GEN-TPL-AMPERE-A-",
+   "title": "Generator template: Ampere (A)",
+   "category": "Units",
+   "summary": "Deterministic expansion template for this item; generated output labeled GENERATED, append-only.",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/knowledge-libraries/generator.html",
+   "source": "independent generator database"
+  },
+  {
+   "id": "GEN-TPL-KELVIN-K-",
+   "title": "Generator template: Kelvin (K)",
+   "category": "Units",
+   "summary": "Deterministic expansion template for this item; generated output labeled GENERATED, append-only.",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/knowledge-libraries/generator.html",
+   "source": "independent generator database"
+  },
+  {
+   "id": "GEN-TPL-MOLE-MOL-",
+   "title": "Generator template: Mole (mol)",
+   "category": "Units",
+   "summary": "Deterministic expansion template for this item; generated output labeled GENERATED, append-only.",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/knowledge-libraries/generator.html",
+   "source": "independent generator database"
+  },
+  {
+   "id": "GEN-TPL-CANDELA-CD-",
+   "title": "Generator template: Candela (cd)",
+   "category": "Units",
+   "summary": "Deterministic expansion template for this item; generated output labeled GENERATED, append-only.",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/knowledge-libraries/generator.html",
+   "source": "independent generator database"
+  },
+  {
+   "id": "GEN-TPL-HERTZ-HZ-",
+   "title": "Generator template: Hertz (Hz)",
+   "category": "Units",
+   "summary": "Deterministic expansion template for this item; generated output labeled GENERATED, append-only.",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/knowledge-libraries/generator.html",
+   "source": "independent generator database"
+  },
+  {
+   "id": "GEN-TPL-NEWTON-N-",
+   "title": "Generator template: Newton (N)",
+   "category": "Units",
+   "summary": "Deterministic expansion template for this item; generated output labeled GENERATED, append-only.",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/knowledge-libraries/generator.html",
+   "source": "independent generator database"
+  },
+  {
+   "id": "GEN-TPL-JOULE-J-",
+   "title": "Generator template: Joule (J)",
+   "category": "Units",
+   "summary": "Deterministic expansion template for this item; generated output labeled GENERATED, append-only.",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/knowledge-libraries/generator.html",
+   "source": "independent generator database"
+  },
+  {
+   "id": "GEN-TPL-WATT-W-",
+   "title": "Generator template: Watt (W)",
+   "category": "Units",
+   "summary": "Deterministic expansion template for this item; generated output labeled GENERATED, append-only.",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/knowledge-libraries/generator.html",
+   "source": "independent generator database"
+  },
+  {
+   "id": "GEN-TPL-PASCAL-PA-",
+   "title": "Generator template: Pascal (Pa)",
+   "category": "Units",
+   "summary": "Deterministic expansion template for this item; generated output labeled GENERATED, append-only.",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/knowledge-libraries/generator.html",
+   "source": "independent generator database"
+  },
+  {
+   "id": "GEN-TPL-VOLT-V-",
+   "title": "Generator template: Volt (V)",
+   "category": "Units",
+   "summary": "Deterministic expansion template for this item; generated output labeled GENERATED, append-only.",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/knowledge-libraries/generator.html",
+   "source": "independent generator database"
+  },
+  {
+   "id": "GEN-TPL-OHM",
+   "title": "Generator template: Ohm",
+   "category": "Units",
+   "summary": "Deterministic expansion template for this item; generated output labeled GENERATED, append-only.",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/knowledge-libraries/generator.html",
+   "source": "independent generator database"
+  },
+  {
+   "id": "GEN-TPL-LITRE-L-",
+   "title": "Generator template: Litre (L)",
+   "category": "Units",
+   "summary": "Deterministic expansion template for this item; generated output labeled GENERATED, append-only.",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/knowledge-libraries/generator.html",
+   "source": "independent generator database"
+  },
+  {
+   "id": "GEN-TPL-BYTE-B-",
+   "title": "Generator template: Byte (B)",
+   "category": "Units",
+   "summary": "Deterministic expansion template for this item; generated output labeled GENERATED, append-only.",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/knowledge-libraries/generator.html",
+   "source": "independent generator database"
+  }
+ ]
+}

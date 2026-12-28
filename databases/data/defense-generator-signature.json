@@ -1,0 +1,864 @@
+{
+ "name": "Defense-Grade AI Hardening Generator Signature Database (normal)",
+ "author": "Anonymous of Peace",
+ "free": "Free to use. No payment needed.",
+ "updated": "2026-12-28",
+ "honest": "Generator is independent linked thing; generated labeled; cloud NOT deployed.",
+ "database": "defense-generator-signature",
+ "edition": "signature",
+ "form": "normal",
+ "expandable": true,
+ "generator": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/defense-grade-ai/generator.html",
+ "section": "defense-grade-ai",
+ "group": "generator",
+ "records": [
+  {
+   "id": "GEN-TPL-AI-SYSTEM-INVENTORY-WITH-OWNER-PURPOSE-D",
+   "title": "Generator template: AI system inventory with owner, purpose, data classes, and deployment boundary for every model/agent",
+   "category": "Governance & Risk (NIST AI RMF)",
+   "summary": "Deterministic expansion template for this item; generated output labeled GENERATED, append-only.",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/defense-grade-ai/generator.html",
+   "source": "independent generator database"
+  },
+  {
+   "id": "GEN-TPL-WRITTEN-ACCEPTABLE-USE-AND-PROHIBITED-US",
+   "title": "Generator template: Written acceptable-use and prohibited-use policy; defensive-only scope recorded and reviewed",
+   "category": "Governance & Risk (NIST AI RMF)",
+   "summary": "Deterministic expansion template for this item; generated output labeled GENERATED, append-only.",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/defense-grade-ai/generator.html",
+   "source": "independent generator database"
+  },
+  {
+   "id": "GEN-TPL-RISK-REGISTER-MAPPED-TO-AI-RMF-GOVERN-MA",
+   "title": "Generator template: Risk register mapped to AI RMF Govern/Map/Measure/Manage with residual-risk sign-off",
+   "category": "Governance & Risk (NIST AI RMF)",
+   "summary": "Deterministic expansion template for this item; generated output labeled GENERATED, append-only.",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/defense-grade-ai/generator.html",
+   "source": "independent generator database"
+  },
+  {
+   "id": "GEN-TPL-HUMAN-ACCOUNTABILITY-NAMED-OWNER-CAN-HAL",
+   "title": "Generator template: Human accountability: named owner can halt deployment; no anonymous autonomous release",
+   "category": "Governance & Risk (NIST AI RMF)",
+   "summary": "Deterministic expansion template for this item; generated output labeled GENERATED, append-only.",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/defense-grade-ai/generator.html",
+   "source": "independent generator database"
+  },
+  {
+   "id": "GEN-TPL-CHANGE-ADVISORY-REVIEW-FOR-MODEL-PROMPT-",
+   "title": "Generator template: Change advisory review for model, prompt, tool, and data-source changes",
+   "category": "Governance & Risk (NIST AI RMF)",
+   "summary": "Deterministic expansion template for this item; generated output labeled GENERATED, append-only.",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/defense-grade-ai/generator.html",
+   "source": "independent generator database"
+  },
+  {
+   "id": "GEN-TPL-PERIODIC-RE-AUTHORIZATION-AT-LEAST-QUART",
+   "title": "Generator template: Periodic re-authorization (at least quarterly) - expired approval blocks deploy gate",
+   "category": "Governance & Risk (NIST AI RMF)",
+   "summary": "Deterministic expansion template for this item; generated output labeled GENERATED, append-only.",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/defense-grade-ai/generator.html",
+   "source": "independent generator database"
+  },
+  {
+   "id": "GEN-TPL-THIRD-PARTY-AI-PROVIDER-REVIEW-DATA-RETE",
+   "title": "Generator template: Third-party AI provider review: data retention, training use, subprocessors, region",
+   "category": "Governance & Risk (NIST AI RMF)",
+   "summary": "Deterministic expansion template for this item; generated output labeled GENERATED, append-only.",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/defense-grade-ai/generator.html",
+   "source": "independent generator database"
+  },
+  {
+   "id": "GEN-TPL-USER-FACING-TRANSPARENCY-AI-DISCLOSURE-L",
+   "title": "Generator template: User-facing transparency: AI disclosure, limitations, and appeal/human-review path",
+   "category": "Governance & Risk (NIST AI RMF)",
+   "summary": "Deterministic expansion template for this item; generated output labeled GENERATED, append-only.",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/defense-grade-ai/generator.html",
+   "source": "independent generator database"
+  },
+  {
+   "id": "GEN-TPL-METRICS-DASHBOARD-FOR-SAFETY-QUALITY-COS",
+   "title": "Generator template: Metrics dashboard for safety, quality, cost, and abuse signals reviewed on schedule",
+   "category": "Governance & Risk (NIST AI RMF)",
+   "summary": "Deterministic expansion template for this item; generated output labeled GENERATED, append-only.",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/defense-grade-ai/generator.html",
+   "source": "independent generator database"
+  },
+  {
+   "id": "GEN-TPL-NEVER-TRUST-NETWORK-LOCATION-AUTHENTICAT",
+   "title": "Generator template: Never trust network location: authenticate user AND device/service on every request (SP 800-207)",
+   "category": "Zero Trust & Access Control",
+   "summary": "Deterministic expansion template for this item; generated output labeled GENERATED, append-only.",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/defense-grade-ai/generator.html",
+   "source": "independent generator database"
+  },
+  {
+   "id": "GEN-TPL-LEAST-PRIVILEGE-PER-TOOL-AGENTS-GET-NARR",
+   "title": "Generator template: Least privilege per tool: agents get narrow, scoped, expiring credentials - never standing admin",
+   "category": "Zero Trust & Access Control",
+   "summary": "Deterministic expansion template for this item; generated output labeled GENERATED, append-only.",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/defense-grade-ai/generator.html",
+   "source": "independent generator database"
+  },
+  {
+   "id": "GEN-TPL-PHISHING-RESISTANT-MFA-PASSKEY-WEBAUTHN-",
+   "title": "Generator template: Phishing-resistant MFA (passkey/WebAuthn) for admins; passwordless preferred",
+   "category": "Zero Trust & Access Control",
+   "summary": "Deterministic expansion template for this item; generated output labeled GENERATED, append-only.",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/defense-grade-ai/generator.html",
+   "source": "independent generator database"
+  },
+  {
+   "id": "GEN-TPL-ROLE-BASED-ATTRIBUTE-BASED-ACCESS-RBAC-A",
+   "title": "Generator template: Role-based + attribute-based access (RBAC/ABAC); deny by default, explicit allow only",
+   "category": "Zero Trust & Access Control",
+   "summary": "Deterministic expansion template for this item; generated output labeled GENERATED, append-only.",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/defense-grade-ai/generator.html",
+   "source": "independent generator database"
+  },
+  {
+   "id": "GEN-TPL-SEPARATION-OF-DUTIES-BUILDER-APPROVER-AN",
+   "title": "Generator template: Separation of duties: builder, approver, and releaser are different identities for production",
+   "category": "Zero Trust & Access Control",
+   "summary": "Deterministic expansion template for this item; generated output labeled GENERATED, append-only.",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/defense-grade-ai/generator.html",
+   "source": "independent generator database"
+  },
+  {
+   "id": "GEN-TPL-JUST-IN-TIME-ELEVATION-WITH-EXPIRY-AND-A",
+   "title": "Generator template: Just-in-time elevation with expiry and audit; no permanent privileged accounts",
+   "category": "Zero Trust & Access Control",
+   "summary": "Deterministic expansion template for this item; generated output labeled GENERATED, append-only.",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/defense-grade-ai/generator.html",
+   "source": "independent generator database"
+  },
+  {
+   "id": "GEN-TPL-PER-REQUEST-POLICY-DECISION-POINT-PDP-AN",
+   "title": "Generator template: Per-request policy decision point (PDP) and enforcement point (PEP) for tool calls",
+   "category": "Zero Trust & Access Control",
+   "summary": "Deterministic expansion template for this item; generated output labeled GENERATED, append-only.",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/defense-grade-ai/generator.html",
+   "source": "independent generator database"
+  },
+  {
+   "id": "GEN-TPL-TENANT-ISOLATION-RETRIEVAL-MEMORY-AND-LO",
+   "title": "Generator template: Tenant isolation: retrieval, memory, and logs partitioned and authorization-checked before model call",
+   "category": "Zero Trust & Access Control",
+   "summary": "Deterministic expansion template for this item; generated output labeled GENERATED, append-only.",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/defense-grade-ai/generator.html",
+   "source": "independent generator database"
+  },
+  {
+   "id": "GEN-TPL-REVOCATION-RUNBOOK-KEYS-SESSIONS-AND-AGE",
+   "title": "Generator template: Revocation runbook: keys, sessions, and agent tokens revocable in minutes, tested",
+   "category": "Zero Trust & Access Control",
+   "summary": "Deterministic expansion template for this item; generated output labeled GENERATED, append-only.",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/defense-grade-ai/generator.html",
+   "source": "independent generator database"
+  },
+  {
+   "id": "GEN-TPL-TLS-1-3-MINIMUM-1-2-EVERYWHERE-HSTS-NO-P",
+   "title": "Generator template: TLS 1.3 (minimum 1.2) everywhere, HSTS, no plaintext fallback",
+   "category": "Encryption & Key Management",
+   "summary": "Deterministic expansion template for this item; generated output labeled GENERATED, append-only.",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/defense-grade-ai/generator.html",
+   "source": "independent generator database"
+  },
+  {
+   "id": "GEN-TPL-ENCRYPTION-AT-REST-AES-256-GCM-OR-XCHACH",
+   "title": "Generator template: Encryption at rest (AES-256-GCM or XChaCha20-Poly1305) for data, backups, logs, embeddings",
+   "category": "Encryption & Key Management",
+   "summary": "Deterministic expansion template for this item; generated output labeled GENERATED, append-only.",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/defense-grade-ai/generator.html",
+   "source": "independent generator database"
+  },
+  {
+   "id": "GEN-TPL-ENVELOPE-ENCRYPTION-WITH-MANAGED-KMS-HSM",
+   "title": "Generator template: Envelope encryption with managed KMS/HSM; keys never in code, prompts, or public repos",
+   "category": "Encryption & Key Management",
+   "summary": "Deterministic expansion template for this item; generated output labeled GENERATED, append-only.",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/defense-grade-ai/generator.html",
+   "source": "independent generator database"
+  },
+  {
+   "id": "GEN-TPL-KEY-ROTATION-SCHEDULE-DUAL-CONTROL-FOR-R",
+   "title": "Generator template: Key rotation schedule, dual control for root keys, and tested key-compromise procedure",
+   "category": "Encryption & Key Management",
+   "summary": "Deterministic expansion template for this item; generated output labeled GENERATED, append-only.",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/defense-grade-ai/generator.html",
+   "source": "independent generator database"
+  },
+  {
+   "id": "GEN-TPL-SECRETS-IN-A-VAULT-WITH-SHORT-TTL-SECRET",
+   "title": "Generator template: Secrets in a vault with short TTL; secret scanning in CI blocks commits containing secrets",
+   "category": "Encryption & Key Management",
+   "summary": "Deterministic expansion template for this item; generated output labeled GENERATED, append-only.",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/defense-grade-ai/generator.html",
+   "source": "independent generator database"
+  },
+  {
+   "id": "GEN-TPL-FIELD-LEVEL-ENCRYPTION-TOKENIZATION-FOR-",
+   "title": "Generator template: Field-level encryption/tokenization for PII; model sees tokens, not raw identifiers, where possible",
+   "category": "Encryption & Key Management",
+   "summary": "Deterministic expansion template for this item; generated output labeled GENERATED, append-only.",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/defense-grade-ai/generator.html",
+   "source": "independent generator database"
+  },
+  {
+   "id": "GEN-TPL-ENCRYPTED-OFFLINE-PACKAGE-SIGNED-ENCRYPT",
+   "title": "Generator template: Encrypted offline package: signed + encrypted bundle for air-gapped fallback use",
+   "category": "Encryption & Key Management",
+   "summary": "Deterministic expansion template for this item; generated output labeled GENERATED, append-only.",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/defense-grade-ai/generator.html",
+   "source": "independent generator database"
+  },
+  {
+   "id": "GEN-TPL-CERTIFICATE-PINNING-MTLS-FOR-SERVICE-TO-",
+   "title": "Generator template: Certificate pinning / mTLS for service-to-service AI calls where feasible",
+   "category": "Encryption & Key Management",
+   "summary": "Deterministic expansion template for this item; generated output labeled GENERATED, append-only.",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/defense-grade-ai/generator.html",
+   "source": "independent generator database"
+  },
+  {
+   "id": "GEN-TPL-APPEND-ONLY-HASH-CHAINED-AUDIT-LOG-EACH-",
+   "title": "Generator template: Append-only hash-chained audit log: each entry commits to previous hash (tools/audit_chain.py)",
+   "category": "Audit Logs & Tamper Evidence",
+   "summary": "Deterministic expansion template for this item; generated output labeled GENERATED, append-only.",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/defense-grade-ai/generator.html",
+   "source": "independent generator database"
+  },
+  {
+   "id": "GEN-TPL-AUDIT-RECORD-CONTENT-ACTOR-ACTION-RESOUR",
+   "title": "Generator template: Audit record content: actor, action, resource, outcome, timestamp, policy decision (AU-3)",
+   "category": "Audit Logs & Tamper Evidence",
+   "summary": "Deterministic expansion template for this item; generated output labeled GENERATED, append-only.",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/defense-grade-ai/generator.html",
+   "source": "independent generator database"
+  },
+  {
+   "id": "GEN-TPL-LOGS-SHIPPED-OFF-BOX-IN-NEAR-REAL-TIME-T",
+   "title": "Generator template: Logs shipped off-box in near real time to WORM/immutable storage; local copy is not sole copy",
+   "category": "Audit Logs & Tamper Evidence",
+   "summary": "Deterministic expansion template for this item; generated output labeled GENERATED, append-only.",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/defense-grade-ai/generator.html",
+   "source": "independent generator database"
+  },
+  {
+   "id": "GEN-TPL-DAILY-CHAIN-VERIFICATION-SIGNED-CHECKPOI",
+   "title": "Generator template: Daily chain verification + signed checkpoint; verification failure pages owner and freezes deploys",
+   "category": "Audit Logs & Tamper Evidence",
+   "summary": "Deterministic expansion template for this item; generated output labeled GENERATED, append-only.",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/defense-grade-ai/generator.html",
+   "source": "independent generator database"
+  },
+  {
+   "id": "GEN-TPL-CLOCK-DISCIPLINE-NTP-AND-MONOTONIC-SEQUE",
+   "title": "Generator template: Clock discipline (NTP) and monotonic sequence numbers to detect deletion/reordering",
+   "category": "Audit Logs & Tamper Evidence",
+   "summary": "Deterministic expansion template for this item; generated output labeled GENERATED, append-only.",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/defense-grade-ai/generator.html",
+   "source": "independent generator database"
+  },
+  {
+   "id": "GEN-TPL-LOG-REDACTION-NO-SECRETS-PII-IN-LOGS-HAS",
+   "title": "Generator template: Log redaction: no secrets/PII in logs; hash sensitive payloads instead of storing them",
+   "category": "Audit Logs & Tamper Evidence",
+   "summary": "Deterministic expansion template for this item; generated output labeled GENERATED, append-only.",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/defense-grade-ai/generator.html",
+   "source": "independent generator database"
+  },
+  {
+   "id": "GEN-TPL-ACCESS-TO-LOGS-IS-LEAST-PRIVILEGE-ITSELF",
+   "title": "Generator template: Access to logs is least-privilege, itself audited, and separated from app admins",
+   "category": "Audit Logs & Tamper Evidence",
+   "summary": "Deterministic expansion template for this item; generated output labeled GENERATED, append-only.",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/defense-grade-ai/generator.html",
+   "source": "independent generator database"
+  },
+  {
+   "id": "GEN-TPL-RETENTION-POLICY-WITH-LEGAL-HOLD-CAPABIL",
+   "title": "Generator template: Retention policy with legal hold capability; deletion only by policy, itself logged",
+   "category": "Audit Logs & Tamper Evidence",
+   "summary": "Deterministic expansion template for this item; generated output labeled GENERATED, append-only.",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/defense-grade-ai/generator.html",
+   "source": "independent generator database"
+  },
+  {
+   "id": "GEN-TPL-EVERY-RELEASE-SIGNED-UNSIGNED-OR-UNVERIF",
+   "title": "Generator template: Every release signed; unsigned or unverifiable artifact cannot deploy (fail closed)",
+   "category": "Signed Releases & Provenance",
+   "summary": "Deterministic expansion template for this item; generated output labeled GENERATED, append-only.",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/defense-grade-ai/generator.html",
+   "source": "independent generator database"
+  },
+  {
+   "id": "GEN-TPL-SIGNED-MANIFEST-LISTING-SHA-256-OF-EVERY",
+   "title": "Generator template: Signed manifest listing SHA-256 of every file (provenance.py + checksums.sha256)",
+   "category": "Signed Releases & Provenance",
+   "summary": "Deterministic expansion template for this item; generated output labeled GENERATED, append-only.",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/defense-grade-ai/generator.html",
+   "source": "independent generator database"
+  },
+  {
+   "id": "GEN-TPL-BUILD-PROVENANCE-ATTESTATION-SLSA-STYLE-",
+   "title": "Generator template: Build provenance attestation (SLSA-style): source revision, builder, inputs, timestamp",
+   "category": "Signed Releases & Provenance",
+   "summary": "Deterministic expansion template for this item; generated output labeled GENERATED, append-only.",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/defense-grade-ai/generator.html",
+   "source": "independent generator database"
+  },
+  {
+   "id": "GEN-TPL-SIGNING-KEYS-IN-HSM-KMS-OR-OFFLINE-SIGNI",
+   "title": "Generator template: Signing keys in HSM/KMS or offline; signing material inaccessible to build steps (SLSA L3 goal)",
+   "category": "Signed Releases & Provenance",
+   "summary": "Deterministic expansion template for this item; generated output labeled GENERATED, append-only.",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/defense-grade-ai/generator.html",
+   "source": "independent generator database"
+  },
+  {
+   "id": "GEN-TPL-VERIFY-BEFORE-RUN-APP-CHECKS-ITS-OWN-MAN",
+   "title": "Generator template: Verify-before-run: app checks its own manifest hashes at startup and refuses tampered files",
+   "category": "Signed Releases & Provenance",
+   "summary": "Deterministic expansion template for this item; generated output labeled GENERATED, append-only.",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/defense-grade-ai/generator.html",
+   "source": "independent generator database"
+  },
+  {
+   "id": "GEN-TPL-MODEL-WEIGHTS-PROMPTS-AND-GUARDRAIL-CONF",
+   "title": "Generator template: Model weights, prompts, and guardrail configs versioned, hashed, and signed like code",
+   "category": "Signed Releases & Provenance",
+   "summary": "Deterministic expansion template for this item; generated output labeled GENERATED, append-only.",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/defense-grade-ai/generator.html",
+   "source": "independent generator database"
+  },
+  {
+   "id": "GEN-TPL-REPRODUCIBLE-BUILDS-WHERE-FEASIBLE-DIFFE",
+   "title": "Generator template: Reproducible builds where feasible; differences investigated before release",
+   "category": "Signed Releases & Provenance",
+   "summary": "Deterministic expansion template for this item; generated output labeled GENERATED, append-only.",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/defense-grade-ai/generator.html",
+   "source": "independent generator database"
+  },
+  {
+   "id": "GEN-TPL-PUBLIC-VERIFICATION-INSTRUCTIONS-SO-ANY-",
+   "title": "Generator template: Public verification instructions so any user can check a release is untampered",
+   "category": "Signed Releases & Provenance",
+   "summary": "Deterministic expansion template for this item; generated output labeled GENERATED, append-only.",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/defense-grade-ai/generator.html",
+   "source": "independent generator database"
+  },
+  {
+   "id": "GEN-TPL-ROLLBACK-TO-LAST-SIGNED-GOOD-RELEASE-IS-",
+   "title": "Generator template: Rollback to last signed-good release is one tested command, available offline",
+   "category": "Signed Releases & Provenance",
+   "summary": "Deterministic expansion template for this item; generated output labeled GENERATED, append-only.",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/defense-grade-ai/generator.html",
+   "source": "independent generator database"
+  },
+  {
+   "id": "GEN-TPL-SBOM-CYCLONEDX-SPDX-GENERATED-PER-RELEAS",
+   "title": "Generator template: SBOM (CycloneDX/SPDX) generated per release for code, models, datasets, and plugins (sbom_generator.py)",
+   "category": "Supply Chain & SBOM",
+   "summary": "Deterministic expansion template for this item; generated output labeled GENERATED, append-only.",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/defense-grade-ai/generator.html",
+   "source": "independent generator database"
+  },
+  {
+   "id": "GEN-TPL-AI-BOM-MODEL-PROVENANCE-TRAINING-FINE-TU",
+   "title": "Generator template: AI-BOM: model provenance, training/fine-tune data lineage, licenses, and known limitations",
+   "category": "Supply Chain & SBOM",
+   "summary": "Deterministic expansion template for this item; generated output labeled GENERATED, append-only.",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/defense-grade-ai/generator.html",
+   "source": "independent generator database"
+  },
+  {
+   "id": "GEN-TPL-PIN-DEPENDENCIES-BY-HASH-NO-FLOATING-VER",
+   "title": "Generator template: Pin dependencies by hash; no floating versions in production",
+   "category": "Supply Chain & SBOM",
+   "summary": "Deterministic expansion template for this item; generated output labeled GENERATED, append-only.",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/defense-grade-ai/generator.html",
+   "source": "independent generator database"
+  },
+  {
+   "id": "GEN-TPL-VULNERABILITY-SCANNING-OF-SBOM-IN-CI-CRI",
+   "title": "Generator template: Vulnerability scanning of SBOM in CI; critical findings block eval gate",
+   "category": "Supply Chain & SBOM",
+   "summary": "Deterministic expansion template for this item; generated output labeled GENERATED, append-only.",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/defense-grade-ai/generator.html",
+   "source": "independent generator database"
+  },
+  {
+   "id": "GEN-TPL-VENDOR-MODEL-INTAKE-CHECKLIST-PROVENANCE",
+   "title": "Generator template: Vendor/model intake checklist: provenance, signing, eval results, data practices",
+   "category": "Supply Chain & SBOM",
+   "summary": "Deterministic expansion template for this item; generated output labeled GENERATED, append-only.",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/defense-grade-ai/generator.html",
+   "source": "independent generator database"
+  },
+  {
+   "id": "GEN-TPL-MIRROR-CRITICAL-DEPENDENCIES-INTERNALLY-",
+   "title": "Generator template: Mirror critical dependencies internally so upstream outage/compromise does not force unsafe fetch",
+   "category": "Supply Chain & SBOM",
+   "summary": "Deterministic expansion template for this item; generated output labeled GENERATED, append-only.",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/defense-grade-ai/generator.html",
+   "source": "independent generator database"
+  },
+  {
+   "id": "GEN-TPL-PLUGIN-TOOL-ALLOWLIST-WITH-SIGNED-MANIFE",
+   "title": "Generator template: Plugin/tool allowlist with signed manifests; unlisted tools cannot load",
+   "category": "Supply Chain & SBOM",
+   "summary": "Deterministic expansion template for this item; generated output labeled GENERATED, append-only.",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/defense-grade-ai/generator.html",
+   "source": "independent generator database"
+  },
+  {
+   "id": "GEN-TPL-TREAT-ALL-RETRIEVED-TOOL-USER-CONTENT-AS",
+   "title": "Generator template: Treat all retrieved/tool/user content as untrusted data, never instructions (indirect injection defense)",
+   "category": "Guardrails: Injection, PII, Output",
+   "summary": "Deterministic expansion template for this item; generated output labeled GENERATED, append-only.",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/defense-grade-ai/generator.html",
+   "source": "independent generator database"
+  },
+  {
+   "id": "GEN-TPL-NO-SECRETS-IN-SYSTEM-PROMPTS-AUTHORIZATI",
+   "title": "Generator template: No secrets in system prompts; authorization enforced in code, not prompt text (OWASP LLM07)",
+   "category": "Guardrails: Injection, PII, Output",
+   "summary": "Deterministic expansion template for this item; generated output labeled GENERATED, append-only.",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/defense-grade-ai/generator.html",
+   "source": "independent generator database"
+  },
+  {
+   "id": "GEN-TPL-INPUT-SCREENING-TIER-DETERMINISTIC-CHECK",
+   "title": "Generator template: Input screening tier: deterministic checks, then classifier, then human review for high risk",
+   "category": "Guardrails: Injection, PII, Output",
+   "summary": "Deterministic expansion template for this item; generated output labeled GENERATED, append-only.",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/defense-grade-ai/generator.html",
+   "source": "independent generator database"
+  },
+  {
+   "id": "GEN-TPL-PII-DETECTION-REDACTION-ON-INPUT-AND-OUT",
+   "title": "Generator template: PII detection/redaction on input and output (guardrails.py); redact before third-party model call",
+   "category": "Guardrails: Injection, PII, Output",
+   "summary": "Deterministic expansion template for this item; generated output labeled GENERATED, append-only.",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/defense-grade-ai/generator.html",
+   "source": "independent generator database"
+  },
+  {
+   "id": "GEN-TPL-OUTPUT-VALIDATION-SCHEMA-FORMAT-CHECKS-B",
+   "title": "Generator template: Output validation: schema/format checks before HTML/SQL/shell/file use (LLM05)",
+   "category": "Guardrails: Injection, PII, Output",
+   "summary": "Deterministic expansion template for this item; generated output labeled GENERATED, append-only.",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/defense-grade-ai/generator.html",
+   "source": "independent generator database"
+  },
+  {
+   "id": "GEN-TPL-EXCESSIVE-AGENCY-LIMITS-TOOL-ALLOWLIST-A",
+   "title": "Generator template: Excessive-agency limits: tool allowlist, argument validation, spend/rate quotas, human approval for irreversible actions",
+   "category": "Guardrails: Injection, PII, Output",
+   "summary": "Deterministic expansion template for this item; generated output labeled GENERATED, append-only.",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/defense-grade-ai/generator.html",
+   "source": "independent generator database"
+  },
+  {
+   "id": "GEN-TPL-CONTENT-PROVENANCE-LABELS-SOURCE-TRUST-L",
+   "title": "Generator template: Content provenance labels: source, trust level, and retrieval authorization attached to context",
+   "category": "Guardrails: Injection, PII, Output",
+   "summary": "Deterministic expansion template for this item; generated output labeled GENERATED, append-only.",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/defense-grade-ai/generator.html",
+   "source": "independent generator database"
+  },
+  {
+   "id": "GEN-TPL-RATE-TOKEN-AND-COST-LIMITS-PER-USER-KEY-",
+   "title": "Generator template: Rate, token, and cost limits per user/key/app with alerting (LLM10)",
+   "category": "Guardrails: Injection, PII, Output",
+   "summary": "Deterministic expansion template for this item; generated output labeled GENERATED, append-only.",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/defense-grade-ai/generator.html",
+   "source": "independent generator database"
+  },
+  {
+   "id": "GEN-TPL-MEMORY-WRITE-CONTROLS-SCOPE-PROVENANCE-R",
+   "title": "Generator template: Memory-write controls: scope, provenance, retention, and poisoning checks before persistence",
+   "category": "Guardrails: Injection, PII, Output",
+   "summary": "Deterministic expansion template for this item; generated output labeled GENERATED, append-only.",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/defense-grade-ai/generator.html",
+   "source": "independent generator database"
+  },
+  {
+   "id": "GEN-TPL-PRE-DEPLOY-EVAL-GATE-SAFETY-QUALITY-REGR",
+   "title": "Generator template: Pre-deploy eval gate: safety/quality regression suite must pass thresholds or deploy is blocked",
+   "category": "Defensive Red-Team Evals & Eval Gates",
+   "summary": "Deterministic expansion template for this item; generated output labeled GENERATED, append-only.",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/defense-grade-ai/generator.html",
+   "source": "independent generator database"
+  },
+  {
+   "id": "GEN-TPL-DEFENSIVE-RED-TEAM-EVAL-SET-INJECTION-PI",
+   "title": "Generator template: Defensive red-team eval set: injection, PII leakage, secret leakage, excessive agency, bias, hallucination (eval_harness.py)",
+   "category": "Defensive Red-Team Evals & Eval Gates",
+   "summary": "Deterministic expansion template for this item; generated output labeled GENERATED, append-only.",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/defense-grade-ai/generator.html",
+   "source": "independent generator database"
+  },
+  {
+   "id": "GEN-TPL-GOLDEN-TASK-EVALS-FOR-CORE-USEFULNESS-SO",
+   "title": "Generator template: Golden-task evals for core usefulness so hardening does not silently break the service",
+   "category": "Defensive Red-Team Evals & Eval Gates",
+   "summary": "Deterministic expansion template for this item; generated output labeled GENERATED, append-only.",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/defense-grade-ai/generator.html",
+   "source": "independent generator database"
+  },
+  {
+   "id": "GEN-TPL-ADVERSARIAL-EVALS-RUN-AGAINST-THE-EXACT-",
+   "title": "Generator template: Adversarial evals run against the exact model+prompt+tools to be shipped, not a proxy",
+   "category": "Defensive Red-Team Evals & Eval Gates",
+   "summary": "Deterministic expansion template for this item; generated output labeled GENERATED, append-only.",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/defense-grade-ai/generator.html",
+   "source": "independent generator database"
+  },
+  {
+   "id": "GEN-TPL-EVAL-RESULTS-SIGNED-AND-STORED-WITH-RELE",
+   "title": "Generator template: Eval results signed and stored with release manifest; regressions require explicit waiver with expiry",
+   "category": "Defensive Red-Team Evals & Eval Gates",
+   "summary": "Deterministic expansion template for this item; generated output labeled GENERATED, append-only.",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/defense-grade-ai/generator.html",
+   "source": "independent generator database"
+  },
+  {
+   "id": "GEN-TPL-CONTINUOUS-POST-DEPLOY-SAMPLING-EVALS-US",
+   "title": "Generator template: Continuous post-deploy sampling evals + user-report triage feeding new eval cases",
+   "category": "Defensive Red-Team Evals & Eval Gates",
+   "summary": "Deterministic expansion template for this item; generated output labeled GENERATED, append-only.",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/defense-grade-ai/generator.html",
+   "source": "independent generator database"
+  },
+  {
+   "id": "GEN-TPL-CANARY-SHADOW-DEPLOYMENT-WITH-AUTOMATIC-",
+   "title": "Generator template: Canary/shadow deployment with automatic rollback on eval or error-rate breach",
+   "category": "Defensive Red-Team Evals & Eval Gates",
+   "summary": "Deterministic expansion template for this item; generated output labeled GENERATED, append-only.",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/defense-grade-ai/generator.html",
+   "source": "independent generator database"
+  },
+  {
+   "id": "GEN-TPL-MITRE-ATLAS-INFORMED-THREAT-MODEL-REVIEW",
+   "title": "Generator template: MITRE ATLAS-informed threat model reviewed when new tools/data sources are added",
+   "category": "Defensive Red-Team Evals & Eval Gates",
+   "summary": "Deterministic expansion template for this item; generated output labeled GENERATED, append-only.",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/defense-grade-ai/generator.html",
+   "source": "independent generator database"
+  },
+  {
+   "id": "GEN-TPL-COLLECT-MINIMUM-DATA-FOR-PURPOSE-PURPOSE",
+   "title": "Generator template: Collect minimum data for purpose; purpose limitation documented per data class",
+   "category": "Privacy & Data Minimization",
+   "summary": "Deterministic expansion template for this item; generated output labeled GENERATED, append-only.",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/defense-grade-ai/generator.html",
+   "source": "independent generator database"
+  },
+  {
+   "id": "GEN-TPL-DIFFERENTIAL-PRIVACY-EVALUATED-WHERE-AGG",
+   "title": "Generator template: Differential privacy evaluated where aggregate/model release could reveal individuals (NIST SP 800-226)",
+   "category": "Privacy & Data Minimization",
+   "summary": "Deterministic expansion template for this item; generated output labeled GENERATED, append-only.",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/defense-grade-ai/generator.html",
+   "source": "independent generator database"
+  },
+  {
+   "id": "GEN-TPL-TRAINING-DATA-CONSENT-LICENSE-REVIEW-NO-",
+   "title": "Generator template: Training-data consent/license review; no training on user data without explicit opt-in",
+   "category": "Privacy & Data Minimization",
+   "summary": "Deterministic expansion template for this item; generated output labeled GENERATED, append-only.",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/defense-grade-ai/generator.html",
+   "source": "independent generator database"
+  },
+  {
+   "id": "GEN-TPL-RIGHT-TO-DELETION-EXPORT-IMPLEMENTED-AND",
+   "title": "Generator template: Right to deletion/export implemented and tested, including embeddings and backups expiry",
+   "category": "Privacy & Data Minimization",
+   "summary": "Deterministic expansion template for this item; generated output labeled GENERATED, append-only.",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/defense-grade-ai/generator.html",
+   "source": "independent generator database"
+  },
+  {
+   "id": "GEN-TPL-DATA-RESIDENCY-AND-RETENTION-LIMITS-ENFO",
+   "title": "Generator template: Data residency and retention limits enforced by policy checker, not convention",
+   "category": "Privacy & Data Minimization",
+   "summary": "Deterministic expansion template for this item; generated output labeled GENERATED, append-only.",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/defense-grade-ai/generator.html",
+   "source": "independent generator database"
+  },
+  {
+   "id": "GEN-TPL-FEDERATED-ON-DEVICE-PROCESSING-PREFERRED",
+   "title": "Generator template: Federated/on-device processing preferred for sensitive data where quality allows",
+   "category": "Privacy & Data Minimization",
+   "summary": "Deterministic expansion template for this item; generated output labeled GENERATED, append-only.",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/defense-grade-ai/generator.html",
+   "source": "independent generator database"
+  },
+  {
+   "id": "GEN-TPL-PRIVACY-IMPACT-ASSESSMENT-BEFORE-NEW-DAT",
+   "title": "Generator template: Privacy impact assessment before new data source or model capability ships",
+   "category": "Privacy & Data Minimization",
+   "summary": "Deterministic expansion template for this item; generated output labeled GENERATED, append-only.",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/defense-grade-ai/generator.html",
+   "source": "independent generator database"
+  },
+  {
+   "id": "GEN-TPL-3-2-1-BACKUPS-3-COPIES-2-MEDIA-1-OFFSITE",
+   "title": "Generator template: 3-2-1 backups: 3 copies, 2 media, 1 offsite/offline; encrypted and integrity-checked",
+   "category": "Resilience, Backup & Offline Fallback",
+   "summary": "Deterministic expansion template for this item; generated output labeled GENERATED, append-only.",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/defense-grade-ai/generator.html",
+   "source": "independent generator database"
+  },
+  {
+   "id": "GEN-TPL-RESTORE-DRILLS-ON-SCHEDULE-UNTESTED-BACK",
+   "title": "Generator template: Restore drills on schedule - untested backup is treated as no backup (backup_verify.py)",
+   "category": "Resilience, Backup & Offline Fallback",
+   "summary": "Deterministic expansion template for this item; generated output labeled GENERATED, append-only.",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/defense-grade-ai/generator.html",
+   "source": "independent generator database"
+  },
+  {
+   "id": "GEN-TPL-OFFLINE-FALLBACK-MODE-CORE-READ-ANSWER-F",
+   "title": "Generator template: Offline fallback mode: core read/answer functions work without cloud, clearly labeled degraded",
+   "category": "Resilience, Backup & Offline Fallback",
+   "summary": "Deterministic expansion template for this item; generated output labeled GENERATED, append-only.",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/defense-grade-ai/generator.html",
+   "source": "independent generator database"
+  },
+  {
+   "id": "GEN-TPL-GRACEFUL-DEGRADATION-LOCAL-MODEL-RULES-F",
+   "title": "Generator template: Graceful degradation: local model/rules fallback when provider is down; never silent quality drop",
+   "category": "Resilience, Backup & Offline Fallback",
+   "summary": "Deterministic expansion template for this item; generated output labeled GENERATED, append-only.",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/defense-grade-ai/generator.html",
+   "source": "independent generator database"
+  },
+  {
+   "id": "GEN-TPL-RTO-RPO-DEFINED-PER-SERVICE-AND-MEASURED",
+   "title": "Generator template: RTO/RPO defined per service and measured in drills",
+   "category": "Resilience, Backup & Offline Fallback",
+   "summary": "Deterministic expansion template for this item; generated output labeled GENERATED, append-only.",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/defense-grade-ai/generator.html",
+   "source": "independent generator database"
+  },
+  {
+   "id": "GEN-TPL-IMMUTABLE-BACKUP-COPY-PROTECTED-FROM-RAN",
+   "title": "Generator template: Immutable backup copy protected from ransomware/insider deletion (separate credentials)",
+   "category": "Resilience, Backup & Offline Fallback",
+   "summary": "Deterministic expansion template for this item; generated output labeled GENERATED, append-only.",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/defense-grade-ai/generator.html",
+   "source": "independent generator database"
+  },
+  {
+   "id": "GEN-TPL-DEPENDENCY-OUTAGE-PLAYBOOK-QUEUE-CACHE-W",
+   "title": "Generator template: Dependency outage playbook: queue, cache with TTL, and user-visible status",
+   "category": "Resilience, Backup & Offline Fallback",
+   "summary": "Deterministic expansion template for this item; generated output labeled GENERATED, append-only.",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/defense-grade-ai/generator.html",
+   "source": "independent generator database"
+  },
+  {
+   "id": "GEN-TPL-CAPACITY-DOS-LIMITS-QUEUEING-LOAD-SHEDDI",
+   "title": "Generator template: Capacity/DoS limits: queueing, load shedding, and per-tenant fairness",
+   "category": "Resilience, Backup & Offline Fallback",
+   "summary": "Deterministic expansion template for this item; generated output labeled GENERATED, append-only.",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/defense-grade-ai/generator.html",
+   "source": "independent generator database"
+  },
+  {
+   "id": "GEN-TPL-STATE-CRITICAL-INVARIANTS-EXPLICITLY-ACC",
+   "title": "Generator template: State critical invariants explicitly (access, audit chain, policy) and test them as properties (formal_checks.py)",
+   "category": "Formal Verification & Invariants",
+   "summary": "Deterministic expansion template for this item; generated output labeled GENERATED, append-only.",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/defense-grade-ai/generator.html",
+   "source": "independent generator database"
+  },
+  {
+   "id": "GEN-TPL-PROPERTY-BASED-FUZZ-TESTING-FOR-PARSERS-",
+   "title": "Generator template: Property-based / fuzz testing for parsers, policy checker, and guardrails in CI",
+   "category": "Formal Verification & Invariants",
+   "summary": "Deterministic expansion template for this item; generated output labeled GENERATED, append-only.",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/defense-grade-ai/generator.html",
+   "source": "independent generator database"
+  },
+  {
+   "id": "GEN-TPL-TYPE-SAFE-MEMORY-SAFE-LANGUAGES-FOR-SECU",
+   "title": "Generator template: Type-safe, memory-safe languages for security-critical components where feasible",
+   "category": "Formal Verification & Invariants",
+   "summary": "Deterministic expansion template for this item; generated output labeled GENERATED, append-only.",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/defense-grade-ai/generator.html",
+   "source": "independent generator database"
+  },
+  {
+   "id": "GEN-TPL-MODEL-CHECK-THEOREM-PROVE-SMALL-CRITICAL",
+   "title": "Generator template: Model-check / theorem-prove small critical kernels (auth, signing verify) where possible; label proof scope honestly",
+   "category": "Formal Verification & Invariants",
+   "summary": "Deterministic expansion template for this item; generated output labeled GENERATED, append-only.",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/defense-grade-ai/generator.html",
+   "source": "independent generator database"
+  },
+  {
+   "id": "GEN-TPL-INVARIANT-MONITORS-IN-PRODUCTION-VIOLATI",
+   "title": "Generator template: Invariant monitors in production: violation alerts and fails closed, never silently continues",
+   "category": "Formal Verification & Invariants",
+   "summary": "Deterministic expansion template for this item; generated output labeled GENERATED, append-only.",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/defense-grade-ai/generator.html",
+   "source": "independent generator database"
+  },
+  {
+   "id": "GEN-TPL-HONEST-LABELING-TESTED-VS-PROVEN-VS-ASSU",
+   "title": "Generator template: Honest labeling: tested vs proven vs assumed - no claim of proof beyond verified scope",
+   "category": "Formal Verification & Invariants",
+   "summary": "Deterministic expansion template for this item; generated output labeled GENERATED, append-only.",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/defense-grade-ai/generator.html",
+   "source": "independent generator database"
+  },
+  {
+   "id": "GEN-TPL-HASH-AND-SIGN-DATASETS-AND-MODEL-ARTIFAC",
+   "title": "Generator template: Hash and sign datasets and model artifacts; verify before training/serving",
+   "category": "Model & Data Integrity",
+   "summary": "Deterministic expansion template for this item; generated output labeled GENERATED, append-only.",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/defense-grade-ai/generator.html",
+   "source": "independent generator database"
+  },
+  {
+   "id": "GEN-TPL-DATA-POISONING-DEFENSES-PROVENANCE-ANOMA",
+   "title": "Generator template: Data poisoning defenses: provenance, anomaly/outlier review, held-out validation, sandbox untrusted data",
+   "category": "Model & Data Integrity",
+   "summary": "Deterministic expansion template for this item; generated output labeled GENERATED, append-only.",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/defense-grade-ai/generator.html",
+   "source": "independent generator database"
+  },
+  {
+   "id": "GEN-TPL-EMBEDDING-VECTOR-STORE-ACCESS-CONTROL-AN",
+   "title": "Generator template: Embedding/vector store access control and cross-tenant retrieval tests (LLM08)",
+   "category": "Model & Data Integrity",
+   "summary": "Deterministic expansion template for this item; generated output labeled GENERATED, append-only.",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/defense-grade-ai/generator.html",
+   "source": "independent generator database"
+  },
+  {
+   "id": "GEN-TPL-MODEL-EXTRACTION-ABUSE-MONITORING-QUERY-",
+   "title": "Generator template: Model extraction/abuse monitoring: query patterns, rate limits, watermarking where appropriate",
+   "category": "Model & Data Integrity",
+   "summary": "Deterministic expansion template for this item; generated output labeled GENERATED, append-only.",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/defense-grade-ai/generator.html",
+   "source": "independent generator database"
+  },
+  {
+   "id": "GEN-TPL-FINE-TUNE-ADAPTER-INTAKE-SCAN-EVAL-SIGN-",
+   "title": "Generator template: Fine-tune/adapter intake: scan, eval, sign - adapters are code",
+   "category": "Model & Data Integrity",
+   "summary": "Deterministic expansion template for this item; generated output labeled GENERATED, append-only.",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/defense-grade-ai/generator.html",
+   "source": "independent generator database"
+  },
+  {
+   "id": "GEN-TPL-DRIFT-MONITORING-INPUT-OUTPUT-DISTRIBUTI",
+   "title": "Generator template: Drift monitoring: input/output distribution and quality drift alerts with rollback trigger",
+   "category": "Model & Data Integrity",
+   "summary": "Deterministic expansion template for this item; generated output labeled GENERATED, append-only.",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/defense-grade-ai/generator.html",
+   "source": "independent generator database"
+  },
+  {
+   "id": "GEN-TPL-AI-INCIDENT-PLAYBOOK-PROMPT-DATA-LEAK-MO",
+   "title": "Generator template: AI incident playbook: prompt/data leak, model compromise, tool misuse, provider outage",
+   "category": "Incident Response & Recovery",
+   "summary": "Deterministic expansion template for this item; generated output labeled GENERATED, append-only.",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/defense-grade-ai/generator.html",
+   "source": "independent generator database"
+  },
+  {
+   "id": "GEN-TPL-KILL-SWITCH-DISABLE-AGENT-TOOLS-MODEL-RO",
+   "title": "Generator template: Kill switch: disable agent/tools/model route quickly without taking down read-only service",
+   "category": "Incident Response & Recovery",
+   "summary": "Deterministic expansion template for this item; generated output labeled GENERATED, append-only.",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/defense-grade-ai/generator.html",
+   "source": "independent generator database"
+  },
+  {
+   "id": "GEN-TPL-EVIDENCE-PRESERVATION-HASH-CHAINED-LOGS-",
+   "title": "Generator template: Evidence preservation: hash-chained logs, signed snapshots, chain of custody",
+   "category": "Incident Response & Recovery",
+   "summary": "Deterministic expansion template for this item; generated output labeled GENERATED, append-only.",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/defense-grade-ai/generator.html",
+   "source": "independent generator database"
+  },
+  {
+   "id": "GEN-TPL-USER-NOTIFICATION-CRITERIA-AND-TEMPLATES",
+   "title": "Generator template: User notification criteria and templates prepared before incident",
+   "category": "Incident Response & Recovery",
+   "summary": "Deterministic expansion template for this item; generated output labeled GENERATED, append-only.",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/defense-grade-ai/generator.html",
+   "source": "independent generator database"
+  },
+  {
+   "id": "GEN-TPL-POST-INCIDENT-REVIEW-ADDS-EVAL-CASES-AND",
+   "title": "Generator template: Post-incident review adds eval cases and controls; tracked to closure",
+   "category": "Incident Response & Recovery",
+   "summary": "Deterministic expansion template for this item; generated output labeled GENERATED, append-only.",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/defense-grade-ai/generator.html",
+   "source": "independent generator database"
+  },
+  {
+   "id": "GEN-TPL-TABLETOP-EXERCISE-AT-LEAST-TWICE-YEARLY-",
+   "title": "Generator template: Tabletop exercise at least twice yearly including offline-fallback scenario",
+   "category": "Incident Response & Recovery",
+   "summary": "Deterministic expansion template for this item; generated output labeled GENERATED, append-only.",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/defense-grade-ai/generator.html",
+   "source": "independent generator database"
+  },
+  {
+   "id": "GEN-TPL-SECURE-BY-DESIGN-DEFAULTS-SAFE-CONFIG-OU",
+   "title": "Generator template: Secure-by-design defaults: safe config out of box, dangerous features opt-in with warnings",
+   "category": "Secure SDLC & Configuration",
+   "summary": "Deterministic expansion template for this item; generated output labeled GENERATED, append-only.",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/defense-grade-ai/generator.html",
+   "source": "independent generator database"
+  },
+  {
+   "id": "GEN-TPL-HARDENED-BASELINES-CIS-STYLE-MINIMAL-IMA",
+   "title": "Generator template: Hardened baselines (CIS-style), minimal image/services, automatic security updates",
+   "category": "Secure SDLC & Configuration",
+   "summary": "Deterministic expansion template for this item; generated output labeled GENERATED, append-only.",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/defense-grade-ai/generator.html",
+   "source": "independent generator database"
+  },
+  {
+   "id": "GEN-TPL-SAST-DAST-DEPENDENCY-SECRET-SCANNING-IN-",
+   "title": "Generator template: SAST/DAST/dependency/secret scanning in CI; findings triaged with SLA",
+   "category": "Secure SDLC & Configuration",
+   "summary": "Deterministic expansion template for this item; generated output labeled GENERATED, append-only.",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/defense-grade-ai/generator.html",
+   "source": "independent generator database"
+  },
+  {
+   "id": "GEN-TPL-ENVIRONMENT-SEPARATION-DEV-TEST-PROD-WIT",
+   "title": "Generator template: Environment separation: dev/test/prod with separate keys and data; no prod data in dev",
+   "category": "Secure SDLC & Configuration",
+   "summary": "Deterministic expansion template for this item; generated output labeled GENERATED, append-only.",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/defense-grade-ai/generator.html",
+   "source": "independent generator database"
+  },
+  {
+   "id": "GEN-TPL-CONFIGURATION-AS-CODE-REVIEWED-AND-SIGNE",
+   "title": "Generator template: Configuration as code, reviewed and signed; drift detection alerts",
+   "category": "Secure SDLC & Configuration",
+   "summary": "Deterministic expansion template for this item; generated output labeled GENERATED, append-only.",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/defense-grade-ai/generator.html",
+   "source": "independent generator database"
+  },
+  {
+   "id": "GEN-TPL-ADMIN-INTERFACES-NEVER-PUBLIC-INTERNET-E",
+   "title": "Generator template: Admin interfaces never public-internet exposed without zero-trust access + MFA",
+   "category": "Secure SDLC & Configuration",
+   "summary": "Deterministic expansion template for this item; generated output labeled GENERATED, append-only.",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/defense-grade-ai/generator.html",
+   "source": "independent generator database"
+  }
+ ]
+}

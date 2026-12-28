@@ -1,0 +1,25 @@
+{
+ "name": "Master AI Upgrades — Offline Model Signature Database 2.0",
+ "author": "Anonymous of Peace",
+ "free": "Free to use. No payment needed.",
+ "updated": "2026-12-28",
+ "honest": "Live-local means it runs on your phone on static Pages today. Ready-for-tap means code/wiring ready, backend NOT deployed, owner tap owed — never claimed live. No fake cloud vision, no fake LLM, no consciousness claim. Expandable: append records, never reduce. Local/static DB AI runs now; cloud database AI NOT deployed.",
+ "database": "master-ai-offline-model-signature-2-0",
+ "edition": "signature",
+ "form": "2.0",
+ "expandable": true,
+ "generator": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/master-ai-upgrades/generator.html",
+ "generator_note": "Generator is an independent linked thing (own normal+2.0+phone+database forms), not buried in this database.",
+ "section": "master-ai-upgrades",
+ "group": "offline-model",
+ "records": [
+  {
+   "id": "MAU-offline-model-SIG",
+   "title": "Offline Model (Signature)",
+   "category": "master AI capability",
+   "summary": "LIVE-LOCAL: deterministic solver/router/records/generators run offline (PWA cache). WebLLM on-device only on explicit enable + model download; never claimed running until tested. Signature edition: paired, seed-stamped, honest label.",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/master-ai-upgrades/",
+   "source": "Master AI Upgrades 2026-12-28, stored record, status labeled live-local vs ready-for-tap"
+  }
+ ]
+}

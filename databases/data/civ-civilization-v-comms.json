@@ -1,0 +1,97 @@
+{
+ "name": "Civilization Future Tech — Civilization V · Comms Database (normal)",
+ "author": "Anonymous of Peace",
+ "free": "Free to use. No payment needed.",
+ "updated": "2026-12-28",
+ "honest": "SPECULATIVE design studies, GENERATED from 110 hand-written field concepts scaled across civs — not harvested fact, not proven buildable. Kardashev III is the classic scale; IV/V are proposed extensions. No weapons/defense-defeat/pathogen/toxin/explosive/ballistics/gene-drive content. Expandable: append records, never reduce. Local/static DB AI runs now; cloud database AI NOT deployed.",
+ "database": "civ-civilization-v-comms",
+ "edition": "public",
+ "form": "normal",
+ "expandable": true,
+ "generator": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/civ-future-tech/generator.html",
+ "generator_note": "Generator is an independent linked thing (own normal+2.0+phone+database forms), not buried in this database.",
+ "section": "civ-future-tech",
+ "group": "civilization-v-comms",
+ "records": [
+  {
+   "id": "CIV5-COMMS-01",
+   "title": "Interstellar Delay-Tolerant Networks — Civilization V (Multiversal / reality-scale (hypothetical))",
+   "category": "Civilization V · Comms",
+   "summary": "At Civilization V scale (Multiversal / reality-scale (hypothetical), beyond observable universe / hypothetical other universes), store-and-forward messaging across light-years. Sized for unbounded in the hypothesis (speculative) with an order-of-magnitude power context of 1e+56 W (Proposed Type V extension (multiverse-scale; purely hypothetical, beyond established physics)). Problems: Latency years; no conversation in real time; Scale problem: coordination across beyond observable universe / hypothetical other universes — light-speed delay forbids real-time central control.; Evidence problem: no observed example exists; every number here is a model assumption, not a measurement.; Safety/governance problem: failure or misuse at this scale harms many people; bounded design, audit, and shutdown are required. Solve attempts: simulator; calculator; spec; replacement Worked example: {'demand': 9.999999999999999e+43, 'unit': 'bits/s', 'efficiency': 0.46, 'required_capacity': 2.1739130434782604e+44, 'waste_or_loss': 1.1739130434782605e+44, 'note': 'Illustrative arithmetic only. Demand = field base x civ scale factor (x10^10 per civ step in this model) x index. Not a measurement or forecast.'}",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/civ-future-tech/",
+   "source": "Speculative design study, GENERATED. SPECULATIVE / DESIGN STUDY. Purely hypothetical. Treated here as a design-fiction / limits-analysis exercise, never as established fact. Kardashev framing is an energy-scale thought experiment, not evidence."
+  },
+  {
+   "id": "CIV5-COMMS-02",
+   "title": "Quantum Communication Links — Civilization V (Multiversal / reality-scale (hypothetical))",
+   "category": "Civilization V · Comms",
+   "summary": "At Civilization V scale (Multiversal / reality-scale (hypothetical), beyond observable universe / hypothetical other universes), entanglement-assisted secure comms (no FTL signalling). Sized for unbounded in the hypothesis (speculative) with an order-of-magnitude power context of 1e+56 W (Proposed Type V extension (multiverse-scale; purely hypothetical, beyond established physics)). Problems: Repeater distance, fidelity; Scale problem: coordination across beyond observable universe / hypothetical other universes — light-speed delay forbids real-time central control.; Evidence problem: no observed example exists; every number here is a model assumption, not a measurement.; Safety/governance problem: failure or misuse at this scale harms many people; bounded design, audit, and shutdown are required. Solve attempts: simulator; calculator; spec; replacement Worked example: {'demand': 1.9999999999999998e+44, 'unit': 'bits/s', 'efficiency': 0.51, 'required_capacity': 3.92156862745098e+44, 'waste_or_loss': 1.92156862745098e+44, 'note': 'Illustrative arithmetic only. Demand = field base x civ scale factor (x10^10 per civ step in this model) x index. Not a measurement or forecast.'}",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/civ-future-tech/",
+   "source": "Speculative design study, GENERATED. SPECULATIVE / DESIGN STUDY. Purely hypothetical. Treated here as a design-fiction / limits-analysis exercise, never as established fact. Kardashev framing is an energy-scale thought experiment, not evidence."
+  },
+  {
+   "id": "CIV5-COMMS-03",
+   "title": "Neutrino / Gravitational Messengers — Civilization V (Multiversal / reality-scale (hypothetical))",
+   "category": "Civilization V · Comms",
+   "summary": "At Civilization V scale (Multiversal / reality-scale (hypothetical), beyond observable universe / hypothetical other universes), messengers that pass through matter. Sized for unbounded in the hypothesis (speculative) with an order-of-magnitude power context of 1e+56 W (Proposed Type V extension (multiverse-scale; purely hypothetical, beyond established physics)). Problems: Detection is extremely hard; Scale problem: coordination across beyond observable universe / hypothetical other universes — light-speed delay forbids real-time central control.; Evidence problem: no observed example exists; every number here is a model assumption, not a measurement.; Safety/governance problem: failure or misuse at this scale harms many people; bounded design, audit, and shutdown are required. Solve attempts: simulator; calculator; spec; replacement Worked example: {'demand': 2.9999999999999995e+44, 'unit': 'bits/s', 'efficiency': 0.56, 'required_capacity': 5.357142857142856e+44, 'waste_or_loss': 2.357142857142856e+44, 'note': 'Illustrative arithmetic only. Demand = field base x civ scale factor (x10^10 per civ step in this model) x index. Not a measurement or forecast.'}",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/civ-future-tech/",
+   "source": "Speculative design study, GENERATED. SPECULATIVE / DESIGN STUDY. Purely hypothetical. Treated here as a design-fiction / limits-analysis exercise, never as established fact. Kardashev framing is an energy-scale thought experiment, not evidence."
+  },
+  {
+   "id": "CIV5-COMMS-04",
+   "title": "Universal Language & Protocol Stack — Civilization V (Multiversal / reality-scale (hypothetical))",
+   "category": "Civilization V · Comms",
+   "summary": "At Civilization V scale (Multiversal / reality-scale (hypothetical), beyond observable universe / hypothetical other universes), protocols readable after millennia. Sized for unbounded in the hypothesis (speculative) with an order-of-magnitude power context of 1e+56 W (Proposed Type V extension (multiverse-scale; purely hypothetical, beyond established physics)). Problems: Format rot, semantic drift; Scale problem: coordination across beyond observable universe / hypothetical other universes — light-speed delay forbids real-time central control.; Evidence problem: no observed example exists; every number here is a model assumption, not a measurement.; Safety/governance problem: failure or misuse at this scale harms many people; bounded design, audit, and shutdown are required. Solve attempts: simulator; calculator; spec; replacement Worked example: {'demand': 3.9999999999999996e+44, 'unit': 'bits/s', 'efficiency': 0.61, 'required_capacity': 6.557377049180327e+44, 'waste_or_loss': 2.5573770491803274e+44, 'note': 'Illustrative arithmetic only. Demand = field base x civ scale factor (x10^10 per civ step in this model) x index. Not a measurement or forecast.'}",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/civ-future-tech/",
+   "source": "Speculative design study, GENERATED. SPECULATIVE / DESIGN STUDY. Purely hypothetical. Treated here as a design-fiction / limits-analysis exercise, never as established fact. Kardashev framing is an energy-scale thought experiment, not evidence."
+  },
+  {
+   "id": "CIV5-COMMS-05",
+   "title": "Civilization Broadcast Archives — Civilization V (Multiversal / reality-scale (hypothetical))",
+   "category": "Civilization V · Comms",
+   "summary": "At Civilization V scale (Multiversal / reality-scale (hypothetical), beyond observable universe / hypothetical other universes), beacons carrying culture/science to future. Sized for unbounded in the hypothesis (speculative) with an order-of-magnitude power context of 1e+56 W (Proposed Type V extension (multiverse-scale; purely hypothetical, beyond established physics)). Problems: Power, pointing, who listens; Scale problem: coordination across beyond observable universe / hypothetical other universes — light-speed delay forbids real-time central control.; Evidence problem: no observed example exists; every number here is a model assumption, not a measurement.; Safety/governance problem: failure or misuse at this scale harms many people; bounded design, audit, and shutdown are required. Solve attempts: simulator; calculator; spec; replacement Worked example: {'demand': 5e+44, 'unit': 'bits/s', 'efficiency': 0.66, 'required_capacity': 7.575757575757575e+44, 'waste_or_loss': 2.5757575757575756e+44, 'note': 'Illustrative arithmetic only. Demand = field base x civ scale factor (x10^10 per civ step in this model) x index. Not a measurement or forecast.'}",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/civ-future-tech/",
+   "source": "Speculative design study, GENERATED. SPECULATIVE / DESIGN STUDY. Purely hypothetical. Treated here as a design-fiction / limits-analysis exercise, never as established fact. Kardashev framing is an energy-scale thought experiment, not evidence."
+  },
+  {
+   "id": "CIV5-COMMS-06",
+   "title": "Privacy-Preserving Public Networks — Civilization V (Multiversal / reality-scale (hypothetical))",
+   "category": "Civilization V · Comms",
+   "summary": "At Civilization V scale (Multiversal / reality-scale (hypothetical), beyond observable universe / hypothetical other universes), anonymous, censorship-resistant civil comms. Sized for unbounded in the hypothesis (speculative) with an order-of-magnitude power context of 1e+56 W (Proposed Type V extension (multiverse-scale; purely hypothetical, beyond established physics)). Problems: Abuse vs privacy balance; Scale problem: coordination across beyond observable universe / hypothetical other universes — light-speed delay forbids real-time central control.; Evidence problem: no observed example exists; every number here is a model assumption, not a measurement.; Safety/governance problem: failure or misuse at this scale harms many people; bounded design, audit, and shutdown are required. Solve attempts: simulator; calculator; spec; replacement Worked example: {'demand': 5.999999999999999e+44, 'unit': 'bits/s', 'efficiency': 0.71, 'required_capacity': 8.450704225352112e+44, 'waste_or_loss': 2.450704225352113e+44, 'note': 'Illustrative arithmetic only. Demand = field base x civ scale factor (x10^10 per civ step in this model) x index. Not a measurement or forecast.'}",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/civ-future-tech/",
+   "source": "Speculative design study, GENERATED. SPECULATIVE / DESIGN STUDY. Purely hypothetical. Treated here as a design-fiction / limits-analysis exercise, never as established fact. Kardashev framing is an energy-scale thought experiment, not evidence."
+  },
+  {
+   "id": "CIV5-COMMS-07",
+   "title": "Emergency Beacon Standard — Civilization V (Multiversal / reality-scale (hypothetical))",
+   "category": "Civilization V · Comms",
+   "summary": "At Civilization V scale (Multiversal / reality-scale (hypothetical), beyond observable universe / hypothetical other universes), distress signals any ship/habitat can send/hear. Sized for unbounded in the hypothesis (speculative) with an order-of-magnitude power context of 1e+56 W (Proposed Type V extension (multiverse-scale; purely hypothetical, beyond established physics)). Problems: False alarms, power limits; Scale problem: coordination across beyond observable universe / hypothetical other universes — light-speed delay forbids real-time central control.; Evidence problem: no observed example exists; every number here is a model assumption, not a measurement.; Safety/governance problem: failure or misuse at this scale harms many people; bounded design, audit, and shutdown are required. Solve attempts: simulator; calculator; spec; replacement Worked example: {'demand': 6.999999999999999e+44, 'unit': 'bits/s', 'efficiency': 0.76, 'required_capacity': 9.210526315789472e+44, 'waste_or_loss': 2.210526315789473e+44, 'note': 'Illustrative arithmetic only. Demand = field base x civ scale factor (x10^10 per civ step in this model) x index. Not a measurement or forecast.'}",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/civ-future-tech/",
+   "source": "Speculative design study, GENERATED. SPECULATIVE / DESIGN STUDY. Purely hypothetical. Treated here as a design-fiction / limits-analysis exercise, never as established fact. Kardashev framing is an energy-scale thought experiment, not evidence."
+  },
+  {
+   "id": "CIV5-COMMS-08",
+   "title": "Telepresence Across a System — Civilization V (Multiversal / reality-scale (hypothetical))",
+   "category": "Civilization V · Comms",
+   "summary": "At Civilization V scale (Multiversal / reality-scale (hypothetical), beyond observable universe / hypothetical other universes), remote presence with light-delay honesty. Sized for unbounded in the hypothesis (speculative) with an order-of-magnitude power context of 1e+56 W (Proposed Type V extension (multiverse-scale; purely hypothetical, beyond established physics)). Problems: Delay breaks immersion in-system too; Scale problem: coordination across beyond observable universe / hypothetical other universes — light-speed delay forbids real-time central control.; Evidence problem: no observed example exists; every number here is a model assumption, not a measurement.; Safety/governance problem: failure or misuse at this scale harms many people; bounded design, audit, and shutdown are required. Solve attempts: simulator; calculator; spec; replacement Worked example: {'demand': 7.999999999999999e+44, 'unit': 'bits/s', 'efficiency': 0.81, 'required_capacity': 9.876543209876542e+44, 'waste_or_loss': 1.8765432098765426e+44, 'note': 'Illustrative arithmetic only. Demand = field base x civ scale factor (x10^10 per civ step in this model) x index. Not a measurement or forecast.'}",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/civ-future-tech/",
+   "source": "Speculative design study, GENERATED. SPECULATIVE / DESIGN STUDY. Purely hypothetical. Treated here as a design-fiction / limits-analysis exercise, never as established fact. Kardashev framing is an energy-scale thought experiment, not evidence."
+  },
+  {
+   "id": "CIV5-COMMS-09",
+   "title": "Information Hazard Governance — Civilization V (Multiversal / reality-scale (hypothetical))",
+   "category": "Civilization V · Comms",
+   "summary": "At Civilization V scale (Multiversal / reality-scale (hypothetical), beyond observable universe / hypothetical other universes), sharing knowledge without enabling harm. Sized for unbounded in the hypothesis (speculative) with an order-of-magnitude power context of 1e+56 W (Proposed Type V extension (multiverse-scale; purely hypothetical, beyond established physics)). Problems: Dual-use boundary — safety review; Scale problem: coordination across beyond observable universe / hypothetical other universes — light-speed delay forbids real-time central control.; Evidence problem: no observed example exists; every number here is a model assumption, not a measurement.; Safety/governance problem: failure or misuse at this scale harms many people; bounded design, audit, and shutdown are required. Solve attempts: simulator; calculator; spec; replacement Worked example: {'demand': 8.999999999999998e+44, 'unit': 'bits/s', 'efficiency': 0.86, 'required_capacity': 1.0465116279069766e+45, 'waste_or_loss': 1.4651162790697677e+44, 'note': 'Illustrative arithmetic only. Demand = field base x civ scale factor (x10^10 per civ step in this model) x index. Not a measurement or forecast.'}",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/civ-future-tech/",
+   "source": "Speculative design study, GENERATED. SPECULATIVE / DESIGN STUDY. Purely hypothetical. Treated here as a design-fiction / limits-analysis exercise, never as established fact. Kardashev framing is an energy-scale thought experiment, not evidence."
+  },
+  {
+   "id": "CIV5-COMMS-10",
+   "title": "First-Contact Communication Protocol — Civilization V (Multiversal / reality-scale (hypothetical))",
+   "category": "Civilization V · Comms",
+   "summary": "At Civilization V scale (Multiversal / reality-scale (hypothetical), beyond observable universe / hypothetical other universes), how to signal/listen responsibly. Sized for unbounded in the hypothesis (speculative) with an order-of-magnitude power context of 1e+56 W (Proposed Type V extension (multiverse-scale; purely hypothetical, beyond established physics)). Problems: Unknown receiver; planetary protection; Scale problem: coordination across beyond observable universe / hypothetical other universes — light-speed delay forbids real-time central control.; Evidence problem: no observed example exists; every number here is a model assumption, not a measurement.; Safety/governance problem: failure or misuse at this scale harms many people; bounded design, audit, and shutdown are required. Solve attempts: simulator; calculator; spec; replacement Worked example: {'demand': 1e+45, 'unit': 'bits/s', 'efficiency': 0.91, 'required_capacity': 1.0989010989010987e+45, 'waste_or_loss': 9.890109890109881e+43, 'note': 'Illustrative arithmetic only. Demand = field base x civ scale factor (x10^10 per civ step in this model) x index. Not a measurement or forecast.'}",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/civ-future-tech/",
+   "source": "Speculative design study, GENERATED. SPECULATIVE / DESIGN STUDY. Purely hypothetical. Treated here as a design-fiction / limits-analysis exercise, never as established fact. Kardashev framing is an energy-scale thought experiment, not evidence."
+  }
+ ]
+}

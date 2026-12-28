@@ -1,0 +1,116 @@
+AI Additions
+By Anonymous of Peace. Free to use. No claim of consciousness or self-awareness is made.
+
+Embeddings, tools, shared brain, vision, voice, agent fleet, cloud-ready backend.
+Local/static pieces run now on Pages. Embeddings are hashing/TF-IDF, NOT neural. Tool planner is rule-based, NOT an LLM. Vision is metadata/pixel stats, NO recognition/OCR. Cloud backend is code-ready, NOT deployed (owner token tap owed); no key in any page.
+
+Items/groups: 7  Databases: 28 (public+Signature pair each)  Stored records: 182
+Live: https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/ai-additions/  Original: https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/ai-additions/original.html  Phone app: https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/ai-additions/app.html
+
+ITEM Local Embeddings: 25 public + 25 Signature records
+  DB 2.0+AI: https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/databases/database.html?db=ai-add-local-embeddings  Signature: https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/databases/database.html?db=ai-add-local-embeddings-signature
+ITEM Tool Calling In-Page: 13 public + 13 Signature records
+  DB 2.0+AI: https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/databases/database.html?db=ai-add-tool-calling-in-page  Signature: https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/databases/database.html?db=ai-add-tool-calling-in-page-signature
+ITEM Shared Brain Memory: 1 public + 1 Signature records
+  DB 2.0+AI: https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/databases/database.html?db=ai-add-shared-brain-memory  Signature: https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/databases/database.html?db=ai-add-shared-brain-memory-signature
+ITEM Vision Intake: 1 public + 1 Signature records
+  DB 2.0+AI: https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/databases/database.html?db=ai-add-vision-intake  Signature: https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/databases/database.html?db=ai-add-vision-intake-signature
+ITEM Voice In/Out: 1 public + 1 Signature records
+  DB 2.0+AI: https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/databases/database.html?db=ai-add-voice-in-out  Signature: https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/databases/database.html?db=ai-add-voice-in-out-signature
+ITEM Agent Fleet 48: 49 public + 49 Signature records
+  DB 2.0+AI: https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/databases/database.html?db=ai-add-agent-fleet-48  Signature: https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/databases/database.html?db=ai-add-agent-fleet-48-signature
+ITEM Cloud Backend Ready-For-Tap: 1 public + 1 Signature records
+  DB 2.0+AI: https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/databases/database.html?db=ai-add-cloud-backend-ready-for-tap  Signature: https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/databases/database.html?db=ai-add-cloud-backend-ready-for-tap-signature
+
+RECORDS (aggregate index; full records in each database pair file):
+mod-local-embeddings Local Embeddings [module] Hashing/TF-IDF vector search, JS and Python mirrors cross-checked. Honest limit: not neural Path: core/embeddings.js + core/embeddings.py
+mod-tool-calling Tool Calling In-Page [module] 12-tool registry, rule-based planner, executed trace. Honest limit: planner is not an LLM Path: core/tools.js
+mod-shared-brain Shared Brain Memory [module] Vault store/pull/context pack shared across sites on device. Honest limit: no cloud sync until tap Path: core/memory-vault.js
+mod-vision-intake Vision Intake [module] Upload/preview/metadata/pixel statistics. Honest limit: no recognition/OCR/caption Path: core/vision.js
+mod-voice-io Voice In/Out [module] SpeechRecognition + speechSynthesis, feature-detected. Honest limit: browser support varies Path: core/voice.js
+mod-agent-fleet Agent Fleet 48 [module] Orchestrator simulation, budgets, trace, legitimate-only. Honest limit: simulation, not cloud LLMs Path: core/fleet.js
+mod-cloud-backend Cloud Backend Ready-For-Tap [module] Worker + D1 + Workers AI checklist, gate 20. Honest limit: not deployed; token vault only Path: cloud/
+doc-embeddings Local embeddings hashing TF-IDF [corpus-doc] Hashing and TF-IDF vectors give offline vector search over a local corpus. Deterministic 128 dimension signed hashing with term frequency and inverse document frequency weighting. Not a neural embedding model; unseen synonyms do not match. 
+doc-tool-calling Tool calling in page [corpus-doc] A registry of tools that actually execute locally: calculator, word count, extractive summary, unit conversion, date difference, corpus search, memory store and pull. A rule based planner chooses tools and every run returns a trace. Honest 
+doc-shared-brain Shared brain memory vault [corpus-doc] Every site reads and writes the same local vault key and format. Notes are stamped with their source site. Any site can pull a budget bounded context pack with citations for an AI to read. Cloud sync needs the backend. Honest limit: local/s
+doc-vision Vision intake honest [corpus-doc] Upload preview and metadata plus real pixel statistics: average color, brightness, contrast, edge density computed locally. No object recognition, no OCR, no captioning is claimed. Cloud vision waits for the backend tap. Honest limit: local
+doc-voice Voice in and out browser APIs [corpus-doc] SpeechRecognition for voice input and speechSynthesis for voice output, feature detected per browser. Support varies; some browsers send recognition audio to the browser vendor service, disclosed not hidden. Honest limit: local/static; clou
+doc-fleet Agent fleet 48 orchestrator simulation [corpus-doc] Eight squads of six agents: research, writing, data, code, design, QA, memory, ops. The orchestrator decomposes a task, assigns agents by skill, enforces budgets and stop conditions, and records a trace. Legitimate work only. Honest limit: 
+doc-cloud Cloud backend ready for tap [corpus-doc] Cloudflare Worker with D1 database and Workers AI binding gives real LLM chat, neural embeddings, and vision. Token lives only in the secure vault, never in code or chat. Gate 20 is the cloud gate. Honest limit: local/static; cloud not depl
+doc-rag Retrieval augmented generation [corpus-doc] Retrieve relevant records first, pack them into context with citations, then let the model answer from evidence. Local retrieval works today with hashing vectors; neural retrieval improves recall after the cloud tap. Honest limit: local/sta
+doc-calculator Calculator tool [corpus-doc] A safe arithmetic parser with no eval: addition, subtraction, multiplication, division, modulo, parentheses. Division by zero is an explicit error in the trace. Honest limit: local/static; cloud not deployed Path: 
+doc-accessibility Accessible plain version [corpus-doc] Every website ships an accessible plain version: large text, labeled controls, keyboard friendly, screen reader announcements, reduced motion respected, core content readable without JavaScript. Honest limit: local/static; cloud not deploye
+doc-pwa Phone app package [corpus-doc] A progressive web app package with manifest and service worker caches the shell for offline use on the phone. Installable where the browser supports it; honest where it does not. Honest limit: local/static; cloud not deployed Path: 
+doc-database-pair Database pair original and Signature [corpus-doc] Each subject gets an expandable database plus a Signature edition with deterministic stamps per record. Records are added, never reduced. Generated records are labeled generated. Honest limit: local/static; cloud not deployed Path: 
+doc-generator Boundless generator [corpus-doc] Generators produce records deterministically, dedupe, verify counts, and label generated content. Hard stop at one billion per file or genuinely complete, marked as such. Honest limit: local/static; cloud not deployed Path: 
+doc-signature-math Signature Math deterministic [corpus-doc] Signature Math is deterministic and proven by executed tests. It either works or it does not; test it. No claim of consciousness or self-awareness is made. Honest limit: local/static; cloud not deployed Path: 
+doc-speck Make a speck specification [corpus-doc] A general capability for any subject: full specification first, measurements, materials, circuits, manufacture, sizes, build directions, patent ready, filed in the system with patent and Singularity versions. Honest limit: local/static; clo
+doc-elf ELF legal aids AI [corpus-doc] Empire Pre Law Firm, the Legal AIDS AI: chat first intake, evidence vault, hierarchical law, unbiased organization behind the conversation. Legal only; separate from the builder and from Singularity. Honest limit: local/static; cloud not de
+doc-singularity Technological Singularity solver [corpus-doc] Solver first chat with LLM able adapters. User questions are read only and never rewrite Singularity; changes come through checked fixes or direct order, recorded for rewind. Honest limit: local/static; cloud not deployed Path: 
+doc-maker Anything Maker 2.0 website standard [corpus-doc] The standalone website builder and design standard: glass navy blue gold, original graphics, charts from real counts, mobile first, reduced motion, service first screens. Honest limit: local/static; cloud not deployed Path: 
+doc-boundaries Legitimate agents boundaries [corpus-doc] Agent fleets do legitimate work only. Never denial of service, spam, credential stuffing, astroturf, captcha bypass, malware, or unauthorized access and scraping. Demos are local simulations. Honest limit: local/static; cloud not deployed P
+doc-honest-labels Honest labels built tested listed planned [corpus-doc] Every capability is labeled built, tested, listed, planned, experimental, sourced, or Signature generated. A subset is never called all. Merged is not served; package only is not live. Honest limit: local/static; cloud not deployed Path: 
+doc-context-pack Context pack citations budget [corpus-doc] A context pack is budget bounded retrieved text with citation ids, ready to feed a local or cloud model. If nothing matches, the pack says so instead of fabricating. Honest limit: local/static; cloud not deployed Path: 
+doc-trace Execution trace [corpus-doc] Tool calls and fleet steps return a trace: what was selected, validated, executed, how long it took, and any error. The trace is the proof, not an echo of the request. Honest limit: local/static; cloud not deployed Path: 
+doc-offline Offline local first [corpus-doc] Local first means the demos work with no network, no key, and no cost. Cloud adds model quality; it is not required for the local tools, search, vault, or fleet simulation. Honest limit: local/static; cloud not deployed Path: 
+doc-eval Evaluation harness [corpus-doc] Executed tests count what passes and name what fails. Phone verdict is the final proof; test counts alone never substitute for it working on the phone. Honest limit: local/static; cloud not deployed Path: 
+agent-01 Research source-finder [agent] Research source-finder legitimate-only agent Honest limit: local/static; cloud not deployed Path: 
+agent-02 Research fact-checker [agent] Research fact-checker legitimate-only agent Honest limit: local/static; cloud not deployed Path: 
+agent-03 Research summarizer [agent] Research summarizer legitimate-only agent Honest limit: local/static; cloud not deployed Path: 
+agent-04 Research citation-keeper [agent] Research citation-keeper legitimate-only agent Honest limit: local/static; cloud not deployed Path: 
+agent-05 Research gap-spotter [agent] Research gap-spotter legitimate-only agent Honest limit: local/static; cloud not deployed Path: 
+agent-06 Research archivist [agent] Research archivist legitimate-only agent Honest limit: local/static; cloud not deployed Path: 
+agent-07 Writing outliner [agent] Writing outliner legitimate-only agent Honest limit: local/static; cloud not deployed Path: 
+agent-08 Writing drafter [agent] Writing drafter legitimate-only agent Honest limit: local/static; cloud not deployed Path: 
+agent-09 Writing editor [agent] Writing editor legitimate-only agent Honest limit: local/static; cloud not deployed Path: 
+agent-10 Writing plain-language [agent] Writing plain-language legitimate-only agent Honest limit: local/static; cloud not deployed Path: 
+agent-11 Writing headline [agent] Writing headline legitimate-only agent Honest limit: local/static; cloud not deployed Path: 
+agent-12 Writing proofreader [agent] Writing proofreader legitimate-only agent Honest limit: local/static; cloud not deployed Path: 
+agent-13 Data collector [agent] Data collector legitimate-only agent Honest limit: local/static; cloud not deployed Path: 
+agent-14 Data cleaner [agent] Data cleaner legitimate-only agent Honest limit: local/static; cloud not deployed Path: 
+agent-15 Data counter [agent] Data counter legitimate-only agent Honest limit: local/static; cloud not deployed Path: 
+agent-16 Data chart-maker [agent] Data chart-maker legitimate-only agent Honest limit: local/static; cloud not deployed Path: 
+agent-17 Data dedupe [agent] Data dedupe legitimate-only agent Honest limit: local/static; cloud not deployed Path: 
+agent-18 Data validator [agent] Data validator legitimate-only agent Honest limit: local/static; cloud not deployed Path: 
+agent-19 Code planner [agent] Code planner legitimate-only agent Honest limit: local/static; cloud not deployed Path: 
+agent-20 Code implementer [agent] Code implementer legitimate-only agent Honest limit: local/static; cloud not deployed Path: 
+agent-21 Code reviewer [agent] Code reviewer legitimate-only agent Honest limit: local/static; cloud not deployed Path: 
+agent-22 Code tester [agent] Code tester legitimate-only agent Honest limit: local/static; cloud not deployed Path: 
+agent-23 Code debugger [agent] Code debugger legitimate-only agent Honest limit: local/static; cloud not deployed Path: 
+agent-24 Code documenter [agent] Code documenter legitimate-only agent Honest limit: local/static; cloud not deployed Path: 
+agent-25 Design layout [agent] Design layout legitimate-only agent Honest limit: local/static; cloud not deployed Path: 
+agent-26 Design color [agent] Design color legitimate-only agent Honest limit: local/static; cloud not deployed Path: 
+agent-27 Design typography [agent] Design typography legitimate-only agent Honest limit: local/static; cloud not deployed Path: 
+agent-28 Design accessibility [agent] Design accessibility legitimate-only agent Honest limit: local/static; cloud not deployed Path: 
+agent-29 Design mobile [agent] Design mobile legitimate-only agent Honest limit: local/static; cloud not deployed Path: 
+agent-30 Design icon [agent] Design icon legitimate-only agent Honest limit: local/static; cloud not deployed Path: 
+agent-31 QA smoke-test [agent] QA smoke-test legitimate-only agent Honest limit: local/static; cloud not deployed Path: 
+agent-32 QA edge-cases [agent] QA edge-cases legitimate-only agent Honest limit: local/static; cloud not deployed Path: 
+agent-33 QA regression [agent] QA regression legitimate-only agent Honest limit: local/static; cloud not deployed Path: 
+agent-34 QA link-check [agent] QA link-check legitimate-only agent Honest limit: local/static; cloud not deployed Path: 
+agent-35 QA count-verify [agent] QA count-verify legitimate-only agent Honest limit: local/static; cloud not deployed Path: 
+agent-36 QA honest-labels [agent] QA honest-labels legitimate-only agent Honest limit: local/static; cloud not deployed Path: 
+agent-37 Memory vault-keeper [agent] Memory vault-keeper legitimate-only agent Honest limit: local/static; cloud not deployed Path: 
+agent-38 Memory context-packer [agent] Memory context-packer legitimate-only agent Honest limit: local/static; cloud not deployed Path: 
+agent-39 Memory tagger [agent] Memory tagger legitimate-only agent Honest limit: local/static; cloud not deployed Path: 
+agent-40 Memory retriever [agent] Memory retriever legitimate-only agent Honest limit: local/static; cloud not deployed Path: 
+agent-41 Memory compactor [agent] Memory compactor legitimate-only agent Honest limit: local/static; cloud not deployed Path: 
+agent-42 Memory exporter [agent] Memory exporter legitimate-only agent Honest limit: local/static; cloud not deployed Path: 
+agent-43 Ops orchestrator [agent] Ops orchestrator legitimate-only agent Honest limit: local/static; cloud not deployed Path: 
+agent-44 Ops scheduler [agent] Ops scheduler legitimate-only agent Honest limit: local/static; cloud not deployed Path: 
+agent-45 Ops budget-watch [agent] Ops budget-watch legitimate-only agent Honest limit: local/static; cloud not deployed Path: 
+agent-46 Ops trace-keeper [agent] Ops trace-keeper legitimate-only agent Honest limit: local/static; cloud not deployed Path: 
+agent-47 Ops reporter [agent] Ops reporter legitimate-only agent Honest limit: local/static; cloud not deployed Path: 
+agent-48 Ops gatekeeper [agent] Ops gatekeeper legitimate-only agent Honest limit: local/static; cloud not deployed Path: 
+tool-calculator calculator [tool] Local tool executed in-page by the rule-based planner (labeled not-LLM). Honest limit: local/static; cloud not deployed Path: 
+tool-word_count word_count [tool] Local tool executed in-page by the rule-based planner (labeled not-LLM). Honest limit: local/static; cloud not deployed Path: 
+tool-summarize_extract summarize_extract [tool] Local tool executed in-page by the rule-based planner (labeled not-LLM). Honest limit: local/static; cloud not deployed Path: 
+tool-hash_text hash_text [tool] Local tool executed in-page by the rule-based planner (labeled not-LLM). Honest limit: local/static; cloud not deployed Path: 
+tool-slugify slugify [tool] Local tool executed in-page by the rule-based planner (labeled not-LLM). Honest limit: local/static; cloud not deployed Path: 
+tool-unit_convert unit_convert [tool] Local tool executed in-page by the rule-based planner (labeled not-LLM). Honest limit: local/static; cloud not deployed Path: 
+tool-date_diff date_diff [tool] Local tool executed in-page by the rule-based planner (labeled not-LLM). Honest limit: local/static; cloud not deployed Path: 
+tool-json_format json_format [tool] Local tool executed in-page by the rule-based planner (labeled not-LLM). Honest limit: local/static; cloud not deployed Path: 
+tool-checklist_make checklist_make [tool] Local tool executed in-page by the rule-based planner (labeled not-LLM). Honest limit: local/static; cloud not deployed Path: 
+tool-search_corpus search_corpus [tool] Local tool executed in-page by the rule-based planner (labeled not-LLM). Honest limit: local/static; cloud not deployed Path: 
+tool-memory_store memory_store [tool] Local tool executed in-page by the rule-based planner (labeled not-LLM). Honest limit: local/static; cloud not deployed Path: 
+tool-memory_pull memory_pull [tool] Local tool executed in-page by the rule-based planner (labeled not-LLM). Honest limit: local/static; cloud not deployed Path: 

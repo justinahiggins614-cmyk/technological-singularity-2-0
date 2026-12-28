@@ -1,0 +1,97 @@
+{
+ "name": "Civilization Future Tech — Civilization V · Compute Database 2.0",
+ "author": "Anonymous of Peace",
+ "free": "Free to use. No payment needed.",
+ "updated": "2026-12-28",
+ "honest": "SPECULATIVE design studies, GENERATED from 110 hand-written field concepts scaled across civs — not harvested fact, not proven buildable. Kardashev III is the classic scale; IV/V are proposed extensions. No weapons/defense-defeat/pathogen/toxin/explosive/ballistics/gene-drive content. Expandable: append records, never reduce. Local/static DB AI runs now; cloud database AI NOT deployed.",
+ "database": "civ-civilization-v-compute-2-0",
+ "edition": "public",
+ "form": "2.0",
+ "expandable": true,
+ "generator": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/civ-future-tech/generator.html",
+ "generator_note": "Generator is an independent linked thing (own normal+2.0+phone+database forms), not buried in this database.",
+ "section": "civ-future-tech",
+ "group": "civilization-v-compute",
+ "records": [
+  {
+   "id": "CIV5-COMPUTE-01",
+   "title": "Reversible Computing Fabrics — Civilization V (Multiversal / reality-scale (hypothetical))",
+   "category": "Civilization V · Compute",
+   "summary": "At Civilization V scale (Multiversal / reality-scale (hypothetical), beyond observable universe / hypothetical other universes), logic that approaches Landauer limit by avoiding bit erasure. Sized for unbounded in the hypothesis (speculative) with an order-of-magnitude power context of 1e+56 W (Proposed Type V extension (multiverse-scale; purely hypothetical, beyond established physics)). Problems: Error correction reintroduces erasure cost; Scale problem: coordination across beyond observable universe / hypothetical other universes — light-speed delay forbids real-time central control.; Evidence problem: no observed example exists; every number here is a model assumption, not a measurement.; Safety/governance problem: failure or misuse at this scale harms many people; bounded design, audit, and shutdown are required. Solve attempts: simulator; calculator; spec; replacement Worked example: {'demand': 9.999999999999999e+43, 'unit': 'ops/s', 'efficiency': 0.46, 'required_capacity': 2.1739130434782604e+44, 'waste_or_loss': 1.1739130434782605e+44, 'note': 'Illustrative arithmetic only. Demand = field base x civ scale factor (x10^10 per civ step in this model) x index. Not a measurement or forecast.'}",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/civ-future-tech/",
+   "source": "Speculative design study, GENERATED. SPECULATIVE / DESIGN STUDY. Purely hypothetical. Treated here as a design-fiction / limits-analysis exercise, never as established fact. Kardashev framing is an energy-scale thought experiment, not evidence."
+  },
+  {
+   "id": "CIV5-COMPUTE-02",
+   "title": "Photonic / Optical Processors — Civilization V (Multiversal / reality-scale (hypothetical))",
+   "category": "Civilization V · Compute",
+   "summary": "At Civilization V scale (Multiversal / reality-scale (hypothetical), beyond observable universe / hypothetical other universes), light-based interconnect and logic for bandwidth. Sized for unbounded in the hypothesis (speculative) with an order-of-magnitude power context of 1e+56 W (Proposed Type V extension (multiverse-scale; purely hypothetical, beyond established physics)). Problems: Nonlinear optics efficiency, thermal drift; Scale problem: coordination across beyond observable universe / hypothetical other universes — light-speed delay forbids real-time central control.; Evidence problem: no observed example exists; every number here is a model assumption, not a measurement.; Safety/governance problem: failure or misuse at this scale harms many people; bounded design, audit, and shutdown are required. Solve attempts: simulator; calculator; spec; replacement Worked example: {'demand': 1.9999999999999998e+44, 'unit': 'ops/s', 'efficiency': 0.51, 'required_capacity': 3.92156862745098e+44, 'waste_or_loss': 1.92156862745098e+44, 'note': 'Illustrative arithmetic only. Demand = field base x civ scale factor (x10^10 per civ step in this model) x index. Not a measurement or forecast.'}",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/civ-future-tech/",
+   "source": "Speculative design study, GENERATED. SPECULATIVE / DESIGN STUDY. Purely hypothetical. Treated here as a design-fiction / limits-analysis exercise, never as established fact. Kardashev framing is an energy-scale thought experiment, not evidence."
+  },
+  {
+   "id": "CIV5-COMPUTE-03",
+   "title": "Distributed Galactic Compute — Civilization V (Multiversal / reality-scale (hypothetical))",
+   "category": "Civilization V · Compute",
+   "summary": "At Civilization V scale (Multiversal / reality-scale (hypothetical), beyond observable universe / hypothetical other universes), compute spread across systems with delay-tolerant design. Sized for unbounded in the hypothesis (speculative) with an order-of-magnitude power context of 1e+56 W (Proposed Type V extension (multiverse-scale; purely hypothetical, beyond established physics)). Problems: Light-speed latency years to millennia; Scale problem: coordination across beyond observable universe / hypothetical other universes — light-speed delay forbids real-time central control.; Evidence problem: no observed example exists; every number here is a model assumption, not a measurement.; Safety/governance problem: failure or misuse at this scale harms many people; bounded design, audit, and shutdown are required. Solve attempts: simulator; calculator; spec; replacement Worked example: {'demand': 2.9999999999999995e+44, 'unit': 'ops/s', 'efficiency': 0.56, 'required_capacity': 5.357142857142856e+44, 'waste_or_loss': 2.357142857142856e+44, 'note': 'Illustrative arithmetic only. Demand = field base x civ scale factor (x10^10 per civ step in this model) x index. Not a measurement or forecast.'}",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/civ-future-tech/",
+   "source": "Speculative design study, GENERATED. SPECULATIVE / DESIGN STUDY. Purely hypothetical. Treated here as a design-fiction / limits-analysis exercise, never as established fact. Kardashev framing is an energy-scale thought experiment, not evidence."
+  },
+  {
+   "id": "CIV5-COMPUTE-04",
+   "title": "Error-Corrected Quantum Networks — Civilization V (Multiversal / reality-scale (hypothetical))",
+   "category": "Civilization V · Compute",
+   "summary": "At Civilization V scale (Multiversal / reality-scale (hypothetical), beyond observable universe / hypothetical other universes), fault-tolerant quantum processors linked by repeaters. Sized for unbounded in the hypothesis (speculative) with an order-of-magnitude power context of 1e+56 W (Proposed Type V extension (multiverse-scale; purely hypothetical, beyond established physics)). Problems: Decoherence, repeater fidelity; Scale problem: coordination across beyond observable universe / hypothetical other universes — light-speed delay forbids real-time central control.; Evidence problem: no observed example exists; every number here is a model assumption, not a measurement.; Safety/governance problem: failure or misuse at this scale harms many people; bounded design, audit, and shutdown are required. Solve attempts: simulator; calculator; spec; replacement Worked example: {'demand': 3.9999999999999996e+44, 'unit': 'ops/s', 'efficiency': 0.61, 'required_capacity': 6.557377049180327e+44, 'waste_or_loss': 2.5573770491803274e+44, 'note': 'Illustrative arithmetic only. Demand = field base x civ scale factor (x10^10 per civ step in this model) x index. Not a measurement or forecast.'}",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/civ-future-tech/",
+   "source": "Speculative design study, GENERATED. SPECULATIVE / DESIGN STUDY. Purely hypothetical. Treated here as a design-fiction / limits-analysis exercise, never as established fact. Kardashev framing is an energy-scale thought experiment, not evidence."
+  },
+  {
+   "id": "CIV5-COMPUTE-05",
+   "title": "Neuromorphic Habitat Controllers — Civilization V (Multiversal / reality-scale (hypothetical))",
+   "category": "Civilization V · Compute",
+   "summary": "At Civilization V scale (Multiversal / reality-scale (hypothetical), beyond observable universe / hypothetical other universes), brain-inspired low-power controllers for habitats. Sized for unbounded in the hypothesis (speculative) with an order-of-magnitude power context of 1e+56 W (Proposed Type V extension (multiverse-scale; purely hypothetical, beyond established physics)). Problems: Verification and unpredictable adaptation; Scale problem: coordination across beyond observable universe / hypothetical other universes — light-speed delay forbids real-time central control.; Evidence problem: no observed example exists; every number here is a model assumption, not a measurement.; Safety/governance problem: failure or misuse at this scale harms many people; bounded design, audit, and shutdown are required. Solve attempts: simulator; calculator; spec; replacement Worked example: {'demand': 5e+44, 'unit': 'ops/s', 'efficiency': 0.66, 'required_capacity': 7.575757575757575e+44, 'waste_or_loss': 2.5757575757575756e+44, 'note': 'Illustrative arithmetic only. Demand = field base x civ scale factor (x10^10 per civ step in this model) x index. Not a measurement or forecast.'}",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/civ-future-tech/",
+   "source": "Speculative design study, GENERATED. SPECULATIVE / DESIGN STUDY. Purely hypothetical. Treated here as a design-fiction / limits-analysis exercise, never as established fact. Kardashev framing is an energy-scale thought experiment, not evidence."
+  },
+  {
+   "id": "CIV5-COMPUTE-06",
+   "title": "Memory-Centric Architectures — Civilization V (Multiversal / reality-scale (hypothetical))",
+   "category": "Civilization V · Compute",
+   "summary": "At Civilization V scale (Multiversal / reality-scale (hypothetical), beyond observable universe / hypothetical other universes), compute where data lives to cut movement energy. Sized for unbounded in the hypothesis (speculative) with an order-of-magnitude power context of 1e+56 W (Proposed Type V extension (multiverse-scale; purely hypothetical, beyond established physics)). Problems: Heat density in memory stacks; Scale problem: coordination across beyond observable universe / hypothetical other universes — light-speed delay forbids real-time central control.; Evidence problem: no observed example exists; every number here is a model assumption, not a measurement.; Safety/governance problem: failure or misuse at this scale harms many people; bounded design, audit, and shutdown are required. Solve attempts: simulator; calculator; spec; replacement Worked example: {'demand': 5.999999999999999e+44, 'unit': 'ops/s', 'efficiency': 0.71, 'required_capacity': 8.450704225352112e+44, 'waste_or_loss': 2.450704225352113e+44, 'note': 'Illustrative arithmetic only. Demand = field base x civ scale factor (x10^10 per civ step in this model) x index. Not a measurement or forecast.'}",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/civ-future-tech/",
+   "source": "Speculative design study, GENERATED. SPECULATIVE / DESIGN STUDY. Purely hypothetical. Treated here as a design-fiction / limits-analysis exercise, never as established fact. Kardashev framing is an energy-scale thought experiment, not evidence."
+  },
+  {
+   "id": "CIV5-COMPUTE-07",
+   "title": "Self-Verifying Software Stack — Civilization V (Multiversal / reality-scale (hypothetical))",
+   "category": "Civilization V · Compute",
+   "summary": "At Civilization V scale (Multiversal / reality-scale (hypothetical), beyond observable universe / hypothetical other universes), programs shipped with machine-checked proofs. Sized for unbounded in the hypothesis (speculative) with an order-of-magnitude power context of 1e+56 W (Proposed Type V extension (multiverse-scale; purely hypothetical, beyond established physics)). Problems: Proof cost, specification errors; Scale problem: coordination across beyond observable universe / hypothetical other universes — light-speed delay forbids real-time central control.; Evidence problem: no observed example exists; every number here is a model assumption, not a measurement.; Safety/governance problem: failure or misuse at this scale harms many people; bounded design, audit, and shutdown are required. Solve attempts: simulator; calculator; spec; replacement Worked example: {'demand': 6.999999999999999e+44, 'unit': 'ops/s', 'efficiency': 0.76, 'required_capacity': 9.210526315789472e+44, 'waste_or_loss': 2.210526315789473e+44, 'note': 'Illustrative arithmetic only. Demand = field base x civ scale factor (x10^10 per civ step in this model) x index. Not a measurement or forecast.'}",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/civ-future-tech/",
+   "source": "Speculative design study, GENERATED. SPECULATIVE / DESIGN STUDY. Purely hypothetical. Treated here as a design-fiction / limits-analysis exercise, never as established fact. Kardashev framing is an energy-scale thought experiment, not evidence."
+  },
+  {
+   "id": "CIV5-COMPUTE-08",
+   "title": "Analog / Physics Simulators — Civilization V (Multiversal / reality-scale (hypothetical))",
+   "category": "Civilization V · Compute",
+   "summary": "At Civilization V scale (Multiversal / reality-scale (hypothetical), beyond observable universe / hypothetical other universes), using physical systems to simulate themselves. Sized for unbounded in the hypothesis (speculative) with an order-of-magnitude power context of 1e+56 W (Proposed Type V extension (multiverse-scale; purely hypothetical, beyond established physics)). Problems: Calibration drift, readout precision; Scale problem: coordination across beyond observable universe / hypothetical other universes — light-speed delay forbids real-time central control.; Evidence problem: no observed example exists; every number here is a model assumption, not a measurement.; Safety/governance problem: failure or misuse at this scale harms many people; bounded design, audit, and shutdown are required. Solve attempts: simulator; calculator; spec; replacement Worked example: {'demand': 7.999999999999999e+44, 'unit': 'ops/s', 'efficiency': 0.81, 'required_capacity': 9.876543209876542e+44, 'waste_or_loss': 1.8765432098765426e+44, 'note': 'Illustrative arithmetic only. Demand = field base x civ scale factor (x10^10 per civ step in this model) x index. Not a measurement or forecast.'}",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/civ-future-tech/",
+   "source": "Speculative design study, GENERATED. SPECULATIVE / DESIGN STUDY. Purely hypothetical. Treated here as a design-fiction / limits-analysis exercise, never as established fact. Kardashev framing is an energy-scale thought experiment, not evidence."
+  },
+  {
+   "id": "CIV5-COMPUTE-09",
+   "title": "Compute Rationing & Scheduling — Civilization V (Multiversal / reality-scale (hypothetical))",
+   "category": "Civilization V · Compute",
+   "summary": "At Civilization V scale (Multiversal / reality-scale (hypothetical), beyond observable universe / hypothetical other universes), fair allocation of finite compute across a civilization. Sized for unbounded in the hypothesis (speculative) with an order-of-magnitude power context of 1e+56 W (Proposed Type V extension (multiverse-scale; purely hypothetical, beyond established physics)). Problems: Priority disputes, starvation; Scale problem: coordination across beyond observable universe / hypothetical other universes — light-speed delay forbids real-time central control.; Evidence problem: no observed example exists; every number here is a model assumption, not a measurement.; Safety/governance problem: failure or misuse at this scale harms many people; bounded design, audit, and shutdown are required. Solve attempts: simulator; calculator; spec; replacement Worked example: {'demand': 8.999999999999998e+44, 'unit': 'ops/s', 'efficiency': 0.86, 'required_capacity': 1.0465116279069766e+45, 'waste_or_loss': 1.4651162790697677e+44, 'note': 'Illustrative arithmetic only. Demand = field base x civ scale factor (x10^10 per civ step in this model) x index. Not a measurement or forecast.'}",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/civ-future-tech/",
+   "source": "Speculative design study, GENERATED. SPECULATIVE / DESIGN STUDY. Purely hypothetical. Treated here as a design-fiction / limits-analysis exercise, never as established fact. Kardashev framing is an energy-scale thought experiment, not evidence."
+  },
+  {
+   "id": "CIV5-COMPUTE-10",
+   "title": "Archive-Grade Cold Storage — Civilization V (Multiversal / reality-scale (hypothetical))",
+   "category": "Civilization V · Compute",
+   "summary": "At Civilization V scale (Multiversal / reality-scale (hypothetical), beyond observable universe / hypothetical other universes), petabyte-to-yottabyte archives readable for millennia. Sized for unbounded in the hypothesis (speculative) with an order-of-magnitude power context of 1e+56 W (Proposed Type V extension (multiverse-scale; purely hypothetical, beyond established physics)). Problems: Media decay, format obsolescence; Scale problem: coordination across beyond observable universe / hypothetical other universes — light-speed delay forbids real-time central control.; Evidence problem: no observed example exists; every number here is a model assumption, not a measurement.; Safety/governance problem: failure or misuse at this scale harms many people; bounded design, audit, and shutdown are required. Solve attempts: simulator; calculator; spec; replacement Worked example: {'demand': 1e+45, 'unit': 'ops/s', 'efficiency': 0.91, 'required_capacity': 1.0989010989010987e+45, 'waste_or_loss': 9.890109890109881e+43, 'note': 'Illustrative arithmetic only. Demand = field base x civ scale factor (x10^10 per civ step in this model) x index. Not a measurement or forecast.'}",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/civ-future-tech/",
+   "source": "Speculative design study, GENERATED. SPECULATIVE / DESIGN STUDY. Purely hypothetical. Treated here as a design-fiction / limits-analysis exercise, never as established fact. Kardashev framing is an energy-scale thought experiment, not evidence."
+  }
+ ]
+}

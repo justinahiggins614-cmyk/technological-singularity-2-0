@@ -1,0 +1,97 @@
+{
+ "name": "Civilization Future Tech — Civilization III · Energy Database 2.0",
+ "author": "Anonymous of Peace",
+ "free": "Free to use. No payment needed.",
+ "updated": "2026-12-28",
+ "honest": "SPECULATIVE design studies, GENERATED from 110 hand-written field concepts scaled across civs — not harvested fact, not proven buildable. Kardashev III is the classic scale; IV/V are proposed extensions. No weapons/defense-defeat/pathogen/toxin/explosive/ballistics/gene-drive content. Expandable: append records, never reduce. Local/static DB AI runs now; cloud database AI NOT deployed.",
+ "database": "civ-civilization-iii-energy-2-0",
+ "edition": "public",
+ "form": "2.0",
+ "expandable": true,
+ "generator": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/civ-future-tech/generator.html",
+ "generator_note": "Generator is an independent linked thing (own normal+2.0+phone+database forms), not buried in this database.",
+ "section": "civ-future-tech",
+ "group": "civilization-iii-energy",
+ "records": [
+  {
+   "id": "CIV3-ENERGY-01",
+   "title": "Stellar Enclosure Arrays — Civilization III (Galactic)",
+   "category": "Civilization III · Energy",
+   "summary": "At Civilization III scale (Galactic, galactic (10^4-10^5 light-years)), swarm collectors around many stars converting light to usable power. Sized for 10^15-10^18 sophonts / habitats (speculative) with an order-of-magnitude power context of 1e+36 W (Kardashev Type III (galactic energy scale, ~10^36 W order-of-magnitude in the classic framing)). Problems: Heat rejection, station-keeping, material mass; Scale problem: coordination across galactic (10^4-10^5 light-years) — light-speed delay forbids real-time central control.; Evidence problem: no observed example exists; every number here is a model assumption, not a measurement.; Safety/governance problem: failure or misuse at this scale harms many people; bounded design, audit, and shutdown are required. Solve attempts: simulator; calculator; spec; replacement Worked example: {'demand': 1000000000000.0, 'unit': 'W', 'efficiency': 0.4, 'required_capacity': 2500000000000.0, 'waste_or_loss': 1500000000000.0, 'note': 'Illustrative arithmetic only. Demand = field base x civ scale factor (x10^10 per civ step in this model) x index. Not a measurement or forecast.'}",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/civ-future-tech/",
+   "source": "Speculative design study, GENERATED. SPECULATIVE / DESIGN STUDY. Classic Kardashev III. Still speculative: no observed example. Kardashev framing is an energy-scale thought experiment, not evidence."
+  },
+  {
+   "id": "CIV3-ENERGY-02",
+   "title": "Fusion Fuel Logistics Web — Civilization III (Galactic)",
+   "category": "Civilization III · Energy",
+   "summary": "At Civilization III scale (Galactic, galactic (10^4-10^5 light-years)), automated harvesting and distribution of fusion fuel across systems. Sized for 10^15-10^18 sophonts / habitats (speculative) with an order-of-magnitude power context of 1e+36 W (Kardashev Type III (galactic energy scale, ~10^36 W order-of-magnitude in the classic framing)). Problems: Fuel scarcity in old systems, transport loss; Scale problem: coordination across galactic (10^4-10^5 light-years) — light-speed delay forbids real-time central control.; Evidence problem: no observed example exists; every number here is a model assumption, not a measurement.; Safety/governance problem: failure or misuse at this scale harms many people; bounded design, audit, and shutdown are required. Solve attempts: simulator; calculator; spec; replacement Worked example: {'demand': 2000000000000.0, 'unit': 'W', 'efficiency': 0.45, 'required_capacity': 4444444444444.444, 'waste_or_loss': 2444444444444.4443, 'note': 'Illustrative arithmetic only. Demand = field base x civ scale factor (x10^10 per civ step in this model) x index. Not a measurement or forecast.'}",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/civ-future-tech/",
+   "source": "Speculative design study, GENERATED. SPECULATIVE / DESIGN STUDY. Classic Kardashev III. Still speculative: no observed example. Kardashev framing is an energy-scale thought experiment, not evidence."
+  },
+  {
+   "id": "CIV3-ENERGY-03",
+   "title": "Antimatter-Free Energy Storage — Civilization III (Galactic)",
+   "category": "Civilization III · Energy",
+   "summary": "At Civilization III scale (Galactic, galactic (10^4-10^5 light-years)), non-antimatter dense storage (superconducting, kinetic, thermal, chemical lattices). Sized for 10^15-10^18 sophonts / habitats (speculative) with an order-of-magnitude power context of 1e+36 W (Kardashev Type III (galactic energy scale, ~10^36 W order-of-magnitude in the classic framing)). Problems: Storage density vs safety and self-discharge; Scale problem: coordination across galactic (10^4-10^5 light-years) — light-speed delay forbids real-time central control.; Evidence problem: no observed example exists; every number here is a model assumption, not a measurement.; Safety/governance problem: failure or misuse at this scale harms many people; bounded design, audit, and shutdown are required. Solve attempts: simulator; calculator; spec; replacement Worked example: {'demand': 3000000000000.0, 'unit': 'W', 'efficiency': 0.5, 'required_capacity': 6000000000000.0, 'waste_or_loss': 3000000000000.0, 'note': 'Illustrative arithmetic only. Demand = field base x civ scale factor (x10^10 per civ step in this model) x index. Not a measurement or forecast.'}",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/civ-future-tech/",
+   "source": "Speculative design study, GENERATED. SPECULATIVE / DESIGN STUDY. Classic Kardashev III. Still speculative: no observed example. Kardashev framing is an energy-scale thought experiment, not evidence."
+  },
+  {
+   "id": "CIV3-ENERGY-04",
+   "title": "Waste-Heat Recycling Cities — Civilization III (Galactic)",
+   "category": "Civilization III · Energy",
+   "summary": "At Civilization III scale (Galactic, galactic (10^4-10^5 light-years)), habitats that cascade waste heat through industry, climate, and computation. Sized for 10^15-10^18 sophonts / habitats (speculative) with an order-of-magnitude power context of 1e+36 W (Kardashev Type III (galactic energy scale, ~10^36 W order-of-magnitude in the classic framing)). Problems: Thermodynamic floor: heat must finally be radiated; Scale problem: coordination across galactic (10^4-10^5 light-years) — light-speed delay forbids real-time central control.; Evidence problem: no observed example exists; every number here is a model assumption, not a measurement.; Safety/governance problem: failure or misuse at this scale harms many people; bounded design, audit, and shutdown are required. Solve attempts: simulator; calculator; spec; replacement Worked example: {'demand': 4000000000000.0, 'unit': 'W', 'efficiency': 0.55, 'required_capacity': 7272727272727.272, 'waste_or_loss': 3272727272727.2725, 'note': 'Illustrative arithmetic only. Demand = field base x civ scale factor (x10^10 per civ step in this model) x index. Not a measurement or forecast.'}",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/civ-future-tech/",
+   "source": "Speculative design study, GENERATED. SPECULATIVE / DESIGN STUDY. Classic Kardashev III. Still speculative: no observed example. Kardashev framing is an energy-scale thought experiment, not evidence."
+  },
+  {
+   "id": "CIV3-ENERGY-05",
+   "title": "Vacuum / Zero-Point Research Program — Civilization III (Galactic)",
+   "category": "Civilization III · Energy",
+   "summary": "At Civilization III scale (Galactic, galactic (10^4-10^5 light-years)), rigorous tests of whether vacuum energy can do net work. Sized for 10^15-10^18 sophonts / habitats (speculative) with an order-of-magnitude power context of 1e+36 W (Kardashev Type III (galactic energy scale, ~10^36 W order-of-magnitude in the classic framing)). Problems: Established physics: no demonstrated net extraction; Scale problem: coordination across galactic (10^4-10^5 light-years) — light-speed delay forbids real-time central control.; Evidence problem: no observed example exists; every number here is a model assumption, not a measurement.; Safety/governance problem: failure or misuse at this scale harms many people; bounded design, audit, and shutdown are required. Solve attempts: simulator; calculator; spec; replacement Worked example: {'demand': 5000000000000.0, 'unit': 'W', 'efficiency': 0.6, 'required_capacity': 8333333333333.334, 'waste_or_loss': 3333333333333.334, 'note': 'Illustrative arithmetic only. Demand = field base x civ scale factor (x10^10 per civ step in this model) x index. Not a measurement or forecast.'}",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/civ-future-tech/",
+   "source": "Speculative design study, GENERATED. SPECULATIVE / DESIGN STUDY. Classic Kardashev III. Still speculative: no observed example. Kardashev framing is an energy-scale thought experiment, not evidence."
+  },
+  {
+   "id": "CIV3-ENERGY-06",
+   "title": "Dark-Energy Cosmology Probes — Civilization III (Galactic)",
+   "category": "Civilization III · Energy",
+   "summary": "At Civilization III scale (Galactic, galactic (10^4-10^5 light-years)), instruments measuring cosmic acceleration to test energy models. Sized for 10^15-10^18 sophonts / habitats (speculative) with an order-of-magnitude power context of 1e+36 W (Kardashev Type III (galactic energy scale, ~10^36 W order-of-magnitude in the classic framing)). Problems: Unknown mechanism; no engineering handle known; Scale problem: coordination across galactic (10^4-10^5 light-years) — light-speed delay forbids real-time central control.; Evidence problem: no observed example exists; every number here is a model assumption, not a measurement.; Safety/governance problem: failure or misuse at this scale harms many people; bounded design, audit, and shutdown are required. Solve attempts: simulator; calculator; spec; replacement Worked example: {'demand': 6000000000000.0, 'unit': 'W', 'efficiency': 0.65, 'required_capacity': 9230769230769.23, 'waste_or_loss': 3230769230769.2305, 'note': 'Illustrative arithmetic only. Demand = field base x civ scale factor (x10^10 per civ step in this model) x index. Not a measurement or forecast.'}",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/civ-future-tech/",
+   "source": "Speculative design study, GENERATED. SPECULATIVE / DESIGN STUDY. Classic Kardashev III. Still speculative: no observed example. Kardashev framing is an energy-scale thought experiment, not evidence."
+  },
+  {
+   "id": "CIV3-ENERGY-07",
+   "title": "Black-Hole Accretion Power Stations — Civilization III (Galactic)",
+   "category": "Civilization III · Energy",
+   "summary": "At Civilization III scale (Galactic, galactic (10^4-10^5 light-years)), using accretion disks / Penrose-type processes in theory studies. Sized for 10^15-10^18 sophonts / habitats (speculative) with an order-of-magnitude power context of 1e+36 W (Kardashev Type III (galactic energy scale, ~10^36 W order-of-magnitude in the classic framing)). Problems: Extreme environment, no demonstrated control; Scale problem: coordination across galactic (10^4-10^5 light-years) — light-speed delay forbids real-time central control.; Evidence problem: no observed example exists; every number here is a model assumption, not a measurement.; Safety/governance problem: failure or misuse at this scale harms many people; bounded design, audit, and shutdown are required. Solve attempts: simulator; calculator; spec; replacement Worked example: {'demand': 7000000000000.0, 'unit': 'W', 'efficiency': 0.7, 'required_capacity': 10000000000000.0, 'waste_or_loss': 3000000000000.0, 'note': 'Illustrative arithmetic only. Demand = field base x civ scale factor (x10^10 per civ step in this model) x index. Not a measurement or forecast.'}",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/civ-future-tech/",
+   "source": "Speculative design study, GENERATED. SPECULATIVE / DESIGN STUDY. Classic Kardashev III. Still speculative: no observed example. Kardashev framing is an energy-scale thought experiment, not evidence."
+  },
+  {
+   "id": "CIV3-ENERGY-08",
+   "title": "Interstellar Power Beaming — Civilization III (Galactic)",
+   "category": "Civilization III · Energy",
+   "summary": "At Civilization III scale (Galactic, galactic (10^4-10^5 light-years)), beamed power between systems for ships and habitats. Sized for 10^15-10^18 sophonts / habitats (speculative) with an order-of-magnitude power context of 1e+36 W (Kardashev Type III (galactic energy scale, ~10^36 W order-of-magnitude in the classic framing)). Problems: Diffraction, pointing, receiver size; Scale problem: coordination across galactic (10^4-10^5 light-years) — light-speed delay forbids real-time central control.; Evidence problem: no observed example exists; every number here is a model assumption, not a measurement.; Safety/governance problem: failure or misuse at this scale harms many people; bounded design, audit, and shutdown are required. Solve attempts: simulator; calculator; spec; replacement Worked example: {'demand': 8000000000000.0, 'unit': 'W', 'efficiency': 0.75, 'required_capacity': 10666666666666.666, 'waste_or_loss': 2666666666666.666, 'note': 'Illustrative arithmetic only. Demand = field base x civ scale factor (x10^10 per civ step in this model) x index. Not a measurement or forecast.'}",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/civ-future-tech/",
+   "source": "Speculative design study, GENERATED. SPECULATIVE / DESIGN STUDY. Classic Kardashev III. Still speculative: no observed example. Kardashev framing is an energy-scale thought experiment, not evidence."
+  },
+  {
+   "id": "CIV3-ENERGY-09",
+   "title": "Grid Resilience & Islanding — Civilization III (Galactic)",
+   "category": "Civilization III · Energy",
+   "summary": "At Civilization III scale (Galactic, galactic (10^4-10^5 light-years)), civilization grids that split into self-sufficient islands on failure. Sized for 10^15-10^18 sophonts / habitats (speculative) with an order-of-magnitude power context of 1e+36 W (Kardashev Type III (galactic energy scale, ~10^36 W order-of-magnitude in the classic framing)). Problems: Cascade failures across huge networks; Scale problem: coordination across galactic (10^4-10^5 light-years) — light-speed delay forbids real-time central control.; Evidence problem: no observed example exists; every number here is a model assumption, not a measurement.; Safety/governance problem: failure or misuse at this scale harms many people; bounded design, audit, and shutdown are required. Solve attempts: simulator; calculator; spec; replacement Worked example: {'demand': 9000000000000.0, 'unit': 'W', 'efficiency': 0.8, 'required_capacity': 11250000000000.0, 'waste_or_loss': 2250000000000.0, 'note': 'Illustrative arithmetic only. Demand = field base x civ scale factor (x10^10 per civ step in this model) x index. Not a measurement or forecast.'}",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/civ-future-tech/",
+   "source": "Speculative design study, GENERATED. SPECULATIVE / DESIGN STUDY. Classic Kardashev III. Still speculative: no observed example. Kardashev framing is an energy-scale thought experiment, not evidence."
+  },
+  {
+   "id": "CIV3-ENERGY-10",
+   "title": "Energy Accounting Standard — Civilization III (Galactic)",
+   "category": "Civilization III · Energy",
+   "summary": "At Civilization III scale (Galactic, galactic (10^4-10^5 light-years)), universal metering so every process reports true energy cost. Sized for 10^15-10^18 sophonts / habitats (speculative) with an order-of-magnitude power context of 1e+36 W (Kardashev Type III (galactic energy scale, ~10^36 W order-of-magnitude in the classic framing)). Problems: Hidden subsidies and double counting; Scale problem: coordination across galactic (10^4-10^5 light-years) — light-speed delay forbids real-time central control.; Evidence problem: no observed example exists; every number here is a model assumption, not a measurement.; Safety/governance problem: failure or misuse at this scale harms many people; bounded design, audit, and shutdown are required. Solve attempts: simulator; calculator; spec; replacement Worked example: {'demand': 10000000000000.0, 'unit': 'W', 'efficiency': 0.85, 'required_capacity': 11764705882352.941, 'waste_or_loss': 1764705882352.9414, 'note': 'Illustrative arithmetic only. Demand = field base x civ scale factor (x10^10 per civ step in this model) x index. Not a measurement or forecast.'}",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/civ-future-tech/",
+   "source": "Speculative design study, GENERATED. SPECULATIVE / DESIGN STUDY. Classic Kardashev III. Still speculative: no observed example. Kardashev framing is an energy-scale thought experiment, not evidence."
+  }
+ ]
+}

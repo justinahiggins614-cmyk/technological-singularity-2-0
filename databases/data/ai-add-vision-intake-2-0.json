@@ -1,0 +1,25 @@
+{
+ "name": "AI Additions — Vision Intake Database 2.0",
+ "author": "Anonymous of Peace",
+ "free": "Free to use. No payment needed.",
+ "updated": "2026-12-28",
+ "honest": "Local/static pieces run now on Pages. Embeddings are hashing/TF-IDF, NOT neural. Tool planner is rule-based, NOT an LLM. Vision is metadata/pixel stats, NO recognition/OCR. Cloud backend is code-ready, NOT deployed (owner token tap owed); no key in any page. Expandable: append records, never reduce. Local/static DB AI runs now; cloud database AI NOT deployed.",
+ "database": "ai-add-vision-intake-2-0",
+ "edition": "public",
+ "form": "2.0",
+ "expandable": true,
+ "generator": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/ai-additions/generator.html",
+ "generator_note": "Generator is an independent linked thing (own normal+2.0+phone+database forms), not buried in this database.",
+ "section": "ai-additions",
+ "group": "vision-intake",
+ "records": [
+  {
+   "id": "mod-vision-intake",
+   "title": "Vision Intake",
+   "category": "module",
+   "summary": "Upload/preview/metadata/pixel statistics. Honest limit: no recognition/OCR/caption Path: core/vision.js",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/ai-additions/",
+   "source": "AI Additions 2026-12-28 package record, stored"
+  }
+ ]
+}

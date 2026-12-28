@@ -1,0 +1,145 @@
+{
+ "name": "Signature Knowledge Libraries — Laws & Public Codes Signature Database 2.0",
+ "author": "Anonymous of Peace",
+ "free": "Free to use. No payment needed.",
+ "updated": "2026-12-28",
+ "honest": "Public-domain / open metadata only. No paywall text, no private data. Every Signature record pairs its official record with provenance. Domain plan is a plan only — no domain purchased. Expandable: append records, never reduce. Local/static DB AI runs now; cloud database AI NOT deployed.",
+ "database": "knowledge-laws-public-codes-signature-2-0",
+ "edition": "signature",
+ "form": "2.0",
+ "expandable": true,
+ "generator": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/knowledge-libraries/generator.html",
+ "generator_note": "Generator is an independent linked thing (own normal+2.0+phone+database forms), not buried in this database.",
+ "section": "knowledge-libraries",
+ "group": "laws-public-codes",
+ "records": [
+  {
+   "id": "KL-16-0001-SIG",
+   "title": "US Constitution (1788)",
+   "category": "Laws & Public Codes",
+   "summary": "Supreme law of the United States; public-domain government text. Signature edition: original reorganization for study and AI retrieval — same identified work/fact as the paired official record, with citation maker formats, cross-reference keys, and provenance preserved. Not a copy of any paywalled text.",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/knowledge-libraries/",
+   "source": " | Signature original descriptor/organization; underlying official record license: Public domain (US federal government works); summaries original, not legal advice | pair KL-16-0001"
+  },
+  {
+   "id": "KL-16-0002-SIG",
+   "title": "Bill of Rights (1791)",
+   "category": "Laws & Public Codes",
+   "summary": "First ten amendments to the US Constitution; public domain. Signature edition: original reorganization for study and AI retrieval — same identified work/fact as the paired official record, with citation maker formats, cross-reference keys, and provenance preserved. Not a copy of any paywalled text.",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/knowledge-libraries/",
+   "source": " | Signature original descriptor/organization; underlying official record license: Public domain (US federal government works); summaries original, not legal advice | pair KL-16-0002"
+  },
+  {
+   "id": "KL-16-0003-SIG",
+   "title": "Declaration of Independence (1776)",
+   "category": "Laws & Public Codes",
+   "summary": "Founding document of the United States; public domain. Signature edition: original reorganization for study and AI retrieval — same identified work/fact as the paired official record, with citation maker formats, cross-reference keys, and provenance preserved. Not a copy of any paywalled text.",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/knowledge-libraries/",
+   "source": " | Signature original descriptor/organization; underlying official record license: Public domain (US federal government works); summaries original, not legal advice | pair KL-16-0003"
+  },
+  {
+   "id": "KL-16-0004-SIG",
+   "title": "Copyright Act — 17 USC",
+   "category": "Laws & Public Codes",
+   "summary": "Federal copyright law; public-domain government text, summarized here only. Signature edition: original reorganization for study and AI retrieval — same identified work/fact as the paired official record, with citation maker formats, cross-reference keys, and provenance preserved. Not a copy of any paywalled text.",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/knowledge-libraries/",
+   "source": " | Signature original descriptor/organization; underlying official record license: Public domain (US federal government works); summaries original, not legal advice | pair KL-16-0004"
+  },
+  {
+   "id": "KL-16-0005-SIG",
+   "title": "Freedom of Information Act (1966)",
+   "category": "Laws & Public Codes",
+   "summary": "Law granting public access to federal agency records; public domain text. Signature edition: original reorganization for study and AI retrieval — same identified work/fact as the paired official record, with citation maker formats, cross-reference keys, and provenance preserved. Not a copy of any paywalled text.",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/knowledge-libraries/",
+   "source": " | Signature original descriptor/organization; underlying official record license: Public domain (US federal government works); summaries original, not legal advice | pair KL-16-0005"
+  },
+  {
+   "id": "KL-16-0006-SIG",
+   "title": "Civil Rights Act of 1964",
+   "category": "Laws & Public Codes",
+   "summary": "Federal law prohibiting discrimination; public domain text. Signature edition: original reorganization for study and AI retrieval — same identified work/fact as the paired official record, with citation maker formats, cross-reference keys, and provenance preserved. Not a copy of any paywalled text.",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/knowledge-libraries/",
+   "source": " | Signature original descriptor/organization; underlying official record license: Public domain (US federal government works); summaries original, not legal advice | pair KL-16-0006"
+  },
+  {
+   "id": "KL-16-0007-SIG",
+   "title": "Americans with Disabilities Act (1990)",
+   "category": "Laws & Public Codes",
+   "summary": "Federal civil-rights law on disability access; public domain text. Signature edition: original reorganization for study and AI retrieval — same identified work/fact as the paired official record, with citation maker formats, cross-reference keys, and provenance preserved. Not a copy of any paywalled text.",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/knowledge-libraries/",
+   "source": " | Signature original descriptor/organization; underlying official record license: Public domain (US federal government works); summaries original, not legal advice | pair KL-16-0007"
+  },
+  {
+   "id": "KL-16-0008-SIG",
+   "title": "Clean Air Act",
+   "category": "Laws & Public Codes",
+   "summary": "Federal law regulating air emissions; public domain text. Signature edition: original reorganization for study and AI retrieval — same identified work/fact as the paired official record, with citation maker formats, cross-reference keys, and provenance preserved. Not a copy of any paywalled text.",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/knowledge-libraries/",
+   "source": " | Signature original descriptor/organization; underlying official record license: Public domain (US federal government works); summaries original, not legal advice | pair KL-16-0008"
+  },
+  {
+   "id": "KL-16-0009-SIG",
+   "title": "Voting Rights Act of 1965",
+   "category": "Laws & Public Codes",
+   "summary": "Federal law protecting voting rights; public domain text. Signature edition: original reorganization for study and AI retrieval — same identified work/fact as the paired official record, with citation maker formats, cross-reference keys, and provenance preserved. Not a copy of any paywalled text.",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/knowledge-libraries/",
+   "source": " | Signature original descriptor/organization; underlying official record license: Public domain (US federal government works); summaries original, not legal advice | pair KL-16-0009"
+  },
+  {
+   "id": "KL-16-0010-SIG",
+   "title": "Federal Rules of Civil Procedure",
+   "category": "Laws & Public Codes",
+   "summary": "Rules governing US federal civil cases; public domain text. Signature edition: original reorganization for study and AI retrieval — same identified work/fact as the paired official record, with citation maker formats, cross-reference keys, and provenance preserved. Not a copy of any paywalled text.",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/knowledge-libraries/",
+   "source": " | Signature original descriptor/organization; underlying official record license: Public domain (US federal government works); summaries original, not legal advice | pair KL-16-0010"
+  },
+  {
+   "id": "KL-16-0011-SIG",
+   "title": "Uniform Commercial Code (overview)",
+   "category": "Laws & Public Codes",
+   "summary": "Model commercial law adopted by states; overview metadata only. Signature edition: original reorganization for study and AI retrieval — same identified work/fact as the paired official record, with citation maker formats, cross-reference keys, and provenance preserved. Not a copy of any paywalled text.",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/knowledge-libraries/",
+   "source": " | Signature original descriptor/organization; underlying official record license: Public domain (US federal government works); summaries original, not legal advice | pair KL-16-0011"
+  },
+  {
+   "id": "KL-16-0012-SIG",
+   "title": "Geneva Conventions (1949)",
+   "category": "Laws & Public Codes",
+   "summary": "International humanitarian law treaties; official texts via ICRC. Signature edition: original reorganization for study and AI retrieval — same identified work/fact as the paired official record, with citation maker formats, cross-reference keys, and provenance preserved. Not a copy of any paywalled text.",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/knowledge-libraries/",
+   "source": " | Signature original descriptor/organization; underlying official record license: Public domain (US federal government works); summaries original, not legal advice | pair KL-16-0012"
+  },
+  {
+   "id": "KL-16-0013-SIG",
+   "title": "Universal Declaration of Human Rights (1948)",
+   "category": "Laws & Public Codes",
+   "summary": "UN declaration of fundamental human rights; freely available. Signature edition: original reorganization for study and AI retrieval — same identified work/fact as the paired official record, with citation maker formats, cross-reference keys, and provenance preserved. Not a copy of any paywalled text.",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/knowledge-libraries/",
+   "source": " | Signature original descriptor/organization; underlying official record license: Public domain (US federal government works); summaries original, not legal advice | pair KL-16-0013"
+  },
+  {
+   "id": "KL-16-0014-SIG",
+   "title": "Patent Act — 35 USC",
+   "category": "Laws & Public Codes",
+   "summary": "Federal patent law; public-domain government text. Signature edition: original reorganization for study and AI retrieval — same identified work/fact as the paired official record, with citation maker formats, cross-reference keys, and provenance preserved. Not a copy of any paywalled text.",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/knowledge-libraries/",
+   "source": " | Signature original descriptor/organization; underlying official record license: Public domain (US federal government works); summaries original, not legal advice | pair KL-16-0014"
+  },
+  {
+   "id": "KL-16-0015-SIG",
+   "title": "Trademark Act (Lanham Act) — 15 USC",
+   "category": "Laws & Public Codes",
+   "summary": "Federal trademark law; public-domain government text. Signature edition: original reorganization for study and AI retrieval — same identified work/fact as the paired official record, with citation maker formats, cross-reference keys, and provenance preserved. Not a copy of any paywalled text.",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/knowledge-libraries/",
+   "source": " | Signature original descriptor/organization; underlying official record license: Public domain (US federal government works); summaries original, not legal advice | pair KL-16-0015"
+  },
+  {
+   "id": "KL-16-0016-SIG",
+   "title": "Social Security Act (1935)",
+   "category": "Laws & Public Codes",
+   "summary": "Federal law establishing Social Security programs; public domain text. Signature edition: original reorganization for study and AI retrieval — same identified work/fact as the paired official record, with citation maker formats, cross-reference keys, and provenance preserved. Not a copy of any paywalled text.",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/knowledge-libraries/",
+   "source": " | Signature original descriptor/organization; underlying official record license: Public domain (US federal government works); summaries original, not legal advice | pair KL-16-0016"
+  }
+ ]
+}

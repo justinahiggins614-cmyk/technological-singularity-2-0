@@ -1,0 +1,145 @@
+{
+ "name": "Signature Knowledge Libraries — Constants Signature Database 2.0",
+ "author": "Anonymous of Peace",
+ "free": "Free to use. No payment needed.",
+ "updated": "2026-12-28",
+ "honest": "Public-domain / open metadata only. No paywall text, no private data. Every Signature record pairs its official record with provenance. Domain plan is a plan only — no domain purchased. Expandable: append records, never reduce. Local/static DB AI runs now; cloud database AI NOT deployed.",
+ "database": "knowledge-constants-signature-2-0",
+ "edition": "signature",
+ "form": "2.0",
+ "expandable": true,
+ "generator": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/knowledge-libraries/generator.html",
+ "generator_note": "Generator is an independent linked thing (own normal+2.0+phone+database forms), not buried in this database.",
+ "section": "knowledge-libraries",
+ "group": "constants",
+ "records": [
+  {
+   "id": "KL-07-0001-SIG",
+   "title": "Speed of Light (c)",
+   "category": "Constants",
+   "summary": "299,792,458 m/s exactly (SI definition). Signature edition: original reorganization for study and AI retrieval — same identified work/fact as the paired official record, with citation maker formats, cross-reference keys, and provenance preserved. Not a copy of any paywalled text.",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/knowledge-libraries/",
+   "source": " | Signature original descriptor/organization; underlying official record license: Public reference data (NIST); values are facts | pair KL-07-0001"
+  },
+  {
+   "id": "KL-07-0002-SIG",
+   "title": "Gravitational Constant (G)",
+   "category": "Constants",
+   "summary": "Approximately 6.67430e-11 m^3 kg^-1 s^-2 (CODATA). Signature edition: original reorganization for study and AI retrieval — same identified work/fact as the paired official record, with citation maker formats, cross-reference keys, and provenance preserved. Not a copy of any paywalled text.",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/knowledge-libraries/",
+   "source": " | Signature original descriptor/organization; underlying official record license: Public reference data (NIST); values are facts | pair KL-07-0002"
+  },
+  {
+   "id": "KL-07-0003-SIG",
+   "title": "Planck Constant (h)",
+   "category": "Constants",
+   "summary": "6.62607015e-34 J s exactly (SI definition). Signature edition: original reorganization for study and AI retrieval — same identified work/fact as the paired official record, with citation maker formats, cross-reference keys, and provenance preserved. Not a copy of any paywalled text.",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/knowledge-libraries/",
+   "source": " | Signature original descriptor/organization; underlying official record license: Public reference data (NIST); values are facts | pair KL-07-0003"
+  },
+  {
+   "id": "KL-07-0004-SIG",
+   "title": "Elementary Charge (e)",
+   "category": "Constants",
+   "summary": "1.602176634e-19 C exactly (SI definition). Signature edition: original reorganization for study and AI retrieval — same identified work/fact as the paired official record, with citation maker formats, cross-reference keys, and provenance preserved. Not a copy of any paywalled text.",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/knowledge-libraries/",
+   "source": " | Signature original descriptor/organization; underlying official record license: Public reference data (NIST); values are facts | pair KL-07-0004"
+  },
+  {
+   "id": "KL-07-0005-SIG",
+   "title": "Avogadro Constant (N_A)",
+   "category": "Constants",
+   "summary": "6.02214076e23 mol^-1 exactly (SI definition). Signature edition: original reorganization for study and AI retrieval — same identified work/fact as the paired official record, with citation maker formats, cross-reference keys, and provenance preserved. Not a copy of any paywalled text.",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/knowledge-libraries/",
+   "source": " | Signature original descriptor/organization; underlying official record license: Public reference data (NIST); values are facts | pair KL-07-0005"
+  },
+  {
+   "id": "KL-07-0006-SIG",
+   "title": "Boltzmann Constant (k)",
+   "category": "Constants",
+   "summary": "1.380649e-23 J/K exactly (SI definition). Signature edition: original reorganization for study and AI retrieval — same identified work/fact as the paired official record, with citation maker formats, cross-reference keys, and provenance preserved. Not a copy of any paywalled text.",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/knowledge-libraries/",
+   "source": " | Signature original descriptor/organization; underlying official record license: Public reference data (NIST); values are facts | pair KL-07-0006"
+  },
+  {
+   "id": "KL-07-0007-SIG",
+   "title": "Reduced Planck Constant (hbar)",
+   "category": "Constants",
+   "summary": "h / (2 pi), approximately 1.054571817e-34 J s. Signature edition: original reorganization for study and AI retrieval — same identified work/fact as the paired official record, with citation maker formats, cross-reference keys, and provenance preserved. Not a copy of any paywalled text.",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/knowledge-libraries/",
+   "source": " | Signature original descriptor/organization; underlying official record license: Public reference data (NIST); values are facts | pair KL-07-0007"
+  },
+  {
+   "id": "KL-07-0008-SIG",
+   "title": "Standard Gravity (g)",
+   "category": "Constants",
+   "summary": "9.80665 m/s^2 by definition. Signature edition: original reorganization for study and AI retrieval — same identified work/fact as the paired official record, with citation maker formats, cross-reference keys, and provenance preserved. Not a copy of any paywalled text.",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/knowledge-libraries/",
+   "source": " | Signature original descriptor/organization; underlying official record license: Public reference data (NIST); values are facts | pair KL-07-0008"
+  },
+  {
+   "id": "KL-07-0009-SIG",
+   "title": "Gas Constant (R)",
+   "category": "Constants",
+   "summary": "Approximately 8.314462618 J mol^-1 K^-1. Signature edition: original reorganization for study and AI retrieval — same identified work/fact as the paired official record, with citation maker formats, cross-reference keys, and provenance preserved. Not a copy of any paywalled text.",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/knowledge-libraries/",
+   "source": " | Signature original descriptor/organization; underlying official record license: Public reference data (NIST); values are facts | pair KL-07-0009"
+  },
+  {
+   "id": "KL-07-0010-SIG",
+   "title": "Electron Mass",
+   "category": "Constants",
+   "summary": "Approximately 9.1093837e-31 kg (CODATA). Signature edition: original reorganization for study and AI retrieval — same identified work/fact as the paired official record, with citation maker formats, cross-reference keys, and provenance preserved. Not a copy of any paywalled text.",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/knowledge-libraries/",
+   "source": " | Signature original descriptor/organization; underlying official record license: Public reference data (NIST); values are facts | pair KL-07-0010"
+  },
+  {
+   "id": "KL-07-0011-SIG",
+   "title": "Proton Mass",
+   "category": "Constants",
+   "summary": "Approximately 1.67262192e-27 kg (CODATA). Signature edition: original reorganization for study and AI retrieval — same identified work/fact as the paired official record, with citation maker formats, cross-reference keys, and provenance preserved. Not a copy of any paywalled text.",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/knowledge-libraries/",
+   "source": " | Signature original descriptor/organization; underlying official record license: Public reference data (NIST); values are facts | pair KL-07-0011"
+  },
+  {
+   "id": "KL-07-0012-SIG",
+   "title": "Fine-Structure Constant (alpha)",
+   "category": "Constants",
+   "summary": "Approximately 1/137.036, dimensionless. Signature edition: original reorganization for study and AI retrieval — same identified work/fact as the paired official record, with citation maker formats, cross-reference keys, and provenance preserved. Not a copy of any paywalled text.",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/knowledge-libraries/",
+   "source": " | Signature original descriptor/organization; underlying official record license: Public reference data (NIST); values are facts | pair KL-07-0012"
+  },
+  {
+   "id": "KL-07-0013-SIG",
+   "title": "Vacuum Permittivity (epsilon_0)",
+   "category": "Constants",
+   "summary": "Approximately 8.8541878128e-12 F/m. Signature edition: original reorganization for study and AI retrieval — same identified work/fact as the paired official record, with citation maker formats, cross-reference keys, and provenance preserved. Not a copy of any paywalled text.",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/knowledge-libraries/",
+   "source": " | Signature original descriptor/organization; underlying official record license: Public reference data (NIST); values are facts | pair KL-07-0013"
+  },
+  {
+   "id": "KL-07-0014-SIG",
+   "title": "Vacuum Permeability (mu_0)",
+   "category": "Constants",
+   "summary": "Approximately 1.25663706212e-6 H/m. Signature edition: original reorganization for study and AI retrieval — same identified work/fact as the paired official record, with citation maker formats, cross-reference keys, and provenance preserved. Not a copy of any paywalled text.",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/knowledge-libraries/",
+   "source": " | Signature original descriptor/organization; underlying official record license: Public reference data (NIST); values are facts | pair KL-07-0014"
+  },
+  {
+   "id": "KL-07-0015-SIG",
+   "title": "Stefan-Boltzmann Constant",
+   "category": "Constants",
+   "summary": "Approximately 5.670374419e-8 W m^-2 K^-4. Signature edition: original reorganization for study and AI retrieval — same identified work/fact as the paired official record, with citation maker formats, cross-reference keys, and provenance preserved. Not a copy of any paywalled text.",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/knowledge-libraries/",
+   "source": " | Signature original descriptor/organization; underlying official record license: Public reference data (NIST); values are facts | pair KL-07-0015"
+  },
+  {
+   "id": "KL-07-0016-SIG",
+   "title": "Pi (pi)",
+   "category": "Constants",
+   "summary": "Approximately 3.14159265358979, ratio of circumference to diameter. Signature edition: original reorganization for study and AI retrieval — same identified work/fact as the paired official record, with citation maker formats, cross-reference keys, and provenance preserved. Not a copy of any paywalled text.",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/knowledge-libraries/",
+   "source": " | Signature original descriptor/organization; underlying official record license: Public reference data (NIST); values are facts | pair KL-07-0016"
+  }
+ ]
+}

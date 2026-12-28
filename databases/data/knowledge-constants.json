@@ -1,0 +1,145 @@
+{
+ "name": "Signature Knowledge Libraries — Constants Database (normal)",
+ "author": "Anonymous of Peace",
+ "free": "Free to use. No payment needed.",
+ "updated": "2026-12-28",
+ "honest": "Public-domain / open metadata only. No paywall text, no private data. Every Signature record pairs its official record with provenance. Domain plan is a plan only — no domain purchased. Expandable: append records, never reduce. Local/static DB AI runs now; cloud database AI NOT deployed.",
+ "database": "knowledge-constants",
+ "edition": "public",
+ "form": "normal",
+ "expandable": true,
+ "generator": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/knowledge-libraries/generator.html",
+ "generator_note": "Generator is an independent linked thing (own normal+2.0+phone+database forms), not buried in this database.",
+ "section": "knowledge-libraries",
+ "group": "constants",
+ "records": [
+  {
+   "id": "KL-07-0001-OFF",
+   "title": "Speed of Light (c)",
+   "category": "Constants",
+   "summary": "299,792,458 m/s exactly (SI definition). ",
+   "url": "https://physics.nist.gov/cuu/Constants/",
+   "source": "CODATA / NIST reference values | Public reference data (NIST); values are facts | pair KL-07-0001"
+  },
+  {
+   "id": "KL-07-0002-OFF",
+   "title": "Gravitational Constant (G)",
+   "category": "Constants",
+   "summary": "Approximately 6.67430e-11 m^3 kg^-1 s^-2 (CODATA). ",
+   "url": "https://physics.nist.gov/cuu/Constants/",
+   "source": "CODATA / NIST reference values | Public reference data (NIST); values are facts | pair KL-07-0002"
+  },
+  {
+   "id": "KL-07-0003-OFF",
+   "title": "Planck Constant (h)",
+   "category": "Constants",
+   "summary": "6.62607015e-34 J s exactly (SI definition). ",
+   "url": "https://physics.nist.gov/cuu/Constants/",
+   "source": "CODATA / NIST reference values | Public reference data (NIST); values are facts | pair KL-07-0003"
+  },
+  {
+   "id": "KL-07-0004-OFF",
+   "title": "Elementary Charge (e)",
+   "category": "Constants",
+   "summary": "1.602176634e-19 C exactly (SI definition). ",
+   "url": "https://physics.nist.gov/cuu/Constants/",
+   "source": "CODATA / NIST reference values | Public reference data (NIST); values are facts | pair KL-07-0004"
+  },
+  {
+   "id": "KL-07-0005-OFF",
+   "title": "Avogadro Constant (N_A)",
+   "category": "Constants",
+   "summary": "6.02214076e23 mol^-1 exactly (SI definition). ",
+   "url": "https://physics.nist.gov/cuu/Constants/",
+   "source": "CODATA / NIST reference values | Public reference data (NIST); values are facts | pair KL-07-0005"
+  },
+  {
+   "id": "KL-07-0006-OFF",
+   "title": "Boltzmann Constant (k)",
+   "category": "Constants",
+   "summary": "1.380649e-23 J/K exactly (SI definition). ",
+   "url": "https://physics.nist.gov/cuu/Constants/",
+   "source": "CODATA / NIST reference values | Public reference data (NIST); values are facts | pair KL-07-0006"
+  },
+  {
+   "id": "KL-07-0007-OFF",
+   "title": "Reduced Planck Constant (hbar)",
+   "category": "Constants",
+   "summary": "h / (2 pi), approximately 1.054571817e-34 J s. ",
+   "url": "https://physics.nist.gov/cuu/Constants/",
+   "source": "CODATA / NIST reference values | Public reference data (NIST); values are facts | pair KL-07-0007"
+  },
+  {
+   "id": "KL-07-0008-OFF",
+   "title": "Standard Gravity (g)",
+   "category": "Constants",
+   "summary": "9.80665 m/s^2 by definition. ",
+   "url": "https://physics.nist.gov/cuu/Constants/",
+   "source": "CODATA / NIST reference values | Public reference data (NIST); values are facts | pair KL-07-0008"
+  },
+  {
+   "id": "KL-07-0009-OFF",
+   "title": "Gas Constant (R)",
+   "category": "Constants",
+   "summary": "Approximately 8.314462618 J mol^-1 K^-1. ",
+   "url": "https://physics.nist.gov/cuu/Constants/",
+   "source": "CODATA / NIST reference values | Public reference data (NIST); values are facts | pair KL-07-0009"
+  },
+  {
+   "id": "KL-07-0010-OFF",
+   "title": "Electron Mass",
+   "category": "Constants",
+   "summary": "Approximately 9.1093837e-31 kg (CODATA). ",
+   "url": "https://physics.nist.gov/cuu/Constants/",
+   "source": "CODATA / NIST reference values | Public reference data (NIST); values are facts | pair KL-07-0010"
+  },
+  {
+   "id": "KL-07-0011-OFF",
+   "title": "Proton Mass",
+   "category": "Constants",
+   "summary": "Approximately 1.67262192e-27 kg (CODATA). ",
+   "url": "https://physics.nist.gov/cuu/Constants/",
+   "source": "CODATA / NIST reference values | Public reference data (NIST); values are facts | pair KL-07-0011"
+  },
+  {
+   "id": "KL-07-0012-OFF",
+   "title": "Fine-Structure Constant (alpha)",
+   "category": "Constants",
+   "summary": "Approximately 1/137.036, dimensionless. ",
+   "url": "https://physics.nist.gov/cuu/Constants/",
+   "source": "CODATA / NIST reference values | Public reference data (NIST); values are facts | pair KL-07-0012"
+  },
+  {
+   "id": "KL-07-0013-OFF",
+   "title": "Vacuum Permittivity (epsilon_0)",
+   "category": "Constants",
+   "summary": "Approximately 8.8541878128e-12 F/m. ",
+   "url": "https://physics.nist.gov/cuu/Constants/",
+   "source": "CODATA / NIST reference values | Public reference data (NIST); values are facts | pair KL-07-0013"
+  },
+  {
+   "id": "KL-07-0014-OFF",
+   "title": "Vacuum Permeability (mu_0)",
+   "category": "Constants",
+   "summary": "Approximately 1.25663706212e-6 H/m. ",
+   "url": "https://physics.nist.gov/cuu/Constants/",
+   "source": "CODATA / NIST reference values | Public reference data (NIST); values are facts | pair KL-07-0014"
+  },
+  {
+   "id": "KL-07-0015-OFF",
+   "title": "Stefan-Boltzmann Constant",
+   "category": "Constants",
+   "summary": "Approximately 5.670374419e-8 W m^-2 K^-4. ",
+   "url": "https://physics.nist.gov/cuu/Constants/",
+   "source": "CODATA / NIST reference values | Public reference data (NIST); values are facts | pair KL-07-0015"
+  },
+  {
+   "id": "KL-07-0016-OFF",
+   "title": "Pi (pi)",
+   "category": "Constants",
+   "summary": "Approximately 3.14159265358979, ratio of circumference to diameter. ",
+   "url": "https://physics.nist.gov/cuu/Constants/",
+   "source": "CODATA / NIST reference values | Public reference data (NIST); values are facts | pair KL-07-0016"
+  }
+ ]
+}

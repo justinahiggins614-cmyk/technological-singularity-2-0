@@ -27,7 +27,7 @@ for(const p of ['technologies/future.html','technologies/future-original.html'])
 ok(/cool\.html/.test(read('software/index.html'))&&/future\.html/.test(read('technologies/index.html')),'atlas links');
 const dm=json('databases/databases.json');ok(dm.databases.length===41,'27 section databases');
 for(const id of ['cool-programs','future-grade-technology']){const d=dm.databases.find(x=>x.id===id);ok(!!d&&d.ai&&d.phone_app&&d.explorer_original,'db '+id);ok(json('databases/data/'+id+'.json').records.length===220,'db records '+id);}
-const reg=json('capabilities/capabilities.json');ok(reg.capabilities.length===925,'registry 925');
+const reg=json('capabilities/capabilities.json');ok(reg.capabilities.length===946,'registry 946');
 for(const id of ['cool-programs','future-grade-technology','database-cool-programs','database-future-grade-technology'])ok(reg.capabilities.some(c=>c.id===id),'registry '+id);
 const Registry=require(path.join(R,'capabilities/registry.js'));
 const cs=Registry.checksum(reg);ok(cs.total===30&&cs.all_done,'checksum 30/30 '+cs.remaining.join(';'));
@@ -35,7 +35,7 @@ ok(Registry.expand(Registry.collapse(reg),reg).hash_matches===true,'collapse/exp
 const ab=read('abilities.js');ok(/return 'cool'/.test(ab)&&/return 'future'/.test(ab)&&/cool programs/.test(ab)&&/future grade/.test(ab),'solver routes cool/future');
 ok(/Cool Programs/.test(read('brain/index.html'))&&/Future-Grade/.test(read('brain/index.html'))&&/904/.test(read('brain/index.html')),'brain nodes+counts');
 ok(read('sw.js').includes('2.0.30')&&read('sw.js').includes('cool.html')&&read('sw.js').includes('future.html'),'SW 2.0.25 assets');
-ok(json('api.json').cool_programs.records===220&&json('api.json').future_grade_technology.records===220&&json('api.json').databases_hub.total===1959,'api cool/future/1959');
+ok(json('api.json').cool_programs.records===220&&json('api.json').future_grade_technology.records===220&&json('api.json').databases_hub.total===4123,'api cool/future/4123');
 ok(/Cool Programs/.test(read('llms.txt'))&&/Future-Grade/.test(read('llms.txt')),'llms entries');
 console.log(`cool-future: ${pass}/${pass+fail} pass`);
 if(fail)process.exitCode=1;
