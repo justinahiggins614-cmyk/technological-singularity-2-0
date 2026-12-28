@@ -66,3 +66,5 @@ Free to use. No fake employees — every page does the work or makes the product
 Signature Math — deterministic, proven by executed tests. It either works or it doesn't. Test it. No claim of consciousness or self-awareness is made.
 
 Complete-set package (2026-12-28): every job page generates its full set in one tap — public + Signature database records, generator, calculator, AI context, speck/patent draft (not filed), official-version spec, app package, accessible parity — downloadable .txt + .json, honest status per component. Master-catalog merge stays package-only, Justin's call. Example: job.html?id=plumber
+
+Depth + emerging + plain language (2026-12-28): every job page generates a depth profile (working day/week, tools, quality checks, failure modes, entry path, research checklist — verify licensing with the official source, no invented credentials or salary claims) and a plain-language summary in English or Spanish. Hub emerging-jobs watch: each role opens in the same guided photo/video shell, labeled generated. Skip links, focus outlines, aria-live outputs for screen readers; phone/screen-reader verdict still Justin's. Example: job.html?id=plumber

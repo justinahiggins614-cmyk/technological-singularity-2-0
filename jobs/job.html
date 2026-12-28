@@ -16,10 +16,11 @@ button,.btn{display:inline-block;background:var(--gold);color:#1a1400;border:0;f
 .btn.alt,button.alt{background:#16305e;color:var(--text);border:1px solid var(--line)}
 .muted{color:var(--muted)}.small{font-size:14px}.total{font-size:24px;font-weight:900;color:var(--gold)}
 pre{white-space:pre-wrap;background:#081a38;border:1px solid var(--line);border-radius:12px;padding:14px;max-height:460px;overflow:auto}
+:focus-visible{outline:3px solid var(--gold);outline-offset:2px}.skip{position:absolute;left:-9999px}.skip:focus{left:12px;top:12px;background:var(--gold);color:#1a1400;padding:10px 14px;border-radius:10px;z-index:9;font-weight:800}
 nav.top{display:flex;flex-wrap:wrap;gap:14px;padding:14px 16px;border-bottom:1px solid var(--line)}nav.top a{text-decoration:none;font-weight:700}
 li{margin:6px 0}.works a{font-weight:700}
 </style></head><body>
-<nav class="top"><a href="./">Jobs Universe</a><a href="fields/">All Fields</a><a href="../">Singularity Solver</a><a href="../options.html">All Options</a><a href="../mall/">Mall</a><a href="accessible.html">Plain accessible</a></nav>
+<a class="skip" href="#main">Skip to job service</a><nav class="top" aria-label="Jobs Universe"><a href="./">Jobs Universe</a><a href="fields/">All Fields</a><a href="../">Singularity Solver</a><a href="../options.html">All Options</a><a href="../mall/">Mall</a><a href="accessible.html">Plain accessible</a></nav>
 <main id="main"><p>Loading this job website…</p></main>
 <script src="jobs-data.js"></script><script src="jobs-core.js"></script>
 <script>
@@ -92,8 +93,16 @@ job.tasks.map(function(t){return '<li>'+esc(t)+'</li>';}).join('')+'</ul>'+
 '<button id="setDownload" class="alt" type="button" disabled>Download (.txt)</button>'+
 '<button id="setJson" class="alt" type="button" disabled>Download (.json)</button>'+
 '<button id="setCopy" class="alt" type="button" disabled>Copy</button></p>'+
-'<pre id="setOut" hidden></pre></section>'+
-'<p class="small muted">Honest label: template-derived starting point to tailor — family tasks/tools/outputs, no salary or employment statistics. Check licensing/credential requirements where required. Complete-set package generates live above; master-catalog merge is package-only pending Justin\'s call, and per-job researched depth is still in the hourly queue.</p>'+
+'<pre id="setOut" hidden aria-live="polite"></pre></section>'+
+'<section class="card" aria-label="Depth profile and plain language"><h2>Depth profile + plain language / español</h2>'+
+'<p class="muted">Give: one tap. Get: the full depth profile for this job — working day/week, tools, quality checks, failure modes, entry path and research checklist (verify licensing with the official source; no invented credentials or salary claims) — plus a plain-language summary in English or Spanish. Emerging jobs use this same shell from the hub watch list.</p>'+
+'<p><button id="depthBtn" type="button">Generate depth profile</button>'+
+'<button id="plainBtn" class="alt" type="button">Plain-language summary</button>'+
+'<button id="plainEsBtn" class="alt" type="button">Resumen en español</button>'+
+'<button id="depthDownload" class="alt" type="button" disabled>Download (.txt)</button>'+
+'<button id="depthCopy" class="alt" type="button" disabled>Copy</button></p>'+
+'<pre id="depthOut" hidden aria-live="polite"></pre></section>'+
+'<p class="small muted">Honest label: template-derived starting point to tailor — family tasks/tools/outputs, no salary or employment statistics. Check licensing/credential requirements where required. Complete-set package generates live above; master-catalog merge is package-only pending Justin\'s call, and depth profile is a generated scaffold to verify, not researched fact.</p>'+
 '<p>Own database + database AI: <a href="../databases/database.html?db=job:'+job.id+'">2.0 database</a> · <a href="../databases/database-original.html?db=job:'+job.id+'">original database</a> · <a href="../databases/">all databases</a> (separate phone app linked there)</p>'+
 '<p><button id="appPkgBtn" class="alt" type="button">Download separate app package (.json)</button></p>'+
 '<p class="small muted">Free to use. By Anonymous of Peace. Filed: '+C.hashId(job.id)+' · Original: <a href="job-original.html?id='+job.id+'">plain version</a> · <a href="./">All jobs</a> · <a href="fields/">All fields</a> · <a href="../capabilities/">Registry</a> · <a href="accessible.txt">Plain text index</a></p>';
@@ -157,6 +166,14 @@ document.getElementById('setBtn').onclick=function(){lastSet=C.completeSet(D,job
 document.getElementById('setDownload').onclick=function(){if(lastSet)download(job.id+'-complete-set.txt',lastSet.text);};
 document.getElementById('setJson').onclick=function(){if(lastSet)download(job.id+'-complete-set.json',lastSet.json);};
 document.getElementById('setCopy').onclick=function(){if(lastSet)copyText(lastSet.text);};
+var lastDepth='';
+function showDepth(t){lastDepth=t;var o=document.getElementById('depthOut');o.hidden=false;o.textContent=t;
+ document.getElementById('depthDownload').disabled=false;document.getElementById('depthCopy').disabled=false;}
+document.getElementById('depthBtn').onclick=function(){showDepth(C.depthProfile(D,job));};
+document.getElementById('plainBtn').onclick=function(){showDepth(C.plainSummary(job,'en'));};
+document.getElementById('plainEsBtn').onclick=function(){showDepth(C.plainSummary(job,'es'));};
+document.getElementById('depthDownload').onclick=function(){if(lastDepth)download(job.id+'-depth-profile.txt',lastDepth);};
+document.getElementById('depthCopy').onclick=function(){if(lastDepth)copyText(lastDepth);};
 document.getElementById('appPkgBtn').onclick=function(){var pkg={name:job.title+' — service app',short_name:job.title.slice(0,24),
  start_url:'job.html?id='+job.id,scope:'./',display:'standalone',
  note:'Separate app identity for this service; platform scope limits mean install uses the Jobs section manifest — this package is its standalone identity/spec, labeled honestly. Original app: job-original.html?id='+job.id};

@@ -19,10 +19,11 @@ button,.btn{display:inline-block;background:var(--gold);color:#1a1400;border:0;f
 .grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(240px,1fr));gap:12px}
 .job{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:14px}.job a{font-weight:800;font-size:17px;text-decoration:none}
 .muted{color:var(--muted)}.small{font-size:14px}pre{white-space:pre-wrap;background:#081a38;border:1px solid var(--line);border-radius:12px;padding:14px;max-height:420px;overflow:auto}
+:focus-visible{outline:3px solid var(--gold);outline-offset:2px}.skip{position:absolute;left:-9999px}.skip:focus{left:12px;top:12px;background:var(--gold);color:#1a1400;padding:10px 14px;border-radius:10px;z-index:9;font-weight:800}
 nav.top{display:flex;flex-wrap:wrap;gap:14px;padding:14px 16px;border-bottom:1px solid var(--line)}nav.top a{text-decoration:none;font-weight:700}
 </style></head><body>
-<nav class="top"><a href="../">Singularity Solver</a><a href="../options.html">All Options</a><a href="../mall/">Mall</a><a href="../ecosystem/">Ecosystem</a><a href="fields/">All Fields</a><a href="accessible.html">Plain accessible</a></nav>
-<main>
+<a class="skip" href="#main">Skip to jobs search</a><nav class="top" aria-label="Jobs Universe"><a href="../">Singularity Solver</a><a href="../options.html">All Options</a><a href="../mall/">Mall</a><a href="../ecosystem/">Ecosystem</a><a href="fields/">All Fields</a><a href="accessible.html">Plain accessible</a></nav>
+<main id="main">
 <p class="badge">2.0 SERVICE · JOBS UNIVERSE · WAVE 1 LIVE</p>
 <h1>Every job gets a website.</h1>
 <div class="giveget">
@@ -95,6 +96,9 @@ nav.top{display:flex;flex-wrap:wrap;gap:14px;padding:14px 16px;border-bottom:1px
 <p><a class="btn alt" href="job.html?id=frontend-engineer">Frontend Engineer complete set</a>
 <a class="btn alt" href="job.html?id=plumber">Plumber complete set</a>
 <a class="btn alt" href="job.html?id=computer-chip-maker">Computer Chip Maker complete set</a></p></section>
+<section class="card" aria-label="Emerging jobs watch"><h2 style="margin-top:0">Emerging-jobs watch — new work, same ready-to-go shell</h2>
+<p class="muted">AI-era, climate, space, biotech, creator and gig roles on watch. Each opens as a generated service/product page with guided photo/video intake, calculator, generator and service network — labeled generated, no fake employees or credentials. Every job page also now generates a depth profile plus plain-language / Spanish summary.</p>
+<p id="emergingList"></p></section>
 <p class="small muted">Honest label: wave 1 is a template-derived directory (structured family templates + explicit role lists) with a dynamic service page per job. Tasks/tools are starting points to tailor. No salary or employment statistics are claimed. Check licensing/credential requirements where required. Complete-set packages generate live on every job page; master-catalog merge is package-only pending Justin's call. Checked hourly until all possible jobs are covered.</p>
 <p class="small muted">Free to use. By Anonymous of Peace. Questions stay on your device; AI help routes to the Singularity solver with job context.</p>
 <p class="small">Plain links: <a href="accessible.txt">accessible.txt</a> · <a href="fields/">fields index</a> · <a href="../">Solver</a> · <a href="../mall/">Mall</a></p>
@@ -139,6 +143,7 @@ document.getElementById('needDownload').onclick=function(){if(lastNeed)download(
 document.getElementById('needCopy').onclick=function(){if(!lastNeed)return;var t=lastNeed.text;
  if(navigator.clipboard&&navigator.clipboard.writeText)navigator.clipboard.writeText(t).then(function(){alert('Copied.');},function(){prompt('Copy the spec:',t);});
  else prompt('Copy the spec:',t);};
+document.getElementById('emergingList').innerHTML=C.EMERGING.map(function(e){return '<a class="btn alt" href="'+e.href+'" title="'+esc(e.about)+'">'+esc(e.title)+'</a>';}).join(' ');
 var orgSel=document.getElementById('orgType');
 C.ORG_TYPES.forEach(function(t){var o=document.createElement('option');o.value=t.id;o.textContent=t.title;orgSel.appendChild(o);});
 var lastOrgType=null;

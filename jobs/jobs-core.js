@@ -479,13 +479,128 @@
     return { text:L.join('\n'), manifest:manifest, json:JSON.stringify(manifest,null,1),
       components:components, checksum:manifest.checksum };
   }
+
+  /* Hourly queue #7/#8/#9 (2026-12-28): per-job depth profile,
+     emerging-jobs watch, plain-language + Spanish shell, screen-reader
+     pass. Depth is a structured research/work profile generated from
+     the family record — honest label: NOT per-job researched fact, no
+     invented licensing, salary, or credential claims; it tells the
+     user exactly what to verify and where (official board, maker
+     manual, local code) before relying on it. */
+  function depthProfile(D, job){
+    var svc=serviceFor(job), calcDef=CALCS[job.calc]||CALCS.rate;
+    var works=(job.works||[]).map(function(id){ var j=byId(D,id); return j?j.title+' (job.html?id='+id+')':null; }).filter(Boolean);
+    var L=[job.title+' — DEPTH PROFILE (ready to go, self-sufficient)',
+      svc.headline,'Free to use. No fake employees, credentials, or vision.',
+      'Field: '+job.field+' · Family: '+job.family+' · Kind: '+svc.kind,'',
+      'HONEST LABEL','  Structured depth profile generated from this occupation record.',
+      '  It is a work/research scaffold, not per-job researched fact and not a credential.',
+      '  Verify licensing, permits, codes and credentials with the official source for your place before paid or regulated work.','',
+      'A WORKING DAY / WEEK','  [ ] Intake: describe the need, photo/video on device, deadline, budget, safety/license limits',
+      '  [ ] Plan: pick the task mini-service, run the calculator ('+calcDef.label+'), list tools/parts'];
+    (job.tasks||[]).forEach(function(t,i){ L.push('  [ ] Core work '+(i+1)+': '+t); });
+    L.push('  [ ] Verify: test the normal way twice; compare deliverables: '+(job.outputs||[]).join('; '),
+      '  [ ] Record: before/after photos, costs, time, what worked, next maintenance/follow-up',
+      '  [ ] Weekly: review numbers, quality, complaints, safety near-misses; fix the biggest bottleneck','',
+      'TOOLS — DEEPEN THIS LIST WITH YOUR REAL KIT');
+    (job.tools||[]).forEach(function(t){ L.push('  [ ] '+t+' — own / rent / substitute? condition? calibration or expiry?'); });
+    L.push('  [ ] Safety gear for this work; first aid; phone/camera; backup of records','',
+      'QUALITY CHECKS (done means all true)',
+      '  [ ] Deliverables complete: '+(job.outputs||[]).join('; '),
+      '  [ ] No new damage, leak, error, hazard, or unresolved warning sign',
+      '  [ ] Customer/user can operate or use the result and knows the limits',
+      '  [ ] Price, time, parts and warranty/follow-up written down, not remembered','',
+      'COMMON FAILURE MODES — CHECK BEFORE THEY COST YOU',
+      '  - Skipping safety/license check; wrong part/spec; no backup or before-photo',
+      '  - Quoting without the calculator; scope creep with no written change',
+      '  - Declaring done without the verify step; no record for the next person','',
+      'ENTRY PATH — VERIFY, DO NOT ASSUME',
+      '  [ ] Official licensing/credential board for your state/country: is a license required for this exact work?',
+      '  [ ] Training routes that exist locally (school, apprenticeship, employer, self-study) — compare cost/time yourself',
+      '  [ ] Practice on low-risk work first; portfolio/record of finished, verified jobs',
+      '  [ ] Insurance, permits, taxes, contracts: check local rules before charging money',
+      '  No salary or employment statistics are claimed here.','',
+      'RESEARCH CHECKLIST — SOURCES THAT OUTRANK THIS PAGE',
+      '  [ ] Official licensing board / local code / permit office for regulated steps',
+      '  [ ] Manufacturer manual for the exact model/material you are touching',
+      '  [ ] Safety data / professional association guidance for hazards in: '+job.family,
+      '  [ ] Write the source + date next to anything you rely on; this profile never invents a citation','',
+      'SAFETY + ESCALATION','  '+safetyFor(job),
+      '  Emergency, license, or permit line crossed = stop; licensed professional or emergency services; bring this profile + photos.','',
+      'WORKS-WITH SERVICE NETWORK');
+    works.forEach(function(w){ L.push('  - '+w); });
+    L.push('','Filed: '+hashId('depth:'+job.id)+' · By Anonymous of Peace.');
+    return L.join('\n');
+  }
+  var EMERGING=[
+    ['AI Agent Auditor','Creator, Gig & AI-Era','Checks AI agents for errors, unsafe actions and wasted cost before they run live.'],
+    ['AI Workflow Designer','Creator, Gig & AI-Era','Turns a business process into checked AI + human steps with fallbacks.'],
+    ['Prompt Systems Librarian','Software & IT','Keeps reusable prompts, tests and versions organized and measured.'],
+    ['Heat Pump Retrofit Coordinator','Energy, Environment & Utilities','Plans home heat-pump conversions: load, ducts, rebates paperwork, installer handoff.'],
+    ['Home Battery Installer Assistant','Energy, Environment & Utilities','Site prep, checklist and commissioning support for home batteries (licensed lines escalated).'],
+    ['EV Charger Site Planner','Energy, Environment & Utilities','Surveys parking/power and plans charger installs with permits checklist.'],
+    ['Orbital Debris Tracker','Science & Research','Tracks published conjunction data and writes plain-language risk briefs.'],
+    ['Drone Roof Inspector','Trades & Construction','Photo/video roof surveys with guided defect checklist; no fake vision.'],
+    ['Synthetic Biology Safety Reviewer','Science & Research','Reviews lab plans against biosafety checklists; design-study only, no pathogen work.'],
+    ['Telehealth Care Coordinator','Healthcare','Schedules, intake forms and follow-up tracking for remote care.'],
+    ['Remote Patient Monitoring Coach','Healthcare','Helps patients use home monitors and escalates readings honestly.'],
+    ['Climate Resilience Planner','Energy, Environment & Utilities','Flood/heat/storm readiness plans for homes, farms and small towns.'],
+    ['Water Reuse Systems Technician','Energy, Environment & Utilities','Greywater/rainwater system checks with local-code verification.'],
+    ['Battery Recycling Sorter','Manufacturing & Production','Safe intake, sorting and records for used batteries.'],
+    ['Robot Fleet Tender','Manufacturing & Production','Watches warehouse/service robots, swaps batteries, logs faults.'],
+    ['Digital Twin Modeler','Engineering','Builds simple live models of buildings/machines from measured data.'],
+    ['Accessibility Auditor (Web)','Software & IT','Screen-reader, keyboard and contrast checks with fix lists.'],
+    ['Plain-Language Editor','Media, Arts & Design','Rewrites forms and instructions so anyone can follow them.'],
+    ['Short-Form Video Producer','Creator, Gig & AI-Era','Scripts, shoots and edits short videos with captions.'],
+    ['Livestream Shopping Host','Creator, Gig & AI-Era','Live product demos with honest specs and order checklists.'],
+    ['Gig Route Optimizer','Transportation & Logistics','Plans delivery routes, fuel and time with real calculator math.'],
+    ['Last-Mile Cargo Bike Courier','Transportation & Logistics','Bike delivery planning, load safety and proof-of-delivery records.'],
+    ['Vertical Farm Grower Assistant','Agriculture, Food & Animals','Light/water/nutrient logs and harvest checklists for indoor farms.'],
+    ['Food Waste Recovery Coordinator','Agriculture, Food & Animals','Matches surplus food to kitchens with safety/time records.'],
+    ['Senior Tech Companion','Social, Nonprofit & Community','Patient phone/computer help, scam checks and family update notes.'],
+    ['Disaster Recovery Case Manager','Social, Nonprofit & Community','Forms, deadlines and document tracking after storms/fires.'],
+    ['Microgrid Operator Assistant','Energy, Environment & Utilities','Monitors small grids, logs outages, escalates faults.'],
+    ['3D Print Farm Operator','Manufacturing & Production','Queues prints, maintains machines, quality-checks parts.'],
+    ['Chip Packaging Technician','Manufacturing & Production','Assembly/test support for semiconductor packaging lines.'],
+    ['Space Tourism Safety Briefer','Hospitality, Retail & Personal Services','Plain-language safety briefings and readiness checklists (speculative field, labeled).'],
+    ['Virtual Event Producer','Media, Arts & Design','Runs online events: speakers, captions, recording, backup plan.'],
+    ['AI Tutor Supervisor','Education','Checks AI tutoring answers, sets guardrails, tracks learner progress.'],
+    ['Care Robot Companion Operator','Healthcare','Supervises assistive robots in homes; human care lines never faked.'],
+    ['Carbon Accounting Assistant','Business, Finance & Operations','Collects energy/fuel records and builds auditable totals.'],
+    ['Circular Design Consultant','Engineering','Designs products for repair, reuse and disassembly.'],
+    ['Neighborhood Repair Cafe Organizer','Social, Nonprofit & Community','Runs fix-it events: intake, safety, parts, records.']
+  ].map(function(e){ return { title:e[0], field:e[1], about:e[2], generated:true,
+    href:'job.html?need='+encodeURIComponent(e[0])+'&field='+encodeURIComponent(e[1])+'&about='+encodeURIComponent(e[2]+' Emerging-jobs watch: same guided photo/video shell, calculator, generator, service network.') }; });
+  function plainSummary(job, lang){
+    var tasks=(job.tasks||[]).slice(0,4), outs=(job.outputs||[]).slice(0,3);
+    if(lang==='es'){
+      return [job.title+' — resumen en lenguaje sencillo',
+        'Este servicio es gratis. No hay empleados falsos: esta pagina hace el trabajo contigo.',
+        'Puedes mostrar una foto o video. El archivo se queda en tu telefono; no se sube nada.',
+        'Describe el problema con tus palabras. La pagina te guia paso a paso: seguridad primero, herramientas, pasos, prueba final y registro.',
+        'Trabajo principal: '+tasks.join('; ')+'.',
+        'Resultado: '+outs.join('; ')+'.',
+        'Seguridad: si hay peligro, llama a emergencias. Si el trabajo necesita licencia o permiso, busca un profesional con licencia.',
+        'Nota honesta: el titulo del oficio y las tareas vienen del registro en ingles; esta plantilla en espanol cubre el servicio. Verifica licencias en tu lugar.',
+        'Por Anonymous of Peace.'].join('\n');
+    }
+    return [job.title+' — plain-language summary',
+      'This service is free. There are no fake employees: this page does the work with you.',
+      'You can show a photo or video. The file stays on your phone; nothing is uploaded.',
+      'Say the problem in your own words. The page guides you step by step: safety first, tools, steps, final test, and a record.',
+      'Main work: '+tasks.join('; ')+'.',
+      'You get: '+outs.join('; ')+'.',
+      'Safety: if anyone is in danger, call emergency services. If the work needs a license or permit, get a licensed professional.',
+      'Honest note: this is a starting point to tailor, not a credential. Check licensing where you live.',
+      'By Anonymous of Peace.'].join('\n');
+  }
   var api = { expand: expand, byId: byId, search: search, CALCS: CALCS, calc: calc, money: money,
     hashId: hashId, checklist: checklist, orgPlan: orgPlan, specSheet: specSheet, makeNeed: makeNeed,
     serviceFor: serviceFor, safetyFor: safetyFor, symptomsFor: symptomsFor, guidedFix: guidedFix,
     PRODUCTS: PRODUCTS, productById: productById, specialtiesFor: specialtiesFor, taskPlan: taskPlan,
     ORG_TYPES: ORG_TYPES, orgTypeById: orgTypeById, orgTypePlan: orgTypePlan,
     INDUSTRIES: INDUSTRIES, industriesFor: industriesFor, industryPlan: industryPlan,
-    completeSet: completeSet };
+    completeSet: completeSet, depthProfile: depthProfile, EMERGING: EMERGING, plainSummary: plainSummary };
   g.JobsCore = api;
   if (typeof module !== 'undefined' && module.exports) module.exports = api;
 })(typeof window !== 'undefined' ? window : globalThis);
