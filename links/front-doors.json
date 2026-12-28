@@ -7,7 +7,7 @@
  "total_unique_urls": 4577377,
  "curated_library_entries": 174568,
  "research_pair_entries": 8295,
- "front_doors_shown": 173,
+ "front_doors_shown": 237,
  "by_type": {
   "Website original (Signature network)": 2638288,
   "Database page (catalog, mostly shard-pending)": 80665,
@@ -1374,6 +1374,454 @@
    "category": "Website original (Signature network)",
    "status": "LIVE",
    "description": "All sections categorized/alphabetized, definitions"
+  },
+  {
+   "name": "Civilization Future Tech — 2.0",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/civ-future-tech/",
+   "category": "Live wave 2026-12-28 (Builder A)",
+   "status": "LIVE",
+   "description": "Civilization Future Tech 2.0; normal+2.0+phone+database forms, master AI linked, verified 200"
+  },
+  {
+   "name": "Civilization Future Tech — original",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/civ-future-tech/original.html",
+   "category": "Live wave 2026-12-28 (Builder A)",
+   "status": "LIVE",
+   "description": "Civilization Future Tech original; normal+2.0+phone+database forms, master AI linked, verified 200"
+  },
+  {
+   "name": "Civilization Future Tech — phone app",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/civ-future-tech/app.html",
+   "category": "Live wave 2026-12-28 (Builder A)",
+   "status": "LIVE",
+   "description": "Civilization Future Tech phone app; normal+2.0+phone+database forms, master AI linked, verified 200"
+  },
+  {
+   "name": "Civilization Future Tech — accessible",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/civ-future-tech/accessible.html",
+   "category": "Live wave 2026-12-28 (Builder A)",
+   "status": "LIVE",
+   "description": "Civilization Future Tech accessible; normal+2.0+phone+database forms, master AI linked, verified 200"
+  },
+  {
+   "name": "Civilization Future Tech — plain text",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/civ-future-tech/accessible.txt",
+   "category": "Live wave 2026-12-28 (Builder A)",
+   "status": "LIVE",
+   "description": "Civilization Future Tech plain text; normal+2.0+phone+database forms, master AI linked, verified 200"
+  },
+  {
+   "name": "Civilization Future Tech — generator 2.0",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/civ-future-tech/generator.html",
+   "category": "Live wave 2026-12-28 (Builder A)",
+   "status": "LIVE",
+   "description": "Civilization Future Tech generator 2.0; normal+2.0+phone+database forms, master AI linked, verified 200"
+  },
+  {
+   "name": "Civilization Future Tech — generator original",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/civ-future-tech/generator-original.html",
+   "category": "Live wave 2026-12-28 (Builder A)",
+   "status": "LIVE",
+   "description": "Civilization Future Tech generator original; normal+2.0+phone+database forms, master AI linked, verified 200"
+  },
+  {
+   "name": "Civilization Future Tech — database JSON",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/civ-future-tech/data.json",
+   "category": "Live wave 2026-12-28 (Builder A)",
+   "status": "LIVE",
+   "description": "Civilization Future Tech database JSON; normal+2.0+phone+database forms, master AI linked, verified 200"
+  },
+  {
+   "name": "AI Additions — 2.0",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/ai-additions/",
+   "category": "Live wave 2026-12-28 (Builder A)",
+   "status": "LIVE",
+   "description": "AI Additions 2.0; normal+2.0+phone+database forms, master AI linked, verified 200"
+  },
+  {
+   "name": "AI Additions — original",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/ai-additions/original.html",
+   "category": "Live wave 2026-12-28 (Builder A)",
+   "status": "LIVE",
+   "description": "AI Additions original; normal+2.0+phone+database forms, master AI linked, verified 200"
+  },
+  {
+   "name": "AI Additions — phone app",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/ai-additions/app.html",
+   "category": "Live wave 2026-12-28 (Builder A)",
+   "status": "LIVE",
+   "description": "AI Additions phone app; normal+2.0+phone+database forms, master AI linked, verified 200"
+  },
+  {
+   "name": "AI Additions — accessible",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/ai-additions/accessible.html",
+   "category": "Live wave 2026-12-28 (Builder A)",
+   "status": "LIVE",
+   "description": "AI Additions accessible; normal+2.0+phone+database forms, master AI linked, verified 200"
+  },
+  {
+   "name": "AI Additions — plain text",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/ai-additions/accessible.txt",
+   "category": "Live wave 2026-12-28 (Builder A)",
+   "status": "LIVE",
+   "description": "AI Additions plain text; normal+2.0+phone+database forms, master AI linked, verified 200"
+  },
+  {
+   "name": "AI Additions — generator 2.0",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/ai-additions/generator.html",
+   "category": "Live wave 2026-12-28 (Builder A)",
+   "status": "LIVE",
+   "description": "AI Additions generator 2.0; normal+2.0+phone+database forms, master AI linked, verified 200"
+  },
+  {
+   "name": "AI Additions — generator original",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/ai-additions/generator-original.html",
+   "category": "Live wave 2026-12-28 (Builder A)",
+   "status": "LIVE",
+   "description": "AI Additions generator original; normal+2.0+phone+database forms, master AI linked, verified 200"
+  },
+  {
+   "name": "AI Additions — database JSON",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/ai-additions/data.json",
+   "category": "Live wave 2026-12-28 (Builder A)",
+   "status": "LIVE",
+   "description": "AI Additions database JSON; normal+2.0+phone+database forms, master AI linked, verified 200"
+  },
+  {
+   "name": "Signature Knowledge Libraries — 2.0",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/knowledge-libraries/",
+   "category": "Live wave 2026-12-28 (Builder A)",
+   "status": "LIVE",
+   "description": "Signature Knowledge Libraries 2.0; normal+2.0+phone+database forms, master AI linked, verified 200"
+  },
+  {
+   "name": "Signature Knowledge Libraries — original",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/knowledge-libraries/original.html",
+   "category": "Live wave 2026-12-28 (Builder A)",
+   "status": "LIVE",
+   "description": "Signature Knowledge Libraries original; normal+2.0+phone+database forms, master AI linked, verified 200"
+  },
+  {
+   "name": "Signature Knowledge Libraries — phone app",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/knowledge-libraries/app.html",
+   "category": "Live wave 2026-12-28 (Builder A)",
+   "status": "LIVE",
+   "description": "Signature Knowledge Libraries phone app; normal+2.0+phone+database forms, master AI linked, verified 200"
+  },
+  {
+   "name": "Signature Knowledge Libraries — accessible",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/knowledge-libraries/accessible.html",
+   "category": "Live wave 2026-12-28 (Builder A)",
+   "status": "LIVE",
+   "description": "Signature Knowledge Libraries accessible; normal+2.0+phone+database forms, master AI linked, verified 200"
+  },
+  {
+   "name": "Signature Knowledge Libraries — plain text",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/knowledge-libraries/accessible.txt",
+   "category": "Live wave 2026-12-28 (Builder A)",
+   "status": "LIVE",
+   "description": "Signature Knowledge Libraries plain text; normal+2.0+phone+database forms, master AI linked, verified 200"
+  },
+  {
+   "name": "Signature Knowledge Libraries — generator 2.0",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/knowledge-libraries/generator.html",
+   "category": "Live wave 2026-12-28 (Builder A)",
+   "status": "LIVE",
+   "description": "Signature Knowledge Libraries generator 2.0; normal+2.0+phone+database forms, master AI linked, verified 200"
+  },
+  {
+   "name": "Signature Knowledge Libraries — generator original",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/knowledge-libraries/generator-original.html",
+   "category": "Live wave 2026-12-28 (Builder A)",
+   "status": "LIVE",
+   "description": "Signature Knowledge Libraries generator original; normal+2.0+phone+database forms, master AI linked, verified 200"
+  },
+  {
+   "name": "Signature Knowledge Libraries — database JSON",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/knowledge-libraries/data.json",
+   "category": "Live wave 2026-12-28 (Builder A)",
+   "status": "LIVE",
+   "description": "Signature Knowledge Libraries database JSON; normal+2.0+phone+database forms, master AI linked, verified 200"
+  },
+  {
+   "name": "Defense-Grade AI Hardening — 2.0",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/defense-grade-ai/",
+   "category": "Live wave 2026-12-28 (Builder A)",
+   "status": "LIVE",
+   "description": "Defense-Grade AI Hardening 2.0; normal+2.0+phone+database forms, master AI linked, verified 200"
+  },
+  {
+   "name": "Defense-Grade AI Hardening — original",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/defense-grade-ai/original.html",
+   "category": "Live wave 2026-12-28 (Builder A)",
+   "status": "LIVE",
+   "description": "Defense-Grade AI Hardening original; normal+2.0+phone+database forms, master AI linked, verified 200"
+  },
+  {
+   "name": "Defense-Grade AI Hardening — phone app",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/defense-grade-ai/app.html",
+   "category": "Live wave 2026-12-28 (Builder A)",
+   "status": "LIVE",
+   "description": "Defense-Grade AI Hardening phone app; normal+2.0+phone+database forms, master AI linked, verified 200"
+  },
+  {
+   "name": "Defense-Grade AI Hardening — accessible",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/defense-grade-ai/accessible.html",
+   "category": "Live wave 2026-12-28 (Builder A)",
+   "status": "LIVE",
+   "description": "Defense-Grade AI Hardening accessible; normal+2.0+phone+database forms, master AI linked, verified 200"
+  },
+  {
+   "name": "Defense-Grade AI Hardening — plain text",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/defense-grade-ai/accessible.txt",
+   "category": "Live wave 2026-12-28 (Builder A)",
+   "status": "LIVE",
+   "description": "Defense-Grade AI Hardening plain text; normal+2.0+phone+database forms, master AI linked, verified 200"
+  },
+  {
+   "name": "Defense-Grade AI Hardening — generator 2.0",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/defense-grade-ai/generator.html",
+   "category": "Live wave 2026-12-28 (Builder A)",
+   "status": "LIVE",
+   "description": "Defense-Grade AI Hardening generator 2.0; normal+2.0+phone+database forms, master AI linked, verified 200"
+  },
+  {
+   "name": "Defense-Grade AI Hardening — generator original",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/defense-grade-ai/generator-original.html",
+   "category": "Live wave 2026-12-28 (Builder A)",
+   "status": "LIVE",
+   "description": "Defense-Grade AI Hardening generator original; normal+2.0+phone+database forms, master AI linked, verified 200"
+  },
+  {
+   "name": "Defense-Grade AI Hardening — database JSON",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/defense-grade-ai/data.json",
+   "category": "Live wave 2026-12-28 (Builder A)",
+   "status": "LIVE",
+   "description": "Defense-Grade AI Hardening database JSON; normal+2.0+phone+database forms, master AI linked, verified 200"
+  },
+  {
+   "name": "Mind-Blowing AI Category — 2.0",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/mind-blowing/",
+   "category": "Live wave 2026-12-28 (Builder A)",
+   "status": "LIVE",
+   "description": "Mind-Blowing AI Category 2.0; normal+2.0+phone+database forms, master AI linked, verified 200"
+  },
+  {
+   "name": "Mind-Blowing AI Category — original",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/mind-blowing/original.html",
+   "category": "Live wave 2026-12-28 (Builder A)",
+   "status": "LIVE",
+   "description": "Mind-Blowing AI Category original; normal+2.0+phone+database forms, master AI linked, verified 200"
+  },
+  {
+   "name": "Mind-Blowing AI Category — phone app",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/mind-blowing/app.html",
+   "category": "Live wave 2026-12-28 (Builder A)",
+   "status": "LIVE",
+   "description": "Mind-Blowing AI Category phone app; normal+2.0+phone+database forms, master AI linked, verified 200"
+  },
+  {
+   "name": "Mind-Blowing AI Category — accessible",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/mind-blowing/accessible.html",
+   "category": "Live wave 2026-12-28 (Builder A)",
+   "status": "LIVE",
+   "description": "Mind-Blowing AI Category accessible; normal+2.0+phone+database forms, master AI linked, verified 200"
+  },
+  {
+   "name": "Mind-Blowing AI Category — plain text",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/mind-blowing/accessible.txt",
+   "category": "Live wave 2026-12-28 (Builder A)",
+   "status": "LIVE",
+   "description": "Mind-Blowing AI Category plain text; normal+2.0+phone+database forms, master AI linked, verified 200"
+  },
+  {
+   "name": "Mind-Blowing AI Category — generator 2.0",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/mind-blowing/generator.html",
+   "category": "Live wave 2026-12-28 (Builder A)",
+   "status": "LIVE",
+   "description": "Mind-Blowing AI Category generator 2.0; normal+2.0+phone+database forms, master AI linked, verified 200"
+  },
+  {
+   "name": "Mind-Blowing AI Category — generator original",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/mind-blowing/generator-original.html",
+   "category": "Live wave 2026-12-28 (Builder A)",
+   "status": "LIVE",
+   "description": "Mind-Blowing AI Category generator original; normal+2.0+phone+database forms, master AI linked, verified 200"
+  },
+  {
+   "name": "Mind-Blowing AI Category — database JSON",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/mind-blowing/data.json",
+   "category": "Live wave 2026-12-28 (Builder A)",
+   "status": "LIVE",
+   "description": "Mind-Blowing AI Category database JSON; normal+2.0+phone+database forms, master AI linked, verified 200"
+  },
+  {
+   "name": "Master AI Upgrades — 2.0",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/master-ai-upgrades/",
+   "category": "Live wave 2026-12-28 (Builder A)",
+   "status": "LIVE",
+   "description": "Master AI Upgrades 2.0; normal+2.0+phone+database forms, master AI linked, verified 200"
+  },
+  {
+   "name": "Master AI Upgrades — original",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/master-ai-upgrades/original.html",
+   "category": "Live wave 2026-12-28 (Builder A)",
+   "status": "LIVE",
+   "description": "Master AI Upgrades original; normal+2.0+phone+database forms, master AI linked, verified 200"
+  },
+  {
+   "name": "Master AI Upgrades — phone app",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/master-ai-upgrades/app.html",
+   "category": "Live wave 2026-12-28 (Builder A)",
+   "status": "LIVE",
+   "description": "Master AI Upgrades phone app; normal+2.0+phone+database forms, master AI linked, verified 200"
+  },
+  {
+   "name": "Master AI Upgrades — accessible",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/master-ai-upgrades/accessible.html",
+   "category": "Live wave 2026-12-28 (Builder A)",
+   "status": "LIVE",
+   "description": "Master AI Upgrades accessible; normal+2.0+phone+database forms, master AI linked, verified 200"
+  },
+  {
+   "name": "Master AI Upgrades — plain text",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/master-ai-upgrades/accessible.txt",
+   "category": "Live wave 2026-12-28 (Builder A)",
+   "status": "LIVE",
+   "description": "Master AI Upgrades plain text; normal+2.0+phone+database forms, master AI linked, verified 200"
+  },
+  {
+   "name": "Master AI Upgrades — generator 2.0",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/master-ai-upgrades/generator.html",
+   "category": "Live wave 2026-12-28 (Builder A)",
+   "status": "LIVE",
+   "description": "Master AI Upgrades generator 2.0; normal+2.0+phone+database forms, master AI linked, verified 200"
+  },
+  {
+   "name": "Master AI Upgrades — generator original",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/master-ai-upgrades/generator-original.html",
+   "category": "Live wave 2026-12-28 (Builder A)",
+   "status": "LIVE",
+   "description": "Master AI Upgrades generator original; normal+2.0+phone+database forms, master AI linked, verified 200"
+  },
+  {
+   "name": "Master AI Upgrades — database JSON",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/master-ai-upgrades/data.json",
+   "category": "Live wave 2026-12-28 (Builder A)",
+   "status": "LIVE",
+   "description": "Master AI Upgrades database JSON; normal+2.0+phone+database forms, master AI linked, verified 200"
+  },
+  {
+   "name": "Grand Master AI Capability List — 2.0",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/grand-list/",
+   "category": "Live wave 2026-12-28 (Builder A)",
+   "status": "LIVE",
+   "description": "Grand Master AI Capability List 2.0; normal+2.0+phone+database forms, master AI linked, verified 200"
+  },
+  {
+   "name": "Grand Master AI Capability List — original",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/grand-list/original.html",
+   "category": "Live wave 2026-12-28 (Builder A)",
+   "status": "LIVE",
+   "description": "Grand Master AI Capability List original; normal+2.0+phone+database forms, master AI linked, verified 200"
+  },
+  {
+   "name": "Grand Master AI Capability List — phone app",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/grand-list/app.html",
+   "category": "Live wave 2026-12-28 (Builder A)",
+   "status": "LIVE",
+   "description": "Grand Master AI Capability List phone app; normal+2.0+phone+database forms, master AI linked, verified 200"
+  },
+  {
+   "name": "Grand Master AI Capability List — accessible",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/grand-list/accessible.html",
+   "category": "Live wave 2026-12-28 (Builder A)",
+   "status": "LIVE",
+   "description": "Grand Master AI Capability List accessible; normal+2.0+phone+database forms, master AI linked, verified 200"
+  },
+  {
+   "name": "Grand Master AI Capability List — plain text",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/grand-list/accessible.txt",
+   "category": "Live wave 2026-12-28 (Builder A)",
+   "status": "LIVE",
+   "description": "Grand Master AI Capability List plain text; normal+2.0+phone+database forms, master AI linked, verified 200"
+  },
+  {
+   "name": "Grand Master AI Capability List — generator 2.0",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/grand-list/generator.html",
+   "category": "Live wave 2026-12-28 (Builder A)",
+   "status": "LIVE",
+   "description": "Grand Master AI Capability List generator 2.0; normal+2.0+phone+database forms, master AI linked, verified 200"
+  },
+  {
+   "name": "Grand Master AI Capability List — generator original",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/grand-list/generator-original.html",
+   "category": "Live wave 2026-12-28 (Builder A)",
+   "status": "LIVE",
+   "description": "Grand Master AI Capability List generator original; normal+2.0+phone+database forms, master AI linked, verified 200"
+  },
+  {
+   "name": "Grand Master AI Capability List — database JSON",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/grand-list/data.json",
+   "category": "Live wave 2026-12-28 (Builder A)",
+   "status": "LIVE",
+   "description": "Grand Master AI Capability List database JSON; normal+2.0+phone+database forms, master AI linked, verified 200"
+  },
+  {
+   "name": "Visual Templates — 2.0",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/visual-templates/",
+   "category": "Live wave 2026-12-28 (Builder A)",
+   "status": "LIVE",
+   "description": "Visual Templates 2.0; normal+2.0+phone+database forms, master AI linked, verified 200"
+  },
+  {
+   "name": "Visual Templates — original",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/visual-templates/original.html",
+   "category": "Live wave 2026-12-28 (Builder A)",
+   "status": "LIVE",
+   "description": "Visual Templates original; normal+2.0+phone+database forms, master AI linked, verified 200"
+  },
+  {
+   "name": "Visual Templates — phone app",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/visual-templates/app.html",
+   "category": "Live wave 2026-12-28 (Builder A)",
+   "status": "LIVE",
+   "description": "Visual Templates phone app; normal+2.0+phone+database forms, master AI linked, verified 200"
+  },
+  {
+   "name": "Visual Templates — accessible",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/visual-templates/accessible.html",
+   "category": "Live wave 2026-12-28 (Builder A)",
+   "status": "LIVE",
+   "description": "Visual Templates accessible; normal+2.0+phone+database forms, master AI linked, verified 200"
+  },
+  {
+   "name": "Visual Templates — plain text",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/visual-templates/accessible.txt",
+   "category": "Live wave 2026-12-28 (Builder A)",
+   "status": "LIVE",
+   "description": "Visual Templates plain text; normal+2.0+phone+database forms, master AI linked, verified 200"
+  },
+  {
+   "name": "Visual Templates — generator 2.0",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/visual-templates/generator.html",
+   "category": "Live wave 2026-12-28 (Builder A)",
+   "status": "LIVE",
+   "description": "Visual Templates generator 2.0; normal+2.0+phone+database forms, master AI linked, verified 200"
+  },
+  {
+   "name": "Visual Templates — generator original",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/visual-templates/generator-original.html",
+   "category": "Live wave 2026-12-28 (Builder A)",
+   "status": "LIVE",
+   "description": "Visual Templates generator original; normal+2.0+phone+database forms, master AI linked, verified 200"
+  },
+  {
+   "name": "Visual Templates — database JSON",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/visual-templates/data.json",
+   "category": "Live wave 2026-12-28 (Builder A)",
+   "status": "LIVE",
+   "description": "Visual Templates database JSON; normal+2.0+phone+database forms, master AI linked, verified 200"
   }
  ],
  "registry_sync_2026_12_28": {
@@ -1383,5 +1831,19 @@
   "shard_pending": 7,
   "updated": "2026-12-28",
   "note": "Curated all-links registry (txt/json/csv synced, LIVE only 200-verified, never delete). Harvest 4,577,377 unique / 174,568 curated unchanged; pattern variants UNVERIFIED, miss-none NOT claimed."
+ },
+ "live_wave_2026_12_28": {
+  "added": 64,
+  "sections": [
+   "civ-future-tech",
+   "ai-additions",
+   "knowledge-libraries",
+   "defense-grade-ai",
+   "mind-blowing",
+   "master-ai-upgrades",
+   "grand-list",
+   "visual-templates"
+  ],
+  "note": "All Builder A wave URLs appended same run; per-item database patterns in report/api.json"
  }
 }
