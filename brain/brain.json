@@ -15,7 +15,7 @@
   },
   {
    "name": "Memory",
-   "does": "1,939 databases, links library 4,577,377, capability registry — checked and pulled, never invented.",
+   "does": "1,941 databases, links library 4,577,377, capability registry — checked and pulled, never invented.",
    "links": [
     "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/databases/",
     "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/links/",
@@ -48,7 +48,7 @@
   },
   {
    "name": "Verification",
-   "does": "Checksum 29/29, collapse/expand round-trip, independent checker, live verification.",
+   "does": "Checksum 30/30, collapse/expand round-trip, independent checker, live verification.",
    "links": [
     "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/capabilities/black-hole.html",
     "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/capabilities/"
@@ -60,7 +60,7 @@
    "id": "BRAIN-BC1",
    "title": "Backups + Checker Fleet live",
    "category": "Verification",
-   "summary": "Backup System 3-2-1-1-0 (sample restore 3/3; full restore/physical offline/backend gaps named) + Checker Fleet 9 bots 14/14 (fact scope honest), original+2.0+accessible+apps, database pairs+DB AI, registry 889, checksum 29/29, databases 1939.",
+   "summary": "Backup System 3-2-1-1-0 (sample restore 3/3; full restore/physical offline/backend gaps named) + Checker Fleet 9 bots 14/14 (fact scope honest), original+2.0+accessible+apps, database pairs+DB AI, registry 892, checksum 30/30, databases 1941.",
    "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/checker/"
   },
   {

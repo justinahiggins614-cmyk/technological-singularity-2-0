@@ -15,7 +15,7 @@
  "ecosystem": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/ecosystem/",
  "mall": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/mall/",
  "free_label": "Free to use",
- "signature_math": "Signature Math — deterministic, proven by executed tests. It either works or it doesn't. Test it. No claim of consciousness or self-awareness is made.",
+ "signature_math": "Signature Math \u2014 deterministic, proven by executed tests. It either works or it doesn't. Test it. No claim of consciousness or self-awareness is made.",
  "updated": "2026-12-28",
  "snapshot": {
   "date": "2026-12-21",
@@ -108,9 +108,9 @@
  "wave1_updated": "2026-12-27",
  "databases_hub": {
   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/databases/",
-  "section_databases": 31,
+  "section_databases": 33,
   "per_service_databases": 1908,
-  "total": 1939,
+  "total": 1941,
   "database_ai": "own AI per database, local/static; cloud NOT deployed",
   "versions": "original + 2.0 explorer each",
   "phone_app": "separate identity per database/section/service",
@@ -146,13 +146,13 @@
  "capability_registry": {
   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/capabilities/",
   "json": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/capabilities/capabilities.json",
-  "capabilities": 889,
+  "capabilities": 892,
   "imports": "Maker 453 entries / 264 website types + 72 profession ELFs + 9 Signature network"
  },
  "links_visual_wave": {
   "date": "2026-12-27",
   "order": "Justin 23:33-23:36 EST fix/do all asks, cooler cutting-edge graphic interactive visual; sectors/industries/markets/economies; technologies + ways to use AI/websites dogfooded; software/programs/code types",
-  "registry_capabilities": 889,
+  "registry_capabilities": 892,
   "checksum": "19/19 bare minimum",
   "sw": "2.0.20",
   "tests": "all 31 suites pass incl links-visual 55/55 databases 121/121 wave1 86/86 v2 480/480"
@@ -161,9 +161,9 @@
  "ai_brain_weekly": {
   "date": "2026-12-28",
   "pulse": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/brain/#weekly",
-  "registry": 889,
-  "checksum": "29/29",
-  "databases": 1939,
+  "registry": 892,
+  "checksum": "30/30",
+  "databases": 1941,
   "honest": "cloud NOT deployed; backups/checker live 2026-12-28"
  },
  "boundless_upgrades": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/upgrades/",
@@ -246,12 +246,32 @@
   "honest": "Fact scope arithmetic/dates/comparisons/claim-vs-source; unsupported=GAP. Browser subset labeled."
  },
  "counts_sync": {
-  "capabilities": 889,
-  "checksum": "29/29",
-  "databases": 1939,
-  "section_databases": 31,
+  "capabilities": 892,
+  "checksum": "30/30",
+  "databases": 1941,
+  "section_databases": 33,
   "jobs_occupations": 1858,
   "jobs_pages": 1860,
   "jobs_note": "1,860 pages = 1,858 occupations + computer-chip-maker + nothing-maker"
+ },
+ "signature_library": {
+  "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/library/",
+  "original": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/library/original.html",
+  "accessible": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/library/accessible.html",
+  "plain_text": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/library/accessible.txt",
+  "database": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/library/library.json",
+  "signature_database": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/library/library-signature.json",
+  "stored_books": 131,
+  "fields": 129,
+  "flagship": [
+   "the-whole-system",
+   "trajectory"
+  ],
+  "chapters_min": 12,
+  "audio": "speechSynthesis chapter reader + txt copy",
+  "mix_pairs_generated": 8256,
+  "kinds": 26,
+  "mix_kind_generated": 214656,
+  "rule": "stored vs generated vs referenced labeled; public-domain remakes link source; copyrighted remakes original companions only"
  }
 }

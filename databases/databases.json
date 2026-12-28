@@ -1,5 +1,5 @@
 {
- "name": "Singularity Databases — every website own database",
+ "name": "Singularity Databases \u2014 every website own database",
  "author": "Anonymous of Peace",
  "free": "Free to use. No payment needed.",
  "updated": "2026-12-28",
@@ -1061,6 +1061,44 @@
    "status": "live",
    "runtime": "static",
    "upgrade": "Non-static API + cloud database AI spec-ready, NOT deployed."
+  },
+  {
+   "id": "library",
+   "name": "Signature Library Database",
+   "website": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/library/",
+   "description": "79 stored books 12 chapters audio, mixes generated labeled",
+   "records_file": "data/library.json",
+   "records_count": 131,
+   "explorer_2_0": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/databases/database.html?db=library",
+   "explorer_original": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/databases/database-original.html?db=library",
+   "ai": {
+    "name": "Signature Library Database AI",
+    "route": "Ask Solver: \"signature library\"",
+    "honest": "Keyword/record AI on device; miss = named gap"
+   },
+   "network": {
+    "registry_capability": "database-library",
+    "singularity_solver": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/"
+   }
+  },
+  {
+   "id": "library-signature",
+   "name": "Signature Library Signature Database",
+   "website": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/library/",
+   "description": "79 stored books 12 chapters audio, mixes generated labeled",
+   "records_file": "data/library-signature.json",
+   "records_count": 131,
+   "explorer_2_0": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/databases/database.html?db=library-signature",
+   "explorer_original": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/databases/database-original.html?db=library-signature",
+   "ai": {
+    "name": "Signature Library Signature Database AI",
+    "route": "Ask Solver: \"signature library\"",
+    "honest": "Keyword/record AI on device; miss = named gap"
+   },
+   "network": {
+    "registry_capability": "database-library-signature",
+    "singularity_solver": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/"
+   }
   }
  ],
  "per_service": {

@@ -1,0 +1,136 @@
+SIGNATURE LIBRARY — accessible plain text
+by Anonymous of Peace, free, audio-readable via device text-to-speech or any reader on the txt copies.
+
+The Whole System: The Signature and Singularity Book — Flagship, 12 chapters, 3303 words. Read: books/the-whole-system.html  Plain text: books/the-whole-system.txt
+Trajectory: Where the System Came From and Where It Is Going — Flagship, 12 chapters, 3375 words. Read: books/trajectory.html  Plain text: books/trajectory.txt
+Mathematics — Science, 12 chapters, 2967 words. Read: books/mathematics.html  Plain text: books/mathematics.txt
+Physics — Science, 12 chapters, 2981 words. Read: books/physics.html  Plain text: books/physics.txt
+Chemistry — Science, 12 chapters, 2974 words. Read: books/chemistry.html  Plain text: books/chemistry.txt
+Biology — Science, 12 chapters, 2984 words. Read: books/biology.html  Plain text: books/biology.txt
+Astronomy — Science, 12 chapters, 2980 words. Read: books/astronomy.html  Plain text: books/astronomy.txt
+Earth Science — Science, 12 chapters, 3015 words. Read: books/earth-science.html  Plain text: books/earth-science.txt
+Medicine — Health, 12 chapters, 2984 words. Read: books/medicine.html  Plain text: books/medicine.txt
+Nursing — Health, 12 chapters, 2990 words. Read: books/nursing.html  Plain text: books/nursing.txt
+Public Health — Health, 12 chapters, 3012 words. Read: books/public-health.html  Plain text: books/public-health.txt
+Mental Health — Health, 12 chapters, 3020 words. Read: books/mental-health.html  Plain text: books/mental-health.txt
+Engineering — Engineering, 12 chapters, 2985 words. Read: books/engineering.html  Plain text: books/engineering.txt
+Electrical Engineering — Engineering, 12 chapters, 3017 words. Read: books/electrical-engineering.html  Plain text: books/electrical-engineering.txt
+Mechanical Engineering — Engineering, 12 chapters, 3016 words. Read: books/mechanical-engineering.html  Plain text: books/mechanical-engineering.txt
+Civil Engineering — Engineering, 12 chapters, 3013 words. Read: books/civil-engineering.html  Plain text: books/civil-engineering.txt
+Computer Science — Computing, 12 chapters, 3018 words. Read: books/computer-science.html  Plain text: books/computer-science.txt
+Artificial Intelligence — Computing, 12 chapters, 3024 words. Read: books/artificial-intelligence.html  Plain text: books/artificial-intelligence.txt
+Software — Computing, 12 chapters, 2982 words. Read: books/software.html  Plain text: books/software.txt
+Databases — Computing, 12 chapters, 2983 words. Read: books/databases.html  Plain text: books/databases.txt
+Cybersecurity — Computing, 12 chapters, 2988 words. Read: books/cybersecurity.html  Plain text: books/cybersecurity.txt
+Internet and Websites — Computing, 12 chapters, 3051 words. Read: books/internet-and-websites.html  Plain text: books/internet-and-websites.txt
+Robotics — Engineering, 12 chapters, 2984 words. Read: books/robotics.html  Plain text: books/robotics.txt
+Spaceflight — Engineering, 12 chapters, 2983 words. Read: books/spaceflight.html  Plain text: books/spaceflight.txt
+Energy — Industry, 12 chapters, 2986 words. Read: books/energy.html  Plain text: books/energy.txt
+Agriculture — Industry, 12 chapters, 2988 words. Read: books/agriculture.html  Plain text: books/agriculture.txt
+Manufacturing — Industry, 12 chapters, 2987 words. Read: books/manufacturing.html  Plain text: books/manufacturing.txt
+Construction — Trades, 12 chapters, 2984 words. Read: books/construction.html  Plain text: books/construction.txt
+Plumbing — Trades, 12 chapters, 2982 words. Read: books/plumbing.html  Plain text: books/plumbing.txt
+Electrical Trades — Trades, 12 chapters, 3031 words. Read: books/electrical-trades.html  Plain text: books/electrical-trades.txt
+Automotive — Trades, 12 chapters, 2981 words. Read: books/automotive.html  Plain text: books/automotive.txt
+Aviation — Transport, 12 chapters, 2991 words. Read: books/aviation.html  Plain text: books/aviation.txt
+Maritime — Transport, 12 chapters, 2983 words. Read: books/maritime.html  Plain text: books/maritime.txt
+Rail and Transit — Transport, 12 chapters, 3039 words. Read: books/rail-and-transit.html  Plain text: books/rail-and-transit.txt
+Logistics — Industry, 12 chapters, 2982 words. Read: books/logistics.html  Plain text: books/logistics.txt
+Business — Business, 12 chapters, 2983 words. Read: books/business.html  Plain text: books/business.txt
+Finance — Business, 12 chapters, 2986 words. Read: books/finance.html  Plain text: books/finance.txt
+Accounting — Business, 12 chapters, 2990 words. Read: books/accounting.html  Plain text: books/accounting.txt
+Marketing — Business, 12 chapters, 2979 words. Read: books/marketing.html  Plain text: books/marketing.txt
+Law — Law and Society, 12 chapters, 2988 words. Read: books/law.html  Plain text: books/law.txt
+Government — Law and Society, 12 chapters, 2992 words. Read: books/government.html  Plain text: books/government.txt
+History — Humanities, 12 chapters, 2981 words. Read: books/history.html  Plain text: books/history.txt
+Philosophy — Humanities, 12 chapters, 2981 words. Read: books/philosophy.html  Plain text: books/philosophy.txt
+Religion and Ancient Writings — Humanities, 12 chapters, 3073 words. Read: books/religion-and-ancient-writings.html  Plain text: books/religion-and-ancient-writings.txt
+Literature — Humanities, 12 chapters, 2982 words. Read: books/literature.html  Plain text: books/literature.txt
+Languages — Humanities, 12 chapters, 2978 words. Read: books/languages.html  Plain text: books/languages.txt
+Education — Education, 12 chapters, 2984 words. Read: books/education.html  Plain text: books/education.txt
+Psychology — Science, 12 chapters, 2987 words. Read: books/psychology.html  Plain text: books/psychology.txt
+Sociology — Law and Society, 12 chapters, 2989 words. Read: books/sociology.html  Plain text: books/sociology.txt
+Economics — Business, 12 chapters, 2992 words. Read: books/economics.html  Plain text: books/economics.txt
+Art — Arts, 12 chapters, 2993 words. Read: books/art.html  Plain text: books/art.txt
+Music — Arts, 12 chapters, 2976 words. Read: books/music.html  Plain text: books/music.txt
+Film and Video — Arts, 12 chapters, 3042 words. Read: books/film-and-video.html  Plain text: books/film-and-video.txt
+Photography — Arts, 12 chapters, 2983 words. Read: books/photography.html  Plain text: books/photography.txt
+Architecture — Arts, 12 chapters, 2985 words. Read: books/architecture.html  Plain text: books/architecture.txt
+Cooking — Life, 12 chapters, 2982 words. Read: books/cooking.html  Plain text: books/cooking.txt
+Home and Family — Life, 12 chapters, 3057 words. Read: books/home-and-family.html  Plain text: books/home-and-family.txt
+Children and Parenting — Life, 12 chapters, 3053 words. Read: books/children-and-parenting.html  Plain text: books/children-and-parenting.txt
+Sports and Fitness — Life, 12 chapters, 3046 words. Read: books/sports-and-fitness.html  Plain text: books/sports-and-fitness.txt
+Outdoors and Survival — Life, 12 chapters, 3044 words. Read: books/outdoors-and-survival.html  Plain text: books/outdoors-and-survival.txt
+Environment — Science, 12 chapters, 2984 words. Read: books/environment.html  Plain text: books/environment.txt
+Geography and Maps — Science, 12 chapters, 3035 words. Read: books/geography-and-maps.html  Plain text: books/geography-and-maps.txt
+Materials — Engineering, 12 chapters, 2982 words. Read: books/materials.html  Plain text: books/materials.txt
+Chemistry of Life — Science, 12 chapters, 3041 words. Read: books/chemistry-of-life.html  Plain text: books/chemistry-of-life.txt
+Genetics — Science, 12 chapters, 2983 words. Read: books/genetics.html  Plain text: books/genetics.txt
+Neuroscience — Science, 12 chapters, 2991 words. Read: books/neuroscience.html  Plain text: books/neuroscience.txt
+Mathematics of Chance — Science, 12 chapters, 3052 words. Read: books/mathematics-of-chance.html  Plain text: books/mathematics-of-chance.txt
+Design — Arts, 12 chapters, 2990 words. Read: books/design.html  Plain text: books/design.txt
+Journalism and Media — Law and Society, 12 chapters, 3044 words. Read: books/journalism-and-media.html  Plain text: books/journalism-and-media.txt
+Library and Archives — Humanities, 12 chapters, 3055 words. Read: books/library-and-archives.html  Plain text: books/library-and-archives.txt
+Patents and Invention — Law and Society, 12 chapters, 3058 words. Read: books/patents-and-invention.html  Plain text: books/patents-and-invention.txt
+Signature Math — Signature System, 12 chapters, 3028 words. Read: books/signature-math.html  Plain text: books/signature-math.txt
+Singularity Systems — Signature System, 12 chapters, 3031 words. Read: books/singularity-systems.html  Plain text: books/singularity-systems.txt
+Databases of Everything — Signature System, 12 chapters, 3053 words. Read: books/databases-of-everything.html  Plain text: books/databases-of-everything.txt
+Future Technology — Future, 12 chapters, 3030 words. Read: books/future-technology.html  Plain text: books/future-technology.txt
+Nothing and Void — Future, 12 chapters, 3070 words. Read: books/nothing-and-void.html  Plain text: books/nothing-and-void.txt
+Emergency and Safety — Life, 12 chapters, 3055 words. Read: books/emergency-and-safety.html  Plain text: books/emergency-and-safety.txt
+Trades and Repair — Trades, 12 chapters, 3061 words. Read: books/trades-and-repair.html  Plain text: books/trades-and-repair.txt
+Professions and Jobs — Business, 12 chapters, 3055 words. Read: books/professions-and-jobs.html  Plain text: books/professions-and-jobs.txt
+Imagined: Starship Engineering — Imagined Fields, 12 chapters, 3043 words. Read: books/imagined-starship-engineering.html  Plain text: books/imagined-starship-engineering.txt
+Imagined: Dyson Sphere Architecture — Imagined Fields, 12 chapters, 3070 words. Read: books/imagined-dyson-sphere-architecture.html  Plain text: books/imagined-dyson-sphere-architecture.txt
+Imagined: Galactic Civilization Studies — Imagined Fields, 12 chapters, 3072 words. Read: books/imagined-galactic-civilization-studies.html  Plain text: books/imagined-galactic-civilization-studies.txt
+Imagined: Universal Civilization Studies — Imagined Fields, 12 chapters, 3071 words. Read: books/imagined-universal-civilization-studies.html  Plain text: books/imagined-universal-civilization-studies.txt
+Imagined: Time Navigation — Imagined Fields, 12 chapters, 3040 words. Read: books/imagined-time-navigation.html  Plain text: books/imagined-time-navigation.txt
+Imagined: Dream Engineering — Imagined Fields, 12 chapters, 3044 words. Read: books/imagined-dream-engineering.html  Plain text: books/imagined-dream-engineering.txt
+Imagined: Telepathy Studies — Imagined Fields, 12 chapters, 3048 words. Read: books/imagined-telepathy-studies.html  Plain text: books/imagined-telepathy-studies.txt
+Imagined: Anti-Gravity Craft — Imagined Fields, 12 chapters, 3049 words. Read: books/imagined-anti-gravity-craft.html  Plain text: books/imagined-anti-gravity-craft.txt
+Imagined: Synthetic Consciousness Studies — Imagined Fields, 12 chapters, 3084 words. Read: books/imagined-synthetic-consciousness-studies.html  Plain text: books/imagined-synthetic-consciousness-studies.txt
+Imagined: Terraforming — Imagined Fields, 12 chapters, 2999 words. Read: books/imagined-terraforming.html  Plain text: books/imagined-terraforming.txt
+Imagined: Immortality Medicine — Imagined Fields, 12 chapters, 3042 words. Read: books/imagined-immortality-medicine.html  Plain text: books/imagined-immortality-medicine.txt
+Imagined: Void Cartography — Imagined Fields, 12 chapters, 3048 words. Read: books/imagined-void-cartography.html  Plain text: books/imagined-void-cartography.txt
+Technology: Semiconductors — Technology, 12 chapters, 3041 words. Read: books/technology-semiconductors.html  Plain text: books/technology-semiconductors.txt
+Technology: Quantum Computing — Technology, 12 chapters, 3054 words. Read: books/technology-quantum-computing.html  Plain text: books/technology-quantum-computing.txt
+Technology: Fusion Energy — Technology, 12 chapters, 3051 words. Read: books/technology-fusion-energy.html  Plain text: books/technology-fusion-energy.txt
+Technology: Batteries and Storage — Technology, 12 chapters, 3071 words. Read: books/technology-batteries-and-storage.html  Plain text: books/technology-batteries-and-storage.txt
+Technology: 3D Printing — Technology, 12 chapters, 3055 words. Read: books/technology-3d-printing.html  Plain text: books/technology-3d-printing.txt
+Technology: Drones and Autonomy — Technology, 12 chapters, 3075 words. Read: books/technology-drones-and-autonomy.html  Plain text: books/technology-drones-and-autonomy.txt
+Technology: Virtual and Augmented Reality — Technology, 12 chapters, 3109 words. Read: books/technology-virtual-and-augmented-reality.html  Plain text: books/technology-virtual-and-augmented-reality.txt
+Technology: Blockchain and Ledgers — Technology, 12 chapters, 3078 words. Read: books/technology-blockchain-and-ledgers.html  Plain text: books/technology-blockchain-and-ledgers.txt
+Technology: Biotechnology — Technology, 12 chapters, 3033 words. Read: books/technology-biotechnology.html  Plain text: books/technology-biotechnology.txt
+Technology: Nanotechnology — Technology, 12 chapters, 3011 words. Read: books/technology-nanotechnology.html  Plain text: books/technology-nanotechnology.txt
+Technology: Brain-Computer Interfaces — Technology, 12 chapters, 3046 words. Read: books/technology-brain-computer-interfaces.html  Plain text: books/technology-brain-computer-interfaces.txt
+Technology: Solar and Wind — Technology, 12 chapters, 3076 words. Read: books/technology-solar-and-wind.html  Plain text: books/technology-solar-and-wind.txt
+Imagined Technology: Warp Drive — Imagined Technology, 12 chapters, 3080 words. Read: books/imagined-technology-warp-drive.html  Plain text: books/imagined-technology-warp-drive.txt
+Imagined Technology: Matter Replicators — Imagined Technology, 12 chapters, 3066 words. Read: books/imagined-technology-matter-replicators.html  Plain text: books/imagined-technology-matter-replicators.txt
+Imagined Technology: Holodecks — Imagined Technology, 12 chapters, 3032 words. Read: books/imagined-technology-holodecks.html  Plain text: books/imagined-technology-holodecks.txt
+Imagined Technology: Uploaded Minds — Imagined Technology, 12 chapters, 3081 words. Read: books/imagined-technology-uploaded-minds.html  Plain text: books/imagined-technology-uploaded-minds.txt
+Imagined Technology: Gravity Control — Imagined Technology, 12 chapters, 3074 words. Read: books/imagined-technology-gravity-control.html  Plain text: books/imagined-technology-gravity-control.txt
+Imagined Technology: Universal Translators — Imagined Technology, 12 chapters, 3068 words. Read: books/imagined-technology-universal-translators.html  Plain text: books/imagined-technology-universal-translators.txt
+Medical: Surgery — Medical, 12 chapters, 3076 words. Read: books/medical-surgery.html  Plain text: books/medical-surgery.txt
+Medical: Medication Classes — Medical, 12 chapters, 3109 words. Read: books/medical-medication-classes.html  Plain text: books/medical-medication-classes.txt
+Medical: Holistic and Traditional Remedies — Medical, 12 chapters, 3162 words. Read: books/medical-holistic-and-traditional-remedies.html  Plain text: books/medical-holistic-and-traditional-remedies.txt
+Medical: Over-the-Counter Care — Medical, 12 chapters, 3094 words. Read: books/medical-over-the-counter-care.html  Plain text: books/medical-over-the-counter-care.txt
+Medical: Heart and Circulation Sickness — Medical, 12 chapters, 3143 words. Read: books/medical-heart-and-circulation-sickness.html  Plain text: books/medical-heart-and-circulation-sickness.txt
+Medical: Brain and Nerve Sickness — Medical, 12 chapters, 3140 words. Read: books/medical-brain-and-nerve-sickness.html  Plain text: books/medical-brain-and-nerve-sickness.txt
+Medical: Cancer and Proposed Cures — Medical, 12 chapters, 3152 words. Read: books/medical-cancer-and-proposed-cures.html  Plain text: books/medical-cancer-and-proposed-cures.txt
+Medical: Infection and Immunity — Medical, 12 chapters, 3106 words. Read: books/medical-infection-and-immunity.html  Plain text: books/medical-infection-and-immunity.txt
+Medical: Bones Joints and Pain — Medical, 12 chapters, 3136 words. Read: books/medical-bones-joints-and-pain.html  Plain text: books/medical-bones-joints-and-pain.txt
+Medical: Children and Pregnancy Health — Medical, 12 chapters, 3154 words. Read: books/medical-children-and-pregnancy-health.html  Plain text: books/medical-children-and-pregnancy-health.txt
+Law: Constitutions of the World — Law Global, 12 chapters, 3167 words. Read: books/law-constitutions-of-the-world.html  Plain text: books/law-constitutions-of-the-world.txt
+Law: Ancient Codes — Law Global, 12 chapters, 3072 words. Read: books/law-ancient-codes.html  Plain text: books/law-ancient-codes.txt
+Law: United States Statutes — Law Global, 12 chapters, 3125 words. Read: books/law-united-states-statutes.html  Plain text: books/law-united-states-statutes.txt
+Law: Criminal Law Global — Law Global, 12 chapters, 3094 words. Read: books/law-criminal-law-global.html  Plain text: books/law-criminal-law-global.txt
+Law: Civil Law and Contracts — Law Global, 12 chapters, 3110 words. Read: books/law-civil-law-and-contracts.html  Plain text: books/law-civil-law-and-contracts.txt
+Law: Family and Housing Law — Law Global, 12 chapters, 3135 words. Read: books/law-family-and-housing-law.html  Plain text: books/law-family-and-housing-law.txt
+Law: International Law and Treaties — Law Global, 12 chapters, 3123 words. Read: books/law-international-law-and-treaties.html  Plain text: books/law-international-law-and-treaties.txt
+Law: Future Proposed Laws — Law Global, 12 chapters, 3103 words. Read: books/law-future-proposed-laws.html  Plain text: books/law-future-proposed-laws.txt
+Law: Landmark Precedents United States — Law Global, 12 chapters, 3156 words. Read: books/law-landmark-precedents-united-states.html  Plain text: books/law-landmark-precedents-united-states.txt
+Law: Precedents by Area — Law Global, 12 chapters, 3085 words. Read: books/law-precedents-by-area.html  Plain text: books/law-precedents-by-area.txt
+Law: Precedents Global and Ancient — Law Global, 12 chapters, 3148 words. Read: books/law-precedents-global-and-ancient.html  Plain text: books/law-precedents-global-and-ancient.txt
+Law: Overruled and Distinguished Cases — Law Global, 12 chapters, 3131 words. Read: books/law-overruled-and-distinguished-cases.html  Plain text: books/law-overruled-and-distinguished-cases.txt
+
+Stored 131 books. Generated mixes 8,256 pairs x 26 kinds = 214,656 labeled generated. Alike real published works linked inside each book chapter 11.

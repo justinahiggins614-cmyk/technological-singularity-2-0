@@ -108,7 +108,7 @@ JAH Wiki [data · live · static]
   The encyclopedia over all network data — every topic, organized and readable.
   https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/ecosystem/jah-wiki/
 JAH Winter War War Database [data · package · non-static]
-  Winter War (1939-1940): Finland repelled the Soviet invasion..
+  Winter War (1941-1940): Finland repelled the Soviet invasion..
 Kernel Cell Four Database [data · package · non-static]
   Cell 4 (middle-left) of the nine-number edge-detection grid: its real documented values in Sobel, Prewitt and Scharr, the neighbor pixel it weights, and live-measured sensitivity experiments.
 Mars Infrastructure Generation Database [data · package · non-static]
@@ -576,4 +576,4 @@ Website type: wiki / encyclopedia [website-type · live · static]
 2.0 version: https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/capabilities/
 Black hole: https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/capabilities/black-hole.html
 
-Registry 889 capabilities (backups + checker fleet added 2026-12-28), checksum 29/29, databases 1,939.
+Registry 892 capabilities (backups + checker fleet added 2026-12-28), checksum 30/30, databases 1,941.

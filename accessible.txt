@@ -91,4 +91,4 @@ Software Atlas: https://justinahiggins614-cmyk.github.io/technological-singulari
 
 Backups (3-2-1-1-0, sample restore 3/3, gaps named): https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/backups/ original https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/backups/original.html accessible https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/backups/accessible.txt
 Checker Fleet (9 bots, 14/14, pass/fail/gap): https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/checker/ original https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/checker/original.html accessible https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/checker/accessible.txt
-Registry 889 capabilities, checksum 29/29, databases 1,939. Updated 2026-12-28.
+Registry 892 capabilities, checksum 30/30, databases 1,941. Updated 2026-12-28.

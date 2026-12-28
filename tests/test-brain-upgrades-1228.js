@@ -30,7 +30,7 @@ const c1=Registry.collapse(reg),ex=Registry.expand(c1,reg);
 ok(ex.hash_matches===true,'collapse/expand round-trip');
 const ab=read('abilities.js');
 ok(/return 'brain'/.test(ab)&&/return 'upgrades'/.test(ab),'solver routes brain/upgrades/binary');
-ok(read('sw.js').includes('2.0.26')&&read('sw.js').includes('./brain/')&&read('sw.js').includes('./upgrades/'),'sw bump + assets');
+ok(read('sw.js').includes('2.0.27')&&read('sw.js').includes('./brain/')&&read('sw.js').includes('./upgrades/'),'sw bump + assets');
 ok(read('index.html').includes('brain/')&&read('index.html').includes('upgrades/'),'homepage links');
 ok(/Brain contains ALL/.test(bp)&&/Tracks/.test(bp)&&/Monitors/.test(bp)&&/Thinks/.test(bp)&&/Learns/.test(bp),'brain contains all + tracks/monitors/thinks/learns');
 ok(/Brain made of data/.test(bp)&&/datagraph/.test(bp)&&/Download graph data/.test(bp),'data graph');

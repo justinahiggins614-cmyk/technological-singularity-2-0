@@ -1,0 +1,4105 @@
+{
+ "name": "Signature Library \u2014 Signature database",
+ "author": "Anonymous of Peace",
+ "free": true,
+ "updated": "2026-12-28",
+ "stored_books": 131,
+ "fields": 129,
+ "flagship": 2,
+ "mix_pairs_generated": 8256,
+ "kinds": [
+  "Textbook",
+  "Handbook",
+  "Manual",
+  "Encyclopedia Volume",
+  "History",
+  "Biography",
+  "Philosophy",
+  "Ancient Writings",
+  "Epic",
+  "Poetry",
+  "Drama",
+  "Novel",
+  "Essay Collection",
+  "Treatise",
+  "Almanac",
+  "Atlas",
+  "Cookbook",
+  "Law Book",
+  "Medical Text",
+  "Engineering Text",
+  "Children's Book",
+  "Field Guide",
+  "Workbook",
+  "Reference Compendium",
+  "Graphic Novel",
+  "Comic Edition"
+ ],
+ "mix_kind_generated": 214656,
+ "books": [
+  {
+   "subject": "The Whole System: The Signature and Singularity Book",
+   "slug": "the-whole-system",
+   "group": "Flagship",
+   "chapters": 12,
+   "words": 3303,
+   "url": "books/the-whole-system.html",
+   "txt": "books/the-whole-system.txt",
+   "alike": [
+    {
+     "title": "The Singularity Is Near",
+     "author": "Ray Kurzweil",
+     "year": "2005",
+     "publisher": "Viking",
+     "openlibrary": "https://openlibrary.org/search?q=The+Singularity+Is+Near+Kurzweil",
+     "gutenberg": "https://www.gutenberg.org/ebooks/search/?query=singularity",
+     "archive": "https://archive.org/search?query=The+Singularity+Is+Near"
+    },
+    {
+     "title": "Godel Escher Bach",
+     "author": "Douglas Hofstadter",
+     "year": "1979",
+     "publisher": "Basic Books",
+     "openlibrary": "https://openlibrary.org/search?q=Godel+Escher+Bach+Hofstadter",
+     "gutenberg": "https://www.gutenberg.org/ebooks/search/?query=Godel+Escher+Bach",
+     "archive": "https://archive.org/search?query=Godel+Escher+Bach"
+    }
+   ],
+   "kind": "Flagship original",
+   "audio": "speechSynthesis + txt"
+  },
+  {
+   "subject": "Trajectory: Where the System Came From and Where It Is Going",
+   "slug": "trajectory",
+   "group": "Flagship",
+   "chapters": 12,
+   "words": 3375,
+   "url": "books/trajectory.html",
+   "txt": "books/trajectory.txt",
+   "alike": [
+    {
+     "title": "The Singularity Is Near",
+     "author": "Ray Kurzweil",
+     "year": "2005",
+     "publisher": "Viking",
+     "openlibrary": "https://openlibrary.org/search?q=The+Singularity+Is+Near+Kurzweil",
+     "gutenberg": "https://www.gutenberg.org/ebooks/search/?query=singularity",
+     "archive": "https://archive.org/search?query=The+Singularity+Is+Near"
+    },
+    {
+     "title": "Godel Escher Bach",
+     "author": "Douglas Hofstadter",
+     "year": "1979",
+     "publisher": "Basic Books",
+     "openlibrary": "https://openlibrary.org/search?q=Godel+Escher+Bach+Hofstadter",
+     "gutenberg": "https://www.gutenberg.org/ebooks/search/?query=Godel+Escher+Bach",
+     "archive": "https://archive.org/search?query=Godel+Escher+Bach"
+    }
+   ],
+   "kind": "Flagship original",
+   "audio": "speechSynthesis + txt"
+  },
+  {
+   "subject": "Mathematics",
+   "slug": "mathematics",
+   "group": "Science",
+   "chapters": 12,
+   "words": 2967,
+   "url": "books/mathematics.html",
+   "txt": "books/mathematics.txt",
+   "alike": [
+    {
+     "title": "Elements",
+     "author": "Euclid",
+     "year": "c.300 BCE",
+     "publisher": "public domain editions",
+     "openlibrary": "https://openlibrary.org/search?q=Elements+Euclid",
+     "gutenberg": "https://www.gutenberg.org/ebooks/search/?query=Elements+Euclid",
+     "archive": "https://archive.org/search?query=Elements+Euclid"
+    },
+    {
+     "title": "Principia Mathematica",
+     "author": "Isaac Newton",
+     "year": "1687",
+     "publisher": "Royal Society",
+     "openlibrary": "https://openlibrary.org/search?q=Principia+Mathematica+Isaac+Newton",
+     "gutenberg": "https://www.gutenberg.org/ebooks/search/?query=Principia+Mathematica+Isaac+Newton",
+     "archive": "https://archive.org/search?query=Principia+Mathematica+Isaac+Newton"
+    }
+   ],
+   "kind": "Original Signature book",
+   "audio": "speechSynthesis chapter reader + txt"
+  },
+  {
+   "subject": "Physics",
+   "slug": "physics",
+   "group": "Science",
+   "chapters": 12,
+   "words": 2981,
+   "url": "books/physics.html",
+   "txt": "books/physics.txt",
+   "alike": [
+    {
+     "title": "The Feynman Lectures on Physics",
+     "author": "Richard Feynman",
+     "year": "1964",
+     "publisher": "Addison-Wesley",
+     "openlibrary": "https://openlibrary.org/search?q=The+Feynman+Lectures+on+Physics+Richard+Feynman",
+     "gutenberg": "https://www.gutenberg.org/ebooks/search/?query=The+Feynman+Lectures+on+Physics+Richard+Feynman",
+     "archive": "https://archive.org/search?query=The+Feynman+Lectures+on+Physics+Richard+Feynman"
+    },
+    {
+     "title": "On the Origin of Species companion physics essays",
+     "author": "various",
+     "year": "1900",
+     "publisher": "public domain",
+     "openlibrary": "https://openlibrary.org/search?q=On+the+Origin+of+Species+companion+physics+essays+various",
+     "gutenberg": "https://www.gutenberg.org/ebooks/search/?query=On+the+Origin+of+Species+companion+physics+essays+various",
+     "archive": "https://archive.org/search?query=On+the+Origin+of+Species+companion+physics+essays+various"
+    }
+   ],
+   "kind": "Original Signature book",
+   "audio": "speechSynthesis chapter reader + txt"
+  },
+  {
+   "subject": "Chemistry",
+   "slug": "chemistry",
+   "group": "Science",
+   "chapters": 12,
+   "words": 2974,
+   "url": "books/chemistry.html",
+   "txt": "books/chemistry.txt",
+   "alike": [
+    {
+     "title": "The Sceptical Chymist",
+     "author": "Robert Boyle",
+     "year": "1661",
+     "publisher": "public domain",
+     "openlibrary": "https://openlibrary.org/search?q=The+Sceptical+Chymist+Robert+Boyle",
+     "gutenberg": "https://www.gutenberg.org/ebooks/search/?query=The+Sceptical+Chymist+Robert+Boyle",
+     "archive": "https://archive.org/search?query=The+Sceptical+Chymist+Robert+Boyle"
+    },
+    {
+     "title": "General Chemistry",
+     "author": "Linus Pauling",
+     "year": "1947",
+     "publisher": "W.H. Freeman",
+     "openlibrary": "https://openlibrary.org/search?q=General+Chemistry+Linus+Pauling",
+     "gutenberg": "https://www.gutenberg.org/ebooks/search/?query=General+Chemistry+Linus+Pauling",
+     "archive": "https://archive.org/search?query=General+Chemistry+Linus+Pauling"
+    }
+   ],
+   "kind": "Original Signature book",
+   "audio": "speechSynthesis chapter reader + txt"
+  },
+  {
+   "subject": "Biology",
+   "slug": "biology",
+   "group": "Science",
+   "chapters": 12,
+   "words": 2984,
+   "url": "books/biology.html",
+   "txt": "books/biology.txt",
+   "alike": [
+    {
+     "title": "On the Origin of Species",
+     "author": "Charles Darwin",
+     "year": "1859",
+     "publisher": "John Murray",
+     "openlibrary": "https://openlibrary.org/search?q=On+the+Origin+of+Species+Charles+Darwin",
+     "gutenberg": "https://www.gutenberg.org/ebooks/search/?query=On+the+Origin+of+Species+Charles+Darwin",
+     "archive": "https://archive.org/search?query=On+the+Origin+of+Species+Charles+Darwin"
+    },
+    {
+     "title": "The Double Helix",
+     "author": "James Watson",
+     "year": "1968",
+     "publisher": "Atheneum",
+     "openlibrary": "https://openlibrary.org/search?q=The+Double+Helix+James+Watson",
+     "gutenberg": "https://www.gutenberg.org/ebooks/search/?query=The+Double+Helix+James+Watson",
+     "archive": "https://archive.org/search?query=The+Double+Helix+James+Watson"
+    }
+   ],
+   "kind": "Original Signature book",
+   "audio": "speechSynthesis chapter reader + txt"
+  },
+  {
+   "subject": "Astronomy",
+   "slug": "astronomy",
+   "group": "Science",
+   "chapters": 12,
+   "words": 2980,
+   "url": "books/astronomy.html",
+   "txt": "books/astronomy.txt",
+   "alike": [
+    {
+     "title": "Sidereus Nuncius",
+     "author": "Galileo Galilei",
+     "year": "1610",
+     "publisher": "public domain",
+     "openlibrary": "https://openlibrary.org/search?q=Sidereus+Nuncius+Galileo+Galilei",
+     "gutenberg": "https://www.gutenberg.org/ebooks/search/?query=Sidereus+Nuncius+Galileo+Galilei",
+     "archive": "https://archive.org/search?query=Sidereus+Nuncius+Galileo+Galilei"
+    },
+    {
+     "title": "Cosmos",
+     "author": "Carl Sagan",
+     "year": "1980",
+     "publisher": "Random House",
+     "openlibrary": "https://openlibrary.org/search?q=Cosmos+Carl+Sagan",
+     "gutenberg": "https://www.gutenberg.org/ebooks/search/?query=Cosmos+Carl+Sagan",
+     "archive": "https://archive.org/search?query=Cosmos+Carl+Sagan"
+    }
+   ],
+   "kind": "Original Signature book",
+   "audio": "speechSynthesis chapter reader + txt"
+  },
+  {
+   "subject": "Earth Science",
+   "slug": "earth-science",
+   "group": "Science",
+   "chapters": 12,
+   "words": 3015,
+   "url": "books/earth-science.html",
+   "txt": "books/earth-science.txt",
+   "alike": [
+    {
+     "title": "Principles of Geology",
+     "author": "Charles Lyell",
+     "year": "1830",
+     "publisher": "John Murray",
+     "openlibrary": "https://openlibrary.org/search?q=Principles+of+Geology+Charles+Lyell",
+     "gutenberg": "https://www.gutenberg.org/ebooks/search/?query=Principles+of+Geology+Charles+Lyell",
+     "archive": "https://archive.org/search?query=Principles+of+Geology+Charles+Lyell"
+    },
+    {
+     "title": "The Sea Around Us",
+     "author": "Rachel Carson",
+     "year": "1951",
+     "publisher": "Oxford University Press",
+     "openlibrary": "https://openlibrary.org/search?q=The+Sea+Around+Us+Rachel+Carson",
+     "gutenberg": "https://www.gutenberg.org/ebooks/search/?query=The+Sea+Around+Us+Rachel+Carson",
+     "archive": "https://archive.org/search?query=The+Sea+Around+Us+Rachel+Carson"
+    }
+   ],
+   "kind": "Original Signature book",
+   "audio": "speechSynthesis chapter reader + txt"
+  },
+  {
+   "subject": "Medicine",
+   "slug": "medicine",
+   "group": "Health",
+   "chapters": 12,
+   "words": 2984,
+   "url": "books/medicine.html",
+   "txt": "books/medicine.txt",
+   "alike": [
+    {
+     "title": "Gray's Anatomy",
+     "author": "Henry Gray",
+     "year": "1858",
+     "publisher": "John W. Parker",
+     "openlibrary": "https://openlibrary.org/search?q=Gray%27s+Anatomy+Henry+Gray",
+     "gutenberg": "https://www.gutenberg.org/ebooks/search/?query=Gray%27s+Anatomy+Henry+Gray",
+     "archive": "https://archive.org/search?query=Gray%27s+Anatomy+Henry+Gray"
+    },
+    {
+     "title": "The Emperor of All Maladies",
+     "author": "Siddhartha Mukherjee",
+     "year": "2010",
+     "publisher": "Scribner",
+     "openlibrary": "https://openlibrary.org/search?q=The+Emperor+of+All+Maladies+Siddhartha+Mukherjee",
+     "gutenberg": "https://www.gutenberg.org/ebooks/search/?query=The+Emperor+of+All+Maladies+Siddhartha+Mukherjee",
+     "archive": "https://archive.org/search?query=The+Emperor+of+All+Maladies+Siddhartha+Mukherjee"
+    }
+   ],
+   "kind": "Original Signature book",
+   "audio": "speechSynthesis chapter reader + txt"
+  },
+  {
+   "subject": "Nursing",
+   "slug": "nursing",
+   "group": "Health",
+   "chapters": 12,
+   "words": 2990,
+   "url": "books/nursing.html",
+   "txt": "books/nursing.txt",
+   "alike": [
+    {
+     "title": "Notes on Nursing",
+     "author": "Florence Nightingale",
+     "year": "1859",
+     "publisher": "Harrison and Sons",
+     "openlibrary": "https://openlibrary.org/search?q=Notes+on+Nursing+Florence+Nightingale",
+     "gutenberg": "https://www.gutenberg.org/ebooks/search/?query=Notes+on+Nursing+Florence+Nightingale",
+     "archive": "https://archive.org/search?query=Notes+on+Nursing+Florence+Nightingale"
+    },
+    {
+     "title": "Fundamentals of Nursing",
+     "author": "various editors",
+     "year": "2020",
+     "publisher": "Elsevier",
+     "openlibrary": "https://openlibrary.org/search?q=Fundamentals+of+Nursing+various+editors",
+     "gutenberg": "https://www.gutenberg.org/ebooks/search/?query=Fundamentals+of+Nursing+various+editors",
+     "archive": "https://archive.org/search?query=Fundamentals+of+Nursing+various+editors"
+    }
+   ],
+   "kind": "Original Signature book",
+   "audio": "speechSynthesis chapter reader + txt"
+  },
+  {
+   "subject": "Public Health",
+   "slug": "public-health",
+   "group": "Health",
+   "chapters": 12,
+   "words": 3012,
+   "url": "books/public-health.html",
+   "txt": "books/public-health.txt",
+   "alike": [
+    {
+     "title": "Snow on Cholera",
+     "author": "John Snow",
+     "year": "1855",
+     "publisher": "public domain",
+     "openlibrary": "https://openlibrary.org/search?q=Snow+on+Cholera+John+Snow",
+     "gutenberg": "https://www.gutenberg.org/ebooks/search/?query=Snow+on+Cholera+John+Snow",
+     "archive": "https://archive.org/search?query=Snow+on+Cholera+John+Snow"
+    },
+    {
+     "title": "The Ghost Map",
+     "author": "Steven Johnson",
+     "year": "2006",
+     "publisher": "Riverhead",
+     "openlibrary": "https://openlibrary.org/search?q=The+Ghost+Map+Steven+Johnson",
+     "gutenberg": "https://www.gutenberg.org/ebooks/search/?query=The+Ghost+Map+Steven+Johnson",
+     "archive": "https://archive.org/search?query=The+Ghost+Map+Steven+Johnson"
+    }
+   ],
+   "kind": "Original Signature book",
+   "audio": "speechSynthesis chapter reader + txt"
+  },
+  {
+   "subject": "Mental Health",
+   "slug": "mental-health",
+   "group": "Health",
+   "chapters": 12,
+   "words": 3020,
+   "url": "books/mental-health.html",
+   "txt": "books/mental-health.txt",
+   "alike": [
+    {
+     "title": "Man's Search for Meaning",
+     "author": "Viktor Frankl",
+     "year": "1946",
+     "publisher": "Verlag fuer Jugend und Volk",
+     "openlibrary": "https://openlibrary.org/search?q=Man%27s+Search+for+Meaning+Viktor+Frankl",
+     "gutenberg": "https://www.gutenberg.org/ebooks/search/?query=Man%27s+Search+for+Meaning+Viktor+Frankl",
+     "archive": "https://archive.org/search?query=Man%27s+Search+for+Meaning+Viktor+Frankl"
+    },
+    {
+     "title": "The Body Keeps the Score",
+     "author": "Bessel van der Kolk",
+     "year": "2014",
+     "publisher": "Viking",
+     "openlibrary": "https://openlibrary.org/search?q=The+Body+Keeps+the+Score+Bessel+van+der+Kolk",
+     "gutenberg": "https://www.gutenberg.org/ebooks/search/?query=The+Body+Keeps+the+Score+Bessel+van+der+Kolk",
+     "archive": "https://archive.org/search?query=The+Body+Keeps+the+Score+Bessel+van+der+Kolk"
+    }
+   ],
+   "kind": "Original Signature book",
+   "audio": "speechSynthesis chapter reader + txt"
+  },
+  {
+   "subject": "Engineering",
+   "slug": "engineering",
+   "group": "Engineering",
+   "chapters": 12,
+   "words": 2985,
+   "url": "books/engineering.html",
+   "txt": "books/engineering.txt",
+   "alike": [
+    {
+     "title": "De Architectura",
+     "author": "Vitruvius",
+     "year": "c.15 BCE",
+     "publisher": "public domain",
+     "openlibrary": "https://openlibrary.org/search?q=De+Architectura+Vitruvius",
+     "gutenberg": "https://www.gutenberg.org/ebooks/search/?query=De+Architectura+Vitruvius",
+     "archive": "https://archive.org/search?query=De+Architectura+Vitruvius"
+    },
+    {
+     "title": "Structures: Or Why Things Don't Fall Down",
+     "author": "J.E. Gordon",
+     "year": "1978",
+     "publisher": "Penguin",
+     "openlibrary": "https://openlibrary.org/search?q=Structures%3A+Or+Why+Things+Don%27t+Fall+Down+J.E.+Gordon",
+     "gutenberg": "https://www.gutenberg.org/ebooks/search/?query=Structures%3A+Or+Why+Things+Don%27t+Fall+Down+J.E.+Gordon",
+     "archive": "https://archive.org/search?query=Structures%3A+Or+Why+Things+Don%27t+Fall+Down+J.E.+Gordon"
+    }
+   ],
+   "kind": "Original Signature book",
+   "audio": "speechSynthesis chapter reader + txt"
+  },
+  {
+   "subject": "Electrical Engineering",
+   "slug": "electrical-engineering",
+   "group": "Engineering",
+   "chapters": 12,
+   "words": 3017,
+   "url": "books/electrical-engineering.html",
+   "txt": "books/electrical-engineering.txt",
+   "alike": [
+    {
+     "title": "Experimental Researches in Electricity",
+     "author": "Michael Faraday",
+     "year": "1839",
+     "publisher": "public domain",
+     "openlibrary": "https://openlibrary.org/search?q=Experimental+Researches+in+Electricity+Michael+Faraday",
+     "gutenberg": "https://www.gutenberg.org/ebooks/search/?query=Experimental+Researches+in+Electricity+Michael+Faraday",
+     "archive": "https://archive.org/search?query=Experimental+Researches+in+Electricity+Michael+Faraday"
+    },
+    {
+     "title": "The Art of Electronics",
+     "author": "Horowitz and Hill",
+     "year": "2015",
+     "publisher": "Cambridge University Press",
+     "openlibrary": "https://openlibrary.org/search?q=The+Art+of+Electronics+Horowitz+and+Hill",
+     "gutenberg": "https://www.gutenberg.org/ebooks/search/?query=The+Art+of+Electronics+Horowitz+and+Hill",
+     "archive": "https://archive.org/search?query=The+Art+of+Electronics+Horowitz+and+Hill"
+    }
+   ],
+   "kind": "Original Signature book",
+   "audio": "speechSynthesis chapter reader + txt"
+  },
+  {
+   "subject": "Mechanical Engineering",
+   "slug": "mechanical-engineering",
+   "group": "Engineering",
+   "chapters": 12,
+   "words": 3016,
+   "url": "books/mechanical-engineering.html",
+   "txt": "books/mechanical-engineering.txt",
+   "alike": [
+    {
+     "title": "On the Steam Engine",
+     "author": "James Watt era papers",
+     "year": "1784",
+     "publisher": "public domain",
+     "openlibrary": "https://openlibrary.org/search?q=On+the+Steam+Engine+James+Watt+era+papers",
+     "gutenberg": "https://www.gutenberg.org/ebooks/search/?query=On+the+Steam+Engine+James+Watt+era+papers",
+     "archive": "https://archive.org/search?query=On+the+Steam+Engine+James+Watt+era+papers"
+    },
+    {
+     "title": "Mechanical Engineering Design",
+     "author": "Shigley editors",
+     "year": "2019",
+     "publisher": "McGraw Hill",
+     "openlibrary": "https://openlibrary.org/search?q=Mechanical+Engineering+Design+Shigley+editors",
+     "gutenberg": "https://www.gutenberg.org/ebooks/search/?query=Mechanical+Engineering+Design+Shigley+editors",
+     "archive": "https://archive.org/search?query=Mechanical+Engineering+Design+Shigley+editors"
+    }
+   ],
+   "kind": "Original Signature book",
+   "audio": "speechSynthesis chapter reader + txt"
+  },
+  {
+   "subject": "Civil Engineering",
+   "slug": "civil-engineering",
+   "group": "Engineering",
+   "chapters": 12,
+   "words": 3013,
+   "url": "books/civil-engineering.html",
+   "txt": "books/civil-engineering.txt",
+   "alike": [
+    {
+     "title": "The Roman Aqueducts",
+     "author": "Frontinus",
+     "year": "c.97 CE",
+     "publisher": "public domain",
+     "openlibrary": "https://openlibrary.org/search?q=The+Roman+Aqueducts+Frontinus",
+     "gutenberg": "https://www.gutenberg.org/ebooks/search/?query=The+Roman+Aqueducts+Frontinus",
+     "archive": "https://archive.org/search?query=The+Roman+Aqueducts+Frontinus"
+    },
+    {
+     "title": "Why Buildings Stand Up",
+     "author": "Mario Salvadori",
+     "year": "1980",
+     "publisher": "Norton",
+     "openlibrary": "https://openlibrary.org/search?q=Why+Buildings+Stand+Up+Mario+Salvadori",
+     "gutenberg": "https://www.gutenberg.org/ebooks/search/?query=Why+Buildings+Stand+Up+Mario+Salvadori",
+     "archive": "https://archive.org/search?query=Why+Buildings+Stand+Up+Mario+Salvadori"
+    }
+   ],
+   "kind": "Original Signature book",
+   "audio": "speechSynthesis chapter reader + txt"
+  },
+  {
+   "subject": "Computer Science",
+   "slug": "computer-science",
+   "group": "Computing",
+   "chapters": 12,
+   "words": 3018,
+   "url": "books/computer-science.html",
+   "txt": "books/computer-science.txt",
+   "alike": [
+    {
+     "title": "Computing Machinery and Intelligence",
+     "author": "Alan Turing",
+     "year": "1950",
+     "publisher": "Mind journal",
+     "openlibrary": "https://openlibrary.org/search?q=Computing+Machinery+and+Intelligence+Alan+Turing",
+     "gutenberg": "https://www.gutenberg.org/ebooks/search/?query=Computing+Machinery+and+Intelligence+Alan+Turing",
+     "archive": "https://archive.org/search?query=Computing+Machinery+and+Intelligence+Alan+Turing"
+    },
+    {
+     "title": "Structure and Interpretation of Computer Programs",
+     "author": "Abelson and Sussman",
+     "year": "1996",
+     "publisher": "MIT Press",
+     "openlibrary": "https://openlibrary.org/search?q=Structure+and+Interpretation+of+Computer+Programs+Abelson+and+Sussman",
+     "gutenberg": "https://www.gutenberg.org/ebooks/search/?query=Structure+and+Interpretation+of+Computer+Programs+Abelson+and+Sussman",
+     "archive": "https://archive.org/search?query=Structure+and+Interpretation+of+Computer+Programs+Abelson+and+Sussman"
+    }
+   ],
+   "kind": "Original Signature book",
+   "audio": "speechSynthesis chapter reader + txt"
+  },
+  {
+   "subject": "Artificial Intelligence",
+   "slug": "artificial-intelligence",
+   "group": "Computing",
+   "chapters": 12,
+   "words": 3024,
+   "url": "books/artificial-intelligence.html",
+   "txt": "books/artificial-intelligence.txt",
+   "alike": [
+    {
+     "title": "Artificial Intelligence: A Modern Approach",
+     "author": "Russell and Norvig",
+     "year": "2021",
+     "publisher": "Pearson",
+     "openlibrary": "https://openlibrary.org/search?q=Artificial+Intelligence%3A+A+Modern+Approach+Russell+and+Norvig",
+     "gutenberg": "https://www.gutenberg.org/ebooks/search/?query=Artificial+Intelligence%3A+A+Modern+Approach+Russell+and+Norvig",
+     "archive": "https://archive.org/search?query=Artificial+Intelligence%3A+A+Modern+Approach+Russell+and+Norvig"
+    },
+    {
+     "title": "The Society of Mind",
+     "author": "Marvin Minsky",
+     "year": "1985",
+     "publisher": "Simon and Schuster",
+     "openlibrary": "https://openlibrary.org/search?q=The+Society+of+Mind+Marvin+Minsky",
+     "gutenberg": "https://www.gutenberg.org/ebooks/search/?query=The+Society+of+Mind+Marvin+Minsky",
+     "archive": "https://archive.org/search?query=The+Society+of+Mind+Marvin+Minsky"
+    }
+   ],
+   "kind": "Original Signature book",
+   "audio": "speechSynthesis chapter reader + txt"
+  },
+  {
+   "subject": "Software",
+   "slug": "software",
+   "group": "Computing",
+   "chapters": 12,
+   "words": 2982,
+   "url": "books/software.html",
+   "txt": "books/software.txt",
+   "alike": [
+    {
+     "title": "The Pragmatic Programmer",
+     "author": "Hunt and Thomas",
+     "year": "2019",
+     "publisher": "Addison-Wesley",
+     "openlibrary": "https://openlibrary.org/search?q=The+Pragmatic+Programmer+Hunt+and+Thomas",
+     "gutenberg": "https://www.gutenberg.org/ebooks/search/?query=The+Pragmatic+Programmer+Hunt+and+Thomas",
+     "archive": "https://archive.org/search?query=The+Pragmatic+Programmer+Hunt+and+Thomas"
+    },
+    {
+     "title": "Clean Code",
+     "author": "Robert Martin",
+     "year": "2008",
+     "publisher": "Prentice Hall",
+     "openlibrary": "https://openlibrary.org/search?q=Clean+Code+Robert+Martin",
+     "gutenberg": "https://www.gutenberg.org/ebooks/search/?query=Clean+Code+Robert+Martin",
+     "archive": "https://archive.org/search?query=Clean+Code+Robert+Martin"
+    }
+   ],
+   "kind": "Original Signature book",
+   "audio": "speechSynthesis chapter reader + txt"
+  },
+  {
+   "subject": "Databases",
+   "slug": "databases",
+   "group": "Computing",
+   "chapters": 12,
+   "words": 2983,
+   "url": "books/databases.html",
+   "txt": "books/databases.txt",
+   "alike": [
+    {
+     "title": "Database System Concepts",
+     "author": "Silberschatz et al.",
+     "year": "2019",
+     "publisher": "McGraw Hill",
+     "openlibrary": "https://openlibrary.org/search?q=Database+System+Concepts+Silberschatz+et+al.",
+     "gutenberg": "https://www.gutenberg.org/ebooks/search/?query=Database+System+Concepts+Silberschatz+et+al.",
+     "archive": "https://archive.org/search?query=Database+System+Concepts+Silberschatz+et+al."
+    },
+    {
+     "title": "Designing Data-Intensive Applications",
+     "author": "Martin Kleppmann",
+     "year": "2017",
+     "publisher": "O'Reilly",
+     "openlibrary": "https://openlibrary.org/search?q=Designing+Data-Intensive+Applications+Martin+Kleppmann",
+     "gutenberg": "https://www.gutenberg.org/ebooks/search/?query=Designing+Data-Intensive+Applications+Martin+Kleppmann",
+     "archive": "https://archive.org/search?query=Designing+Data-Intensive+Applications+Martin+Kleppmann"
+    }
+   ],
+   "kind": "Original Signature book",
+   "audio": "speechSynthesis chapter reader + txt"
+  },
+  {
+   "subject": "Cybersecurity",
+   "slug": "cybersecurity",
+   "group": "Computing",
+   "chapters": 12,
+   "words": 2988,
+   "url": "books/cybersecurity.html",
+   "txt": "books/cybersecurity.txt",
+   "alike": [
+    {
+     "title": "The Code Book",
+     "author": "Simon Singh",
+     "year": "1999",
+     "publisher": "Fourth Estate",
+     "openlibrary": "https://openlibrary.org/search?q=The+Code+Book+Simon+Singh",
+     "gutenberg": "https://www.gutenberg.org/ebooks/search/?query=The+Code+Book+Simon+Singh",
+     "archive": "https://archive.org/search?query=The+Code+Book+Simon+Singh"
+    },
+    {
+     "title": "Applied Cryptography",
+     "author": "Bruce Schneier",
+     "year": "1996",
+     "publisher": "Wiley",
+     "openlibrary": "https://openlibrary.org/search?q=Applied+Cryptography+Bruce+Schneier",
+     "gutenberg": "https://www.gutenberg.org/ebooks/search/?query=Applied+Cryptography+Bruce+Schneier",
+     "archive": "https://archive.org/search?query=Applied+Cryptography+Bruce+Schneier"
+    }
+   ],
+   "kind": "Original Signature book",
+   "audio": "speechSynthesis chapter reader + txt"
+  },
+  {
+   "subject": "Internet and Websites",
+   "slug": "internet-and-websites",
+   "group": "Computing",
+   "chapters": 12,
+   "words": 3051,
+   "url": "books/internet-and-websites.html",
+   "txt": "books/internet-and-websites.txt",
+   "alike": [
+    {
+     "title": "Weaving the Web",
+     "author": "Tim Berners-Lee",
+     "year": "1999",
+     "publisher": "HarperSanFrancisco",
+     "openlibrary": "https://openlibrary.org/search?q=Weaving+the+Web+Tim+Berners-Lee",
+     "gutenberg": "https://www.gutenberg.org/ebooks/search/?query=Weaving+the+Web+Tim+Berners-Lee",
+     "archive": "https://archive.org/search?query=Weaving+the+Web+Tim+Berners-Lee"
+    },
+    {
+     "title": "Don't Make Me Think",
+     "author": "Steve Krug",
+     "year": "2014",
+     "publisher": "New Riders",
+     "openlibrary": "https://openlibrary.org/search?q=Don%27t+Make+Me+Think+Steve+Krug",
+     "gutenberg": "https://www.gutenberg.org/ebooks/search/?query=Don%27t+Make+Me+Think+Steve+Krug",
+     "archive": "https://archive.org/search?query=Don%27t+Make+Me+Think+Steve+Krug"
+    }
+   ],
+   "kind": "Original Signature book",
+   "audio": "speechSynthesis chapter reader + txt"
+  },
+  {
+   "subject": "Robotics",
+   "slug": "robotics",
+   "group": "Engineering",
+   "chapters": 12,
+   "words": 2984,
+   "url": "books/robotics.html",
+   "txt": "books/robotics.txt",
+   "alike": [
+    {
+     "title": "I, Robot",
+     "author": "Isaac Asimov",
+     "year": "1950",
+     "publisher": "Gnome Press",
+     "openlibrary": "https://openlibrary.org/search?q=I%2C+Robot+Isaac+Asimov",
+     "gutenberg": "https://www.gutenberg.org/ebooks/search/?query=I%2C+Robot+Isaac+Asimov",
+     "archive": "https://archive.org/search?query=I%2C+Robot+Isaac+Asimov"
+    },
+    {
+     "title": "Introduction to Autonomous Robots",
+     "author": "Siegwart et al.",
+     "year": "2011",
+     "publisher": "MIT Press",
+     "openlibrary": "https://openlibrary.org/search?q=Introduction+to+Autonomous+Robots+Siegwart+et+al.",
+     "gutenberg": "https://www.gutenberg.org/ebooks/search/?query=Introduction+to+Autonomous+Robots+Siegwart+et+al.",
+     "archive": "https://archive.org/search?query=Introduction+to+Autonomous+Robots+Siegwart+et+al."
+    }
+   ],
+   "kind": "Original Signature book",
+   "audio": "speechSynthesis chapter reader + txt"
+  },
+  {
+   "subject": "Spaceflight",
+   "slug": "spaceflight",
+   "group": "Engineering",
+   "chapters": 12,
+   "words": 2983,
+   "url": "books/spaceflight.html",
+   "txt": "books/spaceflight.txt",
+   "alike": [
+    {
+     "title": "The Exploration of Cosmic Space by Means of Reaction Devices",
+     "author": "Konstantin Tsiolkovsky",
+     "year": "1903",
+     "publisher": "public domain",
+     "openlibrary": "https://openlibrary.org/search?q=The+Exploration+of+Cosmic+Space+by+Means+of+Reaction+Devices+Konstantin+Tsiolkovsky",
+     "gutenberg": "https://www.gutenberg.org/ebooks/search/?query=The+Exploration+of+Cosmic+Space+by+Means+of+Reaction+Devices+Konstantin+Tsiolkovsky",
+     "archive": "https://archive.org/search?query=The+Exploration+of+Cosmic+Space+by+Means+of+Reaction+Devices+Konstantin+Tsiolkovsky"
+    },
+    {
+     "title": "Rocket Propulsion Elements",
+     "author": "Sutton and Biblarz",
+     "year": "2017",
+     "publisher": "Wiley",
+     "openlibrary": "https://openlibrary.org/search?q=Rocket+Propulsion+Elements+Sutton+and+Biblarz",
+     "gutenberg": "https://www.gutenberg.org/ebooks/search/?query=Rocket+Propulsion+Elements+Sutton+and+Biblarz",
+     "archive": "https://archive.org/search?query=Rocket+Propulsion+Elements+Sutton+and+Biblarz"
+    }
+   ],
+   "kind": "Original Signature book",
+   "audio": "speechSynthesis chapter reader + txt"
+  },
+  {
+   "subject": "Energy",
+   "slug": "energy",
+   "group": "Industry",
+   "chapters": 12,
+   "words": 2986,
+   "url": "books/energy.html",
+   "txt": "books/energy.txt",
+   "alike": [
+    {
+     "title": "Energy and Civilization",
+     "author": "Vaclav Smil",
+     "year": "2017",
+     "publisher": "MIT Press",
+     "openlibrary": "https://openlibrary.org/search?q=Energy+and+Civilization+Vaclav+Smil",
+     "gutenberg": "https://www.gutenberg.org/ebooks/search/?query=Energy+and+Civilization+Vaclav+Smil",
+     "archive": "https://archive.org/search?query=Energy+and+Civilization+Vaclav+Smil"
+    },
+    {
+     "title": "Sustainable Energy Without the Hot Air",
+     "author": "David MacKay",
+     "year": "2008",
+     "publisher": "UIT Cambridge",
+     "openlibrary": "https://openlibrary.org/search?q=Sustainable+Energy+Without+the+Hot+Air+David+MacKay",
+     "gutenberg": "https://www.gutenberg.org/ebooks/search/?query=Sustainable+Energy+Without+the+Hot+Air+David+MacKay",
+     "archive": "https://archive.org/search?query=Sustainable+Energy+Without+the+Hot+Air+David+MacKay"
+    }
+   ],
+   "kind": "Original Signature book",
+   "audio": "speechSynthesis chapter reader + txt"
+  },
+  {
+   "subject": "Agriculture",
+   "slug": "agriculture",
+   "group": "Industry",
+   "chapters": 12,
+   "words": 2988,
+   "url": "books/agriculture.html",
+   "txt": "books/agriculture.txt",
+   "alike": [
+    {
+     "title": "Georgics",
+     "author": "Virgil",
+     "year": "c.29 BCE",
+     "publisher": "public domain",
+     "openlibrary": "https://openlibrary.org/search?q=Georgics+Virgil",
+     "gutenberg": "https://www.gutenberg.org/ebooks/search/?query=Georgics+Virgil",
+     "archive": "https://archive.org/search?query=Georgics+Virgil"
+    },
+    {
+     "title": "The One-Straw Revolution",
+     "author": "Masanobu Fukuoka",
+     "year": "1978",
+     "publisher": "Rodale",
+     "openlibrary": "https://openlibrary.org/search?q=The+One-Straw+Revolution+Masanobu+Fukuoka",
+     "gutenberg": "https://www.gutenberg.org/ebooks/search/?query=The+One-Straw+Revolution+Masanobu+Fukuoka",
+     "archive": "https://archive.org/search?query=The+One-Straw+Revolution+Masanobu+Fukuoka"
+    }
+   ],
+   "kind": "Original Signature book",
+   "audio": "speechSynthesis chapter reader + txt"
+  },
+  {
+   "subject": "Manufacturing",
+   "slug": "manufacturing",
+   "group": "Industry",
+   "chapters": 12,
+   "words": 2987,
+   "url": "books/manufacturing.html",
+   "txt": "books/manufacturing.txt",
+   "alike": [
+    {
+     "title": "The Machine That Changed the World",
+     "author": "Womack et al.",
+     "year": "1990",
+     "publisher": "Rawson Associates",
+     "openlibrary": "https://openlibrary.org/search?q=The+Machine+That+Changed+the+World+Womack+et+al.",
+     "gutenberg": "https://www.gutenberg.org/ebooks/search/?query=The+Machine+That+Changed+the+World+Womack+et+al.",
+     "archive": "https://archive.org/search?query=The+Machine+That+Changed+the+World+Womack+et+al."
+    },
+    {
+     "title": "Toyota Production System",
+     "author": "Taiichi Ohno",
+     "year": "1988",
+     "publisher": "Productivity Press",
+     "openlibrary": "https://openlibrary.org/search?q=Toyota+Production+System+Taiichi+Ohno",
+     "gutenberg": "https://www.gutenberg.org/ebooks/search/?query=Toyota+Production+System+Taiichi+Ohno",
+     "archive": "https://archive.org/search?query=Toyota+Production+System+Taiichi+Ohno"
+    }
+   ],
+   "kind": "Original Signature book",
+   "audio": "speechSynthesis chapter reader + txt"
+  },
+  {
+   "subject": "Construction",
+   "slug": "construction",
+   "group": "Trades",
+   "chapters": 12,
+   "words": 2984,
+   "url": "books/construction.html",
+   "txt": "books/construction.txt",
+   "alike": [
+    {
+     "title": "The Ten Books on Architecture",
+     "author": "Vitruvius",
+     "year": "c.15 BCE",
+     "publisher": "public domain",
+     "openlibrary": "https://openlibrary.org/search?q=The+Ten+Books+on+Architecture+Vitruvius",
+     "gutenberg": "https://www.gutenberg.org/ebooks/search/?query=The+Ten+Books+on+Architecture+Vitruvius",
+     "archive": "https://archive.org/search?query=The+Ten+Books+on+Architecture+Vitruvius"
+    },
+    {
+     "title": "Building Construction Illustrated",
+     "author": "Francis Ching",
+     "year": "2014",
+     "publisher": "Wiley",
+     "openlibrary": "https://openlibrary.org/search?q=Building+Construction+Illustrated+Francis+Ching",
+     "gutenberg": "https://www.gutenberg.org/ebooks/search/?query=Building+Construction+Illustrated+Francis+Ching",
+     "archive": "https://archive.org/search?query=Building+Construction+Illustrated+Francis+Ching"
+    }
+   ],
+   "kind": "Original Signature book",
+   "audio": "speechSynthesis chapter reader + txt"
+  },
+  {
+   "subject": "Plumbing",
+   "slug": "plumbing",
+   "group": "Trades",
+   "chapters": 12,
+   "words": 2982,
+   "url": "books/plumbing.html",
+   "txt": "books/plumbing.txt",
+   "alike": [
+    {
+     "title": "The Plumber's Handbook",
+     "author": "various",
+     "year": "1900",
+     "publisher": "public domain trades manuals",
+     "openlibrary": "https://openlibrary.org/search?q=The+Plumber%27s+Handbook+various",
+     "gutenberg": "https://www.gutenberg.org/ebooks/search/?query=The+Plumber%27s+Handbook+various",
+     "archive": "https://archive.org/search?query=The+Plumber%27s+Handbook+various"
+    },
+    {
+     "title": "Modern Plumbing",
+     "author": "E.R. Blankenbaker",
+     "year": "2020",
+     "publisher": "Goodheart-Willcox",
+     "openlibrary": "https://openlibrary.org/search?q=Modern+Plumbing+E.R.+Blankenbaker",
+     "gutenberg": "https://www.gutenberg.org/ebooks/search/?query=Modern+Plumbing+E.R.+Blankenbaker",
+     "archive": "https://archive.org/search?query=Modern+Plumbing+E.R.+Blankenbaker"
+    }
+   ],
+   "kind": "Original Signature book",
+   "audio": "speechSynthesis chapter reader + txt"
+  },
+  {
+   "subject": "Electrical Trades",
+   "slug": "electrical-trades",
+   "group": "Trades",
+   "chapters": 12,
+   "words": 3031,
+   "url": "books/electrical-trades.html",
+   "txt": "books/electrical-trades.txt",
+   "alike": [
+    {
+     "title": "National Electrical Code Handbook",
+     "author": "NFPA",
+     "year": "2023",
+     "publisher": "National Fire Protection Association",
+     "openlibrary": "https://openlibrary.org/search?q=National+Electrical+Code+Handbook+NFPA",
+     "gutenberg": "https://www.gutenberg.org/ebooks/search/?query=National+Electrical+Code+Handbook+NFPA",
+     "archive": "https://archive.org/search?query=National+Electrical+Code+Handbook+NFPA"
+    },
+    {
+     "title": "Ugly's Electrical References",
+     "author": "George Hart",
+     "year": "2020",
+     "publisher": "Jones and Bartlett",
+     "openlibrary": "https://openlibrary.org/search?q=Ugly%27s+Electrical+References+George+Hart",
+     "gutenberg": "https://www.gutenberg.org/ebooks/search/?query=Ugly%27s+Electrical+References+George+Hart",
+     "archive": "https://archive.org/search?query=Ugly%27s+Electrical+References+George+Hart"
+    }
+   ],
+   "kind": "Original Signature book",
+   "audio": "speechSynthesis chapter reader + txt"
+  },
+  {
+   "subject": "Automotive",
+   "slug": "automotive",
+   "group": "Trades",
+   "chapters": 12,
+   "words": 2981,
+   "url": "books/automotive.html",
+   "txt": "books/automotive.txt",
+   "alike": [
+    {
+     "title": "Automotive Technology",
+     "author": "James Halderman",
+     "year": "2020",
+     "publisher": "Pearson",
+     "openlibrary": "https://openlibrary.org/search?q=Automotive+Technology+James+Halderman",
+     "gutenberg": "https://www.gutenberg.org/ebooks/search/?query=Automotive+Technology+James+Halderman",
+     "archive": "https://archive.org/search?query=Automotive+Technology+James+Halderman"
+    },
+    {
+     "title": "How Cars Work",
+     "author": "Tom Newton",
+     "year": "2016",
+     "publisher": "self published",
+     "openlibrary": "https://openlibrary.org/search?q=How+Cars+Work+Tom+Newton",
+     "gutenberg": "https://www.gutenberg.org/ebooks/search/?query=How+Cars+Work+Tom+Newton",
+     "archive": "https://archive.org/search?query=How+Cars+Work+Tom+Newton"
+    }
+   ],
+   "kind": "Original Signature book",
+   "audio": "speechSynthesis chapter reader + txt"
+  },
+  {
+   "subject": "Aviation",
+   "slug": "aviation",
+   "group": "Transport",
+   "chapters": 12,
+   "words": 2991,
+   "url": "books/aviation.html",
+   "txt": "books/aviation.txt",
+   "alike": [
+    {
+     "title": "The Wright Brothers",
+     "author": "David McCullough",
+     "year": "2015",
+     "publisher": "Simon and Schuster",
+     "openlibrary": "https://openlibrary.org/search?q=The+Wright+Brothers+David+McCullough",
+     "gutenberg": "https://www.gutenberg.org/ebooks/search/?query=The+Wright+Brothers+David+McCullough",
+     "archive": "https://archive.org/search?query=The+Wright+Brothers+David+McCullough"
+    },
+    {
+     "title": "Stick and Rudder",
+     "author": "Wolfgang Langewiesche",
+     "year": "1944",
+     "publisher": "McGraw Hill",
+     "openlibrary": "https://openlibrary.org/search?q=Stick+and+Rudder+Wolfgang+Langewiesche",
+     "gutenberg": "https://www.gutenberg.org/ebooks/search/?query=Stick+and+Rudder+Wolfgang+Langewiesche",
+     "archive": "https://archive.org/search?query=Stick+and+Rudder+Wolfgang+Langewiesche"
+    }
+   ],
+   "kind": "Original Signature book",
+   "audio": "speechSynthesis chapter reader + txt"
+  },
+  {
+   "subject": "Maritime",
+   "slug": "maritime",
+   "group": "Transport",
+   "chapters": 12,
+   "words": 2983,
+   "url": "books/maritime.html",
+   "txt": "books/maritime.txt",
+   "alike": [
+    {
+     "title": "The Seaman's Friend",
+     "author": "Richard Dana",
+     "year": "1841",
+     "publisher": "public domain",
+     "openlibrary": "https://openlibrary.org/search?q=The+Seaman%27s+Friend+Richard+Dana",
+     "gutenberg": "https://www.gutenberg.org/ebooks/search/?query=The+Seaman%27s+Friend+Richard+Dana",
+     "archive": "https://archive.org/search?query=The+Seaman%27s+Friend+Richard+Dana"
+    },
+    {
+     "title": "Chapman Piloting and Seamanship",
+     "author": "various editors",
+     "year": "2021",
+     "publisher": "Hearst",
+     "openlibrary": "https://openlibrary.org/search?q=Chapman+Piloting+and+Seamanship+various+editors",
+     "gutenberg": "https://www.gutenberg.org/ebooks/search/?query=Chapman+Piloting+and+Seamanship+various+editors",
+     "archive": "https://archive.org/search?query=Chapman+Piloting+and+Seamanship+various+editors"
+    }
+   ],
+   "kind": "Original Signature book",
+   "audio": "speechSynthesis chapter reader + txt"
+  },
+  {
+   "subject": "Rail and Transit",
+   "slug": "rail-and-transit",
+   "group": "Transport",
+   "chapters": 12,
+   "words": 3039,
+   "url": "books/rail-and-transit.html",
+   "txt": "books/rail-and-transit.txt",
+   "alike": [
+    {
+     "title": "The Railroaders",
+     "author": "various",
+     "year": "1973",
+     "publisher": "Time-Life",
+     "openlibrary": "https://openlibrary.org/search?q=The+Railroaders+various",
+     "gutenberg": "https://www.gutenberg.org/ebooks/search/?query=The+Railroaders+various",
+     "archive": "https://archive.org/search?query=The+Railroaders+various"
+    },
+    {
+     "title": "Transit Metropolis",
+     "author": "Robert Cervero",
+     "year": "1998",
+     "publisher": "Island Press",
+     "openlibrary": "https://openlibrary.org/search?q=Transit+Metropolis+Robert+Cervero",
+     "gutenberg": "https://www.gutenberg.org/ebooks/search/?query=Transit+Metropolis+Robert+Cervero",
+     "archive": "https://archive.org/search?query=Transit+Metropolis+Robert+Cervero"
+    }
+   ],
+   "kind": "Original Signature book",
+   "audio": "speechSynthesis chapter reader + txt"
+  },
+  {
+   "subject": "Logistics",
+   "slug": "logistics",
+   "group": "Industry",
+   "chapters": 12,
+   "words": 2982,
+   "url": "books/logistics.html",
+   "txt": "books/logistics.txt",
+   "alike": [
+    {
+     "title": "The Box",
+     "author": "Marc Levinson",
+     "year": "2006",
+     "publisher": "Princeton University Press",
+     "openlibrary": "https://openlibrary.org/search?q=The+Box+Marc+Levinson",
+     "gutenberg": "https://www.gutenberg.org/ebooks/search/?query=The+Box+Marc+Levinson",
+     "archive": "https://archive.org/search?query=The+Box+Marc+Levinson"
+    },
+    {
+     "title": "Supply Chain Management",
+     "author": "Sunil Chopra",
+     "year": "2019",
+     "publisher": "Pearson",
+     "openlibrary": "https://openlibrary.org/search?q=Supply+Chain+Management+Sunil+Chopra",
+     "gutenberg": "https://www.gutenberg.org/ebooks/search/?query=Supply+Chain+Management+Sunil+Chopra",
+     "archive": "https://archive.org/search?query=Supply+Chain+Management+Sunil+Chopra"
+    }
+   ],
+   "kind": "Original Signature book",
+   "audio": "speechSynthesis chapter reader + txt"
+  },
+  {
+   "subject": "Business",
+   "slug": "business",
+   "group": "Business",
+   "chapters": 12,
+   "words": 2983,
+   "url": "books/business.html",
+   "txt": "books/business.txt",
+   "alike": [
+    {
+     "title": "The Wealth of Nations",
+     "author": "Adam Smith",
+     "year": "1776",
+     "publisher": "W. Strahan",
+     "openlibrary": "https://openlibrary.org/search?q=The+Wealth+of+Nations+Adam+Smith",
+     "gutenberg": "https://www.gutenberg.org/ebooks/search/?query=The+Wealth+of+Nations+Adam+Smith",
+     "archive": "https://archive.org/search?query=The+Wealth+of+Nations+Adam+Smith"
+    },
+    {
+     "title": "Good to Great",
+     "author": "Jim Collins",
+     "year": "2001",
+     "publisher": "HarperBusiness",
+     "openlibrary": "https://openlibrary.org/search?q=Good+to+Great+Jim+Collins",
+     "gutenberg": "https://www.gutenberg.org/ebooks/search/?query=Good+to+Great+Jim+Collins",
+     "archive": "https://archive.org/search?query=Good+to+Great+Jim+Collins"
+    }
+   ],
+   "kind": "Original Signature book",
+   "audio": "speechSynthesis chapter reader + txt"
+  },
+  {
+   "subject": "Finance",
+   "slug": "finance",
+   "group": "Business",
+   "chapters": 12,
+   "words": 2986,
+   "url": "books/finance.html",
+   "txt": "books/finance.txt",
+   "alike": [
+    {
+     "title": "The Intelligent Investor",
+     "author": "Benjamin Graham",
+     "year": "1949",
+     "publisher": "Harper and Brothers",
+     "openlibrary": "https://openlibrary.org/search?q=The+Intelligent+Investor+Benjamin+Graham",
+     "gutenberg": "https://www.gutenberg.org/ebooks/search/?query=The+Intelligent+Investor+Benjamin+Graham",
+     "archive": "https://archive.org/search?query=The+Intelligent+Investor+Benjamin+Graham"
+    },
+    {
+     "title": "A Random Walk Down Wall Street",
+     "author": "Burton Malkiel",
+     "year": "1973",
+     "publisher": "Norton",
+     "openlibrary": "https://openlibrary.org/search?q=A+Random+Walk+Down+Wall+Street+Burton+Malkiel",
+     "gutenberg": "https://www.gutenberg.org/ebooks/search/?query=A+Random+Walk+Down+Wall+Street+Burton+Malkiel",
+     "archive": "https://archive.org/search?query=A+Random+Walk+Down+Wall+Street+Burton+Malkiel"
+    }
+   ],
+   "kind": "Original Signature book",
+   "audio": "speechSynthesis chapter reader + txt"
+  },
+  {
+   "subject": "Accounting",
+   "slug": "accounting",
+   "group": "Business",
+   "chapters": 12,
+   "words": 2990,
+   "url": "books/accounting.html",
+   "txt": "books/accounting.txt",
+   "alike": [
+    {
+     "title": "Summa de Arithmetica",
+     "author": "Luca Pacioli",
+     "year": "1494",
+     "publisher": "public domain",
+     "openlibrary": "https://openlibrary.org/search?q=Summa+de+Arithmetica+Luca+Pacioli",
+     "gutenberg": "https://www.gutenberg.org/ebooks/search/?query=Summa+de+Arithmetica+Luca+Pacioli",
+     "archive": "https://archive.org/search?query=Summa+de+Arithmetica+Luca+Pacioli"
+    },
+    {
+     "title": "Accounting Principles",
+     "author": "Weygandt et al.",
+     "year": "2018",
+     "publisher": "Wiley",
+     "openlibrary": "https://openlibrary.org/search?q=Accounting+Principles+Weygandt+et+al.",
+     "gutenberg": "https://www.gutenberg.org/ebooks/search/?query=Accounting+Principles+Weygandt+et+al.",
+     "archive": "https://archive.org/search?query=Accounting+Principles+Weygandt+et+al."
+    }
+   ],
+   "kind": "Original Signature book",
+   "audio": "speechSynthesis chapter reader + txt"
+  },
+  {
+   "subject": "Marketing",
+   "slug": "marketing",
+   "group": "Business",
+   "chapters": 12,
+   "words": 2979,
+   "url": "books/marketing.html",
+   "txt": "books/marketing.txt",
+   "alike": [
+    {
+     "title": "Influence",
+     "author": "Robert Cialdini",
+     "year": "1984",
+     "publisher": "HarperCollins",
+     "openlibrary": "https://openlibrary.org/search?q=Influence+Robert+Cialdini",
+     "gutenberg": "https://www.gutenberg.org/ebooks/search/?query=Influence+Robert+Cialdini",
+     "archive": "https://archive.org/search?query=Influence+Robert+Cialdini"
+    },
+    {
+     "title": "Positioning",
+     "author": "Ries and Trout",
+     "year": "1981",
+     "publisher": "McGraw Hill",
+     "openlibrary": "https://openlibrary.org/search?q=Positioning+Ries+and+Trout",
+     "gutenberg": "https://www.gutenberg.org/ebooks/search/?query=Positioning+Ries+and+Trout",
+     "archive": "https://archive.org/search?query=Positioning+Ries+and+Trout"
+    }
+   ],
+   "kind": "Original Signature book",
+   "audio": "speechSynthesis chapter reader + txt"
+  },
+  {
+   "subject": "Law",
+   "slug": "law",
+   "group": "Law and Society",
+   "chapters": 12,
+   "words": 2988,
+   "url": "books/law.html",
+   "txt": "books/law.txt",
+   "alike": [
+    {
+     "title": "Commentaries on the Laws of England",
+     "author": "William Blackstone",
+     "year": "1765",
+     "publisher": "public domain",
+     "openlibrary": "https://openlibrary.org/search?q=Commentaries+on+the+Laws+of+England+William+Blackstone",
+     "gutenberg": "https://www.gutenberg.org/ebooks/search/?query=Commentaries+on+the+Laws+of+England+William+Blackstone",
+     "archive": "https://archive.org/search?query=Commentaries+on+the+Laws+of+England+William+Blackstone"
+    },
+    {
+     "title": "The Common Law",
+     "author": "Oliver Wendell Holmes Jr.",
+     "year": "1881",
+     "publisher": "Little Brown",
+     "openlibrary": "https://openlibrary.org/search?q=The+Common+Law+Oliver+Wendell+Holmes+Jr.",
+     "gutenberg": "https://www.gutenberg.org/ebooks/search/?query=The+Common+Law+Oliver+Wendell+Holmes+Jr.",
+     "archive": "https://archive.org/search?query=The+Common+Law+Oliver+Wendell+Holmes+Jr."
+    }
+   ],
+   "kind": "Original Signature book",
+   "audio": "speechSynthesis chapter reader + txt"
+  },
+  {
+   "subject": "Government",
+   "slug": "government",
+   "group": "Law and Society",
+   "chapters": 12,
+   "words": 2992,
+   "url": "books/government.html",
+   "txt": "books/government.txt",
+   "alike": [
+    {
+     "title": "The Federalist Papers",
+     "author": "Hamilton Madison Jay",
+     "year": "1788",
+     "publisher": "public domain",
+     "openlibrary": "https://openlibrary.org/search?q=The+Federalist+Papers+Hamilton+Madison+Jay",
+     "gutenberg": "https://www.gutenberg.org/ebooks/search/?query=The+Federalist+Papers+Hamilton+Madison+Jay",
+     "archive": "https://archive.org/search?query=The+Federalist+Papers+Hamilton+Madison+Jay"
+    },
+    {
+     "title": "Democracy in America",
+     "author": "Alexis de Tocqueville",
+     "year": "1835",
+     "publisher": "public domain",
+     "openlibrary": "https://openlibrary.org/search?q=Democracy+in+America+Alexis+de+Tocqueville",
+     "gutenberg": "https://www.gutenberg.org/ebooks/search/?query=Democracy+in+America+Alexis+de+Tocqueville",
+     "archive": "https://archive.org/search?query=Democracy+in+America+Alexis+de+Tocqueville"
+    }
+   ],
+   "kind": "Original Signature book",
+   "audio": "speechSynthesis chapter reader + txt"
+  },
+  {
+   "subject": "History",
+   "slug": "history",
+   "group": "Humanities",
+   "chapters": 12,
+   "words": 2981,
+   "url": "books/history.html",
+   "txt": "books/history.txt",
+   "alike": [
+    {
+     "title": "Histories",
+     "author": "Herodotus",
+     "year": "c.440 BCE",
+     "publisher": "public domain",
+     "openlibrary": "https://openlibrary.org/search?q=Histories+Herodotus",
+     "gutenberg": "https://www.gutenberg.org/ebooks/search/?query=Histories+Herodotus",
+     "archive": "https://archive.org/search?query=Histories+Herodotus"
+    },
+    {
+     "title": "Guns Germs and Steel",
+     "author": "Jared Diamond",
+     "year": "1997",
+     "publisher": "Norton",
+     "openlibrary": "https://openlibrary.org/search?q=Guns+Germs+and+Steel+Jared+Diamond",
+     "gutenberg": "https://www.gutenberg.org/ebooks/search/?query=Guns+Germs+and+Steel+Jared+Diamond",
+     "archive": "https://archive.org/search?query=Guns+Germs+and+Steel+Jared+Diamond"
+    }
+   ],
+   "kind": "Original Signature book",
+   "audio": "speechSynthesis chapter reader + txt"
+  },
+  {
+   "subject": "Philosophy",
+   "slug": "philosophy",
+   "group": "Humanities",
+   "chapters": 12,
+   "words": 2981,
+   "url": "books/philosophy.html",
+   "txt": "books/philosophy.txt",
+   "alike": [
+    {
+     "title": "Meditations",
+     "author": "Marcus Aurelius",
+     "year": "c.180 CE",
+     "publisher": "public domain",
+     "openlibrary": "https://openlibrary.org/search?q=Meditations+Marcus+Aurelius",
+     "gutenberg": "https://www.gutenberg.org/ebooks/search/?query=Meditations+Marcus+Aurelius",
+     "archive": "https://archive.org/search?query=Meditations+Marcus+Aurelius"
+    },
+    {
+     "title": "The Republic",
+     "author": "Plato",
+     "year": "c.375 BCE",
+     "publisher": "public domain",
+     "openlibrary": "https://openlibrary.org/search?q=The+Republic+Plato",
+     "gutenberg": "https://www.gutenberg.org/ebooks/search/?query=The+Republic+Plato",
+     "archive": "https://archive.org/search?query=The+Republic+Plato"
+    }
+   ],
+   "kind": "Original Signature book",
+   "audio": "speechSynthesis chapter reader + txt"
+  },
+  {
+   "subject": "Religion and Ancient Writings",
+   "slug": "religion-and-ancient-writings",
+   "group": "Humanities",
+   "chapters": 12,
+   "words": 3073,
+   "url": "books/religion-and-ancient-writings.html",
+   "txt": "books/religion-and-ancient-writings.txt",
+   "alike": [
+    {
+     "title": "The Epic of Gilgamesh",
+     "author": "anonymous ancient",
+     "year": "c.2100 BCE",
+     "publisher": "public domain translations",
+     "openlibrary": "https://openlibrary.org/search?q=The+Epic+of+Gilgamesh+anonymous+ancient",
+     "gutenberg": "https://www.gutenberg.org/ebooks/search/?query=The+Epic+of+Gilgamesh+anonymous+ancient",
+     "archive": "https://archive.org/search?query=The+Epic+of+Gilgamesh+anonymous+ancient"
+    },
+    {
+     "title": "Tao Te Ching",
+     "author": "Laozi attributed",
+     "year": "c.4th century BCE",
+     "publisher": "public domain translations",
+     "openlibrary": "https://openlibrary.org/search?q=Tao+Te+Ching+Laozi+attributed",
+     "gutenberg": "https://www.gutenberg.org/ebooks/search/?query=Tao+Te+Ching+Laozi+attributed",
+     "archive": "https://archive.org/search?query=Tao+Te+Ching+Laozi+attributed"
+    }
+   ],
+   "kind": "Original Signature book",
+   "audio": "speechSynthesis chapter reader + txt"
+  },
+  {
+   "subject": "Literature",
+   "slug": "literature",
+   "group": "Humanities",
+   "chapters": 12,
+   "words": 2982,
+   "url": "books/literature.html",
+   "txt": "books/literature.txt",
+   "alike": [
+    {
+     "title": "Poetics",
+     "author": "Aristotle",
+     "year": "c.335 BCE",
+     "publisher": "public domain",
+     "openlibrary": "https://openlibrary.org/search?q=Poetics+Aristotle",
+     "gutenberg": "https://www.gutenberg.org/ebooks/search/?query=Poetics+Aristotle",
+     "archive": "https://archive.org/search?query=Poetics+Aristotle"
+    },
+    {
+     "title": "The Odyssey",
+     "author": "Homer",
+     "year": "c.8th century BCE",
+     "publisher": "public domain translations",
+     "openlibrary": "https://openlibrary.org/search?q=The+Odyssey+Homer",
+     "gutenberg": "https://www.gutenberg.org/ebooks/search/?query=The+Odyssey+Homer",
+     "archive": "https://archive.org/search?query=The+Odyssey+Homer"
+    }
+   ],
+   "kind": "Original Signature book",
+   "audio": "speechSynthesis chapter reader + txt"
+  },
+  {
+   "subject": "Languages",
+   "slug": "languages",
+   "group": "Humanities",
+   "chapters": 12,
+   "words": 2978,
+   "url": "books/languages.html",
+   "txt": "books/languages.txt",
+   "alike": [
+    {
+     "title": "The Elements of Style",
+     "author": "Strunk and White",
+     "year": "1918",
+     "publisher": "public domain edition",
+     "openlibrary": "https://openlibrary.org/search?q=The+Elements+of+Style+Strunk+and+White",
+     "gutenberg": "https://www.gutenberg.org/ebooks/search/?query=The+Elements+of+Style+Strunk+and+White",
+     "archive": "https://archive.org/search?query=The+Elements+of+Style+Strunk+and+White"
+    },
+    {
+     "title": "The Language Instinct",
+     "author": "Steven Pinker",
+     "year": "1994",
+     "publisher": "Morrow",
+     "openlibrary": "https://openlibrary.org/search?q=The+Language+Instinct+Steven+Pinker",
+     "gutenberg": "https://www.gutenberg.org/ebooks/search/?query=The+Language+Instinct+Steven+Pinker",
+     "archive": "https://archive.org/search?query=The+Language+Instinct+Steven+Pinker"
+    }
+   ],
+   "kind": "Original Signature book",
+   "audio": "speechSynthesis chapter reader + txt"
+  },
+  {
+   "subject": "Education",
+   "slug": "education",
+   "group": "Education",
+   "chapters": 12,
+   "words": 2984,
+   "url": "books/education.html",
+   "txt": "books/education.txt",
+   "alike": [
+    {
+     "title": "Democracy and Education",
+     "author": "John Dewey",
+     "year": "1916",
+     "publisher": "Macmillan",
+     "openlibrary": "https://openlibrary.org/search?q=Democracy+and+Education+John+Dewey",
+     "gutenberg": "https://www.gutenberg.org/ebooks/search/?query=Democracy+and+Education+John+Dewey",
+     "archive": "https://archive.org/search?query=Democracy+and+Education+John+Dewey"
+    },
+    {
+     "title": "Make It Stick",
+     "author": "Brown Roediger McDaniel",
+     "year": "2014",
+     "publisher": "Harvard University Press",
+     "openlibrary": "https://openlibrary.org/search?q=Make+It+Stick+Brown+Roediger+McDaniel",
+     "gutenberg": "https://www.gutenberg.org/ebooks/search/?query=Make+It+Stick+Brown+Roediger+McDaniel",
+     "archive": "https://archive.org/search?query=Make+It+Stick+Brown+Roediger+McDaniel"
+    }
+   ],
+   "kind": "Original Signature book",
+   "audio": "speechSynthesis chapter reader + txt"
+  },
+  {
+   "subject": "Psychology",
+   "slug": "psychology",
+   "group": "Science",
+   "chapters": 12,
+   "words": 2987,
+   "url": "books/psychology.html",
+   "txt": "books/psychology.txt",
+   "alike": [
+    {
+     "title": "The Principles of Psychology",
+     "author": "William James",
+     "year": "1890",
+     "publisher": "Henry Holt",
+     "openlibrary": "https://openlibrary.org/search?q=The+Principles+of+Psychology+William+James",
+     "gutenberg": "https://www.gutenberg.org/ebooks/search/?query=The+Principles+of+Psychology+William+James",
+     "archive": "https://archive.org/search?query=The+Principles+of+Psychology+William+James"
+    },
+    {
+     "title": "Thinking Fast and Slow",
+     "author": "Daniel Kahneman",
+     "year": "2011",
+     "publisher": "Farrar Straus and Giroux",
+     "openlibrary": "https://openlibrary.org/search?q=Thinking+Fast+and+Slow+Daniel+Kahneman",
+     "gutenberg": "https://www.gutenberg.org/ebooks/search/?query=Thinking+Fast+and+Slow+Daniel+Kahneman",
+     "archive": "https://archive.org/search?query=Thinking+Fast+and+Slow+Daniel+Kahneman"
+    }
+   ],
+   "kind": "Original Signature book",
+   "audio": "speechSynthesis chapter reader + txt"
+  },
+  {
+   "subject": "Sociology",
+   "slug": "sociology",
+   "group": "Law and Society",
+   "chapters": 12,
+   "words": 2989,
+   "url": "books/sociology.html",
+   "txt": "books/sociology.txt",
+   "alike": [
+    {
+     "title": "The Division of Labour in Society",
+     "author": "Emile Durkheim",
+     "year": "1893",
+     "publisher": "public domain translations",
+     "openlibrary": "https://openlibrary.org/search?q=The+Division+of+Labour+in+Society+Emile+Durkheim",
+     "gutenberg": "https://www.gutenberg.org/ebooks/search/?query=The+Division+of+Labour+in+Society+Emile+Durkheim",
+     "archive": "https://archive.org/search?query=The+Division+of+Labour+in+Society+Emile+Durkheim"
+    },
+    {
+     "title": "The Sociological Imagination",
+     "author": "C. Wright Mills",
+     "year": "1959",
+     "publisher": "Oxford University Press",
+     "openlibrary": "https://openlibrary.org/search?q=The+Sociological+Imagination+C.+Wright+Mills",
+     "gutenberg": "https://www.gutenberg.org/ebooks/search/?query=The+Sociological+Imagination+C.+Wright+Mills",
+     "archive": "https://archive.org/search?query=The+Sociological+Imagination+C.+Wright+Mills"
+    }
+   ],
+   "kind": "Original Signature book",
+   "audio": "speechSynthesis chapter reader + txt"
+  },
+  {
+   "subject": "Economics",
+   "slug": "economics",
+   "group": "Business",
+   "chapters": 12,
+   "words": 2992,
+   "url": "books/economics.html",
+   "txt": "books/economics.txt",
+   "alike": [
+    {
+     "title": "The Wealth of Nations",
+     "author": "Adam Smith",
+     "year": "1776",
+     "publisher": "W. Strahan",
+     "openlibrary": "https://openlibrary.org/search?q=The+Wealth+of+Nations+Adam+Smith",
+     "gutenberg": "https://www.gutenberg.org/ebooks/search/?query=The+Wealth+of+Nations+Adam+Smith",
+     "archive": "https://archive.org/search?query=The+Wealth+of+Nations+Adam+Smith"
+    },
+    {
+     "title": "Capital in the Twenty-First Century",
+     "author": "Thomas Piketty",
+     "year": "2013",
+     "publisher": "Seuil",
+     "openlibrary": "https://openlibrary.org/search?q=Capital+in+the+Twenty-First+Century+Thomas+Piketty",
+     "gutenberg": "https://www.gutenberg.org/ebooks/search/?query=Capital+in+the+Twenty-First+Century+Thomas+Piketty",
+     "archive": "https://archive.org/search?query=Capital+in+the+Twenty-First+Century+Thomas+Piketty"
+    }
+   ],
+   "kind": "Original Signature book",
+   "audio": "speechSynthesis chapter reader + txt"
+  },
+  {
+   "subject": "Art",
+   "slug": "art",
+   "group": "Arts",
+   "chapters": 12,
+   "words": 2993,
+   "url": "books/art.html",
+   "txt": "books/art.txt",
+   "alike": [
+    {
+     "title": "The Lives of the Artists",
+     "author": "Giorgio Vasari",
+     "year": "1550",
+     "publisher": "public domain",
+     "openlibrary": "https://openlibrary.org/search?q=The+Lives+of+the+Artists+Giorgio+Vasari",
+     "gutenberg": "https://www.gutenberg.org/ebooks/search/?query=The+Lives+of+the+Artists+Giorgio+Vasari",
+     "archive": "https://archive.org/search?query=The+Lives+of+the+Artists+Giorgio+Vasari"
+    },
+    {
+     "title": "The Story of Art",
+     "author": "E.H. Gombrich",
+     "year": "1950",
+     "publisher": "Phaidon",
+     "openlibrary": "https://openlibrary.org/search?q=The+Story+of+Art+E.H.+Gombrich",
+     "gutenberg": "https://www.gutenberg.org/ebooks/search/?query=The+Story+of+Art+E.H.+Gombrich",
+     "archive": "https://archive.org/search?query=The+Story+of+Art+E.H.+Gombrich"
+    }
+   ],
+   "kind": "Original Signature book",
+   "audio": "speechSynthesis chapter reader + txt"
+  },
+  {
+   "subject": "Music",
+   "slug": "music",
+   "group": "Arts",
+   "chapters": 12,
+   "words": 2976,
+   "url": "books/music.html",
+   "txt": "books/music.txt",
+   "alike": [
+    {
+     "title": "Harmonics",
+     "author": "Aristoxenus",
+     "year": "c.330 BCE",
+     "publisher": "public domain",
+     "openlibrary": "https://openlibrary.org/search?q=Harmonics+Aristoxenus",
+     "gutenberg": "https://www.gutenberg.org/ebooks/search/?query=Harmonics+Aristoxenus",
+     "archive": "https://archive.org/search?query=Harmonics+Aristoxenus"
+    },
+    {
+     "title": "This Is Your Brain on Music",
+     "author": "Daniel Levitin",
+     "year": "2006",
+     "publisher": "Dutton",
+     "openlibrary": "https://openlibrary.org/search?q=This+Is+Your+Brain+on+Music+Daniel+Levitin",
+     "gutenberg": "https://www.gutenberg.org/ebooks/search/?query=This+Is+Your+Brain+on+Music+Daniel+Levitin",
+     "archive": "https://archive.org/search?query=This+Is+Your+Brain+on+Music+Daniel+Levitin"
+    }
+   ],
+   "kind": "Original Signature book",
+   "audio": "speechSynthesis chapter reader + txt"
+  },
+  {
+   "subject": "Film and Video",
+   "slug": "film-and-video",
+   "group": "Arts",
+   "chapters": 12,
+   "words": 3042,
+   "url": "books/film-and-video.html",
+   "txt": "books/film-and-video.txt",
+   "alike": [
+    {
+     "title": "In the Blink of an Eye",
+     "author": "Walter Murch",
+     "year": "2001",
+     "publisher": "Silman-James",
+     "openlibrary": "https://openlibrary.org/search?q=In+the+Blink+of+an+Eye+Walter+Murch",
+     "gutenberg": "https://www.gutenberg.org/ebooks/search/?query=In+the+Blink+of+an+Eye+Walter+Murch",
+     "archive": "https://archive.org/search?query=In+the+Blink+of+an+Eye+Walter+Murch"
+    },
+    {
+     "title": "Story",
+     "author": "Robert McKee",
+     "year": "1997",
+     "publisher": "ReganBooks",
+     "openlibrary": "https://openlibrary.org/search?q=Story+Robert+McKee",
+     "gutenberg": "https://www.gutenberg.org/ebooks/search/?query=Story+Robert+McKee",
+     "archive": "https://archive.org/search?query=Story+Robert+McKee"
+    }
+   ],
+   "kind": "Original Signature book",
+   "audio": "speechSynthesis chapter reader + txt"
+  },
+  {
+   "subject": "Photography",
+   "slug": "photography",
+   "group": "Arts",
+   "chapters": 12,
+   "words": 2983,
+   "url": "books/photography.html",
+   "txt": "books/photography.txt",
+   "alike": [
+    {
+     "title": "Camera Lucida",
+     "author": "Roland Barthes",
+     "year": "1980",
+     "publisher": "Hill and Wang",
+     "openlibrary": "https://openlibrary.org/search?q=Camera+Lucida+Roland+Barthes",
+     "gutenberg": "https://www.gutenberg.org/ebooks/search/?query=Camera+Lucida+Roland+Barthes",
+     "archive": "https://archive.org/search?query=Camera+Lucida+Roland+Barthes"
+    },
+    {
+     "title": "The Photographer's Eye",
+     "author": "Michael Freeman",
+     "year": "2007",
+     "publisher": "Focal Press",
+     "openlibrary": "https://openlibrary.org/search?q=The+Photographer%27s+Eye+Michael+Freeman",
+     "gutenberg": "https://www.gutenberg.org/ebooks/search/?query=The+Photographer%27s+Eye+Michael+Freeman",
+     "archive": "https://archive.org/search?query=The+Photographer%27s+Eye+Michael+Freeman"
+    }
+   ],
+   "kind": "Original Signature book",
+   "audio": "speechSynthesis chapter reader + txt"
+  },
+  {
+   "subject": "Architecture",
+   "slug": "architecture",
+   "group": "Arts",
+   "chapters": 12,
+   "words": 2985,
+   "url": "books/architecture.html",
+   "txt": "books/architecture.txt",
+   "alike": [
+    {
+     "title": "De Architectura",
+     "author": "Vitruvius",
+     "year": "c.15 BCE",
+     "publisher": "public domain",
+     "openlibrary": "https://openlibrary.org/search?q=De+Architectura+Vitruvius",
+     "gutenberg": "https://www.gutenberg.org/ebooks/search/?query=De+Architectura+Vitruvius",
+     "archive": "https://archive.org/search?query=De+Architectura+Vitruvius"
+    },
+    {
+     "title": "A Pattern Language",
+     "author": "Christopher Alexander et al.",
+     "year": "1977",
+     "publisher": "Oxford University Press",
+     "openlibrary": "https://openlibrary.org/search?q=A+Pattern+Language+Christopher+Alexander+et+al.",
+     "gutenberg": "https://www.gutenberg.org/ebooks/search/?query=A+Pattern+Language+Christopher+Alexander+et+al.",
+     "archive": "https://archive.org/search?query=A+Pattern+Language+Christopher+Alexander+et+al."
+    }
+   ],
+   "kind": "Original Signature book",
+   "audio": "speechSynthesis chapter reader + txt"
+  },
+  {
+   "subject": "Cooking",
+   "slug": "cooking",
+   "group": "Life",
+   "chapters": 12,
+   "words": 2982,
+   "url": "books/cooking.html",
+   "txt": "books/cooking.txt",
+   "alike": [
+    {
+     "title": "Apicius De Re Coquinaria",
+     "author": "attributed Apicius",
+     "year": "c.4th century CE",
+     "publisher": "public domain translations",
+     "openlibrary": "https://openlibrary.org/search?q=Apicius+De+Re+Coquinaria+attributed+Apicius",
+     "gutenberg": "https://www.gutenberg.org/ebooks/search/?query=Apicius+De+Re+Coquinaria+attributed+Apicius",
+     "archive": "https://archive.org/search?query=Apicius+De+Re+Coquinaria+attributed+Apicius"
+    },
+    {
+     "title": "Salt Fat Acid Heat",
+     "author": "Samin Nosrat",
+     "year": "2017",
+     "publisher": "Simon and Schuster",
+     "openlibrary": "https://openlibrary.org/search?q=Salt+Fat+Acid+Heat+Samin+Nosrat",
+     "gutenberg": "https://www.gutenberg.org/ebooks/search/?query=Salt+Fat+Acid+Heat+Samin+Nosrat",
+     "archive": "https://archive.org/search?query=Salt+Fat+Acid+Heat+Samin+Nosrat"
+    }
+   ],
+   "kind": "Original Signature book",
+   "audio": "speechSynthesis chapter reader + txt"
+  },
+  {
+   "subject": "Home and Family",
+   "slug": "home-and-family",
+   "group": "Life",
+   "chapters": 12,
+   "words": 3057,
+   "url": "books/home-and-family.html",
+   "txt": "books/home-and-family.txt",
+   "alike": [
+    {
+     "title": "The American Frugal Housewife",
+     "author": "Lydia Maria Child",
+     "year": "1829",
+     "publisher": "public domain",
+     "openlibrary": "https://openlibrary.org/search?q=The+American+Frugal+Housewife+Lydia+Maria+Child",
+     "gutenberg": "https://www.gutenberg.org/ebooks/search/?query=The+American+Frugal+Housewife+Lydia+Maria+Child",
+     "archive": "https://archive.org/search?query=The+American+Frugal+Housewife+Lydia+Maria+Child"
+    },
+    {
+     "title": "The Life-Changing Magic of Tidying Up",
+     "author": "Marie Kondo",
+     "year": "2014",
+     "publisher": "Ten Speed Press",
+     "openlibrary": "https://openlibrary.org/search?q=The+Life-Changing+Magic+of+Tidying+Up+Marie+Kondo",
+     "gutenberg": "https://www.gutenberg.org/ebooks/search/?query=The+Life-Changing+Magic+of+Tidying+Up+Marie+Kondo",
+     "archive": "https://archive.org/search?query=The+Life-Changing+Magic+of+Tidying+Up+Marie+Kondo"
+    }
+   ],
+   "kind": "Original Signature book",
+   "audio": "speechSynthesis chapter reader + txt"
+  },
+  {
+   "subject": "Children and Parenting",
+   "slug": "children-and-parenting",
+   "group": "Life",
+   "chapters": 12,
+   "words": 3053,
+   "url": "books/children-and-parenting.html",
+   "txt": "books/children-and-parenting.txt",
+   "alike": [
+    {
+     "title": "Emile or On Education",
+     "author": "Jean-Jacques Rousseau",
+     "year": "1762",
+     "publisher": "public domain translations",
+     "openlibrary": "https://openlibrary.org/search?q=Emile+or+On+Education+Jean-Jacques+Rousseau",
+     "gutenberg": "https://www.gutenberg.org/ebooks/search/?query=Emile+or+On+Education+Jean-Jacques+Rousseau",
+     "archive": "https://archive.org/search?query=Emile+or+On+Education+Jean-Jacques+Rousseau"
+    },
+    {
+     "title": "The Whole-Brain Child",
+     "author": "Siegel and Bryson",
+     "year": "2011",
+     "publisher": "Delacorte",
+     "openlibrary": "https://openlibrary.org/search?q=The+Whole-Brain+Child+Siegel+and+Bryson",
+     "gutenberg": "https://www.gutenberg.org/ebooks/search/?query=The+Whole-Brain+Child+Siegel+and+Bryson",
+     "archive": "https://archive.org/search?query=The+Whole-Brain+Child+Siegel+and+Bryson"
+    }
+   ],
+   "kind": "Original Signature book",
+   "audio": "speechSynthesis chapter reader + txt"
+  },
+  {
+   "subject": "Sports and Fitness",
+   "slug": "sports-and-fitness",
+   "group": "Life",
+   "chapters": 12,
+   "words": 3046,
+   "url": "books/sports-and-fitness.html",
+   "txt": "books/sports-and-fitness.txt",
+   "alike": [
+    {
+     "title": "The Art of War of sport training manuals",
+     "author": "various",
+     "year": "1900",
+     "publisher": "public domain",
+     "openlibrary": "https://openlibrary.org/search?q=The+Art+of+War+of+sport+training+manuals+various",
+     "gutenberg": "https://www.gutenberg.org/ebooks/search/?query=The+Art+of+War+of+sport+training+manuals+various",
+     "archive": "https://archive.org/search?query=The+Art+of+War+of+sport+training+manuals+various"
+    },
+    {
+     "title": "Born to Run",
+     "author": "Christopher McDougall",
+     "year": "2009",
+     "publisher": "Knopf",
+     "openlibrary": "https://openlibrary.org/search?q=Born+to+Run+Christopher+McDougall",
+     "gutenberg": "https://www.gutenberg.org/ebooks/search/?query=Born+to+Run+Christopher+McDougall",
+     "archive": "https://archive.org/search?query=Born+to+Run+Christopher+McDougall"
+    }
+   ],
+   "kind": "Original Signature book",
+   "audio": "speechSynthesis chapter reader + txt"
+  },
+  {
+   "subject": "Outdoors and Survival",
+   "slug": "outdoors-and-survival",
+   "group": "Life",
+   "chapters": 12,
+   "words": 3044,
+   "url": "books/outdoors-and-survival.html",
+   "txt": "books/outdoors-and-survival.txt",
+   "alike": [
+    {
+     "title": "The Book of Woodcraft",
+     "author": "Ernest Thompson Seton",
+     "year": "1912",
+     "publisher": "public domain",
+     "openlibrary": "https://openlibrary.org/search?q=The+Book+of+Woodcraft+Ernest+Thompson+Seton",
+     "gutenberg": "https://www.gutenberg.org/ebooks/search/?query=The+Book+of+Woodcraft+Ernest+Thompson+Seton",
+     "archive": "https://archive.org/search?query=The+Book+of+Woodcraft+Ernest+Thompson+Seton"
+    },
+    {
+     "title": "SAS Survival Handbook",
+     "author": "John Wiseman",
+     "year": "2014",
+     "publisher": "Collins",
+     "openlibrary": "https://openlibrary.org/search?q=SAS+Survival+Handbook+John+Wiseman",
+     "gutenberg": "https://www.gutenberg.org/ebooks/search/?query=SAS+Survival+Handbook+John+Wiseman",
+     "archive": "https://archive.org/search?query=SAS+Survival+Handbook+John+Wiseman"
+    }
+   ],
+   "kind": "Original Signature book",
+   "audio": "speechSynthesis chapter reader + txt"
+  },
+  {
+   "subject": "Environment",
+   "slug": "environment",
+   "group": "Science",
+   "chapters": 12,
+   "words": 2984,
+   "url": "books/environment.html",
+   "txt": "books/environment.txt",
+   "alike": [
+    {
+     "title": "Silent Spring",
+     "author": "Rachel Carson",
+     "year": "1962",
+     "publisher": "Houghton Mifflin",
+     "openlibrary": "https://openlibrary.org/search?q=Silent+Spring+Rachel+Carson",
+     "gutenberg": "https://www.gutenberg.org/ebooks/search/?query=Silent+Spring+Rachel+Carson",
+     "archive": "https://archive.org/search?query=Silent+Spring+Rachel+Carson"
+    },
+    {
+     "title": "A Sand County Almanac",
+     "author": "Aldo Leopold",
+     "year": "1949",
+     "publisher": "Oxford University Press",
+     "openlibrary": "https://openlibrary.org/search?q=A+Sand+County+Almanac+Aldo+Leopold",
+     "gutenberg": "https://www.gutenberg.org/ebooks/search/?query=A+Sand+County+Almanac+Aldo+Leopold",
+     "archive": "https://archive.org/search?query=A+Sand+County+Almanac+Aldo+Leopold"
+    }
+   ],
+   "kind": "Original Signature book",
+   "audio": "speechSynthesis chapter reader + txt"
+  },
+  {
+   "subject": "Geography and Maps",
+   "slug": "geography-and-maps",
+   "group": "Science",
+   "chapters": 12,
+   "words": 3035,
+   "url": "books/geography-and-maps.html",
+   "txt": "books/geography-and-maps.txt",
+   "alike": [
+    {
+     "title": "Geographia",
+     "author": "Ptolemy",
+     "year": "c.150 CE",
+     "publisher": "public domain translations",
+     "openlibrary": "https://openlibrary.org/search?q=Geographia+Ptolemy",
+     "gutenberg": "https://www.gutenberg.org/ebooks/search/?query=Geographia+Ptolemy",
+     "archive": "https://archive.org/search?query=Geographia+Ptolemy"
+    },
+    {
+     "title": "On the Map",
+     "author": "Simon Garfield",
+     "year": "2012",
+     "publisher": "Profile Books",
+     "openlibrary": "https://openlibrary.org/search?q=On+the+Map+Simon+Garfield",
+     "gutenberg": "https://www.gutenberg.org/ebooks/search/?query=On+the+Map+Simon+Garfield",
+     "archive": "https://archive.org/search?query=On+the+Map+Simon+Garfield"
+    }
+   ],
+   "kind": "Original Signature book",
+   "audio": "speechSynthesis chapter reader + txt"
+  },
+  {
+   "subject": "Materials",
+   "slug": "materials",
+   "group": "Engineering",
+   "chapters": 12,
+   "words": 2982,
+   "url": "books/materials.html",
+   "txt": "books/materials.txt",
+   "alike": [
+    {
+     "title": "De Re Metallica",
+     "author": "Georgius Agricola",
+     "year": "1556",
+     "publisher": "public domain translations",
+     "openlibrary": "https://openlibrary.org/search?q=De+Re+Metallica+Georgius+Agricola",
+     "gutenberg": "https://www.gutenberg.org/ebooks/search/?query=De+Re+Metallica+Georgius+Agricola",
+     "archive": "https://archive.org/search?query=De+Re+Metallica+Georgius+Agricola"
+    },
+    {
+     "title": "Stuff Matters",
+     "author": "Mark Miodownik",
+     "year": "2013",
+     "publisher": "Viking",
+     "openlibrary": "https://openlibrary.org/search?q=Stuff+Matters+Mark+Miodownik",
+     "gutenberg": "https://www.gutenberg.org/ebooks/search/?query=Stuff+Matters+Mark+Miodownik",
+     "archive": "https://archive.org/search?query=Stuff+Matters+Mark+Miodownik"
+    }
+   ],
+   "kind": "Original Signature book",
+   "audio": "speechSynthesis chapter reader + txt"
+  },
+  {
+   "subject": "Chemistry of Life",
+   "slug": "chemistry-of-life",
+   "group": "Science",
+   "chapters": 12,
+   "words": 3041,
+   "url": "books/chemistry-of-life.html",
+   "txt": "books/chemistry-of-life.txt",
+   "alike": [
+    {
+     "title": "Biochemistry",
+     "author": "Lehninger editors",
+     "year": "2021",
+     "publisher": "Macmillan Learning",
+     "openlibrary": "https://openlibrary.org/search?q=Biochemistry+Lehninger+editors",
+     "gutenberg": "https://www.gutenberg.org/ebooks/search/?query=Biochemistry+Lehninger+editors",
+     "archive": "https://archive.org/search?query=Biochemistry+Lehninger+editors"
+    },
+    {
+     "title": "The Vital Question",
+     "author": "Nick Lane",
+     "year": "2015",
+     "publisher": "Profile Books",
+     "openlibrary": "https://openlibrary.org/search?q=The+Vital+Question+Nick+Lane",
+     "gutenberg": "https://www.gutenberg.org/ebooks/search/?query=The+Vital+Question+Nick+Lane",
+     "archive": "https://archive.org/search?query=The+Vital+Question+Nick+Lane"
+    }
+   ],
+   "kind": "Original Signature book",
+   "audio": "speechSynthesis chapter reader + txt"
+  },
+  {
+   "subject": "Genetics",
+   "slug": "genetics",
+   "group": "Science",
+   "chapters": 12,
+   "words": 2983,
+   "url": "books/genetics.html",
+   "txt": "books/genetics.txt",
+   "alike": [
+    {
+     "title": "Experiments in Plant Hybridization",
+     "author": "Gregor Mendel",
+     "year": "1866",
+     "publisher": "public domain translations",
+     "openlibrary": "https://openlibrary.org/search?q=Experiments+in+Plant+Hybridization+Gregor+Mendel",
+     "gutenberg": "https://www.gutenberg.org/ebooks/search/?query=Experiments+in+Plant+Hybridization+Gregor+Mendel",
+     "archive": "https://archive.org/search?query=Experiments+in+Plant+Hybridization+Gregor+Mendel"
+    },
+    {
+     "title": "The Gene",
+     "author": "Siddhartha Mukherjee",
+     "year": "2016",
+     "publisher": "Scribner",
+     "openlibrary": "https://openlibrary.org/search?q=The+Gene+Siddhartha+Mukherjee",
+     "gutenberg": "https://www.gutenberg.org/ebooks/search/?query=The+Gene+Siddhartha+Mukherjee",
+     "archive": "https://archive.org/search?query=The+Gene+Siddhartha+Mukherjee"
+    }
+   ],
+   "kind": "Original Signature book",
+   "audio": "speechSynthesis chapter reader + txt"
+  },
+  {
+   "subject": "Neuroscience",
+   "slug": "neuroscience",
+   "group": "Science",
+   "chapters": 12,
+   "words": 2991,
+   "url": "books/neuroscience.html",
+   "txt": "books/neuroscience.txt",
+   "alike": [
+    {
+     "title": "Principles of Neural Science",
+     "author": "Kandel et al.",
+     "year": "2021",
+     "publisher": "McGraw Hill",
+     "openlibrary": "https://openlibrary.org/search?q=Principles+of+Neural+Science+Kandel+et+al.",
+     "gutenberg": "https://www.gutenberg.org/ebooks/search/?query=Principles+of+Neural+Science+Kandel+et+al.",
+     "archive": "https://archive.org/search?query=Principles+of+Neural+Science+Kandel+et+al."
+    },
+    {
+     "title": "The Man Who Mistook His Wife for a Hat",
+     "author": "Oliver Sacks",
+     "year": "1985",
+     "publisher": "Summit Books",
+     "openlibrary": "https://openlibrary.org/search?q=The+Man+Who+Mistook+His+Wife+for+a+Hat+Oliver+Sacks",
+     "gutenberg": "https://www.gutenberg.org/ebooks/search/?query=The+Man+Who+Mistook+His+Wife+for+a+Hat+Oliver+Sacks",
+     "archive": "https://archive.org/search?query=The+Man+Who+Mistook+His+Wife+for+a+Hat+Oliver+Sacks"
+    }
+   ],
+   "kind": "Original Signature book",
+   "audio": "speechSynthesis chapter reader + txt"
+  },
+  {
+   "subject": "Mathematics of Chance",
+   "slug": "mathematics-of-chance",
+   "group": "Science",
+   "chapters": 12,
+   "words": 3052,
+   "url": "books/mathematics-of-chance.html",
+   "txt": "books/mathematics-of-chance.txt",
+   "alike": [
+    {
+     "title": "Ars Conjectandi",
+     "author": "Jacob Bernoulli",
+     "year": "1713",
+     "publisher": "public domain",
+     "openlibrary": "https://openlibrary.org/search?q=Ars+Conjectandi+Jacob+Bernoulli",
+     "gutenberg": "https://www.gutenberg.org/ebooks/search/?query=Ars+Conjectandi+Jacob+Bernoulli",
+     "archive": "https://archive.org/search?query=Ars+Conjectandi+Jacob+Bernoulli"
+    },
+    {
+     "title": "The Signal and the Noise",
+     "author": "Nate Silver",
+     "year": "2012",
+     "publisher": "Penguin Press",
+     "openlibrary": "https://openlibrary.org/search?q=The+Signal+and+the+Noise+Nate+Silver",
+     "gutenberg": "https://www.gutenberg.org/ebooks/search/?query=The+Signal+and+the+Noise+Nate+Silver",
+     "archive": "https://archive.org/search?query=The+Signal+and+the+Noise+Nate+Silver"
+    }
+   ],
+   "kind": "Original Signature book",
+   "audio": "speechSynthesis chapter reader + txt"
+  },
+  {
+   "subject": "Design",
+   "slug": "design",
+   "group": "Arts",
+   "chapters": 12,
+   "words": 2990,
+   "url": "books/design.html",
+   "txt": "books/design.txt",
+   "alike": [
+    {
+     "title": "The Design of Everyday Things",
+     "author": "Don Norman",
+     "year": "2013",
+     "publisher": "Basic Books",
+     "openlibrary": "https://openlibrary.org/search?q=The+Design+of+Everyday+Things+Don+Norman",
+     "gutenberg": "https://www.gutenberg.org/ebooks/search/?query=The+Design+of+Everyday+Things+Don+Norman",
+     "archive": "https://archive.org/search?query=The+Design+of+Everyday+Things+Don+Norman"
+    },
+    {
+     "title": "Grid Systems",
+     "author": "Josef Muller-Brockmann",
+     "year": "1981",
+     "publisher": "Niggli",
+     "openlibrary": "https://openlibrary.org/search?q=Grid+Systems+Josef+Muller-Brockmann",
+     "gutenberg": "https://www.gutenberg.org/ebooks/search/?query=Grid+Systems+Josef+Muller-Brockmann",
+     "archive": "https://archive.org/search?query=Grid+Systems+Josef+Muller-Brockmann"
+    }
+   ],
+   "kind": "Original Signature book",
+   "audio": "speechSynthesis chapter reader + txt"
+  },
+  {
+   "subject": "Journalism and Media",
+   "slug": "journalism-and-media",
+   "group": "Law and Society",
+   "chapters": 12,
+   "words": 3044,
+   "url": "books/journalism-and-media.html",
+   "txt": "books/journalism-and-media.txt",
+   "alike": [
+    {
+     "title": "The Elements of Journalism",
+     "author": "Kovach and Rosenstiel",
+     "year": "2021",
+     "publisher": "Crown",
+     "openlibrary": "https://openlibrary.org/search?q=The+Elements+of+Journalism+Kovach+and+Rosenstiel",
+     "gutenberg": "https://www.gutenberg.org/ebooks/search/?query=The+Elements+of+Journalism+Kovach+and+Rosenstiel",
+     "archive": "https://archive.org/search?query=The+Elements+of+Journalism+Kovach+and+Rosenstiel"
+    },
+    {
+     "title": "Amusing Ourselves to Death",
+     "author": "Neil Postman",
+     "year": "1985",
+     "publisher": "Viking",
+     "openlibrary": "https://openlibrary.org/search?q=Amusing+Ourselves+to+Death+Neil+Postman",
+     "gutenberg": "https://www.gutenberg.org/ebooks/search/?query=Amusing+Ourselves+to+Death+Neil+Postman",
+     "archive": "https://archive.org/search?query=Amusing+Ourselves+to+Death+Neil+Postman"
+    }
+   ],
+   "kind": "Original Signature book",
+   "audio": "speechSynthesis chapter reader + txt"
+  },
+  {
+   "subject": "Library and Archives",
+   "slug": "library-and-archives",
+   "group": "Humanities",
+   "chapters": 12,
+   "words": 3055,
+   "url": "books/library-and-archives.html",
+   "txt": "books/library-and-archives.txt",
+   "alike": [
+    {
+     "title": "The Library of Babel companion essays",
+     "author": "Jorge Luis Borges",
+     "year": "1941",
+     "publisher": "Sur magazine",
+     "openlibrary": "https://openlibrary.org/search?q=The+Library+of+Babel+companion+essays+Jorge+Luis+Borges",
+     "gutenberg": "https://www.gutenberg.org/ebooks/search/?query=The+Library+of+Babel+companion+essays+Jorge+Luis+Borges",
+     "archive": "https://archive.org/search?query=The+Library+of+Babel+companion+essays+Jorge+Luis+Borges"
+    },
+    {
+     "title": "The Organization of Information",
+     "author": "Arlene Taylor",
+     "year": "2017",
+     "publisher": "Libraries Unlimited",
+     "openlibrary": "https://openlibrary.org/search?q=The+Organization+of+Information+Arlene+Taylor",
+     "gutenberg": "https://www.gutenberg.org/ebooks/search/?query=The+Organization+of+Information+Arlene+Taylor",
+     "archive": "https://archive.org/search?query=The+Organization+of+Information+Arlene+Taylor"
+    }
+   ],
+   "kind": "Original Signature book",
+   "audio": "speechSynthesis chapter reader + txt"
+  },
+  {
+   "subject": "Patents and Invention",
+   "slug": "patents-and-invention",
+   "group": "Law and Society",
+   "chapters": 12,
+   "words": 3058,
+   "url": "books/patents-and-invention.html",
+   "txt": "books/patents-and-invention.txt",
+   "alike": [
+    {
+     "title": "Patent It Yourself",
+     "author": "David Pressman",
+     "year": "2020",
+     "publisher": "Nolo",
+     "openlibrary": "https://openlibrary.org/search?q=Patent+It+Yourself+David+Pressman",
+     "gutenberg": "https://www.gutenberg.org/ebooks/search/?query=Patent+It+Yourself+David+Pressman",
+     "archive": "https://archive.org/search?query=Patent+It+Yourself+David+Pressman"
+    },
+    {
+     "title": "The Story of Inventions",
+     "author": "various",
+     "year": "1900",
+     "publisher": "public domain",
+     "openlibrary": "https://openlibrary.org/search?q=The+Story+of+Inventions+various",
+     "gutenberg": "https://www.gutenberg.org/ebooks/search/?query=The+Story+of+Inventions+various",
+     "archive": "https://archive.org/search?query=The+Story+of+Inventions+various"
+    }
+   ],
+   "kind": "Original Signature book",
+   "audio": "speechSynthesis chapter reader + txt"
+  },
+  {
+   "subject": "Signature Math",
+   "slug": "signature-math",
+   "group": "Signature System",
+   "chapters": 12,
+   "words": 3028,
+   "url": "books/signature-math.html",
+   "txt": "books/signature-math.txt",
+   "alike": [
+    {
+     "title": "Elements",
+     "author": "Euclid",
+     "year": "c.300 BCE",
+     "publisher": "public domain editions",
+     "openlibrary": "https://openlibrary.org/search?q=Elements+Euclid",
+     "gutenberg": "https://www.gutenberg.org/ebooks/search/?query=Elements+Euclid",
+     "archive": "https://archive.org/search?query=Elements+Euclid"
+    },
+    {
+     "title": "Godel Escher Bach",
+     "author": "Douglas Hofstadter",
+     "year": "1979",
+     "publisher": "Basic Books",
+     "openlibrary": "https://openlibrary.org/search?q=Godel+Escher+Bach+Douglas+Hofstadter",
+     "gutenberg": "https://www.gutenberg.org/ebooks/search/?query=Godel+Escher+Bach+Douglas+Hofstadter",
+     "archive": "https://archive.org/search?query=Godel+Escher+Bach+Douglas+Hofstadter"
+    }
+   ],
+   "kind": "Original Signature book",
+   "audio": "speechSynthesis chapter reader + txt"
+  },
+  {
+   "subject": "Singularity Systems",
+   "slug": "singularity-systems",
+   "group": "Signature System",
+   "chapters": 12,
+   "words": 3031,
+   "url": "books/singularity-systems.html",
+   "txt": "books/singularity-systems.txt",
+   "alike": [
+    {
+     "title": "The Singularity Is Near",
+     "author": "Ray Kurzweil",
+     "year": "2005",
+     "publisher": "Viking",
+     "openlibrary": "https://openlibrary.org/search?q=The+Singularity+Is+Near+Ray+Kurzweil",
+     "gutenberg": "https://www.gutenberg.org/ebooks/search/?query=The+Singularity+Is+Near+Ray+Kurzweil",
+     "archive": "https://archive.org/search?query=The+Singularity+Is+Near+Ray+Kurzweil"
+    },
+    {
+     "title": "The Society of Mind",
+     "author": "Marvin Minsky",
+     "year": "1985",
+     "publisher": "Simon and Schuster",
+     "openlibrary": "https://openlibrary.org/search?q=The+Society+of+Mind+Marvin+Minsky",
+     "gutenberg": "https://www.gutenberg.org/ebooks/search/?query=The+Society+of+Mind+Marvin+Minsky",
+     "archive": "https://archive.org/search?query=The+Society+of+Mind+Marvin+Minsky"
+    }
+   ],
+   "kind": "Original Signature book",
+   "audio": "speechSynthesis chapter reader + txt"
+  },
+  {
+   "subject": "Databases of Everything",
+   "slug": "databases-of-everything",
+   "group": "Signature System",
+   "chapters": 12,
+   "words": 3053,
+   "url": "books/databases-of-everything.html",
+   "txt": "books/databases-of-everything.txt",
+   "alike": [
+    {
+     "title": "Database System Concepts",
+     "author": "Silberschatz et al.",
+     "year": "2019",
+     "publisher": "McGraw Hill",
+     "openlibrary": "https://openlibrary.org/search?q=Database+System+Concepts+Silberschatz+et+al.",
+     "gutenberg": "https://www.gutenberg.org/ebooks/search/?query=Database+System+Concepts+Silberschatz+et+al.",
+     "archive": "https://archive.org/search?query=Database+System+Concepts+Silberschatz+et+al."
+    },
+    {
+     "title": "The Organization of Information",
+     "author": "Arlene Taylor",
+     "year": "2017",
+     "publisher": "Libraries Unlimited",
+     "openlibrary": "https://openlibrary.org/search?q=The+Organization+of+Information+Arlene+Taylor",
+     "gutenberg": "https://www.gutenberg.org/ebooks/search/?query=The+Organization+of+Information+Arlene+Taylor",
+     "archive": "https://archive.org/search?query=The+Organization+of+Information+Arlene+Taylor"
+    }
+   ],
+   "kind": "Original Signature book",
+   "audio": "speechSynthesis chapter reader + txt"
+  },
+  {
+   "subject": "Future Technology",
+   "slug": "future-technology",
+   "group": "Future",
+   "chapters": 12,
+   "words": 3030,
+   "url": "books/future-technology.html",
+   "txt": "books/future-technology.txt",
+   "alike": [
+    {
+     "title": "The Kardashev scale papers",
+     "author": "Nikolai Kardashev",
+     "year": "1964",
+     "publisher": "Soviet Astronomy",
+     "openlibrary": "https://openlibrary.org/search?q=The+Kardashev+scale+papers+Nikolai+Kardashev",
+     "gutenberg": "https://www.gutenberg.org/ebooks/search/?query=The+Kardashev+scale+papers+Nikolai+Kardashev",
+     "archive": "https://archive.org/search?query=The+Kardashev+scale+papers+Nikolai+Kardashev"
+    },
+    {
+     "title": "The Singularity Is Near",
+     "author": "Ray Kurzweil",
+     "year": "2005",
+     "publisher": "Viking",
+     "openlibrary": "https://openlibrary.org/search?q=The+Singularity+Is+Near+Ray+Kurzweil",
+     "gutenberg": "https://www.gutenberg.org/ebooks/search/?query=The+Singularity+Is+Near+Ray+Kurzweil",
+     "archive": "https://archive.org/search?query=The+Singularity+Is+Near+Ray+Kurzweil"
+    }
+   ],
+   "kind": "Original Signature book",
+   "audio": "speechSynthesis chapter reader + txt"
+  },
+  {
+   "subject": "Nothing and Void",
+   "slug": "nothing-and-void",
+   "group": "Future",
+   "chapters": 12,
+   "words": 3070,
+   "url": "books/nothing-and-void.html",
+   "txt": "books/nothing-and-void.txt",
+   "alike": [
+    {
+     "title": "The Book of Nothing",
+     "author": "John Barrow",
+     "year": "2000",
+     "publisher": "Pantheon",
+     "openlibrary": "https://openlibrary.org/search?q=The+Book+of+Nothing+John+Barrow",
+     "gutenberg": "https://www.gutenberg.org/ebooks/search/?query=The+Book+of+Nothing+John+Barrow",
+     "archive": "https://archive.org/search?query=The+Book+of+Nothing+John+Barrow"
+    },
+    {
+     "title": "Zero: The Biography of a Dangerous Idea",
+     "author": "Charles Seife",
+     "year": "2000",
+     "publisher": "Viking",
+     "openlibrary": "https://openlibrary.org/search?q=Zero%3A+The+Biography+of+a+Dangerous+Idea+Charles+Seife",
+     "gutenberg": "https://www.gutenberg.org/ebooks/search/?query=Zero%3A+The+Biography+of+a+Dangerous+Idea+Charles+Seife",
+     "archive": "https://archive.org/search?query=Zero%3A+The+Biography+of+a+Dangerous+Idea+Charles+Seife"
+    }
+   ],
+   "kind": "Original Signature book",
+   "audio": "speechSynthesis chapter reader + txt"
+  },
+  {
+   "subject": "Emergency and Safety",
+   "slug": "emergency-and-safety",
+   "group": "Life",
+   "chapters": 12,
+   "words": 3055,
+   "url": "books/emergency-and-safety.html",
+   "txt": "books/emergency-and-safety.txt",
+   "alike": [
+    {
+     "title": "The Red Cross first aid manuals",
+     "author": "American Red Cross",
+     "year": "2020",
+     "publisher": "American Red Cross",
+     "openlibrary": "https://openlibrary.org/search?q=The+Red+Cross+first+aid+manuals+American+Red+Cross",
+     "gutenberg": "https://www.gutenberg.org/ebooks/search/?query=The+Red+Cross+first+aid+manuals+American+Red+Cross",
+     "archive": "https://archive.org/search?query=The+Red+Cross+first+aid+manuals+American+Red+Cross"
+    },
+    {
+     "title": "When the Disaster Strikes",
+     "author": "various",
+     "year": "2010",
+     "publisher": "public guidance",
+     "openlibrary": "https://openlibrary.org/search?q=When+the+Disaster+Strikes+various",
+     "gutenberg": "https://www.gutenberg.org/ebooks/search/?query=When+the+Disaster+Strikes+various",
+     "archive": "https://archive.org/search?query=When+the+Disaster+Strikes+various"
+    }
+   ],
+   "kind": "Original Signature book",
+   "audio": "speechSynthesis chapter reader + txt"
+  },
+  {
+   "subject": "Trades and Repair",
+   "slug": "trades-and-repair",
+   "group": "Trades",
+   "chapters": 12,
+   "words": 3061,
+   "url": "books/trades-and-repair.html",
+   "txt": "books/trades-and-repair.txt",
+   "alike": [
+    {
+     "title": "Zen and the Art of Motorcycle Maintenance",
+     "author": "Robert Pirsig",
+     "year": "1974",
+     "publisher": "Morrow",
+     "openlibrary": "https://openlibrary.org/search?q=Zen+and+the+Art+of+Motorcycle+Maintenance+Robert+Pirsig",
+     "gutenberg": "https://www.gutenberg.org/ebooks/search/?query=Zen+and+the+Art+of+Motorcycle+Maintenance+Robert+Pirsig",
+     "archive": "https://archive.org/search?query=Zen+and+the+Art+of+Motorcycle+Maintenance+Robert+Pirsig"
+    },
+    {
+     "title": "The Complete Manual of Woodworking",
+     "author": "various",
+     "year": "2005",
+     "publisher": "Knopf",
+     "openlibrary": "https://openlibrary.org/search?q=The+Complete+Manual+of+Woodworking+various",
+     "gutenberg": "https://www.gutenberg.org/ebooks/search/?query=The+Complete+Manual+of+Woodworking+various",
+     "archive": "https://archive.org/search?query=The+Complete+Manual+of+Woodworking+various"
+    }
+   ],
+   "kind": "Original Signature book",
+   "audio": "speechSynthesis chapter reader + txt"
+  },
+  {
+   "subject": "Professions and Jobs",
+   "slug": "professions-and-jobs",
+   "group": "Business",
+   "chapters": 12,
+   "words": 3055,
+   "url": "books/professions-and-jobs.html",
+   "txt": "books/professions-and-jobs.txt",
+   "alike": [
+    {
+     "title": "What Color Is Your Parachute",
+     "author": "Richard Bolles",
+     "year": "2024",
+     "publisher": "Ten Speed Press",
+     "openlibrary": "https://openlibrary.org/search?q=What+Color+Is+Your+Parachute+Richard+Bolles",
+     "gutenberg": "https://www.gutenberg.org/ebooks/search/?query=What+Color+Is+Your+Parachute+Richard+Bolles",
+     "archive": "https://archive.org/search?query=What+Color+Is+Your+Parachute+Richard+Bolles"
+    },
+    {
+     "title": "The Wealth of Nations",
+     "author": "Adam Smith",
+     "year": "1776",
+     "publisher": "W. Strahan",
+     "openlibrary": "https://openlibrary.org/search?q=The+Wealth+of+Nations+Adam+Smith",
+     "gutenberg": "https://www.gutenberg.org/ebooks/search/?query=The+Wealth+of+Nations+Adam+Smith",
+     "archive": "https://archive.org/search?query=The+Wealth+of+Nations+Adam+Smith"
+    }
+   ],
+   "kind": "Original Signature book",
+   "audio": "speechSynthesis chapter reader + txt"
+  },
+  {
+   "subject": "Imagined: Starship Engineering",
+   "slug": "imagined-starship-engineering",
+   "group": "Imagined Fields",
+   "chapters": 12,
+   "words": 3043,
+   "url": "books/imagined-starship-engineering.html",
+   "txt": "books/imagined-starship-engineering.txt",
+   "alike": [
+    {
+     "title": "The Exploration of Cosmic Space",
+     "author": "Konstantin Tsiolkovsky",
+     "year": "1903",
+     "publisher": "public domain",
+     "openlibrary": "https://openlibrary.org/search?q=The+Exploration+of+Cosmic+Space+Konstantin+Tsiolkovsky",
+     "gutenberg": "https://www.gutenberg.org/ebooks/search/?query=The+Exploration+of+Cosmic+Space+Konstantin+Tsiolkovsky",
+     "archive": "https://archive.org/search?query=The+Exploration+of+Cosmic+Space+Konstantin+Tsiolkovsky"
+    },
+    {
+     "title": "Foundation",
+     "author": "Isaac Asimov",
+     "year": "1951",
+     "publisher": "Gnome Press",
+     "openlibrary": "https://openlibrary.org/search?q=Foundation+Isaac+Asimov",
+     "gutenberg": "https://www.gutenberg.org/ebooks/search/?query=Foundation+Isaac+Asimov",
+     "archive": "https://archive.org/search?query=Foundation+Isaac+Asimov"
+    }
+   ],
+   "kind": "Original Signature book",
+   "audio": "speechSynthesis chapter reader + txt"
+  },
+  {
+   "subject": "Imagined: Dyson Sphere Architecture",
+   "slug": "imagined-dyson-sphere-architecture",
+   "group": "Imagined Fields",
+   "chapters": 12,
+   "words": 3070,
+   "url": "books/imagined-dyson-sphere-architecture.html",
+   "txt": "books/imagined-dyson-sphere-architecture.txt",
+   "alike": [
+    {
+     "title": "Dyson sphere papers",
+     "author": "Freeman Dyson",
+     "year": "1960",
+     "publisher": "Science journal",
+     "openlibrary": "https://openlibrary.org/search?q=Dyson+sphere+papers+Freeman+Dyson",
+     "gutenberg": "https://www.gutenberg.org/ebooks/search/?query=Dyson+sphere+papers+Freeman+Dyson",
+     "archive": "https://archive.org/search?query=Dyson+sphere+papers+Freeman+Dyson"
+    },
+    {
+     "title": "Ringworld",
+     "author": "Larry Niven",
+     "year": "1970",
+     "publisher": "Ballantine",
+     "openlibrary": "https://openlibrary.org/search?q=Ringworld+Larry+Niven",
+     "gutenberg": "https://www.gutenberg.org/ebooks/search/?query=Ringworld+Larry+Niven",
+     "archive": "https://archive.org/search?query=Ringworld+Larry+Niven"
+    }
+   ],
+   "kind": "Original Signature book",
+   "audio": "speechSynthesis chapter reader + txt"
+  },
+  {
+   "subject": "Imagined: Galactic Civilization Studies",
+   "slug": "imagined-galactic-civilization-studies",
+   "group": "Imagined Fields",
+   "chapters": 12,
+   "words": 3072,
+   "url": "books/imagined-galactic-civilization-studies.html",
+   "txt": "books/imagined-galactic-civilization-studies.txt",
+   "alike": [
+    {
+     "title": "Foundation",
+     "author": "Isaac Asimov",
+     "year": "1951",
+     "publisher": "Gnome Press",
+     "openlibrary": "https://openlibrary.org/search?q=Foundation+Isaac+Asimov",
+     "gutenberg": "https://www.gutenberg.org/ebooks/search/?query=Foundation+Isaac+Asimov",
+     "archive": "https://archive.org/search?query=Foundation+Isaac+Asimov"
+    },
+    {
+     "title": "The Kardashev scale papers",
+     "author": "Nikolai Kardashev",
+     "year": "1964",
+     "publisher": "Soviet Astronomy",
+     "openlibrary": "https://openlibrary.org/search?q=The+Kardashev+scale+papers+Nikolai+Kardashev",
+     "gutenberg": "https://www.gutenberg.org/ebooks/search/?query=The+Kardashev+scale+papers+Nikolai+Kardashev",
+     "archive": "https://archive.org/search?query=The+Kardashev+scale+papers+Nikolai+Kardashev"
+    }
+   ],
+   "kind": "Original Signature book",
+   "audio": "speechSynthesis chapter reader + txt"
+  },
+  {
+   "subject": "Imagined: Universal Civilization Studies",
+   "slug": "imagined-universal-civilization-studies",
+   "group": "Imagined Fields",
+   "chapters": 12,
+   "words": 3071,
+   "url": "books/imagined-universal-civilization-studies.html",
+   "txt": "books/imagined-universal-civilization-studies.txt",
+   "alike": [
+    {
+     "title": "The Singularity Is Near",
+     "author": "Ray Kurzweil",
+     "year": "2005",
+     "publisher": "Viking",
+     "openlibrary": "https://openlibrary.org/search?q=The+Singularity+Is+Near+Ray+Kurzweil",
+     "gutenberg": "https://www.gutenberg.org/ebooks/search/?query=The+Singularity+Is+Near+Ray+Kurzweil",
+     "archive": "https://archive.org/search?query=The+Singularity+Is+Near+Ray+Kurzweil"
+    },
+    {
+     "title": "Flatland",
+     "author": "Edwin Abbott",
+     "year": "1884",
+     "publisher": "public domain",
+     "openlibrary": "https://openlibrary.org/search?q=Flatland+Edwin+Abbott",
+     "gutenberg": "https://www.gutenberg.org/ebooks/search/?query=Flatland+Edwin+Abbott",
+     "archive": "https://archive.org/search?query=Flatland+Edwin+Abbott"
+    }
+   ],
+   "kind": "Original Signature book",
+   "audio": "speechSynthesis chapter reader + txt"
+  },
+  {
+   "subject": "Imagined: Time Navigation",
+   "slug": "imagined-time-navigation",
+   "group": "Imagined Fields",
+   "chapters": 12,
+   "words": 3040,
+   "url": "books/imagined-time-navigation.html",
+   "txt": "books/imagined-time-navigation.txt",
+   "alike": [
+    {
+     "title": "The Time Machine",
+     "author": "H.G. Wells",
+     "year": "1895",
+     "publisher": "public domain",
+     "openlibrary": "https://openlibrary.org/search?q=The+Time+Machine+H.G.+Wells",
+     "gutenberg": "https://www.gutenberg.org/ebooks/search/?query=The+Time+Machine+H.G.+Wells",
+     "archive": "https://archive.org/search?query=The+Time+Machine+H.G.+Wells"
+    },
+    {
+     "title": "Slaughterhouse-Five",
+     "author": "Kurt Vonnegut",
+     "year": "1969",
+     "publisher": "Delacorte",
+     "openlibrary": "https://openlibrary.org/search?q=Slaughterhouse-Five+Kurt+Vonnegut",
+     "gutenberg": "https://www.gutenberg.org/ebooks/search/?query=Slaughterhouse-Five+Kurt+Vonnegut",
+     "archive": "https://archive.org/search?query=Slaughterhouse-Five+Kurt+Vonnegut"
+    }
+   ],
+   "kind": "Original Signature book",
+   "audio": "speechSynthesis chapter reader + txt"
+  },
+  {
+   "subject": "Imagined: Dream Engineering",
+   "slug": "imagined-dream-engineering",
+   "group": "Imagined Fields",
+   "chapters": 12,
+   "words": 3044,
+   "url": "books/imagined-dream-engineering.html",
+   "txt": "books/imagined-dream-engineering.txt",
+   "alike": [
+    {
+     "title": "The Interpretation of Dreams",
+     "author": "Sigmund Freud",
+     "year": "1900",
+     "publisher": "public domain translations",
+     "openlibrary": "https://openlibrary.org/search?q=The+Interpretation+of+Dreams+Sigmund+Freud",
+     "gutenberg": "https://www.gutenberg.org/ebooks/search/?query=The+Interpretation+of+Dreams+Sigmund+Freud",
+     "archive": "https://archive.org/search?query=The+Interpretation+of+Dreams+Sigmund+Freud"
+    },
+    {
+     "title": "Why We Sleep",
+     "author": "Matthew Walker",
+     "year": "2017",
+     "publisher": "Scribner",
+     "openlibrary": "https://openlibrary.org/search?q=Why+We+Sleep+Matthew+Walker",
+     "gutenberg": "https://www.gutenberg.org/ebooks/search/?query=Why+We+Sleep+Matthew+Walker",
+     "archive": "https://archive.org/search?query=Why+We+Sleep+Matthew+Walker"
+    }
+   ],
+   "kind": "Original Signature book",
+   "audio": "speechSynthesis chapter reader + txt"
+  },
+  {
+   "subject": "Imagined: Telepathy Studies",
+   "slug": "imagined-telepathy-studies",
+   "group": "Imagined Fields",
+   "chapters": 12,
+   "words": 3048,
+   "url": "books/imagined-telepathy-studies.html",
+   "txt": "books/imagined-telepathy-studies.txt",
+   "alike": [
+    {
+     "title": "Phantasms of the Living",
+     "author": "Gurney Myers Podmore",
+     "year": "1886",
+     "publisher": "public domain",
+     "openlibrary": "https://openlibrary.org/search?q=Phantasms+of+the+Living+Gurney+Myers+Podmore",
+     "gutenberg": "https://www.gutenberg.org/ebooks/search/?query=Phantasms+of+the+Living+Gurney+Myers+Podmore",
+     "archive": "https://archive.org/search?query=Phantasms+of+the+Living+Gurney+Myers+Podmore"
+    },
+    {
+     "title": "Thinking Fast and Slow",
+     "author": "Daniel Kahneman",
+     "year": "2011",
+     "publisher": "Farrar Straus and Giroux",
+     "openlibrary": "https://openlibrary.org/search?q=Thinking+Fast+and+Slow+Daniel+Kahneman",
+     "gutenberg": "https://www.gutenberg.org/ebooks/search/?query=Thinking+Fast+and+Slow+Daniel+Kahneman",
+     "archive": "https://archive.org/search?query=Thinking+Fast+and+Slow+Daniel+Kahneman"
+    }
+   ],
+   "kind": "Original Signature book",
+   "audio": "speechSynthesis chapter reader + txt"
+  },
+  {
+   "subject": "Imagined: Anti-Gravity Craft",
+   "slug": "imagined-anti-gravity-craft",
+   "group": "Imagined Fields",
+   "chapters": 12,
+   "words": 3049,
+   "url": "books/imagined-anti-gravity-craft.html",
+   "txt": "books/imagined-anti-gravity-craft.txt",
+   "alike": [
+    {
+     "title": "On the Revolutions of the Heavenly Spheres",
+     "author": "Nicolaus Copernicus",
+     "year": "1543",
+     "publisher": "public domain translations",
+     "openlibrary": "https://openlibrary.org/search?q=On+the+Revolutions+of+the+Heavenly+Spheres+Nicolaus+Copernicus",
+     "gutenberg": "https://www.gutenberg.org/ebooks/search/?query=On+the+Revolutions+of+the+Heavenly+Spheres+Nicolaus+Copernicus",
+     "archive": "https://archive.org/search?query=On+the+Revolutions+of+the+Heavenly+Spheres+Nicolaus+Copernicus"
+    },
+    {
+     "title": "A Brief History of Time",
+     "author": "Stephen Hawking",
+     "year": "1988",
+     "publisher": "Bantam",
+     "openlibrary": "https://openlibrary.org/search?q=A+Brief+History+of+Time+Stephen+Hawking",
+     "gutenberg": "https://www.gutenberg.org/ebooks/search/?query=A+Brief+History+of+Time+Stephen+Hawking",
+     "archive": "https://archive.org/search?query=A+Brief+History+of+Time+Stephen+Hawking"
+    }
+   ],
+   "kind": "Original Signature book",
+   "audio": "speechSynthesis chapter reader + txt"
+  },
+  {
+   "subject": "Imagined: Synthetic Consciousness Studies",
+   "slug": "imagined-synthetic-consciousness-studies",
+   "group": "Imagined Fields",
+   "chapters": 12,
+   "words": 3084,
+   "url": "books/imagined-synthetic-consciousness-studies.html",
+   "txt": "books/imagined-synthetic-consciousness-studies.txt",
+   "alike": [
+    {
+     "title": "Computing Machinery and Intelligence",
+     "author": "Alan Turing",
+     "year": "1950",
+     "publisher": "Mind journal",
+     "openlibrary": "https://openlibrary.org/search?q=Computing+Machinery+and+Intelligence+Alan+Turing",
+     "gutenberg": "https://www.gutenberg.org/ebooks/search/?query=Computing+Machinery+and+Intelligence+Alan+Turing",
+     "archive": "https://archive.org/search?query=Computing+Machinery+and+Intelligence+Alan+Turing"
+    },
+    {
+     "title": "The Society of Mind",
+     "author": "Marvin Minsky",
+     "year": "1985",
+     "publisher": "Simon and Schuster",
+     "openlibrary": "https://openlibrary.org/search?q=The+Society+of+Mind+Marvin+Minsky",
+     "gutenberg": "https://www.gutenberg.org/ebooks/search/?query=The+Society+of+Mind+Marvin+Minsky",
+     "archive": "https://archive.org/search?query=The+Society+of+Mind+Marvin+Minsky"
+    }
+   ],
+   "kind": "Original Signature book",
+   "audio": "speechSynthesis chapter reader + txt"
+  },
+  {
+   "subject": "Imagined: Terraforming",
+   "slug": "imagined-terraforming",
+   "group": "Imagined Fields",
+   "chapters": 12,
+   "words": 2999,
+   "url": "books/imagined-terraforming.html",
+   "txt": "books/imagined-terraforming.txt",
+   "alike": [
+    {
+     "title": "The Mars Trilogy companion essays",
+     "author": "Kim Stanley Robinson",
+     "year": "1993",
+     "publisher": "Bantam Spectra",
+     "openlibrary": "https://openlibrary.org/search?q=The+Mars+Trilogy+companion+essays+Kim+Stanley+Robinson",
+     "gutenberg": "https://www.gutenberg.org/ebooks/search/?query=The+Mars+Trilogy+companion+essays+Kim+Stanley+Robinson",
+     "archive": "https://archive.org/search?query=The+Mars+Trilogy+companion+essays+Kim+Stanley+Robinson"
+    },
+    {
+     "title": "Silent Spring",
+     "author": "Rachel Carson",
+     "year": "1962",
+     "publisher": "Houghton Mifflin",
+     "openlibrary": "https://openlibrary.org/search?q=Silent+Spring+Rachel+Carson",
+     "gutenberg": "https://www.gutenberg.org/ebooks/search/?query=Silent+Spring+Rachel+Carson",
+     "archive": "https://archive.org/search?query=Silent+Spring+Rachel+Carson"
+    }
+   ],
+   "kind": "Original Signature book",
+   "audio": "speechSynthesis chapter reader + txt"
+  },
+  {
+   "subject": "Imagined: Immortality Medicine",
+   "slug": "imagined-immortality-medicine",
+   "group": "Imagined Fields",
+   "chapters": 12,
+   "words": 3042,
+   "url": "books/imagined-immortality-medicine.html",
+   "txt": "books/imagined-immortality-medicine.txt",
+   "alike": [
+    {
+     "title": "The Picture of Dorian Gray",
+     "author": "Oscar Wilde",
+     "year": "1890",
+     "publisher": "public domain",
+     "openlibrary": "https://openlibrary.org/search?q=The+Picture+of+Dorian+Gray+Oscar+Wilde",
+     "gutenberg": "https://www.gutenberg.org/ebooks/search/?query=The+Picture+of+Dorian+Gray+Oscar+Wilde",
+     "archive": "https://archive.org/search?query=The+Picture+of+Dorian+Gray+Oscar+Wilde"
+    },
+    {
+     "title": "Lifespan",
+     "author": "David Sinclair",
+     "year": "2019",
+     "publisher": "Atria",
+     "openlibrary": "https://openlibrary.org/search?q=Lifespan+David+Sinclair",
+     "gutenberg": "https://www.gutenberg.org/ebooks/search/?query=Lifespan+David+Sinclair",
+     "archive": "https://archive.org/search?query=Lifespan+David+Sinclair"
+    }
+   ],
+   "kind": "Original Signature book",
+   "audio": "speechSynthesis chapter reader + txt"
+  },
+  {
+   "subject": "Imagined: Void Cartography",
+   "slug": "imagined-void-cartography",
+   "group": "Imagined Fields",
+   "chapters": 12,
+   "words": 3048,
+   "url": "books/imagined-void-cartography.html",
+   "txt": "books/imagined-void-cartography.txt",
+   "alike": [
+    {
+     "title": "The Book of Nothing",
+     "author": "John Barrow",
+     "year": "2000",
+     "publisher": "Pantheon",
+     "openlibrary": "https://openlibrary.org/search?q=The+Book+of+Nothing+John+Barrow",
+     "gutenberg": "https://www.gutenberg.org/ebooks/search/?query=The+Book+of+Nothing+John+Barrow",
+     "archive": "https://archive.org/search?query=The+Book+of+Nothing+John+Barrow"
+    },
+    {
+     "title": "Zero",
+     "author": "Charles Seife",
+     "year": "2000",
+     "publisher": "Viking",
+     "openlibrary": "https://openlibrary.org/search?q=Zero+Charles+Seife",
+     "gutenberg": "https://www.gutenberg.org/ebooks/search/?query=Zero+Charles+Seife",
+     "archive": "https://archive.org/search?query=Zero+Charles+Seife"
+    }
+   ],
+   "kind": "Original Signature book",
+   "audio": "speechSynthesis chapter reader + txt"
+  },
+  {
+   "subject": "Technology: Semiconductors",
+   "slug": "technology-semiconductors",
+   "group": "Technology",
+   "chapters": 12,
+   "words": 3041,
+   "url": "books/technology-semiconductors.html",
+   "txt": "books/technology-semiconductors.txt",
+   "alike": [
+    {
+     "title": "The Chip War",
+     "author": "Chris Miller",
+     "year": "2022",
+     "publisher": "Scribner",
+     "openlibrary": "https://openlibrary.org/search?q=The+Chip+War+Chris+Miller",
+     "gutenberg": "https://www.gutenberg.org/ebooks/search/?query=The+Chip+War+Chris+Miller",
+     "archive": "https://archive.org/search?query=The+Chip+War+Chris+Miller"
+    },
+    {
+     "title": "Code",
+     "author": "Charles Petzold",
+     "year": "2000",
+     "publisher": "Microsoft Press",
+     "openlibrary": "https://openlibrary.org/search?q=Code+Charles+Petzold",
+     "gutenberg": "https://www.gutenberg.org/ebooks/search/?query=Code+Charles+Petzold",
+     "archive": "https://archive.org/search?query=Code+Charles+Petzold"
+    }
+   ],
+   "kind": "Original Signature book",
+   "audio": "speechSynthesis chapter reader + txt"
+  },
+  {
+   "subject": "Technology: Quantum Computing",
+   "slug": "technology-quantum-computing",
+   "group": "Technology",
+   "chapters": 12,
+   "words": 3054,
+   "url": "books/technology-quantum-computing.html",
+   "txt": "books/technology-quantum-computing.txt",
+   "alike": [
+    {
+     "title": "Quantum Computation and Quantum Information",
+     "author": "Nielsen and Chuang",
+     "year": "2010",
+     "publisher": "Cambridge University Press",
+     "openlibrary": "https://openlibrary.org/search?q=Quantum+Computation+and+Quantum+Information+Nielsen+and+Chuang",
+     "gutenberg": "https://www.gutenberg.org/ebooks/search/?query=Quantum+Computation+and+Quantum+Information+Nielsen+and+Chuang",
+     "archive": "https://archive.org/search?query=Quantum+Computation+and+Quantum+Information+Nielsen+and+Chuang"
+    },
+    {
+     "title": "Programming the Universe",
+     "author": "Seth Lloyd",
+     "year": "2006",
+     "publisher": "Knopf",
+     "openlibrary": "https://openlibrary.org/search?q=Programming+the+Universe+Seth+Lloyd",
+     "gutenberg": "https://www.gutenberg.org/ebooks/search/?query=Programming+the+Universe+Seth+Lloyd",
+     "archive": "https://archive.org/search?query=Programming+the+Universe+Seth+Lloyd"
+    }
+   ],
+   "kind": "Original Signature book",
+   "audio": "speechSynthesis chapter reader + txt"
+  },
+  {
+   "subject": "Technology: Fusion Energy",
+   "slug": "technology-fusion-energy",
+   "group": "Technology",
+   "chapters": 12,
+   "words": 3051,
+   "url": "books/technology-fusion-energy.html",
+   "txt": "books/technology-fusion-energy.txt",
+   "alike": [
+    {
+     "title": "The Sun in a Bottle",
+     "author": "Charles Seife",
+     "year": "2008",
+     "publisher": "Viking",
+     "openlibrary": "https://openlibrary.org/search?q=The+Sun+in+a+Bottle+Charles+Seife",
+     "gutenberg": "https://www.gutenberg.org/ebooks/search/?query=The+Sun+in+a+Bottle+Charles+Seife",
+     "archive": "https://archive.org/search?query=The+Sun+in+a+Bottle+Charles+Seife"
+    },
+    {
+     "title": "Fusion research reviews",
+     "author": "various",
+     "year": "2020",
+     "publisher": "public journals",
+     "openlibrary": "https://openlibrary.org/search?q=Fusion+research+reviews+various",
+     "gutenberg": "https://www.gutenberg.org/ebooks/search/?query=Fusion+research+reviews+various",
+     "archive": "https://archive.org/search?query=Fusion+research+reviews+various"
+    }
+   ],
+   "kind": "Original Signature book",
+   "audio": "speechSynthesis chapter reader + txt"
+  },
+  {
+   "subject": "Technology: Batteries and Storage",
+   "slug": "technology-batteries-and-storage",
+   "group": "Technology",
+   "chapters": 12,
+   "words": 3071,
+   "url": "books/technology-batteries-and-storage.html",
+   "txt": "books/technology-batteries-and-storage.txt",
+   "alike": [
+    {
+     "title": "The Battery",
+     "author": "Henry Schlesinger",
+     "year": "2010",
+     "publisher": "HarperCollins",
+     "openlibrary": "https://openlibrary.org/search?q=The+Battery+Henry+Schlesinger",
+     "gutenberg": "https://www.gutenberg.org/ebooks/search/?query=The+Battery+Henry+Schlesinger",
+     "archive": "https://archive.org/search?query=The+Battery+Henry+Schlesinger"
+    },
+    {
+     "title": "Bottled Lightning",
+     "author": "Seth Fletcher",
+     "year": "2011",
+     "publisher": "Hill and Wang",
+     "openlibrary": "https://openlibrary.org/search?q=Bottled+Lightning+Seth+Fletcher",
+     "gutenberg": "https://www.gutenberg.org/ebooks/search/?query=Bottled+Lightning+Seth+Fletcher",
+     "archive": "https://archive.org/search?query=Bottled+Lightning+Seth+Fletcher"
+    }
+   ],
+   "kind": "Original Signature book",
+   "audio": "speechSynthesis chapter reader + txt"
+  },
+  {
+   "subject": "Technology: 3D Printing",
+   "slug": "technology-3d-printing",
+   "group": "Technology",
+   "chapters": 12,
+   "words": 3055,
+   "url": "books/technology-3d-printing.html",
+   "txt": "books/technology-3d-printing.txt",
+   "alike": [
+    {
+     "title": "Fabricated",
+     "author": "Hod Lipson and Melba Kurman",
+     "year": "2013",
+     "publisher": "Wiley",
+     "openlibrary": "https://openlibrary.org/search?q=Fabricated+Hod+Lipson+and+Melba+Kurman",
+     "gutenberg": "https://www.gutenberg.org/ebooks/search/?query=Fabricated+Hod+Lipson+and+Melba+Kurman",
+     "archive": "https://archive.org/search?query=Fabricated+Hod+Lipson+and+Melba+Kurman"
+    },
+    {
+     "title": "Makers",
+     "author": "Chris Anderson",
+     "year": "2012",
+     "publisher": "Crown",
+     "openlibrary": "https://openlibrary.org/search?q=Makers+Chris+Anderson",
+     "gutenberg": "https://www.gutenberg.org/ebooks/search/?query=Makers+Chris+Anderson",
+     "archive": "https://archive.org/search?query=Makers+Chris+Anderson"
+    }
+   ],
+   "kind": "Original Signature book",
+   "audio": "speechSynthesis chapter reader + txt"
+  },
+  {
+   "subject": "Technology: Drones and Autonomy",
+   "slug": "technology-drones-and-autonomy",
+   "group": "Technology",
+   "chapters": 12,
+   "words": 3075,
+   "url": "books/technology-drones-and-autonomy.html",
+   "txt": "books/technology-drones-and-autonomy.txt",
+   "alike": [
+    {
+     "title": "Introduction to Autonomous Robots",
+     "author": "Siegwart et al.",
+     "year": "2011",
+     "publisher": "MIT Press",
+     "openlibrary": "https://openlibrary.org/search?q=Introduction+to+Autonomous+Robots+Siegwart+et+al.",
+     "gutenberg": "https://www.gutenberg.org/ebooks/search/?query=Introduction+to+Autonomous+Robots+Siegwart+et+al.",
+     "archive": "https://archive.org/search?query=Introduction+to+Autonomous+Robots+Siegwart+et+al."
+    },
+    {
+     "title": "Aviation safety guidance",
+     "author": "FAA",
+     "year": "2024",
+     "publisher": "public guidance",
+     "openlibrary": "https://openlibrary.org/search?q=Aviation+safety+guidance+FAA",
+     "gutenberg": "https://www.gutenberg.org/ebooks/search/?query=Aviation+safety+guidance+FAA",
+     "archive": "https://archive.org/search?query=Aviation+safety+guidance+FAA"
+    }
+   ],
+   "kind": "Original Signature book",
+   "audio": "speechSynthesis chapter reader + txt"
+  },
+  {
+   "subject": "Technology: Virtual and Augmented Reality",
+   "slug": "technology-virtual-and-augmented-reality",
+   "group": "Technology",
+   "chapters": 12,
+   "words": 3109,
+   "url": "books/technology-virtual-and-augmented-reality.html",
+   "txt": "books/technology-virtual-and-augmented-reality.txt",
+   "alike": [
+    {
+     "title": "The Metaverse",
+     "author": "Matthew Ball",
+     "year": "2022",
+     "publisher": "Liveright",
+     "openlibrary": "https://openlibrary.org/search?q=The+Metaverse+Matthew+Ball",
+     "gutenberg": "https://www.gutenberg.org/ebooks/search/?query=The+Metaverse+Matthew+Ball",
+     "archive": "https://archive.org/search?query=The+Metaverse+Matthew+Ball"
+    },
+    {
+     "title": "Reality Is Broken",
+     "author": "Jane McGonigal",
+     "year": "2011",
+     "publisher": "Penguin Press",
+     "openlibrary": "https://openlibrary.org/search?q=Reality+Is+Broken+Jane+McGonigal",
+     "gutenberg": "https://www.gutenberg.org/ebooks/search/?query=Reality+Is+Broken+Jane+McGonigal",
+     "archive": "https://archive.org/search?query=Reality+Is+Broken+Jane+McGonigal"
+    }
+   ],
+   "kind": "Original Signature book",
+   "audio": "speechSynthesis chapter reader + txt"
+  },
+  {
+   "subject": "Technology: Blockchain and Ledgers",
+   "slug": "technology-blockchain-and-ledgers",
+   "group": "Technology",
+   "chapters": 12,
+   "words": 3078,
+   "url": "books/technology-blockchain-and-ledgers.html",
+   "txt": "books/technology-blockchain-and-ledgers.txt",
+   "alike": [
+    {
+     "title": "Mastering Bitcoin",
+     "author": "Andreas Antonopoulos",
+     "year": "2017",
+     "publisher": "O'Reilly",
+     "openlibrary": "https://openlibrary.org/search?q=Mastering+Bitcoin+Andreas+Antonopoulos",
+     "gutenberg": "https://www.gutenberg.org/ebooks/search/?query=Mastering+Bitcoin+Andreas+Antonopoulos",
+     "archive": "https://archive.org/search?query=Mastering+Bitcoin+Andreas+Antonopoulos"
+    },
+    {
+     "title": "The Bitcoin Standard",
+     "author": "Saifedean Ammous",
+     "year": "2018",
+     "publisher": "Wiley",
+     "openlibrary": "https://openlibrary.org/search?q=The+Bitcoin+Standard+Saifedean+Ammous",
+     "gutenberg": "https://www.gutenberg.org/ebooks/search/?query=The+Bitcoin+Standard+Saifedean+Ammous",
+     "archive": "https://archive.org/search?query=The+Bitcoin+Standard+Saifedean+Ammous"
+    }
+   ],
+   "kind": "Original Signature book",
+   "audio": "speechSynthesis chapter reader + txt"
+  },
+  {
+   "subject": "Technology: Biotechnology",
+   "slug": "technology-biotechnology",
+   "group": "Technology",
+   "chapters": 12,
+   "words": 3033,
+   "url": "books/technology-biotechnology.html",
+   "txt": "books/technology-biotechnology.txt",
+   "alike": [
+    {
+     "title": "Biochemistry",
+     "author": "Lehninger editors",
+     "year": "2021",
+     "publisher": "Macmillan Learning",
+     "openlibrary": "https://openlibrary.org/search?q=Biochemistry+Lehninger+editors",
+     "gutenberg": "https://www.gutenberg.org/ebooks/search/?query=Biochemistry+Lehninger+editors",
+     "archive": "https://archive.org/search?query=Biochemistry+Lehninger+editors"
+    },
+    {
+     "title": "The Gene",
+     "author": "Siddhartha Mukherjee",
+     "year": "2016",
+     "publisher": "Scribner",
+     "openlibrary": "https://openlibrary.org/search?q=The+Gene+Siddhartha+Mukherjee",
+     "gutenberg": "https://www.gutenberg.org/ebooks/search/?query=The+Gene+Siddhartha+Mukherjee",
+     "archive": "https://archive.org/search?query=The+Gene+Siddhartha+Mukherjee"
+    }
+   ],
+   "kind": "Original Signature book",
+   "audio": "speechSynthesis chapter reader + txt"
+  },
+  {
+   "subject": "Technology: Nanotechnology",
+   "slug": "technology-nanotechnology",
+   "group": "Technology",
+   "chapters": 12,
+   "words": 3011,
+   "url": "books/technology-nanotechnology.html",
+   "txt": "books/technology-nanotechnology.txt",
+   "alike": [
+    {
+     "title": "Engines of Creation",
+     "author": "K. Eric Drexler",
+     "year": "1986",
+     "publisher": "Anchor",
+     "openlibrary": "https://openlibrary.org/search?q=Engines+of+Creation+K.+Eric+Drexler",
+     "gutenberg": "https://www.gutenberg.org/ebooks/search/?query=Engines+of+Creation+K.+Eric+Drexler",
+     "archive": "https://archive.org/search?query=Engines+of+Creation+K.+Eric+Drexler"
+    },
+    {
+     "title": "Nanotechnology reviews",
+     "author": "various",
+     "year": "2020",
+     "publisher": "public journals",
+     "openlibrary": "https://openlibrary.org/search?q=Nanotechnology+reviews+various",
+     "gutenberg": "https://www.gutenberg.org/ebooks/search/?query=Nanotechnology+reviews+various",
+     "archive": "https://archive.org/search?query=Nanotechnology+reviews+various"
+    }
+   ],
+   "kind": "Original Signature book",
+   "audio": "speechSynthesis chapter reader + txt"
+  },
+  {
+   "subject": "Technology: Brain-Computer Interfaces",
+   "slug": "technology-brain-computer-interfaces",
+   "group": "Technology",
+   "chapters": 12,
+   "words": 3046,
+   "url": "books/technology-brain-computer-interfaces.html",
+   "txt": "books/technology-brain-computer-interfaces.txt",
+   "alike": [
+    {
+     "title": "Principles of Neural Science",
+     "author": "Kandel et al.",
+     "year": "2021",
+     "publisher": "McGraw Hill",
+     "openlibrary": "https://openlibrary.org/search?q=Principles+of+Neural+Science+Kandel+et+al.",
+     "gutenberg": "https://www.gutenberg.org/ebooks/search/?query=Principles+of+Neural+Science+Kandel+et+al.",
+     "archive": "https://archive.org/search?query=Principles+of+Neural+Science+Kandel+et+al."
+    },
+    {
+     "title": "The Brain That Changes Itself",
+     "author": "Norman Doidge",
+     "year": "2007",
+     "publisher": "Viking",
+     "openlibrary": "https://openlibrary.org/search?q=The+Brain+That+Changes+Itself+Norman+Doidge",
+     "gutenberg": "https://www.gutenberg.org/ebooks/search/?query=The+Brain+That+Changes+Itself+Norman+Doidge",
+     "archive": "https://archive.org/search?query=The+Brain+That+Changes+Itself+Norman+Doidge"
+    }
+   ],
+   "kind": "Original Signature book",
+   "audio": "speechSynthesis chapter reader + txt"
+  },
+  {
+   "subject": "Technology: Solar and Wind",
+   "slug": "technology-solar-and-wind",
+   "group": "Technology",
+   "chapters": 12,
+   "words": 3076,
+   "url": "books/technology-solar-and-wind.html",
+   "txt": "books/technology-solar-and-wind.txt",
+   "alike": [
+    {
+     "title": "Sustainable Energy Without the Hot Air",
+     "author": "David MacKay",
+     "year": "2008",
+     "publisher": "UIT Cambridge",
+     "openlibrary": "https://openlibrary.org/search?q=Sustainable+Energy+Without+the+Hot+Air+David+MacKay",
+     "gutenberg": "https://www.gutenberg.org/ebooks/search/?query=Sustainable+Energy+Without+the+Hot+Air+David+MacKay",
+     "archive": "https://archive.org/search?query=Sustainable+Energy+Without+the+Hot+Air+David+MacKay"
+    },
+    {
+     "title": "Energy and Civilization",
+     "author": "Vaclav Smil",
+     "year": "2017",
+     "publisher": "MIT Press",
+     "openlibrary": "https://openlibrary.org/search?q=Energy+and+Civilization+Vaclav+Smil",
+     "gutenberg": "https://www.gutenberg.org/ebooks/search/?query=Energy+and+Civilization+Vaclav+Smil",
+     "archive": "https://archive.org/search?query=Energy+and+Civilization+Vaclav+Smil"
+    }
+   ],
+   "kind": "Original Signature book",
+   "audio": "speechSynthesis chapter reader + txt"
+  },
+  {
+   "subject": "Imagined Technology: Warp Drive",
+   "slug": "imagined-technology-warp-drive",
+   "group": "Imagined Technology",
+   "chapters": 12,
+   "words": 3080,
+   "url": "books/imagined-technology-warp-drive.html",
+   "txt": "books/imagined-technology-warp-drive.txt",
+   "alike": [
+    {
+     "title": "The Time Machine",
+     "author": "H.G. Wells",
+     "year": "1895",
+     "publisher": "public domain",
+     "openlibrary": "https://openlibrary.org/search?q=The+Time+Machine+H.G.+Wells",
+     "gutenberg": "https://www.gutenberg.org/ebooks/search/?query=The+Time+Machine+H.G.+Wells",
+     "archive": "https://archive.org/search?query=The+Time+Machine+H.G.+Wells"
+    },
+    {
+     "title": "Physics of the Impossible",
+     "author": "Michio Kaku",
+     "year": "2008",
+     "publisher": "Doubleday",
+     "openlibrary": "https://openlibrary.org/search?q=Physics+of+the+Impossible+Michio+Kaku",
+     "gutenberg": "https://www.gutenberg.org/ebooks/search/?query=Physics+of+the+Impossible+Michio+Kaku",
+     "archive": "https://archive.org/search?query=Physics+of+the+Impossible+Michio+Kaku"
+    }
+   ],
+   "kind": "Original Signature book",
+   "audio": "speechSynthesis chapter reader + txt"
+  },
+  {
+   "subject": "Imagined Technology: Matter Replicators",
+   "slug": "imagined-technology-matter-replicators",
+   "group": "Imagined Technology",
+   "chapters": 12,
+   "words": 3066,
+   "url": "books/imagined-technology-matter-replicators.html",
+   "txt": "books/imagined-technology-matter-replicators.txt",
+   "alike": [
+    {
+     "title": "Engines of Creation",
+     "author": "K. Eric Drexler",
+     "year": "1986",
+     "publisher": "Anchor",
+     "openlibrary": "https://openlibrary.org/search?q=Engines+of+Creation+K.+Eric+Drexler",
+     "gutenberg": "https://www.gutenberg.org/ebooks/search/?query=Engines+of+Creation+K.+Eric+Drexler",
+     "archive": "https://archive.org/search?query=Engines+of+Creation+K.+Eric+Drexler"
+    },
+    {
+     "title": "Star Trek companion guides",
+     "author": "various",
+     "year": "2016",
+     "publisher": "Simon and Schuster",
+     "openlibrary": "https://openlibrary.org/search?q=Star+Trek+companion+guides+various",
+     "gutenberg": "https://www.gutenberg.org/ebooks/search/?query=Star+Trek+companion+guides+various",
+     "archive": "https://archive.org/search?query=Star+Trek+companion+guides+various"
+    }
+   ],
+   "kind": "Original Signature book",
+   "audio": "speechSynthesis chapter reader + txt"
+  },
+  {
+   "subject": "Imagined Technology: Holodecks",
+   "slug": "imagined-technology-holodecks",
+   "group": "Imagined Technology",
+   "chapters": 12,
+   "words": 3032,
+   "url": "books/imagined-technology-holodecks.html",
+   "txt": "books/imagined-technology-holodecks.txt",
+   "alike": [
+    {
+     "title": "Ready Player One",
+     "author": "Ernest Cline",
+     "year": "2011",
+     "publisher": "Crown",
+     "openlibrary": "https://openlibrary.org/search?q=Ready+Player+One+Ernest+Cline",
+     "gutenberg": "https://www.gutenberg.org/ebooks/search/?query=Ready+Player+One+Ernest+Cline",
+     "archive": "https://archive.org/search?query=Ready+Player+One+Ernest+Cline"
+    },
+    {
+     "title": "The Metaverse",
+     "author": "Matthew Ball",
+     "year": "2022",
+     "publisher": "Liveright",
+     "openlibrary": "https://openlibrary.org/search?q=The+Metaverse+Matthew+Ball",
+     "gutenberg": "https://www.gutenberg.org/ebooks/search/?query=The+Metaverse+Matthew+Ball",
+     "archive": "https://archive.org/search?query=The+Metaverse+Matthew+Ball"
+    }
+   ],
+   "kind": "Original Signature book",
+   "audio": "speechSynthesis chapter reader + txt"
+  },
+  {
+   "subject": "Imagined Technology: Uploaded Minds",
+   "slug": "imagined-technology-uploaded-minds",
+   "group": "Imagined Technology",
+   "chapters": 12,
+   "words": 3081,
+   "url": "books/imagined-technology-uploaded-minds.html",
+   "txt": "books/imagined-technology-uploaded-minds.txt",
+   "alike": [
+    {
+     "title": "The Society of Mind",
+     "author": "Marvin Minsky",
+     "year": "1985",
+     "publisher": "Simon and Schuster",
+     "openlibrary": "https://openlibrary.org/search?q=The+Society+of+Mind+Marvin+Minsky",
+     "gutenberg": "https://www.gutenberg.org/ebooks/search/?query=The+Society+of+Mind+Marvin+Minsky",
+     "archive": "https://archive.org/search?query=The+Society+of+Mind+Marvin+Minsky"
+    },
+    {
+     "title": "Permutation City",
+     "author": "Greg Egan",
+     "year": "1994",
+     "publisher": "Millennium",
+     "openlibrary": "https://openlibrary.org/search?q=Permutation+City+Greg+Egan",
+     "gutenberg": "https://www.gutenberg.org/ebooks/search/?query=Permutation+City+Greg+Egan",
+     "archive": "https://archive.org/search?query=Permutation+City+Greg+Egan"
+    }
+   ],
+   "kind": "Original Signature book",
+   "audio": "speechSynthesis chapter reader + txt"
+  },
+  {
+   "subject": "Imagined Technology: Gravity Control",
+   "slug": "imagined-technology-gravity-control",
+   "group": "Imagined Technology",
+   "chapters": 12,
+   "words": 3074,
+   "url": "books/imagined-technology-gravity-control.html",
+   "txt": "books/imagined-technology-gravity-control.txt",
+   "alike": [
+    {
+     "title": "A Brief History of Time",
+     "author": "Stephen Hawking",
+     "year": "1988",
+     "publisher": "Bantam",
+     "openlibrary": "https://openlibrary.org/search?q=A+Brief+History+of+Time+Stephen+Hawking",
+     "gutenberg": "https://www.gutenberg.org/ebooks/search/?query=A+Brief+History+of+Time+Stephen+Hawking",
+     "archive": "https://archive.org/search?query=A+Brief+History+of+Time+Stephen+Hawking"
+    },
+    {
+     "title": "Physics of the Impossible",
+     "author": "Michio Kaku",
+     "year": "2008",
+     "publisher": "Doubleday",
+     "openlibrary": "https://openlibrary.org/search?q=Physics+of+the+Impossible+Michio+Kaku",
+     "gutenberg": "https://www.gutenberg.org/ebooks/search/?query=Physics+of+the+Impossible+Michio+Kaku",
+     "archive": "https://archive.org/search?query=Physics+of+the+Impossible+Michio+Kaku"
+    }
+   ],
+   "kind": "Original Signature book",
+   "audio": "speechSynthesis chapter reader + txt"
+  },
+  {
+   "subject": "Imagined Technology: Universal Translators",
+   "slug": "imagined-technology-universal-translators",
+   "group": "Imagined Technology",
+   "chapters": 12,
+   "words": 3068,
+   "url": "books/imagined-technology-universal-translators.html",
+   "txt": "books/imagined-technology-universal-translators.txt",
+   "alike": [
+    {
+     "title": "The Language Instinct",
+     "author": "Steven Pinker",
+     "year": "1994",
+     "publisher": "Morrow",
+     "openlibrary": "https://openlibrary.org/search?q=The+Language+Instinct+Steven+Pinker",
+     "gutenberg": "https://www.gutenberg.org/ebooks/search/?query=The+Language+Instinct+Steven+Pinker",
+     "archive": "https://archive.org/search?query=The+Language+Instinct+Steven+Pinker"
+    },
+    {
+     "title": "The Hitchhiker's Guide to the Galaxy",
+     "author": "Douglas Adams",
+     "year": "1979",
+     "publisher": "Pan Books",
+     "openlibrary": "https://openlibrary.org/search?q=The+Hitchhiker%27s+Guide+to+the+Galaxy+Douglas+Adams",
+     "gutenberg": "https://www.gutenberg.org/ebooks/search/?query=The+Hitchhiker%27s+Guide+to+the+Galaxy+Douglas+Adams",
+     "archive": "https://archive.org/search?query=The+Hitchhiker%27s+Guide+to+the+Galaxy+Douglas+Adams"
+    }
+   ],
+   "kind": "Original Signature book",
+   "audio": "speechSynthesis chapter reader + txt"
+  },
+  {
+   "subject": "Medical: Surgery",
+   "slug": "medical-surgery",
+   "group": "Medical",
+   "chapters": 12,
+   "words": 3076,
+   "url": "books/medical-surgery.html",
+   "txt": "books/medical-surgery.txt",
+   "alike": [
+    {
+     "title": "Gray's Anatomy",
+     "author": "Henry Gray",
+     "year": "1858",
+     "publisher": "John W. Parker",
+     "openlibrary": "https://openlibrary.org/search?q=Gray%27s+Anatomy+Henry+Gray",
+     "gutenberg": "https://www.gutenberg.org/ebooks/search/?query=Gray%27s+Anatomy+Henry+Gray",
+     "archive": "https://archive.org/search?query=Gray%27s+Anatomy+Henry+Gray"
+    },
+    {
+     "title": "Schwartz's Principles of Surgery",
+     "author": "editors",
+     "year": "2019",
+     "publisher": "McGraw Hill",
+     "openlibrary": "https://openlibrary.org/search?q=Schwartz%27s+Principles+of+Surgery+editors",
+     "gutenberg": "https://www.gutenberg.org/ebooks/search/?query=Schwartz%27s+Principles+of+Surgery+editors",
+     "archive": "https://archive.org/search?query=Schwartz%27s+Principles+of+Surgery+editors"
+    }
+   ],
+   "kind": "Original Signature book",
+   "audio": "speechSynthesis chapter reader + txt"
+  },
+  {
+   "subject": "Medical: Medication Classes",
+   "slug": "medical-medication-classes",
+   "group": "Medical",
+   "chapters": 12,
+   "words": 3109,
+   "url": "books/medical-medication-classes.html",
+   "txt": "books/medical-medication-classes.txt",
+   "alike": [
+    {
+     "title": "Goodman and Gilman's Pharmacology",
+     "author": "editors",
+     "year": "2023",
+     "publisher": "McGraw Hill",
+     "openlibrary": "https://openlibrary.org/search?q=Goodman+and+Gilman%27s+Pharmacology+editors",
+     "gutenberg": "https://www.gutenberg.org/ebooks/search/?query=Goodman+and+Gilman%27s+Pharmacology+editors",
+     "archive": "https://archive.org/search?query=Goodman+and+Gilman%27s+Pharmacology+editors"
+    },
+    {
+     "title": "FDA drug labels",
+     "author": "U.S. Food and Drug Administration",
+     "year": "2024",
+     "publisher": "official source fda.gov",
+     "openlibrary": "https://openlibrary.org/search?q=FDA+drug+labels+U.S.+Food+and+Drug+Administration",
+     "gutenberg": "https://www.gutenberg.org/ebooks/search/?query=FDA+drug+labels+U.S.+Food+and+Drug+Administration",
+     "archive": "https://archive.org/search?query=FDA+drug+labels+U.S.+Food+and+Drug+Administration"
+    }
+   ],
+   "kind": "Original Signature book",
+   "audio": "speechSynthesis chapter reader + txt"
+  },
+  {
+   "subject": "Medical: Holistic and Traditional Remedies",
+   "slug": "medical-holistic-and-traditional-remedies",
+   "group": "Medical",
+   "chapters": 12,
+   "words": 3162,
+   "url": "books/medical-holistic-and-traditional-remedies.html",
+   "txt": "books/medical-holistic-and-traditional-remedies.txt",
+   "alike": [
+    {
+     "title": "The Herbal Medicine-Maker's Handbook",
+     "author": "James Green",
+     "year": "2000",
+     "publisher": "Crossing Press",
+     "openlibrary": "https://openlibrary.org/search?q=The+Herbal+Medicine-Maker%27s+Handbook+James+Green",
+     "gutenberg": "https://www.gutenberg.org/ebooks/search/?query=The+Herbal+Medicine-Maker%27s+Handbook+James+Green",
+     "archive": "https://archive.org/search?query=The+Herbal+Medicine-Maker%27s+Handbook+James+Green"
+    },
+    {
+     "title": "NIH NCCIH guidance",
+     "author": "National Institutes of Health",
+     "year": "2024",
+     "publisher": "official source nccih.nih.gov",
+     "openlibrary": "https://openlibrary.org/search?q=NIH+NCCIH+guidance+National+Institutes+of+Health",
+     "gutenberg": "https://www.gutenberg.org/ebooks/search/?query=NIH+NCCIH+guidance+National+Institutes+of+Health",
+     "archive": "https://archive.org/search?query=NIH+NCCIH+guidance+National+Institutes+of+Health"
+    }
+   ],
+   "kind": "Original Signature book",
+   "audio": "speechSynthesis chapter reader + txt"
+  },
+  {
+   "subject": "Medical: Over-the-Counter Care",
+   "slug": "medical-over-the-counter-care",
+   "group": "Medical",
+   "chapters": 12,
+   "words": 3094,
+   "url": "books/medical-over-the-counter-care.html",
+   "txt": "books/medical-over-the-counter-care.txt",
+   "alike": [
+    {
+     "title": "FDA OTC guidance",
+     "author": "U.S. Food and Drug Administration",
+     "year": "2024",
+     "publisher": "official source fda.gov",
+     "openlibrary": "https://openlibrary.org/search?q=FDA+OTC+guidance+U.S.+Food+and+Drug+Administration",
+     "gutenberg": "https://www.gutenberg.org/ebooks/search/?query=FDA+OTC+guidance+U.S.+Food+and+Drug+Administration",
+     "archive": "https://archive.org/search?query=FDA+OTC+guidance+U.S.+Food+and+Drug+Administration"
+    },
+    {
+     "title": "Merck Manual consumer edition",
+     "author": "editors",
+     "year": "2024",
+     "publisher": "Merck",
+     "openlibrary": "https://openlibrary.org/search?q=Merck+Manual+consumer+edition+editors",
+     "gutenberg": "https://www.gutenberg.org/ebooks/search/?query=Merck+Manual+consumer+edition+editors",
+     "archive": "https://archive.org/search?query=Merck+Manual+consumer+edition+editors"
+    }
+   ],
+   "kind": "Original Signature book",
+   "audio": "speechSynthesis chapter reader + txt"
+  },
+  {
+   "subject": "Medical: Heart and Circulation Sickness",
+   "slug": "medical-heart-and-circulation-sickness",
+   "group": "Medical",
+   "chapters": 12,
+   "words": 3143,
+   "url": "books/medical-heart-and-circulation-sickness.html",
+   "txt": "books/medical-heart-and-circulation-sickness.txt",
+   "alike": [
+    {
+     "title": "Braunwald's Heart Disease",
+     "author": "editors",
+     "year": "2022",
+     "publisher": "Elsevier",
+     "openlibrary": "https://openlibrary.org/search?q=Braunwald%27s+Heart+Disease+editors",
+     "gutenberg": "https://www.gutenberg.org/ebooks/search/?query=Braunwald%27s+Heart+Disease+editors",
+     "archive": "https://archive.org/search?query=Braunwald%27s+Heart+Disease+editors"
+    },
+    {
+     "title": "WHO cardiovascular fact sheets",
+     "author": "World Health Organization",
+     "year": "2024",
+     "publisher": "official source who.int",
+     "openlibrary": "https://openlibrary.org/search?q=WHO+cardiovascular+fact+sheets+World+Health+Organization",
+     "gutenberg": "https://www.gutenberg.org/ebooks/search/?query=WHO+cardiovascular+fact+sheets+World+Health+Organization",
+     "archive": "https://archive.org/search?query=WHO+cardiovascular+fact+sheets+World+Health+Organization"
+    }
+   ],
+   "kind": "Original Signature book",
+   "audio": "speechSynthesis chapter reader + txt"
+  },
+  {
+   "subject": "Medical: Brain and Nerve Sickness",
+   "slug": "medical-brain-and-nerve-sickness",
+   "group": "Medical",
+   "chapters": 12,
+   "words": 3140,
+   "url": "books/medical-brain-and-nerve-sickness.html",
+   "txt": "books/medical-brain-and-nerve-sickness.txt",
+   "alike": [
+    {
+     "title": "Principles of Neural Science",
+     "author": "Kandel et al.",
+     "year": "2021",
+     "publisher": "McGraw Hill",
+     "openlibrary": "https://openlibrary.org/search?q=Principles+of+Neural+Science+Kandel+et+al.",
+     "gutenberg": "https://www.gutenberg.org/ebooks/search/?query=Principles+of+Neural+Science+Kandel+et+al.",
+     "archive": "https://archive.org/search?query=Principles+of+Neural+Science+Kandel+et+al."
+    },
+    {
+     "title": "NIH neurological disorders",
+     "author": "National Institutes of Health",
+     "year": "2024",
+     "publisher": "official source nih.gov",
+     "openlibrary": "https://openlibrary.org/search?q=NIH+neurological+disorders+National+Institutes+of+Health",
+     "gutenberg": "https://www.gutenberg.org/ebooks/search/?query=NIH+neurological+disorders+National+Institutes+of+Health",
+     "archive": "https://archive.org/search?query=NIH+neurological+disorders+National+Institutes+of+Health"
+    }
+   ],
+   "kind": "Original Signature book",
+   "audio": "speechSynthesis chapter reader + txt"
+  },
+  {
+   "subject": "Medical: Cancer and Proposed Cures",
+   "slug": "medical-cancer-and-proposed-cures",
+   "group": "Medical",
+   "chapters": 12,
+   "words": 3152,
+   "url": "books/medical-cancer-and-proposed-cures.html",
+   "txt": "books/medical-cancer-and-proposed-cures.txt",
+   "alike": [
+    {
+     "title": "The Emperor of All Maladies",
+     "author": "Siddhartha Mukherjee",
+     "year": "2010",
+     "publisher": "Scribner",
+     "openlibrary": "https://openlibrary.org/search?q=The+Emperor+of+All+Maladies+Siddhartha+Mukherjee",
+     "gutenberg": "https://www.gutenberg.org/ebooks/search/?query=The+Emperor+of+All+Maladies+Siddhartha+Mukherjee",
+     "archive": "https://archive.org/search?query=The+Emperor+of+All+Maladies+Siddhartha+Mukherjee"
+    },
+    {
+     "title": "National Cancer Institute guidance",
+     "author": "NCI",
+     "year": "2024",
+     "publisher": "official source cancer.gov",
+     "openlibrary": "https://openlibrary.org/search?q=National+Cancer+Institute+guidance+NCI",
+     "gutenberg": "https://www.gutenberg.org/ebooks/search/?query=National+Cancer+Institute+guidance+NCI",
+     "archive": "https://archive.org/search?query=National+Cancer+Institute+guidance+NCI"
+    }
+   ],
+   "kind": "Original Signature book",
+   "audio": "speechSynthesis chapter reader + txt"
+  },
+  {
+   "subject": "Medical: Infection and Immunity",
+   "slug": "medical-infection-and-immunity",
+   "group": "Medical",
+   "chapters": 12,
+   "words": 3106,
+   "url": "books/medical-infection-and-immunity.html",
+   "txt": "books/medical-infection-and-immunity.txt",
+   "alike": [
+    {
+     "title": "Microbiology textbooks",
+     "author": "editors",
+     "year": "2021",
+     "publisher": "OpenStax",
+     "openlibrary": "https://openlibrary.org/search?q=Microbiology+textbooks+editors",
+     "gutenberg": "https://www.gutenberg.org/ebooks/search/?query=Microbiology+textbooks+editors",
+     "archive": "https://archive.org/search?query=Microbiology+textbooks+editors"
+    },
+    {
+     "title": "WHO infectious disease fact sheets",
+     "author": "World Health Organization",
+     "year": "2024",
+     "publisher": "official source who.int",
+     "openlibrary": "https://openlibrary.org/search?q=WHO+infectious+disease+fact+sheets+World+Health+Organization",
+     "gutenberg": "https://www.gutenberg.org/ebooks/search/?query=WHO+infectious+disease+fact+sheets+World+Health+Organization",
+     "archive": "https://archive.org/search?query=WHO+infectious+disease+fact+sheets+World+Health+Organization"
+    }
+   ],
+   "kind": "Original Signature book",
+   "audio": "speechSynthesis chapter reader + txt"
+  },
+  {
+   "subject": "Medical: Bones Joints and Pain",
+   "slug": "medical-bones-joints-and-pain",
+   "group": "Medical",
+   "chapters": 12,
+   "words": 3136,
+   "url": "books/medical-bones-joints-and-pain.html",
+   "txt": "books/medical-bones-joints-and-pain.txt",
+   "alike": [
+    {
+     "title": "Gray's Anatomy",
+     "author": "Henry Gray",
+     "year": "1858",
+     "publisher": "John W. Parker",
+     "openlibrary": "https://openlibrary.org/search?q=Gray%27s+Anatomy+Henry+Gray",
+     "gutenberg": "https://www.gutenberg.org/ebooks/search/?query=Gray%27s+Anatomy+Henry+Gray",
+     "archive": "https://archive.org/search?query=Gray%27s+Anatomy+Henry+Gray"
+    },
+    {
+     "title": "AAOS patient guidance",
+     "author": "American Academy of Orthopaedic Surgeons",
+     "year": "2024",
+     "publisher": "orthoinfo.aaos.org",
+     "openlibrary": "https://openlibrary.org/search?q=AAOS+patient+guidance+American+Academy+of+Orthopaedic+Surgeons",
+     "gutenberg": "https://www.gutenberg.org/ebooks/search/?query=AAOS+patient+guidance+American+Academy+of+Orthopaedic+Surgeons",
+     "archive": "https://archive.org/search?query=AAOS+patient+guidance+American+Academy+of+Orthopaedic+Surgeons"
+    }
+   ],
+   "kind": "Original Signature book",
+   "audio": "speechSynthesis chapter reader + txt"
+  },
+  {
+   "subject": "Medical: Children and Pregnancy Health",
+   "slug": "medical-children-and-pregnancy-health",
+   "group": "Medical",
+   "chapters": 12,
+   "words": 3154,
+   "url": "books/medical-children-and-pregnancy-health.html",
+   "txt": "books/medical-children-and-pregnancy-health.txt",
+   "alike": [
+    {
+     "title": "Nelson Textbook of Pediatrics",
+     "author": "editors",
+     "year": "2024",
+     "publisher": "Elsevier",
+     "openlibrary": "https://openlibrary.org/search?q=Nelson+Textbook+of+Pediatrics+editors",
+     "gutenberg": "https://www.gutenberg.org/ebooks/search/?query=Nelson+Textbook+of+Pediatrics+editors",
+     "archive": "https://archive.org/search?query=Nelson+Textbook+of+Pediatrics+editors"
+    },
+    {
+     "title": "CDC maternal child health",
+     "author": "Centers for Disease Control",
+     "year": "2024",
+     "publisher": "official source cdc.gov",
+     "openlibrary": "https://openlibrary.org/search?q=CDC+maternal+child+health+Centers+for+Disease+Control",
+     "gutenberg": "https://www.gutenberg.org/ebooks/search/?query=CDC+maternal+child+health+Centers+for+Disease+Control",
+     "archive": "https://archive.org/search?query=CDC+maternal+child+health+Centers+for+Disease+Control"
+    }
+   ],
+   "kind": "Original Signature book",
+   "audio": "speechSynthesis chapter reader + txt"
+  },
+  {
+   "subject": "Law: Constitutions of the World",
+   "slug": "law-constitutions-of-the-world",
+   "group": "Law Global",
+   "chapters": 12,
+   "words": 3167,
+   "url": "books/law-constitutions-of-the-world.html",
+   "txt": "books/law-constitutions-of-the-world.txt",
+   "alike": [
+    {
+     "title": "The Federalist Papers",
+     "author": "Hamilton Madison Jay",
+     "year": "1788",
+     "publisher": "public domain",
+     "openlibrary": "https://openlibrary.org/search?q=The+Federalist+Papers+Hamilton+Madison+Jay",
+     "gutenberg": "https://www.gutenberg.org/ebooks/search/?query=The+Federalist+Papers+Hamilton+Madison+Jay",
+     "archive": "https://archive.org/search?query=The+Federalist+Papers+Hamilton+Madison+Jay"
+    },
+    {
+     "title": "Constitute Project texts",
+     "author": "comparative constitutions",
+     "year": "2024",
+     "publisher": "constituteproject.org",
+     "openlibrary": "https://openlibrary.org/search?q=Constitute+Project+texts+comparative+constitutions",
+     "gutenberg": "https://www.gutenberg.org/ebooks/search/?query=Constitute+Project+texts+comparative+constitutions",
+     "archive": "https://archive.org/search?query=Constitute+Project+texts+comparative+constitutions"
+    }
+   ],
+   "kind": "Original Signature book",
+   "audio": "speechSynthesis chapter reader + txt"
+  },
+  {
+   "subject": "Law: Ancient Codes",
+   "slug": "law-ancient-codes",
+   "group": "Law Global",
+   "chapters": 12,
+   "words": 3072,
+   "url": "books/law-ancient-codes.html",
+   "txt": "books/law-ancient-codes.txt",
+   "alike": [
+    {
+     "title": "The Code of Hammurabi",
+     "author": "ancient Babylon",
+     "year": "c.1750 BCE",
+     "publisher": "public domain translations",
+     "openlibrary": "https://openlibrary.org/search?q=The+Code+of+Hammurabi+ancient+Babylon",
+     "gutenberg": "https://www.gutenberg.org/ebooks/search/?query=The+Code+of+Hammurabi+ancient+Babylon",
+     "archive": "https://archive.org/search?query=The+Code+of+Hammurabi+ancient+Babylon"
+    },
+    {
+     "title": "The Twelve Tables",
+     "author": "ancient Rome",
+     "year": "c.450 BCE",
+     "publisher": "public domain translations",
+     "openlibrary": "https://openlibrary.org/search?q=The+Twelve+Tables+ancient+Rome",
+     "gutenberg": "https://www.gutenberg.org/ebooks/search/?query=The+Twelve+Tables+ancient+Rome",
+     "archive": "https://archive.org/search?query=The+Twelve+Tables+ancient+Rome"
+    }
+   ],
+   "kind": "Original Signature book",
+   "audio": "speechSynthesis chapter reader + txt"
+  },
+  {
+   "subject": "Law: United States Statutes",
+   "slug": "law-united-states-statutes",
+   "group": "Law Global",
+   "chapters": 12,
+   "words": 3125,
+   "url": "books/law-united-states-statutes.html",
+   "txt": "books/law-united-states-statutes.txt",
+   "alike": [
+    {
+     "title": "United States Code",
+     "author": "U.S. Congress",
+     "year": "2024",
+     "publisher": "official source uscode.house.gov",
+     "openlibrary": "https://openlibrary.org/search?q=United+States+Code+U.S.+Congress",
+     "gutenberg": "https://www.gutenberg.org/ebooks/search/?query=United+States+Code+U.S.+Congress",
+     "archive": "https://archive.org/search?query=United+States+Code+U.S.+Congress"
+    },
+    {
+     "title": "Commentaries on the Laws of England",
+     "author": "William Blackstone",
+     "year": "1765",
+     "publisher": "public domain",
+     "openlibrary": "https://openlibrary.org/search?q=Commentaries+on+the+Laws+of+England+William+Blackstone",
+     "gutenberg": "https://www.gutenberg.org/ebooks/search/?query=Commentaries+on+the+Laws+of+England+William+Blackstone",
+     "archive": "https://archive.org/search?query=Commentaries+on+the+Laws+of+England+William+Blackstone"
+    }
+   ],
+   "kind": "Original Signature book",
+   "audio": "speechSynthesis chapter reader + txt"
+  },
+  {
+   "subject": "Law: Criminal Law Global",
+   "slug": "law-criminal-law-global",
+   "group": "Law Global",
+   "chapters": 12,
+   "words": 3094,
+   "url": "books/law-criminal-law-global.html",
+   "txt": "books/law-criminal-law-global.txt",
+   "alike": [
+    {
+     "title": "The Common Law",
+     "author": "Oliver Wendell Holmes Jr.",
+     "year": "1881",
+     "publisher": "Little Brown",
+     "openlibrary": "https://openlibrary.org/search?q=The+Common+Law+Oliver+Wendell+Holmes+Jr.",
+     "gutenberg": "https://www.gutenberg.org/ebooks/search/?query=The+Common+Law+Oliver+Wendell+Holmes+Jr.",
+     "archive": "https://archive.org/search?query=The+Common+Law+Oliver+Wendell+Holmes+Jr."
+    },
+    {
+     "title": "Model Penal Code",
+     "author": "American Law Institute",
+     "year": "1962",
+     "publisher": "American Law Institute",
+     "openlibrary": "https://openlibrary.org/search?q=Model+Penal+Code+American+Law+Institute",
+     "gutenberg": "https://www.gutenberg.org/ebooks/search/?query=Model+Penal+Code+American+Law+Institute",
+     "archive": "https://archive.org/search?query=Model+Penal+Code+American+Law+Institute"
+    }
+   ],
+   "kind": "Original Signature book",
+   "audio": "speechSynthesis chapter reader + txt"
+  },
+  {
+   "subject": "Law: Civil Law and Contracts",
+   "slug": "law-civil-law-and-contracts",
+   "group": "Law Global",
+   "chapters": 12,
+   "words": 3110,
+   "url": "books/law-civil-law-and-contracts.html",
+   "txt": "books/law-civil-law-and-contracts.txt",
+   "alike": [
+    {
+     "title": "Contract law treatises",
+     "author": "various",
+     "year": "2020",
+     "publisher": "law publishers",
+     "openlibrary": "https://openlibrary.org/search?q=Contract+law+treatises+various",
+     "gutenberg": "https://www.gutenberg.org/ebooks/search/?query=Contract+law+treatises+various",
+     "archive": "https://archive.org/search?query=Contract+law+treatises+various"
+    },
+    {
+     "title": "Uniform Commercial Code",
+     "author": "ALI and ULC",
+     "year": "2024",
+     "publisher": "uniformlaws.org",
+     "openlibrary": "https://openlibrary.org/search?q=Uniform+Commercial+Code+ALI+and+ULC",
+     "gutenberg": "https://www.gutenberg.org/ebooks/search/?query=Uniform+Commercial+Code+ALI+and+ULC",
+     "archive": "https://archive.org/search?query=Uniform+Commercial+Code+ALI+and+ULC"
+    }
+   ],
+   "kind": "Original Signature book",
+   "audio": "speechSynthesis chapter reader + txt"
+  },
+  {
+   "subject": "Law: Family and Housing Law",
+   "slug": "law-family-and-housing-law",
+   "group": "Law Global",
+   "chapters": 12,
+   "words": 3135,
+   "url": "books/law-family-and-housing-law.html",
+   "txt": "books/law-family-and-housing-law.txt",
+   "alike": [
+    {
+     "title": "Landlord tenant guides",
+     "author": "state courts",
+     "year": "2024",
+     "publisher": "official court sources",
+     "openlibrary": "https://openlibrary.org/search?q=Landlord+tenant+guides+state+courts",
+     "gutenberg": "https://www.gutenberg.org/ebooks/search/?query=Landlord+tenant+guides+state+courts",
+     "archive": "https://archive.org/search?query=Landlord+tenant+guides+state+courts"
+    },
+    {
+     "title": "Family law treatises",
+     "author": "various",
+     "year": "2020",
+     "publisher": "law publishers",
+     "openlibrary": "https://openlibrary.org/search?q=Family+law+treatises+various",
+     "gutenberg": "https://www.gutenberg.org/ebooks/search/?query=Family+law+treatises+various",
+     "archive": "https://archive.org/search?query=Family+law+treatises+various"
+    }
+   ],
+   "kind": "Original Signature book",
+   "audio": "speechSynthesis chapter reader + txt"
+  },
+  {
+   "subject": "Law: International Law and Treaties",
+   "slug": "law-international-law-and-treaties",
+   "group": "Law Global",
+   "chapters": 12,
+   "words": 3123,
+   "url": "books/law-international-law-and-treaties.html",
+   "txt": "books/law-international-law-and-treaties.txt",
+   "alike": [
+    {
+     "title": "The Law of Nations",
+     "author": "Emer de Vattel",
+     "year": "1758",
+     "publisher": "public domain translations",
+     "openlibrary": "https://openlibrary.org/search?q=The+Law+of+Nations+Emer+de+Vattel",
+     "gutenberg": "https://www.gutenberg.org/ebooks/search/?query=The+Law+of+Nations+Emer+de+Vattel",
+     "archive": "https://archive.org/search?query=The+Law+of+Nations+Emer+de+Vattel"
+    },
+    {
+     "title": "UN Charter",
+     "author": "United Nations",
+     "year": "1945",
+     "publisher": "official source un.org",
+     "openlibrary": "https://openlibrary.org/search?q=UN+Charter+United+Nations",
+     "gutenberg": "https://www.gutenberg.org/ebooks/search/?query=UN+Charter+United+Nations",
+     "archive": "https://archive.org/search?query=UN+Charter+United+Nations"
+    }
+   ],
+   "kind": "Original Signature book",
+   "audio": "speechSynthesis chapter reader + txt"
+  },
+  {
+   "subject": "Law: Future Proposed Laws",
+   "slug": "law-future-proposed-laws",
+   "group": "Law Global",
+   "chapters": 12,
+   "words": 3103,
+   "url": "books/law-future-proposed-laws.html",
+   "txt": "books/law-future-proposed-laws.txt",
+   "alike": [
+    {
+     "title": "AI governance papers",
+     "author": "various",
+     "year": "2024",
+     "publisher": "public journals",
+     "openlibrary": "https://openlibrary.org/search?q=AI+governance+papers+various",
+     "gutenberg": "https://www.gutenberg.org/ebooks/search/?query=AI+governance+papers+various",
+     "archive": "https://archive.org/search?query=AI+governance+papers+various"
+    },
+    {
+     "title": "Space law treatises",
+     "author": "various",
+     "year": "2020",
+     "publisher": "law publishers",
+     "openlibrary": "https://openlibrary.org/search?q=Space+law+treatises+various",
+     "gutenberg": "https://www.gutenberg.org/ebooks/search/?query=Space+law+treatises+various",
+     "archive": "https://archive.org/search?query=Space+law+treatises+various"
+    }
+   ],
+   "kind": "Original Signature book",
+   "audio": "speechSynthesis chapter reader + txt"
+  },
+  {
+   "subject": "Law: Landmark Precedents United States",
+   "slug": "law-landmark-precedents-united-states",
+   "group": "Law Global",
+   "chapters": 12,
+   "words": 3156,
+   "url": "books/law-landmark-precedents-united-states.html",
+   "txt": "books/law-landmark-precedents-united-states.txt",
+   "alike": [
+    {
+     "title": "Marbury v Madison opinion",
+     "author": "U.S. Supreme Court",
+     "year": "1803",
+     "publisher": "official source supremecourt.gov",
+     "openlibrary": "https://openlibrary.org/search?q=Marbury+v+Madison+opinion+U.S.+Supreme+Court",
+     "gutenberg": "https://www.gutenberg.org/ebooks/search/?query=Marbury+v+Madison+opinion+U.S.+Supreme+Court",
+     "archive": "https://archive.org/search?query=Marbury+v+Madison+opinion+U.S.+Supreme+Court"
+    },
+    {
+     "title": "Brown v Board opinion",
+     "author": "U.S. Supreme Court",
+     "year": "1954",
+     "publisher": "official source supremecourt.gov",
+     "openlibrary": "https://openlibrary.org/search?q=Brown+v+Board+opinion+U.S.+Supreme+Court",
+     "gutenberg": "https://www.gutenberg.org/ebooks/search/?query=Brown+v+Board+opinion+U.S.+Supreme+Court",
+     "archive": "https://archive.org/search?query=Brown+v+Board+opinion+U.S.+Supreme+Court"
+    }
+   ],
+   "kind": "Original Signature book",
+   "audio": "speechSynthesis chapter reader + txt"
+  },
+  {
+   "subject": "Law: Precedents by Area",
+   "slug": "law-precedents-by-area",
+   "group": "Law Global",
+   "chapters": 12,
+   "words": 3085,
+   "url": "books/law-precedents-by-area.html",
+   "txt": "books/law-precedents-by-area.txt",
+   "alike": [
+    {
+     "title": "The Common Law",
+     "author": "Oliver Wendell Holmes Jr.",
+     "year": "1881",
+     "publisher": "Little Brown",
+     "openlibrary": "https://openlibrary.org/search?q=The+Common+Law+Oliver+Wendell+Holmes+Jr.",
+     "gutenberg": "https://www.gutenberg.org/ebooks/search/?query=The+Common+Law+Oliver+Wendell+Holmes+Jr.",
+     "archive": "https://archive.org/search?query=The+Common+Law+Oliver+Wendell+Holmes+Jr."
+    },
+    {
+     "title": "Court opinions database",
+     "author": "various courts",
+     "year": "2024",
+     "publisher": "official court sources",
+     "openlibrary": "https://openlibrary.org/search?q=Court+opinions+database+various+courts",
+     "gutenberg": "https://www.gutenberg.org/ebooks/search/?query=Court+opinions+database+various+courts",
+     "archive": "https://archive.org/search?query=Court+opinions+database+various+courts"
+    }
+   ],
+   "kind": "Original Signature book",
+   "audio": "speechSynthesis chapter reader + txt"
+  },
+  {
+   "subject": "Law: Precedents Global and Ancient",
+   "slug": "law-precedents-global-and-ancient",
+   "group": "Law Global",
+   "chapters": 12,
+   "words": 3148,
+   "url": "books/law-precedents-global-and-ancient.html",
+   "txt": "books/law-precedents-global-and-ancient.txt",
+   "alike": [
+    {
+     "title": "Commentaries on the Laws of England",
+     "author": "William Blackstone",
+     "year": "1765",
+     "publisher": "public domain",
+     "openlibrary": "https://openlibrary.org/search?q=Commentaries+on+the+Laws+of+England+William+Blackstone",
+     "gutenberg": "https://www.gutenberg.org/ebooks/search/?query=Commentaries+on+the+Laws+of+England+William+Blackstone",
+     "archive": "https://archive.org/search?query=Commentaries+on+the+Laws+of+England+William+Blackstone"
+    },
+    {
+     "title": "Institutes of Justinian",
+     "author": "Byzantine Empire",
+     "year": "533 CE",
+     "publisher": "public domain translations",
+     "openlibrary": "https://openlibrary.org/search?q=Institutes+of+Justinian+Byzantine+Empire",
+     "gutenberg": "https://www.gutenberg.org/ebooks/search/?query=Institutes+of+Justinian+Byzantine+Empire",
+     "archive": "https://archive.org/search?query=Institutes+of+Justinian+Byzantine+Empire"
+    }
+   ],
+   "kind": "Original Signature book",
+   "audio": "speechSynthesis chapter reader + txt"
+  },
+  {
+   "subject": "Law: Overruled and Distinguished Cases",
+   "slug": "law-overruled-and-distinguished-cases",
+   "group": "Law Global",
+   "chapters": 12,
+   "words": 3131,
+   "url": "books/law-overruled-and-distinguished-cases.html",
+   "txt": "books/law-overruled-and-distinguished-cases.txt",
+   "alike": [
+    {
+     "title": "Plessy and Brown opinions",
+     "author": "U.S. Supreme Court",
+     "year": "1896 and 1954",
+     "publisher": "official source supremecourt.gov",
+     "openlibrary": "https://openlibrary.org/search?q=Plessy+and+Brown+opinions+U.S.+Supreme+Court",
+     "gutenberg": "https://www.gutenberg.org/ebooks/search/?query=Plessy+and+Brown+opinions+U.S.+Supreme+Court",
+     "archive": "https://archive.org/search?query=Plessy+and+Brown+opinions+U.S.+Supreme+Court"
+    },
+    {
+     "title": "Stare decisis scholarship",
+     "author": "various",
+     "year": "2020",
+     "publisher": "law reviews",
+     "openlibrary": "https://openlibrary.org/search?q=Stare+decisis+scholarship+various",
+     "gutenberg": "https://www.gutenberg.org/ebooks/search/?query=Stare+decisis+scholarship+various",
+     "archive": "https://archive.org/search?query=Stare+decisis+scholarship+various"
+    }
+   ],
+   "kind": "Original Signature book",
+   "audio": "speechSynthesis chapter reader + txt"
+  }
+ ],
+ "rule": "Stored vs generated vs referenced labeled. Public-domain remakes link source; copyrighted remakes are original companions only, no reproduced text. Every book >=12 chapters, audio reader + txt copy.",
+ "seed": "Seed v1",
+ "checksum": "deb6c7cb189215bf79818c0db1dcb8a0b3d9b0c2430f523ecd456b6279362bc3"
+}

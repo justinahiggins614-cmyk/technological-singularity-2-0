@@ -1,12 +1,12 @@
 {
- "name": "Brain data — generated from registries, weekly refresh source",
+ "name": "Brain data \u2014 generated from registries, weekly refresh source",
  "generated": "2026-12-28",
  "author": "Anonymous of Peace",
  "counts": {
-  "capabilities": 889,
-  "section_databases": 31,
+  "capabilities": 892,
+  "section_databases": 33,
   "per_service_databases": 1908,
-  "total_databases": 1939,
+  "total_databases": 1941,
   "jobs": 1860,
   "agents": 48,
   "links": 4577377,
@@ -14,7 +14,7 @@
   "profession_elfs": 72,
   "upgrades": 220,
   "upgrade_fields": 22,
-  "checksum": "29/29",
+  "checksum": "30/30",
   "brain_research_records": 17,
   "lessons": 248,
   "cool_programs": 220,
@@ -98,7 +98,11 @@
  "recent_activity": [
   {
    "date": "2026-12-28",
-   "what": "Backups + Checker Fleet live original+2.0+accessible+apps, database pairs+DB AI, registry 889, checksum 29/29, databases 1939; percent show-work + 856/881 + jobs 1858/1860 MEDs fixed. Honest: full restore/physical offline/export backend/cloud NOT deployed."
+   "what": "Signature Library live: 79 stored books 77 fields + Whole System + Trajectory, 12 chapters audio, 70,224 generated mix-kind, registry 892 checksum 30/30 databases 1941"
+  },
+  {
+   "date": "2026-12-28",
+   "what": "Backups + Checker Fleet live original+2.0+accessible+apps, database pairs+DB AI, registry 892, checksum 30/30, databases 1941; percent show-work + 856/881 + jobs 1858/1860 MEDs fixed. Honest: full restore/physical offline/export backend/cloud NOT deployed."
   },
   {
    "date": "2026-12-28",

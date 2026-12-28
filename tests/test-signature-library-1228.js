@@ -1,0 +1,15 @@
+const fs=require('fs'),path=require('path');let p=0,f=0;const ok=(c,n)=>{c?p++:(f++,console.log('FAIL',n))};
+const root=path.join(__dirname,'..');const db=JSON.parse(fs.readFileSync(path.join(root,'library/library.json'),'utf8'));
+ok(db.stored_books===131&&db.fields===129,'131 stored 129 fields');
+ok(db.books.every(b=>b.chapters>=12),'all >=12 chapters');
+ok(db.books.every(b=>fs.existsSync(path.join(root,'library',b.txt))&&fs.existsSync(path.join(root,'library',b.url))),'txt+html each');
+ok(db.books.every(b=>b.alike.length>=2&&b.alike.every(a=>a.openlibrary.startsWith('https://openlibrary.org/'))),'alike links each');
+const idx=fs.readFileSync(path.join(root,'library/index.html'),'utf8');
+ok(/Mix generator/.test(idx)&&/214,656/.test(idx)&&/Reading calculator/.test(idx),'generator+calculator');
+const book=fs.readFileSync(path.join(root,'library/books/plumbing.html'),'utf8');
+ok(/speechSynthesis/.test(book)&&/own AI/.test(book)&&/askBook/.test(book)&&/expandBook/.test(book),'audio+book AI+generator');
+ok(fs.existsSync(path.join(root,'library/original.html'))&&fs.existsSync(path.join(root,'library/accessible.txt')),'original+accessible');
+const cap=JSON.parse(fs.readFileSync(path.join(root,'capabilities/capabilities.json'),'utf8'));
+ok(cap.capabilities.some(c=>c.id==='signature-library'),'registry patched');
+const A=require(path.join(root,'abilities.js'));ok(A.intent('recommend a book about plumbing')==='library','router library intent');
+console.log('signature-library: '+p+' pass, '+f+' fail');process.exit(f?1:0);
