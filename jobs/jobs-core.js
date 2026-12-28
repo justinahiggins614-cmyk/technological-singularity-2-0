@@ -1007,6 +1007,99 @@
       warrantyDays:warrantyDays, warrantyEnd:warrantyEnd, flags:flags,
       text:L.join('\n') };
   }
+  /* Hourly 2026-12-28 11:12: aftercare planner. Job tracker (10:12)
+     ends at done + warranty end date; this closes the lifecycle:
+     is the warranty still active, when is maintenance next due,
+     what service history/cost so far, and a warranty-claim packet
+     if something failed. User dates/numbers only, on-device; no
+     coverage, law or deadline claim is invented — the warranty
+     paper and manual win — and nothing is sent or filed here. */
+  function planAftercare(job, input){
+    input=input||{};
+    function addDays(d,n){ return new Date(d.getTime()+n*86400000); }
+    function iso(d){ return d?d.toISOString().slice(0,10):null; }
+    var done=isoDate(input.completionDate);
+    var today=isoDate(input.today);
+    var warrantyDays=Math.round(qnum(input.warrantyDays,36500));
+    var warrantyEnd=(done&&warrantyDays>0)?addDays(done,warrantyDays):null;
+    var daysLeft=(warrantyEnd&&today)?Math.round((warrantyEnd-today)/86400000):null;
+    var warrantyStatus=!warrantyEnd?'unknown':(daysLeft==null?'dated':(daysLeft>=0?'active':'expired'));
+    var intervalDays=Math.round(qnum(input.intervalDays,3650));
+    var lastService=isoDate(input.lastServiceDate)||done;
+    var nextDue=(lastService&&intervalDays>0)?addDays(lastService,intervalDays):null;
+    var schedule=[];
+    if(nextDue){ for(var i=0;i<6;i++) schedule.push(iso(addDays(nextDue,i*intervalDays))); }
+    var daysOverdue=(nextDue&&today&&nextDue<today)?Math.round((today-nextDue)/86400000):0;
+    var tasks=(Array.isArray(input.tasks)?input.tasks:[]).slice(0,8)
+      .map(function(t){ return clip(t&&typeof t==='object'?t.label:t,100); })
+      .filter(function(t){ return t.trim(); });
+    var genericTasks=!tasks.length;
+    if(genericTasks) tasks=['Inspect for wear, damage, leaks or loose parts',
+      'Clean / clear filters, vents, drains or moving parts as the manual says',
+      'Test it working through its normal cycle; note anything odd',
+      'Check fasteners, seals and safety devices; replace worn consumables',
+      'Write the date + what you did in the service history below'];
+    var history=(Array.isArray(input.history)?input.history:[]).slice(0,24)
+      .map(function(h){ h=h||{}; return { date:iso(isoDate(h.date)),
+        label:clip(h.label,80), cost:qnum(h.cost) }; })
+      .filter(function(h){ return h.date||h.label||h.cost>0; });
+    var historyCost=num(history.reduce(function(a,h){return a+h.cost;},0));
+    var issue=clip(input.issue,300);
+    var noticed=isoDate(input.noticedDate);
+    var ev=input.evidence||{};
+    var evidence={ photos:!!ev.photos, receipts:!!ev.receipts,
+      warrantyPaper:!!ev.warrantyPaper, contract:!!ev.contract };
+    var evidenceDone=Object.keys(evidence).filter(function(k){return evidence[k];}).length;
+    var flags=[];
+    if(!done) flags.push('no completion date entered — warranty and maintenance dates need the finish/install date');
+    if(done&&warrantyDays<=0) flags.push('warranty length unknown — ask what is covered, for how long, and get it in writing');
+    if(warrantyStatus==='expired') flags.push('warranty ended '+iso(warrantyEnd)+' ('+(-daysLeft)+' days ago, by your dates) — a claim may still be worth asking about, but coverage is not promised here');
+    if(warrantyStatus==='active'&&daysLeft<=30) flags.push('warranty ends in '+daysLeft+' days ('+iso(warrantyEnd)+') — report any problem in writing before it ends');
+    if(!intervalDays) flags.push('no maintenance interval entered — check the manual/warranty paper; skipped maintenance can void some warranties');
+    if(daysOverdue>0) flags.push('maintenance overdue by '+daysOverdue+' days (was due '+iso(nextDue)+') — do the checklist below or book service');
+    if(issue&&noticed&&warrantyEnd&&noticed>warrantyEnd) flags.push('issue noticed '+iso(noticed)+', after warranty end '+iso(warrantyEnd)+' — keep proof of when it started; coverage is the warrantor call, not promised here');
+    if(issue&&evidenceDone<4) flags.push('claim packet evidence '+evidenceDone+'/4 — gather the missing items below before contacting the warrantor');
+    if(issue&&!noticed) flags.push('issue entered but no date noticed — add it; when it started matters for any claim');
+    var L=[job.title+' — AFTERCARE PLAN (your dates, planned on this device)',
+      'Free to use. No fake employees. Nothing sent or filed here. Only the dates,',
+      'tasks and costs you entered are used — your warranty paper and manual win',
+      'over this plan; no coverage or law claim is made.','',
+      'WARRANTY',
+      '  Completion date entered: '+(iso(done)||'not entered'),
+      '  Warranty: '+(warrantyDays>0?warrantyDays+' days':'length not entered')+
+        (warrantyEnd?' · ends '+iso(warrantyEnd):'')+
+        (daysLeft!=null?' · '+(daysLeft>=0?daysLeft+' days left':'expired '+(-daysLeft)+' days ago')+' as of '+iso(today):''),
+      '','MAINTENANCE',
+      '  Interval: '+(intervalDays>0?'every '+intervalDays+' days':'not entered')+
+        ' · last service/finish: '+(iso(lastService)||'not entered'),
+      '  Next due: '+(iso(nextDue)||'—')+(daysOverdue>0?' (OVERDUE '+daysOverdue+' days)':''),
+      '  Upcoming: '+(schedule.length?schedule.join(', '):'enter interval + a date to get the schedule'),'',
+      (genericTasks?'MAINTENANCE CHECKLIST (generic starting point — manual wins)':'MAINTENANCE CHECKLIST (your tasks)')];
+    tasks.forEach(function(t){ L.push('  [ ] '+t); });
+    L.push('','SERVICE HISTORY ('+history.length+' entries, '+money(historyCost)+' entered)');
+    if(history.length) history.forEach(function(h){
+      L.push('  '+(h.date||'no date')+' · '+(h.label||'service')+' · '+money(h.cost)); });
+    else L.push('  none entered yet — log every service, repair and part here');
+    L.push('','WARRANTY CLAIM PACKET (gather, then contact the warrantor yourself)',
+      '  Issue: '+(issue||'none entered'),
+      '  Date noticed: '+(iso(noticed)||'not entered'),
+      '  ['+(evidence.photos?'x':' ')+'] Photos/video of the problem (kept on your device)',
+      '  ['+(evidence.receipts?'x':' ')+'] Receipts / proof of payment',
+      '  ['+(evidence.warrantyPaper?'x':' ')+'] Warranty paper with start and end dates',
+      '  ['+(evidence.contract?'x':' ')+'] Signed contract / scope of work',
+      '  Evidence ready: '+evidenceDone+'/4',
+      '  Ask in writing: is it covered, who fixes it, by when, at what cost to you?','');
+    if(flags.length){ L.push('FLAGS'); flags.forEach(function(f){ L.push('  ! '+f); }); L.push(''); }
+    L.push('Safety: danger now = emergency services first. Licensed/permitted work = licensed pro.',
+      'By Anonymous of Peace.');
+    return { warrantyDays:warrantyDays, warrantyEnd:iso(warrantyEnd),
+      warrantyStatus:warrantyStatus, daysLeft:daysLeft,
+      intervalDays:intervalDays, nextDue:iso(nextDue), schedule:schedule,
+      daysOverdue:daysOverdue, tasks:tasks, genericTasks:genericTasks,
+      history:history, historyCost:historyCost, issue:issue,
+      noticedDate:iso(noticed), evidence:evidence, evidenceDone:evidenceDone,
+      flags:flags, text:L.join('\n') };
+  }
   var api = { expand: expand, byId: byId, search: search, CALCS: CALCS, calc: calc, money: money,
     hashId: hashId, checklist: checklist, orgPlan: orgPlan, specSheet: specSheet, makeNeed: makeNeed,
     serviceFor: serviceFor, safetyFor: safetyFor, symptomsFor: symptomsFor, guidedFix: guidedFix,
@@ -1017,7 +1110,8 @@
     WEBSITE_TYPES: WEBSITE_TYPES, coverageAudit: coverageAudit, jobCoverageMap: jobCoverageMap,
     CASE_STATUSES: CASE_STATUSES, caseRecord: caseRecord, validateCase: validateCase, caseText: caseText,
     importCase: importCase, importCases: importCases, handoffPacket: handoffPacket,
-    normalizeQuote: normalizeQuote, compareQuotes: compareQuotes, trackJob: trackJob };
+    normalizeQuote: normalizeQuote, compareQuotes: compareQuotes, trackJob: trackJob,
+    planAftercare: planAftercare };
   g.JobsCore = api;
   if (typeof module !== 'undefined' && module.exports) module.exports = api;
 })(typeof window !== 'undefined' ? window : globalThis);

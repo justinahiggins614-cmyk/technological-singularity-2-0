@@ -121,6 +121,27 @@ job.tasks.map(function(t){return '<li>'+esc(t)+'</li>';}).join('')+'</ul>'+
 '<button id="trkDownload" class="alt" type="button" disabled>Download tracker (.txt)</button>'+
 '<button id="trkCopy" class="alt" type="button" disabled>Copy tracker</button></p>'+
 '<pre id="trkOut" hidden aria-live="polite"></pre></section>'+
+'<section class="card" aria-label="Aftercare planner"><h2>Aftercare — warranty, maintenance, claim packet</h2>'+
+'<p class="muted">Give: finish date, warranty length, maintenance interval, service history, any issue. Get: warranty days left, next maintenance dates, overdue warning and a warranty-claim packet checklist. Your dates only, on this device; nothing is sent or filed here, and your warranty paper/manual win.</p>'+
+'<div class="calcgrid">'+
+'<label>Completion / install date<input id="aftDone" type="date"></label>'+
+'<label>Warranty (days)<input id="aftWarranty" type="number" min="0" step="1" value="0"></label>'+
+'<label>Maintenance every (days)<input id="aftInterval" type="number" min="0" step="1" value="0"></label>'+
+'<label>Last service date<input id="aftLast" type="date"></label></div>'+
+[1,2,3].map(function(n){return '<label>Maintenance task '+n+' (optional)<input id="aftTask'+n+'" placeholder="e.g. Replace filter"></label>';}).join('')+
+[1,2,3].map(function(n){return '<div class="calcgrid">'+
+'<label>History '+n+' date<input id="aftHist'+n+'date" type="date"></label>'+
+'<label>History '+n+' label<input id="aftHist'+n+'label" placeholder="e.g. Annual service"></label>'+
+'<label>History '+n+' cost ($)<input id="aftHist'+n+'cost" type="number" min="0" step="any" value="0"></label></div>';}).join('')+
+'<label>Issue to claim (optional)<input id="aftIssue" placeholder="e.g. Leak under sink returned"></label>'+
+'<label>Date noticed<input id="aftNoticed" type="date"></label>'+
+'<p class="muted">Claim evidence you have:</p>'+
+[['aftEvPhotos','Photos/video of problem'],['aftEvReceipts','Receipts / proof of payment'],['aftEvPaper','Warranty paper'],['aftEvContract','Signed contract / scope']]
+.map(function(v){return '<label><input id="'+v[0]+'" type="checkbox" style="width:auto"> '+v[1]+'</label><br>';}).join('')+
+'<p><button id="aftBtn" type="button">Plan aftercare</button>'+
+'<button id="aftDownload" class="alt" type="button" disabled>Download aftercare plan (.txt)</button>'+
+'<button id="aftCopy" class="alt" type="button" disabled>Copy plan</button></p>'+
+'<pre id="aftOut" hidden aria-live="polite"></pre></section>'+
 '<section class="card"><h2>'+esc(calc.label)+'</h2><p class="muted">Real math, your numbers. Nothing is sent anywhere.</p>'+
 '<div class="calcgrid">'+calc.fields.map(function(f){return '<label>'+esc(f[1])+'<input data-k="'+f[0]+'" type="number" step="any" value="'+f[2]+'"></label>';}).join('')+'</div>'+
 '<p><button id="calcBtn" type="button">Calculate</button></p><div id="calcOut" aria-live="polite"></div></section>'+
@@ -299,6 +320,24 @@ document.getElementById('trkBtn').onclick=function(){
  document.getElementById('trkCopy').disabled=false;};
 document.getElementById('trkDownload').onclick=function(){if(lastTrk)download(job.id+'-job-tracker.txt',lastTrk);};
 document.getElementById('trkCopy').onclick=function(){if(lastTrk)copyText(lastTrk);};
+var lastAft='';
+document.getElementById('aftBtn').onclick=function(){
+ function v(id){return document.getElementById(id).value;}
+ function c(id){return document.getElementById(id).checked;}
+ lastAft=C.planAftercare(job,{ completionDate:v('aftDone'), warrantyDays:v('aftWarranty'),
+  intervalDays:v('aftInterval'), lastServiceDate:v('aftLast'),
+  today:new Date().toISOString().slice(0,10),
+  tasks:[1,2,3].map(function(n){return v('aftTask'+n);}),
+  history:[1,2,3].map(function(n){return {date:v('aftHist'+n+'date'),
+   label:v('aftHist'+n+'label'), cost:v('aftHist'+n+'cost')};}),
+  issue:v('aftIssue'), noticedDate:v('aftNoticed'),
+  evidence:{ photos:c('aftEvPhotos'), receipts:c('aftEvReceipts'),
+   warrantyPaper:c('aftEvPaper'), contract:c('aftEvContract') } }).text;
+ var o=document.getElementById('aftOut');o.hidden=false;o.textContent=lastAft;
+ document.getElementById('aftDownload').disabled=false;
+ document.getElementById('aftCopy').disabled=false;};
+document.getElementById('aftDownload').onclick=function(){if(lastAft)download(job.id+'-aftercare.txt',lastAft);};
+document.getElementById('aftCopy').onclick=function(){if(lastAft)copyText(lastAft);};
 var lastSet=null;
 document.getElementById('setBtn').onclick=function(){lastSet=C.completeSet(D,job);
  var o=document.getElementById('setOut');o.hidden=false;o.textContent=lastSet.text;
