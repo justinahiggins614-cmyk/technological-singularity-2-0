@@ -1,5 +1,5 @@
 {
- "name": "Brain data — generated from registries, weekly refresh source",
+ "name": "Brain data \u2014 generated from registries, weekly refresh source",
  "generated": "2026-12-28",
  "author": "Anonymous of Peace",
  "counts": {
@@ -23,7 +23,13 @@
   "links_curated": 174568,
   "maker_entries": 453,
   "self_model_systems": 45,
-  "wiring_capabilities": 384
+  "wiring_capabilities": 384,
+  "jobs_specialties": 10094,
+  "jobs_tasks": 9290,
+  "jobs_industry_pages": 33444,
+  "jobs_emerging": 36,
+  "elf_lanes_new": 4,
+  "weekly_pulse": "2026-12-28"
  },
  "meta": {
   "jobs_total": 1860,
@@ -68,9 +74,22 @@
   "upgrades_signature_pair": 220,
   "maker_entries": 453,
   "self_model": true,
-  "patch_gate": true
+  "patch_gate": true,
+  "brain_weekly": "2026-12-28",
+  "jobs_saved_cases": true,
+  "jobs_quote_comparator": true,
+  "elf_lanes": [
+   "car-accident",
+   "nursing-home",
+   "dog-bite",
+   "slip-and-fall"
+  ]
  },
  "recent_activity": [
+  {
+   "date": "2026-12-28",
+   "what": "Brain Weekly Pulse refresh: self-model, jobs depth/coverage/saved/import/quote, ELF 4 lanes, links 4,577,377/174,568, registry 881, checksum 27/27, databases 1935; backups/checker/Signature fixes package-only pending publish tap"
+  },
   {
    "date": "2026-12-28",
    "what": "AI Self-Model Body live + links republished 4,577,377/174,568 + wiring patch gate backfill, registry 881, checksum 27/27, databases 1935"
@@ -84,8 +103,7 @@
    "what": "Lesson Archives live: 248 lessons, PC + textbook, player/quiz/flashcards/paths/maker"
   },
   "2026-12-28 Brain wave 2: Shared Brain Vault, Unified Agent Memory, connectors, pricing, research library live",
-  "AI Brain + Boundless Upgrades live",
-  "Knowledge graph that thinks"
+  "AI Brain + Boundless Upgrades live"
  ],
  "weekly": "brain-weekly-update cron Mondays: regenerate this file from registries, add new stuff made, refresh counts/activity/graph nodes, tests, push, live-verify, registry append."
 }

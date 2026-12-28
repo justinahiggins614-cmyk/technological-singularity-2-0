@@ -15,7 +15,7 @@
   },
   {
    "name": "Memory",
-   "does": "1,925+ databases, links library 321,000+, capability registry \u2014 checked and pulled, never invented.",
+   "does": "1,935 databases, links library 4,577,377, capability registry \u2014 checked and pulled, never invented.",
    "links": [
     "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/databases/",
     "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/links/",
@@ -48,7 +48,7 @@
   },
   {
    "name": "Verification",
-   "does": "Checksum 19/19\u219221/21, collapse/expand round-trip, independent checker, live verification.",
+   "does": "Checksum 27/27, collapse/expand round-trip, independent checker, live verification.",
    "links": [
     "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/capabilities/black-hole.html",
     "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/capabilities/"
@@ -67,7 +67,7 @@
    "id": "BRAIN-R2",
    "title": "Memory region",
    "category": "Brain regions",
-   "summary": "1,925+ databases, links library 321,000+, capability registry \u2014 checked and pulled, never invented.",
+   "summary": "1,935 databases, links library 4,577,377, capability registry \u2014 checked and pulled, never invented.",
    "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/databases/"
   },
   {
@@ -95,7 +95,7 @@
    "id": "BRAIN-R6",
    "title": "Verification region",
    "category": "Brain regions",
-   "summary": "Checksum 19/19\u219221/21, collapse/expand round-trip, independent checker, live verification.",
+   "summary": "Checksum 27/27, collapse/expand round-trip, independent checker, live verification.",
    "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/capabilities/black-hole.html"
   },
   {
@@ -167,6 +167,20 @@
    "summary": "Connected ideas/projects/learning knowledge base; the agent pulls relevant notes and picks up where work left off.",
    "made": "Relevance retrieval + context pack generator in Brain wave 2",
    "source": "https://youtube.com/shorts/M6Bu9zED9EE"
+  },
+  {
+   "id": "BRAIN-W1",
+   "title": "Weekly Pulse 2026-12-28",
+   "category": "Weekly",
+   "summary": "Self-model live, jobs deepened (10,094 specialties, 9,290 tasks, 33,444 industry pages, saved cases, quote comparator), ELF 4 new lanes, links 4,577,377/174,568, registry 881, checksum 27/27. Backups/checker/Signature fixes package-only pending publish tap. Cloud NOT deployed.",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/brain/#weekly"
+  },
+  {
+   "id": "BRAIN-W2",
+   "title": "Self-Model Body",
+   "category": "Weekly",
+   "summary": "45 systems, body-shaped data dots, public + Signature databases. System self-model only; no consciousness or self-awareness claim is made.",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/self-model/"
   }
  ]
 }

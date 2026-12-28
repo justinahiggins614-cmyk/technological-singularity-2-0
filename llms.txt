@@ -69,3 +69,5 @@ Shared Brain Vault + Unified Agent Memory (wave 2): https://justinahiggins614-cm
 
 - AI Self-Model Body (45 systems, honest limits/gaps, no consciousness claim): https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/self-model/ — original: https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/self-model/original.html
 - Automatic patch + links gate (384 wiring capabilities): https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/capabilities/wiring/APPLIED-CHECKLIST.txt
+
+Brain Weekly Pulse 2026-12-28: https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/brain/#weekly — self-model, jobs slices, ELF lanes, links 4,577,377/174,568, registry 881, checksum 27/27.
