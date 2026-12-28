@@ -76,6 +76,8 @@ job.tasks.map(function(t){return '<li>'+esc(t)+'</li>';}).join('')+'</ul>'+
 '<label>Case notes<textarea id="caseNotes" rows="2" placeholder="e.g. Shut-off valve located; part ordered; recheck Friday"></textarea></label>'+
 '<p><button id="caseSave" type="button">Save case on this device</button>'+
 '<button id="caseClear" class="alt" type="button">Delete all saved cases for this job</button></p>'+
+'<label>Restore exported case (.json)<input id="caseImport" type="file" accept=".json,application/json" style="width:100%;font-size:16px;padding:10px;margin:5px 0"></label>'+
+'<p class="muted small">Import is checksum-validated on this device; tampered or foreign records are rejected and named. Each saved case also downloads a bring-to-a-pro handoff packet — generated here, nothing sent or booked for you.</p>'+
 '<div id="caseList" aria-live="polite"></div></section>'+
 '<section class="card"><h2>'+esc(calc.label)+'</h2><p class="muted">Real math, your numbers. Nothing is sent anywhere.</p>'+
 '<div class="calcgrid">'+calc.fields.map(function(f){return '<label>'+esc(f[1])+'<input data-k="'+f[0]+'" type="number" step="any" value="'+f[2]+'"></label>';}).join('')+'</div>'+
@@ -182,6 +184,7 @@ function renderCases(){
   '<button class="alt caseResume" type="button" data-id="'+esc(r.caseId)+'">Resume</button>'+
   '<button class="alt caseTxt" type="button" data-id="'+esc(r.caseId)+'">Download .txt</button>'+
   '<button class="alt caseJson" type="button" data-id="'+esc(r.caseId)+'">Download .json</button>'+
+  '<button class="alt caseHandoff" type="button" data-id="'+esc(r.caseId)+'">Handoff packet</button>'+
   '<button class="alt caseDel" type="button" data-id="'+esc(r.caseId)+'">Delete</button></p>';}).join('');
  function find(id){return loadCases().filter(function(r){return r.caseId===id;})[0];}
  Array.prototype.forEach.call(el.querySelectorAll('.caseResume'),function(b){b.onclick=function(){var r=find(b.getAttribute('data-id'));if(!r)return;
@@ -193,6 +196,7 @@ function renderCases(){
   alert('Case resumed: '+r.caseId+' (photo/video files were never stored — re-attach if needed).');};});
  Array.prototype.forEach.call(el.querySelectorAll('.caseTxt'),function(b){b.onclick=function(){var r=find(b.getAttribute('data-id'));if(r)download(job.id+'-case-'+r.caseId+'.txt',C.caseText(r));};});
  Array.prototype.forEach.call(el.querySelectorAll('.caseJson'),function(b){b.onclick=function(){var r=find(b.getAttribute('data-id'));if(r)download(job.id+'-case-'+r.caseId+'.json',JSON.stringify(r,null,1));};});
+ Array.prototype.forEach.call(el.querySelectorAll('.caseHandoff'),function(b){b.onclick=function(){var r=find(b.getAttribute('data-id'));if(r)download(job.id+'-handoff-'+r.caseId+'.txt',C.handoffPacket(r));};});
  Array.prototype.forEach.call(el.querySelectorAll('.caseDel'),function(b){b.onclick=function(){
   storeCases(loadCases().filter(function(r){return r.caseId!==b.getAttribute('data-id');}));renderCases();};});
 }
@@ -208,6 +212,18 @@ document.getElementById('caseSave').onclick=function(){
 document.getElementById('caseClear').onclick=function(){
  if(!confirm('Delete all saved cases for this job on this device? Export first if you need a backup.'))return;
  storeCases(loadCases().filter(function(r){return r.jobId!==job.id;}));renderCases();};
+document.getElementById('caseImport').onchange=function(ev){
+ var f=ev.target.files&&ev.target.files[0]; if(!f)return;
+ var reader=new FileReader();
+ reader.onload=function(){ var res=C.importCases(String(reader.result||''));
+  if(!res.records.length){alert('Import rejected: '+res.rejected.map(function(x){return x.reason;}).join('; '));return;}
+  var all=loadCases();
+  res.records.forEach(function(r){ all=all.filter(function(x){return x.caseId!==r.caseId;}); all.push(r); });
+  if(storeCases(all)){renderCases();
+   alert(res.reason+'. Cases for other jobs appear on their own job pages.');}
+  else alert('Could not store imported cases — browser storage is full or blocked.'); };
+ reader.onerror=function(){alert('Could not read that file on this device.');};
+ reader.readAsText(f); ev.target.value='';};
 renderCases();
 var lastSet=null;
 document.getElementById('setBtn').onclick=function(){lastSet=C.completeSet(D,job);

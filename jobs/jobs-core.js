@@ -165,7 +165,7 @@
       '  - Anyone is in danger, or gas/fire/flood/electrical hazard is uncontrolled: emergency services first.',
       '  - The work legally needs a license/permit (gas lines, panel/service electrical, structural, refrigerant, medical/legal decisions).',
       '  - The fix fails twice, damage is spreading, or cost/risk outgrows DIY — bring this plan + photos to a licensed pro; it saves them time and you money.',
-      '','Static service: this plan was generated in your browser, free, no account. Non-static upgrades (cloud vision, saved cases, live handoff) are spec-ready in the capability registry, not deployed — nothing was uploaded.',
+      '','Static service: this plan was generated in your browser, free, no account. Saved cases work on-device only; non-static upgrades (cloud vision, cloud-synced cases, live handoff) are spec-ready in the capability registry, not deployed — nothing was uploaded.',
       'By Anonymous of Peace.');
     return L.join('\\n');
   }
@@ -676,7 +676,7 @@
       '  - Per-job researched depth: depth profiles are generated scaffolds to verify, not researched fact.',
       '  - Plain summaries: service template translated; job titles/tasks stay from the English record.',
       '  - Phone + screen-reader verdict: Justin\'s phone is ground truth, still owed.',
-      '  - Cloud vision / cloud-synced cases / live handoff: spec-ready, not deployed. Saved cases work on-device only (localStorage, export backup).',
+      '  - Cloud vision / cloud-synced cases / live handoff: spec-ready, not deployed. Saved cases work on-device only (localStorage, export + import/restore, bring-to-a-pro handoff packet).',
       '','Filed: '+hashId('coverage:'+counts.occupations+':'+counts.specialties+':'+counts.taskServices)+' · By Anonymous of Peace.');
     return { counts:counts, byField:fields, websiteTypes:WEBSITE_TYPES, text:L.join('\n') };
   }
@@ -747,6 +747,78 @@
       'By Anonymous of Peace.');
     return L.join('\n');
   }
+  /* Hourly 2026-12-28 08:12: case import/restore + handoff packet.
+     Export existed (07:12) but a backup you cannot restore is half a
+     backup: importCase(s) accepts the exported .json (one record or an
+     array), checksum-validates every record, whitelists fields and
+     strips any media file content, and reports rejects honestly.
+     handoffPacket is the LOCAL half of handoff: a printable summary to
+     bring to a licensed pro / landlord / agency. No live handoff, no
+     booking, no sending is claimed — the user carries it. */
+  function importCase(input){
+    var rec=input;
+    if(typeof input==='string'){ try{ rec=JSON.parse(input); }
+      catch(e){ return {ok:false,reason:'not valid JSON — import the exported .json file'}; } }
+    var v=validateCase(rec);
+    if(!v.ok) return {ok:false,reason:v.reason};
+    var clean={ kind:'jah-job-case', version:1,
+      jobId:clip(rec.jobId,120), jobTitle:clip(rec.jobTitle,200),
+      field:clip(rec.field,120), family:clip(rec.family,120),
+      goal:clip(rec.goal,500), problem:clip(rec.problem,2000),
+      symptoms:(Array.isArray(rec.symptoms)?rec.symptoms:[]).slice(0,30)
+        .map(function(x){return clip(x,200);}),
+      media:(Array.isArray(rec.media)?rec.media:[]).slice(0,20).map(function(m){
+        return { name:clip(m&&m.name,120), type:clip(m&&m.type,60),
+          size:Math.max(0,parseInt(m&&m.size,10)||0),
+          width:Math.max(0,parseInt(m&&m.width,10)||0),
+          height:Math.max(0,parseInt(m&&m.height,10)||0) }; }),
+      plan:clip(rec.plan,20000), notes:clip(rec.notes,2000),
+      status:rec.status, savedAt:clip(rec.savedAt,40),
+      storage:'on-device only (browser localStorage); not uploaded, no account, no cloud sync',
+      mediaNote:'photo/video file content is never stored or sent; metadata only',
+      caseId:rec.caseId, checksum:rec.checksum };
+    var v2=validateCase(clean);
+    if(!v2.ok) return {ok:false,reason:'record failed validation after field cleanup: '+v2.reason};
+    return {ok:true,reason:'imported valid case record',record:clean};
+  }
+  function importCases(input){
+    var parsed=input;
+    if(typeof input==='string'){ try{ parsed=JSON.parse(input); }
+      catch(e){ return {ok:false,records:[],rejected:[{reason:'not valid JSON'}],
+        reason:'not valid JSON — import an exported .json file'}; } }
+    var list=Array.isArray(parsed)?parsed:[parsed];
+    if(list.length>100) list=list.slice(0,100);
+    var records=[], rejected=[];
+    list.forEach(function(item,i){ var r=importCase(item);
+      if(r.ok) records.push(r.record); else rejected.push({index:i,reason:r.reason}); });
+    return { ok:records.length>0, records:records, rejected:rejected,
+      reason:records.length+' imported, '+rejected.length+' rejected' };
+  }
+  function handoffPacket(rec){
+    var v=validateCase(rec);
+    var L=[rec.jobTitle+' — HANDOFF PACKET (bring this to a licensed pro)',
+      'Free to use. No fake employees. This packet was generated on your device;',
+      'nothing was sent or booked for you — you carry/show it yourself.',
+      'Case '+rec.caseId+' · Status: '+rec.status+' · Saved: '+(rec.savedAt||'(no timestamp)')+
+        ' · Checksum: '+rec.checksum+' ('+v.reason+')','',
+      'THE JOB: '+rec.jobTitle+' ('+rec.field+' / '+rec.family+')',
+      'GOAL: '+(rec.goal||'(none written)'),
+      'PROBLEM: '+(rec.problem||'(none written)')];
+    if(rec.symptoms&&rec.symptoms.length) L.push('SYMPTOMS CHECKED: '+rec.symptoms.join('; '));
+    if(rec.media&&rec.media.length){ L.push('PHOTO/VIDEO I CAN SHOW (files stay on my device):');
+      rec.media.forEach(function(m){ L.push('  - '+m.name+' · '+m.type+' · '+Math.round(m.size/1024)+' KB'+(m.width?' · '+m.width+'x'+m.height:'')); }); }
+    if(rec.notes) L.push('','MY NOTES: '+rec.notes);
+    L.push('','QUESTIONS TO ASK BEFORE WORK STARTS',
+      '  [ ] Are you licensed/insured for this work here? License number?',
+      '  [ ] Is a permit needed, and who pulls it?',
+      '  [ ] Written estimate: parts, labor, total, and what could change it?',
+      '  [ ] Timeline, warranty, and what is NOT included?',
+      '  [ ] What should I shut off / move / prepare before you start?','',
+      'SAFETY: danger now = emergency services first. Licensed/permitted work = licensed pro.');
+    if(rec.plan) L.push('','GUIDED PLAN I ALREADY RAN (for reference, not a diagnosis):','',rec.plan);
+    L.push('','By Anonymous of Peace.');
+    return L.join('\n');
+  }
   var api = { expand: expand, byId: byId, search: search, CALCS: CALCS, calc: calc, money: money,
     hashId: hashId, checklist: checklist, orgPlan: orgPlan, specSheet: specSheet, makeNeed: makeNeed,
     serviceFor: serviceFor, safetyFor: safetyFor, symptomsFor: symptomsFor, guidedFix: guidedFix,
@@ -755,7 +827,8 @@
     INDUSTRIES: INDUSTRIES, industriesFor: industriesFor, industryPlan: industryPlan,
     completeSet: completeSet, depthProfile: depthProfile, EMERGING: EMERGING, plainSummary: plainSummary,
     WEBSITE_TYPES: WEBSITE_TYPES, coverageAudit: coverageAudit, jobCoverageMap: jobCoverageMap,
-    CASE_STATUSES: CASE_STATUSES, caseRecord: caseRecord, validateCase: validateCase, caseText: caseText };
+    CASE_STATUSES: CASE_STATUSES, caseRecord: caseRecord, validateCase: validateCase, caseText: caseText,
+    importCase: importCase, importCases: importCases, handoffPacket: handoffPacket };
   g.JobsCore = api;
   if (typeof module !== 'undefined' && module.exports) module.exports = api;
 })(typeof window !== 'undefined' ? window : globalThis);
