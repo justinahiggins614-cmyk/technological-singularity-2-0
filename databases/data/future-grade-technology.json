@@ -1,0 +1,1545 @@
+{
+ "name": "Future-Grade Technology Database",
+ "records": [
+  {
+   "id": "future-perovskite-solar-cells",
+   "title": "Perovskite solar cells",
+   "category": "energy",
+   "summary": "Cleaner, denser, cheaper energy capture, storage or delivery: Perovskite solar cells. Status: simulated. Signature: fa04929bd4b2feb9",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/technologies/future.html#future-perovskite-solar-cells"
+  },
+  {
+   "id": "future-solid-state-batteries",
+   "title": "Solid-state batteries",
+   "category": "energy",
+   "summary": "Cleaner, denser, cheaper energy capture, storage or delivery: Solid-state batteries. Status: simulated. Signature: 370320fbc7a55845",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/technologies/future.html#future-solid-state-batteries"
+  },
+  {
+   "id": "future-sodium-ion-storage",
+   "title": "Sodium-ion storage",
+   "category": "energy",
+   "summary": "Cleaner, denser, cheaper energy capture, storage or delivery: Sodium-ion storage. Status: simulated. Signature: fdda9b3f6ca39aa5",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/technologies/future.html#future-sodium-ion-storage"
+  },
+  {
+   "id": "future-green-hydrogen-electrolysis",
+   "title": "Green hydrogen electrolysis",
+   "category": "energy",
+   "summary": "Cleaner, denser, cheaper energy capture, storage or delivery: Green hydrogen electrolysis. Status: simulated. Signature: 00f1b5f1cb857015",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/technologies/future.html#future-green-hydrogen-electrolysis"
+  },
+  {
+   "id": "future-small-modular-fission",
+   "title": "Small modular fission",
+   "category": "energy",
+   "summary": "Cleaner, denser, cheaper energy capture, storage or delivery: Small modular fission. Status: simulated. Signature: 5942d15bef2108a2",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/technologies/future.html#future-small-modular-fission"
+  },
+  {
+   "id": "future-fusion-tokamak-power",
+   "title": "Fusion tokamak power",
+   "category": "energy",
+   "summary": "Cleaner, denser, cheaper energy capture, storage or delivery: Fusion tokamak power. Status: simulated. Signature: 87a6976c812d56be",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/technologies/future.html#future-fusion-tokamak-power"
+  },
+  {
+   "id": "future-fusion-stellarator",
+   "title": "Fusion stellarator",
+   "category": "energy",
+   "summary": "Cleaner, denser, cheaper energy capture, storage or delivery: Fusion stellarator. Status: simulated. Signature: 16685fe20b7ca5b7",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/technologies/future.html#future-fusion-stellarator"
+  },
+  {
+   "id": "future-geothermal-enhanced-wells",
+   "title": "Geothermal enhanced wells",
+   "category": "energy",
+   "summary": "Cleaner, denser, cheaper energy capture, storage or delivery: Geothermal enhanced wells. Status: simulated. Signature: d9367b8842b69fd8",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/technologies/future.html#future-geothermal-enhanced-wells"
+  },
+  {
+   "id": "future-ocean-thermal-conversion",
+   "title": "Ocean thermal conversion",
+   "category": "energy",
+   "summary": "Cleaner, denser, cheaper energy capture, storage or delivery: Ocean thermal conversion. Status: research. Signature: ddb8c21c14d36598",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/technologies/future.html#future-ocean-thermal-conversion"
+  },
+  {
+   "id": "future-space-solar-power-beaming",
+   "title": "Space solar power beaming",
+   "category": "energy",
+   "summary": "Cleaner, denser, cheaper energy capture, storage or delivery: Space solar power beaming. Status: research. Signature: d3580e745dad207b",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/technologies/future.html#future-space-solar-power-beaming"
+  },
+  {
+   "id": "future-dyson-swarm-collectors",
+   "title": "Dyson swarm collectors",
+   "category": "energy",
+   "summary": "Cleaner, denser, cheaper energy capture, storage or delivery: Dyson swarm collectors. Status: research. Signature: f9d61a97f6535d99",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/technologies/future.html#future-dyson-swarm-collectors"
+  },
+  {
+   "id": "future-antimatter-storage-concept",
+   "title": "Antimatter storage concept",
+   "category": "energy",
+   "summary": "Cleaner, denser, cheaper energy capture, storage or delivery: Antimatter storage concept. Status: research. Signature: abf825a999fa24ee",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/technologies/future.html#future-antimatter-storage-concept"
+  },
+  {
+   "id": "future-zero-point-claims-audit",
+   "title": "Zero-point claims audit",
+   "category": "energy",
+   "summary": "Cleaner, denser, cheaper energy capture, storage or delivery: Zero-point claims audit. Status: research. Signature: 3e5dfe4cda20080b",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/technologies/future.html#future-zero-point-claims-audit"
+  },
+  {
+   "id": "future-superconducting-grid",
+   "title": "Superconducting grid",
+   "category": "energy",
+   "summary": "Cleaner, denser, cheaper energy capture, storage or delivery: Superconducting grid. Status: research. Signature: 24e189ade5517c49",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/technologies/future.html#future-superconducting-grid"
+  },
+  {
+   "id": "future-wireless-power-districts",
+   "title": "Wireless power districts",
+   "category": "energy",
+   "summary": "Cleaner, denser, cheaper energy capture, storage or delivery: Wireless power districts. Status: spec. Signature: 2d56da2028f866f0",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/technologies/future.html#future-wireless-power-districts"
+  },
+  {
+   "id": "future-artificial-photosynthesis",
+   "title": "Artificial photosynthesis",
+   "category": "energy",
+   "summary": "Cleaner, denser, cheaper energy capture, storage or delivery: Artificial photosynthesis. Status: spec. Signature: fc410ae2ba599acf",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/technologies/future.html#future-artificial-photosynthesis"
+  },
+  {
+   "id": "future-thermal-batteries",
+   "title": "Thermal batteries",
+   "category": "energy",
+   "summary": "Cleaner, denser, cheaper energy capture, storage or delivery: Thermal batteries. Status: spec. Signature: b273e4b3bff016c2",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/technologies/future.html#future-thermal-batteries"
+  },
+  {
+   "id": "future-flywheel-grid-storage",
+   "title": "Flywheel grid storage",
+   "category": "energy",
+   "summary": "Cleaner, denser, cheaper energy capture, storage or delivery: Flywheel grid storage. Status: spec. Signature: 74200272aa9daf31",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/technologies/future.html#future-flywheel-grid-storage"
+  },
+  {
+   "id": "future-tidal-lagoon-arrays",
+   "title": "Tidal lagoon arrays",
+   "category": "energy",
+   "summary": "Cleaner, denser, cheaper energy capture, storage or delivery: Tidal lagoon arrays. Status: speculative. Signature: 1a6e9325a564097c",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/technologies/future.html#future-tidal-lagoon-arrays"
+  },
+  {
+   "id": "future-planetary-energy-internet",
+   "title": "Planetary energy internet",
+   "category": "energy",
+   "summary": "Cleaner, denser, cheaper energy capture, storage or delivery: Planetary energy internet. Status: speculative. Signature: c25e678c88becaf2",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/technologies/future.html#future-planetary-energy-internet"
+  },
+  {
+   "id": "future-photonic-processors",
+   "title": "Photonic processors",
+   "category": "compute",
+   "summary": "Faster or more efficient information processing and storage: Photonic processors. Status: simulated. Signature: 106077c3de526189",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/technologies/future.html#future-photonic-processors"
+  },
+  {
+   "id": "future-neuromorphic-chips",
+   "title": "Neuromorphic chips",
+   "category": "compute",
+   "summary": "Faster or more efficient information processing and storage: Neuromorphic chips. Status: simulated. Signature: 1ab6f2a922a8adb8",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/technologies/future.html#future-neuromorphic-chips"
+  },
+  {
+   "id": "future-3d-stacked-logic-memory",
+   "title": "3D stacked logic-memory",
+   "category": "compute",
+   "summary": "Faster or more efficient information processing and storage: 3D stacked logic-memory. Status: simulated. Signature: 5de7758445f7ccb2",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/technologies/future.html#future-3d-stacked-logic-memory"
+  },
+  {
+   "id": "future-reversible-computing",
+   "title": "Reversible computing",
+   "category": "compute",
+   "summary": "Faster or more efficient information processing and storage: Reversible computing. Status: simulated. Signature: 09060a31c6e464c2",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/technologies/future.html#future-reversible-computing"
+  },
+  {
+   "id": "future-quantum-error-correction",
+   "title": "Quantum error correction",
+   "category": "compute",
+   "summary": "Faster or more efficient information processing and storage: Quantum error correction. Status: simulated. Signature: 33f2517c2ec8b488",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/technologies/future.html#future-quantum-error-correction"
+  },
+  {
+   "id": "future-topological-qubits",
+   "title": "Topological qubits",
+   "category": "compute",
+   "summary": "Faster or more efficient information processing and storage: Topological qubits. Status: simulated. Signature: cbbd9df1b5f9be65",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/technologies/future.html#future-topological-qubits"
+  },
+  {
+   "id": "future-dna-data-storage",
+   "title": "DNA data storage",
+   "category": "compute",
+   "summary": "Faster or more efficient information processing and storage: DNA data storage. Status: simulated. Signature: 77e4ae1de7219d25",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/technologies/future.html#future-dna-data-storage"
+  },
+  {
+   "id": "future-holographic-storage",
+   "title": "Holographic storage",
+   "category": "compute",
+   "summary": "Faster or more efficient information processing and storage: Holographic storage. Status: simulated. Signature: 57a0920084bb8c5f",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/technologies/future.html#future-holographic-storage"
+  },
+  {
+   "id": "future-optical-interconnects",
+   "title": "Optical interconnects",
+   "category": "compute",
+   "summary": "Faster or more efficient information processing and storage: Optical interconnects. Status: research. Signature: 47e9fea503f5a262",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/technologies/future.html#future-optical-interconnects"
+  },
+  {
+   "id": "future-cryogenic-cmos",
+   "title": "Cryogenic CMOS",
+   "category": "compute",
+   "summary": "Faster or more efficient information processing and storage: Cryogenic CMOS. Status: research. Signature: c9290510c8ceca01",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/technologies/future.html#future-cryogenic-cmos"
+  },
+  {
+   "id": "future-sdcf-substrate-computing",
+   "title": "SDCF substrate computing",
+   "category": "compute",
+   "summary": "Faster or more efficient information processing and storage: SDCF substrate computing. Status: research. Signature: 130a49d733de7a1a",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/technologies/future.html#future-sdcf-substrate-computing"
+  },
+  {
+   "id": "future-bsc-binary-substrate",
+   "title": "BSC binary substrate",
+   "category": "compute",
+   "summary": "Faster or more efficient information processing and storage: BSC binary substrate. Status: research. Signature: f0bd595c8a3ae270",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/technologies/future.html#future-bsc-binary-substrate"
+  },
+  {
+   "id": "future-analog-ai-accelerators",
+   "title": "Analog AI accelerators",
+   "category": "compute",
+   "summary": "Faster or more efficient information processing and storage: Analog AI accelerators. Status: research. Signature: b31a829d97d789c6",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/technologies/future.html#future-analog-ai-accelerators"
+  },
+  {
+   "id": "future-in-memory-computing",
+   "title": "In-memory computing",
+   "category": "compute",
+   "summary": "Faster or more efficient information processing and storage: In-memory computing. Status: research. Signature: 3f244f93c3f1d18f",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/technologies/future.html#future-in-memory-computing"
+  },
+  {
+   "id": "future-probabilistic-computing",
+   "title": "Probabilistic computing",
+   "category": "compute",
+   "summary": "Faster or more efficient information processing and storage: Probabilistic computing. Status: spec. Signature: 2d9f2b8ae72c08c6",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/technologies/future.html#future-probabilistic-computing"
+  },
+  {
+   "id": "future-molecular-computers",
+   "title": "Molecular computers",
+   "category": "compute",
+   "summary": "Faster or more efficient information processing and storage: Molecular computers. Status: spec. Signature: da10584ed0fa3b86",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/technologies/future.html#future-molecular-computers"
+  },
+  {
+   "id": "future-planet-scale-sensor-compute",
+   "title": "Planet-scale sensor compute",
+   "category": "compute",
+   "summary": "Faster or more efficient information processing and storage: Planet-scale sensor compute. Status: spec. Signature: 18bc04c0e90a4377",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/technologies/future.html#future-planet-scale-sensor-compute"
+  },
+  {
+   "id": "future-self-repairing-chips",
+   "title": "Self-repairing chips",
+   "category": "compute",
+   "summary": "Faster or more efficient information processing and storage: Self-repairing chips. Status: spec. Signature: 7dc2bf23f34a6eff",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/technologies/future.html#future-self-repairing-chips"
+  },
+  {
+   "id": "future-ambient-energy-computers",
+   "title": "Ambient energy computers",
+   "category": "compute",
+   "summary": "Faster or more efficient information processing and storage: Ambient energy computers. Status: speculative. Signature: 1179802cfa597bde",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/technologies/future.html#future-ambient-energy-computers"
+  },
+  {
+   "id": "future-matrioshka-brain-concept",
+   "title": "Matrioshka brain concept",
+   "category": "compute",
+   "summary": "Faster or more efficient information processing and storage: Matrioshka brain concept. Status: speculative. Signature: e335f01c4587f3e0",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/technologies/future.html#future-matrioshka-brain-concept"
+  },
+  {
+   "id": "future-graphene-manufacturing",
+   "title": "Graphene manufacturing",
+   "category": "materials",
+   "summary": "Stronger, lighter, smarter or more sustainable matter: Graphene manufacturing. Status: simulated. Signature: 78cd8d6ceecce8f7",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/technologies/future.html#future-graphene-manufacturing"
+  },
+  {
+   "id": "future-carbon-nanotube-fibers",
+   "title": "Carbon nanotube fibers",
+   "category": "materials",
+   "summary": "Stronger, lighter, smarter or more sustainable matter: Carbon nanotube fibers. Status: simulated. Signature: 16348a1b3c195996",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/technologies/future.html#future-carbon-nanotube-fibers"
+  },
+  {
+   "id": "future-self-healing-polymers",
+   "title": "Self-healing polymers",
+   "category": "materials",
+   "summary": "Stronger, lighter, smarter or more sustainable matter: Self-healing polymers. Status: simulated. Signature: 636b104ce1b9899c",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/technologies/future.html#future-self-healing-polymers"
+  },
+  {
+   "id": "future-programmable-matter",
+   "title": "Programmable matter",
+   "category": "materials",
+   "summary": "Stronger, lighter, smarter or more sustainable matter: Programmable matter. Status: simulated. Signature: 6cf25722047c5b2d",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/technologies/future.html#future-programmable-matter"
+  },
+  {
+   "id": "future-metamaterial-lenses",
+   "title": "Metamaterial lenses",
+   "category": "materials",
+   "summary": "Stronger, lighter, smarter or more sustainable matter: Metamaterial lenses. Status: simulated. Signature: f61648c495c99278",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/technologies/future.html#future-metamaterial-lenses"
+  },
+  {
+   "id": "future-aerogel-insulation",
+   "title": "Aerogel insulation",
+   "category": "materials",
+   "summary": "Stronger, lighter, smarter or more sustainable matter: Aerogel insulation. Status: simulated. Signature: 7ceb001ab5fea300",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/technologies/future.html#future-aerogel-insulation"
+  },
+  {
+   "id": "future-room-temperature-superconductor-search",
+   "title": "Room-temperature superconductor search",
+   "category": "materials",
+   "summary": "Stronger, lighter, smarter or more sustainable matter: Room-temperature superconductor search. Status: simulated. Signature: 0b41753ad33814db",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/technologies/future.html#future-room-temperature-superconductor-search"
+  },
+  {
+   "id": "future-diamond-semiconductors",
+   "title": "Diamond semiconductors",
+   "category": "materials",
+   "summary": "Stronger, lighter, smarter or more sustainable matter: Diamond semiconductors. Status: simulated. Signature: b36c9b5005dc05be",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/technologies/future.html#future-diamond-semiconductors"
+  },
+  {
+   "id": "future-biofabricated-materials",
+   "title": "Biofabricated materials",
+   "category": "materials",
+   "summary": "Stronger, lighter, smarter or more sustainable matter: Biofabricated materials. Status: research. Signature: 95d428d378c2660a",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/technologies/future.html#future-biofabricated-materials"
+  },
+  {
+   "id": "future-recyclable-thermosets",
+   "title": "Recyclable thermosets",
+   "category": "materials",
+   "summary": "Stronger, lighter, smarter or more sustainable matter: Recyclable thermosets. Status: research. Signature: 1a1ab97d4b440e2c",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/technologies/future.html#future-recyclable-thermosets"
+  },
+  {
+   "id": "future-high-entropy-alloys",
+   "title": "High-entropy alloys",
+   "category": "materials",
+   "summary": "Stronger, lighter, smarter or more sustainable matter: High-entropy alloys. Status: research. Signature: eaf2fb13ac7c560e",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/technologies/future.html#future-high-entropy-alloys"
+  },
+  {
+   "id": "future-transparent-wood",
+   "title": "Transparent wood",
+   "category": "materials",
+   "summary": "Stronger, lighter, smarter or more sustainable matter: Transparent wood. Status: research. Signature: 9a2843bb21fd8cfd",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/technologies/future.html#future-transparent-wood"
+  },
+  {
+   "id": "future-self-cleaning-surfaces",
+   "title": "Self-cleaning surfaces",
+   "category": "materials",
+   "summary": "Stronger, lighter, smarter or more sustainable matter: Self-cleaning surfaces. Status: research. Signature: de412de4425ef6fd",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/technologies/future.html#future-self-cleaning-surfaces"
+  },
+  {
+   "id": "future-phase-change-materials",
+   "title": "Phase-change materials",
+   "category": "materials",
+   "summary": "Stronger, lighter, smarter or more sustainable matter: Phase-change materials. Status: research. Signature: 5f8e8438e433345c",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/technologies/future.html#future-phase-change-materials"
+  },
+  {
+   "id": "future-smart-textiles",
+   "title": "Smart textiles",
+   "category": "materials",
+   "summary": "Stronger, lighter, smarter or more sustainable matter: Smart textiles. Status: spec. Signature: da3e0d52a8ff01c7",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/technologies/future.html#future-smart-textiles"
+  },
+  {
+   "id": "future-regolith-concrete",
+   "title": "Regolith concrete",
+   "category": "materials",
+   "summary": "Stronger, lighter, smarter or more sustainable matter: Regolith concrete. Status: spec. Signature: 829da48e436a28ca",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/technologies/future.html#future-regolith-concrete"
+  },
+  {
+   "id": "future-asteroid-mined-alloys",
+   "title": "Asteroid-mined alloys",
+   "category": "materials",
+   "summary": "Stronger, lighter, smarter or more sustainable matter: Asteroid-mined alloys. Status: spec. Signature: f6d1a93ce2d877d1",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/technologies/future.html#future-asteroid-mined-alloys"
+  },
+  {
+   "id": "future-molecular-manufacturing-concept",
+   "title": "Molecular manufacturing concept",
+   "category": "materials",
+   "summary": "Stronger, lighter, smarter or more sustainable matter: Molecular manufacturing concept. Status: spec. Signature: 0b7414ad022e5759",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/technologies/future.html#future-molecular-manufacturing-concept"
+  },
+  {
+   "id": "future-utility-fog-concept",
+   "title": "Utility fog concept",
+   "category": "materials",
+   "summary": "Stronger, lighter, smarter or more sustainable matter: Utility fog concept. Status: speculative. Signature: 2e647b0d15ef34a4",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/technologies/future.html#future-utility-fog-concept"
+  },
+  {
+   "id": "future-neutron-star-matter-limits",
+   "title": "Neutron-star matter limits",
+   "category": "materials",
+   "summary": "Stronger, lighter, smarter or more sustainable matter: Neutron-star matter limits. Status: speculative. Signature: 55f43eae5d399a57",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/technologies/future.html#future-neutron-star-matter-limits"
+  },
+  {
+   "id": "future-reusable-heavy-lift",
+   "title": "Reusable heavy lift",
+   "category": "space",
+   "summary": "Access to, living in, or using space at larger scale: Reusable heavy lift. Status: simulated. Signature: 779681e990aae10f",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/technologies/future.html#future-reusable-heavy-lift"
+  },
+  {
+   "id": "future-ion-propulsion-tugs",
+   "title": "Ion propulsion tugs",
+   "category": "space",
+   "summary": "Access to, living in, or using space at larger scale: Ion propulsion tugs. Status: simulated. Signature: 14675a683113fcc3",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/technologies/future.html#future-ion-propulsion-tugs"
+  },
+  {
+   "id": "future-solar-sails",
+   "title": "Solar sails",
+   "category": "space",
+   "summary": "Access to, living in, or using space at larger scale: Solar sails. Status: simulated. Signature: 7479e7a2fa12c1cc",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/technologies/future.html#future-solar-sails"
+  },
+  {
+   "id": "future-nuclear-thermal-rockets",
+   "title": "Nuclear thermal rockets",
+   "category": "space",
+   "summary": "Access to, living in, or using space at larger scale: Nuclear thermal rockets. Status: simulated. Signature: b35ab62409abc185",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/technologies/future.html#future-nuclear-thermal-rockets"
+  },
+  {
+   "id": "future-lunar-base-systems",
+   "title": "Lunar base systems",
+   "category": "space",
+   "summary": "Access to, living in, or using space at larger scale: Lunar base systems. Status: simulated. Signature: ffcd143a63c62071",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/technologies/future.html#future-lunar-base-systems"
+  },
+  {
+   "id": "future-mars-isru-propellant",
+   "title": "Mars ISRU propellant",
+   "category": "space",
+   "summary": "Access to, living in, or using space at larger scale: Mars ISRU propellant. Status: simulated. Signature: 30bda01b12939bb4",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/technologies/future.html#future-mars-isru-propellant"
+  },
+  {
+   "id": "future-orbital-shipyards",
+   "title": "Orbital shipyards",
+   "category": "space",
+   "summary": "Access to, living in, or using space at larger scale: Orbital shipyards. Status: simulated. Signature: 2c362dd8f42233a3",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/technologies/future.html#future-orbital-shipyards"
+  },
+  {
+   "id": "future-space-elevators-concept",
+   "title": "Space elevators concept",
+   "category": "space",
+   "summary": "Access to, living in, or using space at larger scale: Space elevators concept. Status: simulated. Signature: e7b95f1a1ed37b74",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/technologies/future.html#future-space-elevators-concept"
+  },
+  {
+   "id": "future-rotating-habitats",
+   "title": "Rotating habitats",
+   "category": "space",
+   "summary": "Access to, living in, or using space at larger scale: Rotating habitats. Status: research. Signature: 0e4ffabe0d26ae62",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/technologies/future.html#future-rotating-habitats"
+  },
+  {
+   "id": "future-asteroid-mining",
+   "title": "Asteroid mining",
+   "category": "space",
+   "summary": "Access to, living in, or using space at larger scale: Asteroid mining. Status: research. Signature: c66b197219f95751",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/technologies/future.html#future-asteroid-mining"
+  },
+  {
+   "id": "future-interstellar-precursor-probes",
+   "title": "Interstellar precursor probes",
+   "category": "space",
+   "summary": "Access to, living in, or using space at larger scale: Interstellar precursor probes. Status: research. Signature: 7728a9d4be15dec9",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/technologies/future.html#future-interstellar-precursor-probes"
+  },
+  {
+   "id": "future-laser-sail-starships",
+   "title": "Laser sail starships",
+   "category": "space",
+   "summary": "Access to, living in, or using space at larger scale: Laser sail starships. Status: research. Signature: d7f5a4dfb5f3f802",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/technologies/future.html#future-laser-sail-starships"
+  },
+  {
+   "id": "future-generation-ships",
+   "title": "Generation ships",
+   "category": "space",
+   "summary": "Access to, living in, or using space at larger scale: Generation ships. Status: research. Signature: 79d4d7ca4aba9fe9",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/technologies/future.html#future-generation-ships"
+  },
+  {
+   "id": "future-terraforming-concepts",
+   "title": "Terraforming concepts",
+   "category": "space",
+   "summary": "Access to, living in, or using space at larger scale: Terraforming concepts. Status: research. Signature: d028be3396ebf859",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/technologies/future.html#future-terraforming-concepts"
+  },
+  {
+   "id": "future-dyson-swarm-habitats",
+   "title": "Dyson swarm habitats",
+   "category": "space",
+   "summary": "Access to, living in, or using space at larger scale: Dyson swarm habitats. Status: spec. Signature: d68c55f944211ae8",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/technologies/future.html#future-dyson-swarm-habitats"
+  },
+  {
+   "id": "future-black-hole-energy-concepts",
+   "title": "Black-hole energy concepts",
+   "category": "space",
+   "summary": "Access to, living in, or using space at larger scale: Black-hole energy concepts. Status: spec. Signature: 6d41a21211d030f4",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/technologies/future.html#future-black-hole-energy-concepts"
+  },
+  {
+   "id": "future-wormhole-physics-audit",
+   "title": "Wormhole physics audit",
+   "category": "space",
+   "summary": "Access to, living in, or using space at larger scale: Wormhole physics audit. Status: spec. Signature: acf467fe57c9c7a0",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/technologies/future.html#future-wormhole-physics-audit"
+  },
+  {
+   "id": "future-ftl-claims-audit",
+   "title": "FTL claims audit",
+   "category": "space",
+   "summary": "Access to, living in, or using space at larger scale: FTL claims audit. Status: spec. Signature: cb5fe498e7793bb9",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/technologies/future.html#future-ftl-claims-audit"
+  },
+  {
+   "id": "future-galactic-archive-probes",
+   "title": "Galactic archive probes",
+   "category": "space",
+   "summary": "Access to, living in, or using space at larger scale: Galactic archive probes. Status: speculative. Signature: 541b777125dcc937",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/technologies/future.html#future-galactic-archive-probes"
+  },
+  {
+   "id": "future-civilization-backup-vaults",
+   "title": "Civilization backup vaults",
+   "category": "space",
+   "summary": "Access to, living in, or using space at larger scale: Civilization backup vaults. Status: speculative. Signature: 8ee594d64adbe922",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/technologies/future.html#future-civilization-backup-vaults"
+  },
+  {
+   "id": "future-mrna-platform-medicines",
+   "title": "mRNA platform medicines",
+   "category": "life-health",
+   "summary": "Longer, healthier life and resilient food/water systems: mRNA platform medicines. Status: simulated. Signature: f63bab849af72f63",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/technologies/future.html#future-mrna-platform-medicines"
+  },
+  {
+   "id": "future-crispr-therapeutics",
+   "title": "CRISPR therapeutics",
+   "category": "life-health",
+   "summary": "Longer, healthier life and resilient food/water systems: CRISPR therapeutics. Status: simulated. Signature: 81ceccd9dd8e4ead",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/technologies/future.html#future-crispr-therapeutics"
+  },
+  {
+   "id": "future-senolytics-research",
+   "title": "Senolytics research",
+   "category": "life-health",
+   "summary": "Longer, healthier life and resilient food/water systems: Senolytics research. Status: simulated. Signature: f016e4d8e2c43cce",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/technologies/future.html#future-senolytics-research"
+  },
+  {
+   "id": "future-organ-bioprinting",
+   "title": "Organ bioprinting",
+   "category": "life-health",
+   "summary": "Longer, healthier life and resilient food/water systems: Organ bioprinting. Status: simulated. Signature: 293c4a6118d31d63",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/technologies/future.html#future-organ-bioprinting"
+  },
+  {
+   "id": "future-artificial-blood-research",
+   "title": "Artificial blood research",
+   "category": "life-health",
+   "summary": "Longer, healthier life and resilient food/water systems: Artificial blood research. Status: simulated. Signature: 32e1f4fb5d5bfaa1",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/technologies/future.html#future-artificial-blood-research"
+  },
+  {
+   "id": "future-neural-interfaces",
+   "title": "Neural interfaces",
+   "category": "life-health",
+   "summary": "Longer, healthier life and resilient food/water systems: Neural interfaces. Status: simulated. Signature: 667fc40abe3e3a7d",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/technologies/future.html#future-neural-interfaces"
+  },
+  {
+   "id": "future-exoskeleton-mobility",
+   "title": "Exoskeleton mobility",
+   "category": "life-health",
+   "summary": "Longer, healthier life and resilient food/water systems: Exoskeleton mobility. Status: simulated. Signature: da425b63f5553a9e",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/technologies/future.html#future-exoskeleton-mobility"
+  },
+  {
+   "id": "future-ai-drug-discovery",
+   "title": "AI drug discovery",
+   "category": "life-health",
+   "summary": "Longer, healthier life and resilient food/water systems: AI drug discovery. Status: simulated. Signature: 2c751fb15f61fb4b",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/technologies/future.html#future-ai-drug-discovery"
+  },
+  {
+   "id": "future-personalized-vaccines",
+   "title": "Personalized vaccines",
+   "category": "life-health",
+   "summary": "Longer, healthier life and resilient food/water systems: Personalized vaccines. Status: research. Signature: 15a99f330ebe3d37",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/technologies/future.html#future-personalized-vaccines"
+  },
+  {
+   "id": "future-microbiome-medicine",
+   "title": "Microbiome medicine",
+   "category": "life-health",
+   "summary": "Longer, healthier life and resilient food/water systems: Microbiome medicine. Status: research. Signature: e9ea35b8b6d33b41",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/technologies/future.html#future-microbiome-medicine"
+  },
+  {
+   "id": "future-longevity-biomarkers",
+   "title": "Longevity biomarkers",
+   "category": "life-health",
+   "summary": "Longer, healthier life and resilient food/water systems: Longevity biomarkers. Status: research. Signature: a5f0b99fa48b2916",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/technologies/future.html#future-longevity-biomarkers"
+  },
+  {
+   "id": "future-cryopreservation-research",
+   "title": "Cryopreservation research",
+   "category": "life-health",
+   "summary": "Longer, healthier life and resilient food/water systems: Cryopreservation research. Status: research. Signature: 7a82d944344d0f89",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/technologies/future.html#future-cryopreservation-research"
+  },
+  {
+   "id": "future-closed-loop-insulin",
+   "title": "Closed-loop insulin",
+   "category": "life-health",
+   "summary": "Longer, healthier life and resilient food/water systems: Closed-loop insulin. Status: research. Signature: 1f15021bba057998",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/technologies/future.html#future-closed-loop-insulin"
+  },
+  {
+   "id": "future-smart-prosthetics",
+   "title": "Smart prosthetics",
+   "category": "life-health",
+   "summary": "Longer, healthier life and resilient food/water systems: Smart prosthetics. Status: research. Signature: c7be7b8f3a47e883",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/technologies/future.html#future-smart-prosthetics"
+  },
+  {
+   "id": "future-regenerative-dentistry",
+   "title": "Regenerative dentistry",
+   "category": "life-health",
+   "summary": "Longer, healthier life and resilient food/water systems: Regenerative dentistry. Status: spec. Signature: d8b20f06f33926c2",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/technologies/future.html#future-regenerative-dentistry"
+  },
+  {
+   "id": "future-pandemic-early-warning",
+   "title": "Pandemic early warning",
+   "category": "life-health",
+   "summary": "Longer, healthier life and resilient food/water systems: Pandemic early warning. Status: spec. Signature: 65bb9c931810de49",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/technologies/future.html#future-pandemic-early-warning"
+  },
+  {
+   "id": "future-lab-grown-food",
+   "title": "Lab-grown food",
+   "category": "life-health",
+   "summary": "Longer, healthier life and resilient food/water systems: Lab-grown food. Status: spec. Signature: 4f990075ebba1f60",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/technologies/future.html#future-lab-grown-food"
+  },
+  {
+   "id": "future-vertical-farm-systems",
+   "title": "Vertical farm systems",
+   "category": "life-health",
+   "summary": "Longer, healthier life and resilient food/water systems: Vertical farm systems. Status: spec. Signature: 8d63fa38d35fb529",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/technologies/future.html#future-vertical-farm-systems"
+  },
+  {
+   "id": "future-water-recycling-habitats",
+   "title": "Water recycling habitats",
+   "category": "life-health",
+   "summary": "Longer, healthier life and resilient food/water systems: Water recycling habitats. Status: speculative. Signature: 449bd015caa19585",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/technologies/future.html#future-water-recycling-habitats"
+  },
+  {
+   "id": "future-biosphere-engineering",
+   "title": "Biosphere engineering",
+   "category": "life-health",
+   "summary": "Longer, healthier life and resilient food/water systems: Biosphere engineering. Status: speculative. Signature: ac15becbd29ac6c1",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/technologies/future.html#future-biosphere-engineering"
+  },
+  {
+   "id": "future-general-purpose-humanoids",
+   "title": "General-purpose humanoids",
+   "category": "ai-robotics",
+   "summary": "Machines that perceive, decide and act in the physical world: General-purpose humanoids. Status: simulated. Signature: 70947e13023520f7",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/technologies/future.html#future-general-purpose-humanoids"
+  },
+  {
+   "id": "future-swarm-robotics",
+   "title": "Swarm robotics",
+   "category": "ai-robotics",
+   "summary": "Machines that perceive, decide and act in the physical world: Swarm robotics. Status: simulated. Signature: 0d41fdcf54a27389",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/technologies/future.html#future-swarm-robotics"
+  },
+  {
+   "id": "future-soft-robots",
+   "title": "Soft robots",
+   "category": "ai-robotics",
+   "summary": "Machines that perceive, decide and act in the physical world: Soft robots. Status: simulated. Signature: 353783e86f5ce0b1",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/technologies/future.html#future-soft-robots"
+  },
+  {
+   "id": "future-self-driving-freight",
+   "title": "Self-driving freight",
+   "category": "ai-robotics",
+   "summary": "Machines that perceive, decide and act in the physical world: Self-driving freight. Status: simulated. Signature: 49345990adb0ddbc",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/technologies/future.html#future-self-driving-freight"
+  },
+  {
+   "id": "future-autonomous-labs",
+   "title": "Autonomous labs",
+   "category": "ai-robotics",
+   "summary": "Machines that perceive, decide and act in the physical world: Autonomous labs. Status: simulated. Signature: 5ccf0e318e61b5bb",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/technologies/future.html#future-autonomous-labs"
+  },
+  {
+   "id": "future-ai-research-assistants",
+   "title": "AI research assistants",
+   "category": "ai-robotics",
+   "summary": "Machines that perceive, decide and act in the physical world: AI research assistants. Status: simulated. Signature: 2d0efb13db52b349",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/technologies/future.html#future-ai-research-assistants"
+  },
+  {
+   "id": "future-world-model-planners",
+   "title": "World-model planners",
+   "category": "ai-robotics",
+   "summary": "Machines that perceive, decide and act in the physical world: World-model planners. Status: simulated. Signature: 2ffc7826ac4e2e98",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/technologies/future.html#future-world-model-planners"
+  },
+  {
+   "id": "future-embodied-ai-safety",
+   "title": "Embodied AI safety",
+   "category": "ai-robotics",
+   "summary": "Machines that perceive, decide and act in the physical world: Embodied AI safety. Status: simulated. Signature: 638f87d162d3e2c1",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/technologies/future.html#future-embodied-ai-safety"
+  },
+  {
+   "id": "future-robot-dexterity",
+   "title": "Robot dexterity",
+   "category": "ai-robotics",
+   "summary": "Machines that perceive, decide and act in the physical world: Robot dexterity. Status: research. Signature: 929d86ea5a962f00",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/technologies/future.html#future-robot-dexterity"
+  },
+  {
+   "id": "future-micro-robots-medicine",
+   "title": "Micro-robots medicine",
+   "category": "ai-robotics",
+   "summary": "Machines that perceive, decide and act in the physical world: Micro-robots medicine. Status: research. Signature: 6fdab6e1e04d4858",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/technologies/future.html#future-micro-robots-medicine"
+  },
+  {
+   "id": "future-construction-robots",
+   "title": "Construction robots",
+   "category": "ai-robotics",
+   "summary": "Machines that perceive, decide and act in the physical world: Construction robots. Status: research. Signature: 6d06be63a220760b",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/technologies/future.html#future-construction-robots"
+  },
+  {
+   "id": "future-disaster-response-robots",
+   "title": "Disaster response robots",
+   "category": "ai-robotics",
+   "summary": "Machines that perceive, decide and act in the physical world: Disaster response robots. Status: research. Signature: 4628471ae4623acd",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/technologies/future.html#future-disaster-response-robots"
+  },
+  {
+   "id": "future-ocean-cleanup-robots",
+   "title": "Ocean cleanup robots",
+   "category": "ai-robotics",
+   "summary": "Machines that perceive, decide and act in the physical world: Ocean cleanup robots. Status: research. Signature: 21cc915b3f9f827c",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/technologies/future.html#future-ocean-cleanup-robots"
+  },
+  {
+   "id": "future-space-construction-robots",
+   "title": "Space construction robots",
+   "category": "ai-robotics",
+   "summary": "Machines that perceive, decide and act in the physical world: Space construction robots. Status: research. Signature: ee239142b121d8c0",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/technologies/future.html#future-space-construction-robots"
+  },
+  {
+   "id": "future-self-replicating-probes-concept",
+   "title": "Self-replicating probes concept",
+   "category": "ai-robotics",
+   "summary": "Machines that perceive, decide and act in the physical world: Self-replicating probes concept. Status: spec. Signature: ee06184568ff92c4",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/technologies/future.html#future-self-replicating-probes-concept"
+  },
+  {
+   "id": "future-machine-consciousness-claims-audit",
+   "title": "Machine consciousness claims audit",
+   "category": "ai-robotics",
+   "summary": "Machines that perceive, decide and act in the physical world: Machine consciousness claims audit. Status: spec. Signature: 40e4d40190fa6bcc",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/technologies/future.html#future-machine-consciousness-claims-audit"
+  },
+  {
+   "id": "future-brain-computer-bandwidth",
+   "title": "Brain-computer bandwidth",
+   "category": "ai-robotics",
+   "summary": "Machines that perceive, decide and act in the physical world: Brain-computer bandwidth. Status: spec. Signature: ae9829c9f78bb347",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/technologies/future.html#future-brain-computer-bandwidth"
+  },
+  {
+   "id": "future-collective-intelligence-systems",
+   "title": "Collective intelligence systems",
+   "category": "ai-robotics",
+   "summary": "Machines that perceive, decide and act in the physical world: Collective intelligence systems. Status: spec. Signature: c9dd1288dba02bf4",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/technologies/future.html#future-collective-intelligence-systems"
+  },
+  {
+   "id": "future-ai-governance-tooling",
+   "title": "AI governance tooling",
+   "category": "ai-robotics",
+   "summary": "Machines that perceive, decide and act in the physical world: AI governance tooling. Status: speculative. Signature: 4f0297d7ceb82408",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/technologies/future.html#future-ai-governance-tooling"
+  },
+  {
+   "id": "future-singularity-scenario-planning",
+   "title": "Singularity scenario planning",
+   "category": "ai-robotics",
+   "summary": "Machines that perceive, decide and act in the physical world: Singularity scenario planning. Status: speculative. Signature: fe257455e532eb72",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/technologies/future.html#future-singularity-scenario-planning"
+  },
+  {
+   "id": "future-electric-aviation",
+   "title": "Electric aviation",
+   "category": "transport",
+   "summary": "Moving people and goods faster, cleaner, safer: Electric aviation. Status: simulated. Signature: 84958d0802bccf82",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/technologies/future.html#future-electric-aviation"
+  },
+  {
+   "id": "future-hydrogen-aircraft",
+   "title": "Hydrogen aircraft",
+   "category": "transport",
+   "summary": "Moving people and goods faster, cleaner, safer: Hydrogen aircraft. Status: simulated. Signature: b9f31e45ee4675ab",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/technologies/future.html#future-hydrogen-aircraft"
+  },
+  {
+   "id": "future-maglev-networks",
+   "title": "Maglev networks",
+   "category": "transport",
+   "summary": "Moving people and goods faster, cleaner, safer: Maglev networks. Status: simulated. Signature: 669c03c04391daf0",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/technologies/future.html#future-maglev-networks"
+  },
+  {
+   "id": "future-hyperloop-audit",
+   "title": "Hyperloop audit",
+   "category": "transport",
+   "summary": "Moving people and goods faster, cleaner, safer: Hyperloop audit. Status: simulated. Signature: bb4f61ee1bc834ca",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/technologies/future.html#future-hyperloop-audit"
+  },
+  {
+   "id": "future-autonomous-shipping",
+   "title": "Autonomous shipping",
+   "category": "transport",
+   "summary": "Moving people and goods faster, cleaner, safer: Autonomous shipping. Status: simulated. Signature: 01b606ab766a9fff",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/technologies/future.html#future-autonomous-shipping"
+  },
+  {
+   "id": "future-drone-delivery-networks",
+   "title": "Drone delivery networks",
+   "category": "transport",
+   "summary": "Moving people and goods faster, cleaner, safer: Drone delivery networks. Status: simulated. Signature: 4e9df2ee87e12a92",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/technologies/future.html#future-drone-delivery-networks"
+  },
+  {
+   "id": "future-personal-evtol",
+   "title": "Personal eVTOL",
+   "category": "transport",
+   "summary": "Moving people and goods faster, cleaner, safer: Personal eVTOL. Status: simulated. Signature: 377d26e43a79fa66",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/technologies/future.html#future-personal-evtol"
+  },
+  {
+   "id": "future-underground-freight-tubes",
+   "title": "Underground freight tubes",
+   "category": "transport",
+   "summary": "Moving people and goods faster, cleaner, safer: Underground freight tubes. Status: simulated. Signature: 219921a944e08c35",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/technologies/future.html#future-underground-freight-tubes"
+  },
+  {
+   "id": "future-sail-assisted-cargo",
+   "title": "Sail-assisted cargo",
+   "category": "transport",
+   "summary": "Moving people and goods faster, cleaner, safer: Sail-assisted cargo. Status: research. Signature: 6da5996c20099743",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/technologies/future.html#future-sail-assisted-cargo"
+  },
+  {
+   "id": "future-orbital-point-to-point",
+   "title": "Orbital point-to-point",
+   "category": "transport",
+   "summary": "Moving people and goods faster, cleaner, safer: Orbital point-to-point. Status: research. Signature: 6f7e83d47412e54a",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/technologies/future.html#future-orbital-point-to-point"
+  },
+  {
+   "id": "future-supersonic-revival",
+   "title": "Supersonic revival",
+   "category": "transport",
+   "summary": "Moving people and goods faster, cleaner, safer: Supersonic revival. Status: research. Signature: 6e6dc9ee3d3b197e",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/technologies/future.html#future-supersonic-revival"
+  },
+  {
+   "id": "future-self-driving-buses",
+   "title": "Self-driving buses",
+   "category": "transport",
+   "summary": "Moving people and goods faster, cleaner, safer: Self-driving buses. Status: research. Signature: 468caea48700f9db",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/technologies/future.html#future-self-driving-buses"
+  },
+  {
+   "id": "future-modular-vehicles",
+   "title": "Modular vehicles",
+   "category": "transport",
+   "summary": "Moving people and goods faster, cleaner, safer: Modular vehicles. Status: research. Signature: 9c7736d20fb18b16",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/technologies/future.html#future-modular-vehicles"
+  },
+  {
+   "id": "future-walking-cities-design",
+   "title": "Walking cities design",
+   "category": "transport",
+   "summary": "Moving people and goods faster, cleaner, safer: Walking cities design. Status: research. Signature: 6351c8f3e9491064",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/technologies/future.html#future-walking-cities-design"
+  },
+  {
+   "id": "future-vacuum-tube-freight",
+   "title": "Vacuum tube freight",
+   "category": "transport",
+   "summary": "Moving people and goods faster, cleaner, safer: Vacuum tube freight. Status: spec. Signature: f74012bb5792613a",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/technologies/future.html#future-vacuum-tube-freight"
+  },
+  {
+   "id": "future-beam-powered-launch",
+   "title": "Beam-powered launch",
+   "category": "transport",
+   "summary": "Moving people and goods faster, cleaner, safer: Beam-powered launch. Status: spec. Signature: 3559290765f6c266",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/technologies/future.html#future-beam-powered-launch"
+  },
+  {
+   "id": "future-mass-driver-launch",
+   "title": "Mass driver launch",
+   "category": "transport",
+   "summary": "Moving people and goods faster, cleaner, safer: Mass driver launch. Status: spec. Signature: bf97e2135397d064",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/technologies/future.html#future-mass-driver-launch"
+  },
+  {
+   "id": "future-skyhook-tethers",
+   "title": "Skyhook tethers",
+   "category": "transport",
+   "summary": "Moving people and goods faster, cleaner, safer: Skyhook tethers. Status: spec. Signature: 853003a60f2530d1",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/technologies/future.html#future-skyhook-tethers"
+  },
+  {
+   "id": "future-interplanetary-cyclers",
+   "title": "Interplanetary cyclers",
+   "category": "transport",
+   "summary": "Moving people and goods faster, cleaner, safer: Interplanetary cyclers. Status: speculative. Signature: 22646070c0a687f4",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/technologies/future.html#future-interplanetary-cyclers"
+  },
+  {
+   "id": "future-teleportation-claims-audit",
+   "title": "Teleportation claims audit",
+   "category": "transport",
+   "summary": "Moving people and goods faster, cleaner, safer: Teleportation claims audit. Status: speculative. Signature: 8f489bbf4ffd2fde",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/technologies/future.html#future-teleportation-claims-audit"
+  },
+  {
+   "id": "future-additive-manufacturing-metals",
+   "title": "Additive manufacturing metals",
+   "category": "manufacturing",
+   "summary": "Making things with less waste, labor bottleneck or distance: Additive manufacturing metals. Status: simulated. Signature: 37761a619b349cf5",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/technologies/future.html#future-additive-manufacturing-metals"
+  },
+  {
+   "id": "future-printed-electronics",
+   "title": "Printed electronics",
+   "category": "manufacturing",
+   "summary": "Making things with less waste, labor bottleneck or distance: Printed electronics. Status: simulated. Signature: bbd5ea912752dc48",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/technologies/future.html#future-printed-electronics"
+  },
+  {
+   "id": "future-robotic-microfactories",
+   "title": "Robotic microfactories",
+   "category": "manufacturing",
+   "summary": "Making things with less waste, labor bottleneck or distance: Robotic microfactories. Status: simulated. Signature: d9b0aee8e5bc81a1",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/technologies/future.html#future-robotic-microfactories"
+  },
+  {
+   "id": "future-digital-twins",
+   "title": "Digital twins",
+   "category": "manufacturing",
+   "summary": "Making things with less waste, labor bottleneck or distance: Digital twins. Status: simulated. Signature: a619afa66bb8705c",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/technologies/future.html#future-digital-twins"
+  },
+  {
+   "id": "future-lights-out-factories",
+   "title": "Lights-out factories",
+   "category": "manufacturing",
+   "summary": "Making things with less waste, labor bottleneck or distance: Lights-out factories. Status: simulated. Signature: d83fa63a7396fd4b",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/technologies/future.html#future-lights-out-factories"
+  },
+  {
+   "id": "future-molecular-assemblers-concept",
+   "title": "Molecular assemblers concept",
+   "category": "manufacturing",
+   "summary": "Making things with less waste, labor bottleneck or distance: Molecular assemblers concept. Status: simulated. Signature: bced7597bb229d0c",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/technologies/future.html#future-molecular-assemblers-concept"
+  },
+  {
+   "id": "future-self-replicating-factories-concept",
+   "title": "Self-replicating factories concept",
+   "category": "manufacturing",
+   "summary": "Making things with less waste, labor bottleneck or distance: Self-replicating factories concept. Status: simulated. Signature: 588e808a90949c20",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/technologies/future.html#future-self-replicating-factories-concept"
+  },
+  {
+   "id": "future-circular-manufacturing",
+   "title": "Circular manufacturing",
+   "category": "manufacturing",
+   "summary": "Making things with less waste, labor bottleneck or distance: Circular manufacturing. Status: simulated. Signature: 654cd5226604f633",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/technologies/future.html#future-circular-manufacturing"
+  },
+  {
+   "id": "future-on-orbit-manufacturing",
+   "title": "On-orbit manufacturing",
+   "category": "manufacturing",
+   "summary": "Making things with less waste, labor bottleneck or distance: On-orbit manufacturing. Status: research. Signature: 942ef468db9cd2f8",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/technologies/future.html#future-on-orbit-manufacturing"
+  },
+  {
+   "id": "future-printed-buildings",
+   "title": "Printed buildings",
+   "category": "manufacturing",
+   "summary": "Making things with less waste, labor bottleneck or distance: Printed buildings. Status: research. Signature: bc14975fbe54401c",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/technologies/future.html#future-printed-buildings"
+  },
+  {
+   "id": "future-food-printing",
+   "title": "Food printing",
+   "category": "manufacturing",
+   "summary": "Making things with less waste, labor bottleneck or distance: Food printing. Status: research. Signature: 203d2872ed80a8da",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/technologies/future.html#future-food-printing"
+  },
+  {
+   "id": "future-textile-robotics",
+   "title": "Textile robotics",
+   "category": "manufacturing",
+   "summary": "Making things with less waste, labor bottleneck or distance: Textile robotics. Status: research. Signature: 2de46bb0816b1dd5",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/technologies/future.html#future-textile-robotics"
+  },
+  {
+   "id": "future-chiplet-ecosystems",
+   "title": "Chiplet ecosystems",
+   "category": "manufacturing",
+   "summary": "Making things with less waste, labor bottleneck or distance: Chiplet ecosystems. Status: research. Signature: de324f8b125f6ad4",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/technologies/future.html#future-chiplet-ecosystems"
+  },
+  {
+   "id": "future-open-hardware-standards",
+   "title": "Open hardware standards",
+   "category": "manufacturing",
+   "summary": "Making things with less waste, labor bottleneck or distance: Open hardware standards. Status: research. Signature: e77b4b00bec763af",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/technologies/future.html#future-open-hardware-standards"
+  },
+  {
+   "id": "future-repair-first-design",
+   "title": "Repair-first design",
+   "category": "manufacturing",
+   "summary": "Making things with less waste, labor bottleneck or distance: Repair-first design. Status: spec. Signature: 8fe24a1e456beae8",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/technologies/future.html#future-repair-first-design"
+  },
+  {
+   "id": "future-atomic-precision-manufacturing",
+   "title": "Atomic precision manufacturing",
+   "category": "manufacturing",
+   "summary": "Making things with less waste, labor bottleneck or distance: Atomic precision manufacturing. Status: spec. Signature: 71462c5f8b6bf4ee",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/technologies/future.html#future-atomic-precision-manufacturing"
+  },
+  {
+   "id": "future-programmable-assembly",
+   "title": "Programmable assembly",
+   "category": "manufacturing",
+   "summary": "Making things with less waste, labor bottleneck or distance: Programmable assembly. Status: spec. Signature: 3076e1616922c268",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/technologies/future.html#future-programmable-assembly"
+  },
+  {
+   "id": "future-bio-manufacturing",
+   "title": "Bio-manufacturing",
+   "category": "manufacturing",
+   "summary": "Making things with less waste, labor bottleneck or distance: Bio-manufacturing. Status: spec. Signature: 75faf045d158f51c",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/technologies/future.html#future-bio-manufacturing"
+  },
+  {
+   "id": "future-waste-to-feedstock",
+   "title": "Waste-to-feedstock",
+   "category": "manufacturing",
+   "summary": "Making things with less waste, labor bottleneck or distance: Waste-to-feedstock. Status: speculative. Signature: bce4dd4427ddcd79",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/technologies/future.html#future-waste-to-feedstock"
+  },
+  {
+   "id": "future-civilization-factory-seeds",
+   "title": "Civilization factory seeds",
+   "category": "manufacturing",
+   "summary": "Making things with less waste, labor bottleneck or distance: Civilization factory seeds. Status: speculative. Signature: 21ee61cd478497ce",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/technologies/future.html#future-civilization-factory-seeds"
+  },
+  {
+   "id": "future-laser-satellite-links",
+   "title": "Laser satellite links",
+   "category": "communications",
+   "summary": "Moving information farther, faster, more securely: Laser satellite links. Status: simulated. Signature: b582432ea296ae44",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/technologies/future.html#future-laser-satellite-links"
+  },
+  {
+   "id": "future-quantum-key-distribution",
+   "title": "Quantum key distribution",
+   "category": "communications",
+   "summary": "Moving information farther, faster, more securely: Quantum key distribution. Status: simulated. Signature: 671373a631b68655",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/technologies/future.html#future-quantum-key-distribution"
+  },
+  {
+   "id": "future-mesh-internet",
+   "title": "Mesh internet",
+   "category": "communications",
+   "summary": "Moving information farther, faster, more securely: Mesh internet. Status: simulated. Signature: 83457f0224fa86d6",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/technologies/future.html#future-mesh-internet"
+  },
+  {
+   "id": "future-delay-tolerant-networking",
+   "title": "Delay-tolerant networking",
+   "category": "communications",
+   "summary": "Moving information farther, faster, more securely: Delay-tolerant networking. Status: simulated. Signature: 1a8a54efc05af1da",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/technologies/future.html#future-delay-tolerant-networking"
+  },
+  {
+   "id": "future-underwater-optical-comms",
+   "title": "Underwater optical comms",
+   "category": "communications",
+   "summary": "Moving information farther, faster, more securely: Underwater optical comms. Status: simulated. Signature: c2eaa906e08292ce",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/technologies/future.html#future-underwater-optical-comms"
+  },
+  {
+   "id": "future-brain-to-text-interfaces",
+   "title": "Brain-to-text interfaces",
+   "category": "communications",
+   "summary": "Moving information farther, faster, more securely: Brain-to-text interfaces. Status: simulated. Signature: 06e67227734c17da",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/technologies/future.html#future-brain-to-text-interfaces"
+  },
+  {
+   "id": "future-holographic-telepresence",
+   "title": "Holographic telepresence",
+   "category": "communications",
+   "summary": "Moving information farther, faster, more securely: Holographic telepresence. Status: simulated. Signature: dda4f6b565490b9b",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/technologies/future.html#future-holographic-telepresence"
+  },
+  {
+   "id": "future-semantic-compression",
+   "title": "Semantic compression",
+   "category": "communications",
+   "summary": "Moving information farther, faster, more securely: Semantic compression. Status: simulated. Signature: 45e8d95b87be7634",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/technologies/future.html#future-semantic-compression"
+  },
+  {
+   "id": "future-ai-translation-universal",
+   "title": "AI translation universal",
+   "category": "communications",
+   "summary": "Moving information farther, faster, more securely: AI translation universal. Status: research. Signature: fec4f76a3838d40f",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/technologies/future.html#future-ai-translation-universal"
+  },
+  {
+   "id": "future-optical-ground-stations",
+   "title": "Optical ground stations",
+   "category": "communications",
+   "summary": "Moving information farther, faster, more securely: Optical ground stations. Status: research. Signature: 12b2a98102cb12a8",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/technologies/future.html#future-optical-ground-stations"
+  },
+  {
+   "id": "future-interplanetary-internet",
+   "title": "Interplanetary internet",
+   "category": "communications",
+   "summary": "Moving information farther, faster, more securely: Interplanetary internet. Status: research. Signature: a1f86c134187df20",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/technologies/future.html#future-interplanetary-internet"
+  },
+  {
+   "id": "future-neutrino-comms-concept",
+   "title": "Neutrino comms concept",
+   "category": "communications",
+   "summary": "Moving information farther, faster, more securely: Neutrino comms concept. Status: research. Signature: 86d2ae3632287ffb",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/technologies/future.html#future-neutrino-comms-concept"
+  },
+  {
+   "id": "future-gravitational-wave-comms-audit",
+   "title": "Gravitational wave comms audit",
+   "category": "communications",
+   "summary": "Moving information farther, faster, more securely: Gravitational wave comms audit. Status: research. Signature: 1634a61798ee864c",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/technologies/future.html#future-gravitational-wave-comms-audit"
+  },
+  {
+   "id": "future-molecular-communication",
+   "title": "Molecular communication",
+   "category": "communications",
+   "summary": "Moving information farther, faster, more securely: Molecular communication. Status: research. Signature: 17dec2bb852e56b8",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/technologies/future.html#future-molecular-communication"
+  },
+  {
+   "id": "future-ambient-backscatter",
+   "title": "Ambient backscatter",
+   "category": "communications",
+   "summary": "Moving information farther, faster, more securely: Ambient backscatter. Status: spec. Signature: db6516a8d0b31875",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/technologies/future.html#future-ambient-backscatter"
+  },
+  {
+   "id": "future-6g-terahertz-links",
+   "title": "6G terahertz links",
+   "category": "communications",
+   "summary": "Moving information farther, faster, more securely: 6G terahertz links. Status: spec. Signature: 78dce9778da67e53",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/technologies/future.html#future-6g-terahertz-links"
+  },
+  {
+   "id": "future-free-space-optical-cities",
+   "title": "Free-space optical cities",
+   "category": "communications",
+   "summary": "Moving information farther, faster, more securely: Free-space optical cities. Status: spec. Signature: 55ccac65d13562c4",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/technologies/future.html#future-free-space-optical-cities"
+  },
+  {
+   "id": "future-archive-grade-protocols",
+   "title": "Archive-grade protocols",
+   "category": "communications",
+   "summary": "Moving information farther, faster, more securely: Archive-grade protocols. Status: spec. Signature: 4b725826aced81d1",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/technologies/future.html#future-archive-grade-protocols"
+  },
+  {
+   "id": "future-galactic-beacon-design",
+   "title": "Galactic beacon design",
+   "category": "communications",
+   "summary": "Moving information farther, faster, more securely: Galactic beacon design. Status: speculative. Signature: 1803753f5812dce3",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/technologies/future.html#future-galactic-beacon-design"
+  },
+  {
+   "id": "future-universal-seed-messaging",
+   "title": "Universal seed messaging",
+   "category": "communications",
+   "summary": "Moving information farther, faster, more securely: Universal seed messaging. Status: speculative. Signature: aaabd24ee1095d62",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/technologies/future.html#future-universal-seed-messaging"
+  },
+  {
+   "id": "future-quantum-sensors",
+   "title": "Quantum sensors",
+   "category": "sensing-environment",
+   "summary": "Measuring the world and universe more precisely: Quantum sensors. Status: simulated. Signature: 0fcf45c4fcf7c885",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/technologies/future.html#future-quantum-sensors"
+  },
+  {
+   "id": "future-gravimeters-portable",
+   "title": "Gravimeters portable",
+   "category": "sensing-environment",
+   "summary": "Measuring the world and universe more precisely: Gravimeters portable. Status: simulated. Signature: 0890381934558065",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/technologies/future.html#future-gravimeters-portable"
+  },
+  {
+   "id": "future-climate-digital-twin",
+   "title": "Climate digital twin",
+   "category": "sensing-environment",
+   "summary": "Measuring the world and universe more precisely: Climate digital twin. Status: simulated. Signature: fa61645bb4aefe30",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/technologies/future.html#future-climate-digital-twin"
+  },
+  {
+   "id": "future-ocean-sensor-webs",
+   "title": "Ocean sensor webs",
+   "category": "sensing-environment",
+   "summary": "Measuring the world and universe more precisely: Ocean sensor webs. Status: simulated. Signature: 2135fce049e7ae17",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/technologies/future.html#future-ocean-sensor-webs"
+  },
+  {
+   "id": "future-wildfire-prediction",
+   "title": "Wildfire prediction",
+   "category": "sensing-environment",
+   "summary": "Measuring the world and universe more precisely: Wildfire prediction. Status: simulated. Signature: 0797ea5cc53211c5",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/technologies/future.html#future-wildfire-prediction"
+  },
+  {
+   "id": "future-earthquake-early-warning",
+   "title": "Earthquake early warning",
+   "category": "sensing-environment",
+   "summary": "Measuring the world and universe more precisely: Earthquake early warning. Status: simulated. Signature: 00acf65f1b4c85d1",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/technologies/future.html#future-earthquake-early-warning"
+  },
+  {
+   "id": "future-air-quality-mesh",
+   "title": "Air quality mesh",
+   "category": "sensing-environment",
+   "summary": "Measuring the world and universe more precisely: Air quality mesh. Status: simulated. Signature: 5d8866db3d0069df",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/technologies/future.html#future-air-quality-mesh"
+  },
+  {
+   "id": "future-biodiversity-monitoring-ai",
+   "title": "Biodiversity monitoring AI",
+   "category": "sensing-environment",
+   "summary": "Measuring the world and universe more precisely: Biodiversity monitoring AI. Status: simulated. Signature: da2dc856950fed36",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/technologies/future.html#future-biodiversity-monitoring-ai"
+  },
+  {
+   "id": "future-carbon-accounting",
+   "title": "Carbon accounting",
+   "category": "sensing-environment",
+   "summary": "Measuring the world and universe more precisely: Carbon accounting. Status: research. Signature: f8d105b2ebc0c67c",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/technologies/future.html#future-carbon-accounting"
+  },
+  {
+   "id": "future-fusion-plasma-diagnostics",
+   "title": "Fusion plasma diagnostics",
+   "category": "sensing-environment",
+   "summary": "Measuring the world and universe more precisely: Fusion plasma diagnostics. Status: research. Signature: d4d21e1be2fb2d4a",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/technologies/future.html#future-fusion-plasma-diagnostics"
+  },
+  {
+   "id": "future-exoplanet-imaging",
+   "title": "Exoplanet imaging",
+   "category": "sensing-environment",
+   "summary": "Measuring the world and universe more precisely: Exoplanet imaging. Status: research. Signature: 4a35ec44254e3365",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/technologies/future.html#future-exoplanet-imaging"
+  },
+  {
+   "id": "future-gravitational-wave-observatories",
+   "title": "Gravitational wave observatories",
+   "category": "sensing-environment",
+   "summary": "Measuring the world and universe more precisely: Gravitational wave observatories. Status: research. Signature: 440a932903e956bc",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/technologies/future.html#future-gravitational-wave-observatories"
+  },
+  {
+   "id": "future-neutrino-observatories",
+   "title": "Neutrino observatories",
+   "category": "sensing-environment",
+   "summary": "Measuring the world and universe more precisely: Neutrino observatories. Status: research. Signature: f572841f4eaf1165",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/technologies/future.html#future-neutrino-observatories"
+  },
+  {
+   "id": "future-dark-matter-searches",
+   "title": "Dark matter searches",
+   "category": "sensing-environment",
+   "summary": "Measuring the world and universe more precisely: Dark matter searches. Status: research. Signature: 19a81a3974806809",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/technologies/future.html#future-dark-matter-searches"
+  },
+  {
+   "id": "future-planetary-defense-tracking",
+   "title": "Planetary defense tracking",
+   "category": "sensing-environment",
+   "summary": "Measuring the world and universe more precisely: Planetary defense tracking. Status: spec. Signature: fcceab8ec190dbb7",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/technologies/future.html#future-planetary-defense-tracking"
+  },
+  {
+   "id": "future-weather-modification-audit",
+   "title": "Weather modification audit",
+   "category": "sensing-environment",
+   "summary": "Measuring the world and universe more precisely: Weather modification audit. Status: spec. Signature: 8552f2bf07eb8bec",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/technologies/future.html#future-weather-modification-audit"
+  },
+  {
+   "id": "future-geoengineering-governance",
+   "title": "Geoengineering governance",
+   "category": "sensing-environment",
+   "summary": "Measuring the world and universe more precisely: Geoengineering governance. Status: spec. Signature: e14d9271e9c0de75",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/technologies/future.html#future-geoengineering-governance"
+  },
+  {
+   "id": "future-ecosystem-restoration-drones",
+   "title": "Ecosystem restoration drones",
+   "category": "sensing-environment",
+   "summary": "Measuring the world and universe more precisely: Ecosystem restoration drones. Status: spec. Signature: 2783805757960150",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/technologies/future.html#future-ecosystem-restoration-drones"
+  },
+  {
+   "id": "future-soil-carbon-sensors",
+   "title": "Soil carbon sensors",
+   "category": "sensing-environment",
+   "summary": "Measuring the world and universe more precisely: Soil carbon sensors. Status: speculative. Signature: 0214243405897f24",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/technologies/future.html#future-soil-carbon-sensors"
+  },
+  {
+   "id": "future-civilization-risk-dashboard",
+   "title": "Civilization risk dashboard",
+   "category": "sensing-environment",
+   "summary": "Measuring the world and universe more precisely: Civilization risk dashboard. Status: speculative. Signature: c987f5222dfa98ce",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/technologies/future.html#future-civilization-risk-dashboard"
+  },
+  {
+   "id": "future-kardashev-type-i-transition",
+   "title": "Kardashev Type I transition",
+   "category": "civilization-systems",
+   "summary": "Coordination, abundance and survival systems for civilization: Kardashev Type I transition. Status: simulated. Signature: dbb44991062f49a8",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/technologies/future.html#future-kardashev-type-i-transition"
+  },
+  {
+   "id": "future-kardashev-type-ii-concept",
+   "title": "Kardashev Type II concept",
+   "category": "civilization-systems",
+   "summary": "Coordination, abundance and survival systems for civilization: Kardashev Type II concept. Status: simulated. Signature: 3e53f001407dfb54",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/technologies/future.html#future-kardashev-type-ii-concept"
+  },
+  {
+   "id": "future-kardashev-type-iii-concept",
+   "title": "Kardashev Type III concept",
+   "category": "civilization-systems",
+   "summary": "Coordination, abundance and survival systems for civilization: Kardashev Type III concept. Status: simulated. Signature: b022a885b9fc1851",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/technologies/future.html#future-kardashev-type-iii-concept"
+  },
+  {
+   "id": "future-post-scarcity-economics-concept",
+   "title": "Post-scarcity economics concept",
+   "category": "civilization-systems",
+   "summary": "Coordination, abundance and survival systems for civilization: Post-scarcity economics concept. Status: simulated. Signature: db6354893e8a5c0f",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/technologies/future.html#future-post-scarcity-economics-concept"
+  },
+  {
+   "id": "future-universal-basic-services",
+   "title": "Universal basic services",
+   "category": "civilization-systems",
+   "summary": "Coordination, abundance and survival systems for civilization: Universal basic services. Status: simulated. Signature: f5483d8bcadfce1c",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/technologies/future.html#future-universal-basic-services"
+  },
+  {
+   "id": "future-open-science-infrastructure",
+   "title": "Open science infrastructure",
+   "category": "civilization-systems",
+   "summary": "Coordination, abundance and survival systems for civilization: Open science infrastructure. Status: simulated. Signature: 8cf22b33ed4bbb49",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/technologies/future.html#future-open-science-infrastructure"
+  },
+  {
+   "id": "future-global-education-access",
+   "title": "Global education access",
+   "category": "civilization-systems",
+   "summary": "Coordination, abundance and survival systems for civilization: Global education access. Status: simulated. Signature: 40ee26d1b8c647b6",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/technologies/future.html#future-global-education-access"
+  },
+  {
+   "id": "future-digital-identity-sovereignty",
+   "title": "Digital identity sovereignty",
+   "category": "civilization-systems",
+   "summary": "Coordination, abundance and survival systems for civilization: Digital identity sovereignty. Status: simulated. Signature: c36719da00ecbc5c",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/technologies/future.html#future-digital-identity-sovereignty"
+  },
+  {
+   "id": "future-resilient-food-systems",
+   "title": "Resilient food systems",
+   "category": "civilization-systems",
+   "summary": "Coordination, abundance and survival systems for civilization: Resilient food systems. Status: research. Signature: 6d6bcee84751535e",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/technologies/future.html#future-resilient-food-systems"
+  },
+  {
+   "id": "future-water-security-systems",
+   "title": "Water security systems",
+   "category": "civilization-systems",
+   "summary": "Coordination, abundance and survival systems for civilization: Water security systems. Status: research. Signature: da249722a5817eb6",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/technologies/future.html#future-water-security-systems"
+  },
+  {
+   "id": "future-housing-abundance-systems",
+   "title": "Housing abundance systems",
+   "category": "civilization-systems",
+   "summary": "Coordination, abundance and survival systems for civilization: Housing abundance systems. Status: research. Signature: 9dd2c436ba536f6e",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/technologies/future.html#future-housing-abundance-systems"
+  },
+  {
+   "id": "future-energy-abundance-planning",
+   "title": "Energy abundance planning",
+   "category": "civilization-systems",
+   "summary": "Coordination, abundance and survival systems for civilization: Energy abundance planning. Status: research. Signature: fb72ba2922fe97d3",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/technologies/future.html#future-energy-abundance-planning"
+  },
+  {
+   "id": "future-knowledge-preservation-vaults",
+   "title": "Knowledge preservation vaults",
+   "category": "civilization-systems",
+   "summary": "Coordination, abundance and survival systems for civilization: Knowledge preservation vaults. Status: research. Signature: fdef224e628a81bb",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/technologies/future.html#future-knowledge-preservation-vaults"
+  },
+  {
+   "id": "future-civilization-checksum",
+   "title": "Civilization checksum",
+   "category": "civilization-systems",
+   "summary": "Coordination, abundance and survival systems for civilization: Civilization checksum. Status: research. Signature: 5cba2022ea23031b",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/technologies/future.html#future-civilization-checksum"
+  },
+  {
+   "id": "future-multi-planetary-governance",
+   "title": "Multi-planetary governance",
+   "category": "civilization-systems",
+   "summary": "Coordination, abundance and survival systems for civilization: Multi-planetary governance. Status: spec. Signature: dd96116b1ac425bf",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/technologies/future.html#future-multi-planetary-governance"
+  },
+  {
+   "id": "future-long-term-risk-governance",
+   "title": "Long-term risk governance",
+   "category": "civilization-systems",
+   "summary": "Coordination, abundance and survival systems for civilization: Long-term risk governance. Status: spec. Signature: ee4a34732af88477",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/technologies/future.html#future-long-term-risk-governance"
+  },
+  {
+   "id": "future-intergenerational-archives",
+   "title": "Intergenerational archives",
+   "category": "civilization-systems",
+   "summary": "Coordination, abundance and survival systems for civilization: Intergenerational archives. Status: spec. Signature: 43d2e1c15c8ce9eb",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/technologies/future.html#future-intergenerational-archives"
+  },
+  {
+   "id": "future-culture-seed-libraries",
+   "title": "Culture seed libraries",
+   "category": "civilization-systems",
+   "summary": "Coordination, abundance and survival systems for civilization: Culture seed libraries. Status: spec. Signature: 98897850368eb483",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/technologies/future.html#future-culture-seed-libraries"
+  },
+  {
+   "id": "future-universal-capability-registry",
+   "title": "Universal capability registry",
+   "category": "civilization-systems",
+   "summary": "Coordination, abundance and survival systems for civilization: Universal capability registry. Status: speculative. Signature: f3ce33701e19b694",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/technologies/future.html#future-universal-capability-registry"
+  },
+  {
+   "id": "future-boundless-upgrade-pathway",
+   "title": "Boundless upgrade pathway",
+   "category": "civilization-systems",
+   "summary": "Coordination, abundance and survival systems for civilization: Boundless upgrade pathway. Status: speculative. Signature: 493ae9767f90e9c8",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/technologies/future.html#future-boundless-upgrade-pathway"
+  }
+ ]
+}

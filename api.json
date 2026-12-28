@@ -108,9 +108,9 @@
  "wave1_updated": "2026-12-27",
  "databases_hub": {
   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/databases/",
-  "section_databases": 23,
+  "section_databases": 25,
   "per_service_databases": 1908,
-  "total": 1931,
+  "total": 1933,
   "database_ai": "own AI per database, local/static; cloud NOT deployed",
   "versions": "original + 2.0 explorer each",
   "phone_app": "separate identity per database/section/service",
@@ -177,5 +177,23 @@
   "textbook_chapters": 75,
   "database": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/databases/database.html?db=lessons",
   "honest": "Original generated, not accredited; static, cloud NOT deployed."
+ },
+ "cool_programs": {
+  "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/software/cool.html",
+  "original": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/software/cool-original.html",
+  "records": 220,
+  "live_demos": 24,
+  "categories": 11,
+  "database": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/databases/database.html?db=cool-programs",
+  "honest": "Original code/specs; 196 spec+maker demo queued weekly"
+ },
+ "future_grade_technology": {
+  "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/technologies/future.html",
+  "original": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/technologies/future-original.html",
+  "records": 220,
+  "fields": 11,
+  "civ_levels": 4,
+  "database": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/databases/database.html?db=future-grade-technology",
+  "honest": "Kardashev-type ladder speculative framework; make-or-replacement; status labeled"
  }
 }

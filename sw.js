@@ -2,7 +2,7 @@
    Round 2: deletes ONLY Singularity-owned caches (singularity-v2- prefix),
    network-first for HTML/JS/JSON/CSS so hourly fixes reach returning phones, cache is offline fallback only; JSON/assets fail honestly
    instead of silently serving HTML. */
-var CACHE = 'singularity-v2-2.0.23';
+var CACHE = 'singularity-v2-2.0.24';
 var PREFIX = 'singularity-v2-';
 var ASSETS = ['./', './index.html', './options.html', './accessible.html', './brain.js', './app.js', './design-tokens.css', './design-system.css',
   './components.css', './animations.css', './responsive.css', './accessibility.css', './theme.js', './navigation.js',
@@ -13,7 +13,7 @@ var ASSETS = ['./', './index.html', './options.html', './accessible.html', './br
   './agents/','./agents/index.html','./agents/agent.html','./agents/agent-original.html','./agents/agents-data.js','./agents/agents-core.js','./agents/accessible.txt',
   './databases/','./databases/index.html','./databases/index-original.html','./databases/database.html','./databases/database-original.html','./databases/db-core.js','./databases/db-ui.js','./databases/databases.json','./databases/accessible.html','./databases/accessible.txt',
   './links/','./links/index.html','./links/original.html','./links/links.js','./links/front-doors.json','./links/accessible.html','./links/accessible.txt','./sectors/','./sectors/index.html','./sectors/original.html','./sectors/sectors.js','./sectors/sectors.json','./sectors/accessible.txt','./technologies/','./technologies/index.html','./technologies/original.html','./technologies/atlas.js','./technologies/technologies.json','./technologies/accessible.txt','./software/','./software/index.html','./software/original.html','./software/atlas.js','./software/software.json','./software/accessible.txt','./visual-wave.js','./activation/','./activation/index.html','./activation/activation.txt','./activation/activation.json','./activation/accessible.html',
-  './jobs/job-original.html','./brain/','./brain/index.html','./brain/original.html','./brain/brain.json','./brain/accessible.txt','./brain/brain-wave2.js','./brain/research.json','./brain/brain-data.json','./upgrades/','./upgrades/index.html','./upgrades/original.html','./upgrades/upgrades.json','./upgrades/accessible.txt','./lessons/','./lessons/index.html','./lessons/original.html','./lessons/lessons.js','./lessons/lessons.json','./lessons/accessible.txt'];
+  './jobs/job-original.html','./brain/','./brain/index.html','./brain/original.html','./brain/brain.json','./brain/accessible.txt','./brain/brain-wave2.js','./brain/research.json','./brain/brain-data.json','./upgrades/','./upgrades/index.html','./upgrades/original.html','./upgrades/upgrades.json','./upgrades/accessible.txt','./lessons/','./lessons/index.html','./lessons/original.html','./lessons/lessons.js','./lessons/lessons.json','./lessons/accessible.txt','./software/cool.html','./software/cool-original.html','./software/cool.js','./software/cool-programs.json','./technologies/future.html','./technologies/future-original.html','./technologies/future.js','./technologies/future-grade.json'];
 self.addEventListener('install', function (e) {
   e.waitUntil(caches.open(CACHE).then(function (c) { return c.addAll(ASSETS); }).then(function () { return self.skipWaiting(); }));
 });

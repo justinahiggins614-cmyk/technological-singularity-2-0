@@ -110,6 +110,12 @@
     { id: 'lesson-archives', label: 'Lesson Archives (all subjects + PC lessons + textbook chapters, player/quiz/SM-2/paths/maker, original+2.0, own database+AI+apps)',
       need: function (m) { return m.lesson_archives === true && (m.lessons_total || 0) >= 200 && (m.pc_lessons || 0) >= 30 && (m.textbook_chapters || 0) >= 50; },
       have: function (m) { return (m.lessons_total || 0) + ' lessons, ' + (m.pc_lessons || 0) + ' PC, ' + (m.textbook_chapters || 0) + ' textbook chapters, ' + (m.lessons_subjects || 0) + ' subjects'; }, missing: 'lesson archives below 200 / PC below 30 / textbook below 50' }
+    ,{ id: 'cool-programs', label: 'Cool Programs library (220 records, 24 live demos, Signature version + full rundown each, maker, own database+AI+apps)',
+      need: function (m) { return (m.cool_programs_total || 0) >= 200 && (m.cool_programs_demos || 0) >= 24; },
+      have: function (m) { return (m.cool_programs_total || 0) + ' cool programs, ' + (m.cool_programs_demos || 0) + ' live demos'; }, missing: 'cool programs below 200 records / 24 demos' },
+    { id: 'future-grade-technology', label: 'Future-Grade Technology (220 records, civ ladder, make-or-replacement, speculative labeled, Signature versions)',
+      need: function (m) { return (m.future_grade_total || 0) >= 200 && (m.future_grade_fields || 0) >= 10; },
+      have: function (m) { return (m.future_grade_total || 0) + ' future-grade records, ' + (m.future_grade_fields || 0) + ' fields'; }, missing: 'future-grade below 200 records / 10 fields' }
   ];
   function checksum(reg) {
     var m = reg.meta || {};

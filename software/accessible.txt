@@ -63,3 +63,4 @@ Service: Automation & bots (legitimate) desk: starter generator, code speck, cal
 Nothing software [software · present]
 Empty programs, no-ops, void generators — verified doing nothing.
 Service: Nothing software desk: starter generator, code speck, calculator (complexity/size), database + database AI, runnable-in-browser demo where possible — system uses it itself, honest labels.
+Cool Programs Library: https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/software/cool.html (220 records, 24 live demos, Signature versions)

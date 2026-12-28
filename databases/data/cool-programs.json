@@ -1,0 +1,1545 @@
+{
+ "name": "Cool Programs Database",
+ "records": [
+  {
+   "id": "cool-generative-art-engine",
+   "title": "Generative art engine",
+   "category": "creative-coding",
+   "summary": "Seeded shapes and color fields that make a new artwork every run Status: live-demo. Signature: 3e5d0e96bd8201ec",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/software/cool.html#cool-generative-art-engine"
+  },
+  {
+   "id": "cool-flow-field-painter",
+   "title": "Flow-field painter",
+   "category": "creative-coding",
+   "summary": "Thousands of particles follow a noise field and paint ribbons Status: live-demo. Signature: c9170deeef76f1ab",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/software/cool.html#cool-flow-field-painter"
+  },
+  {
+   "id": "cool-spirograph-studio",
+   "title": "Spirograph studio",
+   "category": "creative-coding",
+   "summary": "Hypotrochoid curves with live gear controls Status: live-demo. Signature: 8337ba1b3be73c89",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/software/cool.html#cool-spirograph-studio"
+  },
+  {
+   "id": "cool-voronoi-mosaic-maker",
+   "title": "Voronoi mosaic maker",
+   "category": "creative-coding",
+   "summary": "Nearest-seed cells turn points into stained-glass mosaics Status: live-demo. Signature: 422fc8a405f7b0ce",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/software/cool.html#cool-voronoi-mosaic-maker"
+  },
+  {
+   "id": "cool-l-system-plant-grower",
+   "title": "L-system plant grower",
+   "category": "creative-coding",
+   "summary": "Grammar rules grow branching plants and fractals Status: live-demo. Signature: 5b4fb26e928f3be0",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/software/cool.html#cool-l-system-plant-grower"
+  },
+  {
+   "id": "cool-pen-plotter-hatch-generator",
+   "title": "Pen-plotter hatch generator",
+   "category": "creative-coding",
+   "summary": "Line hatching from image brightness for plotter art Status: live-demo. Signature: 27fb020982586c75",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/software/cool.html#cool-pen-plotter-hatch-generator"
+  },
+  {
+   "id": "cool-truchet-tile-composer",
+   "title": "Truchet tile composer",
+   "category": "creative-coding",
+   "summary": "Random quarter-arc tiles form endless patterns Status: live-demo. Signature: 578ffbe13b40b34a",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/software/cool.html#cool-truchet-tile-composer"
+  },
+  {
+   "id": "cool-moir-pattern-lab",
+   "title": "Moir\u00e9 pattern lab",
+   "category": "creative-coding",
+   "summary": "Overlapping grids create interference waves Status: live-demo. Signature: 9e613856936440b0",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/software/cool.html#cool-moir-pattern-lab"
+  },
+  {
+   "id": "cool-color-palette-extractor",
+   "title": "Color palette extractor",
+   "category": "creative-coding",
+   "summary": "Dominant colors pulled from any image by clustering Status: live-demo. Signature: 444e3f6b771021f4",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/software/cool.html#cool-color-palette-extractor"
+  },
+  {
+   "id": "cool-typography-glitch-studio",
+   "title": "Typography glitch studio",
+   "category": "creative-coding",
+   "summary": "Text displaced, sliced and chroma-shifted live Status: live-demo. Signature: 53ec0de5dafec9e2",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/software/cool.html#cool-typography-glitch-studio"
+  },
+  {
+   "id": "cool-kaleidoscope-camera",
+   "title": "Kaleidoscope camera",
+   "category": "creative-coding",
+   "summary": "Mirror segments turn any drawing into symmetry art Status: live-demo. Signature: 3e0f0b0b979ad72c",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/software/cool.html#cool-kaleidoscope-camera"
+  },
+  {
+   "id": "cool-ascii-art-converter",
+   "title": "ASCII art converter",
+   "category": "creative-coding",
+   "summary": "Images redrawn as characters by brightness Status: live-demo. Signature: 0f1e4fc293de7293",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/software/cool.html#cool-ascii-art-converter"
+  },
+  {
+   "id": "cool-pixel-sort-glitcher",
+   "title": "Pixel-sort glitcher",
+   "category": "creative-coding",
+   "summary": "Sorted pixel runs streak images into glitch art Status: live-demo. Signature: e1701447bb83af45",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/software/cool.html#cool-pixel-sort-glitcher"
+  },
+  {
+   "id": "cool-dither-art-maker",
+   "title": "Dither art maker",
+   "category": "creative-coding",
+   "summary": "Floyd-Steinberg dithering for retro print looks Status: live-demo. Signature: 6a7e9e7822f49b83",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/software/cool.html#cool-dither-art-maker"
+  },
+  {
+   "id": "cool-reaction-diffusion-painter",
+   "title": "Reaction-diffusion painter",
+   "category": "creative-coding",
+   "summary": "Gray-Scott chemistry grows coral and fingerprint patterns Status: live-demo. Signature: e99ea9595115aa56",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/software/cool.html#cool-reaction-diffusion-painter"
+  },
+  {
+   "id": "cool-harmonograph-simulator",
+   "title": "Harmonograph simulator",
+   "category": "creative-coding",
+   "summary": "Damped pendulums draw decaying Lissajous art Status: live-demo. Signature: a3c1557f33d600b9",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/software/cool.html#cool-harmonograph-simulator"
+  },
+  {
+   "id": "cool-string-art-generator",
+   "title": "String-art generator",
+   "category": "creative-coding",
+   "summary": "Straight chords approximate curves and portraits Status: live-demo. Signature: 1f4446c90b15990a",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/software/cool.html#cool-string-art-generator"
+  },
+  {
+   "id": "cool-maze-art-portrait",
+   "title": "Maze-art portrait",
+   "category": "creative-coding",
+   "summary": "A solvable maze whose walls shade a picture Status: live-demo. Signature: 5ffe35ebc1a4a2ae",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/software/cool.html#cool-maze-art-portrait"
+  },
+  {
+   "id": "cool-qr-art-designer",
+   "title": "QR-art designer",
+   "category": "creative-coding",
+   "summary": "Artistic codes that still scan, within error-correction limits Status: live-demo. Signature: 41834a33556ee273",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/software/cool.html#cool-qr-art-designer"
+  },
+  {
+   "id": "cool-one-line-drawing-bot",
+   "title": "One-line drawing bot",
+   "category": "creative-coding",
+   "summary": "A single continuous path approximates any image Status: live-demo. Signature: e051d7cab19ec9e6",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/software/cool.html#cool-one-line-drawing-bot"
+  },
+  {
+   "id": "cool-boids-flocking",
+   "title": "Boids flocking",
+   "category": "simulations",
+   "summary": "Separation, alignment and cohesion make lifelike flocks Status: live-demo. Signature: cb71a657fcc121bb",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/software/cool.html#cool-boids-flocking"
+  },
+  {
+   "id": "cool-game-of-life-lab",
+   "title": "Game of Life lab",
+   "category": "simulations",
+   "summary": "Cellular automaton with patterns, guns and oscillators Status: live-demo. Signature: f8b18673e57ae687",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/software/cool.html#cool-game-of-life-lab"
+  },
+  {
+   "id": "cool-langton-ant-colony",
+   "title": "Langton ant colony",
+   "category": "simulations",
+   "summary": "Simple ant rules build highways and chaos Status: live-demo. Signature: a7b8ddff9e0983a8",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/software/cool.html#cool-langton-ant-colony"
+  },
+  {
+   "id": "cool-slime-mold-network",
+   "title": "Slime-mold network",
+   "category": "simulations",
+   "summary": "Agents deposit trails and grow transport networks Status: live-demo. Signature: 50a40a903fba9ad0",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/software/cool.html#cool-slime-mold-network"
+  },
+  {
+   "id": "cool-fluid-smoke-sandbox",
+   "title": "Fluid smoke sandbox",
+   "category": "simulations",
+   "summary": "Grid fluid solver swirls dye in real time Status: spec+maker. Signature: ce45fa3bef0a9683",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/software/cool.html#cool-fluid-smoke-sandbox"
+  },
+  {
+   "id": "cool-cloth-physics",
+   "title": "Cloth physics",
+   "category": "simulations",
+   "summary": "Verlet particles and constraints drape fabric Status: spec+maker. Signature: d394b271d0c0f373",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/software/cool.html#cool-cloth-physics"
+  },
+  {
+   "id": "cool-soft-body-jelly",
+   "title": "Soft-body jelly",
+   "category": "simulations",
+   "summary": "Spring meshes squash, bounce and recover Status: spec+maker. Signature: c9b3093355c81997",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/software/cool.html#cool-soft-body-jelly"
+  },
+  {
+   "id": "cool-orbital-gravity-sandbox",
+   "title": "Orbital gravity sandbox",
+   "category": "simulations",
+   "summary": "N-body planets, slingshots and stable orbits Status: spec+maker. Signature: 0ef9f077aa702c18",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/software/cool.html#cool-orbital-gravity-sandbox"
+  },
+  {
+   "id": "cool-epidemic-spread-model",
+   "title": "Epidemic spread model",
+   "category": "simulations",
+   "summary": "SIR agents show curves, peaks and interventions Status: spec+maker. Signature: 0d8af1ddab31bc5a",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/software/cool.html#cool-epidemic-spread-model"
+  },
+  {
+   "id": "cool-traffic-flow-simulator",
+   "title": "Traffic flow simulator",
+   "category": "simulations",
+   "summary": "Cellular cars create phantom traffic jams Status: spec+maker. Signature: efe6790e4b52ecce",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/software/cool.html#cool-traffic-flow-simulator"
+  },
+  {
+   "id": "cool-sandpile-avalanche",
+   "title": "Sandpile avalanche",
+   "category": "simulations",
+   "summary": "Criticality: grains topple into fractal piles Status: spec+maker. Signature: 3063acf76b0fe59d",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/software/cool.html#cool-sandpile-avalanche"
+  },
+  {
+   "id": "cool-forest-fire-model",
+   "title": "Forest-fire model",
+   "category": "simulations",
+   "summary": "Trees, lightning and regrowth self-organize Status: spec+maker. Signature: ad37e44b1821e36a",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/software/cool.html#cool-forest-fire-model"
+  },
+  {
+   "id": "cool-double-pendulum-chaos",
+   "title": "Double pendulum chaos",
+   "category": "simulations",
+   "summary": "Tiny changes flip the swing \u2014 chaos visualized Status: spec+maker. Signature: f4c6358e6c16a8c2",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/software/cool.html#cool-double-pendulum-chaos"
+  },
+  {
+   "id": "cool-wave-tank",
+   "title": "Wave tank",
+   "category": "simulations",
+   "summary": "Ripple interference, reflection and diffraction Status: spec+maker. Signature: 5478ab458deb65ee",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/software/cool.html#cool-wave-tank"
+  },
+  {
+   "id": "cool-heat-diffusion-lab",
+   "title": "Heat diffusion lab",
+   "category": "simulations",
+   "summary": "Temperature spreads by the heat equation Status: spec+maker. Signature: d778e1fbda3e9aab",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/software/cool.html#cool-heat-diffusion-lab"
+  },
+  {
+   "id": "cool-predator-prey-world",
+   "title": "Predator-prey world",
+   "category": "simulations",
+   "summary": "Lotka-Volterra agents boom and crash Status: spec+maker. Signature: e2ee4d6af7a31e3b",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/software/cool.html#cool-predator-prey-world"
+  },
+  {
+   "id": "cool-bridge-builder-physics",
+   "title": "Bridge builder physics",
+   "category": "simulations",
+   "summary": "Beams under load bend, stress-color and snap Status: spec+maker. Signature: 88505486326c5967",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/software/cool.html#cool-bridge-builder-physics"
+  },
+  {
+   "id": "cool-rocket-ascent-simulator",
+   "title": "Rocket ascent simulator",
+   "category": "simulations",
+   "summary": "Thrust, drag and gravity turn to orbit Status: spec+maker. Signature: b9bc0db5b7f48c42",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/software/cool.html#cool-rocket-ascent-simulator"
+  },
+  {
+   "id": "cool-erosion-terrain-sim",
+   "title": "Erosion terrain sim",
+   "category": "simulations",
+   "summary": "Water droplets carve valleys into heightmaps Status: spec+maker. Signature: 2f4592a7b3a6bce9",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/software/cool.html#cool-erosion-terrain-sim"
+  },
+  {
+   "id": "cool-ant-pheromone-foraging",
+   "title": "Ant pheromone foraging",
+   "category": "simulations",
+   "summary": "Colony trails find shortest food paths Status: spec+maker. Signature: 5de47d1e517f8790",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/software/cool.html#cool-ant-pheromone-foraging"
+  },
+  {
+   "id": "cool-plasma-shader",
+   "title": "Plasma shader",
+   "category": "shaders-graphics",
+   "summary": "Sine-field color plasma from a fragment shader Status: spec+maker. Signature: 11cf7d85c87ab293",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/software/cool.html#cool-plasma-shader"
+  },
+  {
+   "id": "cool-raymarched-sdf-world",
+   "title": "Raymarched SDF world",
+   "category": "shaders-graphics",
+   "summary": "Signed-distance shapes rendered without meshes Status: spec+maker. Signature: 23ba3f16afb88679",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/software/cool.html#cool-raymarched-sdf-world"
+  },
+  {
+   "id": "cool-fractal-zoomer",
+   "title": "Fractal zoomer",
+   "category": "shaders-graphics",
+   "summary": "Mandelbrot and Julia sets zoomed to detail limits Status: spec+maker. Signature: 3ff347352056cdde",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/software/cool.html#cool-fractal-zoomer"
+  },
+  {
+   "id": "cool-2-5d-relighting",
+   "title": "2.5D relighting",
+   "category": "shaders-graphics",
+   "summary": "Normal maps relight flat images from a moving light Status: spec+maker. Signature: cbbc5a3250a6d674",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/software/cool.html#cool-2-5d-relighting"
+  },
+  {
+   "id": "cool-particle-galaxy",
+   "title": "Particle galaxy",
+   "category": "shaders-graphics",
+   "summary": "GPU points spiral into a galaxy Status: spec+maker. Signature: 59bf8c03ffe2838c",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/software/cool.html#cool-particle-galaxy"
+  },
+  {
+   "id": "cool-water-caustics-shader",
+   "title": "Water caustics shader",
+   "category": "shaders-graphics",
+   "summary": "Voronoi light patterns dance like pool floors Status: spec+maker. Signature: 1003bede74774955",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/software/cool.html#cool-water-caustics-shader"
+  },
+  {
+   "id": "cool-toon-shader-studio",
+   "title": "Toon shader studio",
+   "category": "shaders-graphics",
+   "summary": "Cel shading with outline pass Status: spec+maker. Signature: 2ed448d0829f050b",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/software/cool.html#cool-toon-shader-studio"
+  },
+  {
+   "id": "cool-raycaster-engine",
+   "title": "Raycaster engine",
+   "category": "shaders-graphics",
+   "summary": "Wolfenstein-style walls from a 2D grid Status: spec+maker. Signature: 01ee992534f10873",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/software/cool.html#cool-raycaster-engine"
+  },
+  {
+   "id": "cool-software-ray-tracer",
+   "title": "Software ray tracer",
+   "category": "shaders-graphics",
+   "summary": "Spheres, shadows and reflections from scratch Status: spec+maker. Signature: a653806f4409b9e9",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/software/cool.html#cool-software-ray-tracer"
+  },
+  {
+   "id": "cool-path-tracer-mini",
+   "title": "Path tracer mini",
+   "category": "shaders-graphics",
+   "summary": "Monte-Carlo light bouncing converges to realism Status: spec+maker. Signature: 16a5f4106a6f4993",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/software/cool.html#cool-path-tracer-mini"
+  },
+  {
+   "id": "cool-voxel-terrain-engine",
+   "title": "Voxel terrain engine",
+   "category": "shaders-graphics",
+   "summary": "Chunked cubes with greedy meshing concepts Status: spec+maker. Signature: 1a21671f9bf67c2f",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/software/cool.html#cool-voxel-terrain-engine"
+  },
+  {
+   "id": "cool-heightmap-terrain",
+   "title": "Heightmap terrain",
+   "category": "shaders-graphics",
+   "summary": "Noise mountains with slope-based coloring Status: spec+maker. Signature: a5329e608daf6cf9",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/software/cool.html#cool-heightmap-terrain"
+  },
+  {
+   "id": "cool-starfield-warp",
+   "title": "Starfield warp",
+   "category": "shaders-graphics",
+   "summary": "Perspective points rush past the camera Status: spec+maker. Signature: d156ba11d04f8c4e",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/software/cool.html#cool-starfield-warp"
+  },
+  {
+   "id": "cool-fire-effect-classic",
+   "title": "Fire effect classic",
+   "category": "shaders-graphics",
+   "summary": "Demoscene fire from palette and averaging Status: spec+maker. Signature: 2f8f1221805a156d",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/software/cool.html#cool-fire-effect-classic"
+  },
+  {
+   "id": "cool-tunnel-effect",
+   "title": "Tunnel effect",
+   "category": "shaders-graphics",
+   "summary": "Polar mapping flies through an endless tunnel Status: spec+maker. Signature: 818a43cfc0b4d7c1",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/software/cool.html#cool-tunnel-effect"
+  },
+  {
+   "id": "cool-metaballs",
+   "title": "Metaballs",
+   "category": "shaders-graphics",
+   "summary": "Implicit blobs merge and split smoothly Status: spec+maker. Signature: 8b4669e132f9a5b3",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/software/cool.html#cool-metaballs"
+  },
+  {
+   "id": "cool-signed-distance-text",
+   "title": "Signed-distance text",
+   "category": "shaders-graphics",
+   "summary": "Crisp text at any scale from distance fields Status: spec+maker. Signature: 173d3c70b883a0b8",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/software/cool.html#cool-signed-distance-text"
+  },
+  {
+   "id": "cool-bloom-post-process",
+   "title": "Bloom post-process",
+   "category": "shaders-graphics",
+   "summary": "Bright pass, blur and composite glow Status: spec+maker. Signature: 9744bcbe7857f463",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/software/cool.html#cool-bloom-post-process"
+  },
+  {
+   "id": "cool-depth-of-field-toy",
+   "title": "Depth-of-field toy",
+   "category": "shaders-graphics",
+   "summary": "Focal plane blur from a depth buffer Status: spec+maker. Signature: 974b8748216d99ca",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/software/cool.html#cool-depth-of-field-toy"
+  },
+  {
+   "id": "cool-procedural-sky",
+   "title": "Procedural sky",
+   "category": "shaders-graphics",
+   "summary": "Gradient, sun disc and noise clouds in a shader Status: spec+maker. Signature: bb3447b526b51949",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/software/cool.html#cool-procedural-sky"
+  },
+  {
+   "id": "cool-bytebeat-composer",
+   "title": "Bytebeat composer",
+   "category": "audio-music",
+   "summary": "Tiny integer formulas generate chiptune music Status: spec+maker. Signature: 6c541f8fa5f48888",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/software/cool.html#cool-bytebeat-composer"
+  },
+  {
+   "id": "cool-web-synth-studio",
+   "title": "Web synth studio",
+   "category": "audio-music",
+   "summary": "Oscillators, filter and envelope playable by keyboard Status: spec+maker. Signature: ebcc0ee230205169",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/software/cool.html#cool-web-synth-studio"
+  },
+  {
+   "id": "cool-drum-machine",
+   "title": "Drum machine",
+   "category": "audio-music",
+   "summary": "Step sequencer with synthesized kick, hat and snare Status: spec+maker. Signature: 2547faa597405bad",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/software/cool.html#cool-drum-machine"
+  },
+  {
+   "id": "cool-fft-visualizer",
+   "title": "FFT visualizer",
+   "category": "audio-music",
+   "summary": "Frequency bars and waveform from live audio Status: spec+maker. Signature: 0eca0933f02d2b3c",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/software/cool.html#cool-fft-visualizer"
+  },
+  {
+   "id": "cool-karplus-strong-strings",
+   "title": "Karplus-Strong strings",
+   "category": "audio-music",
+   "summary": "Plucked strings from a noise burst and delay line Status: spec+maker. Signature: e2fee0e2b46332ea",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/software/cool.html#cool-karplus-strong-strings"
+  },
+  {
+   "id": "cool-fm-bell-synth",
+   "title": "FM bell synth",
+   "category": "audio-music",
+   "summary": "Frequency modulation makes metallic bells Status: spec+maker. Signature: 233bb4038facadb8",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/software/cool.html#cool-fm-bell-synth"
+  },
+  {
+   "id": "cool-granular-sampler",
+   "title": "Granular sampler",
+   "category": "audio-music",
+   "summary": "Sound sliced into grains and scattered Status: spec+maker. Signature: d9ed679f5ec81cea",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/software/cool.html#cool-granular-sampler"
+  },
+  {
+   "id": "cool-chord-progression-maker",
+   "title": "Chord progression maker",
+   "category": "audio-music",
+   "summary": "Music-theory progressions with voice leading Status: spec+maker. Signature: 068e57ef7149ef47",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/software/cool.html#cool-chord-progression-maker"
+  },
+  {
+   "id": "cool-euclidean-rhythm-generator",
+   "title": "Euclidean rhythm generator",
+   "category": "audio-music",
+   "summary": "Evenly spread beats from Bjorklund algorithm Status: spec+maker. Signature: 35d7dc1e79691c90",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/software/cool.html#cool-euclidean-rhythm-generator"
+  },
+  {
+   "id": "cool-midi-piano-roll",
+   "title": "MIDI piano roll",
+   "category": "audio-music",
+   "summary": "Grid notes scheduled with WebAudio timing Status: spec+maker. Signature: 3c415fd99d425fbe",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/software/cool.html#cool-midi-piano-roll"
+  },
+  {
+   "id": "cool-theremin-mouse",
+   "title": "Theremin mouse",
+   "category": "audio-music",
+   "summary": "Pitch and volume from pointer position Status: spec+maker. Signature: 341c4deaa64e0f64",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/software/cool.html#cool-theremin-mouse"
+  },
+  {
+   "id": "cool-vocoder-toy",
+   "title": "Vocoder toy",
+   "category": "audio-music",
+   "summary": "Voice bands reshape a synth carrier Status: spec+maker. Signature: bb818b492df3ca9f",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/software/cool.html#cool-vocoder-toy"
+  },
+  {
+   "id": "cool-reverb-convolver",
+   "title": "Reverb convolver",
+   "category": "audio-music",
+   "summary": "Impulse responses place sound in spaces Status: spec+maker. Signature: 314fc836c01d3000",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/software/cool.html#cool-reverb-convolver"
+  },
+  {
+   "id": "cool-auto-tune-concept",
+   "title": "Auto-tune concept",
+   "category": "audio-music",
+   "summary": "Pitch detection and correction explained and demoed Status: spec+maker. Signature: 16121479b6695d23",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/software/cool.html#cool-auto-tune-concept"
+  },
+  {
+   "id": "cool-music-genre-classifier-concept",
+   "title": "Music genre classifier concept",
+   "category": "audio-music",
+   "summary": "Features to labels, honest small-model demo Status: spec+maker. Signature: 1ea00e8d7a998951",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/software/cool.html#cool-music-genre-classifier-concept"
+  },
+  {
+   "id": "cool-algorithmic-melody-walker",
+   "title": "Algorithmic melody walker",
+   "category": "audio-music",
+   "summary": "Markov chains compose melodies Status: spec+maker. Signature: 232fbfa4e0365680",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/software/cool.html#cool-algorithmic-melody-walker"
+  },
+  {
+   "id": "cool-808-bass-designer",
+   "title": "808 bass designer",
+   "category": "audio-music",
+   "summary": "Sine drop and saturation shape sub bass Status: spec+maker. Signature: 31b33b9d9e8e5858",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/software/cool.html#cool-808-bass-designer"
+  },
+  {
+   "id": "cool-loop-station",
+   "title": "Loop station",
+   "category": "audio-music",
+   "summary": "Record, layer and quantize loops in browser Status: spec+maker. Signature: a38773c03c530481",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/software/cool.html#cool-loop-station"
+  },
+  {
+   "id": "cool-spectrogram-painter",
+   "title": "Spectrogram painter",
+   "category": "audio-music",
+   "summary": "Draw sound as an image, hear it back Status: spec+maker. Signature: 78f3da616675cfaa",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/software/cool.html#cool-spectrogram-painter"
+  },
+  {
+   "id": "cool-tuning-system-explorer",
+   "title": "Tuning system explorer",
+   "category": "audio-music",
+   "summary": "Equal temperament vs just intonation ratios Status: spec+maker. Signature: 79e8d84c0e4dfa8e",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/software/cool.html#cool-tuning-system-explorer"
+  },
+  {
+   "id": "cool-neural-net-from-scratch",
+   "title": "Neural net from scratch",
+   "category": "ai-ml-demos",
+   "summary": "Backpropagation trained live on XOR and spirals Status: spec+maker. Signature: 88e3643041c836cf",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/software/cool.html#cool-neural-net-from-scratch"
+  },
+  {
+   "id": "cool-k-nn-classifier-playground",
+   "title": "k-NN classifier playground",
+   "category": "ai-ml-demos",
+   "summary": "Vote of nearest points draws decision regions Status: spec+maker. Signature: 5d7350ed35da6638",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/software/cool.html#cool-k-nn-classifier-playground"
+  },
+  {
+   "id": "cool-decision-tree-visualizer",
+   "title": "Decision tree visualizer",
+   "category": "ai-ml-demos",
+   "summary": "Splits chosen by information gain, drawn as a tree Status: spec+maker. Signature: 3fc33c91051e9e5d",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/software/cool.html#cool-decision-tree-visualizer"
+  },
+  {
+   "id": "cool-k-means-clustering",
+   "title": "K-means clustering",
+   "category": "ai-ml-demos",
+   "summary": "Centroids chase points into groups Status: spec+maker. Signature: 6a0cc193798a1fcc",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/software/cool.html#cool-k-means-clustering"
+  },
+  {
+   "id": "cool-linear-regression-lab",
+   "title": "Linear regression lab",
+   "category": "ai-ml-demos",
+   "summary": "Gradient descent fits a line with loss curve Status: spec+maker. Signature: 0dc62bbf0ce78575",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/software/cool.html#cool-linear-regression-lab"
+  },
+  {
+   "id": "cool-genetic-algorithm-evolver",
+   "title": "Genetic algorithm evolver",
+   "category": "ai-ml-demos",
+   "summary": "Selection and mutation evolve solutions Status: spec+maker. Signature: eb96f4e50c442a8f",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/software/cool.html#cool-genetic-algorithm-evolver"
+  },
+  {
+   "id": "cool-q-learning-gridworld",
+   "title": "Q-learning gridworld",
+   "category": "ai-ml-demos",
+   "summary": "Reward tables teach an agent to navigate Status: spec+maker. Signature: a268d154f8aed76a",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/software/cool.html#cool-q-learning-gridworld"
+  },
+  {
+   "id": "cool-markov-text-generator",
+   "title": "Markov text generator",
+   "category": "ai-ml-demos",
+   "summary": "Word chains write in the style of input text Status: spec+maker. Signature: 0d3d9154cc15aefc",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/software/cool.html#cool-markov-text-generator"
+  },
+  {
+   "id": "cool-sentiment-scorer",
+   "title": "Sentiment scorer",
+   "category": "ai-ml-demos",
+   "summary": "Lexicon scoring with honest limits Status: spec+maker. Signature: ff0a85f8bcf8304f",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/software/cool.html#cool-sentiment-scorer"
+  },
+  {
+   "id": "cool-ocr-concept-demo",
+   "title": "OCR concept demo",
+   "category": "ai-ml-demos",
+   "summary": "Template matching reads block characters Status: spec+maker. Signature: 33e052ff8afe41d1",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/software/cool.html#cool-ocr-concept-demo"
+  },
+  {
+   "id": "cool-face-detection-concept",
+   "title": "Face-detection concept",
+   "category": "ai-ml-demos",
+   "summary": "Haar-like features explained, no biometric ID Status: spec+maker. Signature: a7255b8bc098ae38",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/software/cool.html#cool-face-detection-concept"
+  },
+  {
+   "id": "cool-recommendation-engine-toy",
+   "title": "Recommendation engine toy",
+   "category": "ai-ml-demos",
+   "summary": "Collaborative filtering on a ratings matrix Status: spec+maker. Signature: 7bf0cb96a860854a",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/software/cool.html#cool-recommendation-engine-toy"
+  },
+  {
+   "id": "cool-anomaly-detector",
+   "title": "Anomaly detector",
+   "category": "ai-ml-demos",
+   "summary": "Isolation by distance flags outliers Status: spec+maker. Signature: d798f2ec0079cf87",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/software/cool.html#cool-anomaly-detector"
+  },
+  {
+   "id": "cool-perceptron-playground",
+   "title": "Perceptron playground",
+   "category": "ai-ml-demos",
+   "summary": "One neuron learns a separating line Status: spec+maker. Signature: 71532307589e19f3",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/software/cool.html#cool-perceptron-playground"
+  },
+  {
+   "id": "cool-autoencoder-concept",
+   "title": "Autoencoder concept",
+   "category": "ai-ml-demos",
+   "summary": "Bottleneck compression of patterns visualized Status: spec+maker. Signature: 6c785a1261b7359e",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/software/cool.html#cool-autoencoder-concept"
+  },
+  {
+   "id": "cool-attention-visualizer",
+   "title": "Attention visualizer",
+   "category": "ai-ml-demos",
+   "summary": "Query-key weights shown as a heat map Status: spec+maker. Signature: a6349aaa77a41570",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/software/cool.html#cool-attention-visualizer"
+  },
+  {
+   "id": "cool-token-budget-calculator",
+   "title": "Token budget calculator",
+   "category": "ai-ml-demos",
+   "summary": "Context windows, tokens and cost estimated honestly Status: spec+maker. Signature: 75e7cd12d1e5ff96",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/software/cool.html#cool-token-budget-calculator"
+  },
+  {
+   "id": "cool-embedding-map",
+   "title": "Embedding map",
+   "category": "ai-ml-demos",
+   "summary": "Words placed by similarity in 2D projection Status: spec+maker. Signature: 85457fa19a542861",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/software/cool.html#cool-embedding-map"
+  },
+  {
+   "id": "cool-prompt-pattern-library",
+   "title": "Prompt pattern library",
+   "category": "ai-ml-demos",
+   "summary": "Reusable prompt structures with examples Status: spec+maker. Signature: 7e0bcb2855788189",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/software/cool.html#cool-prompt-pattern-library"
+  },
+  {
+   "id": "cool-local-llm-runner-concept",
+   "title": "Local LLM runner concept",
+   "category": "ai-ml-demos",
+   "summary": "Quantized models on device, spec and limits Status: spec+maker. Signature: 7114f622c715a213",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/software/cool.html#cool-local-llm-runner-concept"
+  },
+  {
+   "id": "cool-fuzzy-finder",
+   "title": "Fuzzy finder",
+   "category": "terminal-tools",
+   "summary": "Subsequence matching ranks files as you type Status: spec+maker. Signature: fabc2642afbdb379",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/software/cool.html#cool-fuzzy-finder"
+  },
+  {
+   "id": "cool-terminal-git-graph",
+   "title": "Terminal git graph",
+   "category": "terminal-tools",
+   "summary": "Branches and merges drawn in text Status: spec+maker. Signature: 5a2a7b5b24fc5093",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/software/cool.html#cool-terminal-git-graph"
+  },
+  {
+   "id": "cool-syntax-highlight-cat",
+   "title": "Syntax-highlight cat",
+   "category": "terminal-tools",
+   "summary": "Code colored by token rules in terminal style Status: spec+maker. Signature: 54a32ccf6f88bdc4",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/software/cool.html#cool-syntax-highlight-cat"
+  },
+  {
+   "id": "cool-modern-ls",
+   "title": "Modern ls",
+   "category": "terminal-tools",
+   "summary": "Icons, git status and tree views for folders Status: spec+maker. Signature: 575aa3c53fe3b8eb",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/software/cool.html#cool-modern-ls"
+  },
+  {
+   "id": "cool-markdown-cli-renderer",
+   "title": "Markdown CLI renderer",
+   "category": "terminal-tools",
+   "summary": "Headings, tables and code rendered as text Status: spec+maker. Signature: 74abacc4993d36a1",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/software/cool.html#cool-markdown-cli-renderer"
+  },
+  {
+   "id": "cool-json-graph-visualizer",
+   "title": "JSON graph visualizer",
+   "category": "terminal-tools",
+   "summary": "Nested JSON drawn as a node graph Status: spec+maker. Signature: d574f48cdca21abc",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/software/cool.html#cool-json-graph-visualizer"
+  },
+  {
+   "id": "cool-text-to-diagram",
+   "title": "Text-to-diagram",
+   "category": "terminal-tools",
+   "summary": "ASCII boxes and arrows from a simple DSL Status: spec+maker. Signature: b7e6a9648a6b68b7",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/software/cool.html#cool-text-to-diagram"
+  },
+  {
+   "id": "cool-hand-drawn-whiteboard",
+   "title": "Hand-drawn whiteboard",
+   "category": "terminal-tools",
+   "summary": "Sketchy strokes, shapes and export Status: spec+maker. Signature: 0794186ebe7f8da0",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/software/cool.html#cool-hand-drawn-whiteboard"
+  },
+  {
+   "id": "cool-code-image-maker",
+   "title": "Code-image maker",
+   "category": "terminal-tools",
+   "summary": "Beautiful screenshots of code snippets Status: spec+maker. Signature: 1d44f04fb238b641",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/software/cool.html#cool-code-image-maker"
+  },
+  {
+   "id": "cool-regex-tester",
+   "title": "Regex tester",
+   "category": "terminal-tools",
+   "summary": "Live matches with group highlighting Status: spec+maker. Signature: 93e2dc8d82d1213e",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/software/cool.html#cool-regex-tester"
+  },
+  {
+   "id": "cool-cron-expression-explainer",
+   "title": "Cron expression explainer",
+   "category": "terminal-tools",
+   "summary": "Schedules translated to plain English Status: spec+maker. Signature: 6ba9c20a4d973b8b",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/software/cool.html#cool-cron-expression-explainer"
+  },
+  {
+   "id": "cool-diff-viewer",
+   "title": "Diff viewer",
+   "category": "terminal-tools",
+   "summary": "Line diffs with word-level highlights Status: spec+maker. Signature: 7340a2c6eed84a19",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/software/cool.html#cool-diff-viewer"
+  },
+  {
+   "id": "cool-hex-editor-concept",
+   "title": "Hex editor concept",
+   "category": "terminal-tools",
+   "summary": "Bytes, offsets and ASCII side by side Status: spec+maker. Signature: 5f253073fb2eede6",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/software/cool.html#cool-hex-editor-concept"
+  },
+  {
+   "id": "cool-log-tail-analyzer",
+   "title": "Log tail analyzer",
+   "category": "terminal-tools",
+   "summary": "Patterns, rates and error spikes from logs Status: spec+maker. Signature: 47892bbf99d4358a",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/software/cool.html#cool-log-tail-analyzer"
+  },
+  {
+   "id": "cool-port-scanner-concept",
+   "title": "Port scanner concept",
+   "category": "terminal-tools",
+   "summary": "Localhost service discovery, defensive only Status: spec+maker. Signature: 96add045f9825685",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/software/cool.html#cool-port-scanner-concept"
+  },
+  {
+   "id": "cool-password-strength-meter",
+   "title": "Password strength meter",
+   "category": "terminal-tools",
+   "summary": "Entropy estimation without storing secrets Status: spec+maker. Signature: 6489811cc60c9b56",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/software/cool.html#cool-password-strength-meter"
+  },
+  {
+   "id": "cool-qr-generator",
+   "title": "QR generator",
+   "category": "terminal-tools",
+   "summary": "Text to scannable code, offline Status: spec+maker. Signature: 86a197b3562421b7",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/software/cool.html#cool-qr-generator"
+  },
+  {
+   "id": "cool-unit-converter-hub",
+   "title": "Unit converter hub",
+   "category": "terminal-tools",
+   "summary": "Length, mass, data, energy and more Status: spec+maker. Signature: 2ede988ac0ab6b2e",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/software/cool.html#cool-unit-converter-hub"
+  },
+  {
+   "id": "cool-pomodoro-focus-timer",
+   "title": "Pomodoro focus timer",
+   "category": "terminal-tools",
+   "summary": "Work/rest cycles with statistics Status: spec+maker. Signature: de50f35189fe4afb",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/software/cool.html#cool-pomodoro-focus-timer"
+  },
+  {
+   "id": "cool-habit-tracker-grid",
+   "title": "Habit tracker grid",
+   "category": "terminal-tools",
+   "summary": "Streaks and heat maps for daily habits Status: spec+maker. Signature: b20de921e7f6f043",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/software/cool.html#cool-habit-tracker-grid"
+  },
+  {
+   "id": "cool-expression-interpreter",
+   "title": "Expression interpreter",
+   "category": "dev-tools",
+   "summary": "Tokenizer, parser and evaluator from scratch Status: spec+maker. Signature: f1c4a7423e4c87e5",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/software/cool.html#cool-expression-interpreter"
+  },
+  {
+   "id": "cool-brainf-interpreter",
+   "title": "Brainf*** interpreter",
+   "category": "dev-tools",
+   "summary": "Eight commands, tape and loops \u2014 tiny Turing machine Status: spec+maker. Signature: 7777d72cef0845fe",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/software/cool.html#cool-brainf-interpreter"
+  },
+  {
+   "id": "cool-cpu-simulator",
+   "title": "CPU simulator",
+   "category": "dev-tools",
+   "summary": "Registers, ALU and instruction cycle visualized Status: spec+maker. Signature: 02e9008e1a4259fe",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/software/cool.html#cool-cpu-simulator"
+  },
+  {
+   "id": "cool-circuit-simulator",
+   "title": "Circuit simulator",
+   "category": "dev-tools",
+   "summary": "Logic gates wired into adders and latches Status: spec+maker. Signature: 390b1a553663645a",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/software/cool.html#cool-circuit-simulator"
+  },
+  {
+   "id": "cool-compiler-toy",
+   "title": "Compiler toy",
+   "category": "dev-tools",
+   "summary": "Source to AST to bytecode to execution Status: spec+maker. Signature: 4e91dffab266a3ac",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/software/cool.html#cool-compiler-toy"
+  },
+  {
+   "id": "cool-regex-engine-mini",
+   "title": "Regex engine mini",
+   "category": "dev-tools",
+   "summary": "NFA construction and simulation Status: spec+maker. Signature: b439a87d1342d237",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/software/cool.html#cool-regex-engine-mini"
+  },
+  {
+   "id": "cool-parser-combinator-kit",
+   "title": "Parser combinator kit",
+   "category": "dev-tools",
+   "summary": "Compose grammars from small parsers Status: spec+maker. Signature: 5a087f8ec5b0d142",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/software/cool.html#cool-parser-combinator-kit"
+  },
+  {
+   "id": "cool-git-internals-explorer",
+   "title": "Git internals explorer",
+   "category": "dev-tools",
+   "summary": "Blobs, trees, commits and hashing explained Status: spec+maker. Signature: 6c769ed0d919e536",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/software/cool.html#cool-git-internals-explorer"
+  },
+  {
+   "id": "cool-database-b-tree-visualizer",
+   "title": "Database B-tree visualizer",
+   "category": "dev-tools",
+   "summary": "Inserts split nodes and rebalance Status: spec+maker. Signature: 836676466bdf67fe",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/software/cool.html#cool-database-b-tree-visualizer"
+  },
+  {
+   "id": "cool-hash-table-visualizer",
+   "title": "Hash table visualizer",
+   "category": "dev-tools",
+   "summary": "Buckets, collisions and resizing live Status: spec+maker. Signature: a5222a0d7d7c95b9",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/software/cool.html#cool-hash-table-visualizer"
+  },
+  {
+   "id": "cool-sorting-visualizer",
+   "title": "Sorting visualizer",
+   "category": "dev-tools",
+   "summary": "Bubble to quicksort raced with sound Status: spec+maker. Signature: b2e04569e916c53d",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/software/cool.html#cool-sorting-visualizer"
+  },
+  {
+   "id": "cool-pathfinding-visualizer",
+   "title": "Pathfinding visualizer",
+   "category": "dev-tools",
+   "summary": "A*, Dijkstra and BFS flood a maze Status: spec+maker. Signature: 55a3688de623d56d",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/software/cool.html#cool-pathfinding-visualizer"
+  },
+  {
+   "id": "cool-maze-generator-solver",
+   "title": "Maze generator/solver",
+   "category": "dev-tools",
+   "summary": "Recursive backtracker plus wall follower Status: spec+maker. Signature: e594b257b70812d5",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/software/cool.html#cool-maze-generator-solver"
+  },
+  {
+   "id": "cool-compression-visualizer",
+   "title": "Compression visualizer",
+   "category": "dev-tools",
+   "summary": "Huffman codes and RLE shrink data Status: spec+maker. Signature: fe549b81a9226705",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/software/cool.html#cool-compression-visualizer"
+  },
+  {
+   "id": "cool-error-correction-lab",
+   "title": "Error-correction lab",
+   "category": "dev-tools",
+   "summary": "Hamming codes detect and fix bit flips Status: spec+maker. Signature: 01fe29bc7f0df0a7",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/software/cool.html#cool-error-correction-lab"
+  },
+  {
+   "id": "cool-checksum-studio",
+   "title": "Checksum studio",
+   "category": "dev-tools",
+   "summary": "CRC, FNV and SHA fingerprints compared Status: spec+maker. Signature: 952fb405a33cb86b",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/software/cool.html#cool-checksum-studio"
+  },
+  {
+   "id": "cool-base-converter-lab",
+   "title": "Base converter lab",
+   "category": "dev-tools",
+   "summary": "Binary, octal, hex and custom alphabets Status: spec+maker. Signature: d1931ab893fec970",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/software/cool.html#cool-base-converter-lab"
+  },
+  {
+   "id": "cool-floating-point-explorer",
+   "title": "Floating-point explorer",
+   "category": "dev-tools",
+   "summary": "Sign, exponent and mantissa bits decoded Status: spec+maker. Signature: 84d883ff74f0a91e",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/software/cool.html#cool-floating-point-explorer"
+  },
+  {
+   "id": "cool-unicode-inspector",
+   "title": "Unicode inspector",
+   "category": "dev-tools",
+   "summary": "Code points, UTF-8 bytes and graphemes Status: spec+maker. Signature: 772a96e00f76fe17",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/software/cool.html#cool-unicode-inspector"
+  },
+  {
+   "id": "cool-api-mock-server-concept",
+   "title": "API mock server concept",
+   "category": "dev-tools",
+   "summary": "Fake endpoints for front-end development Status: spec+maker. Signature: 5708dad4fadcc77c",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/software/cool.html#cool-api-mock-server-concept"
+  },
+  {
+   "id": "cool-fourier-epicycles",
+   "title": "Fourier epicycles",
+   "category": "data-viz",
+   "summary": "Rotating circles trace any drawing Status: spec+maker. Signature: 7082c85305b79fd1",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/software/cool.html#cool-fourier-epicycles"
+  },
+  {
+   "id": "cool-sorting-race-charts",
+   "title": "Sorting race charts",
+   "category": "data-viz",
+   "summary": "Algorithm complexity grows before your eyes Status: spec+maker. Signature: 082b804a343034b1",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/software/cool.html#cool-sorting-race-charts"
+  },
+  {
+   "id": "cool-population-pyramid-builder",
+   "title": "Population pyramid builder",
+   "category": "data-viz",
+   "summary": "Age bands mirrored by group Status: spec+maker. Signature: 22f0006ff61b8e53",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/software/cool.html#cool-population-pyramid-builder"
+  },
+  {
+   "id": "cool-choropleth-concept",
+   "title": "Choropleth concept",
+   "category": "data-viz",
+   "summary": "Regions colored by value with honest scales Status: spec+maker. Signature: 064c4b98c8aafcce",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/software/cool.html#cool-choropleth-concept"
+  },
+  {
+   "id": "cool-sankey-flow-maker",
+   "title": "Sankey flow maker",
+   "category": "data-viz",
+   "summary": "Flows split and merge with widths to scale Status: spec+maker. Signature: 7b4beeac913f3b69",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/software/cool.html#cool-sankey-flow-maker"
+  },
+  {
+   "id": "cool-treemap-explorer",
+   "title": "Treemap explorer",
+   "category": "data-viz",
+   "summary": "Nested rectangles sized by value Status: spec+maker. Signature: 9ce0fd43f3926b8d",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/software/cool.html#cool-treemap-explorer"
+  },
+  {
+   "id": "cool-network-graph-explorer",
+   "title": "Network graph explorer",
+   "category": "data-viz",
+   "summary": "Force layout reveals clusters and bridges Status: spec+maker. Signature: 91cb78b5c9ac3479",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/software/cool.html#cool-network-graph-explorer"
+  },
+  {
+   "id": "cool-timeline-builder",
+   "title": "Timeline builder",
+   "category": "data-viz",
+   "summary": "Events on a zoomable time axis Status: spec+maker. Signature: 15d6358b8663e36e",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/software/cool.html#cool-timeline-builder"
+  },
+  {
+   "id": "cool-candlestick-chart-lab",
+   "title": "Candlestick chart lab",
+   "category": "data-viz",
+   "summary": "OHLC candles with moving averages Status: spec+maker. Signature: 4cfbc0423129fd27",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/software/cool.html#cool-candlestick-chart-lab"
+  },
+  {
+   "id": "cool-heatmap-calendar",
+   "title": "Heatmap calendar",
+   "category": "data-viz",
+   "summary": "Year of days colored by intensity Status: spec+maker. Signature: df436c0dceb8ede0",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/software/cool.html#cool-heatmap-calendar"
+  },
+  {
+   "id": "cool-scatter-plot-explorer",
+   "title": "Scatter-plot explorer",
+   "category": "data-viz",
+   "summary": "Correlation, outliers and trend lines Status: spec+maker. Signature: 3b6c060daa940346",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/software/cool.html#cool-scatter-plot-explorer"
+  },
+  {
+   "id": "cool-word-cloud-maker",
+   "title": "Word cloud maker",
+   "category": "data-viz",
+   "summary": "Frequency sized words, stop-words removed Status: spec+maker. Signature: 89949e10787fc290",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/software/cool.html#cool-word-cloud-maker"
+  },
+  {
+   "id": "cool-stream-graph",
+   "title": "Stream graph",
+   "category": "data-viz",
+   "summary": "Stacked flows undulate over time Status: spec+maker. Signature: da653b1c3c08aecc",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/software/cool.html#cool-stream-graph"
+  },
+  {
+   "id": "cool-chord-diagram",
+   "title": "Chord diagram",
+   "category": "data-viz",
+   "summary": "Relationships as arcs between groups Status: spec+maker. Signature: 558cc86083c8e7fe",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/software/cool.html#cool-chord-diagram"
+  },
+  {
+   "id": "cool-sunburst-hierarchy",
+   "title": "Sunburst hierarchy",
+   "category": "data-viz",
+   "summary": "Rings of nested categories Status: spec+maker. Signature: 4fbedb8c13ed772b",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/software/cool.html#cool-sunburst-hierarchy"
+  },
+  {
+   "id": "cool-parallel-coordinates",
+   "title": "Parallel coordinates",
+   "category": "data-viz",
+   "summary": "Many dimensions as crossing lines Status: spec+maker. Signature: 797aa76a4263ca69",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/software/cool.html#cool-parallel-coordinates"
+  },
+  {
+   "id": "cool-box-plot-studio",
+   "title": "Box-plot studio",
+   "category": "data-viz",
+   "summary": "Quartiles, whiskers and outliers Status: spec+maker. Signature: f0fce9a341b10cd9",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/software/cool.html#cool-box-plot-studio"
+  },
+  {
+   "id": "cool-map-projection-explorer",
+   "title": "Map projection explorer",
+   "category": "data-viz",
+   "summary": "Mercator vs equal-area distortion shown Status: spec+maker. Signature: 96f197394b3372e4",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/software/cool.html#cool-map-projection-explorer"
+  },
+  {
+   "id": "cool-election-swing-simulator",
+   "title": "Election swing simulator",
+   "category": "data-viz",
+   "summary": "Seats from votes under different systems Status: spec+maker. Signature: 1215de1ad11478fc",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/software/cool.html#cool-election-swing-simulator"
+  },
+  {
+   "id": "cool-climate-stripe-chart",
+   "title": "Climate stripe chart",
+   "category": "data-viz",
+   "summary": "Warming stripes from temperature anomalies Status: spec+maker. Signature: 54b1d7ffe7b4a2b0",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/software/cool.html#cool-climate-stripe-chart"
+  },
+  {
+   "id": "cool-snake-ai",
+   "title": "Snake AI",
+   "category": "games",
+   "summary": "Pathfinding snake that plans safe routes Status: spec+maker. Signature: a710b4eebcb0e6ef",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/software/cool.html#cool-snake-ai"
+  },
+  {
+   "id": "cool-tetris-clone-concept",
+   "title": "Tetris clone concept",
+   "category": "games",
+   "summary": "Falling blocks, line clears, SRS rotation ideas Status: spec+maker. Signature: a0ae0abb10ed7056",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/software/cool.html#cool-tetris-clone-concept"
+  },
+  {
+   "id": "cool-chess-engine-mini",
+   "title": "Chess engine mini",
+   "category": "games",
+   "summary": "Move generation, alpha-beta and evaluation Status: spec+maker. Signature: d0c84c39cee137ce",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/software/cool.html#cool-chess-engine-mini"
+  },
+  {
+   "id": "cool-minesweeper-solver",
+   "title": "Minesweeper solver",
+   "category": "games",
+   "summary": "Constraint logic flags safe cells Status: spec+maker. Signature: 306a84d5f151513a",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/software/cool.html#cool-minesweeper-solver"
+  },
+  {
+   "id": "cool-sudoku-generator-solver",
+   "title": "Sudoku generator/solver",
+   "category": "games",
+   "summary": "Backtracking with difficulty grading Status: spec+maker. Signature: e6ca7dd8e2df1233",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/software/cool.html#cool-sudoku-generator-solver"
+  },
+  {
+   "id": "cool-2048-merge-game",
+   "title": "2048 merge game",
+   "category": "games",
+   "summary": "Sliding tiles and exponential merges Status: spec+maker. Signature: d2fc5f3d0b3102f3",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/software/cool.html#cool-2048-merge-game"
+  },
+  {
+   "id": "cool-flappy-physics-game",
+   "title": "Flappy physics game",
+   "category": "games",
+   "summary": "Gravity, impulse and collision timing Status: spec+maker. Signature: 3181e9c6d46f0356",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/software/cool.html#cool-flappy-physics-game"
+  },
+  {
+   "id": "cool-breakout-paddle-game",
+   "title": "Breakout paddle game",
+   "category": "games",
+   "summary": "Ball reflection angles and brick grids Status: spec+maker. Signature: a6091d44d5a2de70",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/software/cool.html#cool-breakout-paddle-game"
+  },
+  {
+   "id": "cool-tower-defense-concept",
+   "title": "Tower defense concept",
+   "category": "games",
+   "summary": "Pathing enemies, range rings, economy Status: spec+maker. Signature: a16501102618a1d6",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/software/cool.html#cool-tower-defense-concept"
+  },
+  {
+   "id": "cool-roguelike-dungeon",
+   "title": "Roguelike dungeon",
+   "category": "games",
+   "summary": "Procedural rooms, fog of war, permadeath Status: spec+maker. Signature: 4ba56b33f215c85f",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/software/cool.html#cool-roguelike-dungeon"
+  },
+  {
+   "id": "cool-platformer-physics",
+   "title": "Platformer physics",
+   "category": "games",
+   "summary": "Coyote time, jump buffering, variable height Status: spec+maker. Signature: 3fcebcafde22a71f",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/software/cool.html#cool-platformer-physics"
+  },
+  {
+   "id": "cool-racing-top-down",
+   "title": "Racing top-down",
+   "category": "games",
+   "summary": "Drift physics and checkpoint laps Status: spec+maker. Signature: 68dedb03636f627d",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/software/cool.html#cool-racing-top-down"
+  },
+  {
+   "id": "cool-city-builder-mini",
+   "title": "City builder mini",
+   "category": "games",
+   "summary": "Zoning, power, population feedback loops Status: spec+maker. Signature: 342deae9e1773c22",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/software/cool.html#cool-city-builder-mini"
+  },
+  {
+   "id": "cool-idle-clicker-economy",
+   "title": "Idle clicker economy",
+   "category": "games",
+   "summary": "Exponential costs and prestige resets Status: spec+maker. Signature: c3870965af5cc0c6",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/software/cool.html#cool-idle-clicker-economy"
+  },
+  {
+   "id": "cool-word-game-solver",
+   "title": "Word game solver",
+   "category": "games",
+   "summary": "Dictionary filtering by letter feedback Status: spec+maker. Signature: c0e0a216acf73ebd",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/software/cool.html#cool-word-game-solver"
+  },
+  {
+   "id": "cool-memory-match-game",
+   "title": "Memory match game",
+   "category": "games",
+   "summary": "Cards, timer and streak scoring Status: spec+maker. Signature: 2b35ff636f45ad2a",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/software/cool.html#cool-memory-match-game"
+  },
+  {
+   "id": "cool-typing-speed-racer",
+   "title": "Typing speed racer",
+   "category": "games",
+   "summary": "WPM, accuracy and error heat map Status: spec+maker. Signature: 21cfac7547417c8e",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/software/cool.html#cool-typing-speed-racer"
+  },
+  {
+   "id": "cool-physics-puzzle-sandbox",
+   "title": "Physics puzzle sandbox",
+   "category": "games",
+   "summary": "Ramps, balls and goals Status: spec+maker. Signature: 500460d04ac13294",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/software/cool.html#cool-physics-puzzle-sandbox"
+  },
+  {
+   "id": "cool-card-game-engine-concept",
+   "title": "Card game engine concept",
+   "category": "games",
+   "summary": "Deck, hands, turns and rules as data Status: spec+maker. Signature: 424309fb769d180a",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/software/cool.html#cool-card-game-engine-concept"
+  },
+  {
+   "id": "cool-multiplayer-concept-spec",
+   "title": "Multiplayer concept spec",
+   "category": "games",
+   "summary": "Rooms, state sync and lag compensation labeled Status: spec+maker. Signature: 822715b054e9b07b",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/software/cool.html#cool-multiplayer-concept-spec"
+  },
+  {
+   "id": "cool-build-your-own-search",
+   "title": "Build your own search",
+   "category": "from-scratch",
+   "summary": "Inverted index and TF-IDF ranking Status: spec+maker. Signature: e9fc32ab60e9d856",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/software/cool.html#cool-build-your-own-search"
+  },
+  {
+   "id": "cool-build-your-own-chat",
+   "title": "Build your own chat",
+   "category": "from-scratch",
+   "summary": "WebSocket rooms and message history concept Status: spec+maker. Signature: eca3fb6eddbe70d5",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/software/cool.html#cool-build-your-own-chat"
+  },
+  {
+   "id": "cool-build-your-own-spreadsheet",
+   "title": "Build your own spreadsheet",
+   "category": "from-scratch",
+   "summary": "Cells, formulas and dependency graph Status: spec+maker. Signature: 53c09ae8a861d1e0",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/software/cool.html#cool-build-your-own-spreadsheet"
+  },
+  {
+   "id": "cool-build-your-own-browser-concept",
+   "title": "Build your own browser concept",
+   "category": "from-scratch",
+   "summary": "Parse, layout, paint \u2014 simplified pipeline Status: spec+maker. Signature: 2931c325ea331fd7",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/software/cool.html#cool-build-your-own-browser-concept"
+  },
+  {
+   "id": "cool-build-your-own-os-concept",
+   "title": "Build your own OS concept",
+   "category": "from-scratch",
+   "summary": "Boot, interrupts and scheduling explained Status: spec+maker. Signature: 20ab03159bde2bd0",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/software/cool.html#cool-build-your-own-os-concept"
+  },
+  {
+   "id": "cool-build-your-own-database",
+   "title": "Build your own database",
+   "category": "from-scratch",
+   "summary": "Pages, WAL and transactions in miniature Status: spec+maker. Signature: b73671165eab23fe",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/software/cool.html#cool-build-your-own-database"
+  },
+  {
+   "id": "cool-build-your-own-git",
+   "title": "Build your own git",
+   "category": "from-scratch",
+   "summary": "Content-addressed snapshots and diffs Status: spec+maker. Signature: 9d581f5718d45774",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/software/cool.html#cool-build-your-own-git"
+  },
+  {
+   "id": "cool-build-your-own-docker-concept",
+   "title": "Build your own Docker concept",
+   "category": "from-scratch",
+   "summary": "Namespaces and cgroups explained, spec only Status: spec+maker. Signature: 5f9a4fe67890e129",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/software/cool.html#cool-build-your-own-docker-concept"
+  },
+  {
+   "id": "cool-build-your-own-neural-net",
+   "title": "Build your own neural net",
+   "category": "from-scratch",
+   "summary": "Tensors and autodiff in a few hundred lines Status: spec+maker. Signature: 756605fe4b890a9a",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/software/cool.html#cool-build-your-own-neural-net"
+  },
+  {
+   "id": "cool-build-your-own-ray-tracer",
+   "title": "Build your own ray tracer",
+   "category": "from-scratch",
+   "summary": "Geometry, materials and recursion Status: spec+maker. Signature: bb1af0b8c09ae511",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/software/cool.html#cool-build-your-own-ray-tracer"
+  },
+  {
+   "id": "cool-build-your-own-physics-engine",
+   "title": "Build your own physics engine",
+   "category": "from-scratch",
+   "summary": "Integration, collision and constraints Status: spec+maker. Signature: 2b8baf41ef51ff6f",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/software/cool.html#cool-build-your-own-physics-engine"
+  },
+  {
+   "id": "cool-build-your-own-text-editor",
+   "title": "Build your own text editor",
+   "category": "from-scratch",
+   "summary": "Gap buffer, rendering and key handling Status: spec+maker. Signature: e80d8859272ff31c",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/software/cool.html#cool-build-your-own-text-editor"
+  },
+  {
+   "id": "cool-build-your-own-shell",
+   "title": "Build your own shell",
+   "category": "from-scratch",
+   "summary": "Parse, fork concept, pipes and redirects Status: spec+maker. Signature: 064c15768aa5dff8",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/software/cool.html#cool-build-your-own-shell"
+  },
+  {
+   "id": "cool-build-your-own-dns-resolver",
+   "title": "Build your own DNS resolver",
+   "category": "from-scratch",
+   "summary": "Queries, caching and record types Status: spec+maker. Signature: 3eab98e61fd57ab6",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/software/cool.html#cool-build-your-own-dns-resolver"
+  },
+  {
+   "id": "cool-build-your-own-http-server",
+   "title": "Build your own HTTP server",
+   "category": "from-scratch",
+   "summary": "Sockets, parsing and responses Status: spec+maker. Signature: 8ad0cb5f22085440",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/software/cool.html#cool-build-your-own-http-server"
+  },
+  {
+   "id": "cool-build-your-own-blockchain-concept",
+   "title": "Build your own blockchain concept",
+   "category": "from-scratch",
+   "summary": "Hash-linked blocks, honest limits, no hype Status: spec+maker. Signature: 28228b9b8c27a43e",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/software/cool.html#cool-build-your-own-blockchain-concept"
+  },
+  {
+   "id": "cool-build-your-own-emulator-concept",
+   "title": "Build your own emulator concept",
+   "category": "from-scratch",
+   "summary": "Fetch-decode-execute for a toy CPU Status: spec+maker. Signature: 25e499c556bc1132",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/software/cool.html#cool-build-your-own-emulator-concept"
+  },
+  {
+   "id": "cool-build-your-own-compiler",
+   "title": "Build your own compiler",
+   "category": "from-scratch",
+   "summary": "Lexer to codegen end to end Status: spec+maker. Signature: 1920fc7d42f48bda",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/software/cool.html#cool-build-your-own-compiler"
+  },
+  {
+   "id": "cool-build-your-own-game-engine",
+   "title": "Build your own game engine",
+   "category": "from-scratch",
+   "summary": "Loop, ECS and rendering pipeline Status: spec+maker. Signature: 176f05bd0307de28",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/software/cool.html#cool-build-your-own-game-engine"
+  },
+  {
+   "id": "cool-build-your-own-password-manager-concept",
+   "title": "Build your own password manager concept",
+   "category": "from-scratch",
+   "summary": "KDF, vault encryption, never store plaintext Status: spec+maker. Signature: 94da5bb490cce4df",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/software/cool.html#cool-build-your-own-password-manager-concept"
+  },
+  {
+   "id": "cool-file-organizer",
+   "title": "File organizer",
+   "category": "automation",
+   "summary": "Rules sort downloads by type and date Status: spec+maker. Signature: b29d2f939d458c76",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/software/cool.html#cool-file-organizer"
+  },
+  {
+   "id": "cool-photo-deduper-concept",
+   "title": "Photo deduper concept",
+   "category": "automation",
+   "summary": "Perceptual hashes find near-duplicates Status: spec+maker. Signature: a46fc6512b7ddada",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/software/cool.html#cool-photo-deduper-concept"
+  },
+  {
+   "id": "cool-backup-rotation-planner",
+   "title": "Backup rotation planner",
+   "category": "automation",
+   "summary": "Grandfather-father-son schedules calculated Status: spec+maker. Signature: b70d1e0db6011117",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/software/cool.html#cool-backup-rotation-planner"
+  },
+  {
+   "id": "cool-web-clipper",
+   "title": "Web clipper",
+   "category": "automation",
+   "summary": "Save page text and links into notes Status: spec+maker. Signature: be181d8a9582ba82",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/software/cool.html#cool-web-clipper"
+  },
+  {
+   "id": "cool-rss-reader-concept",
+   "title": "RSS reader concept",
+   "category": "automation",
+   "summary": "Feeds parsed, deduped and ranked Status: spec+maker. Signature: 4205f17271297676",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/software/cool.html#cool-rss-reader-concept"
+  },
+  {
+   "id": "cool-price-watcher-concept",
+   "title": "Price watcher concept",
+   "category": "automation",
+   "summary": "Public page checks with polite rates, spec Status: spec+maker. Signature: 77dd4ca1ac511330",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/software/cool.html#cool-price-watcher-concept"
+  },
+  {
+   "id": "cool-form-filler-concept",
+   "title": "Form filler concept",
+   "category": "automation",
+   "summary": "Your data, your device, approval before submit Status: spec+maker. Signature: c1b27e0d9839f4fb",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/software/cool.html#cool-form-filler-concept"
+  },
+  {
+   "id": "cool-screenshot-annotator",
+   "title": "Screenshot annotator",
+   "category": "automation",
+   "summary": "Arrows, boxes and blur for sharing Status: spec+maker. Signature: 4ebd0bd527b16387",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/software/cool.html#cool-screenshot-annotator"
+  },
+  {
+   "id": "cool-pdf-toolkit-concept",
+   "title": "PDF toolkit concept",
+   "category": "automation",
+   "summary": "Merge, split, rotate in browser Status: spec+maker. Signature: da9045ae7d921482",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/software/cool.html#cool-pdf-toolkit-concept"
+  },
+  {
+   "id": "cool-image-batch-resizer",
+   "title": "Image batch resizer",
+   "category": "automation",
+   "summary": "Canvas pipeline for many images at once Status: spec+maker. Signature: b0e98c1005bb479c",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/software/cool.html#cool-image-batch-resizer"
+  },
+  {
+   "id": "cool-video-trimmer-concept",
+   "title": "Video trimmer concept",
+   "category": "automation",
+   "summary": "In-browser cuts with MediaRecorder limits Status: spec+maker. Signature: 10cebe1eaf59d5cc",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/software/cool.html#cool-video-trimmer-concept"
+  },
+  {
+   "id": "cool-subtitle-editor",
+   "title": "Subtitle editor",
+   "category": "automation",
+   "summary": "Timing, sync and export SRT Status: spec+maker. Signature: f160ec557b798be1",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/software/cool.html#cool-subtitle-editor"
+  },
+  {
+   "id": "cool-meeting-notes-structurer",
+   "title": "Meeting notes structurer",
+   "category": "automation",
+   "summary": "Transcript to decisions and actions Status: spec+maker. Signature: 6e33a0c011b48f8f",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/software/cool.html#cool-meeting-notes-structurer"
+  },
+  {
+   "id": "cool-email-triage-concept",
+   "title": "Email triage concept",
+   "category": "automation",
+   "summary": "Rules and labels, approval before send Status: spec+maker. Signature: bb716b24c3f7cb17",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/software/cool.html#cool-email-triage-concept"
+  },
+  {
+   "id": "cool-calendar-heat-planner",
+   "title": "Calendar heat planner",
+   "category": "automation",
+   "summary": "Find free slots across busy weeks Status: spec+maker. Signature: 103f18fc11d42cf4",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/software/cool.html#cool-calendar-heat-planner"
+  },
+  {
+   "id": "cool-invoice-generator",
+   "title": "Invoice generator",
+   "category": "automation",
+   "summary": "Line items, tax and PDF-ready print Status: spec+maker. Signature: 31523ca2e4312982",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/software/cool.html#cool-invoice-generator"
+  },
+  {
+   "id": "cool-inventory-tracker",
+   "title": "Inventory tracker",
+   "category": "automation",
+   "summary": "Stock, reorder points and alerts Status: spec+maker. Signature: e724540eac4927e3",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/software/cool.html#cool-inventory-tracker"
+  },
+  {
+   "id": "cool-plant-watering-scheduler",
+   "title": "Plant watering scheduler",
+   "category": "automation",
+   "summary": "Species, light and season intervals Status: spec+maker. Signature: 4aad7c749f282ba5",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/software/cool.html#cool-plant-watering-scheduler"
+  },
+  {
+   "id": "cool-workout-planner",
+   "title": "Workout planner",
+   "category": "automation",
+   "summary": "Progressive overload generated plans Status: spec+maker. Signature: 045452dd26751135",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/software/cool.html#cool-workout-planner"
+  },
+  {
+   "id": "cool-recipe-scaler",
+   "title": "Recipe scaler",
+   "category": "automation",
+   "summary": "Ingredients scaled with unit conversion Status: spec+maker. Signature: fd856951f8bb8b89",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/software/cool.html#cool-recipe-scaler"
+  }
+ ]
+}

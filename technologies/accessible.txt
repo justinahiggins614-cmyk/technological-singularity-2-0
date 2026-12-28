@@ -143,3 +143,4 @@ Service: Live example in this network + Maker generator starter (original/2.0, s
 Use websites: Product websites [way-web · present]
 Maker/catalog for a real product type, e.g. computer chip maker.
 Service: Live example in this network + Maker generator starter (original/2.0, static/non-static, phone app, own database).
+Future-Grade Technology: https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/technologies/future.html (220 records, civ ladder, speculative labeled)

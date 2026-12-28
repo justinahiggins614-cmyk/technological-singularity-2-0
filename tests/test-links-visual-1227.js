@@ -30,7 +30,7 @@ ok(tech.counts.technologies===16&&tech.counts.ways_ai===12&&tech.counts.ways_web
 ok(sw.entries.length===16,'software atlas count');
 ok(read('technologies/atlas.js').includes('logUse')&&read('technologies/index.html').includes('dogfood'),'dogfood demos + usage log');
 const reg=jread('capabilities/capabilities.json');
-ok(reg.capabilities.length===872,'registry total '+reg.capabilities.length);
+ok(reg.capabilities.length===876,'registry total '+reg.capabilities.length);
 ok(reg.capabilities.filter(c=>c.id.startsWith('website-type:')).length===453,'Maker 453 entries / 264 types imported');
 ok(reg.capabilities.filter(c=>c.id.startsWith('elf-profession-')).length===72,'ELF 72 imported');
 ok(reg.capabilities.filter(c=>c.id.startsWith('signature-network:')).length===9,'Signature 9 imported');
@@ -38,7 +38,7 @@ ok(new Set(reg.capabilities.map(c=>c.id)).size===reg.capabilities.length,'ids un
 ok(reg.capabilities.every(c=>c.runtime&&c.upgrade&&c.description),'every capability labeled+described');
 const Rg=require(path.join(R,'capabilities/registry.js'));
 const cs=Rg.checksum(reg);
-ok(cs.total===24&&cs.all_done,'checksum 23/21 '+cs.passed+'/'+cs.total+' '+cs.remaining.join(';'));
+ok(cs.total===26&&cs.all_done,'checksum 23/21 '+cs.passed+'/'+cs.total+' '+cs.remaining.join(';'));
 const col=Rg.collapse(reg),ex=Rg.expand(col,reg);
 ok(ex.hash_matches&&ex.total===reg.capabilities.length,'collapse-expand round-trip new hash');
 const bad=JSON.parse(JSON.stringify(reg));bad.meta.links_library=false;
@@ -47,9 +47,9 @@ const A=require(path.join(R,'abilities.js'));
 ok(A.intent('links')==='links'&&A.intent('sectors')==='sectors'&&A.intent('technologies')==='technologies','solver atlas routing');
 ok(read('index.html').includes('heroNet')&&read('index.html').includes('links/'),'homepage visual network + links nav');
 ok(read('capabilities/index.html').includes('capMap'),'capabilities visual map');
-ok(read('sw.js').includes('2.0.23')&&read('sw.js').includes('./links/index.html'),'SW 2.0.22 links assets');
+ok(read('sw.js').includes('2.0.24')&&read('sw.js').includes('./links/index.html'),'SW 2.0.22 links assets');
 const man=jread('databases/databases.json');
-ok(man.databases.length===23&&man.databases.some(d=>d.id==='links'),'22 section databases incl links');
+ok(man.databases.length===25&&man.databases.some(d=>d.id==='links'),'22 section databases incl links');
 for(const id of ['links','sectors','technologies','software']){
   const d=jread('databases/data/'+id+'.json');
   ok(d.records.length>0&&d.ai.name&&d.phone_app.name,id+' own database+AI+app');
