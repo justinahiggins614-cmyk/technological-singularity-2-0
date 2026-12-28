@@ -491,6 +491,138 @@
    "status": "live",
    "runtime": "static",
    "upgrade": "Non-static API + cloud database AI spec-ready, NOT deployed."
+  },
+  {
+   "id": "links",
+   "name": "Links Database",
+   "website": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/links/",
+   "description": "321,000-link library front doors + categories; full gz database pair downloadable.",
+   "records_file": "data/links.json",
+   "records_count": 190,
+   "explorer_2_0": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/databases/database.html?db=links",
+   "explorer_original": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/databases/database-original.html?db=links",
+   "ai": {
+    "name": "Links Database AI",
+    "route": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/databases/database.html?db=links#ai",
+    "does": "Checks this database records, pulls matches, reorganizes by category/count, delivers answer + download. Local/static; cloud not deployed."
+   },
+   "phone_app": {
+    "name": "Links Database",
+    "manifest": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/databases/manifest-links.webmanifest",
+    "manifest_original": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/databases/manifest-links-original.webmanifest",
+    "note": "Separate installable app identity (own name/start_url/scope); original and 2.0 separate."
+   },
+   "network": {
+    "registry_capability": "database-links",
+    "singularity_solver": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/",
+    "hub": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/databases/",
+    "works_with": [
+     "capabilities",
+     "links",
+     "sectors",
+     "technologies",
+     "software"
+    ]
+   }
+  },
+  {
+   "id": "sectors",
+   "name": "Sectors Database",
+   "website": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/sectors/",
+   "description": "Sectors/industries/markets/economies atlas records.",
+   "records_file": "data/sectors.json",
+   "records_count": 204,
+   "explorer_2_0": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/databases/database.html?db=sectors",
+   "explorer_original": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/databases/database-original.html?db=sectors",
+   "ai": {
+    "name": "Sectors Database AI",
+    "route": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/databases/database.html?db=sectors#ai",
+    "does": "Checks this database records, pulls matches, reorganizes by category/count, delivers answer + download. Local/static; cloud not deployed."
+   },
+   "phone_app": {
+    "name": "Sectors Database",
+    "manifest": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/databases/manifest-sectors.webmanifest",
+    "manifest_original": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/databases/manifest-sectors-original.webmanifest",
+    "note": "Separate installable app identity (own name/start_url/scope); original and 2.0 separate."
+   },
+   "network": {
+    "registry_capability": "database-sectors",
+    "singularity_solver": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/",
+    "hub": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/databases/",
+    "works_with": [
+     "capabilities",
+     "links",
+     "sectors",
+     "technologies",
+     "software"
+    ]
+   }
+  },
+  {
+   "id": "technologies",
+   "name": "Technologies Database",
+   "website": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/technologies/",
+   "description": "Technologies + ways to use AI/websites records.",
+   "records_file": "data/technologies.json",
+   "records_count": 36,
+   "explorer_2_0": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/databases/database.html?db=technologies",
+   "explorer_original": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/databases/database-original.html?db=technologies",
+   "ai": {
+    "name": "Technologies Database AI",
+    "route": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/databases/database.html?db=technologies#ai",
+    "does": "Checks this database records, pulls matches, reorganizes by category/count, delivers answer + download. Local/static; cloud not deployed."
+   },
+   "phone_app": {
+    "name": "Technologies Database",
+    "manifest": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/databases/manifest-technologies.webmanifest",
+    "manifest_original": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/databases/manifest-technologies-original.webmanifest",
+    "note": "Separate installable app identity (own name/start_url/scope); original and 2.0 separate."
+   },
+   "network": {
+    "registry_capability": "database-technologies",
+    "singularity_solver": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/",
+    "hub": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/databases/",
+    "works_with": [
+     "capabilities",
+     "links",
+     "sectors",
+     "technologies",
+     "software"
+    ]
+   }
+  },
+  {
+   "id": "software",
+   "name": "Software Database",
+   "website": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/software/",
+   "description": "Software/programs/code-types records.",
+   "records_file": "data/software.json",
+   "records_count": 16,
+   "explorer_2_0": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/databases/database.html?db=software",
+   "explorer_original": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/databases/database-original.html?db=software",
+   "ai": {
+    "name": "Software Database AI",
+    "route": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/databases/database.html?db=software#ai",
+    "does": "Checks this database records, pulls matches, reorganizes by category/count, delivers answer + download. Local/static; cloud not deployed."
+   },
+   "phone_app": {
+    "name": "Software Database",
+    "manifest": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/databases/manifest-software.webmanifest",
+    "manifest_original": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/databases/manifest-software-original.webmanifest",
+    "note": "Separate installable app identity (own name/start_url/scope); original and 2.0 separate."
+   },
+   "network": {
+    "registry_capability": "database-software",
+    "singularity_solver": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/",
+    "hub": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/databases/",
+    "works_with": [
+     "capabilities",
+     "links",
+     "sectors",
+     "technologies",
+     "software"
+    ]
+   }
   }
  ],
  "per_service": {

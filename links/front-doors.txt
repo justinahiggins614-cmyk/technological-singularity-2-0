@@ -1,0 +1,314 @@
+LINKS LIBRARY — FRONT DOORS (readable)
+Full database: 321,000 unique harvested URLs in links-database-public.jsonl.gz + Signature pair.
+Grouped alphabetized curated library: LINKS-LIBRARY.txt.gz (172,275 entries).
+
+'Merica-L Boundless Ecosystem OS [LIVE]
+https://justinahiggins614-cmyk.github.io/jah-databases/the-merica-l-boundless-ecosystem-os.html
+'Merica-L Boundless Front Door [LIVE]
+https://justinahiggins614-cmyk.github.io/jah-databases/boundless-front-door.html
+'Merica-L Command Center [LIVE]
+https://justinahiggins614-cmyk.github.io/jah-databases/command-center.html
+10. The Signature PC System Depository [LIVE]
+https://justinahiggins614-cmyk.github.io/jah-computer-systems/
+11. The Signature Book Depository [LIVE]
+https://justinahiggins614-cmyk.github.io/signature-books/
+12. The Signature Comic Store [LIVE]
+https://justinahiggins614-cmyk.github.io/signature-comics/
+13. The Signature Global Newspaper Archive [LIVE]
+https://justinahiggins614-cmyk.github.io/signature-newspapers/
+14. The Signature AI Mix and Match Generator [LIVE]
+https://justinahiggins614-cmyk.github.io/signature-backend/
+15. The Signature Boundless Generator Archive [LIVE]
+https://justinahiggins614-cmyk.github.io/signature-boundless-generators/
+16. The Signature AI Mix Lab [LIVE]
+https://justinahiggins614-cmyk.github.io/signature-ai-mixlab/
+17. AI Olympics [LIVE]
+https://justinahiggins614-cmyk.github.io/signature-ai-olypics/
+18. The Signature Computer Chip Maker and Archive [LIVE]
+https://justinahiggins614-cmyk.github.io/signature-chip-maker/
+19. The Signature App Archive [LIVE]
+https://justinahiggins614-cmyk.github.io/signature-app-archive/
+2. Signature Universal Paradox Immune Calculator [LIVE]
+https://justinahiggins614-cmyk.github.io/jah-calculator/
+20. The Signature AI to Robot Matcher [LIVE]
+https://justinahiggins614-cmyk.github.io/signature-ai-robot-matcher/
+21. The Signature Experiment Solver [LIVE]
+https://justinahiggins614-cmyk.github.io/signature-experiment-solver/
+22. Signature AI Pixel [LIVE]
+https://justinahiggins614-cmyk.github.io/signature-ai-image-video-maker/
+23. Signature Music Studio [LIVE]
+https://justinahiggins614-cmyk.github.io/signature-ai-song-maker/
+24. The Signature Mr Fix-It [LIVE]
+https://justinahiggins614-cmyk.github.io/signature-fixit/
+25. The Signature University [LIVE]
+https://justinahiggins614-cmyk.github.io/signature-university/
+26. Signature Earth [LIVE]
+https://justinahiggins614-cmyk.github.io/signature-earth/
+27. The Signature Flight School [LIVE]
+https://justinahiggins614-cmyk.github.io/signature-flight-school/
+28. The Signature Game Store [LIVE]
+https://justinahiggins614-cmyk.github.io/signature-game-store/
+29. Signature Website Creator [LIVE]
+https://justinahiggins614-cmyk.github.io/signature-website-creator/
+3. The Signature Dictionary [LIVE]
+https://justinahiggins614-cmyk.github.io/jah-dictionary/
+30. The Signature Antivirus [LIVE]
+https://justinahiggins614-cmyk.github.io/signature-antivirus/
+31. The Signature OS Updater [LIVE]
+https://justinahiggins614-cmyk.github.io/signature-os-updater/
+32. Signature Space Mapping [LIVE]
+https://justinahiggins614-cmyk.github.io/signature-space-mapping/
+33. The Signature Cookbook [LIVE]
+https://justinahiggins614-cmyk.github.io/signature-cookbook/
+34. The Signature Spell Check [LIVE]
+https://justinahiggins614-cmyk.github.io/signature-spell-check/
+35. The Signature Image Grid and Measure [LIVE]
+https://justinahiggins614-cmyk.github.io/signature-image-grid-measure/
+36. The Signature Cyber Mega-Mall [LIVE]
+https://justinahiggins614-cmyk.github.io/signature-cyber-mega-mall/
+37. The Signature 3D Print Mega Mall [LIVE]
+https://justinahiggins614-cmyk.github.io/signature-3d-print/
+38. Signature Llama 2.0 [LIVE]
+https://justinahiggins614-cmyk.github.io/signature-llama-2/
+39. The Signature AI [LIVE]
+https://justinahiggins614-cmyk.github.io/signature-the-ai/
+4. JAH Wiki [LIVE]
+https://justinahiggins614-cmyk.github.io/jah-wiki/
+5. JAH-N Wiki Leaks [LIVE]
+https://justinahiggins614-cmyk.github.io/jah-n-wiki-leaks/
+6. Signature Llama [LIVE]
+https://justinahiggins614-cmyk.github.io/signature-llama/
+7. The Signature AI Phone Book [LIVE]
+https://justinahiggins614-cmyk.github.io/jah-ai-models/
+8. Globally Rejustered Patent Catalog [LIVE]
+https://justinahiggins614-cmyk.github.io/cyber-patent-catalog/
+9. Signature Spec Catalog Pending Patents [LIVE]
+https://justinahiggins614-cmyk.github.io/signature-one-archive/
+Accessible Directory [MISSING]
+https://justinahiggins614-cmyk.github.io/jah-databases/accessible/
+AI Models List (original db) [SHARD-PENDING]
+https://justinahiggins614-cmyk.github.io/jah-databases/db/ai-models/
+Anything Maker 2.0 [LIVE]
+https://justinahiggins614-cmyk.github.io/signature-anything-maker-2-0/
+Anything Maker Pull Manifest [LIVE]
+https://justinahiggins614-cmyk.github.io/signature-anything-maker-2-0/pull-manifest.json
+API (machine-readable) [LIVE]
+https://justinahiggins614-cmyk.github.io/jah-databases/api.json
+Blueprint Maker [LIVE]
+https://justinahiggins614-cmyk.github.io/signature-anything-maker-2-0/blueprint-maker/
+BSC 2.0 [LIVE]
+https://justinahiggins614-cmyk.github.io/signature-math/v2/bsc/
+BSC Database (original) [LIVE]
+https://justinahiggins614-cmyk.github.io/signature-math/bsc/database/
+BSC Database 2.0 [LIVE]
+https://justinahiggins614-cmyk.github.io/signature-math/v2/bsc/database/
+BSC Original [LIVE]
+https://justinahiggins614-cmyk.github.io/signature-math/bsc/
+Calculator List [SHARD-PENDING]
+https://justinahiggins614-cmyk.github.io/jah-databases/db/calculators/universal-calculator-directory.html
+Completion / Final Roadmap [LIVE]
+https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/completion/
+Completion Final Report (txt) [LIVE]
+https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/completion/FINAL-REPORT.txt
+Computer Chip Maker (product website) [LIVE]
+https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/jobs/job.html?id=computer-chip-maker
+Container Master Index (JSON) [LIVE]
+https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/container/master-index.json
+Container — Every Compartment [LIVE]
+https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/container/
+Database Explorer 2.0 Pattern [LIVE]
+https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/databases/database.html?db=jobs
+Database Explorer Original Pattern [LIVE]
+https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/databases/database-original.html?db=agents
+Databases Manifest JSON [LIVE]
+https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/databases/databases.json
+Ecosystem Home Example — Signature Math [LIVE]
+https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/ecosystem/signature-math/
+Ecosystem Hub — Every Home Is a Service [LIVE]
+https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/ecosystem/
+ELF 2.0 — Legal Paperwork Help [LIVE]
+https://justinahiggins614-cmyk.github.io/signature-case-advocate/v2/
+ELF Classic [LIVE]
+https://justinahiggins614-cmyk.github.io/signature-case-advocate/
+ELF Classic + App [LIVE]
+https://justinahiggins614-cmyk.github.io/signature-case-advocate/app/
+Generators List — Registry [LIVE]
+https://justinahiggins614-cmyk.github.io/jah-databases/generator-registry.html
+Identity Lab Database (original) [LIVE]
+https://justinahiggins614-cmyk.github.io/signature-math/identity/database/
+Identity Lab Database 2.0 [LIVE]
+https://justinahiggins614-cmyk.github.io/signature-math/v2/identity/database/
+JAH Databases Repository [LIVE]
+https://github.com/justinahiggins614-cmyk/jah-databases.git
+JAH Databases — Network Home / Databases List [LIVE]
+https://justinahiggins614-cmyk.github.io/jah-databases/
+Jobs Original Pattern [LIVE]
+https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/jobs/job-original.html?id=plumber
+Jobs Universe — accessible (html) [LIVE]
+https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/jobs/accessible.html
+Jobs Universe — accessible (txt) [LIVE]
+https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/jobs/accessible.txt
+Jobs Universe — all fields index [LIVE]
+https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/jobs/fields/
+Jobs Universe — every job gets a website (wave 1, 1,858 jobs / 18 fields) [LIVE]
+https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/jobs/
+Jobs Universe — job page pattern (each job its own website) [LIVE]
+https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/jobs/job.html?id=frontend-engineer
+Labs List [SHARD-PENDING]
+https://justinahiggins614-cmyk.github.io/jah-databases/db/labs/
+Law Library Accessible [LIVE]
+https://justinahiggins614-cmyk.github.io/signature-law-library/accessible.html
+Law Library API [LIVE]
+https://justinahiggins614-cmyk.github.io/signature-law-library/api.json
+Law Library Pull Manifest [LIVE]
+https://justinahiggins614-cmyk.github.io/signature-law-library/pull-manifest.json
+LLMs.txt (AI-readable) [LIVE]
+https://justinahiggins614-cmyk.github.io/jah-databases/llms.txt
+Maker Design System 2030 [LIVE]
+https://justinahiggins614-cmyk.github.io/signature-anything-maker-2-0/design-system/
+Mall Map (index) [LIVE]
+https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/mall/
+Mall — Accessible Index [LIVE]
+https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/mall/accessible-index.html
+Mall — AI Models [LIVE]
+https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/mall/ai-models.html
+Mall — Calculators [LIVE]
+https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/mall/calculators.html
+Mall — Labs [LIVE]
+https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/mall/labs.html
+Mall — Programs [LIVE]
+https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/mall/programs.html
+Mall — Softwares [LIVE]
+https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/mall/softwares.html
+Mall — Specks [LIVE]
+https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/mall/specks.html
+Mall — Tools [LIVE]
+https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/mall/tools.html
+Nothing Maker (product website) [LIVE]
+https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/jobs/job.html?id=nothing-maker
+Plumber Own Database [LIVE]
+https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/databases/database.html?db=job:plumber
+Programs List [SHARD-PENDING]
+https://justinahiggins614-cmyk.github.io/jah-databases/db/programs/
+Q&A Databases [LIVE]
+https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/qa/
+SDCF-1 2.0 [LIVE]
+https://justinahiggins614-cmyk.github.io/signature-math/v2/sdcf/
+SDCF-1 Database (original) [LIVE]
+https://justinahiggins614-cmyk.github.io/signature-math/sdcf/database/
+SDCF-1 Database 2.0 [LIVE]
+https://justinahiggins614-cmyk.github.io/signature-math/v2/sdcf/database/
+SDCF-1 Original [LIVE]
+https://justinahiggins614-cmyk.github.io/signature-math/sdcf/
+Signature AI (original) [LIVE]
+https://justinahiggins614-cmyk.github.io/signature-math/ai/
+Signature AI 2.0 [LIVE]
+https://justinahiggins614-cmyk.github.io/signature-math/v2/ai/
+Signature AI Database (original) [LIVE]
+https://justinahiggins614-cmyk.github.io/signature-math/ai/database/
+Signature AI Database 2.0 [LIVE]
+https://justinahiggins614-cmyk.github.io/signature-math/v2/ai/database/
+Signature Generator (original) [LIVE]
+https://justinahiggins614-cmyk.github.io/signature-math/generator/
+Signature Generator 2.0 [LIVE]
+https://justinahiggins614-cmyk.github.io/signature-math/v2/generator/
+Signature Generator Database (original) [LIVE]
+https://justinahiggins614-cmyk.github.io/signature-math/generator/database/
+Signature Generator Database 2.0 [LIVE]
+https://justinahiggins614-cmyk.github.io/signature-math/v2/generator/database/
+Signature Identity Lab 2.0 [LIVE]
+https://justinahiggins614-cmyk.github.io/signature-math/v2/identity/
+Signature Identity Lab Original [LIVE]
+https://justinahiggins614-cmyk.github.io/signature-math/identity/
+Signature Information (original) [LIVE]
+https://justinahiggins614-cmyk.github.io/signature-math/information/
+Signature Information 2.0 [LIVE]
+https://justinahiggins614-cmyk.github.io/signature-math/v2/information/
+Signature Information Database (original) [LIVE]
+https://justinahiggins614-cmyk.github.io/signature-math/information/database/
+Signature Information Database 2.0 [LIVE]
+https://justinahiggins614-cmyk.github.io/signature-math/v2/information/database/
+Signature Law Library [LIVE]
+https://justinahiggins614-cmyk.github.io/signature-law-library/
+Signature Math 2.0 [LIVE]
+https://justinahiggins614-cmyk.github.io/signature-math/v2/
+Signature Math 2.0 Accessible [LIVE]
+https://justinahiggins614-cmyk.github.io/signature-math/v2/accessible.html
+Signature Math 2.0 Audit (txt) [LIVE]
+https://justinahiggins614-cmyk.github.io/signature-math/v2/AUDIT-2.0.txt
+Signature Math 2.0 Gates (txt) [LIVE]
+https://justinahiggins614-cmyk.github.io/signature-math/v2/GATES.txt
+Signature Math Classic — Ecosystem Seed [LIVE]
+https://justinahiggins614-cmyk.github.io/signature-math/
+Signature Math Database (original) [LIVE]
+https://justinahiggins614-cmyk.github.io/signature-math/database/
+Signature Math Database 2.0 [LIVE]
+https://justinahiggins614-cmyk.github.io/signature-math/v2/database/
+Signature Network Export JSON [LIVE]
+https://justinahiggins614-cmyk.github.io/signature-math/v2/network.json
+Signature Seed Spec (Completion) [LIVE]
+https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/completion/signature-seed.html
+Signature Spec (original) [LIVE]
+https://justinahiggins614-cmyk.github.io/signature-math/spec/
+Signature Spec 2.0 [LIVE]
+https://justinahiggins614-cmyk.github.io/signature-math/v2/spec/
+Signature Spec Database (original) [LIVE]
+https://justinahiggins614-cmyk.github.io/signature-math/spec/database/
+Signature Spec Database 2.0 [LIVE]
+https://justinahiggins614-cmyk.github.io/signature-math/v2/spec/database/
+Signature-to-Boundless Acceptance Demo [LIVE]
+https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/capabilities/acceptance.html
+Singularity 2.0 Accessible [LIVE]
+https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/accessible.html
+Singularity 2.0 Accessible (txt) [LIVE]
+https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/accessible.txt
+Singularity 2.0 — All Options [LIVE]
+https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/options.html
+Singularity 2.0 — All-in-One Solver [LIVE]
+https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/
+Singularity Activation Package [LIVE]
+https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/activation/
+Singularity Agents + Bots [LIVE]
+https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/agents/
+Singularity Black Hole Collapse/Expand/Checksum [LIVE]
+https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/capabilities/black-hole.html
+Singularity Capabilities JSON [LIVE]
+https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/capabilities/capabilities.json
+Singularity Capabilities Registry [LIVE]
+https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/capabilities/
+Singularity Classic — Original [LIVE]
+https://justinahiggins614-cmyk.github.io/technological-singularity/
+Singularity Databases Hub [LIVE]
+https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/databases/
+Singularity Databases Original [LIVE]
+https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/databases/index-original.html
+Singularity Developer Repository [LIVE]
+https://github.com/justinahiggins614-cmyk/technological-singularity
+Singularity Phone App [LIVE]
+https://justinahiggins614-cmyk.github.io/technological-singularity/app/
+Skills Store — 3,440 [LIVE]
+https://justinahiggins614-cmyk.github.io/signature-anything-maker-2-0/skills-store/
+Softwares List [SHARD-PENDING]
+https://justinahiggins614-cmyk.github.io/jah-databases/db/softwares/
+Specks List [SHARD-PENDING]
+https://justinahiggins614-cmyk.github.io/jah-databases/db/specks/
+Story Writer [LIVE]
+https://justinahiggins614-cmyk.github.io/signature-anything-maker-2-0/story-writer/
+Test Dashboard [LIVE]
+https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/completion/test-dashboard.html
+Theme Maker [LIVE]
+https://justinahiggins614-cmyk.github.io/signature-anything-maker-2-0/theme-maker/
+Tools List [SHARD-PENDING]
+https://justinahiggins614-cmyk.github.io/jah-databases/db/tools/
+Universal Construction & Memory Engine [LIVE]
+https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/construction-engine/
+Universal Construction & Memory Engine — Accessible (txt) [LIVE]
+https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/construction-engine/accessible.txt
+Violation Catalog — 484 Types [LIVE]
+https://justinahiggins614-cmyk.github.io/signature-law-library/violations.html
+Web Development Kit [LIVE]
+https://justinahiggins614-cmyk.github.io/signature-anything-maker-2-0/kit/
+Website Types Universe [LIVE]
+https://justinahiggins614-cmyk.github.io/signature-anything-maker-2-0/website-types/
+Websites List — All Websites [LIVE]
+https://justinahiggins614-cmyk.github.io/jah-databases/all-websites.html

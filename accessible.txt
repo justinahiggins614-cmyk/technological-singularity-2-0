@@ -83,3 +83,8 @@ Agents: https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/a
 Activation: https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/activation/
 Black hole: https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/capabilities/black-hole.html
 Databases hub (every website own database + database AI + 2.0): https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/databases/
+
+Links Library: https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/links/
+Sectors Atlas: https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/sectors/
+Technologies Atlas: https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/technologies/
+Software Atlas: https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/software/

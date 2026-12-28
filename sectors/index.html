@@ -1,0 +1,80 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Sectors Atlas 2.0 — industries, markets, economies past present future</title>
+<meta name="description" content="Whole sectors, industries within, markets, and economies past, present and future scenarios. Each entry a doable service. Free, by Anonymous of Peace.">
+<meta name="theme-color" content="#07102b"><link rel="manifest" href="manifest.webmanifest">
+<link rel="icon" href="../icon-192.png"><style>
+:root{--bg:#050d24;--card:rgba(16,36,82,.72);--line:#2a4a8a;--gold:#f5c451;--blue:#8fc1ff;--cyan:#67e8f9;--text:#eef3ff;--muted:#b9c8e8}
+*{box-sizing:border-box}body{margin:0;font-family:system-ui,-apple-system,Segoe UI,Roboto,sans-serif;background:radial-gradient(1100px 600px at 85% -10%,#173a78,var(--bg));color:var(--text)}
+main{max-width:1040px;margin:auto;padding:22px 16px 110px}a{color:var(--blue)}
+.badge{color:var(--gold);font-weight:800;letter-spacing:.08em;font-size:13px}
+h1{font-size:clamp(30px,6.5vw,52px);line-height:1.04;margin:8px 0}h2{color:var(--gold)}
+.lede{font-size:18px;color:var(--muted);max-width:48em}
+.card{background:var(--card);border:1px solid var(--line);border-radius:18px;padding:18px;margin:14px 0;backdrop-filter:blur(10px);transition:transform .25s,border-color .25s}
+.card:hover{border-color:var(--cyan)}
+input,select{width:100%;font-size:17px;padding:13px;border-radius:12px;border:1px solid var(--line);background:#081a38;color:var(--text);margin:6px 0}
+button,.btn{display:inline-block;background:var(--gold);color:#1a1400;border:0;font-weight:800;font-size:16px;padding:13px 18px;border-radius:12px;cursor:pointer;text-decoration:none;margin:4px 4px 4px 0;min-height:48px;transition:transform .2s,box-shadow .2s}
+button:hover,.btn:hover{transform:translateY(-2px);box-shadow:0 8px 24px rgba(245,196,81,.25)}
+.btn.alt,button.alt{background:#16305e;color:var(--text);border:1px solid var(--line)}
+.chips{display:flex;flex-wrap:wrap;gap:6px}.chip{background:#16305e;border:1px solid var(--line);color:var(--text);padding:9px 13px;border-radius:999px;font-size:14px;font-weight:700;min-height:44px}
+.chip[aria-pressed="true"]{background:var(--gold);color:#1a1400}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(270px,1fr));gap:12px}
+.item{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:14px;transition:transform .25s,border-color .25s}
+.item:hover{transform:translateY(-3px);border-color:var(--gold)}
+.item a{font-weight:800;text-decoration:none}.glyph{color:var(--gold);font-size:20px;margin-right:8px}
+.pill{font-size:11px;font-weight:800;border-radius:99px;padding:2px 8px;background:#16305e;color:var(--muted)}
+.pill.live{background:#0d3b2e;color:#7ef0c1}.pill.warn{background:#3b2e0d;color:#ffd97e}
+.muted{color:var(--muted)}.small{font-size:14px}.url{word-break:break-all;color:var(--cyan)}
+pre{white-space:pre-wrap;background:#081a38;border:1px solid var(--line);border-radius:12px;padding:14px;max-height:460px;overflow:auto}
+nav.top{display:flex;flex-wrap:wrap;gap:14px;padding:14px 16px;border-bottom:1px solid var(--line)}nav.top a{text-decoration:none;font-weight:700}
+.statgrid{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:10px;margin:14px 0}
+.stat{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:14px}.stat b{font-size:26px;color:var(--gold);display:block}
+.barrow{display:grid;grid-template-columns:minmax(140px,1fr) 2fr 90px;gap:10px;align-items:center;margin:6px 0}
+.bartrack{height:14px;background:#10244f;border-radius:99px;overflow:hidden}
+.bartrack i{display:block;height:100%;background:linear-gradient(90deg,var(--blue),var(--cyan),var(--gold));border-radius:99px;transition:width .8s}
+canvas{width:100%;height:auto;display:block}
+:focus-visible{outline:3px solid var(--gold);outline-offset:2px}
+@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
+</style></head><body><nav class="top"><a href="../">Singularity Solver</a><a href="../jobs/">Jobs</a><a href="../agents/">Agents</a><a href="../capabilities/">Capabilities</a><a href="../links/">Links Library</a><a href="../sectors/">Sectors Atlas</a><a href="../databases/">Databases</a><a href="../options.html">All Options</a></nav><main>
+<p class="badge">2.0 · SECTORS / INDUSTRIES / MARKETS / ECONOMIES · SEPARATE PHONE APP · VISUAL</p>
+<h1>Whole sectors. Every industry. <span style="color:var(--gold)">Past, present, future.</span></h1>
+<p class="lede"><b>Give:</b> a sector, industry, market or economy. <b>Get:</b> definition, a service the program actually does (planner, calculator, simulator, speck, research), and routes to jobs services, agents and website types. Future entries are labeled scenarios — never forecasts presented as fact. No invented market sizes.</p>
+<div class="card" id="timeline" aria-label="Economies timeline visual"></div>
+<div class="statgrid"><div class="stat"><b>20</b>whole sectors</div>
+<div class="stat"><b>158</b>industries</div>
+<div class="stat"><b>10</b>market types</div>
+<div class="stat"><b>16</b>economies past/present/future</div></div>
+<p><button id="installBtn" hidden>Install Sectors Atlas app</button>
+<a class="btn" href="original.html">Original version</a>
+<a class="btn alt" href="../databases/database.html?db=sectors">Sectors database 2.0 + AI</a>
+<a class="btn alt" href="../databases/database-original.html?db=sectors">Database original</a>
+<a class="btn alt" href="accessible.html">Accessible</a><a class="btn alt" href="sectors.json">sectors.json</a></p>
+<section class="card"><h2>Sector map — industries per sector</h2><div id="sectorChart"></div></section>
+<section class="card"><h2>Explore the atlas</h2>
+<label><b>Search</b><input id="q" type="search" placeholder="solar, labor market, medieval, space, nothing…"></label>
+<p class="small muted">Kind:</p><div class="chips" id="kindChips">
+<button type="button" class="chip" data-v="" aria-pressed="true">All</button>
+<button type="button" class="chip" data-v="sector" aria-pressed="false">Sectors</button>
+<button type="button" class="chip" data-v="industry" aria-pressed="false">Industries</button>
+<button type="button" class="chip" data-v="market" aria-pressed="false">Markets</button>
+<button type="button" class="chip" data-v="economy" aria-pressed="false">Economies</button></div>
+<p class="small muted">Era:</p><div class="chips" id="eraChips">
+<button type="button" class="chip" data-v="" aria-pressed="true">All eras</button>
+<button type="button" class="chip" data-v="past" aria-pressed="false">Past</button>
+<button type="button" class="chip" data-v="present" aria-pressed="false">Present</button>
+<button type="button" class="chip" data-v="future" aria-pressed="false">Future scenarios</button></div>
+<p class="small muted" id="count" aria-live="polite">Loading atlas…</p><div class="grid" id="out"></div></section>
+<section class="card"><h2>Universal sector maker</h2>
+<p class="muted">New or future sector/industry/market/economy not listed? Make its spec here — downloadable, networked, honest labels.</p>
+<label><b>Name</b><input id="mkName" placeholder="Orbital manufacturing"></label>
+<label><b>Kind</b><select id="mkKind"><option>sector</option><option>industry</option><option>market</option><option>economy</option></select></label>
+<label><b>Era</b><select id="mkEra"><option>present</option><option>past</option><option>future</option></select></label>
+<label><b>Definition</b><input id="mkDef" placeholder="Who produces, who pays, what moves, what rules apply"></label>
+<button id="mkBtn" type="button">Make spec</button> <a class="btn alt" id="mkDl" hidden>Download spec</a>
+<pre id="mkOut" aria-live="polite">Your spec appears here.</pre></section>
+<section class="card"><h2>Ask the Sectors Database AI</h2>
+<label><b>Question</b><input id="aiq" placeholder="Which markets touch housing? Future economies?"></label>
+<button id="aiBtn" type="button">Ask database AI</button>
+<pre id="aiout" aria-live="polite">It checks every atlas record, pulls, reorganizes, delivers. Local/static; cloud not deployed.</pre></section>
+<p>Networked: <a href="../jobs/">jobs services</a> · <a href="../agents/">agents</a> · <a href="../links/">links library</a> · <a href="../capabilities/">registry</a> · <a href="../">Singularity AI</a> — ask “sectors”. Free to use. By Anonymous of Peace.</p>
+</main><script src="../app-shell.js"></script><script src="sectors.js"></script></body></html>

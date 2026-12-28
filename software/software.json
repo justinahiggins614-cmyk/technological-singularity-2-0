@@ -1,0 +1,236 @@
+{
+ "name": "Software / Programs / Code Types Atlas",
+ "author": "Anonymous of Peace",
+ "free": true,
+ "updated": "2026-12-27",
+ "honest": "Runnable-in-browser demos dogfooded; native/backend software spec + label. Future = scenarios.",
+ "counts": {
+  "entries": 16
+ },
+ "entries": [
+  {
+   "id": "software:operating-systems",
+   "name": "Operating systems",
+   "kind": "software",
+   "era": "past-present",
+   "definition": "Kernels, shells, drivers — the layer everything runs on.",
+   "demo": "code",
+   "service": "Operating systems desk: starter generator, code speck, calculator (complexity/size), database + database AI, runnable-in-browser demo where possible — system uses it itself, honest labels.",
+   "links": {
+    "solver": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/?q=Build+Operating+systems",
+    "maker": "https://justinahiggins614-cmyk.github.io/signature-anything-maker-2-0/",
+    "technologies": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/technologies/"
+   }
+  },
+  {
+   "id": "software:compilers",
+   "name": "Compilers & interpreters",
+   "kind": "software",
+   "era": "past-present",
+   "definition": "Translate code to execution; SDCF assembler/compiler dogfooded in Signature.",
+   "demo": "code",
+   "service": "Compilers & interpreters desk: starter generator, code speck, calculator (complexity/size), database + database AI, runnable-in-browser demo where possible — system uses it itself, honest labels.",
+   "links": {
+    "solver": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/?q=Build+Compilers+&+interpreters",
+    "maker": "https://justinahiggins614-cmyk.github.io/signature-anything-maker-2-0/",
+    "technologies": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/technologies/"
+   }
+  },
+  {
+   "id": "software:databases-sw",
+   "name": "Database software",
+   "kind": "software",
+   "era": "present",
+   "definition": "Storage, query, indexes — this network's 1,900+ databases run on it.",
+   "demo": "code",
+   "service": "Database software desk: starter generator, code speck, calculator (complexity/size), database + database AI, runnable-in-browser demo where possible — system uses it itself, honest labels.",
+   "links": {
+    "solver": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/?q=Build+Database+software",
+    "maker": "https://justinahiggins614-cmyk.github.io/signature-anything-maker-2-0/",
+    "technologies": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/technologies/"
+   }
+  },
+  {
+   "id": "software:web-frameworks",
+   "name": "Web frameworks",
+   "kind": "software",
+   "era": "present",
+   "definition": "Static generators to full-stack frameworks; Maker generates starters.",
+   "demo": "code",
+   "service": "Web frameworks desk: starter generator, code speck, calculator (complexity/size), database + database AI, runnable-in-browser demo where possible — system uses it itself, honest labels.",
+   "links": {
+    "solver": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/?q=Build+Web+frameworks",
+    "maker": "https://justinahiggins614-cmyk.github.io/signature-anything-maker-2-0/",
+    "technologies": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/technologies/"
+   }
+  },
+  {
+   "id": "software:mobile-apps",
+   "name": "Mobile app software",
+   "kind": "software",
+   "era": "present",
+   "definition": "Native and PWA apps; separate installable identity per site here.",
+   "demo": "code",
+   "service": "Mobile app software desk: starter generator, code speck, calculator (complexity/size), database + database AI, runnable-in-browser demo where possible — system uses it itself, honest labels.",
+   "links": {
+    "solver": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/?q=Build+Mobile+app+software",
+    "maker": "https://justinahiggins614-cmyk.github.io/signature-anything-maker-2-0/",
+    "technologies": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/technologies/"
+   }
+  },
+  {
+   "id": "software:ai-software",
+   "name": "AI / ML software",
+   "kind": "software",
+   "era": "present-future",
+   "definition": "Training, inference, agents, evaluation — honest deployed vs spec labels.",
+   "demo": "code",
+   "service": "AI / ML software desk: starter generator, code speck, calculator (complexity/size), database + database AI, runnable-in-browser demo where possible — system uses it itself, honest labels.",
+   "links": {
+    "solver": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/?q=Build+AI+/+ML+software",
+    "maker": "https://justinahiggins614-cmyk.github.io/signature-anything-maker-2-0/",
+    "technologies": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/technologies/"
+   }
+  },
+  {
+   "id": "software:devtools",
+   "name": "Developer tools",
+   "kind": "software",
+   "era": "present",
+   "definition": "Editors, version control, CI, testing — used to build this system itself.",
+   "demo": "code",
+   "service": "Developer tools desk: starter generator, code speck, calculator (complexity/size), database + database AI, runnable-in-browser demo where possible — system uses it itself, honest labels.",
+   "links": {
+    "solver": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/?q=Build+Developer+tools",
+    "maker": "https://justinahiggins614-cmyk.github.io/signature-anything-maker-2-0/",
+    "technologies": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/technologies/"
+   }
+  },
+  {
+   "id": "software:security-sw",
+   "name": "Security software (defensive)",
+   "kind": "software",
+   "era": "present",
+   "definition": "Encryption, auth, audit, backup — defensive only.",
+   "demo": "code",
+   "service": "Security software (defensive) desk: starter generator, code speck, calculator (complexity/size), database + database AI, runnable-in-browser demo where possible — system uses it itself, honest labels.",
+   "links": {
+    "solver": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/?q=Build+Security+software+(defensive)",
+    "maker": "https://justinahiggins614-cmyk.github.io/signature-anything-maker-2-0/",
+    "technologies": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/technologies/"
+   }
+  },
+  {
+   "id": "software:graphics-sw",
+   "name": "Graphics & media software",
+   "kind": "software",
+   "era": "present",
+   "definition": "Canvas/SVG rendering, image/video tools — original graphics only here.",
+   "demo": "code",
+   "service": "Graphics & media software desk: starter generator, code speck, calculator (complexity/size), database + database AI, runnable-in-browser demo where possible — system uses it itself, honest labels.",
+   "links": {
+    "solver": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/?q=Build+Graphics+&+media+software",
+    "maker": "https://justinahiggins614-cmyk.github.io/signature-anything-maker-2-0/",
+    "technologies": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/technologies/"
+   }
+  },
+  {
+   "id": "software:games-sw",
+   "name": "Game software",
+   "kind": "software",
+   "era": "present",
+   "definition": "Engines, physics, rendering, netcode.",
+   "demo": "code",
+   "service": "Game software desk: starter generator, code speck, calculator (complexity/size), database + database AI, runnable-in-browser demo where possible — system uses it itself, honest labels.",
+   "links": {
+    "solver": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/?q=Build+Game+software",
+    "maker": "https://justinahiggins614-cmyk.github.io/signature-anything-maker-2-0/",
+    "technologies": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/technologies/"
+   }
+  },
+  {
+   "id": "software:embedded",
+   "name": "Embedded & firmware",
+   "kind": "software",
+   "era": "present",
+   "definition": "Code on devices, sensors, controllers.",
+   "demo": "code",
+   "service": "Embedded & firmware desk: starter generator, code speck, calculator (complexity/size), database + database AI, runnable-in-browser demo where possible — system uses it itself, honest labels.",
+   "links": {
+    "solver": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/?q=Build+Embedded+&+firmware",
+    "maker": "https://justinahiggins614-cmyk.github.io/signature-anything-maker-2-0/",
+    "technologies": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/technologies/"
+   }
+  },
+  {
+   "id": "software:distributed",
+   "name": "Distributed systems",
+   "kind": "software",
+   "era": "present",
+   "definition": "Queues, consensus, replication, edge computing.",
+   "demo": "code",
+   "service": "Distributed systems desk: starter generator, code speck, calculator (complexity/size), database + database AI, runnable-in-browser demo where possible — system uses it itself, honest labels.",
+   "links": {
+    "solver": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/?q=Build+Distributed+systems",
+    "maker": "https://justinahiggins614-cmyk.github.io/signature-anything-maker-2-0/",
+    "technologies": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/technologies/"
+   }
+  },
+  {
+   "id": "software:languages",
+   "name": "Programming languages",
+   "kind": "software",
+   "era": "past-present-future",
+   "definition": "Imperative, functional, logic, declarative, visual — paradigms past to future.",
+   "demo": "code",
+   "service": "Programming languages desk: starter generator, code speck, calculator (complexity/size), database + database AI, runnable-in-browser demo where possible — system uses it itself, honest labels.",
+   "links": {
+    "solver": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/?q=Build+Programming+languages",
+    "maker": "https://justinahiggins614-cmyk.github.io/signature-anything-maker-2-0/",
+    "technologies": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/technologies/"
+   }
+  },
+  {
+   "id": "software:code-types",
+   "name": "Code types & artifacts",
+   "kind": "software",
+   "era": "present",
+   "definition": "Scripts, libraries, APIs, CLIs, services, notebooks, specs-as-code.",
+   "demo": "code",
+   "service": "Code types & artifacts desk: starter generator, code speck, calculator (complexity/size), database + database AI, runnable-in-browser demo where possible — system uses it itself, honest labels.",
+   "links": {
+    "solver": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/?q=Build+Code+types+&+artifacts",
+    "maker": "https://justinahiggins614-cmyk.github.io/signature-anything-maker-2-0/",
+    "technologies": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/technologies/"
+   }
+  },
+  {
+   "id": "software:automation-sw",
+   "name": "Automation & bots (legitimate)",
+   "kind": "software",
+   "era": "present",
+   "definition": "Scheduled jobs, drips, checkers — legitimate fleets only, no spam/abuse.",
+   "demo": "code",
+   "service": "Automation & bots (legitimate) desk: starter generator, code speck, calculator (complexity/size), database + database AI, runnable-in-browser demo where possible — system uses it itself, honest labels.",
+   "links": {
+    "solver": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/?q=Build+Automation+&+bots+(legitimate)",
+    "maker": "https://justinahiggins614-cmyk.github.io/signature-anything-maker-2-0/",
+    "technologies": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/technologies/"
+   }
+  },
+  {
+   "id": "software:nothing-sw",
+   "name": "Nothing software",
+   "kind": "software",
+   "era": "present",
+   "definition": "Empty programs, no-ops, void generators — verified doing nothing.",
+   "demo": "code",
+   "service": "Nothing software desk: starter generator, code speck, calculator (complexity/size), database + database AI, runnable-in-browser demo where possible — system uses it itself, honest labels.",
+   "links": {
+    "solver": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/?q=Build+Nothing+software",
+    "maker": "https://justinahiggins614-cmyk.github.io/signature-anything-maker-2-0/",
+    "technologies": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/technologies/"
+   }
+  }
+ ]
+}

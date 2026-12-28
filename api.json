@@ -15,7 +15,7 @@
  "ecosystem": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/ecosystem/",
  "mall": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/mall/",
  "free_label": "Free to use",
- "signature_math": "Signature Math \u2014 deterministic, proven by executed tests. It either works or it doesn't. Test it. No claim of consciousness or self-awareness is made.",
+ "signature_math": "Signature Math — deterministic, proven by executed tests. It either works or it doesn't. Test it. No claim of consciousness or self-awareness is made.",
  "updated": "2026-12-27",
  "snapshot": {
   "date": "2026-12-21",
@@ -108,12 +108,53 @@
  "wave1_updated": "2026-12-27",
  "databases_hub": {
   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/databases/",
-  "section_databases": 13,
+  "section_databases": 17,
   "per_service_databases": 1908,
-  "total": 1921,
+  "total": 1925,
   "database_ai": "own AI per database, local/static; cloud NOT deployed",
   "versions": "original + 2.0 explorer each",
   "phone_app": "separate identity per database/section/service",
   "manifest": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/databases/databases.json"
+ },
+ "links_library": {
+  "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/links/",
+  "original": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/links/original.html",
+  "unique_urls": 321000,
+  "curated": 172297,
+  "research_pair": 8295,
+  "front_doors": 173,
+  "database": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/databases/database.html?db=links",
+  "honest": "LIVE only where verified; rest UNVERIFIED/SHARD-PENDING. Chat-history paging not exhausted."
+ },
+ "sectors_atlas": {
+  "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/sectors/",
+  "sectors": 20,
+  "industries": 158,
+  "markets": 10,
+  "economies": 16
+ },
+ "technologies_atlas": {
+  "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/technologies/",
+  "technologies": 16,
+  "ways_ai": 12,
+  "ways_web": 8
+ },
+ "software_atlas": {
+  "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/software/",
+  "entries": 16
+ },
+ "capability_registry": {
+  "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/capabilities/",
+  "json": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/capabilities/capabilities.json",
+  "capabilities": 856,
+  "imports": "Maker 453 entries / 264 website types + 72 profession ELFs + 9 Signature network"
+ },
+ "links_visual_wave": {
+  "date": "2026-12-27",
+  "order": "Justin 23:33-23:36 EST fix/do all asks, cooler cutting-edge graphic interactive visual; sectors/industries/markets/economies; technologies + ways to use AI/websites dogfooded; software/programs/code types",
+  "registry_capabilities": 856,
+  "checksum": "19/19 bare minimum",
+  "sw": "2.0.20",
+  "tests": "all 31 suites pass incl links-visual 55/55 databases 121/121 wave1 86/86 v2 480/480"
  }
 }

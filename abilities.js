@@ -23,6 +23,10 @@
     if (/\bcapabilit(y|ies)\b/.test(t)) return 'capabilities';
     if (/\b(agents?|bots?)\b/.test(t)) return 'agents';
     if (/\bactivation\b/.test(t)) return 'activation';
+    if (/\b(links? library|all links|link database|links)\b/.test(t)) return 'links';
+    if (/\b(sectors?|industries|markets?|econom(y|ies))\b/.test(t)) return 'sectors';
+    if (/\b(technologies|ways to use ai|ways to use websites)\b/.test(t)) return 'technologies';
+    if (/\b(software atlas|code types|program types)\b/.test(t)) return 'software';
     if (/^(databases|show databases|list databases|open databases)\b|\b(database ai|own database|databases hub|database 2 0)\b/.test(t)) return 'owndb';
     if (/\b(jobs?|careers?|occupations?|professions?|hiring|hire|organization builder|build (an? )?(organization|team|company)|jobs universe)\b/.test(t)) return 'jobs';
     if (/\ball options\b|\boptions page\b/.test(t)) return 'options';
@@ -95,6 +99,9 @@
       '• Databases: “Databases” — every website own database + database AI + 2.0 + phone app\n' +
       '• Black hole: “Collapse”, “Expand”, “All done?” — seed manifest + bare-minimum checksum\n' +
       '• Activation: “Activation package” — self-contained spec for any online AI\n' +
+      '• Links: “Links” — 321,000-link library/database, organized, name+description every entry\n' +
+      '• Sectors: “Sectors” — industries/markets/economies past/present/future\n' +
+      '• Technologies/Software: “Technologies”, “Software atlas” — ways to use AI/websites, dogfooded demos\n' +
       '• Tools/workspaces: “Show all options”\n' +
       'Answers-only: your questions never rewrite Singularity.';
   }
@@ -150,6 +157,16 @@
           return { text: 'Every website has its own database — ' + total + ' databases: ' + dm.databases.length + ' section databases + ' + dm.per_service.jobs.count + ' occupation/product + ' + dm.per_service.agents.count + ' agent databases. Each: structured records, own database AI (checks/pulls/reorganizes/delivers), original + 2.0 explorer, separate phone app linked, networked to this Solver. Static runs now; cloud database AI NOT deployed.\n' + BASE + 'databases/\nExample plumber database + AI: ' + BASE + 'databases/database.html?db=job:plumber',
             kind: 'answer', artifact: null, engineLabel: 'Engine: Ability router — databases hub (capabilities used: databases-hub, database-ai, database-2-0-explorer)' };
         }).catch(function () { return { text: 'Databases hub: ' + BASE + 'databases/', kind: 'answer', artifact: null, engineLabel: 'Engine: Ability router — databases link' }; });
+      }
+      if (kind === 'links' || kind === 'sectors' || kind === 'technologies' || kind === 'software') {
+        var pages = { links: ['Links Library — 321,000 unique URLs organized/categorized/alphabetized, name+description every entry, front doors searchable, full gz database downloads, honest status.', 'links/'],
+          sectors: ['Sectors Atlas — whole sectors, industries, markets, economies past/present/future scenarios, universal maker.', 'sectors/'],
+          technologies: ['Technologies Atlas — all technology families + every way to use AI and websites, dogfooded in-page demos.', 'technologies/'],
+          software: ['Software Atlas — software categories, program types, languages/paradigms/code types, runnable demos where possible.', 'software/'] };
+        return Promise.resolve({ text: pages[kind][0] + '\nOpen: ' + BASE + pages[kind][1] +
+          '\nOwn database + database AI: ' + BASE + 'databases/database.html?db=' + kind +
+          '\nCapabilities used: ' + kind + '-atlas/links-library, database-' + kind,
+          kind: 'answer', artifact: null, engineLabel: 'Engine: Ability router — ' + kind + ' atlas (registry-imported, networked)' });
       }
       if (kind === 'capabilities' || kind === 'collapse' || kind === 'expand' || kind === 'checksum') {
         return getJson('capabilities/capabilities.json').then(function (reg) {

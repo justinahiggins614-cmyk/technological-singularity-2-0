@@ -1,0 +1,145 @@
+TECHNOLOGIES + WAYS TO USE AI & WEBSITES — ACCESSIBLE PLAIN TEXT
+
+Computing & software [technology · past-present]
+Programs, operating systems, databases, networks — the substrate this system runs on.
+Service: Computing & software desk: speck maker, calculator/simulator, research brief, database + database AI, website-type starter — dogfooded in this system where possible.
+
+AI & machine learning [technology · present]
+Models that learn patterns; here: local rule brain, solver lanes, database AIs, cloud spec-ready not deployed.
+Service: AI & machine learning desk: speck maker, calculator/simulator, research brief, database + database AI, website-type starter — dogfooded in this system where possible.
+
+Web technologies [technology · present]
+HTML/CSS/JS, PWA, APIs, static and non-static sites — every page here dogfoods it.
+Service: Web technologies desk: speck maker, calculator/simulator, research brief, database + database AI, website-type starter — dogfooded in this system where possible.
+
+Mobile & phone apps [technology · present]
+Installable PWAs, camera capture, offline shells, touch-first design.
+Service: Mobile & phone apps desk: speck maker, calculator/simulator, research brief, database + database AI, website-type starter — dogfooded in this system where possible.
+
+Data & databases [technology · present]
+Records, registries, search, manifests, collapse/expand verification.
+Service: Data & databases desk: speck maker, calculator/simulator, research brief, database + database AI, website-type starter — dogfooded in this system where possible.
+
+Energy technology [technology · present-future]
+Solar, wind, storage, grid — calculators and simulators with labeled assumptions.
+Service: Energy technology desk: speck maker, calculator/simulator, research brief, database + database AI, website-type starter — dogfooded in this system where possible.
+
+Biotechnology (design-study) [technology · present-future]
+Design-study only with biosafety screening; no pathogen/toxin content.
+Service: Biotechnology (design-study) desk: speck maker, calculator/simulator, research brief, database + database AI, website-type starter — dogfooded in this system where possible.
+
+Space technology [technology · present-future]
+Launch, satellites, orbital systems; simulator where physical cannot be made.
+Service: Space technology desk: speck maker, calculator/simulator, research brief, database + database AI, website-type starter — dogfooded in this system where possible.
+
+Robotics & automation [technology · present-future]
+Machines that sense and act; workflow automation demos in-page.
+Service: Robotics & automation desk: speck maker, calculator/simulator, research brief, database + database AI, website-type starter — dogfooded in this system where possible.
+
+Materials & semiconductors [technology · present-future]
+Chips, BSC/SDCF-1 specks, substrate comparison — physical gates labeled pending lab.
+Service: Materials & semiconductors desk: speck maker, calculator/simulator, research brief, database + database AI, website-type starter — dogfooded in this system where possible.
+
+Manufacturing tech [technology · present]
+CNC, 3D printing, assembly planning, quality checks.
+Service: Manufacturing tech desk: speck maker, calculator/simulator, research brief, database + database AI, website-type starter — dogfooded in this system where possible.
+
+Transport technology [technology · present-future]
+EVs, rail, aviation, logistics optimization.
+Service: Transport technology desk: speck maker, calculator/simulator, research brief, database + database AI, website-type starter — dogfooded in this system where possible.
+
+Health technology [technology · present]
+Records, visit prep, device data — information/organize only, no diagnosis/dosing.
+Service: Health technology desk: speck maker, calculator/simulator, research brief, database + database AI, website-type starter — dogfooded in this system where possible.
+
+Security technology (defensive) [technology · present]
+Encryption, access control, audit — defensive only, no exploits.
+Service: Security technology (defensive) desk: speck maker, calculator/simulator, research brief, database + database AI, website-type starter — dogfooded in this system where possible.
+
+Nothing technology [technology · present]
+Generating, measuring and designing with nothing/void/zero — working in-page.
+Service: Nothing technology desk: speck maker, calculator/simulator, research brief, database + database AI, website-type starter — dogfooded in this system where possible.
+
+Future-grade technologies [technology · future]
+Scenario-labeled frontier: quantum, fusion, AGI claims — honest status, no parity claims.
+Service: Future-grade technologies desk: speck maker, calculator/simulator, research brief, database + database AI, website-type starter — dogfooded in this system where possible.
+
+Use AI: Chat with AI [way-ai · present]
+Ask, answer, reorganize, deliver in conversation.
+Service: Do it now in-page demo below; solver route; registry capability; honest backend label.
+
+Use AI: Agent tasks [way-ai · present]
+Multi-step work with plan, tools, approvals, artifacts.
+Service: Do it now in-page demo below; solver route; registry capability; honest backend label.
+
+Use AI: Generators [way-ai · present]
+Make specks, sites, stories, themes, databases on beckon.
+Service: Do it now in-page demo below; solver route; registry capability; honest backend label.
+
+Use AI: Calculators [way-ai · present]
+Exact math with work shown.
+Service: Do it now in-page demo below; solver route; registry capability; honest backend label.
+
+Use AI: Simulators [way-ai · present]
+Model systems with labeled assumptions before building.
+Service: Do it now in-page demo below; solver route; registry capability; honest backend label.
+
+Use AI: Vision (image/video) [way-ai · present]
+Photo/video intake on device; cloud vision NOT deployed — honest label, guided questions instead.
+Service: Do it now in-page demo below; solver route; registry capability; honest backend label.
+
+Use AI: Voice [way-ai · present]
+Speech in/out where browser supports it; text fallback always.
+Service: Do it now in-page demo below; solver route; registry capability; honest backend label.
+
+Use AI: Code help [way-ai · present]
+Write, explain, test and package programs.
+Service: Do it now in-page demo below; solver route; registry capability; honest backend label.
+
+Use AI: Research [way-ai · present]
+Keyword lookup, sources, synthesis with citations.
+Service: Do it now in-page demo below; solver route; registry capability; honest backend label.
+
+Use AI: Automation [way-ai · present]
+Repeatable workflows, hourly/daily jobs, drips with ledgers.
+Service: Do it now in-page demo below; solver route; registry capability; honest backend label.
+
+Use AI: Database AI [way-ai · present]
+Ask a database; it checks records, pulls, reorganizes, delivers.
+Service: Do it now in-page demo below; solver route; registry capability; honest backend label.
+
+Use AI: Nothing AI [way-ai · present]
+Generate and verify nothing, empty states, silence.
+Service: Do it now in-page demo below; solver route; registry capability; honest backend label.
+
+Use websites: Static websites [way-web · present]
+Runs now on Pages: fast, offline-capable, no server.
+Service: Live example in this network + Maker generator starter (original/2.0, static/non-static, phone app, own database).
+
+Use websites: Non-static / dynamic [way-web · present]
+Client app + storage now; backend spec-ready, labeled not deployed.
+Service: Live example in this network + Maker generator starter (original/2.0, static/non-static, phone app, own database).
+
+Use websites: Phone-app websites (PWA) [way-web · present]
+Installable, separate identity per site, offline shell.
+Service: Live example in this network + Maker generator starter (original/2.0, static/non-static, phone app, own database).
+
+Use websites: API / machine-readable [way-web · present]
+JSON/txt for other AIs and programs to discover and invoke.
+Service: Live example in this network + Maker generator starter (original/2.0, static/non-static, phone app, own database).
+
+Use websites: Accessible plain versions [way-web · present]
+Screen-reader and public-AI readable twins of every site.
+Service: Live example in this network + Maker generator starter (original/2.0, static/non-static, phone app, own database).
+
+Use websites: Generator websites [way-web · present]
+The site makes the thing: speck, story, theme, starter ZIP.
+Service: Live example in this network + Maker generator starter (original/2.0, static/non-static, phone app, own database).
+
+Use websites: Service websites [way-web · present]
+The program does the job in-page; no fake employees.
+Service: Live example in this network + Maker generator starter (original/2.0, static/non-static, phone app, own database).
+
+Use websites: Product websites [way-web · present]
+Maker/catalog for a real product type, e.g. computer chip maker.
+Service: Live example in this network + Maker generator starter (original/2.0, static/non-static, phone app, own database).

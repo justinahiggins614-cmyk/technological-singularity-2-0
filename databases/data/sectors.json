@@ -1,0 +1,1663 @@
+{
+ "database": "sectors",
+ "name": "Sectors Database",
+ "website": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/sectors/",
+ "version": "original + 2.0, same records",
+ "ai": {
+  "name": "Sectors Database AI",
+  "route": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/databases/database.html?db=sectors#ai",
+  "does": "Checks this database records, pulls matches, reorganizes by category/count, delivers answer + download. Local/static; cloud not deployed."
+ },
+ "phone_app": {
+  "name": "Sectors Database",
+  "manifest": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/databases/manifest-sectors.webmanifest",
+  "manifest_original": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/databases/manifest-sectors-original.webmanifest",
+  "note": "Separate installable app identity (own name/start_url/scope); original and 2.0 separate."
+ },
+ "network": {
+  "registry_capability": "database-sectors",
+  "singularity_solver": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/",
+  "hub": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/databases/",
+  "works_with": [
+   "capabilities",
+   "links",
+   "sectors",
+   "technologies",
+   "software"
+  ]
+ },
+ "records": [
+  {
+   "id": "sector:agriculture",
+   "name": "Agriculture & Food",
+   "category": "sector",
+   "era": "present",
+   "description": "Growing, raising, processing and distributing food and fiber.",
+   "service": "Agriculture & Food service desk: sector planner, cost/margin calculator, guided-fix routing to occupation services, speck maker for sector products, research brief generator."
+  },
+  {
+   "id": "industry:agriculture:crop-farming",
+   "name": "Crop Farming industry",
+   "category": "industry",
+   "era": "present",
+   "description": "Crop Farming within Agriculture & Food: firms, workers, tools, standards and customers that make this industry run.",
+   "service": "Crop Farming planner: workflow checklist, unit-cost calculator, guided fix via occupation services, agent spec generator, website-type starter."
+  },
+  {
+   "id": "industry:agriculture:livestock",
+   "name": "Livestock industry",
+   "category": "industry",
+   "era": "present",
+   "description": "Livestock within Agriculture & Food: firms, workers, tools, standards and customers that make this industry run.",
+   "service": "Livestock planner: workflow checklist, unit-cost calculator, guided fix via occupation services, agent spec generator, website-type starter."
+  },
+  {
+   "id": "industry:agriculture:fisheries",
+   "name": "Fisheries industry",
+   "category": "industry",
+   "era": "present",
+   "description": "Fisheries within Agriculture & Food: firms, workers, tools, standards and customers that make this industry run.",
+   "service": "Fisheries planner: workflow checklist, unit-cost calculator, guided fix via occupation services, agent spec generator, website-type starter."
+  },
+  {
+   "id": "industry:agriculture:forestry",
+   "name": "Forestry industry",
+   "category": "industry",
+   "era": "present",
+   "description": "Forestry within Agriculture & Food: firms, workers, tools, standards and customers that make this industry run.",
+   "service": "Forestry planner: workflow checklist, unit-cost calculator, guided fix via occupation services, agent spec generator, website-type starter."
+  },
+  {
+   "id": "industry:agriculture:food-processing",
+   "name": "Food Processing industry",
+   "category": "industry",
+   "era": "present",
+   "description": "Food Processing within Agriculture & Food: firms, workers, tools, standards and customers that make this industry run.",
+   "service": "Food Processing planner: workflow checklist, unit-cost calculator, guided fix via occupation services, agent spec generator, website-type starter."
+  },
+  {
+   "id": "industry:agriculture:agritech",
+   "name": "Agritech industry",
+   "category": "industry",
+   "era": "present",
+   "description": "Agritech within Agriculture & Food: firms, workers, tools, standards and customers that make this industry run.",
+   "service": "Agritech planner: workflow checklist, unit-cost calculator, guided fix via occupation services, agent spec generator, website-type starter."
+  },
+  {
+   "id": "industry:agriculture:fertilizer-and-seed",
+   "name": "Fertilizer & Seed industry",
+   "category": "industry",
+   "era": "present",
+   "description": "Fertilizer & Seed within Agriculture & Food: firms, workers, tools, standards and customers that make this industry run.",
+   "service": "Fertilizer & Seed planner: workflow checklist, unit-cost calculator, guided fix via occupation services, agent spec generator, website-type starter."
+  },
+  {
+   "id": "industry:agriculture:cold-chain",
+   "name": "Cold Chain industry",
+   "category": "industry",
+   "era": "present",
+   "description": "Cold Chain within Agriculture & Food: firms, workers, tools, standards and customers that make this industry run.",
+   "service": "Cold Chain planner: workflow checklist, unit-cost calculator, guided fix via occupation services, agent spec generator, website-type starter."
+  },
+  {
+   "id": "sector:energy",
+   "name": "Energy & Utilities",
+   "category": "sector",
+   "era": "present",
+   "description": "Generating, storing and delivering power, fuel and water.",
+   "service": "Energy & Utilities service desk: sector planner, cost/margin calculator, guided-fix routing to occupation services, speck maker for sector products, research brief generator."
+  },
+  {
+   "id": "industry:energy:solar",
+   "name": "Solar industry",
+   "category": "industry",
+   "era": "present",
+   "description": "Solar within Energy & Utilities: firms, workers, tools, standards and customers that make this industry run.",
+   "service": "Solar planner: workflow checklist, unit-cost calculator, guided fix via occupation services, agent spec generator, website-type starter."
+  },
+  {
+   "id": "industry:energy:wind",
+   "name": "Wind industry",
+   "category": "industry",
+   "era": "present",
+   "description": "Wind within Energy & Utilities: firms, workers, tools, standards and customers that make this industry run.",
+   "service": "Wind planner: workflow checklist, unit-cost calculator, guided fix via occupation services, agent spec generator, website-type starter."
+  },
+  {
+   "id": "industry:energy:hydro",
+   "name": "Hydro industry",
+   "category": "industry",
+   "era": "present",
+   "description": "Hydro within Energy & Utilities: firms, workers, tools, standards and customers that make this industry run.",
+   "service": "Hydro planner: workflow checklist, unit-cost calculator, guided fix via occupation services, agent spec generator, website-type starter."
+  },
+  {
+   "id": "industry:energy:geothermal",
+   "name": "Geothermal industry",
+   "category": "industry",
+   "era": "present",
+   "description": "Geothermal within Energy & Utilities: firms, workers, tools, standards and customers that make this industry run.",
+   "service": "Geothermal planner: workflow checklist, unit-cost calculator, guided fix via occupation services, agent spec generator, website-type starter."
+  },
+  {
+   "id": "industry:energy:nuclear-(civilian)",
+   "name": "Nuclear (Civilian) industry",
+   "category": "industry",
+   "era": "present",
+   "description": "Nuclear (Civilian) within Energy & Utilities: firms, workers, tools, standards and customers that make this industry run.",
+   "service": "Nuclear (Civilian) planner: workflow checklist, unit-cost calculator, guided fix via occupation services, agent spec generator, website-type starter."
+  },
+  {
+   "id": "industry:energy:grid-and-storage",
+   "name": "Grid & Storage industry",
+   "category": "industry",
+   "era": "present",
+   "description": "Grid & Storage within Energy & Utilities: firms, workers, tools, standards and customers that make this industry run.",
+   "service": "Grid & Storage planner: workflow checklist, unit-cost calculator, guided fix via occupation services, agent spec generator, website-type starter."
+  },
+  {
+   "id": "industry:energy:oil-and-gas",
+   "name": "Oil & Gas industry",
+   "category": "industry",
+   "era": "present",
+   "description": "Oil & Gas within Energy & Utilities: firms, workers, tools, standards and customers that make this industry run.",
+   "service": "Oil & Gas planner: workflow checklist, unit-cost calculator, guided fix via occupation services, agent spec generator, website-type starter."
+  },
+  {
+   "id": "industry:energy:water-utilities",
+   "name": "Water Utilities industry",
+   "category": "industry",
+   "era": "present",
+   "description": "Water Utilities within Energy & Utilities: firms, workers, tools, standards and customers that make this industry run.",
+   "service": "Water Utilities planner: workflow checklist, unit-cost calculator, guided fix via occupation services, agent spec generator, website-type starter."
+  },
+  {
+   "id": "sector:manufacturing",
+   "name": "Manufacturing",
+   "category": "sector",
+   "era": "present",
+   "description": "Making physical goods from raw materials at scale.",
+   "service": "Manufacturing service desk: sector planner, cost/margin calculator, guided-fix routing to occupation services, speck maker for sector products, research brief generator."
+  },
+  {
+   "id": "industry:manufacturing:semiconductors",
+   "name": "Semiconductors industry",
+   "category": "industry",
+   "era": "present",
+   "description": "Semiconductors within Manufacturing: firms, workers, tools, standards and customers that make this industry run.",
+   "service": "Semiconductors planner: workflow checklist, unit-cost calculator, guided fix via occupation services, agent spec generator, website-type starter."
+  },
+  {
+   "id": "industry:manufacturing:machinery",
+   "name": "Machinery industry",
+   "category": "industry",
+   "era": "present",
+   "description": "Machinery within Manufacturing: firms, workers, tools, standards and customers that make this industry run.",
+   "service": "Machinery planner: workflow checklist, unit-cost calculator, guided fix via occupation services, agent spec generator, website-type starter."
+  },
+  {
+   "id": "industry:manufacturing:automotive",
+   "name": "Automotive industry",
+   "category": "industry",
+   "era": "present",
+   "description": "Automotive within Manufacturing: firms, workers, tools, standards and customers that make this industry run.",
+   "service": "Automotive planner: workflow checklist, unit-cost calculator, guided fix via occupation services, agent spec generator, website-type starter."
+  },
+  {
+   "id": "industry:manufacturing:aerospace",
+   "name": "Aerospace industry",
+   "category": "industry",
+   "era": "present",
+   "description": "Aerospace within Manufacturing: firms, workers, tools, standards and customers that make this industry run.",
+   "service": "Aerospace planner: workflow checklist, unit-cost calculator, guided fix via occupation services, agent spec generator, website-type starter."
+  },
+  {
+   "id": "industry:manufacturing:chemicals",
+   "name": "Chemicals industry",
+   "category": "industry",
+   "era": "present",
+   "description": "Chemicals within Manufacturing: firms, workers, tools, standards and customers that make this industry run.",
+   "service": "Chemicals planner: workflow checklist, unit-cost calculator, guided fix via occupation services, agent spec generator, website-type starter."
+  },
+  {
+   "id": "industry:manufacturing:textiles",
+   "name": "Textiles industry",
+   "category": "industry",
+   "era": "present",
+   "description": "Textiles within Manufacturing: firms, workers, tools, standards and customers that make this industry run.",
+   "service": "Textiles planner: workflow checklist, unit-cost calculator, guided fix via occupation services, agent spec generator, website-type starter."
+  },
+  {
+   "id": "industry:manufacturing:food-manufacturing",
+   "name": "Food Manufacturing industry",
+   "category": "industry",
+   "era": "present",
+   "description": "Food Manufacturing within Manufacturing: firms, workers, tools, standards and customers that make this industry run.",
+   "service": "Food Manufacturing planner: workflow checklist, unit-cost calculator, guided fix via occupation services, agent spec generator, website-type starter."
+  },
+  {
+   "id": "industry:manufacturing:3d-printing",
+   "name": "3D Printing industry",
+   "category": "industry",
+   "era": "present",
+   "description": "3D Printing within Manufacturing: firms, workers, tools, standards and customers that make this industry run.",
+   "service": "3D Printing planner: workflow checklist, unit-cost calculator, guided fix via occupation services, agent spec generator, website-type starter."
+  },
+  {
+   "id": "sector:health",
+   "name": "Health & Life Sciences",
+   "category": "sector",
+   "era": "present",
+   "description": "Care, medicine, research and public health.",
+   "service": "Health & Life Sciences service desk: sector planner, cost/margin calculator, guided-fix routing to occupation services, speck maker for sector products, research brief generator."
+  },
+  {
+   "id": "industry:health:hospitals",
+   "name": "Hospitals industry",
+   "category": "industry",
+   "era": "present",
+   "description": "Hospitals within Health & Life Sciences: firms, workers, tools, standards and customers that make this industry run.",
+   "service": "Hospitals planner: workflow checklist, unit-cost calculator, guided fix via occupation services, agent spec generator, website-type starter."
+  },
+  {
+   "id": "industry:health:primary-care",
+   "name": "Primary Care industry",
+   "category": "industry",
+   "era": "present",
+   "description": "Primary Care within Health & Life Sciences: firms, workers, tools, standards and customers that make this industry run.",
+   "service": "Primary Care planner: workflow checklist, unit-cost calculator, guided fix via occupation services, agent spec generator, website-type starter."
+  },
+  {
+   "id": "industry:health:pharma",
+   "name": "Pharma industry",
+   "category": "industry",
+   "era": "present",
+   "description": "Pharma within Health & Life Sciences: firms, workers, tools, standards and customers that make this industry run.",
+   "service": "Pharma planner: workflow checklist, unit-cost calculator, guided fix via occupation services, agent spec generator, website-type starter."
+  },
+  {
+   "id": "industry:health:biotech",
+   "name": "Biotech industry",
+   "category": "industry",
+   "era": "present",
+   "description": "Biotech within Health & Life Sciences: firms, workers, tools, standards and customers that make this industry run.",
+   "service": "Biotech planner: workflow checklist, unit-cost calculator, guided fix via occupation services, agent spec generator, website-type starter."
+  },
+  {
+   "id": "industry:health:medical-devices",
+   "name": "Medical Devices industry",
+   "category": "industry",
+   "era": "present",
+   "description": "Medical Devices within Health & Life Sciences: firms, workers, tools, standards and customers that make this industry run.",
+   "service": "Medical Devices planner: workflow checklist, unit-cost calculator, guided fix via occupation services, agent spec generator, website-type starter."
+  },
+  {
+   "id": "industry:health:public-health",
+   "name": "Public Health industry",
+   "category": "industry",
+   "era": "present",
+   "description": "Public Health within Health & Life Sciences: firms, workers, tools, standards and customers that make this industry run.",
+   "service": "Public Health planner: workflow checklist, unit-cost calculator, guided fix via occupation services, agent spec generator, website-type starter."
+  },
+  {
+   "id": "industry:health:mental-health",
+   "name": "Mental Health industry",
+   "category": "industry",
+   "era": "present",
+   "description": "Mental Health within Health & Life Sciences: firms, workers, tools, standards and customers that make this industry run.",
+   "service": "Mental Health planner: workflow checklist, unit-cost calculator, guided fix via occupation services, agent spec generator, website-type starter."
+  },
+  {
+   "id": "industry:health:health-insurance",
+   "name": "Health Insurance industry",
+   "category": "industry",
+   "era": "present",
+   "description": "Health Insurance within Health & Life Sciences: firms, workers, tools, standards and customers that make this industry run.",
+   "service": "Health Insurance planner: workflow checklist, unit-cost calculator, guided fix via occupation services, agent spec generator, website-type starter."
+  },
+  {
+   "id": "sector:finance",
+   "name": "Finance & Insurance",
+   "category": "sector",
+   "era": "present",
+   "description": "Money, credit, investment, risk and payment systems.",
+   "service": "Finance & Insurance service desk: sector planner, cost/margin calculator, guided-fix routing to occupation services, speck maker for sector products, research brief generator."
+  },
+  {
+   "id": "industry:finance:banking",
+   "name": "Banking industry",
+   "category": "industry",
+   "era": "present",
+   "description": "Banking within Finance & Insurance: firms, workers, tools, standards and customers that make this industry run.",
+   "service": "Banking planner: workflow checklist, unit-cost calculator, guided fix via occupation services, agent spec generator, website-type starter."
+  },
+  {
+   "id": "industry:finance:insurance",
+   "name": "Insurance industry",
+   "category": "industry",
+   "era": "present",
+   "description": "Insurance within Finance & Insurance: firms, workers, tools, standards and customers that make this industry run.",
+   "service": "Insurance planner: workflow checklist, unit-cost calculator, guided fix via occupation services, agent spec generator, website-type starter."
+  },
+  {
+   "id": "industry:finance:capital-markets",
+   "name": "Capital Markets industry",
+   "category": "industry",
+   "era": "present",
+   "description": "Capital Markets within Finance & Insurance: firms, workers, tools, standards and customers that make this industry run.",
+   "service": "Capital Markets planner: workflow checklist, unit-cost calculator, guided fix via occupation services, agent spec generator, website-type starter."
+  },
+  {
+   "id": "industry:finance:payments",
+   "name": "Payments industry",
+   "category": "industry",
+   "era": "present",
+   "description": "Payments within Finance & Insurance: firms, workers, tools, standards and customers that make this industry run.",
+   "service": "Payments planner: workflow checklist, unit-cost calculator, guided fix via occupation services, agent spec generator, website-type starter."
+  },
+  {
+   "id": "industry:finance:fintech",
+   "name": "Fintech industry",
+   "category": "industry",
+   "era": "present",
+   "description": "Fintech within Finance & Insurance: firms, workers, tools, standards and customers that make this industry run.",
+   "service": "Fintech planner: workflow checklist, unit-cost calculator, guided fix via occupation services, agent spec generator, website-type starter."
+  },
+  {
+   "id": "industry:finance:accounting",
+   "name": "Accounting industry",
+   "category": "industry",
+   "era": "present",
+   "description": "Accounting within Finance & Insurance: firms, workers, tools, standards and customers that make this industry run.",
+   "service": "Accounting planner: workflow checklist, unit-cost calculator, guided fix via occupation services, agent spec generator, website-type starter."
+  },
+  {
+   "id": "industry:finance:real-estate-finance",
+   "name": "Real-Estate Finance industry",
+   "category": "industry",
+   "era": "present",
+   "description": "Real-Estate Finance within Finance & Insurance: firms, workers, tools, standards and customers that make this industry run.",
+   "service": "Real-Estate Finance planner: workflow checklist, unit-cost calculator, guided fix via occupation services, agent spec generator, website-type starter."
+  },
+  {
+   "id": "industry:finance:microfinance",
+   "name": "Microfinance industry",
+   "category": "industry",
+   "era": "present",
+   "description": "Microfinance within Finance & Insurance: firms, workers, tools, standards and customers that make this industry run.",
+   "service": "Microfinance planner: workflow checklist, unit-cost calculator, guided fix via occupation services, agent spec generator, website-type starter."
+  },
+  {
+   "id": "sector:technology",
+   "name": "Technology & Software",
+   "category": "sector",
+   "era": "present",
+   "description": "Computing, software, AI, data and digital platforms.",
+   "service": "Technology & Software service desk: sector planner, cost/margin calculator, guided-fix routing to occupation services, speck maker for sector products, research brief generator."
+  },
+  {
+   "id": "industry:technology:software",
+   "name": "Software industry",
+   "category": "industry",
+   "era": "present",
+   "description": "Software within Technology & Software: firms, workers, tools, standards and customers that make this industry run.",
+   "service": "Software planner: workflow checklist, unit-cost calculator, guided fix via occupation services, agent spec generator, website-type starter."
+  },
+  {
+   "id": "industry:technology:ai-and-ml",
+   "name": "Ai & Ml industry",
+   "category": "industry",
+   "era": "present",
+   "description": "Ai & Ml within Technology & Software: firms, workers, tools, standards and customers that make this industry run.",
+   "service": "Ai & Ml planner: workflow checklist, unit-cost calculator, guided fix via occupation services, agent spec generator, website-type starter."
+  },
+  {
+   "id": "industry:technology:cloud",
+   "name": "Cloud industry",
+   "category": "industry",
+   "era": "present",
+   "description": "Cloud within Technology & Software: firms, workers, tools, standards and customers that make this industry run.",
+   "service": "Cloud planner: workflow checklist, unit-cost calculator, guided fix via occupation services, agent spec generator, website-type starter."
+  },
+  {
+   "id": "industry:technology:cybersecurity",
+   "name": "Cybersecurity industry",
+   "category": "industry",
+   "era": "present",
+   "description": "Cybersecurity within Technology & Software: firms, workers, tools, standards and customers that make this industry run.",
+   "service": "Cybersecurity planner: workflow checklist, unit-cost calculator, guided fix via occupation services, agent spec generator, website-type starter."
+  },
+  {
+   "id": "industry:technology:semiconductor-design",
+   "name": "Semiconductor Design industry",
+   "category": "industry",
+   "era": "present",
+   "description": "Semiconductor Design within Technology & Software: firms, workers, tools, standards and customers that make this industry run.",
+   "service": "Semiconductor Design planner: workflow checklist, unit-cost calculator, guided fix via occupation services, agent spec generator, website-type starter."
+  },
+  {
+   "id": "industry:technology:telecom",
+   "name": "Telecom industry",
+   "category": "industry",
+   "era": "present",
+   "description": "Telecom within Technology & Software: firms, workers, tools, standards and customers that make this industry run.",
+   "service": "Telecom planner: workflow checklist, unit-cost calculator, guided fix via occupation services, agent spec generator, website-type starter."
+  },
+  {
+   "id": "industry:technology:robotics",
+   "name": "Robotics industry",
+   "category": "industry",
+   "era": "present",
+   "description": "Robotics within Technology & Software: firms, workers, tools, standards and customers that make this industry run.",
+   "service": "Robotics planner: workflow checklist, unit-cost calculator, guided fix via occupation services, agent spec generator, website-type starter."
+  },
+  {
+   "id": "industry:technology:data-services",
+   "name": "Data Services industry",
+   "category": "industry",
+   "era": "present",
+   "description": "Data Services within Technology & Software: firms, workers, tools, standards and customers that make this industry run.",
+   "service": "Data Services planner: workflow checklist, unit-cost calculator, guided fix via occupation services, agent spec generator, website-type starter."
+  },
+  {
+   "id": "sector:transport",
+   "name": "Transport & Logistics",
+   "category": "sector",
+   "era": "present",
+   "description": "Moving people and goods by land, sea, air and pipeline.",
+   "service": "Transport & Logistics service desk: sector planner, cost/margin calculator, guided-fix routing to occupation services, speck maker for sector products, research brief generator."
+  },
+  {
+   "id": "industry:transport:trucking",
+   "name": "Trucking industry",
+   "category": "industry",
+   "era": "present",
+   "description": "Trucking within Transport & Logistics: firms, workers, tools, standards and customers that make this industry run.",
+   "service": "Trucking planner: workflow checklist, unit-cost calculator, guided fix via occupation services, agent spec generator, website-type starter."
+  },
+  {
+   "id": "industry:transport:rail",
+   "name": "Rail industry",
+   "category": "industry",
+   "era": "present",
+   "description": "Rail within Transport & Logistics: firms, workers, tools, standards and customers that make this industry run.",
+   "service": "Rail planner: workflow checklist, unit-cost calculator, guided fix via occupation services, agent spec generator, website-type starter."
+  },
+  {
+   "id": "industry:transport:shipping",
+   "name": "Shipping industry",
+   "category": "industry",
+   "era": "present",
+   "description": "Shipping within Transport & Logistics: firms, workers, tools, standards and customers that make this industry run.",
+   "service": "Shipping planner: workflow checklist, unit-cost calculator, guided fix via occupation services, agent spec generator, website-type starter."
+  },
+  {
+   "id": "industry:transport:aviation",
+   "name": "Aviation industry",
+   "category": "industry",
+   "era": "present",
+   "description": "Aviation within Transport & Logistics: firms, workers, tools, standards and customers that make this industry run.",
+   "service": "Aviation planner: workflow checklist, unit-cost calculator, guided fix via occupation services, agent spec generator, website-type starter."
+  },
+  {
+   "id": "industry:transport:warehousing",
+   "name": "Warehousing industry",
+   "category": "industry",
+   "era": "present",
+   "description": "Warehousing within Transport & Logistics: firms, workers, tools, standards and customers that make this industry run.",
+   "service": "Warehousing planner: workflow checklist, unit-cost calculator, guided fix via occupation services, agent spec generator, website-type starter."
+  },
+  {
+   "id": "industry:transport:last-mile-delivery",
+   "name": "Last-Mile Delivery industry",
+   "category": "industry",
+   "era": "present",
+   "description": "Last-Mile Delivery within Transport & Logistics: firms, workers, tools, standards and customers that make this industry run.",
+   "service": "Last-Mile Delivery planner: workflow checklist, unit-cost calculator, guided fix via occupation services, agent spec generator, website-type starter."
+  },
+  {
+   "id": "industry:transport:public-transit",
+   "name": "Public Transit industry",
+   "category": "industry",
+   "era": "present",
+   "description": "Public Transit within Transport & Logistics: firms, workers, tools, standards and customers that make this industry run.",
+   "service": "Public Transit planner: workflow checklist, unit-cost calculator, guided fix via occupation services, agent spec generator, website-type starter."
+  },
+  {
+   "id": "industry:transport:ports",
+   "name": "Ports industry",
+   "category": "industry",
+   "era": "present",
+   "description": "Ports within Transport & Logistics: firms, workers, tools, standards and customers that make this industry run.",
+   "service": "Ports planner: workflow checklist, unit-cost calculator, guided fix via occupation services, agent spec generator, website-type starter."
+  },
+  {
+   "id": "sector:construction",
+   "name": "Construction & Real Estate",
+   "category": "sector",
+   "era": "present",
+   "description": "Building, maintaining and trading structures and land.",
+   "service": "Construction & Real Estate service desk: sector planner, cost/margin calculator, guided-fix routing to occupation services, speck maker for sector products, research brief generator."
+  },
+  {
+   "id": "industry:construction:residential-building",
+   "name": "Residential Building industry",
+   "category": "industry",
+   "era": "present",
+   "description": "Residential Building within Construction & Real Estate: firms, workers, tools, standards and customers that make this industry run.",
+   "service": "Residential Building planner: workflow checklist, unit-cost calculator, guided fix via occupation services, agent spec generator, website-type starter."
+  },
+  {
+   "id": "industry:construction:commercial-building",
+   "name": "Commercial Building industry",
+   "category": "industry",
+   "era": "present",
+   "description": "Commercial Building within Construction & Real Estate: firms, workers, tools, standards and customers that make this industry run.",
+   "service": "Commercial Building planner: workflow checklist, unit-cost calculator, guided fix via occupation services, agent spec generator, website-type starter."
+  },
+  {
+   "id": "industry:construction:infrastructure",
+   "name": "Infrastructure industry",
+   "category": "industry",
+   "era": "present",
+   "description": "Infrastructure within Construction & Real Estate: firms, workers, tools, standards and customers that make this industry run.",
+   "service": "Infrastructure planner: workflow checklist, unit-cost calculator, guided fix via occupation services, agent spec generator, website-type starter."
+  },
+  {
+   "id": "industry:construction:trades",
+   "name": "Trades industry",
+   "category": "industry",
+   "era": "present",
+   "description": "Trades within Construction & Real Estate: firms, workers, tools, standards and customers that make this industry run.",
+   "service": "Trades planner: workflow checklist, unit-cost calculator, guided fix via occupation services, agent spec generator, website-type starter."
+  },
+  {
+   "id": "industry:construction:architecture",
+   "name": "Architecture industry",
+   "category": "industry",
+   "era": "present",
+   "description": "Architecture within Construction & Real Estate: firms, workers, tools, standards and customers that make this industry run.",
+   "service": "Architecture planner: workflow checklist, unit-cost calculator, guided fix via occupation services, agent spec generator, website-type starter."
+  },
+  {
+   "id": "industry:construction:property-management",
+   "name": "Property Management industry",
+   "category": "industry",
+   "era": "present",
+   "description": "Property Management within Construction & Real Estate: firms, workers, tools, standards and customers that make this industry run.",
+   "service": "Property Management planner: workflow checklist, unit-cost calculator, guided fix via occupation services, agent spec generator, website-type starter."
+  },
+  {
+   "id": "industry:construction:building-materials",
+   "name": "Building Materials industry",
+   "category": "industry",
+   "era": "present",
+   "description": "Building Materials within Construction & Real Estate: firms, workers, tools, standards and customers that make this industry run.",
+   "service": "Building Materials planner: workflow checklist, unit-cost calculator, guided fix via occupation services, agent spec generator, website-type starter."
+  },
+  {
+   "id": "industry:construction:renovation",
+   "name": "Renovation industry",
+   "category": "industry",
+   "era": "present",
+   "description": "Renovation within Construction & Real Estate: firms, workers, tools, standards and customers that make this industry run.",
+   "service": "Renovation planner: workflow checklist, unit-cost calculator, guided fix via occupation services, agent spec generator, website-type starter."
+  },
+  {
+   "id": "sector:retail",
+   "name": "Retail & Commerce",
+   "category": "sector",
+   "era": "present",
+   "description": "Selling goods and services to end customers.",
+   "service": "Retail & Commerce service desk: sector planner, cost/margin calculator, guided-fix routing to occupation services, speck maker for sector products, research brief generator."
+  },
+  {
+   "id": "industry:retail:e-commerce",
+   "name": "E-Commerce industry",
+   "category": "industry",
+   "era": "present",
+   "description": "E-Commerce within Retail & Commerce: firms, workers, tools, standards and customers that make this industry run.",
+   "service": "E-Commerce planner: workflow checklist, unit-cost calculator, guided fix via occupation services, agent spec generator, website-type starter."
+  },
+  {
+   "id": "industry:retail:grocery",
+   "name": "Grocery industry",
+   "category": "industry",
+   "era": "present",
+   "description": "Grocery within Retail & Commerce: firms, workers, tools, standards and customers that make this industry run.",
+   "service": "Grocery planner: workflow checklist, unit-cost calculator, guided fix via occupation services, agent spec generator, website-type starter."
+  },
+  {
+   "id": "industry:retail:apparel",
+   "name": "Apparel industry",
+   "category": "industry",
+   "era": "present",
+   "description": "Apparel within Retail & Commerce: firms, workers, tools, standards and customers that make this industry run.",
+   "service": "Apparel planner: workflow checklist, unit-cost calculator, guided fix via occupation services, agent spec generator, website-type starter."
+  },
+  {
+   "id": "industry:retail:marketplaces",
+   "name": "Marketplaces industry",
+   "category": "industry",
+   "era": "present",
+   "description": "Marketplaces within Retail & Commerce: firms, workers, tools, standards and customers that make this industry run.",
+   "service": "Marketplaces planner: workflow checklist, unit-cost calculator, guided fix via occupation services, agent spec generator, website-type starter."
+  },
+  {
+   "id": "industry:retail:wholesale",
+   "name": "Wholesale industry",
+   "category": "industry",
+   "era": "present",
+   "description": "Wholesale within Retail & Commerce: firms, workers, tools, standards and customers that make this industry run.",
+   "service": "Wholesale planner: workflow checklist, unit-cost calculator, guided fix via occupation services, agent spec generator, website-type starter."
+  },
+  {
+   "id": "industry:retail:restaurants",
+   "name": "Restaurants industry",
+   "category": "industry",
+   "era": "present",
+   "description": "Restaurants within Retail & Commerce: firms, workers, tools, standards and customers that make this industry run.",
+   "service": "Restaurants planner: workflow checklist, unit-cost calculator, guided fix via occupation services, agent spec generator, website-type starter."
+  },
+  {
+   "id": "industry:retail:hospitality",
+   "name": "Hospitality industry",
+   "category": "industry",
+   "era": "present",
+   "description": "Hospitality within Retail & Commerce: firms, workers, tools, standards and customers that make this industry run.",
+   "service": "Hospitality planner: workflow checklist, unit-cost calculator, guided fix via occupation services, agent spec generator, website-type starter."
+  },
+  {
+   "id": "industry:retail:consumer-goods",
+   "name": "Consumer Goods industry",
+   "category": "industry",
+   "era": "present",
+   "description": "Consumer Goods within Retail & Commerce: firms, workers, tools, standards and customers that make this industry run.",
+   "service": "Consumer Goods planner: workflow checklist, unit-cost calculator, guided fix via occupation services, agent spec generator, website-type starter."
+  },
+  {
+   "id": "sector:media",
+   "name": "Media & Entertainment",
+   "category": "sector",
+   "era": "present",
+   "description": "Creating and distributing content, news, games and art.",
+   "service": "Media & Entertainment service desk: sector planner, cost/margin calculator, guided-fix routing to occupation services, speck maker for sector products, research brief generator."
+  },
+  {
+   "id": "industry:media:publishing",
+   "name": "Publishing industry",
+   "category": "industry",
+   "era": "present",
+   "description": "Publishing within Media & Entertainment: firms, workers, tools, standards and customers that make this industry run.",
+   "service": "Publishing planner: workflow checklist, unit-cost calculator, guided fix via occupation services, agent spec generator, website-type starter."
+  },
+  {
+   "id": "industry:media:film-and-tv",
+   "name": "Film & Tv industry",
+   "category": "industry",
+   "era": "present",
+   "description": "Film & Tv within Media & Entertainment: firms, workers, tools, standards and customers that make this industry run.",
+   "service": "Film & Tv planner: workflow checklist, unit-cost calculator, guided fix via occupation services, agent spec generator, website-type starter."
+  },
+  {
+   "id": "industry:media:music",
+   "name": "Music industry",
+   "category": "industry",
+   "era": "present",
+   "description": "Music within Media & Entertainment: firms, workers, tools, standards and customers that make this industry run.",
+   "service": "Music planner: workflow checklist, unit-cost calculator, guided fix via occupation services, agent spec generator, website-type starter."
+  },
+  {
+   "id": "industry:media:games",
+   "name": "Games industry",
+   "category": "industry",
+   "era": "present",
+   "description": "Games within Media & Entertainment: firms, workers, tools, standards and customers that make this industry run.",
+   "service": "Games planner: workflow checklist, unit-cost calculator, guided fix via occupation services, agent spec generator, website-type starter."
+  },
+  {
+   "id": "industry:media:news",
+   "name": "News industry",
+   "category": "industry",
+   "era": "present",
+   "description": "News within Media & Entertainment: firms, workers, tools, standards and customers that make this industry run.",
+   "service": "News planner: workflow checklist, unit-cost calculator, guided fix via occupation services, agent spec generator, website-type starter."
+  },
+  {
+   "id": "industry:media:social-platforms",
+   "name": "Social Platforms industry",
+   "category": "industry",
+   "era": "present",
+   "description": "Social Platforms within Media & Entertainment: firms, workers, tools, standards and customers that make this industry run.",
+   "service": "Social Platforms planner: workflow checklist, unit-cost calculator, guided fix via occupation services, agent spec generator, website-type starter."
+  },
+  {
+   "id": "industry:media:advertising",
+   "name": "Advertising industry",
+   "category": "industry",
+   "era": "present",
+   "description": "Advertising within Media & Entertainment: firms, workers, tools, standards and customers that make this industry run.",
+   "service": "Advertising planner: workflow checklist, unit-cost calculator, guided fix via occupation services, agent spec generator, website-type starter."
+  },
+  {
+   "id": "industry:media:live-events",
+   "name": "Live Events industry",
+   "category": "industry",
+   "era": "present",
+   "description": "Live Events within Media & Entertainment: firms, workers, tools, standards and customers that make this industry run.",
+   "service": "Live Events planner: workflow checklist, unit-cost calculator, guided fix via occupation services, agent spec generator, website-type starter."
+  },
+  {
+   "id": "sector:education",
+   "name": "Education",
+   "category": "sector",
+   "era": "present",
+   "description": "Teaching, training and credentialing at every level.",
+   "service": "Education service desk: sector planner, cost/margin calculator, guided-fix routing to occupation services, speck maker for sector products, research brief generator."
+  },
+  {
+   "id": "industry:education:primary-and-secondary",
+   "name": "Primary & Secondary industry",
+   "category": "industry",
+   "era": "present",
+   "description": "Primary & Secondary within Education: firms, workers, tools, standards and customers that make this industry run.",
+   "service": "Primary & Secondary planner: workflow checklist, unit-cost calculator, guided fix via occupation services, agent spec generator, website-type starter."
+  },
+  {
+   "id": "industry:education:higher-education",
+   "name": "Higher Education industry",
+   "category": "industry",
+   "era": "present",
+   "description": "Higher Education within Education: firms, workers, tools, standards and customers that make this industry run.",
+   "service": "Higher Education planner: workflow checklist, unit-cost calculator, guided fix via occupation services, agent spec generator, website-type starter."
+  },
+  {
+   "id": "industry:education:vocational-training",
+   "name": "Vocational Training industry",
+   "category": "industry",
+   "era": "present",
+   "description": "Vocational Training within Education: firms, workers, tools, standards and customers that make this industry run.",
+   "service": "Vocational Training planner: workflow checklist, unit-cost calculator, guided fix via occupation services, agent spec generator, website-type starter."
+  },
+  {
+   "id": "industry:education:online-learning",
+   "name": "Online Learning industry",
+   "category": "industry",
+   "era": "present",
+   "description": "Online Learning within Education: firms, workers, tools, standards and customers that make this industry run.",
+   "service": "Online Learning planner: workflow checklist, unit-cost calculator, guided fix via occupation services, agent spec generator, website-type starter."
+  },
+  {
+   "id": "industry:education:tutoring",
+   "name": "Tutoring industry",
+   "category": "industry",
+   "era": "present",
+   "description": "Tutoring within Education: firms, workers, tools, standards and customers that make this industry run.",
+   "service": "Tutoring planner: workflow checklist, unit-cost calculator, guided fix via occupation services, agent spec generator, website-type starter."
+  },
+  {
+   "id": "industry:education:libraries",
+   "name": "Libraries industry",
+   "category": "industry",
+   "era": "present",
+   "description": "Libraries within Education: firms, workers, tools, standards and customers that make this industry run.",
+   "service": "Libraries planner: workflow checklist, unit-cost calculator, guided fix via occupation services, agent spec generator, website-type starter."
+  },
+  {
+   "id": "industry:education:research-universities",
+   "name": "Research Universities industry",
+   "category": "industry",
+   "era": "present",
+   "description": "Research Universities within Education: firms, workers, tools, standards and customers that make this industry run.",
+   "service": "Research Universities planner: workflow checklist, unit-cost calculator, guided fix via occupation services, agent spec generator, website-type starter."
+  },
+  {
+   "id": "industry:education:early-childhood",
+   "name": "Early Childhood industry",
+   "category": "industry",
+   "era": "present",
+   "description": "Early Childhood within Education: firms, workers, tools, standards and customers that make this industry run.",
+   "service": "Early Childhood planner: workflow checklist, unit-cost calculator, guided fix via occupation services, agent spec generator, website-type starter."
+  },
+  {
+   "id": "sector:government",
+   "name": "Government & Public Services",
+   "category": "sector",
+   "era": "present",
+   "description": "Public administration, law, safety and civic services.",
+   "service": "Government & Public Services service desk: sector planner, cost/margin calculator, guided-fix routing to occupation services, speck maker for sector products, research brief generator."
+  },
+  {
+   "id": "industry:government:local-government",
+   "name": "Local Government industry",
+   "category": "industry",
+   "era": "present",
+   "description": "Local Government within Government & Public Services: firms, workers, tools, standards and customers that make this industry run.",
+   "service": "Local Government planner: workflow checklist, unit-cost calculator, guided fix via occupation services, agent spec generator, website-type starter."
+  },
+  {
+   "id": "industry:government:national-government",
+   "name": "National Government industry",
+   "category": "industry",
+   "era": "present",
+   "description": "National Government within Government & Public Services: firms, workers, tools, standards and customers that make this industry run.",
+   "service": "National Government planner: workflow checklist, unit-cost calculator, guided fix via occupation services, agent spec generator, website-type starter."
+  },
+  {
+   "id": "industry:government:courts-and-legal",
+   "name": "Courts & Legal industry",
+   "category": "industry",
+   "era": "present",
+   "description": "Courts & Legal within Government & Public Services: firms, workers, tools, standards and customers that make this industry run.",
+   "service": "Courts & Legal planner: workflow checklist, unit-cost calculator, guided fix via occupation services, agent spec generator, website-type starter."
+  },
+  {
+   "id": "industry:government:public-safety",
+   "name": "Public Safety industry",
+   "category": "industry",
+   "era": "present",
+   "description": "Public Safety within Government & Public Services: firms, workers, tools, standards and customers that make this industry run.",
+   "service": "Public Safety planner: workflow checklist, unit-cost calculator, guided fix via occupation services, agent spec generator, website-type starter."
+  },
+  {
+   "id": "industry:government:defense-(civilian-oversight)",
+   "name": "Defense (Civilian Oversight) industry",
+   "category": "industry",
+   "era": "present",
+   "description": "Defense (Civilian Oversight) within Government & Public Services: firms, workers, tools, standards and customers that make this industry run.",
+   "service": "Defense (Civilian Oversight) planner: workflow checklist, unit-cost calculator, guided fix via occupation services, agent spec generator, website-type starter."
+  },
+  {
+   "id": "industry:government:social-services",
+   "name": "Social Services industry",
+   "category": "industry",
+   "era": "present",
+   "description": "Social Services within Government & Public Services: firms, workers, tools, standards and customers that make this industry run.",
+   "service": "Social Services planner: workflow checklist, unit-cost calculator, guided fix via occupation services, agent spec generator, website-type starter."
+  },
+  {
+   "id": "industry:government:taxation",
+   "name": "Taxation industry",
+   "category": "industry",
+   "era": "present",
+   "description": "Taxation within Government & Public Services: firms, workers, tools, standards and customers that make this industry run.",
+   "service": "Taxation planner: workflow checklist, unit-cost calculator, guided fix via occupation services, agent spec generator, website-type starter."
+  },
+  {
+   "id": "industry:government:elections",
+   "name": "Elections industry",
+   "category": "industry",
+   "era": "present",
+   "description": "Elections within Government & Public Services: firms, workers, tools, standards and customers that make this industry run.",
+   "service": "Elections planner: workflow checklist, unit-cost calculator, guided fix via occupation services, agent spec generator, website-type starter."
+  },
+  {
+   "id": "sector:space",
+   "name": "Space & Frontier",
+   "category": "sector",
+   "era": "present",
+   "description": "Launch, satellites, exploration and off-world industry.",
+   "service": "Space & Frontier service desk: sector planner, cost/margin calculator, guided-fix routing to occupation services, speck maker for sector products, research brief generator."
+  },
+  {
+   "id": "industry:space:launch-services",
+   "name": "Launch Services industry",
+   "category": "industry",
+   "era": "present",
+   "description": "Launch Services within Space & Frontier: firms, workers, tools, standards and customers that make this industry run.",
+   "service": "Launch Services planner: workflow checklist, unit-cost calculator, guided fix via occupation services, agent spec generator, website-type starter."
+  },
+  {
+   "id": "industry:space:satellites",
+   "name": "Satellites industry",
+   "category": "industry",
+   "era": "present",
+   "description": "Satellites within Space & Frontier: firms, workers, tools, standards and customers that make this industry run.",
+   "service": "Satellites planner: workflow checklist, unit-cost calculator, guided fix via occupation services, agent spec generator, website-type starter."
+  },
+  {
+   "id": "industry:space:space-stations",
+   "name": "Space Stations industry",
+   "category": "industry",
+   "era": "present",
+   "description": "Space Stations within Space & Frontier: firms, workers, tools, standards and customers that make this industry run.",
+   "service": "Space Stations planner: workflow checklist, unit-cost calculator, guided fix via occupation services, agent spec generator, website-type starter."
+  },
+  {
+   "id": "industry:space:planetary-science",
+   "name": "Planetary Science industry",
+   "category": "industry",
+   "era": "present",
+   "description": "Planetary Science within Space & Frontier: firms, workers, tools, standards and customers that make this industry run.",
+   "service": "Planetary Science planner: workflow checklist, unit-cost calculator, guided fix via occupation services, agent spec generator, website-type starter."
+  },
+  {
+   "id": "industry:space:space-manufacturing",
+   "name": "Space Manufacturing industry",
+   "category": "industry",
+   "era": "present",
+   "description": "Space Manufacturing within Space & Frontier: firms, workers, tools, standards and customers that make this industry run.",
+   "service": "Space Manufacturing planner: workflow checklist, unit-cost calculator, guided fix via occupation services, agent spec generator, website-type starter."
+  },
+  {
+   "id": "industry:space:ground-systems",
+   "name": "Ground Systems industry",
+   "category": "industry",
+   "era": "present",
+   "description": "Ground Systems within Space & Frontier: firms, workers, tools, standards and customers that make this industry run.",
+   "service": "Ground Systems planner: workflow checklist, unit-cost calculator, guided fix via occupation services, agent spec generator, website-type starter."
+  },
+  {
+   "id": "industry:space:space-tourism",
+   "name": "Space Tourism industry",
+   "category": "industry",
+   "era": "present",
+   "description": "Space Tourism within Space & Frontier: firms, workers, tools, standards and customers that make this industry run.",
+   "service": "Space Tourism planner: workflow checklist, unit-cost calculator, guided fix via occupation services, agent spec generator, website-type starter."
+  },
+  {
+   "id": "industry:space:deep-space-probes",
+   "name": "Deep-Space Probes industry",
+   "category": "industry",
+   "era": "present",
+   "description": "Deep-Space Probes within Space & Frontier: firms, workers, tools, standards and customers that make this industry run.",
+   "service": "Deep-Space Probes planner: workflow checklist, unit-cost calculator, guided fix via occupation services, agent spec generator, website-type starter."
+  },
+  {
+   "id": "sector:environment",
+   "name": "Environment & Climate",
+   "category": "sector",
+   "era": "present",
+   "description": "Protecting ecosystems and adapting to a changing climate.",
+   "service": "Environment & Climate service desk: sector planner, cost/margin calculator, guided-fix routing to occupation services, speck maker for sector products, research brief generator."
+  },
+  {
+   "id": "industry:environment:conservation",
+   "name": "Conservation industry",
+   "category": "industry",
+   "era": "present",
+   "description": "Conservation within Environment & Climate: firms, workers, tools, standards and customers that make this industry run.",
+   "service": "Conservation planner: workflow checklist, unit-cost calculator, guided fix via occupation services, agent spec generator, website-type starter."
+  },
+  {
+   "id": "industry:environment:recycling-and-waste",
+   "name": "Recycling & Waste industry",
+   "category": "industry",
+   "era": "present",
+   "description": "Recycling & Waste within Environment & Climate: firms, workers, tools, standards and customers that make this industry run.",
+   "service": "Recycling & Waste planner: workflow checklist, unit-cost calculator, guided fix via occupation services, agent spec generator, website-type starter."
+  },
+  {
+   "id": "industry:environment:carbon-management",
+   "name": "Carbon Management industry",
+   "category": "industry",
+   "era": "present",
+   "description": "Carbon Management within Environment & Climate: firms, workers, tools, standards and customers that make this industry run.",
+   "service": "Carbon Management planner: workflow checklist, unit-cost calculator, guided fix via occupation services, agent spec generator, website-type starter."
+  },
+  {
+   "id": "industry:environment:water-treatment",
+   "name": "Water Treatment industry",
+   "category": "industry",
+   "era": "present",
+   "description": "Water Treatment within Environment & Climate: firms, workers, tools, standards and customers that make this industry run.",
+   "service": "Water Treatment planner: workflow checklist, unit-cost calculator, guided fix via occupation services, agent spec generator, website-type starter."
+  },
+  {
+   "id": "industry:environment:climate-adaptation",
+   "name": "Climate Adaptation industry",
+   "category": "industry",
+   "era": "present",
+   "description": "Climate Adaptation within Environment & Climate: firms, workers, tools, standards and customers that make this industry run.",
+   "service": "Climate Adaptation planner: workflow checklist, unit-cost calculator, guided fix via occupation services, agent spec generator, website-type starter."
+  },
+  {
+   "id": "industry:environment:environmental-monitoring",
+   "name": "Environmental Monitoring industry",
+   "category": "industry",
+   "era": "present",
+   "description": "Environmental Monitoring within Environment & Climate: firms, workers, tools, standards and customers that make this industry run.",
+   "service": "Environmental Monitoring planner: workflow checklist, unit-cost calculator, guided fix via occupation services, agent spec generator, website-type starter."
+  },
+  {
+   "id": "industry:environment:restoration",
+   "name": "Restoration industry",
+   "category": "industry",
+   "era": "present",
+   "description": "Restoration within Environment & Climate: firms, workers, tools, standards and customers that make this industry run.",
+   "service": "Restoration planner: workflow checklist, unit-cost calculator, guided fix via occupation services, agent spec generator, website-type starter."
+  },
+  {
+   "id": "industry:environment:clean-tech",
+   "name": "Clean Tech industry",
+   "category": "industry",
+   "era": "present",
+   "description": "Clean Tech within Environment & Climate: firms, workers, tools, standards and customers that make this industry run.",
+   "service": "Clean Tech planner: workflow checklist, unit-cost calculator, guided fix via occupation services, agent spec generator, website-type starter."
+  },
+  {
+   "id": "sector:mining",
+   "name": "Mining & Materials",
+   "category": "sector",
+   "era": "present",
+   "description": "Extracting and refining minerals, metals and materials.",
+   "service": "Mining & Materials service desk: sector planner, cost/margin calculator, guided-fix routing to occupation services, speck maker for sector products, research brief generator."
+  },
+  {
+   "id": "industry:mining:metals",
+   "name": "Metals industry",
+   "category": "industry",
+   "era": "present",
+   "description": "Metals within Mining & Materials: firms, workers, tools, standards and customers that make this industry run.",
+   "service": "Metals planner: workflow checklist, unit-cost calculator, guided fix via occupation services, agent spec generator, website-type starter."
+  },
+  {
+   "id": "industry:mining:critical-minerals",
+   "name": "Critical Minerals industry",
+   "category": "industry",
+   "era": "present",
+   "description": "Critical Minerals within Mining & Materials: firms, workers, tools, standards and customers that make this industry run.",
+   "service": "Critical Minerals planner: workflow checklist, unit-cost calculator, guided fix via occupation services, agent spec generator, website-type starter."
+  },
+  {
+   "id": "industry:mining:aggregates",
+   "name": "Aggregates industry",
+   "category": "industry",
+   "era": "present",
+   "description": "Aggregates within Mining & Materials: firms, workers, tools, standards and customers that make this industry run.",
+   "service": "Aggregates planner: workflow checklist, unit-cost calculator, guided fix via occupation services, agent spec generator, website-type starter."
+  },
+  {
+   "id": "industry:mining:recycling-metals",
+   "name": "Recycling Metals industry",
+   "category": "industry",
+   "era": "present",
+   "description": "Recycling Metals within Mining & Materials: firms, workers, tools, standards and customers that make this industry run.",
+   "service": "Recycling Metals planner: workflow checklist, unit-cost calculator, guided fix via occupation services, agent spec generator, website-type starter."
+  },
+  {
+   "id": "industry:mining:materials-science",
+   "name": "Materials Science industry",
+   "category": "industry",
+   "era": "present",
+   "description": "Materials Science within Mining & Materials: firms, workers, tools, standards and customers that make this industry run.",
+   "service": "Materials Science planner: workflow checklist, unit-cost calculator, guided fix via occupation services, agent spec generator, website-type starter."
+  },
+  {
+   "id": "industry:mining:quarrying",
+   "name": "Quarrying industry",
+   "category": "industry",
+   "era": "present",
+   "description": "Quarrying within Mining & Materials: firms, workers, tools, standards and customers that make this industry run.",
+   "service": "Quarrying planner: workflow checklist, unit-cost calculator, guided fix via occupation services, agent spec generator, website-type starter."
+  },
+  {
+   "id": "industry:mining:refining",
+   "name": "Refining industry",
+   "category": "industry",
+   "era": "present",
+   "description": "Refining within Mining & Materials: firms, workers, tools, standards and customers that make this industry run.",
+   "service": "Refining planner: workflow checklist, unit-cost calculator, guided fix via occupation services, agent spec generator, website-type starter."
+  },
+  {
+   "id": "industry:mining:geology-services",
+   "name": "Geology Services industry",
+   "category": "industry",
+   "era": "present",
+   "description": "Geology Services within Mining & Materials: firms, workers, tools, standards and customers that make this industry run.",
+   "service": "Geology Services planner: workflow checklist, unit-cost calculator, guided fix via occupation services, agent spec generator, website-type starter."
+  },
+  {
+   "id": "sector:professional",
+   "name": "Professional Services",
+   "category": "sector",
+   "era": "present",
+   "description": "Expert services: legal, consulting, engineering, design.",
+   "service": "Professional Services service desk: sector planner, cost/margin calculator, guided-fix routing to occupation services, speck maker for sector products, research brief generator."
+  },
+  {
+   "id": "industry:professional:law-firms",
+   "name": "Law Firms industry",
+   "category": "industry",
+   "era": "present",
+   "description": "Law Firms within Professional Services: firms, workers, tools, standards and customers that make this industry run.",
+   "service": "Law Firms planner: workflow checklist, unit-cost calculator, guided fix via occupation services, agent spec generator, website-type starter."
+  },
+  {
+   "id": "industry:professional:consulting",
+   "name": "Consulting industry",
+   "category": "industry",
+   "era": "present",
+   "description": "Consulting within Professional Services: firms, workers, tools, standards and customers that make this industry run.",
+   "service": "Consulting planner: workflow checklist, unit-cost calculator, guided fix via occupation services, agent spec generator, website-type starter."
+  },
+  {
+   "id": "industry:professional:engineering-services",
+   "name": "Engineering Services industry",
+   "category": "industry",
+   "era": "present",
+   "description": "Engineering Services within Professional Services: firms, workers, tools, standards and customers that make this industry run.",
+   "service": "Engineering Services planner: workflow checklist, unit-cost calculator, guided fix via occupation services, agent spec generator, website-type starter."
+  },
+  {
+   "id": "industry:professional:design-studios",
+   "name": "Design Studios industry",
+   "category": "industry",
+   "era": "present",
+   "description": "Design Studios within Professional Services: firms, workers, tools, standards and customers that make this industry run.",
+   "service": "Design Studios planner: workflow checklist, unit-cost calculator, guided fix via occupation services, agent spec generator, website-type starter."
+  },
+  {
+   "id": "industry:professional:marketing-agencies",
+   "name": "Marketing Agencies industry",
+   "category": "industry",
+   "era": "present",
+   "description": "Marketing Agencies within Professional Services: firms, workers, tools, standards and customers that make this industry run.",
+   "service": "Marketing Agencies planner: workflow checklist, unit-cost calculator, guided fix via occupation services, agent spec generator, website-type starter."
+  },
+  {
+   "id": "industry:professional:hr-services",
+   "name": "Hr Services industry",
+   "category": "industry",
+   "era": "present",
+   "description": "Hr Services within Professional Services: firms, workers, tools, standards and customers that make this industry run.",
+   "service": "Hr Services planner: workflow checklist, unit-cost calculator, guided fix via occupation services, agent spec generator, website-type starter."
+  },
+  {
+   "id": "industry:professional:translation",
+   "name": "Translation industry",
+   "category": "industry",
+   "era": "present",
+   "description": "Translation within Professional Services: firms, workers, tools, standards and customers that make this industry run.",
+   "service": "Translation planner: workflow checklist, unit-cost calculator, guided fix via occupation services, agent spec generator, website-type starter."
+  },
+  {
+   "id": "industry:professional:security-services",
+   "name": "Security Services industry",
+   "category": "industry",
+   "era": "present",
+   "description": "Security Services within Professional Services: firms, workers, tools, standards and customers that make this industry run.",
+   "service": "Security Services planner: workflow checklist, unit-cost calculator, guided fix via occupation services, agent spec generator, website-type starter."
+  },
+  {
+   "id": "sector:personal",
+   "name": "Personal & Household Services",
+   "category": "sector",
+   "era": "present",
+   "description": "Services for homes and daily life.",
+   "service": "Personal & Household Services service desk: sector planner, cost/margin calculator, guided-fix routing to occupation services, speck maker for sector products, research brief generator."
+  },
+  {
+   "id": "industry:personal:home-repair",
+   "name": "Home Repair industry",
+   "category": "industry",
+   "era": "present",
+   "description": "Home Repair within Personal & Household Services: firms, workers, tools, standards and customers that make this industry run.",
+   "service": "Home Repair planner: workflow checklist, unit-cost calculator, guided fix via occupation services, agent spec generator, website-type starter."
+  },
+  {
+   "id": "industry:personal:cleaning",
+   "name": "Cleaning industry",
+   "category": "industry",
+   "era": "present",
+   "description": "Cleaning within Personal & Household Services: firms, workers, tools, standards and customers that make this industry run.",
+   "service": "Cleaning planner: workflow checklist, unit-cost calculator, guided fix via occupation services, agent spec generator, website-type starter."
+  },
+  {
+   "id": "industry:personal:childcare",
+   "name": "Childcare industry",
+   "category": "industry",
+   "era": "present",
+   "description": "Childcare within Personal & Household Services: firms, workers, tools, standards and customers that make this industry run.",
+   "service": "Childcare planner: workflow checklist, unit-cost calculator, guided fix via occupation services, agent spec generator, website-type starter."
+  },
+  {
+   "id": "industry:personal:elder-care",
+   "name": "Elder Care industry",
+   "category": "industry",
+   "era": "present",
+   "description": "Elder Care within Personal & Household Services: firms, workers, tools, standards and customers that make this industry run.",
+   "service": "Elder Care planner: workflow checklist, unit-cost calculator, guided fix via occupation services, agent spec generator, website-type starter."
+  },
+  {
+   "id": "industry:personal:personal-fitness",
+   "name": "Personal Fitness industry",
+   "category": "industry",
+   "era": "present",
+   "description": "Personal Fitness within Personal & Household Services: firms, workers, tools, standards and customers that make this industry run.",
+   "service": "Personal Fitness planner: workflow checklist, unit-cost calculator, guided fix via occupation services, agent spec generator, website-type starter."
+  },
+  {
+   "id": "industry:personal:beauty",
+   "name": "Beauty industry",
+   "category": "industry",
+   "era": "present",
+   "description": "Beauty within Personal & Household Services: firms, workers, tools, standards and customers that make this industry run.",
+   "service": "Beauty planner: workflow checklist, unit-cost calculator, guided fix via occupation services, agent spec generator, website-type starter."
+  },
+  {
+   "id": "industry:personal:pet-services",
+   "name": "Pet Services industry",
+   "category": "industry",
+   "era": "present",
+   "description": "Pet Services within Personal & Household Services: firms, workers, tools, standards and customers that make this industry run.",
+   "service": "Pet Services planner: workflow checklist, unit-cost calculator, guided fix via occupation services, agent spec generator, website-type starter."
+  },
+  {
+   "id": "industry:personal:moving",
+   "name": "Moving industry",
+   "category": "industry",
+   "era": "present",
+   "description": "Moving within Personal & Household Services: firms, workers, tools, standards and customers that make this industry run.",
+   "service": "Moving planner: workflow checklist, unit-cost calculator, guided fix via occupation services, agent spec generator, website-type starter."
+  },
+  {
+   "id": "sector:sports",
+   "name": "Sports & Recreation",
+   "category": "sector",
+   "era": "present",
+   "description": "Athletics, fitness, outdoor and leisure industries.",
+   "service": "Sports & Recreation service desk: sector planner, cost/margin calculator, guided-fix routing to occupation services, speck maker for sector products, research brief generator."
+  },
+  {
+   "id": "industry:sports:professional-sports",
+   "name": "Professional Sports industry",
+   "category": "industry",
+   "era": "present",
+   "description": "Professional Sports within Sports & Recreation: firms, workers, tools, standards and customers that make this industry run.",
+   "service": "Professional Sports planner: workflow checklist, unit-cost calculator, guided fix via occupation services, agent spec generator, website-type starter."
+  },
+  {
+   "id": "industry:sports:fitness",
+   "name": "Fitness industry",
+   "category": "industry",
+   "era": "present",
+   "description": "Fitness within Sports & Recreation: firms, workers, tools, standards and customers that make this industry run.",
+   "service": "Fitness planner: workflow checklist, unit-cost calculator, guided fix via occupation services, agent spec generator, website-type starter."
+  },
+  {
+   "id": "industry:sports:outdoor-recreation",
+   "name": "Outdoor Recreation industry",
+   "category": "industry",
+   "era": "present",
+   "description": "Outdoor Recreation within Sports & Recreation: firms, workers, tools, standards and customers that make this industry run.",
+   "service": "Outdoor Recreation planner: workflow checklist, unit-cost calculator, guided fix via occupation services, agent spec generator, website-type starter."
+  },
+  {
+   "id": "industry:sports:sports-equipment",
+   "name": "Sports Equipment industry",
+   "category": "industry",
+   "era": "present",
+   "description": "Sports Equipment within Sports & Recreation: firms, workers, tools, standards and customers that make this industry run.",
+   "service": "Sports Equipment planner: workflow checklist, unit-cost calculator, guided fix via occupation services, agent spec generator, website-type starter."
+  },
+  {
+   "id": "industry:sports:venues",
+   "name": "Venues industry",
+   "category": "industry",
+   "era": "present",
+   "description": "Venues within Sports & Recreation: firms, workers, tools, standards and customers that make this industry run.",
+   "service": "Venues planner: workflow checklist, unit-cost calculator, guided fix via occupation services, agent spec generator, website-type starter."
+  },
+  {
+   "id": "industry:sports:coaching",
+   "name": "Coaching industry",
+   "category": "industry",
+   "era": "present",
+   "description": "Coaching within Sports & Recreation: firms, workers, tools, standards and customers that make this industry run.",
+   "service": "Coaching planner: workflow checklist, unit-cost calculator, guided fix via occupation services, agent spec generator, website-type starter."
+  },
+  {
+   "id": "industry:sports:esports",
+   "name": "Esports industry",
+   "category": "industry",
+   "era": "present",
+   "description": "Esports within Sports & Recreation: firms, workers, tools, standards and customers that make this industry run.",
+   "service": "Esports planner: workflow checklist, unit-cost calculator, guided fix via occupation services, agent spec generator, website-type starter."
+  },
+  {
+   "id": "industry:sports:tourism-recreation",
+   "name": "Tourism Recreation industry",
+   "category": "industry",
+   "era": "present",
+   "description": "Tourism Recreation within Sports & Recreation: firms, workers, tools, standards and customers that make this industry run.",
+   "service": "Tourism Recreation planner: workflow checklist, unit-cost calculator, guided fix via occupation services, agent spec generator, website-type starter."
+  },
+  {
+   "id": "sector:science",
+   "name": "Science & Research",
+   "category": "sector",
+   "era": "present",
+   "description": "Discovery across physics, chemistry, biology, earth and space.",
+   "service": "Science & Research service desk: sector planner, cost/margin calculator, guided-fix routing to occupation services, speck maker for sector products, research brief generator."
+  },
+  {
+   "id": "industry:science:physics",
+   "name": "Physics industry",
+   "category": "industry",
+   "era": "present",
+   "description": "Physics within Science & Research: firms, workers, tools, standards and customers that make this industry run.",
+   "service": "Physics planner: workflow checklist, unit-cost calculator, guided fix via occupation services, agent spec generator, website-type starter."
+  },
+  {
+   "id": "industry:science:chemistry",
+   "name": "Chemistry industry",
+   "category": "industry",
+   "era": "present",
+   "description": "Chemistry within Science & Research: firms, workers, tools, standards and customers that make this industry run.",
+   "service": "Chemistry planner: workflow checklist, unit-cost calculator, guided fix via occupation services, agent spec generator, website-type starter."
+  },
+  {
+   "id": "industry:science:biology",
+   "name": "Biology industry",
+   "category": "industry",
+   "era": "present",
+   "description": "Biology within Science & Research: firms, workers, tools, standards and customers that make this industry run.",
+   "service": "Biology planner: workflow checklist, unit-cost calculator, guided fix via occupation services, agent spec generator, website-type starter."
+  },
+  {
+   "id": "industry:science:earth-science",
+   "name": "Earth Science industry",
+   "category": "industry",
+   "era": "present",
+   "description": "Earth Science within Science & Research: firms, workers, tools, standards and customers that make this industry run.",
+   "service": "Earth Science planner: workflow checklist, unit-cost calculator, guided fix via occupation services, agent spec generator, website-type starter."
+  },
+  {
+   "id": "industry:science:astronomy",
+   "name": "Astronomy industry",
+   "category": "industry",
+   "era": "present",
+   "description": "Astronomy within Science & Research: firms, workers, tools, standards and customers that make this industry run.",
+   "service": "Astronomy planner: workflow checklist, unit-cost calculator, guided fix via occupation services, agent spec generator, website-type starter."
+  },
+  {
+   "id": "industry:science:materials-research",
+   "name": "Materials Research industry",
+   "category": "industry",
+   "era": "present",
+   "description": "Materials Research within Science & Research: firms, workers, tools, standards and customers that make this industry run.",
+   "service": "Materials Research planner: workflow checklist, unit-cost calculator, guided fix via occupation services, agent spec generator, website-type starter."
+  },
+  {
+   "id": "industry:science:labs-and-instruments",
+   "name": "Labs & Instruments industry",
+   "category": "industry",
+   "era": "present",
+   "description": "Labs & Instruments within Science & Research: firms, workers, tools, standards and customers that make this industry run.",
+   "service": "Labs & Instruments planner: workflow checklist, unit-cost calculator, guided fix via occupation services, agent spec generator, website-type starter."
+  },
+  {
+   "id": "industry:science:open-science",
+   "name": "Open Science industry",
+   "category": "industry",
+   "era": "present",
+   "description": "Open Science within Science & Research: firms, workers, tools, standards and customers that make this industry run.",
+   "service": "Open Science planner: workflow checklist, unit-cost calculator, guided fix via occupation services, agent spec generator, website-type starter."
+  },
+  {
+   "id": "sector:nothing-sector",
+   "name": "Nothing & Void Sector",
+   "category": "sector",
+   "era": "present",
+   "description": "The sector of nothing: empty, zero, silence, blank — covered, not missed.",
+   "service": "Nothing & Void Sector service desk: sector planner, cost/margin calculator, guided-fix routing to occupation services, speck maker for sector products, research brief generator."
+  },
+  {
+   "id": "industry:nothing-sector:nothing-generation",
+   "name": "Nothing Generation industry",
+   "category": "industry",
+   "era": "present",
+   "description": "Nothing Generation within Nothing & Void Sector: firms, workers, tools, standards and customers that make this industry run.",
+   "service": "Nothing Generation planner: workflow checklist, unit-cost calculator, guided fix via occupation services, agent spec generator, website-type starter."
+  },
+  {
+   "id": "industry:nothing-sector:void-measurement",
+   "name": "Void Measurement industry",
+   "category": "industry",
+   "era": "present",
+   "description": "Void Measurement within Nothing & Void Sector: firms, workers, tools, standards and customers that make this industry run.",
+   "service": "Void Measurement planner: workflow checklist, unit-cost calculator, guided fix via occupation services, agent spec generator, website-type starter."
+  },
+  {
+   "id": "industry:nothing-sector:empty-state-design",
+   "name": "Empty-State Design industry",
+   "category": "industry",
+   "era": "present",
+   "description": "Empty-State Design within Nothing & Void Sector: firms, workers, tools, standards and customers that make this industry run.",
+   "service": "Empty-State Design planner: workflow checklist, unit-cost calculator, guided fix via occupation services, agent spec generator, website-type starter."
+  },
+  {
+   "id": "industry:nothing-sector:silence-services",
+   "name": "Silence Services industry",
+   "category": "industry",
+   "era": "present",
+   "description": "Silence Services within Nothing & Void Sector: firms, workers, tools, standards and customers that make this industry run.",
+   "service": "Silence Services planner: workflow checklist, unit-cost calculator, guided fix via occupation services, agent spec generator, website-type starter."
+  },
+  {
+   "id": "industry:nothing-sector:zero-math",
+   "name": "Zero Math industry",
+   "category": "industry",
+   "era": "present",
+   "description": "Zero Math within Nothing & Void Sector: firms, workers, tools, standards and customers that make this industry run.",
+   "service": "Zero Math planner: workflow checklist, unit-cost calculator, guided fix via occupation services, agent spec generator, website-type starter."
+  },
+  {
+   "id": "industry:nothing-sector:blank-templates",
+   "name": "Blank Templates industry",
+   "category": "industry",
+   "era": "present",
+   "description": "Blank Templates within Nothing & Void Sector: firms, workers, tools, standards and customers that make this industry run.",
+   "service": "Blank Templates planner: workflow checklist, unit-cost calculator, guided fix via occupation services, agent spec generator, website-type starter."
+  },
+  {
+   "id": "market:product-market",
+   "name": "Product markets",
+   "category": "market",
+   "era": "present",
+   "description": "Where goods and services are bought and sold; prices signal demand and supply.",
+   "service": "Product markets analyzer: supply/demand simulator, price/margin calculator, scenario planner (labeled scenario, not forecast-as-fact), research brief."
+  },
+  {
+   "id": "market:labor-market",
+   "name": "Labor markets",
+   "category": "market",
+   "era": "present",
+   "description": "Where work is hired and wages set; skills, credentials and mobility matter.",
+   "service": "Labor markets analyzer: supply/demand simulator, price/margin calculator, scenario planner (labeled scenario, not forecast-as-fact), research brief."
+  },
+  {
+   "id": "market:capital-market",
+   "name": "Capital markets",
+   "category": "market",
+   "era": "present",
+   "description": "Stocks, bonds and investment allocation across firms and projects.",
+   "service": "Capital markets analyzer: supply/demand simulator, price/margin calculator, scenario planner (labeled scenario, not forecast-as-fact), research brief."
+  },
+  {
+   "id": "market:commodity-market",
+   "name": "Commodity markets",
+   "category": "market",
+   "era": "present",
+   "description": "Raw materials traded by grade: grain, metals, energy, timber.",
+   "service": "Commodity markets analyzer: supply/demand simulator, price/margin calculator, scenario planner (labeled scenario, not forecast-as-fact), research brief."
+  },
+  {
+   "id": "market:regional-market",
+   "name": "Regional markets",
+   "category": "market",
+   "era": "present",
+   "description": "Trade shaped by place: ports, borders, climate, local rules.",
+   "service": "Regional markets analyzer: supply/demand simulator, price/margin calculator, scenario planner (labeled scenario, not forecast-as-fact), research brief."
+  },
+  {
+   "id": "market:digital-market",
+   "name": "Digital markets",
+   "category": "market",
+   "era": "present",
+   "description": "Platforms, apps, data and attention traded online.",
+   "service": "Digital markets analyzer: supply/demand simulator, price/margin calculator, scenario planner (labeled scenario, not forecast-as-fact), research brief."
+  },
+  {
+   "id": "market:housing-market",
+   "name": "Housing markets",
+   "category": "market",
+   "era": "present",
+   "description": "Homes as shelter and asset; rent, mortgage, zoning and supply.",
+   "service": "Housing markets analyzer: supply/demand simulator, price/margin calculator, scenario planner (labeled scenario, not forecast-as-fact), research brief."
+  },
+  {
+   "id": "market:energy-market",
+   "name": "Energy markets",
+   "category": "market",
+   "era": "present",
+   "description": "Power and fuel priced by time, place and reliability.",
+   "service": "Energy markets analyzer: supply/demand simulator, price/margin calculator, scenario planner (labeled scenario, not forecast-as-fact), research brief."
+  },
+  {
+   "id": "market:carbon-market",
+   "name": "Carbon & environmental markets",
+   "category": "market",
+   "era": "present",
+   "description": "Emissions allowances, offsets and ecosystem-service payments (labeled, verified or not).",
+   "service": "Carbon & environmental markets analyzer: supply/demand simulator, price/margin calculator, scenario planner (labeled scenario, not forecast-as-fact), research brief."
+  },
+  {
+   "id": "market:future-market",
+   "name": "Future & scenario markets",
+   "category": "market",
+   "era": "present",
+   "description": "Prediction and planning markets; scenarios, never facts.",
+   "service": "Future & scenario markets analyzer: supply/demand simulator, price/margin calculator, scenario planner (labeled scenario, not forecast-as-fact), research brief."
+  },
+  {
+   "id": "economy:ancient-agrarian",
+   "name": "Ancient agrarian economies",
+   "category": "economy",
+   "era": "past",
+   "description": "Farming surplus, tribute and temple/palace storage organized production.",
+   "service": "Ancient agrarian economies explorer: timeline, sector mix comparison, simulator with labeled assumptions, speck for institutions, research brief with sources."
+  },
+  {
+   "id": "economy:medieval-guild",
+   "name": "Medieval guild & manor economies",
+   "category": "economy",
+   "era": "past",
+   "description": "Manors, guilds and town charters set craft, price and labor rules.",
+   "service": "Medieval guild & manor economies explorer: timeline, sector mix comparison, simulator with labeled assumptions, speck for institutions, research brief with sources."
+  },
+  {
+   "id": "economy:mercantile",
+   "name": "Mercantile & colonial trade economies",
+   "category": "economy",
+   "era": "past",
+   "description": "State-chartered trade, bullion flows and colonial extraction (harms labeled).",
+   "service": "Mercantile & colonial trade economies explorer: timeline, sector mix comparison, simulator with labeled assumptions, speck for institutions, research brief with sources."
+  },
+  {
+   "id": "economy:industrial",
+   "name": "Industrial revolution economies",
+   "category": "economy",
+   "era": "past",
+   "description": "Steam, factories and railways scaled production and urban labor.",
+   "service": "Industrial revolution economies explorer: timeline, sector mix comparison, simulator with labeled assumptions, speck for institutions, research brief with sources."
+  },
+  {
+   "id": "economy:postwar-mixed",
+   "name": "Postwar mixed economies",
+   "category": "economy",
+   "era": "past",
+   "description": "Market production with welfare states, central banks and reconstruction.",
+   "service": "Postwar mixed economies explorer: timeline, sector mix comparison, simulator with labeled assumptions, speck for institutions, research brief with sources."
+  },
+  {
+   "id": "economy:planned",
+   "name": "Centrally planned economies (historical)",
+   "category": "economy",
+   "era": "past",
+   "description": "State allocation of output and prices; shortages and innovation limits documented.",
+   "service": "Centrally planned economies (historical) explorer: timeline, sector mix comparison, simulator with labeled assumptions, speck for institutions, research brief with sources."
+  },
+  {
+   "id": "economy:present-market",
+   "name": "Present market economies",
+   "category": "economy",
+   "era": "present",
+   "description": "Private firms, regulated markets, central banks; varies widely by country.",
+   "service": "Present market economies explorer: timeline, sector mix comparison, simulator with labeled assumptions, speck for institutions, research brief with sources."
+  },
+  {
+   "id": "economy:present-mixed",
+   "name": "Present mixed economies",
+   "category": "economy",
+   "era": "present",
+   "description": "Markets plus public services, industrial policy and social insurance.",
+   "service": "Present mixed economies explorer: timeline, sector mix comparison, simulator with labeled assumptions, speck for institutions, research brief with sources."
+  },
+  {
+   "id": "economy:present-informal",
+   "name": "Informal economies (present)",
+   "category": "economy",
+   "era": "present",
+   "description": "Unregistered work and trade; large share of livelihoods in many regions.",
+   "service": "Informal economies (present) explorer: timeline, sector mix comparison, simulator with labeled assumptions, speck for institutions, research brief with sources."
+  },
+  {
+   "id": "economy:present-digital",
+   "name": "Digital platform economies (present)",
+   "category": "economy",
+   "era": "present",
+   "description": "Platforms, data and network effects reshape sectors and labor.",
+   "service": "Digital platform economies (present) explorer: timeline, sector mix comparison, simulator with labeled assumptions, speck for institutions, research brief with sources."
+  },
+  {
+   "id": "economy:present-green-transition",
+   "name": "Green-transition economies (present)",
+   "category": "economy",
+   "era": "present",
+   "description": "Decarbonizing energy, transport and industry while keeping reliability.",
+   "service": "Green-transition economies (present) explorer: timeline, sector mix comparison, simulator with labeled assumptions, speck for institutions, research brief with sources."
+  },
+  {
+   "id": "economy:future-ai-automated",
+   "name": "AI-automated economy (scenario)",
+   "category": "economy",
+   "era": "future",
+   "description": "Scenario: AI/program services do more work; ownership, income and meaning questions labeled open.",
+   "service": "AI-automated economy (scenario) explorer: timeline, sector mix comparison, simulator with labeled assumptions, speck for institutions, research brief with sources."
+  },
+  {
+   "id": "economy:future-space",
+   "name": "Space economy (scenario)",
+   "category": "economy",
+   "era": "future",
+   "description": "Scenario: launch, orbital manufacturing and lunar resources at scale.",
+   "service": "Space economy (scenario) explorer: timeline, sector mix comparison, simulator with labeled assumptions, speck for institutions, research brief with sources."
+  },
+  {
+   "id": "economy:future-circular",
+   "name": "Circular economy (scenario)",
+   "category": "economy",
+   "era": "future",
+   "description": "Scenario: products designed for reuse; waste becomes feedstock.",
+   "service": "Circular economy (scenario) explorer: timeline, sector mix comparison, simulator with labeled assumptions, speck for institutions, research brief with sources."
+  },
+  {
+   "id": "economy:future-post-scarcity",
+   "name": "Post-scarcity scenarios",
+   "category": "economy",
+   "era": "future",
+   "description": "Scenario family: abundant energy/automation; distribution rules still decide outcomes.",
+   "service": "Post-scarcity scenarios explorer: timeline, sector mix comparison, simulator with labeled assumptions, speck for institutions, research brief with sources."
+  },
+  {
+   "id": "economy:future-nothing",
+   "name": "Nothing economy (scenario)",
+   "category": "economy",
+   "era": "future",
+   "description": "Scenario: value in empty, silence, attention withheld — the nothing sector, covered.",
+   "service": "Nothing economy (scenario) explorer: timeline, sector mix comparison, simulator with labeled assumptions, speck for institutions, research brief with sources."
+  }
+ ]
+}

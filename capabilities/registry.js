@@ -66,7 +66,7 @@
       need: function (m) { return m.activation === true; },
       have: function () { return 'activation package live'; }, missing: 'activation package missing' },
     { id: 'own-database', label: 'Own database for every website/section/service/agent (structured records file)',
-      need: function (m) { return (m.databases_total || 0) >= 13 && (m.per_service_databases || 0) >= 1908; },
+      need: function (m) { return (m.databases_total || 0) >= 17 && (m.per_service_databases || 0) >= 1908; },
       have: function (m) { return (m.databases_total || 0) + ' section + ' + (m.per_service_databases || 0) + ' per-service/agent databases'; }, missing: 'section/per-service databases below floor (named in ledger)' },
     { id: 'database-ai', label: 'Database own AI (checks records, pulls, reorganizes, delivers; cloud labeled not deployed)',
       need: function (m) { return m.database_ai === true; },
@@ -79,7 +79,22 @@
       have: function () { return 'registry + solver + hub cross-links'; }, missing: 'networking missing for some item (named in ledger)' },
     { id: 'phone-app-linked', label: 'Phone app version linked from each (separate app identity, original/2.0 separate)',
       need: function (m) { return m.phone_app_linked === true; },
-      have: function () { return 'separate manifest/package per database/section/service'; }, missing: 'phone-app link missing' }
+      have: function () { return 'separate manifest/package per database/section/service'; }, missing: 'phone-app link missing' },
+    { id: 'links-library', label: 'Links library/database (321,000 organized/categorized/alphabetized, name+description every entry, auto-add)',
+      need: function (m) { return (m.links_total || 0) >= 321000 && m.links_library === true; },
+      have: function (m) { return (m.links_total || 0) + ' unique URLs, ' + (m.links_curated || 0) + ' curated'; }, missing: 'links library below 321,000 or not published' },
+    { id: 'registry-imports', label: 'Registry imports (Maker 453 entries / 264 website types + 72 profession ELFs + 9 Signature network)',
+      need: function (m) { return (m.website_types || 0) >= 264 && (m.profession_elfs || 0) >= 72 && (m.signature_network || 0) >= 9; },
+      have: function (m) { return (m.website_types || 0) + ' types, ' + (m.profession_elfs || 0) + ' profession ELFs, ' + (m.signature_network || 0) + ' Signature entries'; }, missing: 'registry import incomplete' },
+    { id: 'sectors-atlas', label: 'Sectors/industries/markets/economies atlas (past/present/future scenarios labeled)',
+      need: function (m) { return (m.sectors_total || 0) >= 20 && (m.economies_total || 0) >= 16; },
+      have: function (m) { return (m.sectors_total || 0) + ' sectors, ' + (m.industries_total || 0) + ' industries, ' + (m.markets_total || 0) + ' markets, ' + (m.economies_total || 0) + ' economies'; }, missing: 'sectors atlas incomplete' },
+    { id: 'technologies-ways', label: 'Technologies + ways to use AI/websites + software/code types (dogfooded demos)',
+      need: function (m) { return (m.technologies_total || 0) >= 16 && (m.ways_ai_total || 0) >= 12 && (m.software_total || 0) >= 16 && m.dogfood_demos === true; },
+      have: function (m) { return (m.technologies_total || 0) + ' technologies, ' + (m.ways_ai_total || 0) + ' AI ways, ' + (m.ways_web_total || 0) + ' web ways, ' + (m.software_total || 0) + ' software types'; }, missing: 'technologies/ways/software atlas incomplete' },
+    { id: 'visual-interactive', label: 'Visual + interactive (animated maps/charts/diagrams/icons on upgraded pages, reduced-motion safe)',
+      need: function (m) { return m.visual_interactive === true; },
+      have: function () { return 'constellation, timeline, atlas maps, charts, guided visuals'; }, missing: 'visual wave missing' }
   ];
   function checksum(reg) {
     var m = reg.meta || {};

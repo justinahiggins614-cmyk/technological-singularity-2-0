@@ -1,0 +1,65 @@
+SOFTWARE / PROGRAMS / CODE TYPES — ACCESSIBLE PLAIN TEXT
+
+Operating systems [software · past-present]
+Kernels, shells, drivers — the layer everything runs on.
+Service: Operating systems desk: starter generator, code speck, calculator (complexity/size), database + database AI, runnable-in-browser demo where possible — system uses it itself, honest labels.
+
+Compilers & interpreters [software · past-present]
+Translate code to execution; SDCF assembler/compiler dogfooded in Signature.
+Service: Compilers & interpreters desk: starter generator, code speck, calculator (complexity/size), database + database AI, runnable-in-browser demo where possible — system uses it itself, honest labels.
+
+Database software [software · present]
+Storage, query, indexes — this network's 1,900+ databases run on it.
+Service: Database software desk: starter generator, code speck, calculator (complexity/size), database + database AI, runnable-in-browser demo where possible — system uses it itself, honest labels.
+
+Web frameworks [software · present]
+Static generators to full-stack frameworks; Maker generates starters.
+Service: Web frameworks desk: starter generator, code speck, calculator (complexity/size), database + database AI, runnable-in-browser demo where possible — system uses it itself, honest labels.
+
+Mobile app software [software · present]
+Native and PWA apps; separate installable identity per site here.
+Service: Mobile app software desk: starter generator, code speck, calculator (complexity/size), database + database AI, runnable-in-browser demo where possible — system uses it itself, honest labels.
+
+AI / ML software [software · present-future]
+Training, inference, agents, evaluation — honest deployed vs spec labels.
+Service: AI / ML software desk: starter generator, code speck, calculator (complexity/size), database + database AI, runnable-in-browser demo where possible — system uses it itself, honest labels.
+
+Developer tools [software · present]
+Editors, version control, CI, testing — used to build this system itself.
+Service: Developer tools desk: starter generator, code speck, calculator (complexity/size), database + database AI, runnable-in-browser demo where possible — system uses it itself, honest labels.
+
+Security software (defensive) [software · present]
+Encryption, auth, audit, backup — defensive only.
+Service: Security software (defensive) desk: starter generator, code speck, calculator (complexity/size), database + database AI, runnable-in-browser demo where possible — system uses it itself, honest labels.
+
+Graphics & media software [software · present]
+Canvas/SVG rendering, image/video tools — original graphics only here.
+Service: Graphics & media software desk: starter generator, code speck, calculator (complexity/size), database + database AI, runnable-in-browser demo where possible — system uses it itself, honest labels.
+
+Game software [software · present]
+Engines, physics, rendering, netcode.
+Service: Game software desk: starter generator, code speck, calculator (complexity/size), database + database AI, runnable-in-browser demo where possible — system uses it itself, honest labels.
+
+Embedded & firmware [software · present]
+Code on devices, sensors, controllers.
+Service: Embedded & firmware desk: starter generator, code speck, calculator (complexity/size), database + database AI, runnable-in-browser demo where possible — system uses it itself, honest labels.
+
+Distributed systems [software · present]
+Queues, consensus, replication, edge computing.
+Service: Distributed systems desk: starter generator, code speck, calculator (complexity/size), database + database AI, runnable-in-browser demo where possible — system uses it itself, honest labels.
+
+Programming languages [software · past-present-future]
+Imperative, functional, logic, declarative, visual — paradigms past to future.
+Service: Programming languages desk: starter generator, code speck, calculator (complexity/size), database + database AI, runnable-in-browser demo where possible — system uses it itself, honest labels.
+
+Code types & artifacts [software · present]
+Scripts, libraries, APIs, CLIs, services, notebooks, specs-as-code.
+Service: Code types & artifacts desk: starter generator, code speck, calculator (complexity/size), database + database AI, runnable-in-browser demo where possible — system uses it itself, honest labels.
+
+Automation & bots (legitimate) [software · present]
+Scheduled jobs, drips, checkers — legitimate fleets only, no spam/abuse.
+Service: Automation & bots (legitimate) desk: starter generator, code speck, calculator (complexity/size), database + database AI, runnable-in-browser demo where possible — system uses it itself, honest labels.
+
+Nothing software [software · present]
+Empty programs, no-ops, void generators — verified doing nothing.
+Service: Nothing software desk: starter generator, code speck, calculator (complexity/size), database + database AI, runnable-in-browser demo where possible — system uses it itself, honest labels.

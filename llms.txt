@@ -43,7 +43,7 @@ LLM engine (identical Signature core): llm-engine.js — cloud SSE / WebLLM WebG
 
 Two pages: All-in-One Solver https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/ and All Options https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/options.html (workspaces, tools, network, registry, Q&A, ecosystem, container; same 2.0 graphics).
 
-- Capability registry (224 capabilities, static vs non-static labeled): https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/capabilities/ — JSON: https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/capabilities/capabilities.json
+- Capability registry (856 capabilities, static vs non-static labeled): https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/capabilities/ — JSON: https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/capabilities/capabilities.json
 - Black hole collapse/expand + all-done bare-minimum checksum: https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/capabilities/black-hole.html
 - Signature-to-Boundless acceptance demo: https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/capabilities/acceptance.html
 - Agents + bots (48 types + universal maker): https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/agents/
@@ -51,4 +51,9 @@ Two pages: All-in-One Solver https://justinahiggins614-cmyk.github.io/technologi
 - Computer chip maker (product website): https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/jobs/job.html?id=computer-chip-maker
 - Nothing maker: https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/jobs/job.html?id=nothing-maker
 Phone app: separate installable PWA per section/service, original and 2.0 separate, networked into Singularity.
-Databases (every website own database + own database AI + original/2.0 + separate phone app, 1,921 databases): https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/databases/
+Databases (every website own database + own database AI + original/2.0 + separate phone app, 1,925 databases): https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/databases/
+
+- Links Library (321,000 unique URLs organized/categorized/alphabetized, name+description every entry, front doors + gz database downloads, honest status): https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/links/ — original: https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/links/original.html
+- Sectors Atlas (sectors/industries/markets/economies past/present/future scenarios): https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/sectors/
+- Technologies Atlas (technology families + ways to use AI/websites, dogfooded demos): https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/technologies/
+- Software Atlas (software/program/code types): https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/software/

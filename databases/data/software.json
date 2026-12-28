@@ -1,0 +1,159 @@
+{
+ "database": "software",
+ "name": "Software Database",
+ "website": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/software/",
+ "version": "original + 2.0, same records",
+ "ai": {
+  "name": "Software Database AI",
+  "route": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/databases/database.html?db=software#ai",
+  "does": "Checks this database records, pulls matches, reorganizes by category/count, delivers answer + download. Local/static; cloud not deployed."
+ },
+ "phone_app": {
+  "name": "Software Database",
+  "manifest": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/databases/manifest-software.webmanifest",
+  "manifest_original": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/databases/manifest-software-original.webmanifest",
+  "note": "Separate installable app identity (own name/start_url/scope); original and 2.0 separate."
+ },
+ "network": {
+  "registry_capability": "database-software",
+  "singularity_solver": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/",
+  "hub": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/databases/",
+  "works_with": [
+   "capabilities",
+   "links",
+   "sectors",
+   "technologies",
+   "software"
+  ]
+ },
+ "records": [
+  {
+   "id": "software:operating-systems",
+   "name": "Operating systems",
+   "category": "software",
+   "era": "past-present",
+   "description": "Kernels, shells, drivers — the layer everything runs on.",
+   "service": "Operating systems desk: starter generator, code speck, calculator (complexity/size), database + database AI, runnable-in-browser demo where possible — system uses it itself, honest labels."
+  },
+  {
+   "id": "software:compilers",
+   "name": "Compilers & interpreters",
+   "category": "software",
+   "era": "past-present",
+   "description": "Translate code to execution; SDCF assembler/compiler dogfooded in Signature.",
+   "service": "Compilers & interpreters desk: starter generator, code speck, calculator (complexity/size), database + database AI, runnable-in-browser demo where possible — system uses it itself, honest labels."
+  },
+  {
+   "id": "software:databases-sw",
+   "name": "Database software",
+   "category": "software",
+   "era": "present",
+   "description": "Storage, query, indexes — this network's 1,900+ databases run on it.",
+   "service": "Database software desk: starter generator, code speck, calculator (complexity/size), database + database AI, runnable-in-browser demo where possible — system uses it itself, honest labels."
+  },
+  {
+   "id": "software:web-frameworks",
+   "name": "Web frameworks",
+   "category": "software",
+   "era": "present",
+   "description": "Static generators to full-stack frameworks; Maker generates starters.",
+   "service": "Web frameworks desk: starter generator, code speck, calculator (complexity/size), database + database AI, runnable-in-browser demo where possible — system uses it itself, honest labels."
+  },
+  {
+   "id": "software:mobile-apps",
+   "name": "Mobile app software",
+   "category": "software",
+   "era": "present",
+   "description": "Native and PWA apps; separate installable identity per site here.",
+   "service": "Mobile app software desk: starter generator, code speck, calculator (complexity/size), database + database AI, runnable-in-browser demo where possible — system uses it itself, honest labels."
+  },
+  {
+   "id": "software:ai-software",
+   "name": "AI / ML software",
+   "category": "software",
+   "era": "present-future",
+   "description": "Training, inference, agents, evaluation — honest deployed vs spec labels.",
+   "service": "AI / ML software desk: starter generator, code speck, calculator (complexity/size), database + database AI, runnable-in-browser demo where possible — system uses it itself, honest labels."
+  },
+  {
+   "id": "software:devtools",
+   "name": "Developer tools",
+   "category": "software",
+   "era": "present",
+   "description": "Editors, version control, CI, testing — used to build this system itself.",
+   "service": "Developer tools desk: starter generator, code speck, calculator (complexity/size), database + database AI, runnable-in-browser demo where possible — system uses it itself, honest labels."
+  },
+  {
+   "id": "software:security-sw",
+   "name": "Security software (defensive)",
+   "category": "software",
+   "era": "present",
+   "description": "Encryption, auth, audit, backup — defensive only.",
+   "service": "Security software (defensive) desk: starter generator, code speck, calculator (complexity/size), database + database AI, runnable-in-browser demo where possible — system uses it itself, honest labels."
+  },
+  {
+   "id": "software:graphics-sw",
+   "name": "Graphics & media software",
+   "category": "software",
+   "era": "present",
+   "description": "Canvas/SVG rendering, image/video tools — original graphics only here.",
+   "service": "Graphics & media software desk: starter generator, code speck, calculator (complexity/size), database + database AI, runnable-in-browser demo where possible — system uses it itself, honest labels."
+  },
+  {
+   "id": "software:games-sw",
+   "name": "Game software",
+   "category": "software",
+   "era": "present",
+   "description": "Engines, physics, rendering, netcode.",
+   "service": "Game software desk: starter generator, code speck, calculator (complexity/size), database + database AI, runnable-in-browser demo where possible — system uses it itself, honest labels."
+  },
+  {
+   "id": "software:embedded",
+   "name": "Embedded & firmware",
+   "category": "software",
+   "era": "present",
+   "description": "Code on devices, sensors, controllers.",
+   "service": "Embedded & firmware desk: starter generator, code speck, calculator (complexity/size), database + database AI, runnable-in-browser demo where possible — system uses it itself, honest labels."
+  },
+  {
+   "id": "software:distributed",
+   "name": "Distributed systems",
+   "category": "software",
+   "era": "present",
+   "description": "Queues, consensus, replication, edge computing.",
+   "service": "Distributed systems desk: starter generator, code speck, calculator (complexity/size), database + database AI, runnable-in-browser demo where possible — system uses it itself, honest labels."
+  },
+  {
+   "id": "software:languages",
+   "name": "Programming languages",
+   "category": "software",
+   "era": "past-present-future",
+   "description": "Imperative, functional, logic, declarative, visual — paradigms past to future.",
+   "service": "Programming languages desk: starter generator, code speck, calculator (complexity/size), database + database AI, runnable-in-browser demo where possible — system uses it itself, honest labels."
+  },
+  {
+   "id": "software:code-types",
+   "name": "Code types & artifacts",
+   "category": "software",
+   "era": "present",
+   "description": "Scripts, libraries, APIs, CLIs, services, notebooks, specs-as-code.",
+   "service": "Code types & artifacts desk: starter generator, code speck, calculator (complexity/size), database + database AI, runnable-in-browser demo where possible — system uses it itself, honest labels."
+  },
+  {
+   "id": "software:automation-sw",
+   "name": "Automation & bots (legitimate)",
+   "category": "software",
+   "era": "present",
+   "description": "Scheduled jobs, drips, checkers — legitimate fleets only, no spam/abuse.",
+   "service": "Automation & bots (legitimate) desk: starter generator, code speck, calculator (complexity/size), database + database AI, runnable-in-browser demo where possible — system uses it itself, honest labels."
+  },
+  {
+   "id": "software:nothing-sw",
+   "name": "Nothing software",
+   "category": "software",
+   "era": "present",
+   "description": "Empty programs, no-ops, void generators — verified doing nothing.",
+   "service": "Nothing software desk: starter generator, code speck, calculator (complexity/size), database + database AI, runnable-in-browser demo where possible — system uses it itself, honest labels."
+  }
+ ]
+}

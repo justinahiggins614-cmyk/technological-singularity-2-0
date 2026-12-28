@@ -1,0 +1,818 @@
+SECTORS ATLAS — ACCESSIBLE PLAIN TEXT
+204 entries: sectors, industries, markets, economies past/present/future (future = labeled scenarios).
+
+Agriculture & Food [sector · present]
+Growing, raising, processing and distributing food and fiber.
+Service: Agriculture & Food service desk: sector planner, cost/margin calculator, guided-fix routing to occupation services, speck maker for sector products, research brief generator.
+
+Crop Farming industry [industry · present]
+Crop Farming within Agriculture & Food: firms, workers, tools, standards and customers that make this industry run.
+Service: Crop Farming planner: workflow checklist, unit-cost calculator, guided fix via occupation services, agent spec generator, website-type starter.
+
+Livestock industry [industry · present]
+Livestock within Agriculture & Food: firms, workers, tools, standards and customers that make this industry run.
+Service: Livestock planner: workflow checklist, unit-cost calculator, guided fix via occupation services, agent spec generator, website-type starter.
+
+Fisheries industry [industry · present]
+Fisheries within Agriculture & Food: firms, workers, tools, standards and customers that make this industry run.
+Service: Fisheries planner: workflow checklist, unit-cost calculator, guided fix via occupation services, agent spec generator, website-type starter.
+
+Forestry industry [industry · present]
+Forestry within Agriculture & Food: firms, workers, tools, standards and customers that make this industry run.
+Service: Forestry planner: workflow checklist, unit-cost calculator, guided fix via occupation services, agent spec generator, website-type starter.
+
+Food Processing industry [industry · present]
+Food Processing within Agriculture & Food: firms, workers, tools, standards and customers that make this industry run.
+Service: Food Processing planner: workflow checklist, unit-cost calculator, guided fix via occupation services, agent spec generator, website-type starter.
+
+Agritech industry [industry · present]
+Agritech within Agriculture & Food: firms, workers, tools, standards and customers that make this industry run.
+Service: Agritech planner: workflow checklist, unit-cost calculator, guided fix via occupation services, agent spec generator, website-type starter.
+
+Fertilizer & Seed industry [industry · present]
+Fertilizer & Seed within Agriculture & Food: firms, workers, tools, standards and customers that make this industry run.
+Service: Fertilizer & Seed planner: workflow checklist, unit-cost calculator, guided fix via occupation services, agent spec generator, website-type starter.
+
+Cold Chain industry [industry · present]
+Cold Chain within Agriculture & Food: firms, workers, tools, standards and customers that make this industry run.
+Service: Cold Chain planner: workflow checklist, unit-cost calculator, guided fix via occupation services, agent spec generator, website-type starter.
+
+Energy & Utilities [sector · present]
+Generating, storing and delivering power, fuel and water.
+Service: Energy & Utilities service desk: sector planner, cost/margin calculator, guided-fix routing to occupation services, speck maker for sector products, research brief generator.
+
+Solar industry [industry · present]
+Solar within Energy & Utilities: firms, workers, tools, standards and customers that make this industry run.
+Service: Solar planner: workflow checklist, unit-cost calculator, guided fix via occupation services, agent spec generator, website-type starter.
+
+Wind industry [industry · present]
+Wind within Energy & Utilities: firms, workers, tools, standards and customers that make this industry run.
+Service: Wind planner: workflow checklist, unit-cost calculator, guided fix via occupation services, agent spec generator, website-type starter.
+
+Hydro industry [industry · present]
+Hydro within Energy & Utilities: firms, workers, tools, standards and customers that make this industry run.
+Service: Hydro planner: workflow checklist, unit-cost calculator, guided fix via occupation services, agent spec generator, website-type starter.
+
+Geothermal industry [industry · present]
+Geothermal within Energy & Utilities: firms, workers, tools, standards and customers that make this industry run.
+Service: Geothermal planner: workflow checklist, unit-cost calculator, guided fix via occupation services, agent spec generator, website-type starter.
+
+Nuclear (Civilian) industry [industry · present]
+Nuclear (Civilian) within Energy & Utilities: firms, workers, tools, standards and customers that make this industry run.
+Service: Nuclear (Civilian) planner: workflow checklist, unit-cost calculator, guided fix via occupation services, agent spec generator, website-type starter.
+
+Grid & Storage industry [industry · present]
+Grid & Storage within Energy & Utilities: firms, workers, tools, standards and customers that make this industry run.
+Service: Grid & Storage planner: workflow checklist, unit-cost calculator, guided fix via occupation services, agent spec generator, website-type starter.
+
+Oil & Gas industry [industry · present]
+Oil & Gas within Energy & Utilities: firms, workers, tools, standards and customers that make this industry run.
+Service: Oil & Gas planner: workflow checklist, unit-cost calculator, guided fix via occupation services, agent spec generator, website-type starter.
+
+Water Utilities industry [industry · present]
+Water Utilities within Energy & Utilities: firms, workers, tools, standards and customers that make this industry run.
+Service: Water Utilities planner: workflow checklist, unit-cost calculator, guided fix via occupation services, agent spec generator, website-type starter.
+
+Manufacturing [sector · present]
+Making physical goods from raw materials at scale.
+Service: Manufacturing service desk: sector planner, cost/margin calculator, guided-fix routing to occupation services, speck maker for sector products, research brief generator.
+
+Semiconductors industry [industry · present]
+Semiconductors within Manufacturing: firms, workers, tools, standards and customers that make this industry run.
+Service: Semiconductors planner: workflow checklist, unit-cost calculator, guided fix via occupation services, agent spec generator, website-type starter.
+
+Machinery industry [industry · present]
+Machinery within Manufacturing: firms, workers, tools, standards and customers that make this industry run.
+Service: Machinery planner: workflow checklist, unit-cost calculator, guided fix via occupation services, agent spec generator, website-type starter.
+
+Automotive industry [industry · present]
+Automotive within Manufacturing: firms, workers, tools, standards and customers that make this industry run.
+Service: Automotive planner: workflow checklist, unit-cost calculator, guided fix via occupation services, agent spec generator, website-type starter.
+
+Aerospace industry [industry · present]
+Aerospace within Manufacturing: firms, workers, tools, standards and customers that make this industry run.
+Service: Aerospace planner: workflow checklist, unit-cost calculator, guided fix via occupation services, agent spec generator, website-type starter.
+
+Chemicals industry [industry · present]
+Chemicals within Manufacturing: firms, workers, tools, standards and customers that make this industry run.
+Service: Chemicals planner: workflow checklist, unit-cost calculator, guided fix via occupation services, agent spec generator, website-type starter.
+
+Textiles industry [industry · present]
+Textiles within Manufacturing: firms, workers, tools, standards and customers that make this industry run.
+Service: Textiles planner: workflow checklist, unit-cost calculator, guided fix via occupation services, agent spec generator, website-type starter.
+
+Food Manufacturing industry [industry · present]
+Food Manufacturing within Manufacturing: firms, workers, tools, standards and customers that make this industry run.
+Service: Food Manufacturing planner: workflow checklist, unit-cost calculator, guided fix via occupation services, agent spec generator, website-type starter.
+
+3D Printing industry [industry · present]
+3D Printing within Manufacturing: firms, workers, tools, standards and customers that make this industry run.
+Service: 3D Printing planner: workflow checklist, unit-cost calculator, guided fix via occupation services, agent spec generator, website-type starter.
+
+Health & Life Sciences [sector · present]
+Care, medicine, research and public health.
+Service: Health & Life Sciences service desk: sector planner, cost/margin calculator, guided-fix routing to occupation services, speck maker for sector products, research brief generator.
+
+Hospitals industry [industry · present]
+Hospitals within Health & Life Sciences: firms, workers, tools, standards and customers that make this industry run.
+Service: Hospitals planner: workflow checklist, unit-cost calculator, guided fix via occupation services, agent spec generator, website-type starter.
+
+Primary Care industry [industry · present]
+Primary Care within Health & Life Sciences: firms, workers, tools, standards and customers that make this industry run.
+Service: Primary Care planner: workflow checklist, unit-cost calculator, guided fix via occupation services, agent spec generator, website-type starter.
+
+Pharma industry [industry · present]
+Pharma within Health & Life Sciences: firms, workers, tools, standards and customers that make this industry run.
+Service: Pharma planner: workflow checklist, unit-cost calculator, guided fix via occupation services, agent spec generator, website-type starter.
+
+Biotech industry [industry · present]
+Biotech within Health & Life Sciences: firms, workers, tools, standards and customers that make this industry run.
+Service: Biotech planner: workflow checklist, unit-cost calculator, guided fix via occupation services, agent spec generator, website-type starter.
+
+Medical Devices industry [industry · present]
+Medical Devices within Health & Life Sciences: firms, workers, tools, standards and customers that make this industry run.
+Service: Medical Devices planner: workflow checklist, unit-cost calculator, guided fix via occupation services, agent spec generator, website-type starter.
+
+Public Health industry [industry · present]
+Public Health within Health & Life Sciences: firms, workers, tools, standards and customers that make this industry run.
+Service: Public Health planner: workflow checklist, unit-cost calculator, guided fix via occupation services, agent spec generator, website-type starter.
+
+Mental Health industry [industry · present]
+Mental Health within Health & Life Sciences: firms, workers, tools, standards and customers that make this industry run.
+Service: Mental Health planner: workflow checklist, unit-cost calculator, guided fix via occupation services, agent spec generator, website-type starter.
+
+Health Insurance industry [industry · present]
+Health Insurance within Health & Life Sciences: firms, workers, tools, standards and customers that make this industry run.
+Service: Health Insurance planner: workflow checklist, unit-cost calculator, guided fix via occupation services, agent spec generator, website-type starter.
+
+Finance & Insurance [sector · present]
+Money, credit, investment, risk and payment systems.
+Service: Finance & Insurance service desk: sector planner, cost/margin calculator, guided-fix routing to occupation services, speck maker for sector products, research brief generator.
+
+Banking industry [industry · present]
+Banking within Finance & Insurance: firms, workers, tools, standards and customers that make this industry run.
+Service: Banking planner: workflow checklist, unit-cost calculator, guided fix via occupation services, agent spec generator, website-type starter.
+
+Insurance industry [industry · present]
+Insurance within Finance & Insurance: firms, workers, tools, standards and customers that make this industry run.
+Service: Insurance planner: workflow checklist, unit-cost calculator, guided fix via occupation services, agent spec generator, website-type starter.
+
+Capital Markets industry [industry · present]
+Capital Markets within Finance & Insurance: firms, workers, tools, standards and customers that make this industry run.
+Service: Capital Markets planner: workflow checklist, unit-cost calculator, guided fix via occupation services, agent spec generator, website-type starter.
+
+Payments industry [industry · present]
+Payments within Finance & Insurance: firms, workers, tools, standards and customers that make this industry run.
+Service: Payments planner: workflow checklist, unit-cost calculator, guided fix via occupation services, agent spec generator, website-type starter.
+
+Fintech industry [industry · present]
+Fintech within Finance & Insurance: firms, workers, tools, standards and customers that make this industry run.
+Service: Fintech planner: workflow checklist, unit-cost calculator, guided fix via occupation services, agent spec generator, website-type starter.
+
+Accounting industry [industry · present]
+Accounting within Finance & Insurance: firms, workers, tools, standards and customers that make this industry run.
+Service: Accounting planner: workflow checklist, unit-cost calculator, guided fix via occupation services, agent spec generator, website-type starter.
+
+Real-Estate Finance industry [industry · present]
+Real-Estate Finance within Finance & Insurance: firms, workers, tools, standards and customers that make this industry run.
+Service: Real-Estate Finance planner: workflow checklist, unit-cost calculator, guided fix via occupation services, agent spec generator, website-type starter.
+
+Microfinance industry [industry · present]
+Microfinance within Finance & Insurance: firms, workers, tools, standards and customers that make this industry run.
+Service: Microfinance planner: workflow checklist, unit-cost calculator, guided fix via occupation services, agent spec generator, website-type starter.
+
+Technology & Software [sector · present]
+Computing, software, AI, data and digital platforms.
+Service: Technology & Software service desk: sector planner, cost/margin calculator, guided-fix routing to occupation services, speck maker for sector products, research brief generator.
+
+Software industry [industry · present]
+Software within Technology & Software: firms, workers, tools, standards and customers that make this industry run.
+Service: Software planner: workflow checklist, unit-cost calculator, guided fix via occupation services, agent spec generator, website-type starter.
+
+Ai & Ml industry [industry · present]
+Ai & Ml within Technology & Software: firms, workers, tools, standards and customers that make this industry run.
+Service: Ai & Ml planner: workflow checklist, unit-cost calculator, guided fix via occupation services, agent spec generator, website-type starter.
+
+Cloud industry [industry · present]
+Cloud within Technology & Software: firms, workers, tools, standards and customers that make this industry run.
+Service: Cloud planner: workflow checklist, unit-cost calculator, guided fix via occupation services, agent spec generator, website-type starter.
+
+Cybersecurity industry [industry · present]
+Cybersecurity within Technology & Software: firms, workers, tools, standards and customers that make this industry run.
+Service: Cybersecurity planner: workflow checklist, unit-cost calculator, guided fix via occupation services, agent spec generator, website-type starter.
+
+Semiconductor Design industry [industry · present]
+Semiconductor Design within Technology & Software: firms, workers, tools, standards and customers that make this industry run.
+Service: Semiconductor Design planner: workflow checklist, unit-cost calculator, guided fix via occupation services, agent spec generator, website-type starter.
+
+Telecom industry [industry · present]
+Telecom within Technology & Software: firms, workers, tools, standards and customers that make this industry run.
+Service: Telecom planner: workflow checklist, unit-cost calculator, guided fix via occupation services, agent spec generator, website-type starter.
+
+Robotics industry [industry · present]
+Robotics within Technology & Software: firms, workers, tools, standards and customers that make this industry run.
+Service: Robotics planner: workflow checklist, unit-cost calculator, guided fix via occupation services, agent spec generator, website-type starter.
+
+Data Services industry [industry · present]
+Data Services within Technology & Software: firms, workers, tools, standards and customers that make this industry run.
+Service: Data Services planner: workflow checklist, unit-cost calculator, guided fix via occupation services, agent spec generator, website-type starter.
+
+Transport & Logistics [sector · present]
+Moving people and goods by land, sea, air and pipeline.
+Service: Transport & Logistics service desk: sector planner, cost/margin calculator, guided-fix routing to occupation services, speck maker for sector products, research brief generator.
+
+Trucking industry [industry · present]
+Trucking within Transport & Logistics: firms, workers, tools, standards and customers that make this industry run.
+Service: Trucking planner: workflow checklist, unit-cost calculator, guided fix via occupation services, agent spec generator, website-type starter.
+
+Rail industry [industry · present]
+Rail within Transport & Logistics: firms, workers, tools, standards and customers that make this industry run.
+Service: Rail planner: workflow checklist, unit-cost calculator, guided fix via occupation services, agent spec generator, website-type starter.
+
+Shipping industry [industry · present]
+Shipping within Transport & Logistics: firms, workers, tools, standards and customers that make this industry run.
+Service: Shipping planner: workflow checklist, unit-cost calculator, guided fix via occupation services, agent spec generator, website-type starter.
+
+Aviation industry [industry · present]
+Aviation within Transport & Logistics: firms, workers, tools, standards and customers that make this industry run.
+Service: Aviation planner: workflow checklist, unit-cost calculator, guided fix via occupation services, agent spec generator, website-type starter.
+
+Warehousing industry [industry · present]
+Warehousing within Transport & Logistics: firms, workers, tools, standards and customers that make this industry run.
+Service: Warehousing planner: workflow checklist, unit-cost calculator, guided fix via occupation services, agent spec generator, website-type starter.
+
+Last-Mile Delivery industry [industry · present]
+Last-Mile Delivery within Transport & Logistics: firms, workers, tools, standards and customers that make this industry run.
+Service: Last-Mile Delivery planner: workflow checklist, unit-cost calculator, guided fix via occupation services, agent spec generator, website-type starter.
+
+Public Transit industry [industry · present]
+Public Transit within Transport & Logistics: firms, workers, tools, standards and customers that make this industry run.
+Service: Public Transit planner: workflow checklist, unit-cost calculator, guided fix via occupation services, agent spec generator, website-type starter.
+
+Ports industry [industry · present]
+Ports within Transport & Logistics: firms, workers, tools, standards and customers that make this industry run.
+Service: Ports planner: workflow checklist, unit-cost calculator, guided fix via occupation services, agent spec generator, website-type starter.
+
+Construction & Real Estate [sector · present]
+Building, maintaining and trading structures and land.
+Service: Construction & Real Estate service desk: sector planner, cost/margin calculator, guided-fix routing to occupation services, speck maker for sector products, research brief generator.
+
+Residential Building industry [industry · present]
+Residential Building within Construction & Real Estate: firms, workers, tools, standards and customers that make this industry run.
+Service: Residential Building planner: workflow checklist, unit-cost calculator, guided fix via occupation services, agent spec generator, website-type starter.
+
+Commercial Building industry [industry · present]
+Commercial Building within Construction & Real Estate: firms, workers, tools, standards and customers that make this industry run.
+Service: Commercial Building planner: workflow checklist, unit-cost calculator, guided fix via occupation services, agent spec generator, website-type starter.
+
+Infrastructure industry [industry · present]
+Infrastructure within Construction & Real Estate: firms, workers, tools, standards and customers that make this industry run.
+Service: Infrastructure planner: workflow checklist, unit-cost calculator, guided fix via occupation services, agent spec generator, website-type starter.
+
+Trades industry [industry · present]
+Trades within Construction & Real Estate: firms, workers, tools, standards and customers that make this industry run.
+Service: Trades planner: workflow checklist, unit-cost calculator, guided fix via occupation services, agent spec generator, website-type starter.
+
+Architecture industry [industry · present]
+Architecture within Construction & Real Estate: firms, workers, tools, standards and customers that make this industry run.
+Service: Architecture planner: workflow checklist, unit-cost calculator, guided fix via occupation services, agent spec generator, website-type starter.
+
+Property Management industry [industry · present]
+Property Management within Construction & Real Estate: firms, workers, tools, standards and customers that make this industry run.
+Service: Property Management planner: workflow checklist, unit-cost calculator, guided fix via occupation services, agent spec generator, website-type starter.
+
+Building Materials industry [industry · present]
+Building Materials within Construction & Real Estate: firms, workers, tools, standards and customers that make this industry run.
+Service: Building Materials planner: workflow checklist, unit-cost calculator, guided fix via occupation services, agent spec generator, website-type starter.
+
+Renovation industry [industry · present]
+Renovation within Construction & Real Estate: firms, workers, tools, standards and customers that make this industry run.
+Service: Renovation planner: workflow checklist, unit-cost calculator, guided fix via occupation services, agent spec generator, website-type starter.
+
+Retail & Commerce [sector · present]
+Selling goods and services to end customers.
+Service: Retail & Commerce service desk: sector planner, cost/margin calculator, guided-fix routing to occupation services, speck maker for sector products, research brief generator.
+
+E-Commerce industry [industry · present]
+E-Commerce within Retail & Commerce: firms, workers, tools, standards and customers that make this industry run.
+Service: E-Commerce planner: workflow checklist, unit-cost calculator, guided fix via occupation services, agent spec generator, website-type starter.
+
+Grocery industry [industry · present]
+Grocery within Retail & Commerce: firms, workers, tools, standards and customers that make this industry run.
+Service: Grocery planner: workflow checklist, unit-cost calculator, guided fix via occupation services, agent spec generator, website-type starter.
+
+Apparel industry [industry · present]
+Apparel within Retail & Commerce: firms, workers, tools, standards and customers that make this industry run.
+Service: Apparel planner: workflow checklist, unit-cost calculator, guided fix via occupation services, agent spec generator, website-type starter.
+
+Marketplaces industry [industry · present]
+Marketplaces within Retail & Commerce: firms, workers, tools, standards and customers that make this industry run.
+Service: Marketplaces planner: workflow checklist, unit-cost calculator, guided fix via occupation services, agent spec generator, website-type starter.
+
+Wholesale industry [industry · present]
+Wholesale within Retail & Commerce: firms, workers, tools, standards and customers that make this industry run.
+Service: Wholesale planner: workflow checklist, unit-cost calculator, guided fix via occupation services, agent spec generator, website-type starter.
+
+Restaurants industry [industry · present]
+Restaurants within Retail & Commerce: firms, workers, tools, standards and customers that make this industry run.
+Service: Restaurants planner: workflow checklist, unit-cost calculator, guided fix via occupation services, agent spec generator, website-type starter.
+
+Hospitality industry [industry · present]
+Hospitality within Retail & Commerce: firms, workers, tools, standards and customers that make this industry run.
+Service: Hospitality planner: workflow checklist, unit-cost calculator, guided fix via occupation services, agent spec generator, website-type starter.
+
+Consumer Goods industry [industry · present]
+Consumer Goods within Retail & Commerce: firms, workers, tools, standards and customers that make this industry run.
+Service: Consumer Goods planner: workflow checklist, unit-cost calculator, guided fix via occupation services, agent spec generator, website-type starter.
+
+Media & Entertainment [sector · present]
+Creating and distributing content, news, games and art.
+Service: Media & Entertainment service desk: sector planner, cost/margin calculator, guided-fix routing to occupation services, speck maker for sector products, research brief generator.
+
+Publishing industry [industry · present]
+Publishing within Media & Entertainment: firms, workers, tools, standards and customers that make this industry run.
+Service: Publishing planner: workflow checklist, unit-cost calculator, guided fix via occupation services, agent spec generator, website-type starter.
+
+Film & Tv industry [industry · present]
+Film & Tv within Media & Entertainment: firms, workers, tools, standards and customers that make this industry run.
+Service: Film & Tv planner: workflow checklist, unit-cost calculator, guided fix via occupation services, agent spec generator, website-type starter.
+
+Music industry [industry · present]
+Music within Media & Entertainment: firms, workers, tools, standards and customers that make this industry run.
+Service: Music planner: workflow checklist, unit-cost calculator, guided fix via occupation services, agent spec generator, website-type starter.
+
+Games industry [industry · present]
+Games within Media & Entertainment: firms, workers, tools, standards and customers that make this industry run.
+Service: Games planner: workflow checklist, unit-cost calculator, guided fix via occupation services, agent spec generator, website-type starter.
+
+News industry [industry · present]
+News within Media & Entertainment: firms, workers, tools, standards and customers that make this industry run.
+Service: News planner: workflow checklist, unit-cost calculator, guided fix via occupation services, agent spec generator, website-type starter.
+
+Social Platforms industry [industry · present]
+Social Platforms within Media & Entertainment: firms, workers, tools, standards and customers that make this industry run.
+Service: Social Platforms planner: workflow checklist, unit-cost calculator, guided fix via occupation services, agent spec generator, website-type starter.
+
+Advertising industry [industry · present]
+Advertising within Media & Entertainment: firms, workers, tools, standards and customers that make this industry run.
+Service: Advertising planner: workflow checklist, unit-cost calculator, guided fix via occupation services, agent spec generator, website-type starter.
+
+Live Events industry [industry · present]
+Live Events within Media & Entertainment: firms, workers, tools, standards and customers that make this industry run.
+Service: Live Events planner: workflow checklist, unit-cost calculator, guided fix via occupation services, agent spec generator, website-type starter.
+
+Education [sector · present]
+Teaching, training and credentialing at every level.
+Service: Education service desk: sector planner, cost/margin calculator, guided-fix routing to occupation services, speck maker for sector products, research brief generator.
+
+Primary & Secondary industry [industry · present]
+Primary & Secondary within Education: firms, workers, tools, standards and customers that make this industry run.
+Service: Primary & Secondary planner: workflow checklist, unit-cost calculator, guided fix via occupation services, agent spec generator, website-type starter.
+
+Higher Education industry [industry · present]
+Higher Education within Education: firms, workers, tools, standards and customers that make this industry run.
+Service: Higher Education planner: workflow checklist, unit-cost calculator, guided fix via occupation services, agent spec generator, website-type starter.
+
+Vocational Training industry [industry · present]
+Vocational Training within Education: firms, workers, tools, standards and customers that make this industry run.
+Service: Vocational Training planner: workflow checklist, unit-cost calculator, guided fix via occupation services, agent spec generator, website-type starter.
+
+Online Learning industry [industry · present]
+Online Learning within Education: firms, workers, tools, standards and customers that make this industry run.
+Service: Online Learning planner: workflow checklist, unit-cost calculator, guided fix via occupation services, agent spec generator, website-type starter.
+
+Tutoring industry [industry · present]
+Tutoring within Education: firms, workers, tools, standards and customers that make this industry run.
+Service: Tutoring planner: workflow checklist, unit-cost calculator, guided fix via occupation services, agent spec generator, website-type starter.
+
+Libraries industry [industry · present]
+Libraries within Education: firms, workers, tools, standards and customers that make this industry run.
+Service: Libraries planner: workflow checklist, unit-cost calculator, guided fix via occupation services, agent spec generator, website-type starter.
+
+Research Universities industry [industry · present]
+Research Universities within Education: firms, workers, tools, standards and customers that make this industry run.
+Service: Research Universities planner: workflow checklist, unit-cost calculator, guided fix via occupation services, agent spec generator, website-type starter.
+
+Early Childhood industry [industry · present]
+Early Childhood within Education: firms, workers, tools, standards and customers that make this industry run.
+Service: Early Childhood planner: workflow checklist, unit-cost calculator, guided fix via occupation services, agent spec generator, website-type starter.
+
+Government & Public Services [sector · present]
+Public administration, law, safety and civic services.
+Service: Government & Public Services service desk: sector planner, cost/margin calculator, guided-fix routing to occupation services, speck maker for sector products, research brief generator.
+
+Local Government industry [industry · present]
+Local Government within Government & Public Services: firms, workers, tools, standards and customers that make this industry run.
+Service: Local Government planner: workflow checklist, unit-cost calculator, guided fix via occupation services, agent spec generator, website-type starter.
+
+National Government industry [industry · present]
+National Government within Government & Public Services: firms, workers, tools, standards and customers that make this industry run.
+Service: National Government planner: workflow checklist, unit-cost calculator, guided fix via occupation services, agent spec generator, website-type starter.
+
+Courts & Legal industry [industry · present]
+Courts & Legal within Government & Public Services: firms, workers, tools, standards and customers that make this industry run.
+Service: Courts & Legal planner: workflow checklist, unit-cost calculator, guided fix via occupation services, agent spec generator, website-type starter.
+
+Public Safety industry [industry · present]
+Public Safety within Government & Public Services: firms, workers, tools, standards and customers that make this industry run.
+Service: Public Safety planner: workflow checklist, unit-cost calculator, guided fix via occupation services, agent spec generator, website-type starter.
+
+Defense (Civilian Oversight) industry [industry · present]
+Defense (Civilian Oversight) within Government & Public Services: firms, workers, tools, standards and customers that make this industry run.
+Service: Defense (Civilian Oversight) planner: workflow checklist, unit-cost calculator, guided fix via occupation services, agent spec generator, website-type starter.
+
+Social Services industry [industry · present]
+Social Services within Government & Public Services: firms, workers, tools, standards and customers that make this industry run.
+Service: Social Services planner: workflow checklist, unit-cost calculator, guided fix via occupation services, agent spec generator, website-type starter.
+
+Taxation industry [industry · present]
+Taxation within Government & Public Services: firms, workers, tools, standards and customers that make this industry run.
+Service: Taxation planner: workflow checklist, unit-cost calculator, guided fix via occupation services, agent spec generator, website-type starter.
+
+Elections industry [industry · present]
+Elections within Government & Public Services: firms, workers, tools, standards and customers that make this industry run.
+Service: Elections planner: workflow checklist, unit-cost calculator, guided fix via occupation services, agent spec generator, website-type starter.
+
+Space & Frontier [sector · present]
+Launch, satellites, exploration and off-world industry.
+Service: Space & Frontier service desk: sector planner, cost/margin calculator, guided-fix routing to occupation services, speck maker for sector products, research brief generator.
+
+Launch Services industry [industry · present]
+Launch Services within Space & Frontier: firms, workers, tools, standards and customers that make this industry run.
+Service: Launch Services planner: workflow checklist, unit-cost calculator, guided fix via occupation services, agent spec generator, website-type starter.
+
+Satellites industry [industry · present]
+Satellites within Space & Frontier: firms, workers, tools, standards and customers that make this industry run.
+Service: Satellites planner: workflow checklist, unit-cost calculator, guided fix via occupation services, agent spec generator, website-type starter.
+
+Space Stations industry [industry · present]
+Space Stations within Space & Frontier: firms, workers, tools, standards and customers that make this industry run.
+Service: Space Stations planner: workflow checklist, unit-cost calculator, guided fix via occupation services, agent spec generator, website-type starter.
+
+Planetary Science industry [industry · present]
+Planetary Science within Space & Frontier: firms, workers, tools, standards and customers that make this industry run.
+Service: Planetary Science planner: workflow checklist, unit-cost calculator, guided fix via occupation services, agent spec generator, website-type starter.
+
+Space Manufacturing industry [industry · present]
+Space Manufacturing within Space & Frontier: firms, workers, tools, standards and customers that make this industry run.
+Service: Space Manufacturing planner: workflow checklist, unit-cost calculator, guided fix via occupation services, agent spec generator, website-type starter.
+
+Ground Systems industry [industry · present]
+Ground Systems within Space & Frontier: firms, workers, tools, standards and customers that make this industry run.
+Service: Ground Systems planner: workflow checklist, unit-cost calculator, guided fix via occupation services, agent spec generator, website-type starter.
+
+Space Tourism industry [industry · present]
+Space Tourism within Space & Frontier: firms, workers, tools, standards and customers that make this industry run.
+Service: Space Tourism planner: workflow checklist, unit-cost calculator, guided fix via occupation services, agent spec generator, website-type starter.
+
+Deep-Space Probes industry [industry · present]
+Deep-Space Probes within Space & Frontier: firms, workers, tools, standards and customers that make this industry run.
+Service: Deep-Space Probes planner: workflow checklist, unit-cost calculator, guided fix via occupation services, agent spec generator, website-type starter.
+
+Environment & Climate [sector · present]
+Protecting ecosystems and adapting to a changing climate.
+Service: Environment & Climate service desk: sector planner, cost/margin calculator, guided-fix routing to occupation services, speck maker for sector products, research brief generator.
+
+Conservation industry [industry · present]
+Conservation within Environment & Climate: firms, workers, tools, standards and customers that make this industry run.
+Service: Conservation planner: workflow checklist, unit-cost calculator, guided fix via occupation services, agent spec generator, website-type starter.
+
+Recycling & Waste industry [industry · present]
+Recycling & Waste within Environment & Climate: firms, workers, tools, standards and customers that make this industry run.
+Service: Recycling & Waste planner: workflow checklist, unit-cost calculator, guided fix via occupation services, agent spec generator, website-type starter.
+
+Carbon Management industry [industry · present]
+Carbon Management within Environment & Climate: firms, workers, tools, standards and customers that make this industry run.
+Service: Carbon Management planner: workflow checklist, unit-cost calculator, guided fix via occupation services, agent spec generator, website-type starter.
+
+Water Treatment industry [industry · present]
+Water Treatment within Environment & Climate: firms, workers, tools, standards and customers that make this industry run.
+Service: Water Treatment planner: workflow checklist, unit-cost calculator, guided fix via occupation services, agent spec generator, website-type starter.
+
+Climate Adaptation industry [industry · present]
+Climate Adaptation within Environment & Climate: firms, workers, tools, standards and customers that make this industry run.
+Service: Climate Adaptation planner: workflow checklist, unit-cost calculator, guided fix via occupation services, agent spec generator, website-type starter.
+
+Environmental Monitoring industry [industry · present]
+Environmental Monitoring within Environment & Climate: firms, workers, tools, standards and customers that make this industry run.
+Service: Environmental Monitoring planner: workflow checklist, unit-cost calculator, guided fix via occupation services, agent spec generator, website-type starter.
+
+Restoration industry [industry · present]
+Restoration within Environment & Climate: firms, workers, tools, standards and customers that make this industry run.
+Service: Restoration planner: workflow checklist, unit-cost calculator, guided fix via occupation services, agent spec generator, website-type starter.
+
+Clean Tech industry [industry · present]
+Clean Tech within Environment & Climate: firms, workers, tools, standards and customers that make this industry run.
+Service: Clean Tech planner: workflow checklist, unit-cost calculator, guided fix via occupation services, agent spec generator, website-type starter.
+
+Mining & Materials [sector · present]
+Extracting and refining minerals, metals and materials.
+Service: Mining & Materials service desk: sector planner, cost/margin calculator, guided-fix routing to occupation services, speck maker for sector products, research brief generator.
+
+Metals industry [industry · present]
+Metals within Mining & Materials: firms, workers, tools, standards and customers that make this industry run.
+Service: Metals planner: workflow checklist, unit-cost calculator, guided fix via occupation services, agent spec generator, website-type starter.
+
+Critical Minerals industry [industry · present]
+Critical Minerals within Mining & Materials: firms, workers, tools, standards and customers that make this industry run.
+Service: Critical Minerals planner: workflow checklist, unit-cost calculator, guided fix via occupation services, agent spec generator, website-type starter.
+
+Aggregates industry [industry · present]
+Aggregates within Mining & Materials: firms, workers, tools, standards and customers that make this industry run.
+Service: Aggregates planner: workflow checklist, unit-cost calculator, guided fix via occupation services, agent spec generator, website-type starter.
+
+Recycling Metals industry [industry · present]
+Recycling Metals within Mining & Materials: firms, workers, tools, standards and customers that make this industry run.
+Service: Recycling Metals planner: workflow checklist, unit-cost calculator, guided fix via occupation services, agent spec generator, website-type starter.
+
+Materials Science industry [industry · present]
+Materials Science within Mining & Materials: firms, workers, tools, standards and customers that make this industry run.
+Service: Materials Science planner: workflow checklist, unit-cost calculator, guided fix via occupation services, agent spec generator, website-type starter.
+
+Quarrying industry [industry · present]
+Quarrying within Mining & Materials: firms, workers, tools, standards and customers that make this industry run.
+Service: Quarrying planner: workflow checklist, unit-cost calculator, guided fix via occupation services, agent spec generator, website-type starter.
+
+Refining industry [industry · present]
+Refining within Mining & Materials: firms, workers, tools, standards and customers that make this industry run.
+Service: Refining planner: workflow checklist, unit-cost calculator, guided fix via occupation services, agent spec generator, website-type starter.
+
+Geology Services industry [industry · present]
+Geology Services within Mining & Materials: firms, workers, tools, standards and customers that make this industry run.
+Service: Geology Services planner: workflow checklist, unit-cost calculator, guided fix via occupation services, agent spec generator, website-type starter.
+
+Professional Services [sector · present]
+Expert services: legal, consulting, engineering, design.
+Service: Professional Services service desk: sector planner, cost/margin calculator, guided-fix routing to occupation services, speck maker for sector products, research brief generator.
+
+Law Firms industry [industry · present]
+Law Firms within Professional Services: firms, workers, tools, standards and customers that make this industry run.
+Service: Law Firms planner: workflow checklist, unit-cost calculator, guided fix via occupation services, agent spec generator, website-type starter.
+
+Consulting industry [industry · present]
+Consulting within Professional Services: firms, workers, tools, standards and customers that make this industry run.
+Service: Consulting planner: workflow checklist, unit-cost calculator, guided fix via occupation services, agent spec generator, website-type starter.
+
+Engineering Services industry [industry · present]
+Engineering Services within Professional Services: firms, workers, tools, standards and customers that make this industry run.
+Service: Engineering Services planner: workflow checklist, unit-cost calculator, guided fix via occupation services, agent spec generator, website-type starter.
+
+Design Studios industry [industry · present]
+Design Studios within Professional Services: firms, workers, tools, standards and customers that make this industry run.
+Service: Design Studios planner: workflow checklist, unit-cost calculator, guided fix via occupation services, agent spec generator, website-type starter.
+
+Marketing Agencies industry [industry · present]
+Marketing Agencies within Professional Services: firms, workers, tools, standards and customers that make this industry run.
+Service: Marketing Agencies planner: workflow checklist, unit-cost calculator, guided fix via occupation services, agent spec generator, website-type starter.
+
+Hr Services industry [industry · present]
+Hr Services within Professional Services: firms, workers, tools, standards and customers that make this industry run.
+Service: Hr Services planner: workflow checklist, unit-cost calculator, guided fix via occupation services, agent spec generator, website-type starter.
+
+Translation industry [industry · present]
+Translation within Professional Services: firms, workers, tools, standards and customers that make this industry run.
+Service: Translation planner: workflow checklist, unit-cost calculator, guided fix via occupation services, agent spec generator, website-type starter.
+
+Security Services industry [industry · present]
+Security Services within Professional Services: firms, workers, tools, standards and customers that make this industry run.
+Service: Security Services planner: workflow checklist, unit-cost calculator, guided fix via occupation services, agent spec generator, website-type starter.
+
+Personal & Household Services [sector · present]
+Services for homes and daily life.
+Service: Personal & Household Services service desk: sector planner, cost/margin calculator, guided-fix routing to occupation services, speck maker for sector products, research brief generator.
+
+Home Repair industry [industry · present]
+Home Repair within Personal & Household Services: firms, workers, tools, standards and customers that make this industry run.
+Service: Home Repair planner: workflow checklist, unit-cost calculator, guided fix via occupation services, agent spec generator, website-type starter.
+
+Cleaning industry [industry · present]
+Cleaning within Personal & Household Services: firms, workers, tools, standards and customers that make this industry run.
+Service: Cleaning planner: workflow checklist, unit-cost calculator, guided fix via occupation services, agent spec generator, website-type starter.
+
+Childcare industry [industry · present]
+Childcare within Personal & Household Services: firms, workers, tools, standards and customers that make this industry run.
+Service: Childcare planner: workflow checklist, unit-cost calculator, guided fix via occupation services, agent spec generator, website-type starter.
+
+Elder Care industry [industry · present]
+Elder Care within Personal & Household Services: firms, workers, tools, standards and customers that make this industry run.
+Service: Elder Care planner: workflow checklist, unit-cost calculator, guided fix via occupation services, agent spec generator, website-type starter.
+
+Personal Fitness industry [industry · present]
+Personal Fitness within Personal & Household Services: firms, workers, tools, standards and customers that make this industry run.
+Service: Personal Fitness planner: workflow checklist, unit-cost calculator, guided fix via occupation services, agent spec generator, website-type starter.
+
+Beauty industry [industry · present]
+Beauty within Personal & Household Services: firms, workers, tools, standards and customers that make this industry run.
+Service: Beauty planner: workflow checklist, unit-cost calculator, guided fix via occupation services, agent spec generator, website-type starter.
+
+Pet Services industry [industry · present]
+Pet Services within Personal & Household Services: firms, workers, tools, standards and customers that make this industry run.
+Service: Pet Services planner: workflow checklist, unit-cost calculator, guided fix via occupation services, agent spec generator, website-type starter.
+
+Moving industry [industry · present]
+Moving within Personal & Household Services: firms, workers, tools, standards and customers that make this industry run.
+Service: Moving planner: workflow checklist, unit-cost calculator, guided fix via occupation services, agent spec generator, website-type starter.
+
+Sports & Recreation [sector · present]
+Athletics, fitness, outdoor and leisure industries.
+Service: Sports & Recreation service desk: sector planner, cost/margin calculator, guided-fix routing to occupation services, speck maker for sector products, research brief generator.
+
+Professional Sports industry [industry · present]
+Professional Sports within Sports & Recreation: firms, workers, tools, standards and customers that make this industry run.
+Service: Professional Sports planner: workflow checklist, unit-cost calculator, guided fix via occupation services, agent spec generator, website-type starter.
+
+Fitness industry [industry · present]
+Fitness within Sports & Recreation: firms, workers, tools, standards and customers that make this industry run.
+Service: Fitness planner: workflow checklist, unit-cost calculator, guided fix via occupation services, agent spec generator, website-type starter.
+
+Outdoor Recreation industry [industry · present]
+Outdoor Recreation within Sports & Recreation: firms, workers, tools, standards and customers that make this industry run.
+Service: Outdoor Recreation planner: workflow checklist, unit-cost calculator, guided fix via occupation services, agent spec generator, website-type starter.
+
+Sports Equipment industry [industry · present]
+Sports Equipment within Sports & Recreation: firms, workers, tools, standards and customers that make this industry run.
+Service: Sports Equipment planner: workflow checklist, unit-cost calculator, guided fix via occupation services, agent spec generator, website-type starter.
+
+Venues industry [industry · present]
+Venues within Sports & Recreation: firms, workers, tools, standards and customers that make this industry run.
+Service: Venues planner: workflow checklist, unit-cost calculator, guided fix via occupation services, agent spec generator, website-type starter.
+
+Coaching industry [industry · present]
+Coaching within Sports & Recreation: firms, workers, tools, standards and customers that make this industry run.
+Service: Coaching planner: workflow checklist, unit-cost calculator, guided fix via occupation services, agent spec generator, website-type starter.
+
+Esports industry [industry · present]
+Esports within Sports & Recreation: firms, workers, tools, standards and customers that make this industry run.
+Service: Esports planner: workflow checklist, unit-cost calculator, guided fix via occupation services, agent spec generator, website-type starter.
+
+Tourism Recreation industry [industry · present]
+Tourism Recreation within Sports & Recreation: firms, workers, tools, standards and customers that make this industry run.
+Service: Tourism Recreation planner: workflow checklist, unit-cost calculator, guided fix via occupation services, agent spec generator, website-type starter.
+
+Science & Research [sector · present]
+Discovery across physics, chemistry, biology, earth and space.
+Service: Science & Research service desk: sector planner, cost/margin calculator, guided-fix routing to occupation services, speck maker for sector products, research brief generator.
+
+Physics industry [industry · present]
+Physics within Science & Research: firms, workers, tools, standards and customers that make this industry run.
+Service: Physics planner: workflow checklist, unit-cost calculator, guided fix via occupation services, agent spec generator, website-type starter.
+
+Chemistry industry [industry · present]
+Chemistry within Science & Research: firms, workers, tools, standards and customers that make this industry run.
+Service: Chemistry planner: workflow checklist, unit-cost calculator, guided fix via occupation services, agent spec generator, website-type starter.
+
+Biology industry [industry · present]
+Biology within Science & Research: firms, workers, tools, standards and customers that make this industry run.
+Service: Biology planner: workflow checklist, unit-cost calculator, guided fix via occupation services, agent spec generator, website-type starter.
+
+Earth Science industry [industry · present]
+Earth Science within Science & Research: firms, workers, tools, standards and customers that make this industry run.
+Service: Earth Science planner: workflow checklist, unit-cost calculator, guided fix via occupation services, agent spec generator, website-type starter.
+
+Astronomy industry [industry · present]
+Astronomy within Science & Research: firms, workers, tools, standards and customers that make this industry run.
+Service: Astronomy planner: workflow checklist, unit-cost calculator, guided fix via occupation services, agent spec generator, website-type starter.
+
+Materials Research industry [industry · present]
+Materials Research within Science & Research: firms, workers, tools, standards and customers that make this industry run.
+Service: Materials Research planner: workflow checklist, unit-cost calculator, guided fix via occupation services, agent spec generator, website-type starter.
+
+Labs & Instruments industry [industry · present]
+Labs & Instruments within Science & Research: firms, workers, tools, standards and customers that make this industry run.
+Service: Labs & Instruments planner: workflow checklist, unit-cost calculator, guided fix via occupation services, agent spec generator, website-type starter.
+
+Open Science industry [industry · present]
+Open Science within Science & Research: firms, workers, tools, standards and customers that make this industry run.
+Service: Open Science planner: workflow checklist, unit-cost calculator, guided fix via occupation services, agent spec generator, website-type starter.
+
+Nothing & Void Sector [sector · present]
+The sector of nothing: empty, zero, silence, blank — covered, not missed.
+Service: Nothing & Void Sector service desk: sector planner, cost/margin calculator, guided-fix routing to occupation services, speck maker for sector products, research brief generator.
+
+Nothing Generation industry [industry · present]
+Nothing Generation within Nothing & Void Sector: firms, workers, tools, standards and customers that make this industry run.
+Service: Nothing Generation planner: workflow checklist, unit-cost calculator, guided fix via occupation services, agent spec generator, website-type starter.
+
+Void Measurement industry [industry · present]
+Void Measurement within Nothing & Void Sector: firms, workers, tools, standards and customers that make this industry run.
+Service: Void Measurement planner: workflow checklist, unit-cost calculator, guided fix via occupation services, agent spec generator, website-type starter.
+
+Empty-State Design industry [industry · present]
+Empty-State Design within Nothing & Void Sector: firms, workers, tools, standards and customers that make this industry run.
+Service: Empty-State Design planner: workflow checklist, unit-cost calculator, guided fix via occupation services, agent spec generator, website-type starter.
+
+Silence Services industry [industry · present]
+Silence Services within Nothing & Void Sector: firms, workers, tools, standards and customers that make this industry run.
+Service: Silence Services planner: workflow checklist, unit-cost calculator, guided fix via occupation services, agent spec generator, website-type starter.
+
+Zero Math industry [industry · present]
+Zero Math within Nothing & Void Sector: firms, workers, tools, standards and customers that make this industry run.
+Service: Zero Math planner: workflow checklist, unit-cost calculator, guided fix via occupation services, agent spec generator, website-type starter.
+
+Blank Templates industry [industry · present]
+Blank Templates within Nothing & Void Sector: firms, workers, tools, standards and customers that make this industry run.
+Service: Blank Templates planner: workflow checklist, unit-cost calculator, guided fix via occupation services, agent spec generator, website-type starter.
+
+Product markets [market · present]
+Where goods and services are bought and sold; prices signal demand and supply.
+Service: Product markets analyzer: supply/demand simulator, price/margin calculator, scenario planner (labeled scenario, not forecast-as-fact), research brief.
+
+Labor markets [market · present]
+Where work is hired and wages set; skills, credentials and mobility matter.
+Service: Labor markets analyzer: supply/demand simulator, price/margin calculator, scenario planner (labeled scenario, not forecast-as-fact), research brief.
+
+Capital markets [market · present]
+Stocks, bonds and investment allocation across firms and projects.
+Service: Capital markets analyzer: supply/demand simulator, price/margin calculator, scenario planner (labeled scenario, not forecast-as-fact), research brief.
+
+Commodity markets [market · present]
+Raw materials traded by grade: grain, metals, energy, timber.
+Service: Commodity markets analyzer: supply/demand simulator, price/margin calculator, scenario planner (labeled scenario, not forecast-as-fact), research brief.
+
+Regional markets [market · present]
+Trade shaped by place: ports, borders, climate, local rules.
+Service: Regional markets analyzer: supply/demand simulator, price/margin calculator, scenario planner (labeled scenario, not forecast-as-fact), research brief.
+
+Digital markets [market · present]
+Platforms, apps, data and attention traded online.
+Service: Digital markets analyzer: supply/demand simulator, price/margin calculator, scenario planner (labeled scenario, not forecast-as-fact), research brief.
+
+Housing markets [market · present]
+Homes as shelter and asset; rent, mortgage, zoning and supply.
+Service: Housing markets analyzer: supply/demand simulator, price/margin calculator, scenario planner (labeled scenario, not forecast-as-fact), research brief.
+
+Energy markets [market · present]
+Power and fuel priced by time, place and reliability.
+Service: Energy markets analyzer: supply/demand simulator, price/margin calculator, scenario planner (labeled scenario, not forecast-as-fact), research brief.
+
+Carbon & environmental markets [market · present]
+Emissions allowances, offsets and ecosystem-service payments (labeled, verified or not).
+Service: Carbon & environmental markets analyzer: supply/demand simulator, price/margin calculator, scenario planner (labeled scenario, not forecast-as-fact), research brief.
+
+Future & scenario markets [market · present]
+Prediction and planning markets; scenarios, never facts.
+Service: Future & scenario markets analyzer: supply/demand simulator, price/margin calculator, scenario planner (labeled scenario, not forecast-as-fact), research brief.
+
+Ancient agrarian economies [economy · past]
+Farming surplus, tribute and temple/palace storage organized production.
+Service: Ancient agrarian economies explorer: timeline, sector mix comparison, simulator with labeled assumptions, speck for institutions, research brief with sources.
+
+Medieval guild & manor economies [economy · past]
+Manors, guilds and town charters set craft, price and labor rules.
+Service: Medieval guild & manor economies explorer: timeline, sector mix comparison, simulator with labeled assumptions, speck for institutions, research brief with sources.
+
+Mercantile & colonial trade economies [economy · past]
+State-chartered trade, bullion flows and colonial extraction (harms labeled).
+Service: Mercantile & colonial trade economies explorer: timeline, sector mix comparison, simulator with labeled assumptions, speck for institutions, research brief with sources.
+
+Industrial revolution economies [economy · past]
+Steam, factories and railways scaled production and urban labor.
+Service: Industrial revolution economies explorer: timeline, sector mix comparison, simulator with labeled assumptions, speck for institutions, research brief with sources.
+
+Postwar mixed economies [economy · past]
+Market production with welfare states, central banks and reconstruction.
+Service: Postwar mixed economies explorer: timeline, sector mix comparison, simulator with labeled assumptions, speck for institutions, research brief with sources.
+
+Centrally planned economies (historical) [economy · past]
+State allocation of output and prices; shortages and innovation limits documented.
+Service: Centrally planned economies (historical) explorer: timeline, sector mix comparison, simulator with labeled assumptions, speck for institutions, research brief with sources.
+
+Present market economies [economy · present]
+Private firms, regulated markets, central banks; varies widely by country.
+Service: Present market economies explorer: timeline, sector mix comparison, simulator with labeled assumptions, speck for institutions, research brief with sources.
+
+Present mixed economies [economy · present]
+Markets plus public services, industrial policy and social insurance.
+Service: Present mixed economies explorer: timeline, sector mix comparison, simulator with labeled assumptions, speck for institutions, research brief with sources.
+
+Informal economies (present) [economy · present]
+Unregistered work and trade; large share of livelihoods in many regions.
+Service: Informal economies (present) explorer: timeline, sector mix comparison, simulator with labeled assumptions, speck for institutions, research brief with sources.
+
+Digital platform economies (present) [economy · present]
+Platforms, data and network effects reshape sectors and labor.
+Service: Digital platform economies (present) explorer: timeline, sector mix comparison, simulator with labeled assumptions, speck for institutions, research brief with sources.
+
+Green-transition economies (present) [economy · present]
+Decarbonizing energy, transport and industry while keeping reliability.
+Service: Green-transition economies (present) explorer: timeline, sector mix comparison, simulator with labeled assumptions, speck for institutions, research brief with sources.
+
+AI-automated economy (scenario) [economy · future]
+Scenario: AI/program services do more work; ownership, income and meaning questions labeled open.
+Service: AI-automated economy (scenario) explorer: timeline, sector mix comparison, simulator with labeled assumptions, speck for institutions, research brief with sources.
+
+Space economy (scenario) [economy · future]
+Scenario: launch, orbital manufacturing and lunar resources at scale.
+Service: Space economy (scenario) explorer: timeline, sector mix comparison, simulator with labeled assumptions, speck for institutions, research brief with sources.
+
+Circular economy (scenario) [economy · future]
+Scenario: products designed for reuse; waste becomes feedstock.
+Service: Circular economy (scenario) explorer: timeline, sector mix comparison, simulator with labeled assumptions, speck for institutions, research brief with sources.
+
+Post-scarcity scenarios [economy · future]
+Scenario family: abundant energy/automation; distribution rules still decide outcomes.
+Service: Post-scarcity scenarios explorer: timeline, sector mix comparison, simulator with labeled assumptions, speck for institutions, research brief with sources.
+
+Nothing economy (scenario) [economy · future]
+Scenario: value in empty, silence, attention withheld — the nothing sector, covered.
+Service: Nothing economy (scenario) explorer: timeline, sector mix comparison, simulator with labeled assumptions, speck for institutions, research brief with sources.

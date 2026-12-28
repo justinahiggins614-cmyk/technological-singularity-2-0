@@ -1,0 +1,130 @@
+{
+ "pattern_families": [
+  {
+   "name": "Pattern family jah-databases-data-1/data/\u2026",
+   "description": "108,951 harvested URLs under this path pattern; individually listed in full database, status unverified/shard unless registry-verified. Example below.",
+   "pattern": "jah-databases-data-1/data/\u2026",
+   "count": 108951,
+   "example_url": "https://justinahiggins614-cmyk.github.io/jah-databases-data-1/data/accessible-bathroom-design/"
+  },
+  {
+   "name": "Pattern family jah-databases/db/\u2026",
+   "description": "76,059 harvested URLs under this path pattern; individually listed in full database, status unverified/shard unless registry-verified. Example below.",
+   "pattern": "jah-databases/db/\u2026",
+   "count": 76059,
+   "example_url": "https://justinahiggins614-cmyk.github.io/jah-databases/db/ai-models/"
+  },
+  {
+   "name": "Pattern family jah-databases-data-2/data/\u2026",
+   "description": "29,775 harvested URLs under this path pattern; individually listed in full database, status unverified/shard unless registry-verified. Example below.",
+   "pattern": "jah-databases-data-2/data/\u2026",
+   "count": 29775,
+   "example_url": "https://justinahiggins614-cmyk.github.io/jah-databases-data-2/data/accessible-building-directory-signature/index.jsonl.gz"
+  },
+  {
+   "name": "Pattern family jah-databases/data/\u2026",
+   "description": "9,987 harvested URLs under this path pattern; individually listed in full database, status unverified/shard unless registry-verified. Example below.",
+   "pattern": "jah-databases/data/\u2026",
+   "count": 9987,
+   "example_url": "https://justinahiggins614-cmyk.github.io/jah-databases/data/spelling/words.txt"
+  },
+  {
+   "name": "Pattern family signature-one-archive/specs.html/\u2026",
+   "description": "2,876 harvested URLs under this path pattern; individually listed in full database, status unverified/shard unless registry-verified. Example below.",
+   "pattern": "signature-one-archive/specs.html/\u2026",
+   "count": 2876,
+   "example_url": "https://justinahiggins614-cmyk.github.io/signature-one-archive/specs.html"
+  },
+  {
+   "name": "Pattern family technological-singularity-2-0/jobs/\u2026",
+   "description": "1,868 harvested URLs under this path pattern; individually listed in full database, status unverified/shard unless registry-verified. Example below.",
+   "pattern": "technological-singularity-2-0/jobs/\u2026",
+   "count": 1868,
+   "example_url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/jobs/accessible.html"
+  },
+  {
+   "name": "Pattern family jah-databases/api/\u2026",
+   "description": "839 harvested URLs under this path pattern; individually listed in full database, status unverified/shard unless registry-verified. Example below.",
+   "pattern": "jah-databases/api/\u2026",
+   "count": 839,
+   "example_url": "https://justinahiggins614-cmyk.github.io/jah-databases/api/v1/record/apexsim-unified-simulator-generator-network/JAH-AXSS-000001"
+  },
+  {
+   "name": "Pattern family jah-databases/groups/\u2026",
+   "description": "535 harvested URLs under this path pattern; individually listed in full database, status unverified/shard unless registry-verified. Example below.",
+   "pattern": "jah-databases/groups/\u2026",
+   "count": 535,
+   "example_url": "https://justinahiggins614-cmyk.github.io/jah-databases/groups/site-jah-calculator/g2-static/"
+  },
+  {
+   "name": "Pattern family jah-databases/../\u2026",
+   "description": "270 harvested URLs under this path pattern; individually listed in full database, status unverified/shard unless registry-verified. Example below.",
+   "pattern": "jah-databases/../\u2026",
+   "count": 270,
+   "example_url": "https://justinahiggins614-cmyk.github.io/jah-databases/../../data/archive-toolkit-dynamic-tag-generator/"
+  },
+  {
+   "name": "Pattern family technological-singularity-2-0/ecosystem/\u2026",
+   "description": "129 harvested URLs under this path pattern; individually listed in full database, status unverified/shard unless registry-verified. Example below.",
+   "pattern": "technological-singularity-2-0/ecosystem/\u2026",
+   "count": 129,
+   "example_url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/ecosystem/accessible.txt"
+  },
+  {
+   "name": "Pattern family technological-singularity-2-0/shards/\u2026",
+   "description": "100 harvested URLs under this path pattern; individually listed in full database, status unverified/shard unless registry-verified. Example below.",
+   "pattern": "technological-singularity-2-0/shards/\u2026",
+   "count": 100,
+   "example_url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/shards/shard-00/db/advdb-scientific-unit-conversion/"
+  },
+  {
+   "name": "Pattern family jah-databases/mirrors/\u2026",
+   "description": "52 harvested URLs under this path pattern; individually listed in full database, status unverified/shard unless registry-verified. Example below.",
+   "pattern": "jah-databases/mirrors/\u2026",
+   "count": 52,
+   "example_url": "https://justinahiggins614-cmyk.github.io/jah-databases/mirrors/library/\\"
+  },
+  {
+   "name": "Pattern family technological-singularity-2-0/qa/\u2026",
+   "description": "51 harvested URLs under this path pattern; individually listed in full database, status unverified/shard unless registry-verified. Example below.",
+   "pattern": "technological-singularity-2-0/qa/\u2026",
+   "count": 51,
+   "example_url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/qa/accessible.html"
+  },
+  {
+   "name": "Pattern family signature-math/v2/\u2026",
+   "description": "35 harvested URLs under this path pattern; individually listed in full database, status unverified/shard unless registry-verified. Example below.",
+   "pattern": "signature-math/v2/\u2026",
+   "count": 35,
+   "example_url": "https://justinahiggins614-cmyk.github.io/signature-math/v2/accessible.html"
+  },
+  {
+   "name": "Pattern family jah-dictionary/az/\u2026",
+   "description": "25 harvested URLs under this path pattern; individually listed in full database, status unverified/shard unless registry-verified. Example below.",
+   "pattern": "jah-dictionary/az/\u2026",
+   "count": 25,
+   "example_url": "https://justinahiggins614-cmyk.github.io/jah-dictionary/az/0.html"
+  },
+  {
+   "name": "Pattern family cyber-patent-catalog/catalog.html/\u2026",
+   "description": "25 harvested URLs under this path pattern; individually listed in full database, status unverified/shard unless registry-verified. Example below.",
+   "pattern": "cyber-patent-catalog/catalog.html/\u2026",
+   "count": 25,
+   "example_url": "https://justinahiggins614-cmyk.github.io/cyber-patent-catalog/catalog.html"
+  },
+  {
+   "name": "Pattern family signature-ai-song-maker/songs.html/\u2026",
+   "description": "24 harvested URLs under this path pattern; individually listed in full database, status unverified/shard unless registry-verified. Example below.",
+   "pattern": "signature-ai-song-maker/songs.html/\u2026",
+   "count": 24,
+   "example_url": "https://justinahiggins614-cmyk.github.io/signature-ai-song-maker/songs.html?song=JAH-SONG-0000001"
+  },
+  {
+   "name": "Pattern family signature-cookbook/archive.html/\u2026",
+   "description": "24 harvested URLs under this path pattern; individually listed in full database, status unverified/shard unless registry-verified. Example below.",
+   "pattern": "signature-cookbook/archive.html/\u2026",
+   "count": 24,
+   "example_url": "https://justinahiggins614-cmyk.github.io/signature-cookbook/archive.html?recipe=JAH-RECIPE-000001"
+  }
+ ]
+}

@@ -1,0 +1,3018 @@
+{
+ "name": "Sectors / Industries / Markets / Economies Atlas",
+ "author": "Anonymous of Peace",
+ "free": true,
+ "updated": "2026-12-27",
+ "honest": "Historical = documented past. Present = current structure, varies by place. Future = labeled scenarios, never forecasts presented as fact. No invented market sizes or statistics.",
+ "counts": {
+  "sectors": 20,
+  "entries": 204,
+  "industries": 158,
+  "markets": 10,
+  "economies": 16
+ },
+ "entries": [
+  {
+   "id": "sector:agriculture",
+   "name": "Agriculture & Food",
+   "kind": "sector",
+   "era": "present",
+   "definition": "Growing, raising, processing and distributing food and fiber.",
+   "service": "Agriculture & Food service desk: sector planner, cost/margin calculator, guided-fix routing to occupation services, speck maker for sector products, research brief generator.",
+   "industries": [
+    "crop farming",
+    "livestock",
+    "fisheries",
+    "forestry",
+    "food processing",
+    "agritech",
+    "fertilizer & seed",
+    "cold chain"
+   ],
+   "links": {
+    "jobs": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/jobs/",
+    "agents": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/agents/",
+    "website_types": "https://justinahiggins614-cmyk.github.io/signature-anything-maker-2-0/website-types/",
+    "solver": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/?q=Agriculture+&+Food+sector+plan"
+   }
+  },
+  {
+   "id": "industry:agriculture:crop-farming",
+   "name": "Crop Farming industry",
+   "kind": "industry",
+   "era": "present",
+   "sector": "Agriculture & Food",
+   "definition": "Crop Farming within Agriculture & Food: firms, workers, tools, standards and customers that make this industry run.",
+   "service": "Crop Farming planner: workflow checklist, unit-cost calculator, guided fix via occupation services, agent spec generator, website-type starter.",
+   "links": {
+    "jobs": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/jobs/",
+    "agents": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/agents/",
+    "solver": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/?q=crop+farming+industry+plan"
+   }
+  },
+  {
+   "id": "industry:agriculture:livestock",
+   "name": "Livestock industry",
+   "kind": "industry",
+   "era": "present",
+   "sector": "Agriculture & Food",
+   "definition": "Livestock within Agriculture & Food: firms, workers, tools, standards and customers that make this industry run.",
+   "service": "Livestock planner: workflow checklist, unit-cost calculator, guided fix via occupation services, agent spec generator, website-type starter.",
+   "links": {
+    "jobs": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/jobs/",
+    "agents": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/agents/",
+    "solver": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/?q=livestock+industry+plan"
+   }
+  },
+  {
+   "id": "industry:agriculture:fisheries",
+   "name": "Fisheries industry",
+   "kind": "industry",
+   "era": "present",
+   "sector": "Agriculture & Food",
+   "definition": "Fisheries within Agriculture & Food: firms, workers, tools, standards and customers that make this industry run.",
+   "service": "Fisheries planner: workflow checklist, unit-cost calculator, guided fix via occupation services, agent spec generator, website-type starter.",
+   "links": {
+    "jobs": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/jobs/",
+    "agents": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/agents/",
+    "solver": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/?q=fisheries+industry+plan"
+   }
+  },
+  {
+   "id": "industry:agriculture:forestry",
+   "name": "Forestry industry",
+   "kind": "industry",
+   "era": "present",
+   "sector": "Agriculture & Food",
+   "definition": "Forestry within Agriculture & Food: firms, workers, tools, standards and customers that make this industry run.",
+   "service": "Forestry planner: workflow checklist, unit-cost calculator, guided fix via occupation services, agent spec generator, website-type starter.",
+   "links": {
+    "jobs": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/jobs/",
+    "agents": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/agents/",
+    "solver": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/?q=forestry+industry+plan"
+   }
+  },
+  {
+   "id": "industry:agriculture:food-processing",
+   "name": "Food Processing industry",
+   "kind": "industry",
+   "era": "present",
+   "sector": "Agriculture & Food",
+   "definition": "Food Processing within Agriculture & Food: firms, workers, tools, standards and customers that make this industry run.",
+   "service": "Food Processing planner: workflow checklist, unit-cost calculator, guided fix via occupation services, agent spec generator, website-type starter.",
+   "links": {
+    "jobs": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/jobs/",
+    "agents": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/agents/",
+    "solver": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/?q=food+processing+industry+plan"
+   }
+  },
+  {
+   "id": "industry:agriculture:agritech",
+   "name": "Agritech industry",
+   "kind": "industry",
+   "era": "present",
+   "sector": "Agriculture & Food",
+   "definition": "Agritech within Agriculture & Food: firms, workers, tools, standards and customers that make this industry run.",
+   "service": "Agritech planner: workflow checklist, unit-cost calculator, guided fix via occupation services, agent spec generator, website-type starter.",
+   "links": {
+    "jobs": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/jobs/",
+    "agents": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/agents/",
+    "solver": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/?q=agritech+industry+plan"
+   }
+  },
+  {
+   "id": "industry:agriculture:fertilizer-and-seed",
+   "name": "Fertilizer & Seed industry",
+   "kind": "industry",
+   "era": "present",
+   "sector": "Agriculture & Food",
+   "definition": "Fertilizer & Seed within Agriculture & Food: firms, workers, tools, standards and customers that make this industry run.",
+   "service": "Fertilizer & Seed planner: workflow checklist, unit-cost calculator, guided fix via occupation services, agent spec generator, website-type starter.",
+   "links": {
+    "jobs": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/jobs/",
+    "agents": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/agents/",
+    "solver": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/?q=fertilizer+&+seed+industry+plan"
+   }
+  },
+  {
+   "id": "industry:agriculture:cold-chain",
+   "name": "Cold Chain industry",
+   "kind": "industry",
+   "era": "present",
+   "sector": "Agriculture & Food",
+   "definition": "Cold Chain within Agriculture & Food: firms, workers, tools, standards and customers that make this industry run.",
+   "service": "Cold Chain planner: workflow checklist, unit-cost calculator, guided fix via occupation services, agent spec generator, website-type starter.",
+   "links": {
+    "jobs": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/jobs/",
+    "agents": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/agents/",
+    "solver": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/?q=cold+chain+industry+plan"
+   }
+  },
+  {
+   "id": "sector:energy",
+   "name": "Energy & Utilities",
+   "kind": "sector",
+   "era": "present",
+   "definition": "Generating, storing and delivering power, fuel and water.",
+   "service": "Energy & Utilities service desk: sector planner, cost/margin calculator, guided-fix routing to occupation services, speck maker for sector products, research brief generator.",
+   "industries": [
+    "solar",
+    "wind",
+    "hydro",
+    "geothermal",
+    "nuclear (civilian)",
+    "grid & storage",
+    "oil & gas",
+    "water utilities"
+   ],
+   "links": {
+    "jobs": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/jobs/",
+    "agents": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/agents/",
+    "website_types": "https://justinahiggins614-cmyk.github.io/signature-anything-maker-2-0/website-types/",
+    "solver": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/?q=Energy+&+Utilities+sector+plan"
+   }
+  },
+  {
+   "id": "industry:energy:solar",
+   "name": "Solar industry",
+   "kind": "industry",
+   "era": "present",
+   "sector": "Energy & Utilities",
+   "definition": "Solar within Energy & Utilities: firms, workers, tools, standards and customers that make this industry run.",
+   "service": "Solar planner: workflow checklist, unit-cost calculator, guided fix via occupation services, agent spec generator, website-type starter.",
+   "links": {
+    "jobs": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/jobs/",
+    "agents": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/agents/",
+    "solver": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/?q=solar+industry+plan"
+   }
+  },
+  {
+   "id": "industry:energy:wind",
+   "name": "Wind industry",
+   "kind": "industry",
+   "era": "present",
+   "sector": "Energy & Utilities",
+   "definition": "Wind within Energy & Utilities: firms, workers, tools, standards and customers that make this industry run.",
+   "service": "Wind planner: workflow checklist, unit-cost calculator, guided fix via occupation services, agent spec generator, website-type starter.",
+   "links": {
+    "jobs": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/jobs/",
+    "agents": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/agents/",
+    "solver": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/?q=wind+industry+plan"
+   }
+  },
+  {
+   "id": "industry:energy:hydro",
+   "name": "Hydro industry",
+   "kind": "industry",
+   "era": "present",
+   "sector": "Energy & Utilities",
+   "definition": "Hydro within Energy & Utilities: firms, workers, tools, standards and customers that make this industry run.",
+   "service": "Hydro planner: workflow checklist, unit-cost calculator, guided fix via occupation services, agent spec generator, website-type starter.",
+   "links": {
+    "jobs": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/jobs/",
+    "agents": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/agents/",
+    "solver": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/?q=hydro+industry+plan"
+   }
+  },
+  {
+   "id": "industry:energy:geothermal",
+   "name": "Geothermal industry",
+   "kind": "industry",
+   "era": "present",
+   "sector": "Energy & Utilities",
+   "definition": "Geothermal within Energy & Utilities: firms, workers, tools, standards and customers that make this industry run.",
+   "service": "Geothermal planner: workflow checklist, unit-cost calculator, guided fix via occupation services, agent spec generator, website-type starter.",
+   "links": {
+    "jobs": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/jobs/",
+    "agents": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/agents/",
+    "solver": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/?q=geothermal+industry+plan"
+   }
+  },
+  {
+   "id": "industry:energy:nuclear-(civilian)",
+   "name": "Nuclear (Civilian) industry",
+   "kind": "industry",
+   "era": "present",
+   "sector": "Energy & Utilities",
+   "definition": "Nuclear (Civilian) within Energy & Utilities: firms, workers, tools, standards and customers that make this industry run.",
+   "service": "Nuclear (Civilian) planner: workflow checklist, unit-cost calculator, guided fix via occupation services, agent spec generator, website-type starter.",
+   "links": {
+    "jobs": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/jobs/",
+    "agents": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/agents/",
+    "solver": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/?q=nuclear+(civilian)+industry+plan"
+   }
+  },
+  {
+   "id": "industry:energy:grid-and-storage",
+   "name": "Grid & Storage industry",
+   "kind": "industry",
+   "era": "present",
+   "sector": "Energy & Utilities",
+   "definition": "Grid & Storage within Energy & Utilities: firms, workers, tools, standards and customers that make this industry run.",
+   "service": "Grid & Storage planner: workflow checklist, unit-cost calculator, guided fix via occupation services, agent spec generator, website-type starter.",
+   "links": {
+    "jobs": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/jobs/",
+    "agents": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/agents/",
+    "solver": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/?q=grid+&+storage+industry+plan"
+   }
+  },
+  {
+   "id": "industry:energy:oil-and-gas",
+   "name": "Oil & Gas industry",
+   "kind": "industry",
+   "era": "present",
+   "sector": "Energy & Utilities",
+   "definition": "Oil & Gas within Energy & Utilities: firms, workers, tools, standards and customers that make this industry run.",
+   "service": "Oil & Gas planner: workflow checklist, unit-cost calculator, guided fix via occupation services, agent spec generator, website-type starter.",
+   "links": {
+    "jobs": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/jobs/",
+    "agents": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/agents/",
+    "solver": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/?q=oil+&+gas+industry+plan"
+   }
+  },
+  {
+   "id": "industry:energy:water-utilities",
+   "name": "Water Utilities industry",
+   "kind": "industry",
+   "era": "present",
+   "sector": "Energy & Utilities",
+   "definition": "Water Utilities within Energy & Utilities: firms, workers, tools, standards and customers that make this industry run.",
+   "service": "Water Utilities planner: workflow checklist, unit-cost calculator, guided fix via occupation services, agent spec generator, website-type starter.",
+   "links": {
+    "jobs": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/jobs/",
+    "agents": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/agents/",
+    "solver": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/?q=water+utilities+industry+plan"
+   }
+  },
+  {
+   "id": "sector:manufacturing",
+   "name": "Manufacturing",
+   "kind": "sector",
+   "era": "present",
+   "definition": "Making physical goods from raw materials at scale.",
+   "service": "Manufacturing service desk: sector planner, cost/margin calculator, guided-fix routing to occupation services, speck maker for sector products, research brief generator.",
+   "industries": [
+    "semiconductors",
+    "machinery",
+    "automotive",
+    "aerospace",
+    "chemicals",
+    "textiles",
+    "food manufacturing",
+    "3D printing"
+   ],
+   "links": {
+    "jobs": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/jobs/",
+    "agents": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/agents/",
+    "website_types": "https://justinahiggins614-cmyk.github.io/signature-anything-maker-2-0/website-types/",
+    "solver": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/?q=Manufacturing+sector+plan"
+   }
+  },
+  {
+   "id": "industry:manufacturing:semiconductors",
+   "name": "Semiconductors industry",
+   "kind": "industry",
+   "era": "present",
+   "sector": "Manufacturing",
+   "definition": "Semiconductors within Manufacturing: firms, workers, tools, standards and customers that make this industry run.",
+   "service": "Semiconductors planner: workflow checklist, unit-cost calculator, guided fix via occupation services, agent spec generator, website-type starter.",
+   "links": {
+    "jobs": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/jobs/",
+    "agents": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/agents/",
+    "solver": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/?q=semiconductors+industry+plan"
+   }
+  },
+  {
+   "id": "industry:manufacturing:machinery",
+   "name": "Machinery industry",
+   "kind": "industry",
+   "era": "present",
+   "sector": "Manufacturing",
+   "definition": "Machinery within Manufacturing: firms, workers, tools, standards and customers that make this industry run.",
+   "service": "Machinery planner: workflow checklist, unit-cost calculator, guided fix via occupation services, agent spec generator, website-type starter.",
+   "links": {
+    "jobs": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/jobs/",
+    "agents": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/agents/",
+    "solver": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/?q=machinery+industry+plan"
+   }
+  },
+  {
+   "id": "industry:manufacturing:automotive",
+   "name": "Automotive industry",
+   "kind": "industry",
+   "era": "present",
+   "sector": "Manufacturing",
+   "definition": "Automotive within Manufacturing: firms, workers, tools, standards and customers that make this industry run.",
+   "service": "Automotive planner: workflow checklist, unit-cost calculator, guided fix via occupation services, agent spec generator, website-type starter.",
+   "links": {
+    "jobs": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/jobs/",
+    "agents": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/agents/",
+    "solver": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/?q=automotive+industry+plan"
+   }
+  },
+  {
+   "id": "industry:manufacturing:aerospace",
+   "name": "Aerospace industry",
+   "kind": "industry",
+   "era": "present",
+   "sector": "Manufacturing",
+   "definition": "Aerospace within Manufacturing: firms, workers, tools, standards and customers that make this industry run.",
+   "service": "Aerospace planner: workflow checklist, unit-cost calculator, guided fix via occupation services, agent spec generator, website-type starter.",
+   "links": {
+    "jobs": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/jobs/",
+    "agents": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/agents/",
+    "solver": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/?q=aerospace+industry+plan"
+   }
+  },
+  {
+   "id": "industry:manufacturing:chemicals",
+   "name": "Chemicals industry",
+   "kind": "industry",
+   "era": "present",
+   "sector": "Manufacturing",
+   "definition": "Chemicals within Manufacturing: firms, workers, tools, standards and customers that make this industry run.",
+   "service": "Chemicals planner: workflow checklist, unit-cost calculator, guided fix via occupation services, agent spec generator, website-type starter.",
+   "links": {
+    "jobs": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/jobs/",
+    "agents": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/agents/",
+    "solver": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/?q=chemicals+industry+plan"
+   }
+  },
+  {
+   "id": "industry:manufacturing:textiles",
+   "name": "Textiles industry",
+   "kind": "industry",
+   "era": "present",
+   "sector": "Manufacturing",
+   "definition": "Textiles within Manufacturing: firms, workers, tools, standards and customers that make this industry run.",
+   "service": "Textiles planner: workflow checklist, unit-cost calculator, guided fix via occupation services, agent spec generator, website-type starter.",
+   "links": {
+    "jobs": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/jobs/",
+    "agents": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/agents/",
+    "solver": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/?q=textiles+industry+plan"
+   }
+  },
+  {
+   "id": "industry:manufacturing:food-manufacturing",
+   "name": "Food Manufacturing industry",
+   "kind": "industry",
+   "era": "present",
+   "sector": "Manufacturing",
+   "definition": "Food Manufacturing within Manufacturing: firms, workers, tools, standards and customers that make this industry run.",
+   "service": "Food Manufacturing planner: workflow checklist, unit-cost calculator, guided fix via occupation services, agent spec generator, website-type starter.",
+   "links": {
+    "jobs": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/jobs/",
+    "agents": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/agents/",
+    "solver": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/?q=food+manufacturing+industry+plan"
+   }
+  },
+  {
+   "id": "industry:manufacturing:3d-printing",
+   "name": "3D Printing industry",
+   "kind": "industry",
+   "era": "present",
+   "sector": "Manufacturing",
+   "definition": "3D Printing within Manufacturing: firms, workers, tools, standards and customers that make this industry run.",
+   "service": "3D Printing planner: workflow checklist, unit-cost calculator, guided fix via occupation services, agent spec generator, website-type starter.",
+   "links": {
+    "jobs": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/jobs/",
+    "agents": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/agents/",
+    "solver": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/?q=3D+printing+industry+plan"
+   }
+  },
+  {
+   "id": "sector:health",
+   "name": "Health & Life Sciences",
+   "kind": "sector",
+   "era": "present",
+   "definition": "Care, medicine, research and public health.",
+   "service": "Health & Life Sciences service desk: sector planner, cost/margin calculator, guided-fix routing to occupation services, speck maker for sector products, research brief generator.",
+   "industries": [
+    "hospitals",
+    "primary care",
+    "pharma",
+    "biotech",
+    "medical devices",
+    "public health",
+    "mental health",
+    "health insurance"
+   ],
+   "links": {
+    "jobs": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/jobs/",
+    "agents": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/agents/",
+    "website_types": "https://justinahiggins614-cmyk.github.io/signature-anything-maker-2-0/website-types/",
+    "solver": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/?q=Health+&+Life+Sciences+sector+plan"
+   }
+  },
+  {
+   "id": "industry:health:hospitals",
+   "name": "Hospitals industry",
+   "kind": "industry",
+   "era": "present",
+   "sector": "Health & Life Sciences",
+   "definition": "Hospitals within Health & Life Sciences: firms, workers, tools, standards and customers that make this industry run.",
+   "service": "Hospitals planner: workflow checklist, unit-cost calculator, guided fix via occupation services, agent spec generator, website-type starter.",
+   "links": {
+    "jobs": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/jobs/",
+    "agents": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/agents/",
+    "solver": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/?q=hospitals+industry+plan"
+   }
+  },
+  {
+   "id": "industry:health:primary-care",
+   "name": "Primary Care industry",
+   "kind": "industry",
+   "era": "present",
+   "sector": "Health & Life Sciences",
+   "definition": "Primary Care within Health & Life Sciences: firms, workers, tools, standards and customers that make this industry run.",
+   "service": "Primary Care planner: workflow checklist, unit-cost calculator, guided fix via occupation services, agent spec generator, website-type starter.",
+   "links": {
+    "jobs": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/jobs/",
+    "agents": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/agents/",
+    "solver": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/?q=primary+care+industry+plan"
+   }
+  },
+  {
+   "id": "industry:health:pharma",
+   "name": "Pharma industry",
+   "kind": "industry",
+   "era": "present",
+   "sector": "Health & Life Sciences",
+   "definition": "Pharma within Health & Life Sciences: firms, workers, tools, standards and customers that make this industry run.",
+   "service": "Pharma planner: workflow checklist, unit-cost calculator, guided fix via occupation services, agent spec generator, website-type starter.",
+   "links": {
+    "jobs": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/jobs/",
+    "agents": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/agents/",
+    "solver": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/?q=pharma+industry+plan"
+   }
+  },
+  {
+   "id": "industry:health:biotech",
+   "name": "Biotech industry",
+   "kind": "industry",
+   "era": "present",
+   "sector": "Health & Life Sciences",
+   "definition": "Biotech within Health & Life Sciences: firms, workers, tools, standards and customers that make this industry run.",
+   "service": "Biotech planner: workflow checklist, unit-cost calculator, guided fix via occupation services, agent spec generator, website-type starter.",
+   "links": {
+    "jobs": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/jobs/",
+    "agents": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/agents/",
+    "solver": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/?q=biotech+industry+plan"
+   }
+  },
+  {
+   "id": "industry:health:medical-devices",
+   "name": "Medical Devices industry",
+   "kind": "industry",
+   "era": "present",
+   "sector": "Health & Life Sciences",
+   "definition": "Medical Devices within Health & Life Sciences: firms, workers, tools, standards and customers that make this industry run.",
+   "service": "Medical Devices planner: workflow checklist, unit-cost calculator, guided fix via occupation services, agent spec generator, website-type starter.",
+   "links": {
+    "jobs": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/jobs/",
+    "agents": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/agents/",
+    "solver": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/?q=medical+devices+industry+plan"
+   }
+  },
+  {
+   "id": "industry:health:public-health",
+   "name": "Public Health industry",
+   "kind": "industry",
+   "era": "present",
+   "sector": "Health & Life Sciences",
+   "definition": "Public Health within Health & Life Sciences: firms, workers, tools, standards and customers that make this industry run.",
+   "service": "Public Health planner: workflow checklist, unit-cost calculator, guided fix via occupation services, agent spec generator, website-type starter.",
+   "links": {
+    "jobs": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/jobs/",
+    "agents": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/agents/",
+    "solver": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/?q=public+health+industry+plan"
+   }
+  },
+  {
+   "id": "industry:health:mental-health",
+   "name": "Mental Health industry",
+   "kind": "industry",
+   "era": "present",
+   "sector": "Health & Life Sciences",
+   "definition": "Mental Health within Health & Life Sciences: firms, workers, tools, standards and customers that make this industry run.",
+   "service": "Mental Health planner: workflow checklist, unit-cost calculator, guided fix via occupation services, agent spec generator, website-type starter.",
+   "links": {
+    "jobs": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/jobs/",
+    "agents": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/agents/",
+    "solver": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/?q=mental+health+industry+plan"
+   }
+  },
+  {
+   "id": "industry:health:health-insurance",
+   "name": "Health Insurance industry",
+   "kind": "industry",
+   "era": "present",
+   "sector": "Health & Life Sciences",
+   "definition": "Health Insurance within Health & Life Sciences: firms, workers, tools, standards and customers that make this industry run.",
+   "service": "Health Insurance planner: workflow checklist, unit-cost calculator, guided fix via occupation services, agent spec generator, website-type starter.",
+   "links": {
+    "jobs": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/jobs/",
+    "agents": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/agents/",
+    "solver": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/?q=health+insurance+industry+plan"
+   }
+  },
+  {
+   "id": "sector:finance",
+   "name": "Finance & Insurance",
+   "kind": "sector",
+   "era": "present",
+   "definition": "Money, credit, investment, risk and payment systems.",
+   "service": "Finance & Insurance service desk: sector planner, cost/margin calculator, guided-fix routing to occupation services, speck maker for sector products, research brief generator.",
+   "industries": [
+    "banking",
+    "insurance",
+    "capital markets",
+    "payments",
+    "fintech",
+    "accounting",
+    "real-estate finance",
+    "microfinance"
+   ],
+   "links": {
+    "jobs": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/jobs/",
+    "agents": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/agents/",
+    "website_types": "https://justinahiggins614-cmyk.github.io/signature-anything-maker-2-0/website-types/",
+    "solver": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/?q=Finance+&+Insurance+sector+plan"
+   }
+  },
+  {
+   "id": "industry:finance:banking",
+   "name": "Banking industry",
+   "kind": "industry",
+   "era": "present",
+   "sector": "Finance & Insurance",
+   "definition": "Banking within Finance & Insurance: firms, workers, tools, standards and customers that make this industry run.",
+   "service": "Banking planner: workflow checklist, unit-cost calculator, guided fix via occupation services, agent spec generator, website-type starter.",
+   "links": {
+    "jobs": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/jobs/",
+    "agents": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/agents/",
+    "solver": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/?q=banking+industry+plan"
+   }
+  },
+  {
+   "id": "industry:finance:insurance",
+   "name": "Insurance industry",
+   "kind": "industry",
+   "era": "present",
+   "sector": "Finance & Insurance",
+   "definition": "Insurance within Finance & Insurance: firms, workers, tools, standards and customers that make this industry run.",
+   "service": "Insurance planner: workflow checklist, unit-cost calculator, guided fix via occupation services, agent spec generator, website-type starter.",
+   "links": {
+    "jobs": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/jobs/",
+    "agents": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/agents/",
+    "solver": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/?q=insurance+industry+plan"
+   }
+  },
+  {
+   "id": "industry:finance:capital-markets",
+   "name": "Capital Markets industry",
+   "kind": "industry",
+   "era": "present",
+   "sector": "Finance & Insurance",
+   "definition": "Capital Markets within Finance & Insurance: firms, workers, tools, standards and customers that make this industry run.",
+   "service": "Capital Markets planner: workflow checklist, unit-cost calculator, guided fix via occupation services, agent spec generator, website-type starter.",
+   "links": {
+    "jobs": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/jobs/",
+    "agents": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/agents/",
+    "solver": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/?q=capital+markets+industry+plan"
+   }
+  },
+  {
+   "id": "industry:finance:payments",
+   "name": "Payments industry",
+   "kind": "industry",
+   "era": "present",
+   "sector": "Finance & Insurance",
+   "definition": "Payments within Finance & Insurance: firms, workers, tools, standards and customers that make this industry run.",
+   "service": "Payments planner: workflow checklist, unit-cost calculator, guided fix via occupation services, agent spec generator, website-type starter.",
+   "links": {
+    "jobs": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/jobs/",
+    "agents": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/agents/",
+    "solver": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/?q=payments+industry+plan"
+   }
+  },
+  {
+   "id": "industry:finance:fintech",
+   "name": "Fintech industry",
+   "kind": "industry",
+   "era": "present",
+   "sector": "Finance & Insurance",
+   "definition": "Fintech within Finance & Insurance: firms, workers, tools, standards and customers that make this industry run.",
+   "service": "Fintech planner: workflow checklist, unit-cost calculator, guided fix via occupation services, agent spec generator, website-type starter.",
+   "links": {
+    "jobs": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/jobs/",
+    "agents": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/agents/",
+    "solver": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/?q=fintech+industry+plan"
+   }
+  },
+  {
+   "id": "industry:finance:accounting",
+   "name": "Accounting industry",
+   "kind": "industry",
+   "era": "present",
+   "sector": "Finance & Insurance",
+   "definition": "Accounting within Finance & Insurance: firms, workers, tools, standards and customers that make this industry run.",
+   "service": "Accounting planner: workflow checklist, unit-cost calculator, guided fix via occupation services, agent spec generator, website-type starter.",
+   "links": {
+    "jobs": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/jobs/",
+    "agents": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/agents/",
+    "solver": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/?q=accounting+industry+plan"
+   }
+  },
+  {
+   "id": "industry:finance:real-estate-finance",
+   "name": "Real-Estate Finance industry",
+   "kind": "industry",
+   "era": "present",
+   "sector": "Finance & Insurance",
+   "definition": "Real-Estate Finance within Finance & Insurance: firms, workers, tools, standards and customers that make this industry run.",
+   "service": "Real-Estate Finance planner: workflow checklist, unit-cost calculator, guided fix via occupation services, agent spec generator, website-type starter.",
+   "links": {
+    "jobs": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/jobs/",
+    "agents": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/agents/",
+    "solver": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/?q=real-estate+finance+industry+plan"
+   }
+  },
+  {
+   "id": "industry:finance:microfinance",
+   "name": "Microfinance industry",
+   "kind": "industry",
+   "era": "present",
+   "sector": "Finance & Insurance",
+   "definition": "Microfinance within Finance & Insurance: firms, workers, tools, standards and customers that make this industry run.",
+   "service": "Microfinance planner: workflow checklist, unit-cost calculator, guided fix via occupation services, agent spec generator, website-type starter.",
+   "links": {
+    "jobs": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/jobs/",
+    "agents": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/agents/",
+    "solver": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/?q=microfinance+industry+plan"
+   }
+  },
+  {
+   "id": "sector:technology",
+   "name": "Technology & Software",
+   "kind": "sector",
+   "era": "present",
+   "definition": "Computing, software, AI, data and digital platforms.",
+   "service": "Technology & Software service desk: sector planner, cost/margin calculator, guided-fix routing to occupation services, speck maker for sector products, research brief generator.",
+   "industries": [
+    "software",
+    "AI & ML",
+    "cloud",
+    "cybersecurity",
+    "semiconductor design",
+    "telecom",
+    "robotics",
+    "data services"
+   ],
+   "links": {
+    "jobs": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/jobs/",
+    "agents": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/agents/",
+    "website_types": "https://justinahiggins614-cmyk.github.io/signature-anything-maker-2-0/website-types/",
+    "solver": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/?q=Technology+&+Software+sector+plan"
+   }
+  },
+  {
+   "id": "industry:technology:software",
+   "name": "Software industry",
+   "kind": "industry",
+   "era": "present",
+   "sector": "Technology & Software",
+   "definition": "Software within Technology & Software: firms, workers, tools, standards and customers that make this industry run.",
+   "service": "Software planner: workflow checklist, unit-cost calculator, guided fix via occupation services, agent spec generator, website-type starter.",
+   "links": {
+    "jobs": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/jobs/",
+    "agents": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/agents/",
+    "solver": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/?q=software+industry+plan"
+   }
+  },
+  {
+   "id": "industry:technology:ai-and-ml",
+   "name": "Ai & Ml industry",
+   "kind": "industry",
+   "era": "present",
+   "sector": "Technology & Software",
+   "definition": "Ai & Ml within Technology & Software: firms, workers, tools, standards and customers that make this industry run.",
+   "service": "Ai & Ml planner: workflow checklist, unit-cost calculator, guided fix via occupation services, agent spec generator, website-type starter.",
+   "links": {
+    "jobs": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/jobs/",
+    "agents": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/agents/",
+    "solver": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/?q=AI+&+ML+industry+plan"
+   }
+  },
+  {
+   "id": "industry:technology:cloud",
+   "name": "Cloud industry",
+   "kind": "industry",
+   "era": "present",
+   "sector": "Technology & Software",
+   "definition": "Cloud within Technology & Software: firms, workers, tools, standards and customers that make this industry run.",
+   "service": "Cloud planner: workflow checklist, unit-cost calculator, guided fix via occupation services, agent spec generator, website-type starter.",
+   "links": {
+    "jobs": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/jobs/",
+    "agents": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/agents/",
+    "solver": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/?q=cloud+industry+plan"
+   }
+  },
+  {
+   "id": "industry:technology:cybersecurity",
+   "name": "Cybersecurity industry",
+   "kind": "industry",
+   "era": "present",
+   "sector": "Technology & Software",
+   "definition": "Cybersecurity within Technology & Software: firms, workers, tools, standards and customers that make this industry run.",
+   "service": "Cybersecurity planner: workflow checklist, unit-cost calculator, guided fix via occupation services, agent spec generator, website-type starter.",
+   "links": {
+    "jobs": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/jobs/",
+    "agents": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/agents/",
+    "solver": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/?q=cybersecurity+industry+plan"
+   }
+  },
+  {
+   "id": "industry:technology:semiconductor-design",
+   "name": "Semiconductor Design industry",
+   "kind": "industry",
+   "era": "present",
+   "sector": "Technology & Software",
+   "definition": "Semiconductor Design within Technology & Software: firms, workers, tools, standards and customers that make this industry run.",
+   "service": "Semiconductor Design planner: workflow checklist, unit-cost calculator, guided fix via occupation services, agent spec generator, website-type starter.",
+   "links": {
+    "jobs": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/jobs/",
+    "agents": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/agents/",
+    "solver": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/?q=semiconductor+design+industry+plan"
+   }
+  },
+  {
+   "id": "industry:technology:telecom",
+   "name": "Telecom industry",
+   "kind": "industry",
+   "era": "present",
+   "sector": "Technology & Software",
+   "definition": "Telecom within Technology & Software: firms, workers, tools, standards and customers that make this industry run.",
+   "service": "Telecom planner: workflow checklist, unit-cost calculator, guided fix via occupation services, agent spec generator, website-type starter.",
+   "links": {
+    "jobs": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/jobs/",
+    "agents": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/agents/",
+    "solver": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/?q=telecom+industry+plan"
+   }
+  },
+  {
+   "id": "industry:technology:robotics",
+   "name": "Robotics industry",
+   "kind": "industry",
+   "era": "present",
+   "sector": "Technology & Software",
+   "definition": "Robotics within Technology & Software: firms, workers, tools, standards and customers that make this industry run.",
+   "service": "Robotics planner: workflow checklist, unit-cost calculator, guided fix via occupation services, agent spec generator, website-type starter.",
+   "links": {
+    "jobs": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/jobs/",
+    "agents": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/agents/",
+    "solver": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/?q=robotics+industry+plan"
+   }
+  },
+  {
+   "id": "industry:technology:data-services",
+   "name": "Data Services industry",
+   "kind": "industry",
+   "era": "present",
+   "sector": "Technology & Software",
+   "definition": "Data Services within Technology & Software: firms, workers, tools, standards and customers that make this industry run.",
+   "service": "Data Services planner: workflow checklist, unit-cost calculator, guided fix via occupation services, agent spec generator, website-type starter.",
+   "links": {
+    "jobs": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/jobs/",
+    "agents": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/agents/",
+    "solver": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/?q=data+services+industry+plan"
+   }
+  },
+  {
+   "id": "sector:transport",
+   "name": "Transport & Logistics",
+   "kind": "sector",
+   "era": "present",
+   "definition": "Moving people and goods by land, sea, air and pipeline.",
+   "service": "Transport & Logistics service desk: sector planner, cost/margin calculator, guided-fix routing to occupation services, speck maker for sector products, research brief generator.",
+   "industries": [
+    "trucking",
+    "rail",
+    "shipping",
+    "aviation",
+    "warehousing",
+    "last-mile delivery",
+    "public transit",
+    "ports"
+   ],
+   "links": {
+    "jobs": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/jobs/",
+    "agents": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/agents/",
+    "website_types": "https://justinahiggins614-cmyk.github.io/signature-anything-maker-2-0/website-types/",
+    "solver": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/?q=Transport+&+Logistics+sector+plan"
+   }
+  },
+  {
+   "id": "industry:transport:trucking",
+   "name": "Trucking industry",
+   "kind": "industry",
+   "era": "present",
+   "sector": "Transport & Logistics",
+   "definition": "Trucking within Transport & Logistics: firms, workers, tools, standards and customers that make this industry run.",
+   "service": "Trucking planner: workflow checklist, unit-cost calculator, guided fix via occupation services, agent spec generator, website-type starter.",
+   "links": {
+    "jobs": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/jobs/",
+    "agents": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/agents/",
+    "solver": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/?q=trucking+industry+plan"
+   }
+  },
+  {
+   "id": "industry:transport:rail",
+   "name": "Rail industry",
+   "kind": "industry",
+   "era": "present",
+   "sector": "Transport & Logistics",
+   "definition": "Rail within Transport & Logistics: firms, workers, tools, standards and customers that make this industry run.",
+   "service": "Rail planner: workflow checklist, unit-cost calculator, guided fix via occupation services, agent spec generator, website-type starter.",
+   "links": {
+    "jobs": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/jobs/",
+    "agents": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/agents/",
+    "solver": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/?q=rail+industry+plan"
+   }
+  },
+  {
+   "id": "industry:transport:shipping",
+   "name": "Shipping industry",
+   "kind": "industry",
+   "era": "present",
+   "sector": "Transport & Logistics",
+   "definition": "Shipping within Transport & Logistics: firms, workers, tools, standards and customers that make this industry run.",
+   "service": "Shipping planner: workflow checklist, unit-cost calculator, guided fix via occupation services, agent spec generator, website-type starter.",
+   "links": {
+    "jobs": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/jobs/",
+    "agents": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/agents/",
+    "solver": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/?q=shipping+industry+plan"
+   }
+  },
+  {
+   "id": "industry:transport:aviation",
+   "name": "Aviation industry",
+   "kind": "industry",
+   "era": "present",
+   "sector": "Transport & Logistics",
+   "definition": "Aviation within Transport & Logistics: firms, workers, tools, standards and customers that make this industry run.",
+   "service": "Aviation planner: workflow checklist, unit-cost calculator, guided fix via occupation services, agent spec generator, website-type starter.",
+   "links": {
+    "jobs": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/jobs/",
+    "agents": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/agents/",
+    "solver": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/?q=aviation+industry+plan"
+   }
+  },
+  {
+   "id": "industry:transport:warehousing",
+   "name": "Warehousing industry",
+   "kind": "industry",
+   "era": "present",
+   "sector": "Transport & Logistics",
+   "definition": "Warehousing within Transport & Logistics: firms, workers, tools, standards and customers that make this industry run.",
+   "service": "Warehousing planner: workflow checklist, unit-cost calculator, guided fix via occupation services, agent spec generator, website-type starter.",
+   "links": {
+    "jobs": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/jobs/",
+    "agents": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/agents/",
+    "solver": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/?q=warehousing+industry+plan"
+   }
+  },
+  {
+   "id": "industry:transport:last-mile-delivery",
+   "name": "Last-Mile Delivery industry",
+   "kind": "industry",
+   "era": "present",
+   "sector": "Transport & Logistics",
+   "definition": "Last-Mile Delivery within Transport & Logistics: firms, workers, tools, standards and customers that make this industry run.",
+   "service": "Last-Mile Delivery planner: workflow checklist, unit-cost calculator, guided fix via occupation services, agent spec generator, website-type starter.",
+   "links": {
+    "jobs": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/jobs/",
+    "agents": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/agents/",
+    "solver": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/?q=last-mile+delivery+industry+plan"
+   }
+  },
+  {
+   "id": "industry:transport:public-transit",
+   "name": "Public Transit industry",
+   "kind": "industry",
+   "era": "present",
+   "sector": "Transport & Logistics",
+   "definition": "Public Transit within Transport & Logistics: firms, workers, tools, standards and customers that make this industry run.",
+   "service": "Public Transit planner: workflow checklist, unit-cost calculator, guided fix via occupation services, agent spec generator, website-type starter.",
+   "links": {
+    "jobs": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/jobs/",
+    "agents": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/agents/",
+    "solver": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/?q=public+transit+industry+plan"
+   }
+  },
+  {
+   "id": "industry:transport:ports",
+   "name": "Ports industry",
+   "kind": "industry",
+   "era": "present",
+   "sector": "Transport & Logistics",
+   "definition": "Ports within Transport & Logistics: firms, workers, tools, standards and customers that make this industry run.",
+   "service": "Ports planner: workflow checklist, unit-cost calculator, guided fix via occupation services, agent spec generator, website-type starter.",
+   "links": {
+    "jobs": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/jobs/",
+    "agents": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/agents/",
+    "solver": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/?q=ports+industry+plan"
+   }
+  },
+  {
+   "id": "sector:construction",
+   "name": "Construction & Real Estate",
+   "kind": "sector",
+   "era": "present",
+   "definition": "Building, maintaining and trading structures and land.",
+   "service": "Construction & Real Estate service desk: sector planner, cost/margin calculator, guided-fix routing to occupation services, speck maker for sector products, research brief generator.",
+   "industries": [
+    "residential building",
+    "commercial building",
+    "infrastructure",
+    "trades",
+    "architecture",
+    "property management",
+    "building materials",
+    "renovation"
+   ],
+   "links": {
+    "jobs": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/jobs/",
+    "agents": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/agents/",
+    "website_types": "https://justinahiggins614-cmyk.github.io/signature-anything-maker-2-0/website-types/",
+    "solver": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/?q=Construction+&+Real+Estate+sector+plan"
+   }
+  },
+  {
+   "id": "industry:construction:residential-building",
+   "name": "Residential Building industry",
+   "kind": "industry",
+   "era": "present",
+   "sector": "Construction & Real Estate",
+   "definition": "Residential Building within Construction & Real Estate: firms, workers, tools, standards and customers that make this industry run.",
+   "service": "Residential Building planner: workflow checklist, unit-cost calculator, guided fix via occupation services, agent spec generator, website-type starter.",
+   "links": {
+    "jobs": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/jobs/",
+    "agents": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/agents/",
+    "solver": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/?q=residential+building+industry+plan"
+   }
+  },
+  {
+   "id": "industry:construction:commercial-building",
+   "name": "Commercial Building industry",
+   "kind": "industry",
+   "era": "present",
+   "sector": "Construction & Real Estate",
+   "definition": "Commercial Building within Construction & Real Estate: firms, workers, tools, standards and customers that make this industry run.",
+   "service": "Commercial Building planner: workflow checklist, unit-cost calculator, guided fix via occupation services, agent spec generator, website-type starter.",
+   "links": {
+    "jobs": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/jobs/",
+    "agents": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/agents/",
+    "solver": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/?q=commercial+building+industry+plan"
+   }
+  },
+  {
+   "id": "industry:construction:infrastructure",
+   "name": "Infrastructure industry",
+   "kind": "industry",
+   "era": "present",
+   "sector": "Construction & Real Estate",
+   "definition": "Infrastructure within Construction & Real Estate: firms, workers, tools, standards and customers that make this industry run.",
+   "service": "Infrastructure planner: workflow checklist, unit-cost calculator, guided fix via occupation services, agent spec generator, website-type starter.",
+   "links": {
+    "jobs": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/jobs/",
+    "agents": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/agents/",
+    "solver": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/?q=infrastructure+industry+plan"
+   }
+  },
+  {
+   "id": "industry:construction:trades",
+   "name": "Trades industry",
+   "kind": "industry",
+   "era": "present",
+   "sector": "Construction & Real Estate",
+   "definition": "Trades within Construction & Real Estate: firms, workers, tools, standards and customers that make this industry run.",
+   "service": "Trades planner: workflow checklist, unit-cost calculator, guided fix via occupation services, agent spec generator, website-type starter.",
+   "links": {
+    "jobs": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/jobs/",
+    "agents": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/agents/",
+    "solver": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/?q=trades+industry+plan"
+   }
+  },
+  {
+   "id": "industry:construction:architecture",
+   "name": "Architecture industry",
+   "kind": "industry",
+   "era": "present",
+   "sector": "Construction & Real Estate",
+   "definition": "Architecture within Construction & Real Estate: firms, workers, tools, standards and customers that make this industry run.",
+   "service": "Architecture planner: workflow checklist, unit-cost calculator, guided fix via occupation services, agent spec generator, website-type starter.",
+   "links": {
+    "jobs": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/jobs/",
+    "agents": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/agents/",
+    "solver": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/?q=architecture+industry+plan"
+   }
+  },
+  {
+   "id": "industry:construction:property-management",
+   "name": "Property Management industry",
+   "kind": "industry",
+   "era": "present",
+   "sector": "Construction & Real Estate",
+   "definition": "Property Management within Construction & Real Estate: firms, workers, tools, standards and customers that make this industry run.",
+   "service": "Property Management planner: workflow checklist, unit-cost calculator, guided fix via occupation services, agent spec generator, website-type starter.",
+   "links": {
+    "jobs": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/jobs/",
+    "agents": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/agents/",
+    "solver": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/?q=property+management+industry+plan"
+   }
+  },
+  {
+   "id": "industry:construction:building-materials",
+   "name": "Building Materials industry",
+   "kind": "industry",
+   "era": "present",
+   "sector": "Construction & Real Estate",
+   "definition": "Building Materials within Construction & Real Estate: firms, workers, tools, standards and customers that make this industry run.",
+   "service": "Building Materials planner: workflow checklist, unit-cost calculator, guided fix via occupation services, agent spec generator, website-type starter.",
+   "links": {
+    "jobs": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/jobs/",
+    "agents": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/agents/",
+    "solver": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/?q=building+materials+industry+plan"
+   }
+  },
+  {
+   "id": "industry:construction:renovation",
+   "name": "Renovation industry",
+   "kind": "industry",
+   "era": "present",
+   "sector": "Construction & Real Estate",
+   "definition": "Renovation within Construction & Real Estate: firms, workers, tools, standards and customers that make this industry run.",
+   "service": "Renovation planner: workflow checklist, unit-cost calculator, guided fix via occupation services, agent spec generator, website-type starter.",
+   "links": {
+    "jobs": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/jobs/",
+    "agents": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/agents/",
+    "solver": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/?q=renovation+industry+plan"
+   }
+  },
+  {
+   "id": "sector:retail",
+   "name": "Retail & Commerce",
+   "kind": "sector",
+   "era": "present",
+   "definition": "Selling goods and services to end customers.",
+   "service": "Retail & Commerce service desk: sector planner, cost/margin calculator, guided-fix routing to occupation services, speck maker for sector products, research brief generator.",
+   "industries": [
+    "e-commerce",
+    "grocery",
+    "apparel",
+    "marketplaces",
+    "wholesale",
+    "restaurants",
+    "hospitality",
+    "consumer goods"
+   ],
+   "links": {
+    "jobs": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/jobs/",
+    "agents": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/agents/",
+    "website_types": "https://justinahiggins614-cmyk.github.io/signature-anything-maker-2-0/website-types/",
+    "solver": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/?q=Retail+&+Commerce+sector+plan"
+   }
+  },
+  {
+   "id": "industry:retail:e-commerce",
+   "name": "E-Commerce industry",
+   "kind": "industry",
+   "era": "present",
+   "sector": "Retail & Commerce",
+   "definition": "E-Commerce within Retail & Commerce: firms, workers, tools, standards and customers that make this industry run.",
+   "service": "E-Commerce planner: workflow checklist, unit-cost calculator, guided fix via occupation services, agent spec generator, website-type starter.",
+   "links": {
+    "jobs": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/jobs/",
+    "agents": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/agents/",
+    "solver": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/?q=e-commerce+industry+plan"
+   }
+  },
+  {
+   "id": "industry:retail:grocery",
+   "name": "Grocery industry",
+   "kind": "industry",
+   "era": "present",
+   "sector": "Retail & Commerce",
+   "definition": "Grocery within Retail & Commerce: firms, workers, tools, standards and customers that make this industry run.",
+   "service": "Grocery planner: workflow checklist, unit-cost calculator, guided fix via occupation services, agent spec generator, website-type starter.",
+   "links": {
+    "jobs": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/jobs/",
+    "agents": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/agents/",
+    "solver": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/?q=grocery+industry+plan"
+   }
+  },
+  {
+   "id": "industry:retail:apparel",
+   "name": "Apparel industry",
+   "kind": "industry",
+   "era": "present",
+   "sector": "Retail & Commerce",
+   "definition": "Apparel within Retail & Commerce: firms, workers, tools, standards and customers that make this industry run.",
+   "service": "Apparel planner: workflow checklist, unit-cost calculator, guided fix via occupation services, agent spec generator, website-type starter.",
+   "links": {
+    "jobs": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/jobs/",
+    "agents": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/agents/",
+    "solver": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/?q=apparel+industry+plan"
+   }
+  },
+  {
+   "id": "industry:retail:marketplaces",
+   "name": "Marketplaces industry",
+   "kind": "industry",
+   "era": "present",
+   "sector": "Retail & Commerce",
+   "definition": "Marketplaces within Retail & Commerce: firms, workers, tools, standards and customers that make this industry run.",
+   "service": "Marketplaces planner: workflow checklist, unit-cost calculator, guided fix via occupation services, agent spec generator, website-type starter.",
+   "links": {
+    "jobs": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/jobs/",
+    "agents": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/agents/",
+    "solver": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/?q=marketplaces+industry+plan"
+   }
+  },
+  {
+   "id": "industry:retail:wholesale",
+   "name": "Wholesale industry",
+   "kind": "industry",
+   "era": "present",
+   "sector": "Retail & Commerce",
+   "definition": "Wholesale within Retail & Commerce: firms, workers, tools, standards and customers that make this industry run.",
+   "service": "Wholesale planner: workflow checklist, unit-cost calculator, guided fix via occupation services, agent spec generator, website-type starter.",
+   "links": {
+    "jobs": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/jobs/",
+    "agents": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/agents/",
+    "solver": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/?q=wholesale+industry+plan"
+   }
+  },
+  {
+   "id": "industry:retail:restaurants",
+   "name": "Restaurants industry",
+   "kind": "industry",
+   "era": "present",
+   "sector": "Retail & Commerce",
+   "definition": "Restaurants within Retail & Commerce: firms, workers, tools, standards and customers that make this industry run.",
+   "service": "Restaurants planner: workflow checklist, unit-cost calculator, guided fix via occupation services, agent spec generator, website-type starter.",
+   "links": {
+    "jobs": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/jobs/",
+    "agents": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/agents/",
+    "solver": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/?q=restaurants+industry+plan"
+   }
+  },
+  {
+   "id": "industry:retail:hospitality",
+   "name": "Hospitality industry",
+   "kind": "industry",
+   "era": "present",
+   "sector": "Retail & Commerce",
+   "definition": "Hospitality within Retail & Commerce: firms, workers, tools, standards and customers that make this industry run.",
+   "service": "Hospitality planner: workflow checklist, unit-cost calculator, guided fix via occupation services, agent spec generator, website-type starter.",
+   "links": {
+    "jobs": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/jobs/",
+    "agents": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/agents/",
+    "solver": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/?q=hospitality+industry+plan"
+   }
+  },
+  {
+   "id": "industry:retail:consumer-goods",
+   "name": "Consumer Goods industry",
+   "kind": "industry",
+   "era": "present",
+   "sector": "Retail & Commerce",
+   "definition": "Consumer Goods within Retail & Commerce: firms, workers, tools, standards and customers that make this industry run.",
+   "service": "Consumer Goods planner: workflow checklist, unit-cost calculator, guided fix via occupation services, agent spec generator, website-type starter.",
+   "links": {
+    "jobs": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/jobs/",
+    "agents": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/agents/",
+    "solver": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/?q=consumer+goods+industry+plan"
+   }
+  },
+  {
+   "id": "sector:media",
+   "name": "Media & Entertainment",
+   "kind": "sector",
+   "era": "present",
+   "definition": "Creating and distributing content, news, games and art.",
+   "service": "Media & Entertainment service desk: sector planner, cost/margin calculator, guided-fix routing to occupation services, speck maker for sector products, research brief generator.",
+   "industries": [
+    "publishing",
+    "film & TV",
+    "music",
+    "games",
+    "news",
+    "social platforms",
+    "advertising",
+    "live events"
+   ],
+   "links": {
+    "jobs": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/jobs/",
+    "agents": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/agents/",
+    "website_types": "https://justinahiggins614-cmyk.github.io/signature-anything-maker-2-0/website-types/",
+    "solver": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/?q=Media+&+Entertainment+sector+plan"
+   }
+  },
+  {
+   "id": "industry:media:publishing",
+   "name": "Publishing industry",
+   "kind": "industry",
+   "era": "present",
+   "sector": "Media & Entertainment",
+   "definition": "Publishing within Media & Entertainment: firms, workers, tools, standards and customers that make this industry run.",
+   "service": "Publishing planner: workflow checklist, unit-cost calculator, guided fix via occupation services, agent spec generator, website-type starter.",
+   "links": {
+    "jobs": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/jobs/",
+    "agents": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/agents/",
+    "solver": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/?q=publishing+industry+plan"
+   }
+  },
+  {
+   "id": "industry:media:film-and-tv",
+   "name": "Film & Tv industry",
+   "kind": "industry",
+   "era": "present",
+   "sector": "Media & Entertainment",
+   "definition": "Film & Tv within Media & Entertainment: firms, workers, tools, standards and customers that make this industry run.",
+   "service": "Film & Tv planner: workflow checklist, unit-cost calculator, guided fix via occupation services, agent spec generator, website-type starter.",
+   "links": {
+    "jobs": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/jobs/",
+    "agents": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/agents/",
+    "solver": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/?q=film+&+TV+industry+plan"
+   }
+  },
+  {
+   "id": "industry:media:music",
+   "name": "Music industry",
+   "kind": "industry",
+   "era": "present",
+   "sector": "Media & Entertainment",
+   "definition": "Music within Media & Entertainment: firms, workers, tools, standards and customers that make this industry run.",
+   "service": "Music planner: workflow checklist, unit-cost calculator, guided fix via occupation services, agent spec generator, website-type starter.",
+   "links": {
+    "jobs": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/jobs/",
+    "agents": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/agents/",
+    "solver": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/?q=music+industry+plan"
+   }
+  },
+  {
+   "id": "industry:media:games",
+   "name": "Games industry",
+   "kind": "industry",
+   "era": "present",
+   "sector": "Media & Entertainment",
+   "definition": "Games within Media & Entertainment: firms, workers, tools, standards and customers that make this industry run.",
+   "service": "Games planner: workflow checklist, unit-cost calculator, guided fix via occupation services, agent spec generator, website-type starter.",
+   "links": {
+    "jobs": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/jobs/",
+    "agents": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/agents/",
+    "solver": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/?q=games+industry+plan"
+   }
+  },
+  {
+   "id": "industry:media:news",
+   "name": "News industry",
+   "kind": "industry",
+   "era": "present",
+   "sector": "Media & Entertainment",
+   "definition": "News within Media & Entertainment: firms, workers, tools, standards and customers that make this industry run.",
+   "service": "News planner: workflow checklist, unit-cost calculator, guided fix via occupation services, agent spec generator, website-type starter.",
+   "links": {
+    "jobs": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/jobs/",
+    "agents": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/agents/",
+    "solver": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/?q=news+industry+plan"
+   }
+  },
+  {
+   "id": "industry:media:social-platforms",
+   "name": "Social Platforms industry",
+   "kind": "industry",
+   "era": "present",
+   "sector": "Media & Entertainment",
+   "definition": "Social Platforms within Media & Entertainment: firms, workers, tools, standards and customers that make this industry run.",
+   "service": "Social Platforms planner: workflow checklist, unit-cost calculator, guided fix via occupation services, agent spec generator, website-type starter.",
+   "links": {
+    "jobs": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/jobs/",
+    "agents": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/agents/",
+    "solver": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/?q=social+platforms+industry+plan"
+   }
+  },
+  {
+   "id": "industry:media:advertising",
+   "name": "Advertising industry",
+   "kind": "industry",
+   "era": "present",
+   "sector": "Media & Entertainment",
+   "definition": "Advertising within Media & Entertainment: firms, workers, tools, standards and customers that make this industry run.",
+   "service": "Advertising planner: workflow checklist, unit-cost calculator, guided fix via occupation services, agent spec generator, website-type starter.",
+   "links": {
+    "jobs": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/jobs/",
+    "agents": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/agents/",
+    "solver": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/?q=advertising+industry+plan"
+   }
+  },
+  {
+   "id": "industry:media:live-events",
+   "name": "Live Events industry",
+   "kind": "industry",
+   "era": "present",
+   "sector": "Media & Entertainment",
+   "definition": "Live Events within Media & Entertainment: firms, workers, tools, standards and customers that make this industry run.",
+   "service": "Live Events planner: workflow checklist, unit-cost calculator, guided fix via occupation services, agent spec generator, website-type starter.",
+   "links": {
+    "jobs": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/jobs/",
+    "agents": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/agents/",
+    "solver": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/?q=live+events+industry+plan"
+   }
+  },
+  {
+   "id": "sector:education",
+   "name": "Education",
+   "kind": "sector",
+   "era": "present",
+   "definition": "Teaching, training and credentialing at every level.",
+   "service": "Education service desk: sector planner, cost/margin calculator, guided-fix routing to occupation services, speck maker for sector products, research brief generator.",
+   "industries": [
+    "primary & secondary",
+    "higher education",
+    "vocational training",
+    "online learning",
+    "tutoring",
+    "libraries",
+    "research universities",
+    "early childhood"
+   ],
+   "links": {
+    "jobs": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/jobs/",
+    "agents": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/agents/",
+    "website_types": "https://justinahiggins614-cmyk.github.io/signature-anything-maker-2-0/website-types/",
+    "solver": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/?q=Education+sector+plan"
+   }
+  },
+  {
+   "id": "industry:education:primary-and-secondary",
+   "name": "Primary & Secondary industry",
+   "kind": "industry",
+   "era": "present",
+   "sector": "Education",
+   "definition": "Primary & Secondary within Education: firms, workers, tools, standards and customers that make this industry run.",
+   "service": "Primary & Secondary planner: workflow checklist, unit-cost calculator, guided fix via occupation services, agent spec generator, website-type starter.",
+   "links": {
+    "jobs": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/jobs/",
+    "agents": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/agents/",
+    "solver": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/?q=primary+&+secondary+industry+plan"
+   }
+  },
+  {
+   "id": "industry:education:higher-education",
+   "name": "Higher Education industry",
+   "kind": "industry",
+   "era": "present",
+   "sector": "Education",
+   "definition": "Higher Education within Education: firms, workers, tools, standards and customers that make this industry run.",
+   "service": "Higher Education planner: workflow checklist, unit-cost calculator, guided fix via occupation services, agent spec generator, website-type starter.",
+   "links": {
+    "jobs": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/jobs/",
+    "agents": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/agents/",
+    "solver": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/?q=higher+education+industry+plan"
+   }
+  },
+  {
+   "id": "industry:education:vocational-training",
+   "name": "Vocational Training industry",
+   "kind": "industry",
+   "era": "present",
+   "sector": "Education",
+   "definition": "Vocational Training within Education: firms, workers, tools, standards and customers that make this industry run.",
+   "service": "Vocational Training planner: workflow checklist, unit-cost calculator, guided fix via occupation services, agent spec generator, website-type starter.",
+   "links": {
+    "jobs": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/jobs/",
+    "agents": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/agents/",
+    "solver": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/?q=vocational+training+industry+plan"
+   }
+  },
+  {
+   "id": "industry:education:online-learning",
+   "name": "Online Learning industry",
+   "kind": "industry",
+   "era": "present",
+   "sector": "Education",
+   "definition": "Online Learning within Education: firms, workers, tools, standards and customers that make this industry run.",
+   "service": "Online Learning planner: workflow checklist, unit-cost calculator, guided fix via occupation services, agent spec generator, website-type starter.",
+   "links": {
+    "jobs": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/jobs/",
+    "agents": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/agents/",
+    "solver": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/?q=online+learning+industry+plan"
+   }
+  },
+  {
+   "id": "industry:education:tutoring",
+   "name": "Tutoring industry",
+   "kind": "industry",
+   "era": "present",
+   "sector": "Education",
+   "definition": "Tutoring within Education: firms, workers, tools, standards and customers that make this industry run.",
+   "service": "Tutoring planner: workflow checklist, unit-cost calculator, guided fix via occupation services, agent spec generator, website-type starter.",
+   "links": {
+    "jobs": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/jobs/",
+    "agents": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/agents/",
+    "solver": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/?q=tutoring+industry+plan"
+   }
+  },
+  {
+   "id": "industry:education:libraries",
+   "name": "Libraries industry",
+   "kind": "industry",
+   "era": "present",
+   "sector": "Education",
+   "definition": "Libraries within Education: firms, workers, tools, standards and customers that make this industry run.",
+   "service": "Libraries planner: workflow checklist, unit-cost calculator, guided fix via occupation services, agent spec generator, website-type starter.",
+   "links": {
+    "jobs": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/jobs/",
+    "agents": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/agents/",
+    "solver": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/?q=libraries+industry+plan"
+   }
+  },
+  {
+   "id": "industry:education:research-universities",
+   "name": "Research Universities industry",
+   "kind": "industry",
+   "era": "present",
+   "sector": "Education",
+   "definition": "Research Universities within Education: firms, workers, tools, standards and customers that make this industry run.",
+   "service": "Research Universities planner: workflow checklist, unit-cost calculator, guided fix via occupation services, agent spec generator, website-type starter.",
+   "links": {
+    "jobs": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/jobs/",
+    "agents": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/agents/",
+    "solver": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/?q=research+universities+industry+plan"
+   }
+  },
+  {
+   "id": "industry:education:early-childhood",
+   "name": "Early Childhood industry",
+   "kind": "industry",
+   "era": "present",
+   "sector": "Education",
+   "definition": "Early Childhood within Education: firms, workers, tools, standards and customers that make this industry run.",
+   "service": "Early Childhood planner: workflow checklist, unit-cost calculator, guided fix via occupation services, agent spec generator, website-type starter.",
+   "links": {
+    "jobs": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/jobs/",
+    "agents": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/agents/",
+    "solver": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/?q=early+childhood+industry+plan"
+   }
+  },
+  {
+   "id": "sector:government",
+   "name": "Government & Public Services",
+   "kind": "sector",
+   "era": "present",
+   "definition": "Public administration, law, safety and civic services.",
+   "service": "Government & Public Services service desk: sector planner, cost/margin calculator, guided-fix routing to occupation services, speck maker for sector products, research brief generator.",
+   "industries": [
+    "local government",
+    "national government",
+    "courts & legal",
+    "public safety",
+    "defense (civilian oversight)",
+    "social services",
+    "taxation",
+    "elections"
+   ],
+   "links": {
+    "jobs": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/jobs/",
+    "agents": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/agents/",
+    "website_types": "https://justinahiggins614-cmyk.github.io/signature-anything-maker-2-0/website-types/",
+    "solver": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/?q=Government+&+Public+Services+sector+plan"
+   }
+  },
+  {
+   "id": "industry:government:local-government",
+   "name": "Local Government industry",
+   "kind": "industry",
+   "era": "present",
+   "sector": "Government & Public Services",
+   "definition": "Local Government within Government & Public Services: firms, workers, tools, standards and customers that make this industry run.",
+   "service": "Local Government planner: workflow checklist, unit-cost calculator, guided fix via occupation services, agent spec generator, website-type starter.",
+   "links": {
+    "jobs": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/jobs/",
+    "agents": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/agents/",
+    "solver": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/?q=local+government+industry+plan"
+   }
+  },
+  {
+   "id": "industry:government:national-government",
+   "name": "National Government industry",
+   "kind": "industry",
+   "era": "present",
+   "sector": "Government & Public Services",
+   "definition": "National Government within Government & Public Services: firms, workers, tools, standards and customers that make this industry run.",
+   "service": "National Government planner: workflow checklist, unit-cost calculator, guided fix via occupation services, agent spec generator, website-type starter.",
+   "links": {
+    "jobs": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/jobs/",
+    "agents": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/agents/",
+    "solver": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/?q=national+government+industry+plan"
+   }
+  },
+  {
+   "id": "industry:government:courts-and-legal",
+   "name": "Courts & Legal industry",
+   "kind": "industry",
+   "era": "present",
+   "sector": "Government & Public Services",
+   "definition": "Courts & Legal within Government & Public Services: firms, workers, tools, standards and customers that make this industry run.",
+   "service": "Courts & Legal planner: workflow checklist, unit-cost calculator, guided fix via occupation services, agent spec generator, website-type starter.",
+   "links": {
+    "jobs": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/jobs/",
+    "agents": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/agents/",
+    "solver": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/?q=courts+&+legal+industry+plan"
+   }
+  },
+  {
+   "id": "industry:government:public-safety",
+   "name": "Public Safety industry",
+   "kind": "industry",
+   "era": "present",
+   "sector": "Government & Public Services",
+   "definition": "Public Safety within Government & Public Services: firms, workers, tools, standards and customers that make this industry run.",
+   "service": "Public Safety planner: workflow checklist, unit-cost calculator, guided fix via occupation services, agent spec generator, website-type starter.",
+   "links": {
+    "jobs": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/jobs/",
+    "agents": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/agents/",
+    "solver": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/?q=public+safety+industry+plan"
+   }
+  },
+  {
+   "id": "industry:government:defense-(civilian-oversight)",
+   "name": "Defense (Civilian Oversight) industry",
+   "kind": "industry",
+   "era": "present",
+   "sector": "Government & Public Services",
+   "definition": "Defense (Civilian Oversight) within Government & Public Services: firms, workers, tools, standards and customers that make this industry run.",
+   "service": "Defense (Civilian Oversight) planner: workflow checklist, unit-cost calculator, guided fix via occupation services, agent spec generator, website-type starter.",
+   "links": {
+    "jobs": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/jobs/",
+    "agents": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/agents/",
+    "solver": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/?q=defense+(civilian+oversight)+industry+plan"
+   }
+  },
+  {
+   "id": "industry:government:social-services",
+   "name": "Social Services industry",
+   "kind": "industry",
+   "era": "present",
+   "sector": "Government & Public Services",
+   "definition": "Social Services within Government & Public Services: firms, workers, tools, standards and customers that make this industry run.",
+   "service": "Social Services planner: workflow checklist, unit-cost calculator, guided fix via occupation services, agent spec generator, website-type starter.",
+   "links": {
+    "jobs": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/jobs/",
+    "agents": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/agents/",
+    "solver": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/?q=social+services+industry+plan"
+   }
+  },
+  {
+   "id": "industry:government:taxation",
+   "name": "Taxation industry",
+   "kind": "industry",
+   "era": "present",
+   "sector": "Government & Public Services",
+   "definition": "Taxation within Government & Public Services: firms, workers, tools, standards and customers that make this industry run.",
+   "service": "Taxation planner: workflow checklist, unit-cost calculator, guided fix via occupation services, agent spec generator, website-type starter.",
+   "links": {
+    "jobs": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/jobs/",
+    "agents": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/agents/",
+    "solver": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/?q=taxation+industry+plan"
+   }
+  },
+  {
+   "id": "industry:government:elections",
+   "name": "Elections industry",
+   "kind": "industry",
+   "era": "present",
+   "sector": "Government & Public Services",
+   "definition": "Elections within Government & Public Services: firms, workers, tools, standards and customers that make this industry run.",
+   "service": "Elections planner: workflow checklist, unit-cost calculator, guided fix via occupation services, agent spec generator, website-type starter.",
+   "links": {
+    "jobs": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/jobs/",
+    "agents": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/agents/",
+    "solver": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/?q=elections+industry+plan"
+   }
+  },
+  {
+   "id": "sector:space",
+   "name": "Space & Frontier",
+   "kind": "sector",
+   "era": "present",
+   "definition": "Launch, satellites, exploration and off-world industry.",
+   "service": "Space & Frontier service desk: sector planner, cost/margin calculator, guided-fix routing to occupation services, speck maker for sector products, research brief generator.",
+   "industries": [
+    "launch services",
+    "satellites",
+    "space stations",
+    "planetary science",
+    "space manufacturing",
+    "ground systems",
+    "space tourism",
+    "deep-space probes"
+   ],
+   "links": {
+    "jobs": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/jobs/",
+    "agents": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/agents/",
+    "website_types": "https://justinahiggins614-cmyk.github.io/signature-anything-maker-2-0/website-types/",
+    "solver": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/?q=Space+&+Frontier+sector+plan"
+   }
+  },
+  {
+   "id": "industry:space:launch-services",
+   "name": "Launch Services industry",
+   "kind": "industry",
+   "era": "present",
+   "sector": "Space & Frontier",
+   "definition": "Launch Services within Space & Frontier: firms, workers, tools, standards and customers that make this industry run.",
+   "service": "Launch Services planner: workflow checklist, unit-cost calculator, guided fix via occupation services, agent spec generator, website-type starter.",
+   "links": {
+    "jobs": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/jobs/",
+    "agents": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/agents/",
+    "solver": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/?q=launch+services+industry+plan"
+   }
+  },
+  {
+   "id": "industry:space:satellites",
+   "name": "Satellites industry",
+   "kind": "industry",
+   "era": "present",
+   "sector": "Space & Frontier",
+   "definition": "Satellites within Space & Frontier: firms, workers, tools, standards and customers that make this industry run.",
+   "service": "Satellites planner: workflow checklist, unit-cost calculator, guided fix via occupation services, agent spec generator, website-type starter.",
+   "links": {
+    "jobs": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/jobs/",
+    "agents": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/agents/",
+    "solver": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/?q=satellites+industry+plan"
+   }
+  },
+  {
+   "id": "industry:space:space-stations",
+   "name": "Space Stations industry",
+   "kind": "industry",
+   "era": "present",
+   "sector": "Space & Frontier",
+   "definition": "Space Stations within Space & Frontier: firms, workers, tools, standards and customers that make this industry run.",
+   "service": "Space Stations planner: workflow checklist, unit-cost calculator, guided fix via occupation services, agent spec generator, website-type starter.",
+   "links": {
+    "jobs": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/jobs/",
+    "agents": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/agents/",
+    "solver": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/?q=space+stations+industry+plan"
+   }
+  },
+  {
+   "id": "industry:space:planetary-science",
+   "name": "Planetary Science industry",
+   "kind": "industry",
+   "era": "present",
+   "sector": "Space & Frontier",
+   "definition": "Planetary Science within Space & Frontier: firms, workers, tools, standards and customers that make this industry run.",
+   "service": "Planetary Science planner: workflow checklist, unit-cost calculator, guided fix via occupation services, agent spec generator, website-type starter.",
+   "links": {
+    "jobs": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/jobs/",
+    "agents": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/agents/",
+    "solver": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/?q=planetary+science+industry+plan"
+   }
+  },
+  {
+   "id": "industry:space:space-manufacturing",
+   "name": "Space Manufacturing industry",
+   "kind": "industry",
+   "era": "present",
+   "sector": "Space & Frontier",
+   "definition": "Space Manufacturing within Space & Frontier: firms, workers, tools, standards and customers that make this industry run.",
+   "service": "Space Manufacturing planner: workflow checklist, unit-cost calculator, guided fix via occupation services, agent spec generator, website-type starter.",
+   "links": {
+    "jobs": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/jobs/",
+    "agents": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/agents/",
+    "solver": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/?q=space+manufacturing+industry+plan"
+   }
+  },
+  {
+   "id": "industry:space:ground-systems",
+   "name": "Ground Systems industry",
+   "kind": "industry",
+   "era": "present",
+   "sector": "Space & Frontier",
+   "definition": "Ground Systems within Space & Frontier: firms, workers, tools, standards and customers that make this industry run.",
+   "service": "Ground Systems planner: workflow checklist, unit-cost calculator, guided fix via occupation services, agent spec generator, website-type starter.",
+   "links": {
+    "jobs": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/jobs/",
+    "agents": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/agents/",
+    "solver": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/?q=ground+systems+industry+plan"
+   }
+  },
+  {
+   "id": "industry:space:space-tourism",
+   "name": "Space Tourism industry",
+   "kind": "industry",
+   "era": "present",
+   "sector": "Space & Frontier",
+   "definition": "Space Tourism within Space & Frontier: firms, workers, tools, standards and customers that make this industry run.",
+   "service": "Space Tourism planner: workflow checklist, unit-cost calculator, guided fix via occupation services, agent spec generator, website-type starter.",
+   "links": {
+    "jobs": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/jobs/",
+    "agents": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/agents/",
+    "solver": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/?q=space+tourism+industry+plan"
+   }
+  },
+  {
+   "id": "industry:space:deep-space-probes",
+   "name": "Deep-Space Probes industry",
+   "kind": "industry",
+   "era": "present",
+   "sector": "Space & Frontier",
+   "definition": "Deep-Space Probes within Space & Frontier: firms, workers, tools, standards and customers that make this industry run.",
+   "service": "Deep-Space Probes planner: workflow checklist, unit-cost calculator, guided fix via occupation services, agent spec generator, website-type starter.",
+   "links": {
+    "jobs": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/jobs/",
+    "agents": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/agents/",
+    "solver": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/?q=deep-space+probes+industry+plan"
+   }
+  },
+  {
+   "id": "sector:environment",
+   "name": "Environment & Climate",
+   "kind": "sector",
+   "era": "present",
+   "definition": "Protecting ecosystems and adapting to a changing climate.",
+   "service": "Environment & Climate service desk: sector planner, cost/margin calculator, guided-fix routing to occupation services, speck maker for sector products, research brief generator.",
+   "industries": [
+    "conservation",
+    "recycling & waste",
+    "carbon management",
+    "water treatment",
+    "climate adaptation",
+    "environmental monitoring",
+    "restoration",
+    "clean tech"
+   ],
+   "links": {
+    "jobs": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/jobs/",
+    "agents": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/agents/",
+    "website_types": "https://justinahiggins614-cmyk.github.io/signature-anything-maker-2-0/website-types/",
+    "solver": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/?q=Environment+&+Climate+sector+plan"
+   }
+  },
+  {
+   "id": "industry:environment:conservation",
+   "name": "Conservation industry",
+   "kind": "industry",
+   "era": "present",
+   "sector": "Environment & Climate",
+   "definition": "Conservation within Environment & Climate: firms, workers, tools, standards and customers that make this industry run.",
+   "service": "Conservation planner: workflow checklist, unit-cost calculator, guided fix via occupation services, agent spec generator, website-type starter.",
+   "links": {
+    "jobs": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/jobs/",
+    "agents": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/agents/",
+    "solver": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/?q=conservation+industry+plan"
+   }
+  },
+  {
+   "id": "industry:environment:recycling-and-waste",
+   "name": "Recycling & Waste industry",
+   "kind": "industry",
+   "era": "present",
+   "sector": "Environment & Climate",
+   "definition": "Recycling & Waste within Environment & Climate: firms, workers, tools, standards and customers that make this industry run.",
+   "service": "Recycling & Waste planner: workflow checklist, unit-cost calculator, guided fix via occupation services, agent spec generator, website-type starter.",
+   "links": {
+    "jobs": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/jobs/",
+    "agents": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/agents/",
+    "solver": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/?q=recycling+&+waste+industry+plan"
+   }
+  },
+  {
+   "id": "industry:environment:carbon-management",
+   "name": "Carbon Management industry",
+   "kind": "industry",
+   "era": "present",
+   "sector": "Environment & Climate",
+   "definition": "Carbon Management within Environment & Climate: firms, workers, tools, standards and customers that make this industry run.",
+   "service": "Carbon Management planner: workflow checklist, unit-cost calculator, guided fix via occupation services, agent spec generator, website-type starter.",
+   "links": {
+    "jobs": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/jobs/",
+    "agents": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/agents/",
+    "solver": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/?q=carbon+management+industry+plan"
+   }
+  },
+  {
+   "id": "industry:environment:water-treatment",
+   "name": "Water Treatment industry",
+   "kind": "industry",
+   "era": "present",
+   "sector": "Environment & Climate",
+   "definition": "Water Treatment within Environment & Climate: firms, workers, tools, standards and customers that make this industry run.",
+   "service": "Water Treatment planner: workflow checklist, unit-cost calculator, guided fix via occupation services, agent spec generator, website-type starter.",
+   "links": {
+    "jobs": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/jobs/",
+    "agents": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/agents/",
+    "solver": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/?q=water+treatment+industry+plan"
+   }
+  },
+  {
+   "id": "industry:environment:climate-adaptation",
+   "name": "Climate Adaptation industry",
+   "kind": "industry",
+   "era": "present",
+   "sector": "Environment & Climate",
+   "definition": "Climate Adaptation within Environment & Climate: firms, workers, tools, standards and customers that make this industry run.",
+   "service": "Climate Adaptation planner: workflow checklist, unit-cost calculator, guided fix via occupation services, agent spec generator, website-type starter.",
+   "links": {
+    "jobs": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/jobs/",
+    "agents": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/agents/",
+    "solver": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/?q=climate+adaptation+industry+plan"
+   }
+  },
+  {
+   "id": "industry:environment:environmental-monitoring",
+   "name": "Environmental Monitoring industry",
+   "kind": "industry",
+   "era": "present",
+   "sector": "Environment & Climate",
+   "definition": "Environmental Monitoring within Environment & Climate: firms, workers, tools, standards and customers that make this industry run.",
+   "service": "Environmental Monitoring planner: workflow checklist, unit-cost calculator, guided fix via occupation services, agent spec generator, website-type starter.",
+   "links": {
+    "jobs": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/jobs/",
+    "agents": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/agents/",
+    "solver": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/?q=environmental+monitoring+industry+plan"
+   }
+  },
+  {
+   "id": "industry:environment:restoration",
+   "name": "Restoration industry",
+   "kind": "industry",
+   "era": "present",
+   "sector": "Environment & Climate",
+   "definition": "Restoration within Environment & Climate: firms, workers, tools, standards and customers that make this industry run.",
+   "service": "Restoration planner: workflow checklist, unit-cost calculator, guided fix via occupation services, agent spec generator, website-type starter.",
+   "links": {
+    "jobs": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/jobs/",
+    "agents": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/agents/",
+    "solver": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/?q=restoration+industry+plan"
+   }
+  },
+  {
+   "id": "industry:environment:clean-tech",
+   "name": "Clean Tech industry",
+   "kind": "industry",
+   "era": "present",
+   "sector": "Environment & Climate",
+   "definition": "Clean Tech within Environment & Climate: firms, workers, tools, standards and customers that make this industry run.",
+   "service": "Clean Tech planner: workflow checklist, unit-cost calculator, guided fix via occupation services, agent spec generator, website-type starter.",
+   "links": {
+    "jobs": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/jobs/",
+    "agents": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/agents/",
+    "solver": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/?q=clean+tech+industry+plan"
+   }
+  },
+  {
+   "id": "sector:mining",
+   "name": "Mining & Materials",
+   "kind": "sector",
+   "era": "present",
+   "definition": "Extracting and refining minerals, metals and materials.",
+   "service": "Mining & Materials service desk: sector planner, cost/margin calculator, guided-fix routing to occupation services, speck maker for sector products, research brief generator.",
+   "industries": [
+    "metals",
+    "critical minerals",
+    "aggregates",
+    "recycling metals",
+    "materials science",
+    "quarrying",
+    "refining",
+    "geology services"
+   ],
+   "links": {
+    "jobs": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/jobs/",
+    "agents": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/agents/",
+    "website_types": "https://justinahiggins614-cmyk.github.io/signature-anything-maker-2-0/website-types/",
+    "solver": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/?q=Mining+&+Materials+sector+plan"
+   }
+  },
+  {
+   "id": "industry:mining:metals",
+   "name": "Metals industry",
+   "kind": "industry",
+   "era": "present",
+   "sector": "Mining & Materials",
+   "definition": "Metals within Mining & Materials: firms, workers, tools, standards and customers that make this industry run.",
+   "service": "Metals planner: workflow checklist, unit-cost calculator, guided fix via occupation services, agent spec generator, website-type starter.",
+   "links": {
+    "jobs": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/jobs/",
+    "agents": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/agents/",
+    "solver": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/?q=metals+industry+plan"
+   }
+  },
+  {
+   "id": "industry:mining:critical-minerals",
+   "name": "Critical Minerals industry",
+   "kind": "industry",
+   "era": "present",
+   "sector": "Mining & Materials",
+   "definition": "Critical Minerals within Mining & Materials: firms, workers, tools, standards and customers that make this industry run.",
+   "service": "Critical Minerals planner: workflow checklist, unit-cost calculator, guided fix via occupation services, agent spec generator, website-type starter.",
+   "links": {
+    "jobs": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/jobs/",
+    "agents": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/agents/",
+    "solver": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/?q=critical+minerals+industry+plan"
+   }
+  },
+  {
+   "id": "industry:mining:aggregates",
+   "name": "Aggregates industry",
+   "kind": "industry",
+   "era": "present",
+   "sector": "Mining & Materials",
+   "definition": "Aggregates within Mining & Materials: firms, workers, tools, standards and customers that make this industry run.",
+   "service": "Aggregates planner: workflow checklist, unit-cost calculator, guided fix via occupation services, agent spec generator, website-type starter.",
+   "links": {
+    "jobs": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/jobs/",
+    "agents": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/agents/",
+    "solver": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/?q=aggregates+industry+plan"
+   }
+  },
+  {
+   "id": "industry:mining:recycling-metals",
+   "name": "Recycling Metals industry",
+   "kind": "industry",
+   "era": "present",
+   "sector": "Mining & Materials",
+   "definition": "Recycling Metals within Mining & Materials: firms, workers, tools, standards and customers that make this industry run.",
+   "service": "Recycling Metals planner: workflow checklist, unit-cost calculator, guided fix via occupation services, agent spec generator, website-type starter.",
+   "links": {
+    "jobs": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/jobs/",
+    "agents": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/agents/",
+    "solver": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/?q=recycling+metals+industry+plan"
+   }
+  },
+  {
+   "id": "industry:mining:materials-science",
+   "name": "Materials Science industry",
+   "kind": "industry",
+   "era": "present",
+   "sector": "Mining & Materials",
+   "definition": "Materials Science within Mining & Materials: firms, workers, tools, standards and customers that make this industry run.",
+   "service": "Materials Science planner: workflow checklist, unit-cost calculator, guided fix via occupation services, agent spec generator, website-type starter.",
+   "links": {
+    "jobs": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/jobs/",
+    "agents": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/agents/",
+    "solver": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/?q=materials+science+industry+plan"
+   }
+  },
+  {
+   "id": "industry:mining:quarrying",
+   "name": "Quarrying industry",
+   "kind": "industry",
+   "era": "present",
+   "sector": "Mining & Materials",
+   "definition": "Quarrying within Mining & Materials: firms, workers, tools, standards and customers that make this industry run.",
+   "service": "Quarrying planner: workflow checklist, unit-cost calculator, guided fix via occupation services, agent spec generator, website-type starter.",
+   "links": {
+    "jobs": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/jobs/",
+    "agents": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/agents/",
+    "solver": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/?q=quarrying+industry+plan"
+   }
+  },
+  {
+   "id": "industry:mining:refining",
+   "name": "Refining industry",
+   "kind": "industry",
+   "era": "present",
+   "sector": "Mining & Materials",
+   "definition": "Refining within Mining & Materials: firms, workers, tools, standards and customers that make this industry run.",
+   "service": "Refining planner: workflow checklist, unit-cost calculator, guided fix via occupation services, agent spec generator, website-type starter.",
+   "links": {
+    "jobs": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/jobs/",
+    "agents": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/agents/",
+    "solver": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/?q=refining+industry+plan"
+   }
+  },
+  {
+   "id": "industry:mining:geology-services",
+   "name": "Geology Services industry",
+   "kind": "industry",
+   "era": "present",
+   "sector": "Mining & Materials",
+   "definition": "Geology Services within Mining & Materials: firms, workers, tools, standards and customers that make this industry run.",
+   "service": "Geology Services planner: workflow checklist, unit-cost calculator, guided fix via occupation services, agent spec generator, website-type starter.",
+   "links": {
+    "jobs": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/jobs/",
+    "agents": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/agents/",
+    "solver": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/?q=geology+services+industry+plan"
+   }
+  },
+  {
+   "id": "sector:professional",
+   "name": "Professional Services",
+   "kind": "sector",
+   "era": "present",
+   "definition": "Expert services: legal, consulting, engineering, design.",
+   "service": "Professional Services service desk: sector planner, cost/margin calculator, guided-fix routing to occupation services, speck maker for sector products, research brief generator.",
+   "industries": [
+    "law firms",
+    "consulting",
+    "engineering services",
+    "design studios",
+    "marketing agencies",
+    "HR services",
+    "translation",
+    "security services"
+   ],
+   "links": {
+    "jobs": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/jobs/",
+    "agents": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/agents/",
+    "website_types": "https://justinahiggins614-cmyk.github.io/signature-anything-maker-2-0/website-types/",
+    "solver": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/?q=Professional+Services+sector+plan"
+   }
+  },
+  {
+   "id": "industry:professional:law-firms",
+   "name": "Law Firms industry",
+   "kind": "industry",
+   "era": "present",
+   "sector": "Professional Services",
+   "definition": "Law Firms within Professional Services: firms, workers, tools, standards and customers that make this industry run.",
+   "service": "Law Firms planner: workflow checklist, unit-cost calculator, guided fix via occupation services, agent spec generator, website-type starter.",
+   "links": {
+    "jobs": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/jobs/",
+    "agents": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/agents/",
+    "solver": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/?q=law+firms+industry+plan"
+   }
+  },
+  {
+   "id": "industry:professional:consulting",
+   "name": "Consulting industry",
+   "kind": "industry",
+   "era": "present",
+   "sector": "Professional Services",
+   "definition": "Consulting within Professional Services: firms, workers, tools, standards and customers that make this industry run.",
+   "service": "Consulting planner: workflow checklist, unit-cost calculator, guided fix via occupation services, agent spec generator, website-type starter.",
+   "links": {
+    "jobs": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/jobs/",
+    "agents": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/agents/",
+    "solver": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/?q=consulting+industry+plan"
+   }
+  },
+  {
+   "id": "industry:professional:engineering-services",
+   "name": "Engineering Services industry",
+   "kind": "industry",
+   "era": "present",
+   "sector": "Professional Services",
+   "definition": "Engineering Services within Professional Services: firms, workers, tools, standards and customers that make this industry run.",
+   "service": "Engineering Services planner: workflow checklist, unit-cost calculator, guided fix via occupation services, agent spec generator, website-type starter.",
+   "links": {
+    "jobs": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/jobs/",
+    "agents": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/agents/",
+    "solver": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/?q=engineering+services+industry+plan"
+   }
+  },
+  {
+   "id": "industry:professional:design-studios",
+   "name": "Design Studios industry",
+   "kind": "industry",
+   "era": "present",
+   "sector": "Professional Services",
+   "definition": "Design Studios within Professional Services: firms, workers, tools, standards and customers that make this industry run.",
+   "service": "Design Studios planner: workflow checklist, unit-cost calculator, guided fix via occupation services, agent spec generator, website-type starter.",
+   "links": {
+    "jobs": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/jobs/",
+    "agents": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/agents/",
+    "solver": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/?q=design+studios+industry+plan"
+   }
+  },
+  {
+   "id": "industry:professional:marketing-agencies",
+   "name": "Marketing Agencies industry",
+   "kind": "industry",
+   "era": "present",
+   "sector": "Professional Services",
+   "definition": "Marketing Agencies within Professional Services: firms, workers, tools, standards and customers that make this industry run.",
+   "service": "Marketing Agencies planner: workflow checklist, unit-cost calculator, guided fix via occupation services, agent spec generator, website-type starter.",
+   "links": {
+    "jobs": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/jobs/",
+    "agents": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/agents/",
+    "solver": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/?q=marketing+agencies+industry+plan"
+   }
+  },
+  {
+   "id": "industry:professional:hr-services",
+   "name": "Hr Services industry",
+   "kind": "industry",
+   "era": "present",
+   "sector": "Professional Services",
+   "definition": "Hr Services within Professional Services: firms, workers, tools, standards and customers that make this industry run.",
+   "service": "Hr Services planner: workflow checklist, unit-cost calculator, guided fix via occupation services, agent spec generator, website-type starter.",
+   "links": {
+    "jobs": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/jobs/",
+    "agents": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/agents/",
+    "solver": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/?q=HR+services+industry+plan"
+   }
+  },
+  {
+   "id": "industry:professional:translation",
+   "name": "Translation industry",
+   "kind": "industry",
+   "era": "present",
+   "sector": "Professional Services",
+   "definition": "Translation within Professional Services: firms, workers, tools, standards and customers that make this industry run.",
+   "service": "Translation planner: workflow checklist, unit-cost calculator, guided fix via occupation services, agent spec generator, website-type starter.",
+   "links": {
+    "jobs": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/jobs/",
+    "agents": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/agents/",
+    "solver": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/?q=translation+industry+plan"
+   }
+  },
+  {
+   "id": "industry:professional:security-services",
+   "name": "Security Services industry",
+   "kind": "industry",
+   "era": "present",
+   "sector": "Professional Services",
+   "definition": "Security Services within Professional Services: firms, workers, tools, standards and customers that make this industry run.",
+   "service": "Security Services planner: workflow checklist, unit-cost calculator, guided fix via occupation services, agent spec generator, website-type starter.",
+   "links": {
+    "jobs": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/jobs/",
+    "agents": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/agents/",
+    "solver": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/?q=security+services+industry+plan"
+   }
+  },
+  {
+   "id": "sector:personal",
+   "name": "Personal & Household Services",
+   "kind": "sector",
+   "era": "present",
+   "definition": "Services for homes and daily life.",
+   "service": "Personal & Household Services service desk: sector planner, cost/margin calculator, guided-fix routing to occupation services, speck maker for sector products, research brief generator.",
+   "industries": [
+    "home repair",
+    "cleaning",
+    "childcare",
+    "elder care",
+    "personal fitness",
+    "beauty",
+    "pet services",
+    "moving"
+   ],
+   "links": {
+    "jobs": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/jobs/",
+    "agents": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/agents/",
+    "website_types": "https://justinahiggins614-cmyk.github.io/signature-anything-maker-2-0/website-types/",
+    "solver": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/?q=Personal+&+Household+Services+sector+plan"
+   }
+  },
+  {
+   "id": "industry:personal:home-repair",
+   "name": "Home Repair industry",
+   "kind": "industry",
+   "era": "present",
+   "sector": "Personal & Household Services",
+   "definition": "Home Repair within Personal & Household Services: firms, workers, tools, standards and customers that make this industry run.",
+   "service": "Home Repair planner: workflow checklist, unit-cost calculator, guided fix via occupation services, agent spec generator, website-type starter.",
+   "links": {
+    "jobs": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/jobs/",
+    "agents": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/agents/",
+    "solver": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/?q=home+repair+industry+plan"
+   }
+  },
+  {
+   "id": "industry:personal:cleaning",
+   "name": "Cleaning industry",
+   "kind": "industry",
+   "era": "present",
+   "sector": "Personal & Household Services",
+   "definition": "Cleaning within Personal & Household Services: firms, workers, tools, standards and customers that make this industry run.",
+   "service": "Cleaning planner: workflow checklist, unit-cost calculator, guided fix via occupation services, agent spec generator, website-type starter.",
+   "links": {
+    "jobs": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/jobs/",
+    "agents": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/agents/",
+    "solver": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/?q=cleaning+industry+plan"
+   }
+  },
+  {
+   "id": "industry:personal:childcare",
+   "name": "Childcare industry",
+   "kind": "industry",
+   "era": "present",
+   "sector": "Personal & Household Services",
+   "definition": "Childcare within Personal & Household Services: firms, workers, tools, standards and customers that make this industry run.",
+   "service": "Childcare planner: workflow checklist, unit-cost calculator, guided fix via occupation services, agent spec generator, website-type starter.",
+   "links": {
+    "jobs": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/jobs/",
+    "agents": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/agents/",
+    "solver": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/?q=childcare+industry+plan"
+   }
+  },
+  {
+   "id": "industry:personal:elder-care",
+   "name": "Elder Care industry",
+   "kind": "industry",
+   "era": "present",
+   "sector": "Personal & Household Services",
+   "definition": "Elder Care within Personal & Household Services: firms, workers, tools, standards and customers that make this industry run.",
+   "service": "Elder Care planner: workflow checklist, unit-cost calculator, guided fix via occupation services, agent spec generator, website-type starter.",
+   "links": {
+    "jobs": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/jobs/",
+    "agents": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/agents/",
+    "solver": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/?q=elder+care+industry+plan"
+   }
+  },
+  {
+   "id": "industry:personal:personal-fitness",
+   "name": "Personal Fitness industry",
+   "kind": "industry",
+   "era": "present",
+   "sector": "Personal & Household Services",
+   "definition": "Personal Fitness within Personal & Household Services: firms, workers, tools, standards and customers that make this industry run.",
+   "service": "Personal Fitness planner: workflow checklist, unit-cost calculator, guided fix via occupation services, agent spec generator, website-type starter.",
+   "links": {
+    "jobs": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/jobs/",
+    "agents": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/agents/",
+    "solver": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/?q=personal+fitness+industry+plan"
+   }
+  },
+  {
+   "id": "industry:personal:beauty",
+   "name": "Beauty industry",
+   "kind": "industry",
+   "era": "present",
+   "sector": "Personal & Household Services",
+   "definition": "Beauty within Personal & Household Services: firms, workers, tools, standards and customers that make this industry run.",
+   "service": "Beauty planner: workflow checklist, unit-cost calculator, guided fix via occupation services, agent spec generator, website-type starter.",
+   "links": {
+    "jobs": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/jobs/",
+    "agents": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/agents/",
+    "solver": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/?q=beauty+industry+plan"
+   }
+  },
+  {
+   "id": "industry:personal:pet-services",
+   "name": "Pet Services industry",
+   "kind": "industry",
+   "era": "present",
+   "sector": "Personal & Household Services",
+   "definition": "Pet Services within Personal & Household Services: firms, workers, tools, standards and customers that make this industry run.",
+   "service": "Pet Services planner: workflow checklist, unit-cost calculator, guided fix via occupation services, agent spec generator, website-type starter.",
+   "links": {
+    "jobs": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/jobs/",
+    "agents": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/agents/",
+    "solver": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/?q=pet+services+industry+plan"
+   }
+  },
+  {
+   "id": "industry:personal:moving",
+   "name": "Moving industry",
+   "kind": "industry",
+   "era": "present",
+   "sector": "Personal & Household Services",
+   "definition": "Moving within Personal & Household Services: firms, workers, tools, standards and customers that make this industry run.",
+   "service": "Moving planner: workflow checklist, unit-cost calculator, guided fix via occupation services, agent spec generator, website-type starter.",
+   "links": {
+    "jobs": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/jobs/",
+    "agents": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/agents/",
+    "solver": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/?q=moving+industry+plan"
+   }
+  },
+  {
+   "id": "sector:sports",
+   "name": "Sports & Recreation",
+   "kind": "sector",
+   "era": "present",
+   "definition": "Athletics, fitness, outdoor and leisure industries.",
+   "service": "Sports & Recreation service desk: sector planner, cost/margin calculator, guided-fix routing to occupation services, speck maker for sector products, research brief generator.",
+   "industries": [
+    "professional sports",
+    "fitness",
+    "outdoor recreation",
+    "sports equipment",
+    "venues",
+    "coaching",
+    "esports",
+    "tourism recreation"
+   ],
+   "links": {
+    "jobs": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/jobs/",
+    "agents": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/agents/",
+    "website_types": "https://justinahiggins614-cmyk.github.io/signature-anything-maker-2-0/website-types/",
+    "solver": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/?q=Sports+&+Recreation+sector+plan"
+   }
+  },
+  {
+   "id": "industry:sports:professional-sports",
+   "name": "Professional Sports industry",
+   "kind": "industry",
+   "era": "present",
+   "sector": "Sports & Recreation",
+   "definition": "Professional Sports within Sports & Recreation: firms, workers, tools, standards and customers that make this industry run.",
+   "service": "Professional Sports planner: workflow checklist, unit-cost calculator, guided fix via occupation services, agent spec generator, website-type starter.",
+   "links": {
+    "jobs": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/jobs/",
+    "agents": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/agents/",
+    "solver": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/?q=professional+sports+industry+plan"
+   }
+  },
+  {
+   "id": "industry:sports:fitness",
+   "name": "Fitness industry",
+   "kind": "industry",
+   "era": "present",
+   "sector": "Sports & Recreation",
+   "definition": "Fitness within Sports & Recreation: firms, workers, tools, standards and customers that make this industry run.",
+   "service": "Fitness planner: workflow checklist, unit-cost calculator, guided fix via occupation services, agent spec generator, website-type starter.",
+   "links": {
+    "jobs": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/jobs/",
+    "agents": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/agents/",
+    "solver": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/?q=fitness+industry+plan"
+   }
+  },
+  {
+   "id": "industry:sports:outdoor-recreation",
+   "name": "Outdoor Recreation industry",
+   "kind": "industry",
+   "era": "present",
+   "sector": "Sports & Recreation",
+   "definition": "Outdoor Recreation within Sports & Recreation: firms, workers, tools, standards and customers that make this industry run.",
+   "service": "Outdoor Recreation planner: workflow checklist, unit-cost calculator, guided fix via occupation services, agent spec generator, website-type starter.",
+   "links": {
+    "jobs": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/jobs/",
+    "agents": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/agents/",
+    "solver": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/?q=outdoor+recreation+industry+plan"
+   }
+  },
+  {
+   "id": "industry:sports:sports-equipment",
+   "name": "Sports Equipment industry",
+   "kind": "industry",
+   "era": "present",
+   "sector": "Sports & Recreation",
+   "definition": "Sports Equipment within Sports & Recreation: firms, workers, tools, standards and customers that make this industry run.",
+   "service": "Sports Equipment planner: workflow checklist, unit-cost calculator, guided fix via occupation services, agent spec generator, website-type starter.",
+   "links": {
+    "jobs": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/jobs/",
+    "agents": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/agents/",
+    "solver": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/?q=sports+equipment+industry+plan"
+   }
+  },
+  {
+   "id": "industry:sports:venues",
+   "name": "Venues industry",
+   "kind": "industry",
+   "era": "present",
+   "sector": "Sports & Recreation",
+   "definition": "Venues within Sports & Recreation: firms, workers, tools, standards and customers that make this industry run.",
+   "service": "Venues planner: workflow checklist, unit-cost calculator, guided fix via occupation services, agent spec generator, website-type starter.",
+   "links": {
+    "jobs": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/jobs/",
+    "agents": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/agents/",
+    "solver": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/?q=venues+industry+plan"
+   }
+  },
+  {
+   "id": "industry:sports:coaching",
+   "name": "Coaching industry",
+   "kind": "industry",
+   "era": "present",
+   "sector": "Sports & Recreation",
+   "definition": "Coaching within Sports & Recreation: firms, workers, tools, standards and customers that make this industry run.",
+   "service": "Coaching planner: workflow checklist, unit-cost calculator, guided fix via occupation services, agent spec generator, website-type starter.",
+   "links": {
+    "jobs": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/jobs/",
+    "agents": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/agents/",
+    "solver": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/?q=coaching+industry+plan"
+   }
+  },
+  {
+   "id": "industry:sports:esports",
+   "name": "Esports industry",
+   "kind": "industry",
+   "era": "present",
+   "sector": "Sports & Recreation",
+   "definition": "Esports within Sports & Recreation: firms, workers, tools, standards and customers that make this industry run.",
+   "service": "Esports planner: workflow checklist, unit-cost calculator, guided fix via occupation services, agent spec generator, website-type starter.",
+   "links": {
+    "jobs": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/jobs/",
+    "agents": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/agents/",
+    "solver": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/?q=esports+industry+plan"
+   }
+  },
+  {
+   "id": "industry:sports:tourism-recreation",
+   "name": "Tourism Recreation industry",
+   "kind": "industry",
+   "era": "present",
+   "sector": "Sports & Recreation",
+   "definition": "Tourism Recreation within Sports & Recreation: firms, workers, tools, standards and customers that make this industry run.",
+   "service": "Tourism Recreation planner: workflow checklist, unit-cost calculator, guided fix via occupation services, agent spec generator, website-type starter.",
+   "links": {
+    "jobs": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/jobs/",
+    "agents": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/agents/",
+    "solver": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/?q=tourism+recreation+industry+plan"
+   }
+  },
+  {
+   "id": "sector:science",
+   "name": "Science & Research",
+   "kind": "sector",
+   "era": "present",
+   "definition": "Discovery across physics, chemistry, biology, earth and space.",
+   "service": "Science & Research service desk: sector planner, cost/margin calculator, guided-fix routing to occupation services, speck maker for sector products, research brief generator.",
+   "industries": [
+    "physics",
+    "chemistry",
+    "biology",
+    "earth science",
+    "astronomy",
+    "materials research",
+    "labs & instruments",
+    "open science"
+   ],
+   "links": {
+    "jobs": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/jobs/",
+    "agents": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/agents/",
+    "website_types": "https://justinahiggins614-cmyk.github.io/signature-anything-maker-2-0/website-types/",
+    "solver": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/?q=Science+&+Research+sector+plan"
+   }
+  },
+  {
+   "id": "industry:science:physics",
+   "name": "Physics industry",
+   "kind": "industry",
+   "era": "present",
+   "sector": "Science & Research",
+   "definition": "Physics within Science & Research: firms, workers, tools, standards and customers that make this industry run.",
+   "service": "Physics planner: workflow checklist, unit-cost calculator, guided fix via occupation services, agent spec generator, website-type starter.",
+   "links": {
+    "jobs": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/jobs/",
+    "agents": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/agents/",
+    "solver": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/?q=physics+industry+plan"
+   }
+  },
+  {
+   "id": "industry:science:chemistry",
+   "name": "Chemistry industry",
+   "kind": "industry",
+   "era": "present",
+   "sector": "Science & Research",
+   "definition": "Chemistry within Science & Research: firms, workers, tools, standards and customers that make this industry run.",
+   "service": "Chemistry planner: workflow checklist, unit-cost calculator, guided fix via occupation services, agent spec generator, website-type starter.",
+   "links": {
+    "jobs": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/jobs/",
+    "agents": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/agents/",
+    "solver": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/?q=chemistry+industry+plan"
+   }
+  },
+  {
+   "id": "industry:science:biology",
+   "name": "Biology industry",
+   "kind": "industry",
+   "era": "present",
+   "sector": "Science & Research",
+   "definition": "Biology within Science & Research: firms, workers, tools, standards and customers that make this industry run.",
+   "service": "Biology planner: workflow checklist, unit-cost calculator, guided fix via occupation services, agent spec generator, website-type starter.",
+   "links": {
+    "jobs": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/jobs/",
+    "agents": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/agents/",
+    "solver": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/?q=biology+industry+plan"
+   }
+  },
+  {
+   "id": "industry:science:earth-science",
+   "name": "Earth Science industry",
+   "kind": "industry",
+   "era": "present",
+   "sector": "Science & Research",
+   "definition": "Earth Science within Science & Research: firms, workers, tools, standards and customers that make this industry run.",
+   "service": "Earth Science planner: workflow checklist, unit-cost calculator, guided fix via occupation services, agent spec generator, website-type starter.",
+   "links": {
+    "jobs": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/jobs/",
+    "agents": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/agents/",
+    "solver": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/?q=earth+science+industry+plan"
+   }
+  },
+  {
+   "id": "industry:science:astronomy",
+   "name": "Astronomy industry",
+   "kind": "industry",
+   "era": "present",
+   "sector": "Science & Research",
+   "definition": "Astronomy within Science & Research: firms, workers, tools, standards and customers that make this industry run.",
+   "service": "Astronomy planner: workflow checklist, unit-cost calculator, guided fix via occupation services, agent spec generator, website-type starter.",
+   "links": {
+    "jobs": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/jobs/",
+    "agents": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/agents/",
+    "solver": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/?q=astronomy+industry+plan"
+   }
+  },
+  {
+   "id": "industry:science:materials-research",
+   "name": "Materials Research industry",
+   "kind": "industry",
+   "era": "present",
+   "sector": "Science & Research",
+   "definition": "Materials Research within Science & Research: firms, workers, tools, standards and customers that make this industry run.",
+   "service": "Materials Research planner: workflow checklist, unit-cost calculator, guided fix via occupation services, agent spec generator, website-type starter.",
+   "links": {
+    "jobs": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/jobs/",
+    "agents": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/agents/",
+    "solver": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/?q=materials+research+industry+plan"
+   }
+  },
+  {
+   "id": "industry:science:labs-and-instruments",
+   "name": "Labs & Instruments industry",
+   "kind": "industry",
+   "era": "present",
+   "sector": "Science & Research",
+   "definition": "Labs & Instruments within Science & Research: firms, workers, tools, standards and customers that make this industry run.",
+   "service": "Labs & Instruments planner: workflow checklist, unit-cost calculator, guided fix via occupation services, agent spec generator, website-type starter.",
+   "links": {
+    "jobs": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/jobs/",
+    "agents": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/agents/",
+    "solver": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/?q=labs+&+instruments+industry+plan"
+   }
+  },
+  {
+   "id": "industry:science:open-science",
+   "name": "Open Science industry",
+   "kind": "industry",
+   "era": "present",
+   "sector": "Science & Research",
+   "definition": "Open Science within Science & Research: firms, workers, tools, standards and customers that make this industry run.",
+   "service": "Open Science planner: workflow checklist, unit-cost calculator, guided fix via occupation services, agent spec generator, website-type starter.",
+   "links": {
+    "jobs": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/jobs/",
+    "agents": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/agents/",
+    "solver": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/?q=open+science+industry+plan"
+   }
+  },
+  {
+   "id": "sector:nothing-sector",
+   "name": "Nothing & Void Sector",
+   "kind": "sector",
+   "era": "present",
+   "definition": "The sector of nothing: empty, zero, silence, blank — covered, not missed.",
+   "service": "Nothing & Void Sector service desk: sector planner, cost/margin calculator, guided-fix routing to occupation services, speck maker for sector products, research brief generator.",
+   "industries": [
+    "nothing generation",
+    "void measurement",
+    "empty-state design",
+    "silence services",
+    "zero math",
+    "blank templates"
+   ],
+   "links": {
+    "jobs": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/jobs/",
+    "agents": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/agents/",
+    "website_types": "https://justinahiggins614-cmyk.github.io/signature-anything-maker-2-0/website-types/",
+    "solver": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/?q=Nothing+&+Void+Sector+sector+plan"
+   }
+  },
+  {
+   "id": "industry:nothing-sector:nothing-generation",
+   "name": "Nothing Generation industry",
+   "kind": "industry",
+   "era": "present",
+   "sector": "Nothing & Void Sector",
+   "definition": "Nothing Generation within Nothing & Void Sector: firms, workers, tools, standards and customers that make this industry run.",
+   "service": "Nothing Generation planner: workflow checklist, unit-cost calculator, guided fix via occupation services, agent spec generator, website-type starter.",
+   "links": {
+    "jobs": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/jobs/",
+    "agents": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/agents/",
+    "solver": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/?q=nothing+generation+industry+plan"
+   }
+  },
+  {
+   "id": "industry:nothing-sector:void-measurement",
+   "name": "Void Measurement industry",
+   "kind": "industry",
+   "era": "present",
+   "sector": "Nothing & Void Sector",
+   "definition": "Void Measurement within Nothing & Void Sector: firms, workers, tools, standards and customers that make this industry run.",
+   "service": "Void Measurement planner: workflow checklist, unit-cost calculator, guided fix via occupation services, agent spec generator, website-type starter.",
+   "links": {
+    "jobs": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/jobs/",
+    "agents": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/agents/",
+    "solver": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/?q=void+measurement+industry+plan"
+   }
+  },
+  {
+   "id": "industry:nothing-sector:empty-state-design",
+   "name": "Empty-State Design industry",
+   "kind": "industry",
+   "era": "present",
+   "sector": "Nothing & Void Sector",
+   "definition": "Empty-State Design within Nothing & Void Sector: firms, workers, tools, standards and customers that make this industry run.",
+   "service": "Empty-State Design planner: workflow checklist, unit-cost calculator, guided fix via occupation services, agent spec generator, website-type starter.",
+   "links": {
+    "jobs": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/jobs/",
+    "agents": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/agents/",
+    "solver": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/?q=empty-state+design+industry+plan"
+   }
+  },
+  {
+   "id": "industry:nothing-sector:silence-services",
+   "name": "Silence Services industry",
+   "kind": "industry",
+   "era": "present",
+   "sector": "Nothing & Void Sector",
+   "definition": "Silence Services within Nothing & Void Sector: firms, workers, tools, standards and customers that make this industry run.",
+   "service": "Silence Services planner: workflow checklist, unit-cost calculator, guided fix via occupation services, agent spec generator, website-type starter.",
+   "links": {
+    "jobs": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/jobs/",
+    "agents": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/agents/",
+    "solver": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/?q=silence+services+industry+plan"
+   }
+  },
+  {
+   "id": "industry:nothing-sector:zero-math",
+   "name": "Zero Math industry",
+   "kind": "industry",
+   "era": "present",
+   "sector": "Nothing & Void Sector",
+   "definition": "Zero Math within Nothing & Void Sector: firms, workers, tools, standards and customers that make this industry run.",
+   "service": "Zero Math planner: workflow checklist, unit-cost calculator, guided fix via occupation services, agent spec generator, website-type starter.",
+   "links": {
+    "jobs": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/jobs/",
+    "agents": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/agents/",
+    "solver": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/?q=zero+math+industry+plan"
+   }
+  },
+  {
+   "id": "industry:nothing-sector:blank-templates",
+   "name": "Blank Templates industry",
+   "kind": "industry",
+   "era": "present",
+   "sector": "Nothing & Void Sector",
+   "definition": "Blank Templates within Nothing & Void Sector: firms, workers, tools, standards and customers that make this industry run.",
+   "service": "Blank Templates planner: workflow checklist, unit-cost calculator, guided fix via occupation services, agent spec generator, website-type starter.",
+   "links": {
+    "jobs": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/jobs/",
+    "agents": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/agents/",
+    "solver": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/?q=blank+templates+industry+plan"
+   }
+  },
+  {
+   "id": "market:product-market",
+   "name": "Product markets",
+   "kind": "market",
+   "era": "present",
+   "definition": "Where goods and services are bought and sold; prices signal demand and supply.",
+   "service": "Product markets analyzer: supply/demand simulator, price/margin calculator, scenario planner (labeled scenario, not forecast-as-fact), research brief.",
+   "links": {
+    "solver": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/?q=Product+markets+analysis",
+    "capabilities": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/capabilities/"
+   }
+  },
+  {
+   "id": "market:labor-market",
+   "name": "Labor markets",
+   "kind": "market",
+   "era": "present",
+   "definition": "Where work is hired and wages set; skills, credentials and mobility matter.",
+   "service": "Labor markets analyzer: supply/demand simulator, price/margin calculator, scenario planner (labeled scenario, not forecast-as-fact), research brief.",
+   "links": {
+    "solver": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/?q=Labor+markets+analysis",
+    "capabilities": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/capabilities/"
+   }
+  },
+  {
+   "id": "market:capital-market",
+   "name": "Capital markets",
+   "kind": "market",
+   "era": "present",
+   "definition": "Stocks, bonds and investment allocation across firms and projects.",
+   "service": "Capital markets analyzer: supply/demand simulator, price/margin calculator, scenario planner (labeled scenario, not forecast-as-fact), research brief.",
+   "links": {
+    "solver": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/?q=Capital+markets+analysis",
+    "capabilities": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/capabilities/"
+   }
+  },
+  {
+   "id": "market:commodity-market",
+   "name": "Commodity markets",
+   "kind": "market",
+   "era": "present",
+   "definition": "Raw materials traded by grade: grain, metals, energy, timber.",
+   "service": "Commodity markets analyzer: supply/demand simulator, price/margin calculator, scenario planner (labeled scenario, not forecast-as-fact), research brief.",
+   "links": {
+    "solver": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/?q=Commodity+markets+analysis",
+    "capabilities": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/capabilities/"
+   }
+  },
+  {
+   "id": "market:regional-market",
+   "name": "Regional markets",
+   "kind": "market",
+   "era": "present",
+   "definition": "Trade shaped by place: ports, borders, climate, local rules.",
+   "service": "Regional markets analyzer: supply/demand simulator, price/margin calculator, scenario planner (labeled scenario, not forecast-as-fact), research brief.",
+   "links": {
+    "solver": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/?q=Regional+markets+analysis",
+    "capabilities": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/capabilities/"
+   }
+  },
+  {
+   "id": "market:digital-market",
+   "name": "Digital markets",
+   "kind": "market",
+   "era": "present",
+   "definition": "Platforms, apps, data and attention traded online.",
+   "service": "Digital markets analyzer: supply/demand simulator, price/margin calculator, scenario planner (labeled scenario, not forecast-as-fact), research brief.",
+   "links": {
+    "solver": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/?q=Digital+markets+analysis",
+    "capabilities": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/capabilities/"
+   }
+  },
+  {
+   "id": "market:housing-market",
+   "name": "Housing markets",
+   "kind": "market",
+   "era": "present",
+   "definition": "Homes as shelter and asset; rent, mortgage, zoning and supply.",
+   "service": "Housing markets analyzer: supply/demand simulator, price/margin calculator, scenario planner (labeled scenario, not forecast-as-fact), research brief.",
+   "links": {
+    "solver": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/?q=Housing+markets+analysis",
+    "capabilities": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/capabilities/"
+   }
+  },
+  {
+   "id": "market:energy-market",
+   "name": "Energy markets",
+   "kind": "market",
+   "era": "present",
+   "definition": "Power and fuel priced by time, place and reliability.",
+   "service": "Energy markets analyzer: supply/demand simulator, price/margin calculator, scenario planner (labeled scenario, not forecast-as-fact), research brief.",
+   "links": {
+    "solver": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/?q=Energy+markets+analysis",
+    "capabilities": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/capabilities/"
+   }
+  },
+  {
+   "id": "market:carbon-market",
+   "name": "Carbon & environmental markets",
+   "kind": "market",
+   "era": "present",
+   "definition": "Emissions allowances, offsets and ecosystem-service payments (labeled, verified or not).",
+   "service": "Carbon & environmental markets analyzer: supply/demand simulator, price/margin calculator, scenario planner (labeled scenario, not forecast-as-fact), research brief.",
+   "links": {
+    "solver": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/?q=Carbon+&+environmental+markets+analysis",
+    "capabilities": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/capabilities/"
+   }
+  },
+  {
+   "id": "market:future-market",
+   "name": "Future & scenario markets",
+   "kind": "market",
+   "era": "present",
+   "definition": "Prediction and planning markets; scenarios, never facts.",
+   "service": "Future & scenario markets analyzer: supply/demand simulator, price/margin calculator, scenario planner (labeled scenario, not forecast-as-fact), research brief.",
+   "links": {
+    "solver": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/?q=Future+&+scenario+markets+analysis",
+    "capabilities": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/capabilities/"
+   }
+  },
+  {
+   "id": "economy:ancient-agrarian",
+   "name": "Ancient agrarian economies",
+   "kind": "economy",
+   "era": "past",
+   "definition": "Farming surplus, tribute and temple/palace storage organized production.",
+   "service": "Ancient agrarian economies explorer: timeline, sector mix comparison, simulator with labeled assumptions, speck for institutions, research brief with sources.",
+   "links": {
+    "solver": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/?q=Ancient+agrarian+economies+explained",
+    "links": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/links/"
+   }
+  },
+  {
+   "id": "economy:medieval-guild",
+   "name": "Medieval guild & manor economies",
+   "kind": "economy",
+   "era": "past",
+   "definition": "Manors, guilds and town charters set craft, price and labor rules.",
+   "service": "Medieval guild & manor economies explorer: timeline, sector mix comparison, simulator with labeled assumptions, speck for institutions, research brief with sources.",
+   "links": {
+    "solver": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/?q=Medieval+guild+&+manor+economies+explained",
+    "links": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/links/"
+   }
+  },
+  {
+   "id": "economy:mercantile",
+   "name": "Mercantile & colonial trade economies",
+   "kind": "economy",
+   "era": "past",
+   "definition": "State-chartered trade, bullion flows and colonial extraction (harms labeled).",
+   "service": "Mercantile & colonial trade economies explorer: timeline, sector mix comparison, simulator with labeled assumptions, speck for institutions, research brief with sources.",
+   "links": {
+    "solver": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/?q=Mercantile+&+colonial+trade+economies+explained",
+    "links": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/links/"
+   }
+  },
+  {
+   "id": "economy:industrial",
+   "name": "Industrial revolution economies",
+   "kind": "economy",
+   "era": "past",
+   "definition": "Steam, factories and railways scaled production and urban labor.",
+   "service": "Industrial revolution economies explorer: timeline, sector mix comparison, simulator with labeled assumptions, speck for institutions, research brief with sources.",
+   "links": {
+    "solver": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/?q=Industrial+revolution+economies+explained",
+    "links": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/links/"
+   }
+  },
+  {
+   "id": "economy:postwar-mixed",
+   "name": "Postwar mixed economies",
+   "kind": "economy",
+   "era": "past",
+   "definition": "Market production with welfare states, central banks and reconstruction.",
+   "service": "Postwar mixed economies explorer: timeline, sector mix comparison, simulator with labeled assumptions, speck for institutions, research brief with sources.",
+   "links": {
+    "solver": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/?q=Postwar+mixed+economies+explained",
+    "links": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/links/"
+   }
+  },
+  {
+   "id": "economy:planned",
+   "name": "Centrally planned economies (historical)",
+   "kind": "economy",
+   "era": "past",
+   "definition": "State allocation of output and prices; shortages and innovation limits documented.",
+   "service": "Centrally planned economies (historical) explorer: timeline, sector mix comparison, simulator with labeled assumptions, speck for institutions, research brief with sources.",
+   "links": {
+    "solver": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/?q=Centrally+planned+economies+(historical)+explained",
+    "links": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/links/"
+   }
+  },
+  {
+   "id": "economy:present-market",
+   "name": "Present market economies",
+   "kind": "economy",
+   "era": "present",
+   "definition": "Private firms, regulated markets, central banks; varies widely by country.",
+   "service": "Present market economies explorer: timeline, sector mix comparison, simulator with labeled assumptions, speck for institutions, research brief with sources.",
+   "links": {
+    "solver": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/?q=Present+market+economies+explained",
+    "links": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/links/"
+   }
+  },
+  {
+   "id": "economy:present-mixed",
+   "name": "Present mixed economies",
+   "kind": "economy",
+   "era": "present",
+   "definition": "Markets plus public services, industrial policy and social insurance.",
+   "service": "Present mixed economies explorer: timeline, sector mix comparison, simulator with labeled assumptions, speck for institutions, research brief with sources.",
+   "links": {
+    "solver": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/?q=Present+mixed+economies+explained",
+    "links": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/links/"
+   }
+  },
+  {
+   "id": "economy:present-informal",
+   "name": "Informal economies (present)",
+   "kind": "economy",
+   "era": "present",
+   "definition": "Unregistered work and trade; large share of livelihoods in many regions.",
+   "service": "Informal economies (present) explorer: timeline, sector mix comparison, simulator with labeled assumptions, speck for institutions, research brief with sources.",
+   "links": {
+    "solver": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/?q=Informal+economies+(present)+explained",
+    "links": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/links/"
+   }
+  },
+  {
+   "id": "economy:present-digital",
+   "name": "Digital platform economies (present)",
+   "kind": "economy",
+   "era": "present",
+   "definition": "Platforms, data and network effects reshape sectors and labor.",
+   "service": "Digital platform economies (present) explorer: timeline, sector mix comparison, simulator with labeled assumptions, speck for institutions, research brief with sources.",
+   "links": {
+    "solver": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/?q=Digital+platform+economies+(present)+explained",
+    "links": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/links/"
+   }
+  },
+  {
+   "id": "economy:present-green-transition",
+   "name": "Green-transition economies (present)",
+   "kind": "economy",
+   "era": "present",
+   "definition": "Decarbonizing energy, transport and industry while keeping reliability.",
+   "service": "Green-transition economies (present) explorer: timeline, sector mix comparison, simulator with labeled assumptions, speck for institutions, research brief with sources.",
+   "links": {
+    "solver": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/?q=Green-transition+economies+(present)+explained",
+    "links": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/links/"
+   }
+  },
+  {
+   "id": "economy:future-ai-automated",
+   "name": "AI-automated economy (scenario)",
+   "kind": "economy",
+   "era": "future",
+   "definition": "Scenario: AI/program services do more work; ownership, income and meaning questions labeled open.",
+   "service": "AI-automated economy (scenario) explorer: timeline, sector mix comparison, simulator with labeled assumptions, speck for institutions, research brief with sources.",
+   "links": {
+    "solver": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/?q=AI-automated+economy+(scenario)+explained",
+    "links": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/links/"
+   }
+  },
+  {
+   "id": "economy:future-space",
+   "name": "Space economy (scenario)",
+   "kind": "economy",
+   "era": "future",
+   "definition": "Scenario: launch, orbital manufacturing and lunar resources at scale.",
+   "service": "Space economy (scenario) explorer: timeline, sector mix comparison, simulator with labeled assumptions, speck for institutions, research brief with sources.",
+   "links": {
+    "solver": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/?q=Space+economy+(scenario)+explained",
+    "links": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/links/"
+   }
+  },
+  {
+   "id": "economy:future-circular",
+   "name": "Circular economy (scenario)",
+   "kind": "economy",
+   "era": "future",
+   "definition": "Scenario: products designed for reuse; waste becomes feedstock.",
+   "service": "Circular economy (scenario) explorer: timeline, sector mix comparison, simulator with labeled assumptions, speck for institutions, research brief with sources.",
+   "links": {
+    "solver": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/?q=Circular+economy+(scenario)+explained",
+    "links": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/links/"
+   }
+  },
+  {
+   "id": "economy:future-post-scarcity",
+   "name": "Post-scarcity scenarios",
+   "kind": "economy",
+   "era": "future",
+   "definition": "Scenario family: abundant energy/automation; distribution rules still decide outcomes.",
+   "service": "Post-scarcity scenarios explorer: timeline, sector mix comparison, simulator with labeled assumptions, speck for institutions, research brief with sources.",
+   "links": {
+    "solver": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/?q=Post-scarcity+scenarios+explained",
+    "links": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/links/"
+   }
+  },
+  {
+   "id": "economy:future-nothing",
+   "name": "Nothing economy (scenario)",
+   "kind": "economy",
+   "era": "future",
+   "definition": "Scenario: value in empty, silence, attention withheld — the nothing sector, covered.",
+   "service": "Nothing economy (scenario) explorer: timeline, sector mix comparison, simulator with labeled assumptions, speck for institutions, research brief with sources.",
+   "links": {
+    "solver": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/?q=Nothing+economy+(scenario)+explained",
+    "links": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/links/"
+   }
+  }
+ ]
+}

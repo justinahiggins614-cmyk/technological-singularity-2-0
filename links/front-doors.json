@@ -1,0 +1,1379 @@
+{
+ "name": "Links Library — front doors (curated, searchable in page)",
+ "author": "Anonymous of Peace",
+ "free": true,
+ "updated": "2026-12-27",
+ "honest": "Front-door set shown in page. Full harvest 321,000 unique URLs in downloadable gz database pair; most deep URLs UNVERIFIED/shard-pending, never claimed live. Chat-history paging back to first message not exhausted — miss-none not claimed for chat history.",
+ "total_unique_urls": 321000,
+ "curated_library_entries": 172297,
+ "research_pair_entries": 8295,
+ "front_doors_shown": 173,
+ "by_type": {
+  "Website original (Signature network)": 131474,
+  "Database page (catalog, mostly shard-pending)": 76162,
+  "Raw file (GitHub)": 62993,
+  "Generator": 13753,
+  "Social (external, not cited publicly)": 9397,
+  "External reference": 7933,
+  "Research (external source)": 6950,
+  "Calculator": 6011,
+  "Website 2.0 (Signature network)": 2739,
+  "Machine-readable / API": 1389,
+  "Research (Signature)": 1345,
+  "Accessible / plain text": 318,
+  "Repository": 222,
+  "Example / placeholder (not real)": 173,
+  "Account / dashboard": 101,
+  "Public AI": 23,
+  "Website (other GitHub Pages)": 17
+ },
+ "by_status": {
+  "MISSING": 1,
+  "LIVE": 137,
+  "UNVERIFIED": 320855,
+  "SHARD-PENDING": 7
+ },
+ "pattern_families": {
+  "pattern_families": [
+   {
+    "name": "Pattern family jah-databases-data-1/data/…",
+    "description": "108,951 harvested URLs under this path pattern; individually listed in full database, status unverified/shard unless registry-verified. Example below.",
+    "pattern": "jah-databases-data-1/data/…",
+    "count": 108951,
+    "example_url": "https://justinahiggins614-cmyk.github.io/jah-databases-data-1/data/accessible-bathroom-design/"
+   },
+   {
+    "name": "Pattern family jah-databases/db/…",
+    "description": "76,059 harvested URLs under this path pattern; individually listed in full database, status unverified/shard unless registry-verified. Example below.",
+    "pattern": "jah-databases/db/…",
+    "count": 76059,
+    "example_url": "https://justinahiggins614-cmyk.github.io/jah-databases/db/ai-models/"
+   },
+   {
+    "name": "Pattern family jah-databases-data-2/data/…",
+    "description": "29,775 harvested URLs under this path pattern; individually listed in full database, status unverified/shard unless registry-verified. Example below.",
+    "pattern": "jah-databases-data-2/data/…",
+    "count": 29775,
+    "example_url": "https://justinahiggins614-cmyk.github.io/jah-databases-data-2/data/accessible-building-directory-signature/index.jsonl.gz"
+   },
+   {
+    "name": "Pattern family jah-databases/data/…",
+    "description": "9,987 harvested URLs under this path pattern; individually listed in full database, status unverified/shard unless registry-verified. Example below.",
+    "pattern": "jah-databases/data/…",
+    "count": 9987,
+    "example_url": "https://justinahiggins614-cmyk.github.io/jah-databases/data/spelling/words.txt"
+   },
+   {
+    "name": "Pattern family signature-one-archive/specs.html/…",
+    "description": "2,876 harvested URLs under this path pattern; individually listed in full database, status unverified/shard unless registry-verified. Example below.",
+    "pattern": "signature-one-archive/specs.html/…",
+    "count": 2876,
+    "example_url": "https://justinahiggins614-cmyk.github.io/signature-one-archive/specs.html"
+   },
+   {
+    "name": "Pattern family technological-singularity-2-0/jobs/…",
+    "description": "1,868 harvested URLs under this path pattern; individually listed in full database, status unverified/shard unless registry-verified. Example below.",
+    "pattern": "technological-singularity-2-0/jobs/…",
+    "count": 1868,
+    "example_url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/jobs/accessible.html"
+   },
+   {
+    "name": "Pattern family jah-databases/api/…",
+    "description": "839 harvested URLs under this path pattern; individually listed in full database, status unverified/shard unless registry-verified. Example below.",
+    "pattern": "jah-databases/api/…",
+    "count": 839,
+    "example_url": "https://justinahiggins614-cmyk.github.io/jah-databases/api/v1/record/apexsim-unified-simulator-generator-network/JAH-AXSS-000001"
+   },
+   {
+    "name": "Pattern family jah-databases/groups/…",
+    "description": "535 harvested URLs under this path pattern; individually listed in full database, status unverified/shard unless registry-verified. Example below.",
+    "pattern": "jah-databases/groups/…",
+    "count": 535,
+    "example_url": "https://justinahiggins614-cmyk.github.io/jah-databases/groups/site-jah-calculator/g2-static/"
+   },
+   {
+    "name": "Pattern family jah-databases/../…",
+    "description": "270 harvested URLs under this path pattern; individually listed in full database, status unverified/shard unless registry-verified. Example below.",
+    "pattern": "jah-databases/../…",
+    "count": 270,
+    "example_url": "https://justinahiggins614-cmyk.github.io/jah-databases/../../data/archive-toolkit-dynamic-tag-generator/"
+   },
+   {
+    "name": "Pattern family technological-singularity-2-0/ecosystem/…",
+    "description": "129 harvested URLs under this path pattern; individually listed in full database, status unverified/shard unless registry-verified. Example below.",
+    "pattern": "technological-singularity-2-0/ecosystem/…",
+    "count": 129,
+    "example_url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/ecosystem/accessible.txt"
+   },
+   {
+    "name": "Pattern family technological-singularity-2-0/shards/…",
+    "description": "100 harvested URLs under this path pattern; individually listed in full database, status unverified/shard unless registry-verified. Example below.",
+    "pattern": "technological-singularity-2-0/shards/…",
+    "count": 100,
+    "example_url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/shards/shard-00/db/advdb-scientific-unit-conversion/"
+   },
+   {
+    "name": "Pattern family jah-databases/mirrors/…",
+    "description": "52 harvested URLs under this path pattern; individually listed in full database, status unverified/shard unless registry-verified. Example below.",
+    "pattern": "jah-databases/mirrors/…",
+    "count": 52,
+    "example_url": "https://justinahiggins614-cmyk.github.io/jah-databases/mirrors/library/\\"
+   },
+   {
+    "name": "Pattern family technological-singularity-2-0/qa/…",
+    "description": "51 harvested URLs under this path pattern; individually listed in full database, status unverified/shard unless registry-verified. Example below.",
+    "pattern": "technological-singularity-2-0/qa/…",
+    "count": 51,
+    "example_url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/qa/accessible.html"
+   },
+   {
+    "name": "Pattern family signature-math/v2/…",
+    "description": "35 harvested URLs under this path pattern; individually listed in full database, status unverified/shard unless registry-verified. Example below.",
+    "pattern": "signature-math/v2/…",
+    "count": 35,
+    "example_url": "https://justinahiggins614-cmyk.github.io/signature-math/v2/accessible.html"
+   },
+   {
+    "name": "Pattern family jah-dictionary/az/…",
+    "description": "25 harvested URLs under this path pattern; individually listed in full database, status unverified/shard unless registry-verified. Example below.",
+    "pattern": "jah-dictionary/az/…",
+    "count": 25,
+    "example_url": "https://justinahiggins614-cmyk.github.io/jah-dictionary/az/0.html"
+   },
+   {
+    "name": "Pattern family cyber-patent-catalog/catalog.html/…",
+    "description": "25 harvested URLs under this path pattern; individually listed in full database, status unverified/shard unless registry-verified. Example below.",
+    "pattern": "cyber-patent-catalog/catalog.html/…",
+    "count": 25,
+    "example_url": "https://justinahiggins614-cmyk.github.io/cyber-patent-catalog/catalog.html"
+   },
+   {
+    "name": "Pattern family signature-ai-song-maker/songs.html/…",
+    "description": "24 harvested URLs under this path pattern; individually listed in full database, status unverified/shard unless registry-verified. Example below.",
+    "pattern": "signature-ai-song-maker/songs.html/…",
+    "count": 24,
+    "example_url": "https://justinahiggins614-cmyk.github.io/signature-ai-song-maker/songs.html?song=JAH-SONG-0000001"
+   },
+   {
+    "name": "Pattern family signature-cookbook/archive.html/…",
+    "description": "24 harvested URLs under this path pattern; individually listed in full database, status unverified/shard unless registry-verified. Example below.",
+    "pattern": "signature-cookbook/archive.html/…",
+    "count": 24,
+    "example_url": "https://justinahiggins614-cmyk.github.io/signature-cookbook/archive.html?recipe=JAH-RECIPE-000001"
+   }
+  ]
+ },
+ "entries": [
+  {
+   "name": "Jobs Universe — accessible (html)",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/jobs/accessible.html",
+   "category": "10 Jobs Universe (live 2026-12-23)",
+   "status": "LIVE",
+   "description": "Plain accessible version; verified 200"
+  },
+  {
+   "name": "Jobs Universe — accessible (txt)",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/jobs/accessible.txt",
+   "category": "10 Jobs Universe (live 2026-12-23)",
+   "status": "LIVE",
+   "description": "Plain-text index of all fields/jobs; verified 200 byte-identical"
+  },
+  {
+   "name": "Jobs Universe — all fields index",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/jobs/fields/",
+   "category": "10 Jobs Universe (live 2026-12-23)",
+   "status": "LIVE",
+   "description": "Static field pages, browsable without search; verified 200"
+  },
+  {
+   "name": "Jobs Universe — every job gets a website (wave 1, 1,858 jobs / 18 fields)",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/jobs/",
+   "category": "10 Jobs Universe (live 2026-12-23)",
+   "status": "LIVE",
+   "description": "Service-first hub: search/filter, universal new-need generator, org builder centers; commit 0bc3e85; live verified 200 byte-identical 2026-12-23"
+  },
+  {
+   "name": "Jobs Universe — job page pattern (each job its own website)",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/jobs/job.html?id=frontend-engineer",
+   "category": "10 Jobs Universe (live 2026-12-23)",
+   "status": "LIVE",
+   "description": "Pattern job.html?id=JOB-ID for all 1,858 jobs: tasks, calculator, generator, AI help, works-with, org builder; example verified 200"
+  },
+  {
+   "name": "JAH Databases Repository",
+   "url": "https://github.com/justinahiggins614-cmyk/jah-databases.git",
+   "category": "10 Repositories",
+   "status": "LIVE",
+   "description": "reclone source; local clone removed 2026-12-22 after GitHub verification"
+  },
+  {
+   "name": "Computer Chip Maker (product website)",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/jobs/job.html?id=computer-chip-maker",
+   "category": "1 Center — Singularity",
+   "status": "LIVE",
+   "description": "Product website example, guided make; live 200"
+  },
+  {
+   "name": "Database Explorer 2.0 Pattern",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/databases/database.html?db=jobs",
+   "category": "1 Center — Singularity",
+   "status": "LIVE",
+   "description": "Per-database explorer + database AI; db=job:ID / agent:ID / section; live 200"
+  },
+  {
+   "name": "Database Explorer Original Pattern",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/databases/database-original.html?db=agents",
+   "category": "1 Center — Singularity",
+   "status": "LIVE",
+   "description": "Original plain database explorer; live 200"
+  },
+  {
+   "name": "Databases Manifest JSON",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/databases/databases.json",
+   "category": "1 Center — Singularity",
+   "status": "LIVE",
+   "description": "Machine-readable databases manifest; live 200"
+  },
+  {
+   "name": "Jobs Original Pattern",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/jobs/job-original.html?id=plumber",
+   "category": "1 Center — Singularity",
+   "status": "LIVE",
+   "description": "Original plain version of each job service, same data; live 200"
+  },
+  {
+   "name": "Links Database 2.0 + Database AI",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/databases/database.html?db=links",
+   "category": "1 Center — Singularity",
+   "status": "LIVE",
+   "description": "Links Database 2.0 + Database AI — database explorer with its own database AI in the Signature network (1 Center — Singularity); path /technological-singularity-2-0/databases/database.html on justinahiggins614-cmyk.github.io; status LIVE (live-verified)."
+  },
+  {
+   "name": "Links Database Original",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/databases/database-original.html?db=links",
+   "category": "1 Center — Singularity",
+   "status": "LIVE",
+   "description": "Links Database Original — database explorer with its own database AI in the Signature network (1 Center — Singularity); path /technological-singularity-2-0/databases/database-original.html on justinahiggins614-cmyk.github.io; status LIVE (live-verified)."
+  },
+  {
+   "name": "Links Library 2.0",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/links/",
+   "category": "1 Center — Singularity",
+   "status": "LIVE",
+   "description": "Links Library 2.0 — website front door in the Signature network (1 Center — Singularity); path /technological-singularity-2-0/links on justinahiggins614-cmyk.github.io; status LIVE (live-verified)."
+  },
+  {
+   "name": "Links Library Accessible",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/links/accessible.html",
+   "category": "1 Center — Singularity",
+   "status": "LIVE",
+   "description": "Links Library Accessible — accessible plain-text version in the Signature network (1 Center — Singularity); path /technological-singularity-2-0/links/accessible.html on justinahiggins614-cmyk.github.io; status LIVE (live-verified)."
+  },
+  {
+   "name": "Links Library Original",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/links/original.html",
+   "category": "1 Center — Singularity",
+   "status": "LIVE",
+   "description": "Links Library Original — website front door in the Signature network (1 Center — Singularity); path /technological-singularity-2-0/links/original.html on justinahiggins614-cmyk.github.io; status LIVE (live-verified)."
+  },
+  {
+   "name": "'Merica-L Boundless Front Door",
+   "url": "https://justinahiggins614-cmyk.github.io/jah-databases/boundless-front-door.html",
+   "category": "1 Center — Singularity",
+   "status": "LIVE",
+   "description": "'Merica-L Boundless Front Door — website front door in the Signature network (1 Center — Singularity); path /jah-databases/boundless-front-door.html on justinahiggins614-cmyk.github.io; status LIVE (live-verified)."
+  },
+  {
+   "name": "Nothing Maker (product website)",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/jobs/job.html?id=nothing-maker",
+   "category": "1 Center — Singularity",
+   "status": "LIVE",
+   "description": "Nothing/void/zero first-class product; live 200"
+  },
+  {
+   "name": "Plumber Own Database",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/databases/database.html?db=job:plumber",
+   "category": "1 Center — Singularity",
+   "status": "LIVE",
+   "description": "Example per-service database + AI; live 200"
+  },
+  {
+   "name": "Signature-to-Boundless Acceptance Demo",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/capabilities/acceptance.html",
+   "category": "1 Center — Singularity",
+   "status": "LIVE",
+   "description": "One request spec-seed-registry-build-test-repair-zip-register-reuse; live 200"
+  },
+  {
+   "name": "Singularity 2.0 — All-in-One Solver",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/",
+   "category": "1 Center — Singularity",
+   "status": "LIVE",
+   "description": "Singularity 2.0 — All-in-One Solver — website front door in the Signature network (1 Center — Singularity); path /technological-singularity-2-0 on justinahiggins614-cmyk.github.io; status LIVE (live-verified)."
+  },
+  {
+   "name": "Singularity 2.0 — All Options",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/options.html",
+   "category": "1 Center — Singularity",
+   "status": "LIVE",
+   "description": "Singularity 2.0 — All Options — website front door in the Signature network (1 Center — Singularity); path /technological-singularity-2-0/options.html on justinahiggins614-cmyk.github.io; status LIVE (live-verified)."
+  },
+  {
+   "name": "Singularity Activation Package",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/activation/",
+   "category": "1 Center — Singularity",
+   "status": "LIVE",
+   "description": "Universal Signature Activation Package doc+JSON; live 200"
+  },
+  {
+   "name": "Singularity Agents + Bots",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/agents/",
+   "category": "1 Center — Singularity",
+   "status": "LIVE",
+   "description": "48 agent/bot types + universal maker, spec vs runnable labeled; live 200"
+  },
+  {
+   "name": "Singularity Black Hole Collapse/Expand/Checksum",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/capabilities/black-hole.html",
+   "category": "1 Center — Singularity",
+   "status": "LIVE",
+   "description": "Collapse to seed manifest, expand on beckon, all-done bare-minimum checksum 14/14; live 200"
+  },
+  {
+   "name": "Singularity Capabilities JSON",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/capabilities/capabilities.json",
+   "category": "1 Center — Singularity",
+   "status": "LIVE",
+   "description": "Machine-readable registry; live 200"
+  },
+  {
+   "name": "Singularity Capabilities Registry",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/capabilities/",
+   "category": "1 Center — Singularity",
+   "status": "LIVE",
+   "description": "Universal capability registry 240, static/non-static labeled; live 200"
+  },
+  {
+   "name": "Singularity Classic — Original",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity/",
+   "category": "1 Center — Singularity",
+   "status": "LIVE",
+   "description": "Singularity Classic — Original — website front door in the Signature network (1 Center — Singularity); path /technological-singularity on justinahiggins614-cmyk.github.io; status LIVE (live-verified)."
+  },
+  {
+   "name": "Singularity Databases Hub",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/databases/",
+   "category": "1 Center — Singularity",
+   "status": "LIVE",
+   "description": "Every website own database + own AI + 2.0, 1,921 databases; live 200"
+  },
+  {
+   "name": "Singularity Databases Original",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/databases/index-original.html",
+   "category": "1 Center — Singularity",
+   "status": "LIVE",
+   "description": "Original plain databases hub; live 200"
+  },
+  {
+   "name": "Singularity Phone App",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity/app/",
+   "category": "1 Center — Singularity",
+   "status": "LIVE",
+   "description": "Singularity Phone App — website front door in the Signature network (1 Center — Singularity); path /technological-singularity/app on justinahiggins614-cmyk.github.io; status LIVE (live-verified)."
+  },
+  {
+   "name": "BSC 2.0",
+   "url": "https://justinahiggins614-cmyk.github.io/signature-math/v2/bsc/",
+   "category": "2 Seed — Signature Math",
+   "status": "LIVE",
+   "description": "Experimental speck; live 200"
+  },
+  {
+   "name": "BSC Database 2.0",
+   "url": "https://justinahiggins614-cmyk.github.io/signature-math/v2/bsc/database/",
+   "category": "2 Seed — Signature Math",
+   "status": "LIVE",
+   "description": "Own database + database AI + separate phone app, networked to Singularity AI; live 200"
+  },
+  {
+   "name": "BSC Database (original)",
+   "url": "https://justinahiggins614-cmyk.github.io/signature-math/bsc/database/",
+   "category": "2 Seed — Signature Math",
+   "status": "LIVE",
+   "description": "Own database + database AI + separate phone app, networked to Singularity AI; live 200"
+  },
+  {
+   "name": "BSC Original",
+   "url": "https://justinahiggins614-cmyk.github.io/signature-math/bsc/",
+   "category": "2 Seed — Signature Math",
+   "status": "LIVE",
+   "description": "Original, separate phone app; live 200"
+  },
+  {
+   "name": "Identity Lab Database 2.0",
+   "url": "https://justinahiggins614-cmyk.github.io/signature-math/v2/identity/database/",
+   "category": "2 Seed — Signature Math",
+   "status": "LIVE",
+   "description": "Own database + database AI + separate phone app, networked to Singularity AI; live 200"
+  },
+  {
+   "name": "Identity Lab Database (original)",
+   "url": "https://justinahiggins614-cmyk.github.io/signature-math/identity/database/",
+   "category": "2 Seed — Signature Math",
+   "status": "LIVE",
+   "description": "Own database + database AI + separate phone app, networked to Singularity AI; live 200"
+  },
+  {
+   "name": "SDCF-1 2.0",
+   "url": "https://justinahiggins614-cmyk.github.io/signature-math/v2/sdcf/",
+   "category": "2 Seed — Signature Math",
+   "status": "LIVE",
+   "description": "Prototype/gates/downloads; software PASS physical pending; live 200"
+  },
+  {
+   "name": "SDCF-1 Database 2.0",
+   "url": "https://justinahiggins614-cmyk.github.io/signature-math/v2/sdcf/database/",
+   "category": "2 Seed — Signature Math",
+   "status": "LIVE",
+   "description": "Own database + database AI + separate phone app, networked to Singularity AI; live 200"
+  },
+  {
+   "name": "SDCF-1 Database (original)",
+   "url": "https://justinahiggins614-cmyk.github.io/signature-math/sdcf/database/",
+   "category": "2 Seed — Signature Math",
+   "status": "LIVE",
+   "description": "Own database + database AI + separate phone app, networked to Singularity AI; live 200"
+  },
+  {
+   "name": "SDCF-1 Original",
+   "url": "https://justinahiggins614-cmyk.github.io/signature-math/sdcf/",
+   "category": "2 Seed — Signature Math",
+   "status": "LIVE",
+   "description": "Original, separate phone app; live 200"
+  },
+  {
+   "name": "Signature AI 2.0",
+   "url": "https://justinahiggins614-cmyk.github.io/signature-math/v2/ai/",
+   "category": "2 Seed — Signature Math",
+   "status": "LIVE",
+   "description": "Signature AI 2.0 — website front door in the Signature network (2 Seed — Signature Math); path /signature-math/v2/ai on justinahiggins614-cmyk.github.io; status LIVE (live-verified)."
+  },
+  {
+   "name": "Signature AI Database 2.0",
+   "url": "https://justinahiggins614-cmyk.github.io/signature-math/v2/ai/database/",
+   "category": "2 Seed — Signature Math",
+   "status": "LIVE",
+   "description": "Own database + database AI + separate phone app, networked to Singularity AI; live 200"
+  },
+  {
+   "name": "Signature AI Database (original)",
+   "url": "https://justinahiggins614-cmyk.github.io/signature-math/ai/database/",
+   "category": "2 Seed — Signature Math",
+   "status": "LIVE",
+   "description": "Own database + database AI + separate phone app, networked to Singularity AI; live 200"
+  },
+  {
+   "name": "Signature AI (original)",
+   "url": "https://justinahiggins614-cmyk.github.io/signature-math/ai/",
+   "category": "2 Seed — Signature Math",
+   "status": "LIVE",
+   "description": "Own database + database AI + separate phone app, networked to Singularity AI; live 200"
+  },
+  {
+   "name": "Signature Generator 2.0",
+   "url": "https://justinahiggins614-cmyk.github.io/signature-math/v2/generator/",
+   "category": "2 Seed — Signature Math",
+   "status": "LIVE",
+   "description": "Signature Generator 2.0 — website front door in the Signature network (2 Seed — Signature Math); path /signature-math/v2/generator on justinahiggins614-cmyk.github.io; status LIVE (live-verified)."
+  },
+  {
+   "name": "Signature Generator Database 2.0",
+   "url": "https://justinahiggins614-cmyk.github.io/signature-math/v2/generator/database/",
+   "category": "2 Seed — Signature Math",
+   "status": "LIVE",
+   "description": "Own database + database AI + separate phone app, networked to Singularity AI; live 200"
+  },
+  {
+   "name": "Signature Generator Database (original)",
+   "url": "https://justinahiggins614-cmyk.github.io/signature-math/generator/database/",
+   "category": "2 Seed — Signature Math",
+   "status": "LIVE",
+   "description": "Own database + database AI + separate phone app, networked to Singularity AI; live 200"
+  },
+  {
+   "name": "Signature Generator (original)",
+   "url": "https://justinahiggins614-cmyk.github.io/signature-math/generator/",
+   "category": "2 Seed — Signature Math",
+   "status": "LIVE",
+   "description": "Own database + database AI + separate phone app, networked to Singularity AI; live 200"
+  },
+  {
+   "name": "Signature Identity Lab 2.0",
+   "url": "https://justinahiggins614-cmyk.github.io/signature-math/v2/identity/",
+   "category": "2 Seed — Signature Math",
+   "status": "LIVE",
+   "description": "12x12 limitation, rules, repro/collision tests, collapse/expand; live 200"
+  },
+  {
+   "name": "Signature Identity Lab Original",
+   "url": "https://justinahiggins614-cmyk.github.io/signature-math/identity/",
+   "category": "2 Seed — Signature Math",
+   "status": "LIVE",
+   "description": "Original, separate phone app; live 200"
+  },
+  {
+   "name": "Signature Information 2.0",
+   "url": "https://justinahiggins614-cmyk.github.io/signature-math/v2/information/",
+   "category": "2 Seed — Signature Math",
+   "status": "LIVE",
+   "description": "Signature Information 2.0 — website front door in the Signature network (2 Seed — Signature Math); path /signature-math/v2/information on justinahiggins614-cmyk.github.io; status LIVE (live-verified)."
+  },
+  {
+   "name": "Signature Information Database 2.0",
+   "url": "https://justinahiggins614-cmyk.github.io/signature-math/v2/information/database/",
+   "category": "2 Seed — Signature Math",
+   "status": "LIVE",
+   "description": "Own database + database AI + separate phone app, networked to Singularity AI; live 200"
+  },
+  {
+   "name": "Signature Information Database (original)",
+   "url": "https://justinahiggins614-cmyk.github.io/signature-math/information/database/",
+   "category": "2 Seed — Signature Math",
+   "status": "LIVE",
+   "description": "Own database + database AI + separate phone app, networked to Singularity AI; live 200"
+  },
+  {
+   "name": "Signature Information (original)",
+   "url": "https://justinahiggins614-cmyk.github.io/signature-math/information/",
+   "category": "2 Seed — Signature Math",
+   "status": "LIVE",
+   "description": "Own database + database AI + separate phone app, networked to Singularity AI; live 200"
+  },
+  {
+   "name": "Signature Math 2.0",
+   "url": "https://justinahiggins614-cmyk.github.io/signature-math/v2/",
+   "category": "2 Seed — Signature Math",
+   "status": "LIVE",
+   "description": "Signature Math 2.0 — website front door in the Signature network (2 Seed — Signature Math); path /signature-math/v2 on justinahiggins614-cmyk.github.io; status LIVE (live-verified)."
+  },
+  {
+   "name": "Signature Math 2.0 Accessible",
+   "url": "https://justinahiggins614-cmyk.github.io/signature-math/v2/accessible.html",
+   "category": "2 Seed — Signature Math",
+   "status": "LIVE",
+   "description": "Signature Math 2.0 Accessible — accessible plain-text version in the Signature network (2 Seed — Signature Math); path /signature-math/v2/accessible.html on justinahiggins614-cmyk.github.io; status LIVE (live-verified)."
+  },
+  {
+   "name": "Signature Math Classic — Ecosystem Seed",
+   "url": "https://justinahiggins614-cmyk.github.io/signature-math/",
+   "category": "2 Seed — Signature Math",
+   "status": "LIVE",
+   "description": "Signature Math Classic — Ecosystem Seed — website front door in the Signature network (2 Seed — Signature Math); path /signature-math on justinahiggins614-cmyk.github.io; status LIVE (live-verified)."
+  },
+  {
+   "name": "Signature Math Database 2.0",
+   "url": "https://justinahiggins614-cmyk.github.io/signature-math/v2/database/",
+   "category": "2 Seed — Signature Math",
+   "status": "LIVE",
+   "description": "Own database + database AI + separate phone app, networked to Singularity AI; live 200"
+  },
+  {
+   "name": "Signature Math Database (original)",
+   "url": "https://justinahiggins614-cmyk.github.io/signature-math/database/",
+   "category": "2 Seed — Signature Math",
+   "status": "LIVE",
+   "description": "Own database + database AI + separate phone app, networked to Singularity AI; live 200"
+  },
+  {
+   "name": "Signature Network Export JSON",
+   "url": "https://justinahiggins614-cmyk.github.io/signature-math/v2/network.json",
+   "category": "2 Seed — Signature Math",
+   "status": "LIVE",
+   "description": "Singularity registry-ready export; live 200"
+  },
+  {
+   "name": "Signature Spec 2.0",
+   "url": "https://justinahiggins614-cmyk.github.io/signature-math/v2/spec/",
+   "category": "2 Seed — Signature Math",
+   "status": "LIVE",
+   "description": "Signature Spec 2.0 — website front door in the Signature network (2 Seed — Signature Math); path /signature-math/v2/spec on justinahiggins614-cmyk.github.io; status LIVE (live-verified)."
+  },
+  {
+   "name": "Signature Spec Database 2.0",
+   "url": "https://justinahiggins614-cmyk.github.io/signature-math/v2/spec/database/",
+   "category": "2 Seed — Signature Math",
+   "status": "LIVE",
+   "description": "Own database + database AI + separate phone app, networked to Singularity AI; live 200"
+  },
+  {
+   "name": "Signature Spec Database (original)",
+   "url": "https://justinahiggins614-cmyk.github.io/signature-math/spec/database/",
+   "category": "2 Seed — Signature Math",
+   "status": "LIVE",
+   "description": "Own database + database AI + separate phone app, networked to Singularity AI; live 200"
+  },
+  {
+   "name": "Signature Spec (original)",
+   "url": "https://justinahiggins614-cmyk.github.io/signature-math/spec/",
+   "category": "2 Seed — Signature Math",
+   "status": "LIVE",
+   "description": "Own database + database AI + separate phone app, networked to Singularity AI; live 200"
+  },
+  {
+   "name": "Anything Maker 2.0",
+   "url": "https://justinahiggins614-cmyk.github.io/signature-anything-maker-2-0/",
+   "category": "3 Flagships — ELF / Law / Maker",
+   "status": "LIVE",
+   "description": "Anything Maker 2.0 — website front door in the Signature network (3 Flagships — ELF / Law / Maker); path /signature-anything-maker-2-0 on justinahiggins614-cmyk.github.io; status LIVE (live-verified)."
+  },
+  {
+   "name": "Blueprint Maker",
+   "url": "https://justinahiggins614-cmyk.github.io/signature-anything-maker-2-0/blueprint-maker/",
+   "category": "3 Flagships — ELF / Law / Maker",
+   "status": "LIVE",
+   "description": "Blueprint Maker — website front door in the Signature network (3 Flagships — ELF / Law / Maker); path /signature-anything-maker-2-0/blueprint-maker on justinahiggins614-cmyk.github.io; status LIVE (live-verified)."
+  },
+  {
+   "name": "ELF 2.0 — Legal Paperwork Help",
+   "url": "https://justinahiggins614-cmyk.github.io/signature-case-advocate/v2/",
+   "category": "3 Flagships — ELF / Law / Maker",
+   "status": "LIVE",
+   "description": "ELF 2.0 — Legal Paperwork Help — website front door in the Signature network (3 Flagships — ELF / Law / Maker); path /signature-case-advocate/v2 on justinahiggins614-cmyk.github.io; status LIVE (live-verified)."
+  },
+  {
+   "name": "ELF Classic",
+   "url": "https://justinahiggins614-cmyk.github.io/signature-case-advocate/",
+   "category": "3 Flagships — ELF / Law / Maker",
+   "status": "LIVE",
+   "description": "original, untouched"
+  },
+  {
+   "name": "ELF Classic + App",
+   "url": "https://justinahiggins614-cmyk.github.io/signature-case-advocate/app/",
+   "category": "3 Flagships — ELF / Law / Maker",
+   "status": "LIVE",
+   "description": "ELF Classic + App — website front door in the Signature network (3 Flagships — ELF / Law / Maker); path /signature-case-advocate/app on justinahiggins614-cmyk.github.io; status LIVE (live-verified)."
+  },
+  {
+   "name": "Signature Law Library",
+   "url": "https://justinahiggins614-cmyk.github.io/signature-law-library/",
+   "category": "3 Flagships — ELF / Law / Maker",
+   "status": "LIVE",
+   "description": "Signature Law Library — website front door in the Signature network (3 Flagships — ELF / Law / Maker); path /signature-law-library on justinahiggins614-cmyk.github.io; status LIVE (live-verified)."
+  },
+  {
+   "name": "Skills Store — 3,440",
+   "url": "https://justinahiggins614-cmyk.github.io/signature-anything-maker-2-0/skills-store/",
+   "category": "3 Flagships — ELF / Law / Maker",
+   "status": "LIVE",
+   "description": "Skills Store — 3,440 — website front door in the Signature network (3 Flagships — ELF / Law / Maker); path /signature-anything-maker-2-0/skills-store on justinahiggins614-cmyk.github.io; status LIVE (live-verified)."
+  },
+  {
+   "name": "Violation Catalog — 484 Types",
+   "url": "https://justinahiggins614-cmyk.github.io/signature-law-library/violations.html",
+   "category": "3 Flagships — ELF / Law / Maker",
+   "status": "LIVE",
+   "description": "Violation Catalog — 484 Types — website front door in the Signature network (3 Flagships — ELF / Law / Maker); path /signature-law-library/violations.html on justinahiggins614-cmyk.github.io; status LIVE (live-verified)."
+  },
+  {
+   "name": "Web Development Kit",
+   "url": "https://justinahiggins614-cmyk.github.io/signature-anything-maker-2-0/kit/",
+   "category": "3 Flagships — ELF / Law / Maker",
+   "status": "LIVE",
+   "description": "Web Development Kit — website front door in the Signature network (3 Flagships — ELF / Law / Maker); path /signature-anything-maker-2-0/kit on justinahiggins614-cmyk.github.io; status LIVE (live-verified)."
+  },
+  {
+   "name": "Completion / Final Roadmap",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/completion/",
+   "category": "4 Mall Wings — Ecosystem / Container / Q&A / Completion",
+   "status": "LIVE",
+   "description": "Completion / Final Roadmap — website front door in the Signature network (4 Mall Wings — Ecosystem / Container / Q&A / Completion); path /technological-singularity-2-0/completion on justinahiggins614-cmyk.github.io; status LIVE (live-verified)."
+  },
+  {
+   "name": "Container — Every Compartment",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/container/",
+   "category": "4 Mall Wings — Ecosystem / Container / Q&A / Completion",
+   "status": "LIVE",
+   "description": "Container — Every Compartment — website front door in the Signature network (4 Mall Wings — Ecosystem / Container / Q&A / Completion); path /technological-singularity-2-0/container on justinahiggins614-cmyk.github.io; status LIVE (live-verified)."
+  },
+  {
+   "name": "Ecosystem Home Example — Signature Math",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/ecosystem/signature-math/",
+   "category": "4 Mall Wings — Ecosystem / Container / Q&A / Completion",
+   "status": "LIVE",
+   "description": "37 service homes live under ecosystem/; hub is canonical index"
+  },
+  {
+   "name": "Ecosystem Hub — Every Home Is a Service",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/ecosystem/",
+   "category": "4 Mall Wings — Ecosystem / Container / Q&A / Completion",
+   "status": "LIVE",
+   "description": "Ecosystem Hub — Every Home Is a Service — website front door in the Signature network (4 Mall Wings — Ecosystem / Container / Q&A / Completion); path /technological-singularity-2-0/ecosystem on justinahiggins614-cmyk.github.io; status LIVE (live-verified)."
+  },
+  {
+   "name": "Q&A Databases",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/qa/",
+   "category": "4 Mall Wings — Ecosystem / Container / Q&A / Completion",
+   "status": "LIVE",
+   "description": "Q&A Databases — website front door in the Signature network (4 Mall Wings — Ecosystem / Container / Q&A / Completion); path /technological-singularity-2-0/qa on justinahiggins614-cmyk.github.io; status LIVE (live-verified)."
+  },
+  {
+   "name": "Signature Seed Spec (Completion)",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/completion/signature-seed.html",
+   "category": "4 Mall Wings — Ecosystem / Container / Q&A / Completion",
+   "status": "LIVE",
+   "description": "Signature Seed Spec (Completion) — website front door in the Signature network (4 Mall Wings — Ecosystem / Container / Q&A / Completion); path /technological-singularity-2-0/completion/signature-seed.html on justinahiggins614-cmyk.github.io; status LIVE (live-verified)."
+  },
+  {
+   "name": "Singularity 2.0 Accessible",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/accessible.html",
+   "category": "4 Mall Wings — Ecosystem / Container / Q&A / Completion",
+   "status": "LIVE",
+   "description": "Singularity 2.0 Accessible — accessible plain-text version in the Signature network (4 Mall Wings — Ecosystem / Container / Q&A / Completion); path /technological-singularity-2-0/accessible.html on justinahiggins614-cmyk.github.io; status LIVE (live-verified)."
+  },
+  {
+   "name": "Test Dashboard",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/completion/test-dashboard.html",
+   "category": "4 Mall Wings — Ecosystem / Container / Q&A / Completion",
+   "status": "LIVE",
+   "description": "Phase 1 proof"
+  },
+  {
+   "name": "10. The Signature PC System Depository",
+   "url": "https://justinahiggins614-cmyk.github.io/jah-computer-systems/",
+   "category": "5 Canonical 39 Stores (originals)",
+   "status": "LIVE",
+   "description": "10. The Signature PC System Depository — website front door in the Signature network (5 Canonical 39 Stores (originals)); path /jah-computer-systems on justinahiggins614-cmyk.github.io; status LIVE (live-verified)."
+  },
+  {
+   "name": "11. The Signature Book Depository",
+   "url": "https://justinahiggins614-cmyk.github.io/signature-books/",
+   "category": "5 Canonical 39 Stores (originals)",
+   "status": "LIVE",
+   "description": "11. The Signature Book Depository — website front door in the Signature network (5 Canonical 39 Stores (originals)); path /signature-books on justinahiggins614-cmyk.github.io; status LIVE (live-verified)."
+  },
+  {
+   "name": "12. The Signature Comic Store",
+   "url": "https://justinahiggins614-cmyk.github.io/signature-comics/",
+   "category": "5 Canonical 39 Stores (originals)",
+   "status": "LIVE",
+   "description": "12. The Signature Comic Store — website front door in the Signature network (5 Canonical 39 Stores (originals)); path /signature-comics on justinahiggins614-cmyk.github.io; status LIVE (live-verified)."
+  },
+  {
+   "name": "13. The Signature Global Newspaper Archive",
+   "url": "https://justinahiggins614-cmyk.github.io/signature-newspapers/",
+   "category": "5 Canonical 39 Stores (originals)",
+   "status": "LIVE",
+   "description": "13. The Signature Global Newspaper Archive — website front door in the Signature network (5 Canonical 39 Stores (originals)); path /signature-newspapers on justinahiggins614-cmyk.github.io; status LIVE (live-verified)."
+  },
+  {
+   "name": "14. The Signature AI Mix and Match Generator",
+   "url": "https://justinahiggins614-cmyk.github.io/signature-backend/",
+   "category": "5 Canonical 39 Stores (originals)",
+   "status": "LIVE",
+   "description": "14. The Signature AI Mix and Match Generator — website front door in the Signature network (5 Canonical 39 Stores (originals)); path /signature-backend on justinahiggins614-cmyk.github.io; status LIVE (live-verified)."
+  },
+  {
+   "name": "15. The Signature Boundless Generator Archive",
+   "url": "https://justinahiggins614-cmyk.github.io/signature-boundless-generators/",
+   "category": "5 Canonical 39 Stores (originals)",
+   "status": "LIVE",
+   "description": "15. The Signature Boundless Generator Archive — website front door in the Signature network (5 Canonical 39 Stores (originals)); path /signature-boundless-generators on justinahiggins614-cmyk.github.io; status LIVE (live-verified)."
+  },
+  {
+   "name": "16. The Signature AI Mix Lab",
+   "url": "https://justinahiggins614-cmyk.github.io/signature-ai-mixlab/",
+   "category": "5 Canonical 39 Stores (originals)",
+   "status": "LIVE",
+   "description": "16. The Signature AI Mix Lab — website front door in the Signature network (5 Canonical 39 Stores (originals)); path /signature-ai-mixlab on justinahiggins614-cmyk.github.io; status LIVE (live-verified)."
+  },
+  {
+   "name": "17. AI Olympics",
+   "url": "https://justinahiggins614-cmyk.github.io/signature-ai-olypics/",
+   "category": "5 Canonical 39 Stores (originals)",
+   "status": "LIVE",
+   "description": "17. AI Olympics — website front door in the Signature network (5 Canonical 39 Stores (originals)); path /signature-ai-olypics on justinahiggins614-cmyk.github.io; status LIVE (live-verified)."
+  },
+  {
+   "name": "18. The Signature Computer Chip Maker and Archive",
+   "url": "https://justinahiggins614-cmyk.github.io/signature-chip-maker/",
+   "category": "5 Canonical 39 Stores (originals)",
+   "status": "LIVE",
+   "description": "18. The Signature Computer Chip Maker and Archive — website front door in the Signature network (5 Canonical 39 Stores (originals)); path /signature-chip-maker on justinahiggins614-cmyk.github.io; status LIVE (live-verified)."
+  },
+  {
+   "name": "19. The Signature App Archive",
+   "url": "https://justinahiggins614-cmyk.github.io/signature-app-archive/",
+   "category": "5 Canonical 39 Stores (originals)",
+   "status": "LIVE",
+   "description": "19. The Signature App Archive — website front door in the Signature network (5 Canonical 39 Stores (originals)); path /signature-app-archive on justinahiggins614-cmyk.github.io; status LIVE (live-verified)."
+  },
+  {
+   "name": "20. The Signature AI to Robot Matcher",
+   "url": "https://justinahiggins614-cmyk.github.io/signature-ai-robot-matcher/",
+   "category": "5 Canonical 39 Stores (originals)",
+   "status": "LIVE",
+   "description": "20. The Signature AI to Robot Matcher — website front door in the Signature network (5 Canonical 39 Stores (originals)); path /signature-ai-robot-matcher on justinahiggins614-cmyk.github.io; status LIVE (live-verified)."
+  },
+  {
+   "name": "21. The Signature Experiment Solver",
+   "url": "https://justinahiggins614-cmyk.github.io/signature-experiment-solver/",
+   "category": "5 Canonical 39 Stores (originals)",
+   "status": "LIVE",
+   "description": "21. The Signature Experiment Solver — website front door in the Signature network (5 Canonical 39 Stores (originals)); path /signature-experiment-solver on justinahiggins614-cmyk.github.io; status LIVE (live-verified)."
+  },
+  {
+   "name": "22. Signature AI Pixel",
+   "url": "https://justinahiggins614-cmyk.github.io/signature-ai-image-video-maker/",
+   "category": "5 Canonical 39 Stores (originals)",
+   "status": "LIVE",
+   "description": "22. Signature AI Pixel — website front door in the Signature network (5 Canonical 39 Stores (originals)); path /signature-ai-image-video-maker on justinahiggins614-cmyk.github.io; status LIVE (live-verified)."
+  },
+  {
+   "name": "23. Signature Music Studio",
+   "url": "https://justinahiggins614-cmyk.github.io/signature-ai-song-maker/",
+   "category": "5 Canonical 39 Stores (originals)",
+   "status": "LIVE",
+   "description": "23. Signature Music Studio — website front door in the Signature network (5 Canonical 39 Stores (originals)); path /signature-ai-song-maker on justinahiggins614-cmyk.github.io; status LIVE (live-verified)."
+  },
+  {
+   "name": "24. The Signature Mr Fix-It",
+   "url": "https://justinahiggins614-cmyk.github.io/signature-fixit/",
+   "category": "5 Canonical 39 Stores (originals)",
+   "status": "LIVE",
+   "description": "24. The Signature Mr Fix-It — website front door in the Signature network (5 Canonical 39 Stores (originals)); path /signature-fixit on justinahiggins614-cmyk.github.io; status LIVE (live-verified)."
+  },
+  {
+   "name": "25. The Signature University",
+   "url": "https://justinahiggins614-cmyk.github.io/signature-university/",
+   "category": "5 Canonical 39 Stores (originals)",
+   "status": "LIVE",
+   "description": "25. The Signature University — website front door in the Signature network (5 Canonical 39 Stores (originals)); path /signature-university on justinahiggins614-cmyk.github.io; status LIVE (live-verified)."
+  },
+  {
+   "name": "26. Signature Earth",
+   "url": "https://justinahiggins614-cmyk.github.io/signature-earth/",
+   "category": "5 Canonical 39 Stores (originals)",
+   "status": "LIVE",
+   "description": "26. Signature Earth — website front door in the Signature network (5 Canonical 39 Stores (originals)); path /signature-earth on justinahiggins614-cmyk.github.io; status LIVE (live-verified)."
+  },
+  {
+   "name": "27. The Signature Flight School",
+   "url": "https://justinahiggins614-cmyk.github.io/signature-flight-school/",
+   "category": "5 Canonical 39 Stores (originals)",
+   "status": "LIVE",
+   "description": "27. The Signature Flight School — website front door in the Signature network (5 Canonical 39 Stores (originals)); path /signature-flight-school on justinahiggins614-cmyk.github.io; status LIVE (live-verified)."
+  },
+  {
+   "name": "28. The Signature Game Store",
+   "url": "https://justinahiggins614-cmyk.github.io/signature-game-store/",
+   "category": "5 Canonical 39 Stores (originals)",
+   "status": "LIVE",
+   "description": "28. The Signature Game Store — website front door in the Signature network (5 Canonical 39 Stores (originals)); path /signature-game-store on justinahiggins614-cmyk.github.io; status LIVE (live-verified)."
+  },
+  {
+   "name": "29. Signature Website Creator",
+   "url": "https://justinahiggins614-cmyk.github.io/signature-website-creator/",
+   "category": "5 Canonical 39 Stores (originals)",
+   "status": "LIVE",
+   "description": "29. Signature Website Creator — website front door in the Signature network (5 Canonical 39 Stores (originals)); path /signature-website-creator on justinahiggins614-cmyk.github.io; status LIVE (live-verified)."
+  },
+  {
+   "name": "2. Signature Universal Paradox Immune Calculator",
+   "url": "https://justinahiggins614-cmyk.github.io/jah-calculator/",
+   "category": "5 Canonical 39 Stores (originals)",
+   "status": "LIVE",
+   "description": "2. Signature Universal Paradox Immune Calculator — website front door in the Signature network (5 Canonical 39 Stores (originals)); path /jah-calculator on justinahiggins614-cmyk.github.io; status LIVE (live-verified)."
+  },
+  {
+   "name": "30. The Signature Antivirus",
+   "url": "https://justinahiggins614-cmyk.github.io/signature-antivirus/",
+   "category": "5 Canonical 39 Stores (originals)",
+   "status": "LIVE",
+   "description": "30. The Signature Antivirus — website front door in the Signature network (5 Canonical 39 Stores (originals)); path /signature-antivirus on justinahiggins614-cmyk.github.io; status LIVE (live-verified)."
+  },
+  {
+   "name": "31. The Signature OS Updater",
+   "url": "https://justinahiggins614-cmyk.github.io/signature-os-updater/",
+   "category": "5 Canonical 39 Stores (originals)",
+   "status": "LIVE",
+   "description": "31. The Signature OS Updater — website front door in the Signature network (5 Canonical 39 Stores (originals)); path /signature-os-updater on justinahiggins614-cmyk.github.io; status LIVE (live-verified)."
+  },
+  {
+   "name": "32. Signature Space Mapping",
+   "url": "https://justinahiggins614-cmyk.github.io/signature-space-mapping/",
+   "category": "5 Canonical 39 Stores (originals)",
+   "status": "LIVE",
+   "description": "32. Signature Space Mapping — website front door in the Signature network (5 Canonical 39 Stores (originals)); path /signature-space-mapping on justinahiggins614-cmyk.github.io; status LIVE (live-verified)."
+  },
+  {
+   "name": "33. The Signature Cookbook",
+   "url": "https://justinahiggins614-cmyk.github.io/signature-cookbook/",
+   "category": "5 Canonical 39 Stores (originals)",
+   "status": "LIVE",
+   "description": "33. The Signature Cookbook — website front door in the Signature network (5 Canonical 39 Stores (originals)); path /signature-cookbook on justinahiggins614-cmyk.github.io; status LIVE (live-verified)."
+  },
+  {
+   "name": "34. The Signature Spell Check",
+   "url": "https://justinahiggins614-cmyk.github.io/signature-spell-check/",
+   "category": "5 Canonical 39 Stores (originals)",
+   "status": "LIVE",
+   "description": "34. The Signature Spell Check — website front door in the Signature network (5 Canonical 39 Stores (originals)); path /signature-spell-check on justinahiggins614-cmyk.github.io; status LIVE (live-verified)."
+  },
+  {
+   "name": "35. The Signature Image Grid and Measure",
+   "url": "https://justinahiggins614-cmyk.github.io/signature-image-grid-measure/",
+   "category": "5 Canonical 39 Stores (originals)",
+   "status": "LIVE",
+   "description": "35. The Signature Image Grid and Measure — website front door in the Signature network (5 Canonical 39 Stores (originals)); path /signature-image-grid-measure on justinahiggins614-cmyk.github.io; status LIVE (live-verified)."
+  },
+  {
+   "name": "36. The Signature Cyber Mega-Mall",
+   "url": "https://justinahiggins614-cmyk.github.io/signature-cyber-mega-mall/",
+   "category": "5 Canonical 39 Stores (originals)",
+   "status": "LIVE",
+   "description": "36. The Signature Cyber Mega-Mall — website front door in the Signature network (5 Canonical 39 Stores (originals)); path /signature-cyber-mega-mall on justinahiggins614-cmyk.github.io; status LIVE (live-verified)."
+  },
+  {
+   "name": "37. The Signature 3D Print Mega Mall",
+   "url": "https://justinahiggins614-cmyk.github.io/signature-3d-print/",
+   "category": "5 Canonical 39 Stores (originals)",
+   "status": "LIVE",
+   "description": "37. The Signature 3D Print Mega Mall — website front door in the Signature network (5 Canonical 39 Stores (originals)); path /signature-3d-print on justinahiggins614-cmyk.github.io; status LIVE (live-verified)."
+  },
+  {
+   "name": "38. Signature Llama 2.0",
+   "url": "https://justinahiggins614-cmyk.github.io/signature-llama-2/",
+   "category": "5 Canonical 39 Stores (originals)",
+   "status": "LIVE",
+   "description": "38. Signature Llama 2.0 — website front door in the Signature network (5 Canonical 39 Stores (originals)); path /signature-llama-2 on justinahiggins614-cmyk.github.io; status LIVE (live-verified)."
+  },
+  {
+   "name": "39. The Signature AI",
+   "url": "https://justinahiggins614-cmyk.github.io/signature-the-ai/",
+   "category": "5 Canonical 39 Stores (originals)",
+   "status": "LIVE",
+   "description": "39. The Signature AI — website front door in the Signature network (5 Canonical 39 Stores (originals)); path /signature-the-ai on justinahiggins614-cmyk.github.io; status LIVE (live-verified)."
+  },
+  {
+   "name": "3. The Signature Dictionary",
+   "url": "https://justinahiggins614-cmyk.github.io/jah-dictionary/",
+   "category": "5 Canonical 39 Stores (originals)",
+   "status": "LIVE",
+   "description": "3. The Signature Dictionary — website front door in the Signature network (5 Canonical 39 Stores (originals)); path /jah-dictionary on justinahiggins614-cmyk.github.io; status LIVE (live-verified)."
+  },
+  {
+   "name": "4. JAH Wiki",
+   "url": "https://justinahiggins614-cmyk.github.io/jah-wiki/",
+   "category": "5 Canonical 39 Stores (originals)",
+   "status": "LIVE",
+   "description": "4. JAH Wiki — website front door in the Signature network (5 Canonical 39 Stores (originals)); path /jah-wiki on justinahiggins614-cmyk.github.io; status LIVE (live-verified)."
+  },
+  {
+   "name": "5. JAH-N Wiki Leaks",
+   "url": "https://justinahiggins614-cmyk.github.io/jah-n-wiki-leaks/",
+   "category": "5 Canonical 39 Stores (originals)",
+   "status": "LIVE",
+   "description": "5. JAH-N Wiki Leaks — website front door in the Signature network (5 Canonical 39 Stores (originals)); path /jah-n-wiki-leaks on justinahiggins614-cmyk.github.io; status LIVE (live-verified)."
+  },
+  {
+   "name": "6. Signature Llama",
+   "url": "https://justinahiggins614-cmyk.github.io/signature-llama/",
+   "category": "5 Canonical 39 Stores (originals)",
+   "status": "LIVE",
+   "description": "6. Signature Llama — website front door in the Signature network (5 Canonical 39 Stores (originals)); path /signature-llama on justinahiggins614-cmyk.github.io; status LIVE (live-verified)."
+  },
+  {
+   "name": "7. The Signature AI Phone Book",
+   "url": "https://justinahiggins614-cmyk.github.io/jah-ai-models/",
+   "category": "5 Canonical 39 Stores (originals)",
+   "status": "LIVE",
+   "description": "7. The Signature AI Phone Book — website front door in the Signature network (5 Canonical 39 Stores (originals)); path /jah-ai-models on justinahiggins614-cmyk.github.io; status LIVE (live-verified)."
+  },
+  {
+   "name": "8. Globally Rejustered Patent Catalog",
+   "url": "https://justinahiggins614-cmyk.github.io/cyber-patent-catalog/",
+   "category": "5 Canonical 39 Stores (originals)",
+   "status": "LIVE",
+   "description": "8. Globally Rejustered Patent Catalog — website front door in the Signature network (5 Canonical 39 Stores (originals)); path /cyber-patent-catalog on justinahiggins614-cmyk.github.io; status LIVE (live-verified)."
+  },
+  {
+   "name": "9. Signature Spec Catalog Pending Patents",
+   "url": "https://justinahiggins614-cmyk.github.io/signature-one-archive/",
+   "category": "5 Canonical 39 Stores (originals)",
+   "status": "LIVE",
+   "description": "9. Signature Spec Catalog Pending Patents — website front door in the Signature network (5 Canonical 39 Stores (originals)); path /signature-one-archive on justinahiggins614-cmyk.github.io; status LIVE (live-verified)."
+  },
+  {
+   "name": "Accessible Directory",
+   "url": "https://justinahiggins614-cmyk.github.io/jah-databases/accessible/",
+   "category": "6 Backend — Lists / Databases / Command",
+   "status": "MISSING",
+   "description": "Accessible Directory — accessible plain-text version in the Signature network (6 Backend — Lists / Databases / Command); path /jah-databases/accessible on justinahiggins614-cmyk.github.io; status MISSING (honestly labeled, not claimed live)."
+  },
+  {
+   "name": "AI Models List (original db)",
+   "url": "https://justinahiggins614-cmyk.github.io/jah-databases/db/ai-models/",
+   "category": "6 Backend — Lists / Databases / Command",
+   "status": "SHARD-PENDING",
+   "description": "Phone Book + Container live meanwhile"
+  },
+  {
+   "name": "API (machine-readable)",
+   "url": "https://justinahiggins614-cmyk.github.io/jah-databases/api.json",
+   "category": "6 Backend — Lists / Databases / Command",
+   "status": "LIVE",
+   "description": "API (machine-readable) — machine-readable data/API file in the Signature network (6 Backend — Lists / Databases / Command); path /jah-databases/api.json on justinahiggins614-cmyk.github.io; status LIVE (live-verified)."
+  },
+  {
+   "name": "Calculator List",
+   "url": "https://justinahiggins614-cmyk.github.io/jah-databases/db/calculators/universal-calculator-directory.html",
+   "category": "6 Backend — Lists / Databases / Command",
+   "status": "SHARD-PENDING",
+   "description": "Calculator List — website front door in the Signature network (6 Backend — Lists / Databases / Command); path /jah-databases/db/calculators/universal-calculator-directory.html on justinahiggins614-cmyk.github.io; status SHARD-PENDING (honestly labeled, not claimed live)."
+  },
+  {
+   "name": "Generators List — Registry",
+   "url": "https://justinahiggins614-cmyk.github.io/jah-databases/generator-registry.html",
+   "category": "6 Backend — Lists / Databases / Command",
+   "status": "LIVE",
+   "description": "Generators List — Registry — website front door in the Signature network (6 Backend — Lists / Databases / Command); path /jah-databases/generator-registry.html on justinahiggins614-cmyk.github.io; status LIVE (live-verified)."
+  },
+  {
+   "name": "JAH Databases — Network Home / Databases List",
+   "url": "https://justinahiggins614-cmyk.github.io/jah-databases/",
+   "category": "6 Backend — Lists / Databases / Command",
+   "status": "LIVE",
+   "description": "JAH Databases — Network Home / Databases List — website front door in the Signature network (6 Backend — Lists / Databases / Command); path /jah-databases on justinahiggins614-cmyk.github.io; status LIVE (live-verified)."
+  },
+  {
+   "name": "Labs List",
+   "url": "https://justinahiggins614-cmyk.github.io/jah-databases/db/labs/",
+   "category": "6 Backend — Lists / Databases / Command",
+   "status": "SHARD-PENDING",
+   "description": "Labs List — website front door in the Signature network (6 Backend — Lists / Databases / Command); path /jah-databases/db/labs on justinahiggins614-cmyk.github.io; status SHARD-PENDING (honestly labeled, not claimed live)."
+  },
+  {
+   "name": "LLMs.txt (AI-readable)",
+   "url": "https://justinahiggins614-cmyk.github.io/jah-databases/llms.txt",
+   "category": "6 Backend — Lists / Databases / Command",
+   "status": "LIVE",
+   "description": "LLMs.txt (AI-readable) — machine-readable data/API file in the Signature network (6 Backend — Lists / Databases / Command); path /jah-databases/llms.txt on justinahiggins614-cmyk.github.io; status LIVE (live-verified)."
+  },
+  {
+   "name": "'Merica-L Boundless Ecosystem OS",
+   "url": "https://justinahiggins614-cmyk.github.io/jah-databases/the-merica-l-boundless-ecosystem-os.html",
+   "category": "6 Backend — Lists / Databases / Command",
+   "status": "LIVE",
+   "description": "'Merica-L Boundless Ecosystem OS — website front door in the Signature network (6 Backend — Lists / Databases / Command); path /jah-databases/the-merica-l-boundless-ecosystem-os.html on justinahiggins614-cmyk.github.io; status LIVE (live-verified)."
+  },
+  {
+   "name": "'Merica-L Command Center",
+   "url": "https://justinahiggins614-cmyk.github.io/jah-databases/command-center.html",
+   "category": "6 Backend — Lists / Databases / Command",
+   "status": "LIVE",
+   "description": "'Merica-L Command Center — website front door in the Signature network (6 Backend — Lists / Databases / Command); path /jah-databases/command-center.html on justinahiggins614-cmyk.github.io; status LIVE (live-verified)."
+  },
+  {
+   "name": "Programs List",
+   "url": "https://justinahiggins614-cmyk.github.io/jah-databases/db/programs/",
+   "category": "6 Backend — Lists / Databases / Command",
+   "status": "SHARD-PENDING",
+   "description": "Programs List — website front door in the Signature network (6 Backend — Lists / Databases / Command); path /jah-databases/db/programs on justinahiggins614-cmyk.github.io; status SHARD-PENDING (honestly labeled, not claimed live)."
+  },
+  {
+   "name": "Singularity Developer Repository",
+   "url": "https://github.com/justinahiggins614-cmyk/technological-singularity",
+   "category": "6 Backend — Lists / Databases / Command",
+   "status": "LIVE",
+   "description": "Singularity Developer Repository — website front door in the Signature network (6 Backend — Lists / Databases / Command); path /justinahiggins614-cmyk/technological-singularity on github.com; status LIVE (live-verified)."
+  },
+  {
+   "name": "Softwares List",
+   "url": "https://justinahiggins614-cmyk.github.io/jah-databases/db/softwares/",
+   "category": "6 Backend — Lists / Databases / Command",
+   "status": "SHARD-PENDING",
+   "description": "Softwares List — website front door in the Signature network (6 Backend — Lists / Databases / Command); path /jah-databases/db/softwares on justinahiggins614-cmyk.github.io; status SHARD-PENDING (honestly labeled, not claimed live)."
+  },
+  {
+   "name": "Specks List",
+   "url": "https://justinahiggins614-cmyk.github.io/jah-databases/db/specks/",
+   "category": "6 Backend — Lists / Databases / Command",
+   "status": "SHARD-PENDING",
+   "description": "Specks List — website front door in the Signature network (6 Backend — Lists / Databases / Command); path /jah-databases/db/specks on justinahiggins614-cmyk.github.io; status SHARD-PENDING (honestly labeled, not claimed live)."
+  },
+  {
+   "name": "Tools List",
+   "url": "https://justinahiggins614-cmyk.github.io/jah-databases/db/tools/",
+   "category": "6 Backend — Lists / Databases / Command",
+   "status": "SHARD-PENDING",
+   "description": "Tools List — website front door in the Signature network (6 Backend — Lists / Databases / Command); path /jah-databases/db/tools on justinahiggins614-cmyk.github.io; status SHARD-PENDING (honestly labeled, not claimed live)."
+  },
+  {
+   "name": "Websites List — All Websites",
+   "url": "https://justinahiggins614-cmyk.github.io/jah-databases/all-websites.html",
+   "category": "6 Backend — Lists / Databases / Command",
+   "status": "LIVE",
+   "description": "Websites List — All Websites — website front door in the Signature network (6 Backend — Lists / Databases / Command); path /jah-databases/all-websites.html on justinahiggins614-cmyk.github.io; status LIVE (live-verified)."
+  },
+  {
+   "name": "Anything Maker Pull Manifest",
+   "url": "https://justinahiggins614-cmyk.github.io/signature-anything-maker-2-0/pull-manifest.json",
+   "category": "7 Machine-Readable / API / Accessible",
+   "status": "LIVE",
+   "description": "Anything Maker Pull Manifest — machine-readable data/API file in the Signature network (7 Machine-Readable / API / Accessible); path /signature-anything-maker-2-0/pull-manifest.json on justinahiggins614-cmyk.github.io; status LIVE (live-verified)."
+  },
+  {
+   "name": "Completion Final Report (txt)",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/completion/FINAL-REPORT.txt",
+   "category": "7 Machine-Readable / API / Accessible",
+   "status": "LIVE",
+   "description": "Completion Final Report (txt) — machine-readable data/API file in the Signature network (7 Machine-Readable / API / Accessible); path /technological-singularity-2-0/completion/FINAL-REPORT.txt on justinahiggins614-cmyk.github.io; status LIVE (live-verified)."
+  },
+  {
+   "name": "Container Master Index (JSON)",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/container/master-index.json",
+   "category": "7 Machine-Readable / API / Accessible",
+   "status": "LIVE",
+   "description": "150 entries / 145 unique / 45 live / 105 package at last verify"
+  },
+  {
+   "name": "Law Library Accessible",
+   "url": "https://justinahiggins614-cmyk.github.io/signature-law-library/accessible.html",
+   "category": "7 Machine-Readable / API / Accessible",
+   "status": "LIVE",
+   "description": "Law Library Accessible — accessible plain-text version in the Signature network (7 Machine-Readable / API / Accessible); path /signature-law-library/accessible.html on justinahiggins614-cmyk.github.io; status LIVE (live-verified)."
+  },
+  {
+   "name": "Law Library API",
+   "url": "https://justinahiggins614-cmyk.github.io/signature-law-library/api.json",
+   "category": "7 Machine-Readable / API / Accessible",
+   "status": "LIVE",
+   "description": "Law Library API — machine-readable data/API file in the Signature network (7 Machine-Readable / API / Accessible); path /signature-law-library/api.json on justinahiggins614-cmyk.github.io; status LIVE (live-verified)."
+  },
+  {
+   "name": "Law Library Pull Manifest",
+   "url": "https://justinahiggins614-cmyk.github.io/signature-law-library/pull-manifest.json",
+   "category": "7 Machine-Readable / API / Accessible",
+   "status": "LIVE",
+   "description": "Law Library Pull Manifest — machine-readable data/API file in the Signature network (7 Machine-Readable / API / Accessible); path /signature-law-library/pull-manifest.json on justinahiggins614-cmyk.github.io; status LIVE (live-verified)."
+  },
+  {
+   "name": "Signature Math 2.0 Audit (txt)",
+   "url": "https://justinahiggins614-cmyk.github.io/signature-math/v2/AUDIT-2.0.txt",
+   "category": "7 Machine-Readable / API / Accessible",
+   "status": "LIVE",
+   "description": "classic-missing 0"
+  },
+  {
+   "name": "Signature Math 2.0 Gates (txt)",
+   "url": "https://justinahiggins614-cmyk.github.io/signature-math/v2/GATES.txt",
+   "category": "7 Machine-Readable / API / Accessible",
+   "status": "LIVE",
+   "description": "gates 1-19 pass, 20 cloud pending at last verify"
+  },
+  {
+   "name": "Singularity 2.0 Accessible (txt)",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/accessible.txt",
+   "category": "7 Machine-Readable / API / Accessible",
+   "status": "LIVE",
+   "description": "Singularity 2.0 Accessible (txt) — machine-readable data/API file in the Signature network (7 Machine-Readable / API / Accessible); path /technological-singularity-2-0/accessible.txt on justinahiggins614-cmyk.github.io; status LIVE (live-verified)."
+  },
+  {
+   "name": "Mall — Accessible Index",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/mall/accessible-index.html",
+   "category": "8 Mall Gap Index Pages (2.0)",
+   "status": "LIVE",
+   "description": "Mall — Accessible Index — accessible plain-text version in the Signature network (8 Mall Gap Index Pages (2.0)); path /technological-singularity-2-0/mall/accessible-index.html on justinahiggins614-cmyk.github.io; status LIVE (live-verified)."
+  },
+  {
+   "name": "Mall — AI Models",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/mall/ai-models.html",
+   "category": "8 Mall Gap Index Pages (2.0)",
+   "status": "LIVE",
+   "description": "Mall — AI Models — website front door in the Signature network (8 Mall Gap Index Pages (2.0)); path /technological-singularity-2-0/mall/ai-models.html on justinahiggins614-cmyk.github.io; status LIVE (live-verified)."
+  },
+  {
+   "name": "Mall — Calculators",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/mall/calculators.html",
+   "category": "8 Mall Gap Index Pages (2.0)",
+   "status": "LIVE",
+   "description": "routes live; original db list shard-pending"
+  },
+  {
+   "name": "Mall — Labs",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/mall/labs.html",
+   "category": "8 Mall Gap Index Pages (2.0)",
+   "status": "LIVE",
+   "description": "Mall — Labs — website front door in the Signature network (8 Mall Gap Index Pages (2.0)); path /technological-singularity-2-0/mall/labs.html on justinahiggins614-cmyk.github.io; status LIVE (live-verified)."
+  },
+  {
+   "name": "Mall Map (index)",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/mall/",
+   "category": "8 Mall Gap Index Pages (2.0)",
+   "status": "LIVE",
+   "description": "map only, originals remain main links"
+  },
+  {
+   "name": "Mall — Programs",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/mall/programs.html",
+   "category": "8 Mall Gap Index Pages (2.0)",
+   "status": "LIVE",
+   "description": "Mall — Programs — website front door in the Signature network (8 Mall Gap Index Pages (2.0)); path /technological-singularity-2-0/mall/programs.html on justinahiggins614-cmyk.github.io; status LIVE (live-verified)."
+  },
+  {
+   "name": "Mall — Softwares",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/mall/softwares.html",
+   "category": "8 Mall Gap Index Pages (2.0)",
+   "status": "LIVE",
+   "description": "Mall — Softwares — website front door in the Signature network (8 Mall Gap Index Pages (2.0)); path /technological-singularity-2-0/mall/softwares.html on justinahiggins614-cmyk.github.io; status LIVE (live-verified)."
+  },
+  {
+   "name": "Mall — Specks",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/mall/specks.html",
+   "category": "8 Mall Gap Index Pages (2.0)",
+   "status": "LIVE",
+   "description": "Mall — Specks — website front door in the Signature network (8 Mall Gap Index Pages (2.0)); path /technological-singularity-2-0/mall/specks.html on justinahiggins614-cmyk.github.io; status LIVE (live-verified)."
+  },
+  {
+   "name": "Mall — Tools",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/mall/tools.html",
+   "category": "8 Mall Gap Index Pages (2.0)",
+   "status": "LIVE",
+   "description": "Mall — Tools — website front door in the Signature network (8 Mall Gap Index Pages (2.0)); path /technological-singularity-2-0/mall/tools.html on justinahiggins614-cmyk.github.io; status LIVE (live-verified)."
+  },
+  {
+   "name": "Universal Construction & Memory Engine",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/construction-engine/",
+   "category": "9 Construction Engine (live 2026-12-23)",
+   "status": "LIVE",
+   "description": "Built+executed 15/15; published commit 1ee8556; live verified 200 2026-12-23"
+  },
+  {
+   "name": "Universal Construction & Memory Engine — Accessible (txt)",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/construction-engine/accessible.txt",
+   "category": "9 Construction Engine (live 2026-12-23)",
+   "status": "LIVE",
+   "description": "Plain-text accessible version; live verified 200 2026-12-23"
+  },
+  {
+   "name": "Signature Broad Database 2.0 + DB AI",
+   "url": "https://justinahiggins614-cmyk.github.io/signature-math/v2/broad/database/",
+   "category": "Database (Signature network)",
+   "status": "LIVE",
+   "description": "Own database 2.0 + DB AI, Broad"
+  },
+  {
+   "name": "Signature Broad Database + DB AI",
+   "url": "https://justinahiggins614-cmyk.github.io/signature-math/broad/database/",
+   "category": "Database (Signature network)",
+   "status": "LIVE",
+   "description": "Own database + DB AI, Broad original"
+  },
+  {
+   "name": "Links Front Doors JSON",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/links/front-doors.json",
+   "category": "Machine-readable / API",
+   "status": "LIVE",
+   "description": "Links Front Doors JSON — machine-readable data/API file in the Signature network (Machine-readable / API); path /technological-singularity-2-0/links/front-doors.json on justinahiggins614-cmyk.github.io; status LIVE (live-verified)."
+  },
+  {
+   "name": "Profession ELFs Singularity registry",
+   "url": "https://justinahiggins614-cmyk.github.io/signature-case-advocate/professions/singularity-registry.json",
+   "category": "Machine-readable / API",
+   "status": "LIVE",
+   "description": "Capability registry export networking all profession ELFs + databases into Singularity AI."
+  },
+  {
+   "name": "Maker Design System 2030",
+   "url": "https://justinahiggins614-cmyk.github.io/signature-anything-maker-2-0/design-system/",
+   "category": "Maker 2.0",
+   "status": "LIVE",
+   "description": "Maker wave1 2026-12-27 tokens/icons pullable"
+  },
+  {
+   "name": "Story Writer",
+   "url": "https://justinahiggins614-cmyk.github.io/signature-anything-maker-2-0/story-writer/",
+   "category": "Maker 2.0",
+   "status": "LIVE",
+   "description": "Seed+genre original story package"
+  },
+  {
+   "name": "Theme Maker",
+   "url": "https://justinahiggins614-cmyk.github.io/signature-anything-maker-2-0/theme-maker/",
+   "category": "Maker 2.0",
+   "status": "LIVE",
+   "description": "Colors to theme tokens package"
+  },
+  {
+   "name": "Website Types Universe",
+   "url": "https://justinahiggins614-cmyk.github.io/signature-anything-maker-2-0/website-types/",
+   "category": "Maker 2.0",
+   "status": "LIVE",
+   "description": "264 types 26 categories static+non-static, ALL-DONE checksum 846ff4badfd26a1f"
+  },
+  {
+   "name": "Plumber ELF 2.0",
+   "url": "https://justinahiggins614-cmyk.github.io/signature-case-advocate/professions/elf.html?id=plumber",
+   "category": "Website 2.0 (Signature network)",
+   "status": "LIVE",
+   "description": "Guided leak/blockage fix, image/video intake on device, calculator, consent-gated draft. Pattern id=72 professions."
+  },
+  {
+   "name": "Plumber ELF Database 2.0 + DB AI",
+   "url": "https://justinahiggins614-cmyk.github.io/signature-case-advocate/professions/database.html?id=plumber",
+   "category": "Website 2.0 (Signature network)",
+   "status": "LIVE",
+   "description": "Own database per profession with local DB AI; pattern id=72 professions."
+  },
+  {
+   "name": "Profession ELFs hub",
+   "url": "https://justinahiggins614-cmyk.github.io/signature-case-advocate/professions/",
+   "category": "Website 2.0 (Signature network)",
+   "status": "LIVE",
+   "description": "72 profession ELFs, 18 fields, original+2.0 separate phone apps, own databases + DB AI, universal maker."
+  },
+  {
+   "name": "Signature Broad 24x24 2.0",
+   "url": "https://justinahiggins614-cmyk.github.io/signature-math/v2/broad/",
+   "category": "Website 2.0 (Signature network)",
+   "status": "LIVE",
+   "description": "Companion footprint 46 ones, interactive lab, canon untouched"
+  },
+  {
+   "name": "Signature Site Index A-Z 2.0",
+   "url": "https://justinahiggins614-cmyk.github.io/signature-math/v2/site-index/",
+   "category": "Website 2.0 (Signature network)",
+   "status": "LIVE",
+   "description": "All sections categorized/alphabetized, definitions"
+  },
+  {
+   "name": "Plumber ELF original",
+   "url": "https://justinahiggins614-cmyk.github.io/signature-case-advocate/professions/original.html?id=plumber",
+   "category": "Website original (Signature network)",
+   "status": "LIVE",
+   "description": "Classic plain version, separate phone app."
+  },
+  {
+   "name": "Plumber Own Database",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/databases/database.html?db=job%3Aplumber",
+   "category": "Website original (Signature network)",
+   "status": "LIVE",
+   "description": "Example per-service database + AI; live 200"
+  },
+  {
+   "name": "Signature Broad 24x24 Original",
+   "url": "https://justinahiggins614-cmyk.github.io/signature-math/broad/",
+   "category": "Website original (Signature network)",
+   "status": "LIVE",
+   "description": "Companion footprint 46 ones, canon core preserved"
+  },
+  {
+   "name": "Signature Site Index A-Z Original",
+   "url": "https://justinahiggins614-cmyk.github.io/signature-math/site-index/",
+   "category": "Website original (Signature network)",
+   "status": "LIVE",
+   "description": "All sections categorized/alphabetized, definitions"
+  }
+ ]
+}

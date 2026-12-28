@@ -1,0 +1,319 @@
+{
+ "database": "technologies",
+ "name": "Technologies Database",
+ "website": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/technologies/",
+ "version": "original + 2.0, same records",
+ "ai": {
+  "name": "Technologies Database AI",
+  "route": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/databases/database.html?db=technologies#ai",
+  "does": "Checks this database records, pulls matches, reorganizes by category/count, delivers answer + download. Local/static; cloud not deployed."
+ },
+ "phone_app": {
+  "name": "Technologies Database",
+  "manifest": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/databases/manifest-technologies.webmanifest",
+  "manifest_original": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/databases/manifest-technologies-original.webmanifest",
+  "note": "Separate installable app identity (own name/start_url/scope); original and 2.0 separate."
+ },
+ "network": {
+  "registry_capability": "database-technologies",
+  "singularity_solver": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/",
+  "hub": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/databases/",
+  "works_with": [
+   "capabilities",
+   "links",
+   "sectors",
+   "technologies",
+   "software"
+  ]
+ },
+ "records": [
+  {
+   "id": "technology:computing",
+   "name": "Computing & software",
+   "category": "technology",
+   "era": "past-present",
+   "description": "Programs, operating systems, databases, networks — the substrate this system runs on.",
+   "service": "Computing & software desk: speck maker, calculator/simulator, research brief, database + database AI, website-type starter — dogfooded in this system where possible."
+  },
+  {
+   "id": "technology:ai-ml",
+   "name": "AI & machine learning",
+   "category": "technology",
+   "era": "present",
+   "description": "Models that learn patterns; here: local rule brain, solver lanes, database AIs, cloud spec-ready not deployed.",
+   "service": "AI & machine learning desk: speck maker, calculator/simulator, research brief, database + database AI, website-type starter — dogfooded in this system where possible."
+  },
+  {
+   "id": "technology:web",
+   "name": "Web technologies",
+   "category": "technology",
+   "era": "present",
+   "description": "HTML/CSS/JS, PWA, APIs, static and non-static sites — every page here dogfoods it.",
+   "service": "Web technologies desk: speck maker, calculator/simulator, research brief, database + database AI, website-type starter — dogfooded in this system where possible."
+  },
+  {
+   "id": "technology:mobile",
+   "name": "Mobile & phone apps",
+   "category": "technology",
+   "era": "present",
+   "description": "Installable PWAs, camera capture, offline shells, touch-first design.",
+   "service": "Mobile & phone apps desk: speck maker, calculator/simulator, research brief, database + database AI, website-type starter — dogfooded in this system where possible."
+  },
+  {
+   "id": "technology:data",
+   "name": "Data & databases",
+   "category": "technology",
+   "era": "present",
+   "description": "Records, registries, search, manifests, collapse/expand verification.",
+   "service": "Data & databases desk: speck maker, calculator/simulator, research brief, database + database AI, website-type starter — dogfooded in this system where possible."
+  },
+  {
+   "id": "technology:energy-tech",
+   "name": "Energy technology",
+   "category": "technology",
+   "era": "present-future",
+   "description": "Solar, wind, storage, grid — calculators and simulators with labeled assumptions.",
+   "service": "Energy technology desk: speck maker, calculator/simulator, research brief, database + database AI, website-type starter — dogfooded in this system where possible."
+  },
+  {
+   "id": "technology:biotech",
+   "name": "Biotechnology (design-study)",
+   "category": "technology",
+   "era": "present-future",
+   "description": "Design-study only with biosafety screening; no pathogen/toxin content.",
+   "service": "Biotechnology (design-study) desk: speck maker, calculator/simulator, research brief, database + database AI, website-type starter — dogfooded in this system where possible."
+  },
+  {
+   "id": "technology:space-tech",
+   "name": "Space technology",
+   "category": "technology",
+   "era": "present-future",
+   "description": "Launch, satellites, orbital systems; simulator where physical cannot be made.",
+   "service": "Space technology desk: speck maker, calculator/simulator, research brief, database + database AI, website-type starter — dogfooded in this system where possible."
+  },
+  {
+   "id": "technology:robotics",
+   "name": "Robotics & automation",
+   "category": "technology",
+   "era": "present-future",
+   "description": "Machines that sense and act; workflow automation demos in-page.",
+   "service": "Robotics & automation desk: speck maker, calculator/simulator, research brief, database + database AI, website-type starter — dogfooded in this system where possible."
+  },
+  {
+   "id": "technology:materials",
+   "name": "Materials & semiconductors",
+   "category": "technology",
+   "era": "present-future",
+   "description": "Chips, BSC/SDCF-1 specks, substrate comparison — physical gates labeled pending lab.",
+   "service": "Materials & semiconductors desk: speck maker, calculator/simulator, research brief, database + database AI, website-type starter — dogfooded in this system where possible."
+  },
+  {
+   "id": "technology:manufacturing-tech",
+   "name": "Manufacturing tech",
+   "category": "technology",
+   "era": "present",
+   "description": "CNC, 3D printing, assembly planning, quality checks.",
+   "service": "Manufacturing tech desk: speck maker, calculator/simulator, research brief, database + database AI, website-type starter — dogfooded in this system where possible."
+  },
+  {
+   "id": "technology:transport-tech",
+   "name": "Transport technology",
+   "category": "technology",
+   "era": "present-future",
+   "description": "EVs, rail, aviation, logistics optimization.",
+   "service": "Transport technology desk: speck maker, calculator/simulator, research brief, database + database AI, website-type starter — dogfooded in this system where possible."
+  },
+  {
+   "id": "technology:health-tech",
+   "name": "Health technology",
+   "category": "technology",
+   "era": "present",
+   "description": "Records, visit prep, device data — information/organize only, no diagnosis/dosing.",
+   "service": "Health technology desk: speck maker, calculator/simulator, research brief, database + database AI, website-type starter — dogfooded in this system where possible."
+  },
+  {
+   "id": "technology:security-tech",
+   "name": "Security technology (defensive)",
+   "category": "technology",
+   "era": "present",
+   "description": "Encryption, access control, audit — defensive only, no exploits.",
+   "service": "Security technology (defensive) desk: speck maker, calculator/simulator, research brief, database + database AI, website-type starter — dogfooded in this system where possible."
+  },
+  {
+   "id": "technology:nothing-tech",
+   "name": "Nothing technology",
+   "category": "technology",
+   "era": "present",
+   "description": "Generating, measuring and designing with nothing/void/zero — working in-page.",
+   "service": "Nothing technology desk: speck maker, calculator/simulator, research brief, database + database AI, website-type starter — dogfooded in this system where possible."
+  },
+  {
+   "id": "technology:future-tech",
+   "name": "Future-grade technologies",
+   "category": "technology",
+   "era": "future",
+   "description": "Scenario-labeled frontier: quantum, fusion, AGI claims — honest status, no parity claims.",
+   "service": "Future-grade technologies desk: speck maker, calculator/simulator, research brief, database + database AI, website-type starter — dogfooded in this system where possible."
+  },
+  {
+   "id": "way-ai:chat",
+   "name": "Use AI: Chat with AI",
+   "category": "way-ai",
+   "era": "present",
+   "description": "Ask, answer, reorganize, deliver in conversation.",
+   "service": "Do it now in-page demo below; solver route; registry capability; honest backend label."
+  },
+  {
+   "id": "way-ai:agent",
+   "name": "Use AI: Agent tasks",
+   "category": "way-ai",
+   "era": "present",
+   "description": "Multi-step work with plan, tools, approvals, artifacts.",
+   "service": "Do it now in-page demo below; solver route; registry capability; honest backend label."
+  },
+  {
+   "id": "way-ai:generator",
+   "name": "Use AI: Generators",
+   "category": "way-ai",
+   "era": "present",
+   "description": "Make specks, sites, stories, themes, databases on beckon.",
+   "service": "Do it now in-page demo below; solver route; registry capability; honest backend label."
+  },
+  {
+   "id": "way-ai:calculator",
+   "name": "Use AI: Calculators",
+   "category": "way-ai",
+   "era": "present",
+   "description": "Exact math with work shown.",
+   "service": "Do it now in-page demo below; solver route; registry capability; honest backend label."
+  },
+  {
+   "id": "way-ai:simulator",
+   "name": "Use AI: Simulators",
+   "category": "way-ai",
+   "era": "present",
+   "description": "Model systems with labeled assumptions before building.",
+   "service": "Do it now in-page demo below; solver route; registry capability; honest backend label."
+  },
+  {
+   "id": "way-ai:vision",
+   "name": "Use AI: Vision (image/video)",
+   "category": "way-ai",
+   "era": "present",
+   "description": "Photo/video intake on device; cloud vision NOT deployed — honest label, guided questions instead.",
+   "service": "Do it now in-page demo below; solver route; registry capability; honest backend label."
+  },
+  {
+   "id": "way-ai:voice",
+   "name": "Use AI: Voice",
+   "category": "way-ai",
+   "era": "present",
+   "description": "Speech in/out where browser supports it; text fallback always.",
+   "service": "Do it now in-page demo below; solver route; registry capability; honest backend label."
+  },
+  {
+   "id": "way-ai:code",
+   "name": "Use AI: Code help",
+   "category": "way-ai",
+   "era": "present",
+   "description": "Write, explain, test and package programs.",
+   "service": "Do it now in-page demo below; solver route; registry capability; honest backend label."
+  },
+  {
+   "id": "way-ai:research",
+   "name": "Use AI: Research",
+   "category": "way-ai",
+   "era": "present",
+   "description": "Keyword lookup, sources, synthesis with citations.",
+   "service": "Do it now in-page demo below; solver route; registry capability; honest backend label."
+  },
+  {
+   "id": "way-ai:automation",
+   "name": "Use AI: Automation",
+   "category": "way-ai",
+   "era": "present",
+   "description": "Repeatable workflows, hourly/daily jobs, drips with ledgers.",
+   "service": "Do it now in-page demo below; solver route; registry capability; honest backend label."
+  },
+  {
+   "id": "way-ai:database-ai",
+   "name": "Use AI: Database AI",
+   "category": "way-ai",
+   "era": "present",
+   "description": "Ask a database; it checks records, pulls, reorganizes, delivers.",
+   "service": "Do it now in-page demo below; solver route; registry capability; honest backend label."
+  },
+  {
+   "id": "way-ai:nothing-ai",
+   "name": "Use AI: Nothing AI",
+   "category": "way-ai",
+   "era": "present",
+   "description": "Generate and verify nothing, empty states, silence.",
+   "service": "Do it now in-page demo below; solver route; registry capability; honest backend label."
+  },
+  {
+   "id": "way-web:static",
+   "name": "Use websites: Static websites",
+   "category": "way-web",
+   "era": "present",
+   "description": "Runs now on Pages: fast, offline-capable, no server.",
+   "service": "Live example in this network + Maker generator starter (original/2.0, static/non-static, phone app, own database)."
+  },
+  {
+   "id": "way-web:nonstatic",
+   "name": "Use websites: Non-static / dynamic",
+   "category": "way-web",
+   "era": "present",
+   "description": "Client app + storage now; backend spec-ready, labeled not deployed.",
+   "service": "Live example in this network + Maker generator starter (original/2.0, static/non-static, phone app, own database)."
+  },
+  {
+   "id": "way-web:pwa",
+   "name": "Use websites: Phone-app websites (PWA)",
+   "category": "way-web",
+   "era": "present",
+   "description": "Installable, separate identity per site, offline shell.",
+   "service": "Live example in this network + Maker generator starter (original/2.0, static/non-static, phone app, own database)."
+  },
+  {
+   "id": "way-web:api",
+   "name": "Use websites: API / machine-readable",
+   "category": "way-web",
+   "era": "present",
+   "description": "JSON/txt for other AIs and programs to discover and invoke.",
+   "service": "Live example in this network + Maker generator starter (original/2.0, static/non-static, phone app, own database)."
+  },
+  {
+   "id": "way-web:accessible",
+   "name": "Use websites: Accessible plain versions",
+   "category": "way-web",
+   "era": "present",
+   "description": "Screen-reader and public-AI readable twins of every site.",
+   "service": "Live example in this network + Maker generator starter (original/2.0, static/non-static, phone app, own database)."
+  },
+  {
+   "id": "way-web:generator-site",
+   "name": "Use websites: Generator websites",
+   "category": "way-web",
+   "era": "present",
+   "description": "The site makes the thing: speck, story, theme, starter ZIP.",
+   "service": "Live example in this network + Maker generator starter (original/2.0, static/non-static, phone app, own database)."
+  },
+  {
+   "id": "way-web:service-site",
+   "name": "Use websites: Service websites",
+   "category": "way-web",
+   "era": "present",
+   "description": "The program does the job in-page; no fake employees.",
+   "service": "Live example in this network + Maker generator starter (original/2.0, static/non-static, phone app, own database)."
+  },
+  {
+   "id": "way-web:product-site",
+   "name": "Use websites: Product websites",
+   "category": "way-web",
+   "era": "present",
+   "description": "Maker/catalog for a real product type, e.g. computer chip maker.",
+   "service": "Live example in this network + Maker generator starter (original/2.0, static/non-static, phone app, own database)."
+  }
+ ]
+}

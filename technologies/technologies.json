@@ -1,0 +1,499 @@
+{
+ "name": "Technologies + Ways to Use AI/Websites Atlas",
+ "author": "Anonymous of Peace",
+ "free": true,
+ "updated": "2026-12-27",
+ "honest": "Dogfooded: demos run in-page where possible and usage is logged on-device. Cloud LLM/vision/hosted runtime NOT deployed — spec + label where backend needed. Future = scenarios.",
+ "counts": {
+  "technologies": 16,
+  "ways_ai": 12,
+  "ways_web": 8,
+  "entries": 36
+ },
+ "entries": [
+  {
+   "id": "technology:computing",
+   "name": "Computing & software",
+   "kind": "technology",
+   "era": "past-present",
+   "definition": "Programs, operating systems, databases, networks — the substrate this system runs on.",
+   "demo": "calculator",
+   "service": "Computing & software desk: speck maker, calculator/simulator, research brief, database + database AI, website-type starter — dogfooded in this system where possible.",
+   "links": {
+    "solver": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/?q=Computing+&+software+speck",
+    "sectors": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/sectors/",
+    "links": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/links/"
+   }
+  },
+  {
+   "id": "technology:ai-ml",
+   "name": "AI & machine learning",
+   "kind": "technology",
+   "era": "present",
+   "definition": "Models that learn patterns; here: local rule brain, solver lanes, database AIs, cloud spec-ready not deployed.",
+   "demo": "chat",
+   "service": "AI & machine learning desk: speck maker, calculator/simulator, research brief, database + database AI, website-type starter — dogfooded in this system where possible.",
+   "links": {
+    "solver": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/?q=AI+&+machine+learning+speck",
+    "sectors": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/sectors/",
+    "links": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/links/"
+   }
+  },
+  {
+   "id": "technology:web",
+   "name": "Web technologies",
+   "kind": "technology",
+   "era": "present",
+   "definition": "HTML/CSS/JS, PWA, APIs, static and non-static sites — every page here dogfoods it.",
+   "demo": "website",
+   "service": "Web technologies desk: speck maker, calculator/simulator, research brief, database + database AI, website-type starter — dogfooded in this system where possible.",
+   "links": {
+    "solver": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/?q=Web+technologies+speck",
+    "sectors": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/sectors/",
+    "links": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/links/"
+   }
+  },
+  {
+   "id": "technology:mobile",
+   "name": "Mobile & phone apps",
+   "kind": "technology",
+   "era": "present",
+   "definition": "Installable PWAs, camera capture, offline shells, touch-first design.",
+   "demo": "app",
+   "service": "Mobile & phone apps desk: speck maker, calculator/simulator, research brief, database + database AI, website-type starter — dogfooded in this system where possible.",
+   "links": {
+    "solver": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/?q=Mobile+&+phone+apps+speck",
+    "sectors": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/sectors/",
+    "links": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/links/"
+   }
+  },
+  {
+   "id": "technology:data",
+   "name": "Data & databases",
+   "kind": "technology",
+   "era": "present",
+   "definition": "Records, registries, search, manifests, collapse/expand verification.",
+   "demo": "database",
+   "service": "Data & databases desk: speck maker, calculator/simulator, research brief, database + database AI, website-type starter — dogfooded in this system where possible.",
+   "links": {
+    "solver": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/?q=Data+&+databases+speck",
+    "sectors": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/sectors/",
+    "links": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/links/"
+   }
+  },
+  {
+   "id": "technology:energy-tech",
+   "name": "Energy technology",
+   "kind": "technology",
+   "era": "present-future",
+   "definition": "Solar, wind, storage, grid — calculators and simulators with labeled assumptions.",
+   "demo": "simulator",
+   "service": "Energy technology desk: speck maker, calculator/simulator, research brief, database + database AI, website-type starter — dogfooded in this system where possible.",
+   "links": {
+    "solver": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/?q=Energy+technology+speck",
+    "sectors": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/sectors/",
+    "links": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/links/"
+   }
+  },
+  {
+   "id": "technology:biotech",
+   "name": "Biotechnology (design-study)",
+   "kind": "technology",
+   "era": "present-future",
+   "definition": "Design-study only with biosafety screening; no pathogen/toxin content.",
+   "demo": "research",
+   "service": "Biotechnology (design-study) desk: speck maker, calculator/simulator, research brief, database + database AI, website-type starter — dogfooded in this system where possible.",
+   "links": {
+    "solver": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/?q=Biotechnology+(design-study)+speck",
+    "sectors": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/sectors/",
+    "links": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/links/"
+   }
+  },
+  {
+   "id": "technology:space-tech",
+   "name": "Space technology",
+   "kind": "technology",
+   "era": "present-future",
+   "definition": "Launch, satellites, orbital systems; simulator where physical cannot be made.",
+   "demo": "simulator",
+   "service": "Space technology desk: speck maker, calculator/simulator, research brief, database + database AI, website-type starter — dogfooded in this system where possible.",
+   "links": {
+    "solver": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/?q=Space+technology+speck",
+    "sectors": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/sectors/",
+    "links": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/links/"
+   }
+  },
+  {
+   "id": "technology:robotics",
+   "name": "Robotics & automation",
+   "kind": "technology",
+   "era": "present-future",
+   "definition": "Machines that sense and act; workflow automation demos in-page.",
+   "demo": "agent",
+   "service": "Robotics & automation desk: speck maker, calculator/simulator, research brief, database + database AI, website-type starter — dogfooded in this system where possible.",
+   "links": {
+    "solver": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/?q=Robotics+&+automation+speck",
+    "sectors": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/sectors/",
+    "links": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/links/"
+   }
+  },
+  {
+   "id": "technology:materials",
+   "name": "Materials & semiconductors",
+   "kind": "technology",
+   "era": "present-future",
+   "definition": "Chips, BSC/SDCF-1 specks, substrate comparison — physical gates labeled pending lab.",
+   "demo": "speck",
+   "service": "Materials & semiconductors desk: speck maker, calculator/simulator, research brief, database + database AI, website-type starter — dogfooded in this system where possible.",
+   "links": {
+    "solver": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/?q=Materials+&+semiconductors+speck",
+    "sectors": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/sectors/",
+    "links": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/links/"
+   }
+  },
+  {
+   "id": "technology:manufacturing-tech",
+   "name": "Manufacturing tech",
+   "kind": "technology",
+   "era": "present",
+   "definition": "CNC, 3D printing, assembly planning, quality checks.",
+   "demo": "planner",
+   "service": "Manufacturing tech desk: speck maker, calculator/simulator, research brief, database + database AI, website-type starter — dogfooded in this system where possible.",
+   "links": {
+    "solver": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/?q=Manufacturing+tech+speck",
+    "sectors": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/sectors/",
+    "links": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/links/"
+   }
+  },
+  {
+   "id": "technology:transport-tech",
+   "name": "Transport technology",
+   "kind": "technology",
+   "era": "present-future",
+   "definition": "EVs, rail, aviation, logistics optimization.",
+   "demo": "planner",
+   "service": "Transport technology desk: speck maker, calculator/simulator, research brief, database + database AI, website-type starter — dogfooded in this system where possible.",
+   "links": {
+    "solver": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/?q=Transport+technology+speck",
+    "sectors": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/sectors/",
+    "links": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/links/"
+   }
+  },
+  {
+   "id": "technology:health-tech",
+   "name": "Health technology",
+   "kind": "technology",
+   "era": "present",
+   "definition": "Records, visit prep, device data — information/organize only, no diagnosis/dosing.",
+   "demo": "organizer",
+   "service": "Health technology desk: speck maker, calculator/simulator, research brief, database + database AI, website-type starter — dogfooded in this system where possible.",
+   "links": {
+    "solver": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/?q=Health+technology+speck",
+    "sectors": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/sectors/",
+    "links": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/links/"
+   }
+  },
+  {
+   "id": "technology:security-tech",
+   "name": "Security technology (defensive)",
+   "kind": "technology",
+   "era": "present",
+   "definition": "Encryption, access control, audit — defensive only, no exploits.",
+   "demo": "checker",
+   "service": "Security technology (defensive) desk: speck maker, calculator/simulator, research brief, database + database AI, website-type starter — dogfooded in this system where possible.",
+   "links": {
+    "solver": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/?q=Security+technology+(defensive)+speck",
+    "sectors": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/sectors/",
+    "links": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/links/"
+   }
+  },
+  {
+   "id": "technology:nothing-tech",
+   "name": "Nothing technology",
+   "kind": "technology",
+   "era": "present",
+   "definition": "Generating, measuring and designing with nothing/void/zero — working in-page.",
+   "demo": "nothing",
+   "service": "Nothing technology desk: speck maker, calculator/simulator, research brief, database + database AI, website-type starter — dogfooded in this system where possible.",
+   "links": {
+    "solver": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/?q=Nothing+technology+speck",
+    "sectors": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/sectors/",
+    "links": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/links/"
+   }
+  },
+  {
+   "id": "technology:future-tech",
+   "name": "Future-grade technologies",
+   "kind": "technology",
+   "era": "future",
+   "definition": "Scenario-labeled frontier: quantum, fusion, AGI claims — honest status, no parity claims.",
+   "demo": "research",
+   "service": "Future-grade technologies desk: speck maker, calculator/simulator, research brief, database + database AI, website-type starter — dogfooded in this system where possible.",
+   "links": {
+    "solver": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/?q=Future-grade+technologies+speck",
+    "sectors": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/sectors/",
+    "links": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/links/"
+   }
+  },
+  {
+   "id": "way-ai:chat",
+   "name": "Use AI: Chat with AI",
+   "kind": "way-ai",
+   "era": "present",
+   "definition": "Ask, answer, reorganize, deliver in conversation.",
+   "demo": "chat",
+   "service": "Do it now in-page demo below; solver route; registry capability; honest backend label.",
+   "links": {
+    "solver": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/",
+    "capabilities": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/capabilities/"
+   }
+  },
+  {
+   "id": "way-ai:agent",
+   "name": "Use AI: Agent tasks",
+   "kind": "way-ai",
+   "era": "present",
+   "definition": "Multi-step work with plan, tools, approvals, artifacts.",
+   "demo": "agent",
+   "service": "Do it now in-page demo below; solver route; registry capability; honest backend label.",
+   "links": {
+    "solver": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/",
+    "capabilities": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/capabilities/"
+   }
+  },
+  {
+   "id": "way-ai:generator",
+   "name": "Use AI: Generators",
+   "kind": "way-ai",
+   "era": "present",
+   "definition": "Make specks, sites, stories, themes, databases on beckon.",
+   "demo": "generator",
+   "service": "Do it now in-page demo below; solver route; registry capability; honest backend label.",
+   "links": {
+    "solver": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/",
+    "capabilities": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/capabilities/"
+   }
+  },
+  {
+   "id": "way-ai:calculator",
+   "name": "Use AI: Calculators",
+   "kind": "way-ai",
+   "era": "present",
+   "definition": "Exact math with work shown.",
+   "demo": "calculator",
+   "service": "Do it now in-page demo below; solver route; registry capability; honest backend label.",
+   "links": {
+    "solver": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/",
+    "capabilities": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/capabilities/"
+   }
+  },
+  {
+   "id": "way-ai:simulator",
+   "name": "Use AI: Simulators",
+   "kind": "way-ai",
+   "era": "present",
+   "definition": "Model systems with labeled assumptions before building.",
+   "demo": "simulator",
+   "service": "Do it now in-page demo below; solver route; registry capability; honest backend label.",
+   "links": {
+    "solver": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/",
+    "capabilities": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/capabilities/"
+   }
+  },
+  {
+   "id": "way-ai:vision",
+   "name": "Use AI: Vision (image/video)",
+   "kind": "way-ai",
+   "era": "present",
+   "definition": "Photo/video intake on device; cloud vision NOT deployed — honest label, guided questions instead.",
+   "demo": "vision",
+   "service": "Do it now in-page demo below; solver route; registry capability; honest backend label.",
+   "links": {
+    "solver": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/",
+    "capabilities": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/capabilities/"
+   }
+  },
+  {
+   "id": "way-ai:voice",
+   "name": "Use AI: Voice",
+   "kind": "way-ai",
+   "era": "present",
+   "definition": "Speech in/out where browser supports it; text fallback always.",
+   "demo": "voice",
+   "service": "Do it now in-page demo below; solver route; registry capability; honest backend label.",
+   "links": {
+    "solver": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/",
+    "capabilities": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/capabilities/"
+   }
+  },
+  {
+   "id": "way-ai:code",
+   "name": "Use AI: Code help",
+   "kind": "way-ai",
+   "era": "present",
+   "definition": "Write, explain, test and package programs.",
+   "demo": "code",
+   "service": "Do it now in-page demo below; solver route; registry capability; honest backend label.",
+   "links": {
+    "solver": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/",
+    "capabilities": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/capabilities/"
+   }
+  },
+  {
+   "id": "way-ai:research",
+   "name": "Use AI: Research",
+   "kind": "way-ai",
+   "era": "present",
+   "definition": "Keyword lookup, sources, synthesis with citations.",
+   "demo": "research",
+   "service": "Do it now in-page demo below; solver route; registry capability; honest backend label.",
+   "links": {
+    "solver": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/",
+    "capabilities": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/capabilities/"
+   }
+  },
+  {
+   "id": "way-ai:automation",
+   "name": "Use AI: Automation",
+   "kind": "way-ai",
+   "era": "present",
+   "definition": "Repeatable workflows, hourly/daily jobs, drips with ledgers.",
+   "demo": "automation",
+   "service": "Do it now in-page demo below; solver route; registry capability; honest backend label.",
+   "links": {
+    "solver": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/",
+    "capabilities": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/capabilities/"
+   }
+  },
+  {
+   "id": "way-ai:database-ai",
+   "name": "Use AI: Database AI",
+   "kind": "way-ai",
+   "era": "present",
+   "definition": "Ask a database; it checks records, pulls, reorganizes, delivers.",
+   "demo": "database",
+   "service": "Do it now in-page demo below; solver route; registry capability; honest backend label.",
+   "links": {
+    "solver": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/",
+    "capabilities": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/capabilities/"
+   }
+  },
+  {
+   "id": "way-ai:nothing-ai",
+   "name": "Use AI: Nothing AI",
+   "kind": "way-ai",
+   "era": "present",
+   "definition": "Generate and verify nothing, empty states, silence.",
+   "demo": "nothing",
+   "service": "Do it now in-page demo below; solver route; registry capability; honest backend label.",
+   "links": {
+    "solver": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/",
+    "capabilities": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/capabilities/"
+   }
+  },
+  {
+   "id": "way-web:static",
+   "name": "Use websites: Static websites",
+   "kind": "way-web",
+   "era": "present",
+   "definition": "Runs now on Pages: fast, offline-capable, no server.",
+   "demo": "website",
+   "service": "Live example in this network + Maker generator starter (original/2.0, static/non-static, phone app, own database).",
+   "links": {
+    "maker": "https://justinahiggins614-cmyk.github.io/signature-anything-maker-2-0/website-types/",
+    "solver": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/"
+   }
+  },
+  {
+   "id": "way-web:nonstatic",
+   "name": "Use websites: Non-static / dynamic",
+   "kind": "way-web",
+   "era": "present",
+   "definition": "Client app + storage now; backend spec-ready, labeled not deployed.",
+   "demo": "app",
+   "service": "Live example in this network + Maker generator starter (original/2.0, static/non-static, phone app, own database).",
+   "links": {
+    "maker": "https://justinahiggins614-cmyk.github.io/signature-anything-maker-2-0/website-types/",
+    "solver": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/"
+   }
+  },
+  {
+   "id": "way-web:pwa",
+   "name": "Use websites: Phone-app websites (PWA)",
+   "kind": "way-web",
+   "era": "present",
+   "definition": "Installable, separate identity per site, offline shell.",
+   "demo": "app",
+   "service": "Live example in this network + Maker generator starter (original/2.0, static/non-static, phone app, own database).",
+   "links": {
+    "maker": "https://justinahiggins614-cmyk.github.io/signature-anything-maker-2-0/website-types/",
+    "solver": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/"
+   }
+  },
+  {
+   "id": "way-web:api",
+   "name": "Use websites: API / machine-readable",
+   "kind": "way-web",
+   "era": "present",
+   "definition": "JSON/txt for other AIs and programs to discover and invoke.",
+   "demo": "database",
+   "service": "Live example in this network + Maker generator starter (original/2.0, static/non-static, phone app, own database).",
+   "links": {
+    "maker": "https://justinahiggins614-cmyk.github.io/signature-anything-maker-2-0/website-types/",
+    "solver": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/"
+   }
+  },
+  {
+   "id": "way-web:accessible",
+   "name": "Use websites: Accessible plain versions",
+   "kind": "way-web",
+   "era": "present",
+   "definition": "Screen-reader and public-AI readable twins of every site.",
+   "demo": "website",
+   "service": "Live example in this network + Maker generator starter (original/2.0, static/non-static, phone app, own database).",
+   "links": {
+    "maker": "https://justinahiggins614-cmyk.github.io/signature-anything-maker-2-0/website-types/",
+    "solver": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/"
+   }
+  },
+  {
+   "id": "way-web:generator-site",
+   "name": "Use websites: Generator websites",
+   "kind": "way-web",
+   "era": "present",
+   "definition": "The site makes the thing: speck, story, theme, starter ZIP.",
+   "demo": "generator",
+   "service": "Live example in this network + Maker generator starter (original/2.0, static/non-static, phone app, own database).",
+   "links": {
+    "maker": "https://justinahiggins614-cmyk.github.io/signature-anything-maker-2-0/website-types/",
+    "solver": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/"
+   }
+  },
+  {
+   "id": "way-web:service-site",
+   "name": "Use websites: Service websites",
+   "kind": "way-web",
+   "era": "present",
+   "definition": "The program does the job in-page; no fake employees.",
+   "demo": "chat",
+   "service": "Live example in this network + Maker generator starter (original/2.0, static/non-static, phone app, own database).",
+   "links": {
+    "maker": "https://justinahiggins614-cmyk.github.io/signature-anything-maker-2-0/website-types/",
+    "solver": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/"
+   }
+  },
+  {
+   "id": "way-web:product-site",
+   "name": "Use websites: Product websites",
+   "kind": "way-web",
+   "era": "present",
+   "definition": "Maker/catalog for a real product type, e.g. computer chip maker.",
+   "demo": "generator",
+   "service": "Live example in this network + Maker generator starter (original/2.0, static/non-static, phone app, own database).",
+   "links": {
+    "maker": "https://justinahiggins614-cmyk.github.io/signature-anything-maker-2-0/website-types/",
+    "solver": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/"
+   }
+  }
+ ]
+}
