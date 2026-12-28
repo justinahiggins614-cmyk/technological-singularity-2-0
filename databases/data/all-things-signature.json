@@ -1,0 +1,515 @@
+{
+ "name": "All Things Map Signature",
+ "thing": "All Things Map \u2014 separate thing, linked not same",
+ "author": "Anonymous of Peace",
+ "free": true,
+ "updated": "2026-12-28",
+ "total": 56,
+ "records": [
+  {
+   "id": "books-signature-library",
+   "name": "Books \u2014 Signature Library",
+   "category": "already separate",
+   "description": "already separate. Count: 131. Separate thing, linked not same. Signature version: paired, seed-stamped, honest label.",
+   "status": "already separate",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/library/",
+   "signature_version": true
+  },
+  {
+   "id": "math-universal-math",
+   "name": "Math \u2014 Universal Math",
+   "category": "already separate",
+   "description": "already separate. Count: 55. Separate thing, linked not same. Signature version: paired, seed-stamped, honest label.",
+   "status": "already separate",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/universal-math/",
+   "signature_version": true
+  },
+  {
+   "id": "math-science-laws-archive",
+   "name": "Math & Science Laws Archive",
+   "category": "already separate",
+   "description": "already separate. Count: 155. Separate thing, linked not same. Signature version: paired, seed-stamped, honest label.",
+   "status": "already separate",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/laws/",
+   "signature_version": true
+  },
+  {
+   "id": "laws-legal-statutes-precedents",
+   "name": "Laws (legal) \u2014 Statutes & Precedents",
+   "category": "already separate",
+   "description": "already separate. Count: 23. Separate thing, linked not same. Signature version: paired, seed-stamped, honest label.",
+   "status": "already separate",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/legal-laws/",
+   "signature_version": true
+  },
+  {
+   "id": "databases-generators",
+   "name": "Databases & Generators",
+   "category": "already separate",
+   "description": "already separate. Count: 1959. Separate thing, linked not same. Signature version: paired, seed-stamped, honest label.",
+   "status": "already separate",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/databases-generators/",
+   "signature_version": true
+  },
+  {
+   "id": "links-list",
+   "name": "Links list",
+   "category": "already separate",
+   "description": "already separate. Count: 4577377. Separate thing, linked not same. Signature version: paired, seed-stamped, honest label.",
+   "status": "already separate",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/links/",
+   "signature_version": true
+  },
+  {
+   "id": "labs",
+   "name": "Labs",
+   "category": "built missing hub",
+   "description": "built missing hub. Count: 30. Separate thing, linked not same. Signature version: paired, seed-stamped, honest label.",
+   "status": "built missing hub",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/labs/",
+   "signature_version": true
+  },
+  {
+   "id": "programs-code",
+   "name": "Programs / Code",
+   "category": "built missing hub",
+   "description": "built missing hub. Count: 30. Separate thing, linked not same. Signature version: paired, seed-stamped, honest label.",
+   "status": "built missing hub",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/programs-code/",
+   "signature_version": true
+  },
+  {
+   "id": "tools",
+   "name": "Tools",
+   "category": "built missing hub",
+   "description": "built missing hub. Count: 38. Separate thing, linked not same. Signature version: paired, seed-stamped, honest label.",
+   "status": "built missing hub",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/tools/",
+   "signature_version": true
+  },
+  {
+   "id": "patents-specks",
+   "name": "Patents / Specks",
+   "category": "built missing hub",
+   "description": "built missing hub. Count: 24. Separate thing, linked not same. Signature version: paired, seed-stamped, honest label.",
+   "status": "built missing hub",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/patents-specks/",
+   "signature_version": true
+  },
+  {
+   "id": "all-things-map",
+   "name": "All Things Map",
+   "category": "built missing hub",
+   "description": "built missing hub. Count: 102. Separate thing, linked not same. Signature version: paired, seed-stamped, honest label.",
+   "status": "built missing hub",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/all-things/",
+   "signature_version": true
+  },
+  {
+   "id": "websites-capabilities",
+   "name": "Websites / Capabilities",
+   "category": "already separate",
+   "description": "already separate. Count: 904. Separate thing, linked not same. Signature version: paired, seed-stamped, honest label.",
+   "status": "already separate",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/capabilities/",
+   "signature_version": true
+  },
+  {
+   "id": "phone-apps",
+   "name": "Phone Apps",
+   "category": "already separate list",
+   "description": "already separate list. Count: 132. Separate thing, linked not same. Signature version: paired, seed-stamped, honest label.",
+   "status": "already separate list",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/links/phone-apps.html",
+   "signature_version": true
+  },
+  {
+   "id": "non-2-0-originals",
+   "name": "Non-2.0 Originals",
+   "category": "already separate list",
+   "description": "already separate list. Count: 28. Separate thing, linked not same. Signature version: paired, seed-stamped, honest label.",
+   "status": "already separate list",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/links/non-2-0.html",
+   "signature_version": true
+  },
+  {
+   "id": "ai-agents-bots",
+   "name": "AI Agents / Bots",
+   "category": "already separate",
+   "description": "already separate. Count: 48. Separate thing, linked not same. Signature version: paired, seed-stamped, honest label.",
+   "status": "already separate",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/agents/",
+   "signature_version": true
+  },
+  {
+   "id": "jobs-services",
+   "name": "Jobs / Services",
+   "category": "already separate",
+   "description": "already separate. Count: 1860. Separate thing, linked not same. Signature version: paired, seed-stamped, honest label.",
+   "status": "already separate",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/jobs/",
+   "signature_version": true
+  },
+  {
+   "id": "lessons-education",
+   "name": "Lessons / Education",
+   "category": "already separate",
+   "description": "already separate. Count: 248. Separate thing, linked not same. Signature version: paired, seed-stamped, honest label.",
+   "status": "already separate",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/lessons/",
+   "signature_version": true
+  },
+  {
+   "id": "sectors-industries",
+   "name": "Sectors / Industries",
+   "category": "already separate",
+   "description": "already separate. Count: 204. Separate thing, linked not same. Signature version: paired, seed-stamped, honest label.",
+   "status": "already separate",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/sectors/",
+   "signature_version": true
+  },
+  {
+   "id": "technologies",
+   "name": "Technologies",
+   "category": "already separate",
+   "description": "already separate. Count: 220. Separate thing, linked not same. Signature version: paired, seed-stamped, honest label.",
+   "status": "already separate",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/technologies/",
+   "signature_version": true
+  },
+  {
+   "id": "future-tech",
+   "name": "Future Tech",
+   "category": "already separate",
+   "description": "already separate. Count: 220. Separate thing, linked not same. Signature version: paired, seed-stamped, honest label.",
+   "status": "already separate",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/technologies/future.html",
+   "signature_version": true
+  },
+  {
+   "id": "software",
+   "name": "Software",
+   "category": "already separate",
+   "description": "already separate. Count: 16. Separate thing, linked not same. Signature version: paired, seed-stamped, honest label.",
+   "status": "already separate",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/software/",
+   "signature_version": true
+  },
+  {
+   "id": "cool-programs",
+   "name": "Cool Programs",
+   "category": "already separate",
+   "description": "already separate. Count: 220. Separate thing, linked not same. Signature version: paired, seed-stamped, honest label.",
+   "status": "already separate",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/software/cool.html",
+   "signature_version": true
+  },
+  {
+   "id": "brain",
+   "name": "Brain",
+   "category": "already separate",
+   "description": "already separate. Count: see hub. Separate thing, linked not same. Signature version: paired, seed-stamped, honest label.",
+   "status": "already separate",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/brain/",
+   "signature_version": true
+  },
+  {
+   "id": "self-model",
+   "name": "Self-Model",
+   "category": "already separate",
+   "description": "already separate. Count: 45. Separate thing, linked not same. Signature version: paired, seed-stamped, honest label.",
+   "status": "already separate",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/self-model/",
+   "signature_version": true
+  },
+  {
+   "id": "backups",
+   "name": "Backups",
+   "category": "already separate",
+   "description": "already separate. Count: 24. Separate thing, linked not same. Signature version: paired, seed-stamped, honest label.",
+   "status": "already separate",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/backups/",
+   "signature_version": true
+  },
+  {
+   "id": "checker-fleet",
+   "name": "Checker Fleet",
+   "category": "already separate",
+   "description": "already separate. Count: 9. Separate thing, linked not same. Signature version: paired, seed-stamped, honest label.",
+   "status": "already separate",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/checker/",
+   "signature_version": true
+  },
+  {
+   "id": "boundless-upgrades",
+   "name": "Boundless Upgrades",
+   "category": "already separate",
+   "description": "already separate. Count: 220. Separate thing, linked not same. Signature version: paired, seed-stamped, honest label.",
+   "status": "already separate",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/upgrades/",
+   "signature_version": true
+  },
+  {
+   "id": "activation",
+   "name": "Activation",
+   "category": "already separate",
+   "description": "already separate. Count: see hub. Separate thing, linked not same. Signature version: paired, seed-stamped, honest label.",
+   "status": "already separate",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/activation/",
+   "signature_version": true
+  },
+  {
+   "id": "ecosystem",
+   "name": "Ecosystem",
+   "category": "already separate",
+   "description": "already separate. Count: 43. Separate thing, linked not same. Signature version: paired, seed-stamped, honest label.",
+   "status": "already separate",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/ecosystem/",
+   "signature_version": true
+  },
+  {
+   "id": "mall",
+   "name": "Mall",
+   "category": "already separate",
+   "description": "already separate. Count: see hub. Separate thing, linked not same. Signature version: paired, seed-stamped, honest label.",
+   "status": "already separate",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/mall/",
+   "signature_version": true
+  },
+  {
+   "id": "container",
+   "name": "Container",
+   "category": "already separate",
+   "description": "already separate. Count: see hub. Separate thing, linked not same. Signature version: paired, seed-stamped, honest label.",
+   "status": "already separate",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/container/",
+   "signature_version": true
+  },
+  {
+   "id": "construction-engine",
+   "name": "Construction Engine",
+   "category": "already separate",
+   "description": "already separate. Count: see hub. Separate thing, linked not same. Signature version: paired, seed-stamped, honest label.",
+   "status": "already separate",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/construction-engine/",
+   "signature_version": true
+  },
+  {
+   "id": "completion-checksum",
+   "name": "Completion / Checksum",
+   "category": "already separate",
+   "description": "already separate. Count: see hub. Separate thing, linked not same. Signature version: paired, seed-stamped, honest label.",
+   "status": "already separate",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/completion/",
+   "signature_version": true
+  },
+  {
+   "id": "databases-explorer",
+   "name": "Databases Explorer",
+   "category": "already separate",
+   "description": "already separate. Count: 1959. Separate thing, linked not same. Signature version: paired, seed-stamped, honest label.",
+   "status": "already separate",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/databases/",
+   "signature_version": true
+  },
+  {
+   "id": "accessible-plain",
+   "name": "Accessible / Plain",
+   "category": "already separate",
+   "description": "already separate. Count: see hub. Separate thing, linked not same. Signature version: paired, seed-stamped, honest label.",
+   "status": "already separate",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/accessible.html",
+   "signature_version": true
+  },
+  {
+   "id": "elf-legal",
+   "name": "ELF Legal",
+   "category": "already separate external",
+   "description": "already separate external. Count: 479. Separate thing, linked not same. Signature version: paired, seed-stamped, honest label.",
+   "status": "already separate external",
+   "url": "https://justinahiggins614-cmyk.github.io/signature-case-advocate/",
+   "signature_version": true
+  },
+  {
+   "id": "elf-professions",
+   "name": "ELF Professions",
+   "category": "already separate external",
+   "description": "already separate external. Count: 72. Separate thing, linked not same. Signature version: paired, seed-stamped, honest label.",
+   "status": "already separate external",
+   "url": "https://justinahiggins614-cmyk.github.io/signature-case-advocate/professions/",
+   "signature_version": true
+  },
+  {
+   "id": "maker-builder",
+   "name": "Maker / Builder",
+   "category": "already separate external",
+   "description": "already separate external. Count: 513. Separate thing, linked not same. Signature version: paired, seed-stamped, honest label.",
+   "status": "already separate external",
+   "url": "https://justinahiggins614-cmyk.github.io/signature-anything-maker-2-0/",
+   "signature_version": true
+  },
+  {
+   "id": "signature-math",
+   "name": "Signature Math",
+   "category": "already separate external",
+   "description": "already separate external. Count: see hub. Separate thing, linked not same. Signature version: paired, seed-stamped, honest label.",
+   "status": "already separate external",
+   "url": "https://justinahiggins614-cmyk.github.io/signature-math/v2/",
+   "signature_version": true
+  },
+  {
+   "id": "sdcf-1",
+   "name": "SDCF-1",
+   "category": "already separate external",
+   "description": "already separate external. Count: see hub. Separate thing, linked not same. Signature version: paired, seed-stamped, honest label.",
+   "status": "already separate external",
+   "url": "https://justinahiggins614-cmyk.github.io/signature-math/v2/sdcf/",
+   "signature_version": true
+  },
+  {
+   "id": "bsc",
+   "name": "BSC",
+   "category": "already separate external",
+   "description": "already separate external. Count: see hub. Separate thing, linked not same. Signature version: paired, seed-stamped, honest label.",
+   "status": "already separate external",
+   "url": "https://justinahiggins614-cmyk.github.io/signature-math/v2/bsc/",
+   "signature_version": true
+  },
+  {
+   "id": "catalog-shard-pilot",
+   "name": "Catalog Shard Pilot",
+   "category": "already separate external",
+   "description": "already separate external. Count: 100. Separate thing, linked not same. Signature version: paired, seed-stamped, honest label.",
+   "status": "already separate external",
+   "url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/",
+   "signature_version": true
+  },
+  {
+   "id": "jah-databases",
+   "name": "JAH Databases",
+   "category": "already separate external",
+   "description": "already separate external. Count: 88336. Separate thing, linked not same. Signature version: paired, seed-stamped, honest label.",
+   "status": "already separate external",
+   "url": "https://justinahiggins614-cmyk.github.io/jah-databases/",
+   "signature_version": true
+  },
+  {
+   "id": "jah-wiki",
+   "name": "JAH Wiki",
+   "category": "already separate external",
+   "description": "already separate external. Count: 1102538. Separate thing, linked not same. Signature version: paired, seed-stamped, honest label.",
+   "status": "already separate external",
+   "url": "https://justinahiggins614-cmyk.github.io/jah-wiki/",
+   "signature_version": true
+  },
+  {
+   "id": "dictionary",
+   "name": "Dictionary",
+   "category": "thin: ecosystem compartment, queue own hub",
+   "description": "thin: ecosystem compartment, queue own hub. Count: see hub. Separate thing, linked not same. Signature version: paired, seed-stamped, honest label.",
+   "status": "thin: ecosystem compartment, queue own hub",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/ecosystem/",
+   "signature_version": true
+  },
+  {
+   "id": "wiki-leaks",
+   "name": "Wiki Leaks",
+   "category": "thin: ecosystem compartment, queue own hub",
+   "description": "thin: ecosystem compartment, queue own hub. Count: see hub. Separate thing, linked not same. Signature version: paired, seed-stamped, honest label.",
+   "status": "thin: ecosystem compartment, queue own hub",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/ecosystem/",
+   "signature_version": true
+  },
+  {
+   "id": "music-songs",
+   "name": "Music / Songs",
+   "category": "thin: ecosystem compartment, queue own hub",
+   "description": "thin: ecosystem compartment, queue own hub. Count: see hub. Separate thing, linked not same. Signature version: paired, seed-stamped, honest label.",
+   "status": "thin: ecosystem compartment, queue own hub",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/ecosystem/",
+   "signature_version": true
+  },
+  {
+   "id": "newspaper",
+   "name": "Newspaper",
+   "category": "thin: ecosystem compartment, queue own hub",
+   "description": "thin: ecosystem compartment, queue own hub. Count: see hub. Separate thing, linked not same. Signature version: paired, seed-stamped, honest label.",
+   "status": "thin: ecosystem compartment, queue own hub",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/ecosystem/",
+   "signature_version": true
+  },
+  {
+   "id": "store",
+   "name": "Store",
+   "category": "thin: mall compartment, queue own hub",
+   "description": "thin: mall compartment, queue own hub. Count: see hub. Separate thing, linked not same. Signature version: paired, seed-stamped, honest label.",
+   "status": "thin: mall compartment, queue own hub",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/mall/",
+   "signature_version": true
+  },
+  {
+   "id": "games",
+   "name": "Games",
+   "category": "thin: mall compartment, queue own hub",
+   "description": "thin: mall compartment, queue own hub. Count: see hub. Separate thing, linked not same. Signature version: paired, seed-stamped, honest label.",
+   "status": "thin: mall compartment, queue own hub",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/mall/",
+   "signature_version": true
+  },
+  {
+   "id": "stories",
+   "name": "Stories",
+   "category": "thin: capability category, queue own hub",
+   "description": "thin: capability category, queue own hub. Count: see hub. Separate thing, linked not same. Signature version: paired, seed-stamped, honest label.",
+   "status": "thin: capability category, queue own hub",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/capabilities/",
+   "signature_version": true
+  },
+  {
+   "id": "themes",
+   "name": "Themes",
+   "category": "thin: capability category, queue own hub",
+   "description": "thin: capability category, queue own hub. Count: see hub. Separate thing, linked not same. Signature version: paired, seed-stamped, honest label.",
+   "status": "thin: capability category, queue own hub",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/capabilities/",
+   "signature_version": true
+  },
+  {
+   "id": "calculators",
+   "name": "Calculators",
+   "category": "now in Tools hub",
+   "description": "now in Tools hub. Count: see hub. Separate thing, linked not same. Signature version: paired, seed-stamped, honest label.",
+   "status": "now in Tools hub",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/tools/",
+   "signature_version": true
+  },
+  {
+   "id": "simulators",
+   "name": "Simulators",
+   "category": "now in Labs hub",
+   "description": "now in Labs hub. Count: see hub. Separate thing, linked not same. Signature version: paired, seed-stamped, honest label.",
+   "status": "now in Labs hub",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/labs/",
+   "signature_version": true
+  },
+  {
+   "id": "archives-preserve",
+   "name": "Archives / Preserve",
+   "category": "linked to Backups, queue own hub",
+   "description": "linked to Backups, queue own hub. Count: see hub. Separate thing, linked not same. Signature version: paired, seed-stamped, honest label.",
+   "status": "linked to Backups, queue own hub",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/backups/",
+   "signature_version": true
+  },
+  {
+   "id": "ai-models-phone-book",
+   "name": "AI Models / Phone Book",
+   "category": "thin: agents hub, queue own hub",
+   "description": "thin: agents hub, queue own hub. Count: see hub. Separate thing, linked not same. Signature version: paired, seed-stamped, honest label.",
+   "status": "thin: agents hub, queue own hub",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/agents/",
+   "signature_version": true
+  }
+ ],
+ "checksum": "c125daf853995e63320981c063582b8e591cda5710ecf5f4ccf89cc3e70f0668"
+}

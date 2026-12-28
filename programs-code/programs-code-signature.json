@@ -1,0 +1,281 @@
+{
+ "name": "Programs / Code Signature",
+ "thing": "Programs / Code \u2014 separate thing, linked not same",
+ "author": "Anonymous of Peace",
+ "free": true,
+ "updated": "2026-12-28",
+ "total": 30,
+ "records": [
+  {
+   "id": "PRG-01",
+   "name": "Cool Programs Library (220 existing)",
+   "category": "cool programs",
+   "description": "The existing 220 cool programs with 24 live demos and Signature versions \u2014 the anchor collection for this hub. Signature version: paired, seed-stamped, honest label.",
+   "status": "PACKAGE-DRAFT hub record (not pushed, not live); link target is LIVE",
+   "url": "",
+   "signature_version": true
+  },
+  {
+   "id": "PRG-02",
+   "name": "Cool Programs Original",
+   "category": "cool programs",
+   "description": "Original version of the same 220-program data, kept beside the 2.0 version. Signature version: paired, seed-stamped, honest label.",
+   "status": "PACKAGE-DRAFT hub record (not pushed, not live); link target is LIVE",
+   "url": "",
+   "signature_version": true
+  },
+  {
+   "id": "PRG-03",
+   "name": "Cool Programs Database + AI",
+   "category": "database program",
+   "description": "Database form of Cool Programs with its own database AI. Signature version: paired, seed-stamped, honest label.",
+   "status": "PACKAGE-DRAFT hub record (not pushed, not live); link target is LIVE",
+   "url": "",
+   "signature_version": true
+  },
+  {
+   "id": "PRG-04",
+   "name": "Software Atlas",
+   "category": "software",
+   "description": "Existing atlas of software, programs, and code types. Signature version: paired, seed-stamped, honest label.",
+   "status": "PACKAGE-DRAFT hub record (not pushed, not live); link target is LIVE",
+   "url": "",
+   "signature_version": true
+  },
+  {
+   "id": "PRG-05",
+   "name": "Programs List Database",
+   "category": "database program",
+   "description": "Existing programs catalog list (shard-pending, not claimed live). Signature version: paired, seed-stamped, honest label.",
+   "status": "PACKAGE-DRAFT hub record (not pushed, not live); link target is SHARD-PENDING",
+   "url": "",
+   "signature_version": true
+  },
+  {
+   "id": "PRG-06",
+   "name": "Softwares List Database",
+   "category": "database program",
+   "description": "Existing softwares catalog list (shard-pending, not claimed live). Signature version: paired, seed-stamped, honest label.",
+   "status": "PACKAGE-DRAFT hub record (not pushed, not live); link target is SHARD-PENDING",
+   "url": "",
+   "signature_version": true
+  },
+  {
+   "id": "PRG-07",
+   "name": "Web Programs / Websites Code",
+   "category": "code type",
+   "description": "HTML, CSS, JavaScript sites and web apps \u2014 the network's main program form. Signature version: paired, seed-stamped, honest label.",
+   "status": "PACKAGE-DRAFT hub record (not pushed, not live); link target is LIVE",
+   "url": "",
+   "signature_version": true
+  },
+  {
+   "id": "PRG-08",
+   "name": "Mobile / Phone Apps Code",
+   "category": "code type",
+   "description": "Phone-app forms, manifests, and installable web apps. Signature version: paired, seed-stamped, honest label.",
+   "status": "PACKAGE-DRAFT hub record (not pushed, not live); link target is LIVE",
+   "url": "",
+   "signature_version": true
+  },
+  {
+   "id": "PRG-09",
+   "name": "Desktop Programs",
+   "category": "code type",
+   "description": "Installed computer programs: editors, players, utilities, suites. Signature version: paired, seed-stamped, honest label.",
+   "status": "PACKAGE-DRAFT hub record (not pushed, not live); link target is LIVE",
+   "url": "",
+   "signature_version": true
+  },
+  {
+   "id": "PRG-10",
+   "name": "Command-Line Programs (CLI)",
+   "category": "code type",
+   "description": "Terminal tools, scripts, and automation commands. Signature version: paired, seed-stamped, honest label.",
+   "status": "PACKAGE-DRAFT hub record (not pushed, not live); link target is LIVE",
+   "url": "",
+   "signature_version": true
+  },
+  {
+   "id": "PRG-11",
+   "name": "APIs & Backend Programs",
+   "category": "code type",
+   "description": "Servers, APIs, and cloud-backend program types. Signature version: paired, seed-stamped, honest label.",
+   "status": "PACKAGE-DRAFT hub record (not pushed, not live); link target is LIVE",
+   "url": "",
+   "signature_version": true
+  },
+  {
+   "id": "PRG-12",
+   "name": "Database Programs",
+   "category": "code type",
+   "description": "Databases, catalogs, search, and database-AI program types. Signature version: paired, seed-stamped, honest label.",
+   "status": "PACKAGE-DRAFT hub record (not pushed, not live); link target is LIVE",
+   "url": "",
+   "signature_version": true
+  },
+  {
+   "id": "PRG-13",
+   "name": "AI / Machine-Learning Programs",
+   "category": "code type",
+   "description": "Chat, generation, classification, and model-tool program types. Signature version: paired, seed-stamped, honest label.",
+   "status": "PACKAGE-DRAFT hub record (not pushed, not live); link target is LIVE",
+   "url": "",
+   "signature_version": true
+  },
+  {
+   "id": "PRG-14",
+   "name": "Game Programs",
+   "category": "code type",
+   "description": "Playable games, engines, and game-making tools. Signature version: paired, seed-stamped, honest label.",
+   "status": "PACKAGE-DRAFT hub record (not pushed, not live); link target is LIVE",
+   "url": "",
+   "signature_version": true
+  },
+  {
+   "id": "PRG-15",
+   "name": "Graphics & Design Programs",
+   "category": "code type",
+   "description": "Drawing, photo, 3D, CAD, and layout software types. Signature version: paired, seed-stamped, honest label.",
+   "status": "PACKAGE-DRAFT hub record (not pushed, not live); link target is LIVE",
+   "url": "",
+   "signature_version": true
+  },
+  {
+   "id": "PRG-16",
+   "name": "Audio & Music Programs",
+   "category": "code type",
+   "description": "Recording, editing, instruments, and music-generator software. Signature version: paired, seed-stamped, honest label.",
+   "status": "PACKAGE-DRAFT hub record (not pushed, not live); link target is LIVE",
+   "url": "",
+   "signature_version": true
+  },
+  {
+   "id": "PRG-17",
+   "name": "Video Programs",
+   "category": "code type",
+   "description": "Video editing, animation, and streaming software types. Signature version: paired, seed-stamped, honest label.",
+   "status": "PACKAGE-DRAFT hub record (not pushed, not live); link target is LIVE",
+   "url": "",
+   "signature_version": true
+  },
+  {
+   "id": "PRG-18",
+   "name": "Office & Writing Programs",
+   "category": "code type",
+   "description": "Documents, spreadsheets, presentations, notes, and writing tools. Signature version: paired, seed-stamped, honest label.",
+   "status": "PACKAGE-DRAFT hub record (not pushed, not live); link target is LIVE",
+   "url": "",
+   "signature_version": true
+  },
+  {
+   "id": "PRG-19",
+   "name": "Education Programs",
+   "category": "code type",
+   "description": "Lessons, quizzes, flashcards, and study software. Signature version: paired, seed-stamped, honest label.",
+   "status": "PACKAGE-DRAFT hub record (not pushed, not live); link target is LIVE",
+   "url": "",
+   "signature_version": true
+  },
+  {
+   "id": "PRG-20",
+   "name": "Calculator & Solver Programs",
+   "category": "code type",
+   "description": "Calculators and step-by-step solvers for every subject possible. Signature version: paired, seed-stamped, honest label.",
+   "status": "PACKAGE-DRAFT hub record (not pushed, not live); link target is LIVE",
+   "url": "",
+   "signature_version": true
+  },
+  {
+   "id": "PRG-21",
+   "name": "Generator Programs",
+   "category": "code type",
+   "description": "Boundless generators that produce records, pages, and variants. Signature version: paired, seed-stamped, honest label.",
+   "status": "PACKAGE-DRAFT hub record (not pushed, not live); link target is LIVE",
+   "url": "",
+   "signature_version": true
+  },
+  {
+   "id": "PRG-22",
+   "name": "Automation & Bot Programs (legitimate)",
+   "category": "code type",
+   "description": "Scheduled jobs and helpful bots; legitimate use only, local simulation for demos. Signature version: paired, seed-stamped, honest label.",
+   "status": "PACKAGE-DRAFT hub record (not pushed, not live); link target is LIVE",
+   "url": "",
+   "signature_version": true
+  },
+  {
+   "id": "PRG-23",
+   "name": "Security Programs (defensive)",
+   "category": "code type",
+   "description": "Password, backup, encryption, and privacy-protection software. Signature version: paired, seed-stamped, honest label.",
+   "status": "PACKAGE-DRAFT hub record (not pushed, not live); link target is LIVE",
+   "url": "",
+   "signature_version": true
+  },
+  {
+   "id": "PRG-24",
+   "name": "Networking Programs",
+   "category": "code type",
+   "description": "Browsers, messaging, file-sharing, and network-tool types. Signature version: paired, seed-stamped, honest label.",
+   "status": "PACKAGE-DRAFT hub record (not pushed, not live); link target is LIVE",
+   "url": "",
+   "signature_version": true
+  },
+  {
+   "id": "PRG-25",
+   "name": "Operating Systems & System Programs",
+   "category": "code type",
+   "description": "Operating systems, shells, file managers, and system utilities. Signature version: paired, seed-stamped, honest label.",
+   "status": "PACKAGE-DRAFT hub record (not pushed, not live); link target is LIVE",
+   "url": "",
+   "signature_version": true
+  },
+  {
+   "id": "PRG-26",
+   "name": "Compilers, Interpreters & Languages",
+   "category": "code type",
+   "description": "Programming languages and the tools that run/translate them. Signature version: paired, seed-stamped, honest label.",
+   "status": "PACKAGE-DRAFT hub record (not pushed, not live); link target is LIVE",
+   "url": "",
+   "signature_version": true
+  },
+  {
+   "id": "PRG-27",
+   "name": "Embedded & Device Programs",
+   "category": "code type",
+   "description": "Microcontroller, sensor, and device-control program types. Signature version: paired, seed-stamped, honest label.",
+   "status": "PACKAGE-DRAFT hub record (not pushed, not live); link target is SHARD-PENDING",
+   "url": "",
+   "signature_version": true
+  },
+  {
+   "id": "PRG-28",
+   "name": "Simulation Programs",
+   "category": "code type",
+   "description": "Science, engineering, medical-training, and future-tech simulators. Signature version: paired, seed-stamped, honest label.",
+   "status": "PACKAGE-DRAFT hub record (not pushed, not live); link target is LIVE",
+   "url": "",
+   "signature_version": true
+  },
+  {
+   "id": "PRG-29",
+   "name": "Accessibility Programs",
+   "category": "code type",
+   "description": "Screen readers, plain-text modes, captions, and assistive software. Signature version: paired, seed-stamped, honest label.",
+   "status": "PACKAGE-DRAFT hub record (not pushed, not live); link target is LIVE",
+   "url": "",
+   "signature_version": true
+  },
+  {
+   "id": "PRG-30",
+   "name": "Maker / CAD / 3D-Print Programs",
+   "category": "code type",
+   "description": "Design, modeling, slicing, and fabrication software types. Signature version: paired, seed-stamped, honest label.",
+   "status": "PACKAGE-DRAFT hub record (not pushed, not live); link target is LIVE",
+   "url": "",
+   "signature_version": true
+  }
+ ],
+ "checksum": "b39d7548a094191dc320695badbbc33e599e8a63c8ee86d09bb7306647aeb0cc"
+}

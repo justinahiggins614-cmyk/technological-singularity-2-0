@@ -1,0 +1,459 @@
+{
+ "name": "All Things Map",
+ "thing": "All Things Map \u2014 separate thing, linked not same",
+ "author": "Anonymous of Peace",
+ "free": true,
+ "updated": "2026-12-28",
+ "total": 56,
+ "records": [
+  {
+   "id": "books-signature-library",
+   "name": "Books \u2014 Signature Library",
+   "category": "already separate",
+   "description": "already separate. Count: 131. Separate thing, linked not same.",
+   "status": "already separate",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/library/"
+  },
+  {
+   "id": "math-universal-math",
+   "name": "Math \u2014 Universal Math",
+   "category": "already separate",
+   "description": "already separate. Count: 55. Separate thing, linked not same.",
+   "status": "already separate",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/universal-math/"
+  },
+  {
+   "id": "math-science-laws-archive",
+   "name": "Math & Science Laws Archive",
+   "category": "already separate",
+   "description": "already separate. Count: 155. Separate thing, linked not same.",
+   "status": "already separate",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/laws/"
+  },
+  {
+   "id": "laws-legal-statutes-precedents",
+   "name": "Laws (legal) \u2014 Statutes & Precedents",
+   "category": "already separate",
+   "description": "already separate. Count: 23. Separate thing, linked not same.",
+   "status": "already separate",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/legal-laws/"
+  },
+  {
+   "id": "databases-generators",
+   "name": "Databases & Generators",
+   "category": "already separate",
+   "description": "already separate. Count: 1959. Separate thing, linked not same.",
+   "status": "already separate",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/databases-generators/"
+  },
+  {
+   "id": "links-list",
+   "name": "Links list",
+   "category": "already separate",
+   "description": "already separate. Count: 4577377. Separate thing, linked not same.",
+   "status": "already separate",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/links/"
+  },
+  {
+   "id": "labs",
+   "name": "Labs",
+   "category": "built missing hub",
+   "description": "built missing hub. Count: 30. Separate thing, linked not same.",
+   "status": "built missing hub",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/labs/"
+  },
+  {
+   "id": "programs-code",
+   "name": "Programs / Code",
+   "category": "built missing hub",
+   "description": "built missing hub. Count: 30. Separate thing, linked not same.",
+   "status": "built missing hub",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/programs-code/"
+  },
+  {
+   "id": "tools",
+   "name": "Tools",
+   "category": "built missing hub",
+   "description": "built missing hub. Count: 38. Separate thing, linked not same.",
+   "status": "built missing hub",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/tools/"
+  },
+  {
+   "id": "patents-specks",
+   "name": "Patents / Specks",
+   "category": "built missing hub",
+   "description": "built missing hub. Count: 24. Separate thing, linked not same.",
+   "status": "built missing hub",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/patents-specks/"
+  },
+  {
+   "id": "all-things-map",
+   "name": "All Things Map",
+   "category": "built missing hub",
+   "description": "built missing hub. Count: 102. Separate thing, linked not same.",
+   "status": "built missing hub",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/all-things/"
+  },
+  {
+   "id": "websites-capabilities",
+   "name": "Websites / Capabilities",
+   "category": "already separate",
+   "description": "already separate. Count: 904. Separate thing, linked not same.",
+   "status": "already separate",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/capabilities/"
+  },
+  {
+   "id": "phone-apps",
+   "name": "Phone Apps",
+   "category": "already separate list",
+   "description": "already separate list. Count: 132. Separate thing, linked not same.",
+   "status": "already separate list",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/links/phone-apps.html"
+  },
+  {
+   "id": "non-2-0-originals",
+   "name": "Non-2.0 Originals",
+   "category": "already separate list",
+   "description": "already separate list. Count: 28. Separate thing, linked not same.",
+   "status": "already separate list",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/links/non-2-0.html"
+  },
+  {
+   "id": "ai-agents-bots",
+   "name": "AI Agents / Bots",
+   "category": "already separate",
+   "description": "already separate. Count: 48. Separate thing, linked not same.",
+   "status": "already separate",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/agents/"
+  },
+  {
+   "id": "jobs-services",
+   "name": "Jobs / Services",
+   "category": "already separate",
+   "description": "already separate. Count: 1860. Separate thing, linked not same.",
+   "status": "already separate",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/jobs/"
+  },
+  {
+   "id": "lessons-education",
+   "name": "Lessons / Education",
+   "category": "already separate",
+   "description": "already separate. Count: 248. Separate thing, linked not same.",
+   "status": "already separate",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/lessons/"
+  },
+  {
+   "id": "sectors-industries",
+   "name": "Sectors / Industries",
+   "category": "already separate",
+   "description": "already separate. Count: 204. Separate thing, linked not same.",
+   "status": "already separate",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/sectors/"
+  },
+  {
+   "id": "technologies",
+   "name": "Technologies",
+   "category": "already separate",
+   "description": "already separate. Count: 220. Separate thing, linked not same.",
+   "status": "already separate",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/technologies/"
+  },
+  {
+   "id": "future-tech",
+   "name": "Future Tech",
+   "category": "already separate",
+   "description": "already separate. Count: 220. Separate thing, linked not same.",
+   "status": "already separate",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/technologies/future.html"
+  },
+  {
+   "id": "software",
+   "name": "Software",
+   "category": "already separate",
+   "description": "already separate. Count: 16. Separate thing, linked not same.",
+   "status": "already separate",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/software/"
+  },
+  {
+   "id": "cool-programs",
+   "name": "Cool Programs",
+   "category": "already separate",
+   "description": "already separate. Count: 220. Separate thing, linked not same.",
+   "status": "already separate",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/software/cool.html"
+  },
+  {
+   "id": "brain",
+   "name": "Brain",
+   "category": "already separate",
+   "description": "already separate. Count: see hub. Separate thing, linked not same.",
+   "status": "already separate",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/brain/"
+  },
+  {
+   "id": "self-model",
+   "name": "Self-Model",
+   "category": "already separate",
+   "description": "already separate. Count: 45. Separate thing, linked not same.",
+   "status": "already separate",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/self-model/"
+  },
+  {
+   "id": "backups",
+   "name": "Backups",
+   "category": "already separate",
+   "description": "already separate. Count: 24. Separate thing, linked not same.",
+   "status": "already separate",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/backups/"
+  },
+  {
+   "id": "checker-fleet",
+   "name": "Checker Fleet",
+   "category": "already separate",
+   "description": "already separate. Count: 9. Separate thing, linked not same.",
+   "status": "already separate",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/checker/"
+  },
+  {
+   "id": "boundless-upgrades",
+   "name": "Boundless Upgrades",
+   "category": "already separate",
+   "description": "already separate. Count: 220. Separate thing, linked not same.",
+   "status": "already separate",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/upgrades/"
+  },
+  {
+   "id": "activation",
+   "name": "Activation",
+   "category": "already separate",
+   "description": "already separate. Count: see hub. Separate thing, linked not same.",
+   "status": "already separate",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/activation/"
+  },
+  {
+   "id": "ecosystem",
+   "name": "Ecosystem",
+   "category": "already separate",
+   "description": "already separate. Count: 43. Separate thing, linked not same.",
+   "status": "already separate",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/ecosystem/"
+  },
+  {
+   "id": "mall",
+   "name": "Mall",
+   "category": "already separate",
+   "description": "already separate. Count: see hub. Separate thing, linked not same.",
+   "status": "already separate",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/mall/"
+  },
+  {
+   "id": "container",
+   "name": "Container",
+   "category": "already separate",
+   "description": "already separate. Count: see hub. Separate thing, linked not same.",
+   "status": "already separate",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/container/"
+  },
+  {
+   "id": "construction-engine",
+   "name": "Construction Engine",
+   "category": "already separate",
+   "description": "already separate. Count: see hub. Separate thing, linked not same.",
+   "status": "already separate",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/construction-engine/"
+  },
+  {
+   "id": "completion-checksum",
+   "name": "Completion / Checksum",
+   "category": "already separate",
+   "description": "already separate. Count: see hub. Separate thing, linked not same.",
+   "status": "already separate",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/completion/"
+  },
+  {
+   "id": "databases-explorer",
+   "name": "Databases Explorer",
+   "category": "already separate",
+   "description": "already separate. Count: 1959. Separate thing, linked not same.",
+   "status": "already separate",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/databases/"
+  },
+  {
+   "id": "accessible-plain",
+   "name": "Accessible / Plain",
+   "category": "already separate",
+   "description": "already separate. Count: see hub. Separate thing, linked not same.",
+   "status": "already separate",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/accessible.html"
+  },
+  {
+   "id": "elf-legal",
+   "name": "ELF Legal",
+   "category": "already separate external",
+   "description": "already separate external. Count: 479. Separate thing, linked not same.",
+   "status": "already separate external",
+   "url": "https://justinahiggins614-cmyk.github.io/signature-case-advocate/"
+  },
+  {
+   "id": "elf-professions",
+   "name": "ELF Professions",
+   "category": "already separate external",
+   "description": "already separate external. Count: 72. Separate thing, linked not same.",
+   "status": "already separate external",
+   "url": "https://justinahiggins614-cmyk.github.io/signature-case-advocate/professions/"
+  },
+  {
+   "id": "maker-builder",
+   "name": "Maker / Builder",
+   "category": "already separate external",
+   "description": "already separate external. Count: 513. Separate thing, linked not same.",
+   "status": "already separate external",
+   "url": "https://justinahiggins614-cmyk.github.io/signature-anything-maker-2-0/"
+  },
+  {
+   "id": "signature-math",
+   "name": "Signature Math",
+   "category": "already separate external",
+   "description": "already separate external. Count: see hub. Separate thing, linked not same.",
+   "status": "already separate external",
+   "url": "https://justinahiggins614-cmyk.github.io/signature-math/v2/"
+  },
+  {
+   "id": "sdcf-1",
+   "name": "SDCF-1",
+   "category": "already separate external",
+   "description": "already separate external. Count: see hub. Separate thing, linked not same.",
+   "status": "already separate external",
+   "url": "https://justinahiggins614-cmyk.github.io/signature-math/v2/sdcf/"
+  },
+  {
+   "id": "bsc",
+   "name": "BSC",
+   "category": "already separate external",
+   "description": "already separate external. Count: see hub. Separate thing, linked not same.",
+   "status": "already separate external",
+   "url": "https://justinahiggins614-cmyk.github.io/signature-math/v2/bsc/"
+  },
+  {
+   "id": "catalog-shard-pilot",
+   "name": "Catalog Shard Pilot",
+   "category": "already separate external",
+   "description": "already separate external. Count: 100. Separate thing, linked not same.",
+   "status": "already separate external",
+   "url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-00/"
+  },
+  {
+   "id": "jah-databases",
+   "name": "JAH Databases",
+   "category": "already separate external",
+   "description": "already separate external. Count: 88336. Separate thing, linked not same.",
+   "status": "already separate external",
+   "url": "https://justinahiggins614-cmyk.github.io/jah-databases/"
+  },
+  {
+   "id": "jah-wiki",
+   "name": "JAH Wiki",
+   "category": "already separate external",
+   "description": "already separate external. Count: 1102538. Separate thing, linked not same.",
+   "status": "already separate external",
+   "url": "https://justinahiggins614-cmyk.github.io/jah-wiki/"
+  },
+  {
+   "id": "dictionary",
+   "name": "Dictionary",
+   "category": "thin: ecosystem compartment, queue own hub",
+   "description": "thin: ecosystem compartment, queue own hub. Count: see hub. Separate thing, linked not same.",
+   "status": "thin: ecosystem compartment, queue own hub",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/ecosystem/"
+  },
+  {
+   "id": "wiki-leaks",
+   "name": "Wiki Leaks",
+   "category": "thin: ecosystem compartment, queue own hub",
+   "description": "thin: ecosystem compartment, queue own hub. Count: see hub. Separate thing, linked not same.",
+   "status": "thin: ecosystem compartment, queue own hub",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/ecosystem/"
+  },
+  {
+   "id": "music-songs",
+   "name": "Music / Songs",
+   "category": "thin: ecosystem compartment, queue own hub",
+   "description": "thin: ecosystem compartment, queue own hub. Count: see hub. Separate thing, linked not same.",
+   "status": "thin: ecosystem compartment, queue own hub",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/ecosystem/"
+  },
+  {
+   "id": "newspaper",
+   "name": "Newspaper",
+   "category": "thin: ecosystem compartment, queue own hub",
+   "description": "thin: ecosystem compartment, queue own hub. Count: see hub. Separate thing, linked not same.",
+   "status": "thin: ecosystem compartment, queue own hub",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/ecosystem/"
+  },
+  {
+   "id": "store",
+   "name": "Store",
+   "category": "thin: mall compartment, queue own hub",
+   "description": "thin: mall compartment, queue own hub. Count: see hub. Separate thing, linked not same.",
+   "status": "thin: mall compartment, queue own hub",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/mall/"
+  },
+  {
+   "id": "games",
+   "name": "Games",
+   "category": "thin: mall compartment, queue own hub",
+   "description": "thin: mall compartment, queue own hub. Count: see hub. Separate thing, linked not same.",
+   "status": "thin: mall compartment, queue own hub",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/mall/"
+  },
+  {
+   "id": "stories",
+   "name": "Stories",
+   "category": "thin: capability category, queue own hub",
+   "description": "thin: capability category, queue own hub. Count: see hub. Separate thing, linked not same.",
+   "status": "thin: capability category, queue own hub",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/capabilities/"
+  },
+  {
+   "id": "themes",
+   "name": "Themes",
+   "category": "thin: capability category, queue own hub",
+   "description": "thin: capability category, queue own hub. Count: see hub. Separate thing, linked not same.",
+   "status": "thin: capability category, queue own hub",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/capabilities/"
+  },
+  {
+   "id": "calculators",
+   "name": "Calculators",
+   "category": "now in Tools hub",
+   "description": "now in Tools hub. Count: see hub. Separate thing, linked not same.",
+   "status": "now in Tools hub",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/tools/"
+  },
+  {
+   "id": "simulators",
+   "name": "Simulators",
+   "category": "now in Labs hub",
+   "description": "now in Labs hub. Count: see hub. Separate thing, linked not same.",
+   "status": "now in Labs hub",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/labs/"
+  },
+  {
+   "id": "archives-preserve",
+   "name": "Archives / Preserve",
+   "category": "linked to Backups, queue own hub",
+   "description": "linked to Backups, queue own hub. Count: see hub. Separate thing, linked not same.",
+   "status": "linked to Backups, queue own hub",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/backups/"
+  },
+  {
+   "id": "ai-models-phone-book",
+   "name": "AI Models / Phone Book",
+   "category": "thin: agents hub, queue own hub",
+   "description": "thin: agents hub, queue own hub. Count: see hub. Separate thing, linked not same.",
+   "status": "thin: agents hub, queue own hub",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/agents/"
+  }
+ ],
+ "checksum": "e3298abc591129c64b32e66689ab02e0b93cb7bd5a687faafbbab9aaeeda7527"
+}

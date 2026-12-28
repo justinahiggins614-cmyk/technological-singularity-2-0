@@ -209,6 +209,11 @@
     if (id==='databases-generators') return {ok:true,used:[id],text:'4 DATABASES & GENERATORS — separate catalog/hub, linked not same. Open: https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/databases-generators/'};
     if (id==='signature-library') return {ok:true,used:[id],text:'1 BOOKS Library — books only, linked not same. Open: https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/library/'};
     if (id==='signature-laws-archive'||id==='universal-math-domain') return {ok:true,used:[id],text:'2 MATH — Math & Science Laws Archive + Universal Math, not legal laws. Open: https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/laws/ and https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/universal-math/'};
+    if(id==='labs') return {ok:true,used:[id],text:'Labs — separate thing, linked not same. 30 records, own AI+generator. Open: https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/labs/'};
+    if(id==='programs-code') return {ok:true,used:[id],text:'Programs / Code — separate thing, linked not same. 30 records, own AI+generator. Open: https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/programs-code/'};
+    if(id==='tools') return {ok:true,used:[id],text:'Tools — separate thing, linked not same. 38 records, own AI+generator. Open: https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/tools/'};
+    if(id==='patents-specks') return {ok:true,used:[id],text:'Patents / Specks — separate thing, linked not same. 24 records, own AI+generator. Open: https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/patents-specks/'};
+    if(id==='all-things') return {ok:true,used:[id],text:'All Things Map — separate thing, linked not same. 56 records, own AI+generator. Open: https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/all-things/'};
     var cap = (reg.capabilities || []).filter(function (c) { return c.id === id; })[0];
     if (!cap) return { ok: false, used: [], text: 'No such capability registered: ' + id };
     return { ok: true, used: [id], text: cap.name + ' [' + cap.status + ' · ' + cap.runtime + '] — ' + cap.description +

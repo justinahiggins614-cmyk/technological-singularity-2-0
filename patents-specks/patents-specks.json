@@ -1,0 +1,203 @@
+{
+ "name": "Patents / Specks",
+ "thing": "Patents / Specks \u2014 separate thing, linked not same",
+ "author": "Anonymous of Peace",
+ "free": true,
+ "updated": "2026-12-28",
+ "total": 24,
+ "records": [
+  {
+   "id": "SPECKHUB-001-public-patent-catalog",
+   "name": "Globally Rejustered Patent Catalog (Catalog of Public Patents)",
+   "category": "public-patent catalog",
+   "description": "",
+   "status": "live hub record",
+   "url": "https://justinahiggins614-cmyk.github.io/cyber-patent-catalog/"
+  },
+  {
+   "id": "SPECKHUB-002-spec-catalog",
+   "name": "Signature Spec Catalog Pending Patents",
+   "category": "spec catalog",
+   "description": "",
+   "status": "live hub record",
+   "url": "https://justinahiggins614-cmyk.github.io/signature-one-archive/specs.html"
+  },
+  {
+   "id": "SPECKHUB-003-signature-line",
+   "name": "Signature-Line specs",
+   "category": "spec line",
+   "description": "",
+   "status": "live hub record",
+   "url": ""
+  },
+  {
+   "id": "SPECKHUB-004-official-standard-version",
+   "name": "Official Standard Version (OSV) lens",
+   "category": "spec lens",
+   "description": "",
+   "status": "live hub record",
+   "url": ""
+  },
+  {
+   "id": "SPECKHUB-005-sdcf-1",
+   "name": "SDCF-1 Signature Digital Computing Fabric - JAH-SPECK-F852E3E80649",
+   "category": "flagship speck",
+   "description": "",
+   "status": "live hub record",
+   "url": "https://justinahiggins614-cmyk.github.io/signature-math/v2/sdcf/"
+  },
+  {
+   "id": "SPECKHUB-006-bsc",
+   "name": "BSC Boundless Signature Computing - JAH-SPECK-9F650756D093",
+   "category": "flagship speck",
+   "description": "",
+   "status": "live hub record",
+   "url": "https://justinahiggins614-cmyk.github.io/signature-math/v2/bsc/"
+  },
+  {
+   "id": "SPECKHUB-007-speck-maker",
+   "name": "Speck Maker (general capability, any subject)",
+   "category": "speck maker",
+   "description": "",
+   "status": "live hub record",
+   "url": ""
+  },
+  {
+   "id": "SPECKHUB-008-speck-archive",
+   "name": "Speck Archives",
+   "category": "archive",
+   "description": "",
+   "status": "live hub record",
+   "url": ""
+  },
+  {
+   "id": "SPECKHUB-009-identity-12x12",
+   "name": "12x12 Identity Lab speck",
+   "category": "math speck",
+   "description": "",
+   "status": "live hub record",
+   "url": "https://justinahiggins614-cmyk.github.io/signature-math/v2/identity/"
+  },
+  {
+   "id": "SPECKHUB-010-broad-24x24",
+   "name": "Signature Broad 24x24 companion speck",
+   "category": "math speck",
+   "description": "",
+   "status": "live hub record",
+   "url": "https://justinahiggins614-cmyk.github.io/signature-math/v2/broad/"
+  },
+  {
+   "id": "SPECKHUB-011-seed-v1",
+   "name": "Signature Seed v1 speck (144-bit, 13 ones / 131 zeros)",
+   "category": "math speck",
+   "description": "",
+   "status": "live hub record",
+   "url": "https://justinahiggins614-cmyk.github.io/signature-math/v2/"
+  },
+  {
+   "id": "SPECKHUB-012-cup-test-speck",
+   "name": "Cup speck (easy test case only)",
+   "category": "test speck",
+   "description": "",
+   "status": "live hub record",
+   "url": "https://justinahiggins614-cmyk.github.io/signature-math/v2/sdcf/"
+  },
+  {
+   "id": "SPECKHUB-013-semiconductor-replacement",
+   "name": "Semiconductor replacement speck (hard test case)",
+   "category": "test speck",
+   "description": "",
+   "status": "live hub record",
+   "url": ""
+  },
+  {
+   "id": "SPECKHUB-014-anything-maker-speck",
+   "name": "Anything Maker 2.0 speck",
+   "category": "builder speck",
+   "description": "",
+   "status": "live hub record",
+   "url": "https://justinahiggins614-cmyk.github.io/signature-anything-maker-2-0/"
+  },
+  {
+   "id": "SPECKHUB-015-chip-maker-speck",
+   "name": "Computer Chip Maker speck",
+   "category": "builder speck",
+   "description": "",
+   "status": "live hub record",
+   "url": "https://justinahiggins614-cmyk.github.io/signature-chip-maker/"
+  },
+  {
+   "id": "SPECKHUB-016-elf-profession-specks",
+   "name": "ELF-for-every-profession specks (72 / 18 fields)",
+   "category": "service specks",
+   "description": "",
+   "status": "live hub record",
+   "url": "https://justinahiggins614-cmyk.github.io/signature-case-advocate/"
+  },
+  {
+   "id": "SPECKHUB-017-jah-n-dossier-ids",
+   "name": "JAH-N Wiki Leaks dossier ID speck",
+   "category": "governance speck",
+   "description": "",
+   "status": "live hub record",
+   "url": "https://justinahiggins614-cmyk.github.io/jah-n-wiki-leaks/"
+  },
+  {
+   "id": "SPECKHUB-018-hybrid-mix-specs",
+   "name": "Hybrid MIX specs",
+   "category": "spec line",
+   "description": "",
+   "status": "live hub record",
+   "url": ""
+  },
+  {
+   "id": "SPECKHUB-019-boundless-generator-speck",
+   "name": "Boundless Generator speck",
+   "category": "generator speck",
+   "description": "",
+   "status": "live hub record",
+   "url": "https://justinahiggins614-cmyk.github.io/signature-boundless-generators/"
+  },
+  {
+   "id": "SPECKHUB-020-singularity-speck",
+   "name": "Singularity 2.0 speck (solver/router/records/generators)",
+   "category": "system speck",
+   "description": "",
+   "status": "live hub record",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/"
+  },
+  {
+   "id": "SPECKHUB-021-database-2-speck",
+   "name": "Database 2.0 / own-database-per-thing speck",
+   "category": "system speck",
+   "description": "",
+   "status": "live hub record",
+   "url": ""
+  },
+  {
+   "id": "SPECKHUB-022-black-hole-speck",
+   "name": "Black-hole collapse/expand speck",
+   "category": "system speck",
+   "description": "",
+   "status": "live hub record",
+   "url": ""
+  },
+  {
+   "id": "SPECKHUB-023-prior-art-checker-speck",
+   "name": "Prior-art / novelty checker speck",
+   "category": "checker speck",
+   "description": "",
+   "status": "live hub record",
+   "url": ""
+  },
+  {
+   "id": "SPECKHUB-024-filing-packet-speck",
+   "name": "Filing packet speck (ready-to-file packet builder)",
+   "category": "filing speck",
+   "description": "",
+   "status": "live hub record",
+   "url": ""
+  }
+ ],
+ "checksum": "7ef176c038ba7093c29decd8ca9709f05273699f93d7851504153c5ef5c7e866"
+}

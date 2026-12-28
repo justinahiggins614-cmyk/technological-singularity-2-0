@@ -1,0 +1,315 @@
+{
+ "name": "Tools",
+ "thing": "Tools \u2014 separate thing, linked not same",
+ "author": "Anonymous of Peace",
+ "free": true,
+ "updated": "2026-12-28",
+ "total": 38,
+ "records": [
+  {
+   "id": "TOOL-001-universal-calculator",
+   "name": "Signature Universal Paradox Immune Calculator",
+   "category": "calculator",
+   "description": "",
+   "status": "live hub record",
+   "url": "https://justinahiggins614-cmyk.github.io/jah-calculator/"
+  },
+  {
+   "id": "TOOL-002-signature-math-calculator",
+   "name": "Signature Math Calculator (canon + Broad)",
+   "category": "calculator",
+   "description": "",
+   "status": "live hub record",
+   "url": "https://justinahiggins614-cmyk.github.io/signature-math/v2/"
+  },
+  {
+   "id": "TOOL-003-unit-converter",
+   "name": "Unit Converter",
+   "category": "converter",
+   "description": "",
+   "status": "live hub record",
+   "url": ""
+  },
+  {
+   "id": "TOOL-004-seed-conversions",
+   "name": "Signature Seed Conversions (32)",
+   "category": "converter",
+   "description": "",
+   "status": "live hub record",
+   "url": "https://justinahiggins614-cmyk.github.io/signature-math/v2/"
+  },
+  {
+   "id": "TOOL-005-base-converter",
+   "name": "Number Base Converter",
+   "category": "converter",
+   "description": "",
+   "status": "live hub record",
+   "url": ""
+  },
+  {
+   "id": "TOOL-006-currency-measure-converter",
+   "name": "Money, Measure and Cooking Converter",
+   "category": "converter",
+   "description": "",
+   "status": "live hub record",
+   "url": ""
+  },
+  {
+   "id": "TOOL-007-date-time-converter",
+   "name": "Date, Time and Timezone Converter",
+   "category": "converter",
+   "description": "",
+   "status": "live hub record",
+   "url": ""
+  },
+  {
+   "id": "TOOL-008-anything-maker",
+   "name": "Anything Maker 2.0 (website builder standard)",
+   "category": "builder",
+   "description": "",
+   "status": "live hub record",
+   "url": "https://justinahiggins614-cmyk.github.io/signature-anything-maker-2-0/"
+  },
+  {
+   "id": "TOOL-009-website-creator",
+   "name": "Signature Website Creator",
+   "category": "builder",
+   "description": "",
+   "status": "live hub record",
+   "url": "https://justinahiggins614-cmyk.github.io/signature-website-creator/"
+  },
+  {
+   "id": "TOOL-010-speck-builder-tool",
+   "name": "Speck Builder (general, any subject)",
+   "category": "builder",
+   "description": "",
+   "status": "live hub record",
+   "url": ""
+  },
+  {
+   "id": "TOOL-011-chip-maker",
+   "name": "Signature Computer Chip Maker and Archive",
+   "category": "builder",
+   "description": "",
+   "status": "live hub record",
+   "url": "https://justinahiggins614-cmyk.github.io/signature-chip-maker/"
+  },
+  {
+   "id": "TOOL-012-app-builder",
+   "name": "Signature App Archive Builder",
+   "category": "builder",
+   "description": "",
+   "status": "live hub record",
+   "url": "https://justinahiggins614-cmyk.github.io/signature-app-archive/"
+  },
+  {
+   "id": "TOOL-013-image-video-maker",
+   "name": "Signature AI Pixel (image / video maker)",
+   "category": "builder",
+   "description": "",
+   "status": "live hub record",
+   "url": "https://justinahiggins614-cmyk.github.io/signature-ai-image-video-maker/"
+  },
+  {
+   "id": "TOOL-014-music-studio",
+   "name": "Signature Music Studio",
+   "category": "builder",
+   "description": "",
+   "status": "live hub record",
+   "url": "https://justinahiggins614-cmyk.github.io/signature-ai-song-maker/"
+  },
+  {
+   "id": "TOOL-015-three-d-print-maker",
+   "name": "Signature 3D Print Mega Mall tool",
+   "category": "builder",
+   "description": "",
+   "status": "live hub record",
+   "url": "https://justinahiggins614-cmyk.github.io/signature-3d-print/"
+  },
+  {
+   "id": "TOOL-016-cookbook-tool",
+   "name": "Signature Cookbook tool",
+   "category": "builder",
+   "description": "",
+   "status": "live hub record",
+   "url": "https://justinahiggins614-cmyk.github.io/signature-cookbook/"
+  },
+  {
+   "id": "TOOL-017-game-builder",
+   "name": "Signature Game Store builder",
+   "category": "builder",
+   "description": "",
+   "status": "live hub record",
+   "url": "https://justinahiggins614-cmyk.github.io/signature-game-store/"
+  },
+  {
+   "id": "TOOL-018-spell-checker",
+   "name": "Signature Spell Check",
+   "category": "checker",
+   "description": "",
+   "status": "live hub record",
+   "url": "https://justinahiggins614-cmyk.github.io/signature-spell-check/"
+  },
+  {
+   "id": "TOOL-019-image-grid-measure",
+   "name": "Signature Image Grid and Measure",
+   "category": "checker",
+   "description": "",
+   "status": "live hub record",
+   "url": "https://justinahiggins614-cmyk.github.io/signature-image-grid-measure/"
+  },
+  {
+   "id": "TOOL-020-link-checker",
+   "name": "Link Checker (live / dead / retired)",
+   "category": "checker",
+   "description": "",
+   "status": "live hub record",
+   "url": ""
+  },
+  {
+   "id": "TOOL-021-checksum-checker",
+   "name": "Checksum / Integrity Checker",
+   "category": "checker",
+   "description": "",
+   "status": "live hub record",
+   "url": ""
+  },
+  {
+   "id": "TOOL-022-duplicate-checker",
+   "name": "Duplicate and Collision Checker",
+   "category": "checker",
+   "description": "",
+   "status": "live hub record",
+   "url": ""
+  },
+  {
+   "id": "TOOL-023-accessibility-checker",
+   "name": "Accessibility Checker",
+   "category": "checker",
+   "description": "",
+   "status": "live hub record",
+   "url": ""
+  },
+  {
+   "id": "TOOL-024-math-audit-checker",
+   "name": "Signature Math Audit Checker",
+   "category": "checker",
+   "description": "",
+   "status": "live hub record",
+   "url": "https://justinahiggins614-cmyk.github.io/signature-math/v2/"
+  },
+  {
+   "id": "TOOL-025-antivirus-checker",
+   "name": "Signature Antivirus checker",
+   "category": "checker",
+   "description": "",
+   "status": "live hub record",
+   "url": "https://justinahiggins614-cmyk.github.io/signature-antivirus/"
+  },
+  {
+   "id": "TOOL-026-fixit-diagnostic",
+   "name": "Signature Mr Fix-It diagnostic",
+   "category": "checker",
+   "description": "",
+   "status": "live hub record",
+   "url": "https://justinahiggins614-cmyk.github.io/signature-fixit/"
+  },
+  {
+   "id": "TOOL-027-experiment-solver",
+   "name": "Signature Experiment Solver",
+   "category": "solver",
+   "description": "",
+   "status": "live hub record",
+   "url": "https://justinahiggins614-cmyk.github.io/signature-experiment-solver/"
+  },
+  {
+   "id": "TOOL-028-ai-robot-matcher",
+   "name": "Signature AI to Robot Matcher",
+   "category": "matcher",
+   "description": "",
+   "status": "live hub record",
+   "url": "https://justinahiggins614-cmyk.github.io/signature-ai-robot-matcher/"
+  },
+  {
+   "id": "TOOL-029-ai-mix-match",
+   "name": "Signature AI Mix and Match Generator",
+   "category": "generator",
+   "description": "",
+   "status": "live hub record",
+   "url": "https://justinahiggins614-cmyk.github.io/signature-backend/"
+  },
+  {
+   "id": "TOOL-030-boundless-generator",
+   "name": "Boundless Generator Archive tool",
+   "category": "generator",
+   "description": "",
+   "status": "live hub record",
+   "url": "https://justinahiggins614-cmyk.github.io/signature-boundless-generators/"
+  },
+  {
+   "id": "TOOL-031-ai-mix-lab",
+   "name": "Signature AI Mix Lab",
+   "category": "generator",
+   "description": "",
+   "status": "live hub record",
+   "url": "https://justinahiggins614-cmyk.github.io/signature-ai-mixlab/"
+  },
+  {
+   "id": "TOOL-032-space-mapping-tool",
+   "name": "Signature Space Mapping tool",
+   "category": "mapper",
+   "description": "",
+   "status": "live hub record",
+   "url": "https://justinahiggins614-cmyk.github.io/signature-space-mapping/"
+  },
+  {
+   "id": "TOOL-033-earth-tool",
+   "name": "Signature Earth tool",
+   "category": "mapper",
+   "description": "",
+   "status": "live hub record",
+   "url": "https://justinahiggins614-cmyk.github.io/signature-earth/"
+  },
+  {
+   "id": "TOOL-034-flight-school-tool",
+   "name": "Signature Flight School tool",
+   "category": "simulator",
+   "description": "",
+   "status": "live hub record",
+   "url": "https://justinahiggins614-cmyk.github.io/signature-flight-school/"
+  },
+  {
+   "id": "TOOL-035-os-updater-tool",
+   "name": "Signature OS Updater tool",
+   "category": "updater",
+   "description": "",
+   "status": "live hub record",
+   "url": "https://justinahiggins614-cmyk.github.io/signature-os-updater/"
+  },
+  {
+   "id": "TOOL-036-pc-system-tool",
+   "name": "Signature PC System Depository tool",
+   "category": "builder",
+   "description": "",
+   "status": "live hub record",
+   "url": "https://justinahiggins614-cmyk.github.io/jah-computer-systems/"
+  },
+  {
+   "id": "TOOL-037-dictionary-lookup",
+   "name": "Signature Dictionary lookup",
+   "category": "lookup",
+   "description": "",
+   "status": "live hub record",
+   "url": "https://justinahiggins614-cmyk.github.io/jah-dictionary/"
+  },
+  {
+   "id": "TOOL-038-ai-phone-book",
+   "name": "Signature AI Phone Book lookup",
+   "category": "lookup",
+   "description": "",
+   "status": "live hub record",
+   "url": "https://justinahiggins614-cmyk.github.io/jah-ai-models/"
+  }
+ ],
+ "checksum": "38c3a00bc3b54173aa753dc1078df0a7b296fa955853580b77752ef9d4b3559d"
+}

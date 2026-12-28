@@ -1,5 +1,5 @@
 {
- "name": "Singularity Databases — every website own database",
+ "name": "Singularity Databases \u2014 every website own database",
  "author": "Anonymous of Peace",
  "free": "Free to use. No payment needed.",
  "updated": "2026-12-28",
@@ -1066,7 +1066,7 @@
    "id": "library",
    "name": "Signature Library Database",
    "website": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/library/",
-   "description": "131 stored BOOKS only, 12 chapters, audio, mixes generated labeled — Books thing",
+   "description": "131 stored BOOKS only, 12 chapters, audio, mixes generated labeled \u2014 Books thing",
    "records_file": "data/library.json",
    "records_count": 131,
    "explorer_2_0": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/databases/database.html?db=library",
@@ -1085,7 +1085,7 @@
    "id": "library-signature",
    "name": "Signature Library Signature Database",
    "website": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/library/",
-   "description": "131 stored BOOKS only, 12 chapters, audio, mixes generated labeled — Books thing",
+   "description": "131 stored BOOKS only, 12 chapters, audio, mixes generated labeled \u2014 Books thing",
    "records_file": "data/library-signature.json",
    "records_count": 131,
    "explorer_2_0": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/databases/database.html?db=library-signature",
@@ -1104,7 +1104,7 @@
    "id": "laws",
    "name": "Math & Science Laws Archive Database",
    "website": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/laws/",
-   "description": "155 MATH/SCIENCE laws (not legal) Signature-root debunker/sustainer personalities — Math thing",
+   "description": "155 MATH/SCIENCE laws (not legal) Signature-root debunker/sustainer personalities \u2014 Math thing",
    "records_file": "data/laws.json",
    "records_count": 155,
    "explorer_2_0": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/databases/database.html?db=laws",
@@ -1129,7 +1129,7 @@
    "id": "laws-signature",
    "name": "Math & Science Laws Archive Signature Database",
    "website": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/laws/",
-   "description": "155 MATH/SCIENCE laws (not legal) Signature-root debunker/sustainer personalities — Math thing",
+   "description": "155 MATH/SCIENCE laws (not legal) Signature-root debunker/sustainer personalities \u2014 Math thing",
    "records_file": "data/laws-signature.json",
    "records_count": 155,
    "explorer_2_0": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/databases/database.html?db=laws-signature",
@@ -1285,6 +1285,236 @@
    },
    "network": {
     "registry_capability": "database-databases-generators-signature",
+    "singularity_solver": true
+   }
+  },
+  {
+   "id": "labs",
+   "name": "Labs Database",
+   "website": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/labs/",
+   "description": "Labs separate catalog",
+   "records_file": "data/labs.json",
+   "records_count": 30,
+   "explorer_2_0": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/databases/database.html?db=labs",
+   "explorer_original": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/databases/database-original.html?db=labs",
+   "ai": {
+    "name": "Labs Database AI",
+    "route": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/databases/database.html?db=labs#ai",
+    "does": "Checks records, pulls matches, reorganizes, delivers. Local/static; cloud not deployed."
+   },
+   "phone_app": {
+    "name": "Labs Database",
+    "manifest": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/databases/manifest-labs.webmanifest"
+   },
+   "network": {
+    "registry_capability": "database-labs",
+    "singularity_solver": true
+   }
+  },
+  {
+   "id": "labs-signature",
+   "name": "Labs Signature Database",
+   "website": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/labs/",
+   "description": "Labs separate catalog",
+   "records_file": "data/labs-signature.json",
+   "records_count": 30,
+   "explorer_2_0": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/databases/database.html?db=labs-signature",
+   "explorer_original": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/databases/database-original.html?db=labs-signature",
+   "ai": {
+    "name": "Labs Database AI",
+    "route": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/databases/database.html?db=labs-signature#ai",
+    "does": "Checks records, pulls matches, reorganizes, delivers. Local/static; cloud not deployed."
+   },
+   "phone_app": {
+    "name": "Labs Database",
+    "manifest": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/databases/manifest-labs-signature.webmanifest"
+   },
+   "network": {
+    "registry_capability": "database-labs-signature",
+    "singularity_solver": true
+   }
+  },
+  {
+   "id": "programs-code",
+   "name": "Programs / Code Database",
+   "website": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/programs-code/",
+   "description": "Programs / Code separate catalog",
+   "records_file": "data/programs-code.json",
+   "records_count": 30,
+   "explorer_2_0": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/databases/database.html?db=programs-code",
+   "explorer_original": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/databases/database-original.html?db=programs-code",
+   "ai": {
+    "name": "Programs / Code Database AI",
+    "route": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/databases/database.html?db=programs-code#ai",
+    "does": "Checks records, pulls matches, reorganizes, delivers. Local/static; cloud not deployed."
+   },
+   "phone_app": {
+    "name": "Programs / Code Database",
+    "manifest": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/databases/manifest-programs-code.webmanifest"
+   },
+   "network": {
+    "registry_capability": "database-programs-code",
+    "singularity_solver": true
+   }
+  },
+  {
+   "id": "programs-code-signature",
+   "name": "Programs / Code Signature Database",
+   "website": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/programs-code/",
+   "description": "Programs / Code separate catalog",
+   "records_file": "data/programs-code-signature.json",
+   "records_count": 30,
+   "explorer_2_0": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/databases/database.html?db=programs-code-signature",
+   "explorer_original": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/databases/database-original.html?db=programs-code-signature",
+   "ai": {
+    "name": "Programs / Code Database AI",
+    "route": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/databases/database.html?db=programs-code-signature#ai",
+    "does": "Checks records, pulls matches, reorganizes, delivers. Local/static; cloud not deployed."
+   },
+   "phone_app": {
+    "name": "Programs / Code Database",
+    "manifest": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/databases/manifest-programs-code-signature.webmanifest"
+   },
+   "network": {
+    "registry_capability": "database-programs-code-signature",
+    "singularity_solver": true
+   }
+  },
+  {
+   "id": "tools",
+   "name": "Tools Database",
+   "website": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/tools/",
+   "description": "Tools separate catalog",
+   "records_file": "data/tools.json",
+   "records_count": 38,
+   "explorer_2_0": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/databases/database.html?db=tools",
+   "explorer_original": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/databases/database-original.html?db=tools",
+   "ai": {
+    "name": "Tools Database AI",
+    "route": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/databases/database.html?db=tools#ai",
+    "does": "Checks records, pulls matches, reorganizes, delivers. Local/static; cloud not deployed."
+   },
+   "phone_app": {
+    "name": "Tools Database",
+    "manifest": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/databases/manifest-tools.webmanifest"
+   },
+   "network": {
+    "registry_capability": "database-tools",
+    "singularity_solver": true
+   }
+  },
+  {
+   "id": "tools-signature",
+   "name": "Tools Signature Database",
+   "website": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/tools/",
+   "description": "Tools separate catalog",
+   "records_file": "data/tools-signature.json",
+   "records_count": 38,
+   "explorer_2_0": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/databases/database.html?db=tools-signature",
+   "explorer_original": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/databases/database-original.html?db=tools-signature",
+   "ai": {
+    "name": "Tools Database AI",
+    "route": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/databases/database.html?db=tools-signature#ai",
+    "does": "Checks records, pulls matches, reorganizes, delivers. Local/static; cloud not deployed."
+   },
+   "phone_app": {
+    "name": "Tools Database",
+    "manifest": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/databases/manifest-tools-signature.webmanifest"
+   },
+   "network": {
+    "registry_capability": "database-tools-signature",
+    "singularity_solver": true
+   }
+  },
+  {
+   "id": "patents-specks",
+   "name": "Patents / Specks Database",
+   "website": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/patents-specks/",
+   "description": "Patents / Specks separate catalog",
+   "records_file": "data/patents-specks.json",
+   "records_count": 24,
+   "explorer_2_0": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/databases/database.html?db=patents-specks",
+   "explorer_original": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/databases/database-original.html?db=patents-specks",
+   "ai": {
+    "name": "Patents / Specks Database AI",
+    "route": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/databases/database.html?db=patents-specks#ai",
+    "does": "Checks records, pulls matches, reorganizes, delivers. Local/static; cloud not deployed."
+   },
+   "phone_app": {
+    "name": "Patents / Specks Database",
+    "manifest": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/databases/manifest-patents-specks.webmanifest"
+   },
+   "network": {
+    "registry_capability": "database-patents-specks",
+    "singularity_solver": true
+   }
+  },
+  {
+   "id": "patents-specks-signature",
+   "name": "Patents / Specks Signature Database",
+   "website": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/patents-specks/",
+   "description": "Patents / Specks separate catalog",
+   "records_file": "data/patents-specks-signature.json",
+   "records_count": 24,
+   "explorer_2_0": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/databases/database.html?db=patents-specks-signature",
+   "explorer_original": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/databases/database-original.html?db=patents-specks-signature",
+   "ai": {
+    "name": "Patents / Specks Database AI",
+    "route": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/databases/database.html?db=patents-specks-signature#ai",
+    "does": "Checks records, pulls matches, reorganizes, delivers. Local/static; cloud not deployed."
+   },
+   "phone_app": {
+    "name": "Patents / Specks Database",
+    "manifest": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/databases/manifest-patents-specks-signature.webmanifest"
+   },
+   "network": {
+    "registry_capability": "database-patents-specks-signature",
+    "singularity_solver": true
+   }
+  },
+  {
+   "id": "all-things",
+   "name": "All Things Map Database",
+   "website": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/all-things/",
+   "description": "All Things Map separate catalog",
+   "records_file": "data/all-things.json",
+   "records_count": 56,
+   "explorer_2_0": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/databases/database.html?db=all-things",
+   "explorer_original": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/databases/database-original.html?db=all-things",
+   "ai": {
+    "name": "All Things Map Database AI",
+    "route": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/databases/database.html?db=all-things#ai",
+    "does": "Checks records, pulls matches, reorganizes, delivers. Local/static; cloud not deployed."
+   },
+   "phone_app": {
+    "name": "All Things Map Database",
+    "manifest": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/databases/manifest-all-things.webmanifest"
+   },
+   "network": {
+    "registry_capability": "database-all-things",
+    "singularity_solver": true
+   }
+  },
+  {
+   "id": "all-things-signature",
+   "name": "All Things Map Signature Database",
+   "website": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/all-things/",
+   "description": "All Things Map separate catalog",
+   "records_file": "data/all-things-signature.json",
+   "records_count": 56,
+   "explorer_2_0": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/databases/database.html?db=all-things-signature",
+   "explorer_original": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/databases/database-original.html?db=all-things-signature",
+   "ai": {
+    "name": "All Things Map Database AI",
+    "route": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/databases/database.html?db=all-things-signature#ai",
+    "does": "Checks records, pulls matches, reorganizes, delivers. Local/static; cloud not deployed."
+   },
+   "phone_app": {
+    "name": "All Things Map Database",
+    "manifest": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/databases/manifest-all-things-signature.webmanifest"
+   },
+   "network": {
+    "registry_capability": "database-all-things-signature",
     "singularity_solver": true
    }
   }

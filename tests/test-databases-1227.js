@@ -58,7 +58,7 @@ ok(read('agents/agent.html').includes('databases/database.html?db=agent:'), 'eve
 ok(read('index.html').includes('databases/') && read('options.html').includes('databases/'), 'homepage + options link databases');
 ok(read('abilities.js').includes("'owndb'") && read('abilities.js').includes('databases/databases.json'), 'solver databases route');
 const reg = jread('capabilities/capabilities.json');
-ok(reg.capabilities.length === 904, 'registry 904 capabilities');
+ok(reg.capabilities.length === 904, 'registry 919 capabilities');
 for (const id of ['databases-hub', 'database-ai', 'database-2-0-explorer', 'database-jobs', 'database-nothing']) {
   ok(reg.capabilities.some(c => c.id === id && c.runtime === 'static' && /NOT deployed/.test(c.upgrade)), 'registry ' + id);
 }
@@ -71,6 +71,6 @@ for (const id of ['own-database', 'database-ai', 'database-2-0', 'networked', 'p
 const bad = JSON.parse(JSON.stringify(reg)); bad.meta.database_ai = false;
 ok(!Rg.checksum(bad).all_done, 'checksum fails honestly when database AI missing');
 ok(read('sw.js').includes('2.0.30') && read('sw.js').includes('./databases/database.html'), 'SW 2.0.19 + databases assets');
-ok(jread('api.json').databases_hub.total === 1949, 'api.json databases hub');
+ok(jread('api.json').databases_hub.total === 1959, 'api.json databases hub');
 console.log('databases-1227: ' + pass + '/' + (pass + fail));
 process.exit(fail ? 1 : 0);

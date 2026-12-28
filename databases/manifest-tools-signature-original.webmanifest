@@ -1,0 +1,15 @@
+{
+ "name": "Tools-signature Database",
+ "short_name": "Tools",
+ "start_url": "database-original.html?db=tools-signature",
+ "display": "standalone",
+ "background_color": "#071426",
+ "theme_color": "#071426",
+ "icons": [
+  {
+   "src": "../icon-192.png",
+   "sizes": "192x192",
+   "type": "image/png"
+  }
+ ]
+}

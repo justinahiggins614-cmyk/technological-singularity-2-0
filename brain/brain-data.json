@@ -6,7 +6,7 @@
   "capabilities": 904,
   "section_databases": 41,
   "per_service_databases": 1908,
-  "total_databases": 1949,
+  "total_databases": 1959,
   "jobs": 1860,
   "agents": 48,
   "links": 4577377,
@@ -125,7 +125,7 @@
  ],
  "weekly": "brain-weekly-update cron Mondays: regenerate this file from registries, add new stuff made, refresh counts/activity/graph nodes, tests, push, live-verify, registry append.",
  "capabilities": 904,
- "total_databases": 1949,
+ "total_databases": 1959,
  "checksum": "30/30",
  "separation_five": [
   "Books",

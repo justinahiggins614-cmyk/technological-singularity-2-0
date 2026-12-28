@@ -1,0 +1,35 @@
+Labs — separate thing, linked not same
+Give a field or experiment → Get a lab, simulator, safety limits, and next step.
+https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/labs/
+30 records. By Anonymous of Peace. Free.
+
+Science Lab | science | PACKAGE-DRAFT hub record (not pushed, not live); link target is LIVE | General science experiments, measurements, and lab-note records; simulation and reference first. | 
+Physics Lab | science | PACKAGE-DRAFT hub record (not pushed, not live); link target is LIVE | Mechanics, waves, optics, and electricity simulations with units and worked checks. | 
+Chemistry Lab (simulation) | science | PACKAGE-DRAFT hub record (not pushed, not live); link target is SHARD-PENDING | Virtual chemistry concepts, periodic-table work, and safe simulation only — no hazardous synthesis instructions. | 
+Biology Lab (simulation) | science | PACKAGE-DRAFT hub record (not pushed, not live); link target is SHARD-PENDING | Cells, ecology, and anatomy models in simulation; no pathogen, toxin, or gene-drive content. | 
+Earth & Space Lab | science | PACKAGE-DRAFT hub record (not pushed, not live); link target is LIVE | Geology, weather, astronomy, and space-mission models and observation logs. | 
+Math Lab | science | PACKAGE-DRAFT hub record (not pushed, not live); link target is LIVE | Interactive math exploration linked to Universal Math, kept separate from legal Laws. | 
+AI Lab | AI | PACKAGE-DRAFT hub record (not pushed, not live); link target is LIVE | Model testing, prompts, evaluation, and AI-tool experiments with honest actual-vs-blocked labels. | 
+AI Agents & Bots Lab | AI | PACKAGE-DRAFT hub record (not pushed, not live); link target is SHARD-PENDING | Legitimate agent/bot design and local simulation only — no spam, DDoS, credential, or deception tooling. | 
+Code Lab | code | PACKAGE-DRAFT hub record (not pushed, not live); link target is LIVE | Try, test, and compare code, languages, and small programs in one bench. | 
+Software Testing Lab | code | PACKAGE-DRAFT hub record (not pushed, not live); link target is SHARD-PENDING | Test plans, bug hunts, checklists, and regression records for programs. | 
+Design Lab | design | PACKAGE-DRAFT hub record (not pushed, not live); link target is LIVE | Layout, color, typography, icons, and 2.0 visual experiments. | 
+Maker / Fabrication Lab | engineering | PACKAGE-DRAFT hub record (not pushed, not live); link target is LIVE | Design-to-build planning: measurements, materials, parts lists, and build directions. | 
+Engineering Lab | engineering | PACKAGE-DRAFT hub record (not pushed, not live); link target is LIVE | Structures, circuits, machines, and systems design with calculations and safety notes. | 
+Electronics Lab | engineering | PACKAGE-DRAFT hub record (not pushed, not live); link target is SHARD-PENDING | Circuits, components, sensors, and bench-test records (simulation/reference). | 
+Robotics Lab (simulation) | engineering | PACKAGE-DRAFT hub record (not pushed, not live); link target is LIVE | Robot design, control, and movement in simulation before any hardware build. | 
+Medical Simulation Lab | medical sim | PACKAGE-DRAFT hub record (not pushed, not live); link target is SHARD-PENDING | Training simulations and anatomy/physiology models only — not medical advice, diagnosis, or a medical device. | 
+Health & Fitness Lab | medical sim | PACKAGE-DRAFT hub record (not pushed, not live); link target is LIVE | Exercise, nutrition, and wellness tracking experiments; general information only. | 
+Environment Lab | science | PACKAGE-DRAFT hub record (not pushed, not live); link target is SHARD-PENDING | Air, water, energy, recycling, and climate-data observation and models. | 
+Energy Lab | engineering | PACKAGE-DRAFT hub record (not pushed, not live); link target is LIVE | Solar, wind, batteries, and efficiency calculations and simulations. | 
+Materials Lab | engineering | PACKAGE-DRAFT hub record (not pushed, not live); link target is SHARD-PENDING | Material properties, comparisons, and selection for builds. | 
+Food & Kitchen Lab | science | PACKAGE-DRAFT hub record (not pushed, not live); link target is LIVE | Recipes as experiments: ratios, temperatures, timing, and results logs. | 
+Music & Audio Lab | design | PACKAGE-DRAFT hub record (not pushed, not live); link target is LIVE | Sound, instruments, recording, and music-making experiments. | 
+Video & Animation Lab | design | PACKAGE-DRAFT hub record (not pushed, not live); link target is SHARD-PENDING | Video, animation, and visual-effects experiments and workflows. | 
+Game Lab | code | PACKAGE-DRAFT hub record (not pushed, not live); link target is LIVE | Game design, prototypes, levels, and playtest records. | 
+Education / Learning Lab | education | PACKAGE-DRAFT hub record (not pushed, not live); link target is LIVE | Lessons, quizzes, study methods, and learning experiments. | 
+Accessibility Lab | design | PACKAGE-DRAFT hub record (not pushed, not live); link target is LIVE | Screen-reader, plain-text, large-type, keyboard, and reduced-motion testing. | 
+Security Lab (defensive) | code | PACKAGE-DRAFT hub record (not pushed, not live); link target is LIVE | Defensive security: passwords, backups, privacy checks, and safe configuration. | 
+Data Lab | code | PACKAGE-DRAFT hub record (not pushed, not live); link target is LIVE | Datasets, charts, cleaning, and analysis experiments with provenance labels. | 
+Future Technology Lab | future | PACKAGE-DRAFT hub record (not pushed, not live); link target is LIVE | Future-tech concepts and simulators, clearly labeled speculative where unbuilt. | 
+Invention Lab | future | PACKAGE-DRAFT hub record (not pushed, not live); link target is LIVE | Idea-to-spec bench: sketch, measure, prototype plan, then hand off to Specks/Patents. | 

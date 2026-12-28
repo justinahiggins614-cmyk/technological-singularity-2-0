@@ -1,0 +1,251 @@
+{
+ "name": "Labs",
+ "thing": "Labs \u2014 separate thing, linked not same",
+ "author": "Anonymous of Peace",
+ "free": true,
+ "updated": "2026-12-28",
+ "total": 30,
+ "records": [
+  {
+   "id": "LAB-01",
+   "name": "Science Lab",
+   "category": "science",
+   "description": "General science experiments, measurements, and lab-note records; simulation and reference first.",
+   "status": "PACKAGE-DRAFT hub record (not pushed, not live); link target is LIVE",
+   "url": ""
+  },
+  {
+   "id": "LAB-02",
+   "name": "Physics Lab",
+   "category": "science",
+   "description": "Mechanics, waves, optics, and electricity simulations with units and worked checks.",
+   "status": "PACKAGE-DRAFT hub record (not pushed, not live); link target is LIVE",
+   "url": ""
+  },
+  {
+   "id": "LAB-03",
+   "name": "Chemistry Lab (simulation)",
+   "category": "science",
+   "description": "Virtual chemistry concepts, periodic-table work, and safe simulation only \u2014 no hazardous synthesis instructions.",
+   "status": "PACKAGE-DRAFT hub record (not pushed, not live); link target is SHARD-PENDING",
+   "url": ""
+  },
+  {
+   "id": "LAB-04",
+   "name": "Biology Lab (simulation)",
+   "category": "science",
+   "description": "Cells, ecology, and anatomy models in simulation; no pathogen, toxin, or gene-drive content.",
+   "status": "PACKAGE-DRAFT hub record (not pushed, not live); link target is SHARD-PENDING",
+   "url": ""
+  },
+  {
+   "id": "LAB-05",
+   "name": "Earth & Space Lab",
+   "category": "science",
+   "description": "Geology, weather, astronomy, and space-mission models and observation logs.",
+   "status": "PACKAGE-DRAFT hub record (not pushed, not live); link target is LIVE",
+   "url": ""
+  },
+  {
+   "id": "LAB-06",
+   "name": "Math Lab",
+   "category": "science",
+   "description": "Interactive math exploration linked to Universal Math, kept separate from legal Laws.",
+   "status": "PACKAGE-DRAFT hub record (not pushed, not live); link target is LIVE",
+   "url": ""
+  },
+  {
+   "id": "LAB-07",
+   "name": "AI Lab",
+   "category": "AI",
+   "description": "Model testing, prompts, evaluation, and AI-tool experiments with honest actual-vs-blocked labels.",
+   "status": "PACKAGE-DRAFT hub record (not pushed, not live); link target is LIVE",
+   "url": ""
+  },
+  {
+   "id": "LAB-08",
+   "name": "AI Agents & Bots Lab",
+   "category": "AI",
+   "description": "Legitimate agent/bot design and local simulation only \u2014 no spam, DDoS, credential, or deception tooling.",
+   "status": "PACKAGE-DRAFT hub record (not pushed, not live); link target is SHARD-PENDING",
+   "url": ""
+  },
+  {
+   "id": "LAB-09",
+   "name": "Code Lab",
+   "category": "code",
+   "description": "Try, test, and compare code, languages, and small programs in one bench.",
+   "status": "PACKAGE-DRAFT hub record (not pushed, not live); link target is LIVE",
+   "url": ""
+  },
+  {
+   "id": "LAB-10",
+   "name": "Software Testing Lab",
+   "category": "code",
+   "description": "Test plans, bug hunts, checklists, and regression records for programs.",
+   "status": "PACKAGE-DRAFT hub record (not pushed, not live); link target is SHARD-PENDING",
+   "url": ""
+  },
+  {
+   "id": "LAB-11",
+   "name": "Design Lab",
+   "category": "design",
+   "description": "Layout, color, typography, icons, and 2.0 visual experiments.",
+   "status": "PACKAGE-DRAFT hub record (not pushed, not live); link target is LIVE",
+   "url": ""
+  },
+  {
+   "id": "LAB-12",
+   "name": "Maker / Fabrication Lab",
+   "category": "engineering",
+   "description": "Design-to-build planning: measurements, materials, parts lists, and build directions.",
+   "status": "PACKAGE-DRAFT hub record (not pushed, not live); link target is LIVE",
+   "url": ""
+  },
+  {
+   "id": "LAB-13",
+   "name": "Engineering Lab",
+   "category": "engineering",
+   "description": "Structures, circuits, machines, and systems design with calculations and safety notes.",
+   "status": "PACKAGE-DRAFT hub record (not pushed, not live); link target is LIVE",
+   "url": ""
+  },
+  {
+   "id": "LAB-14",
+   "name": "Electronics Lab",
+   "category": "engineering",
+   "description": "Circuits, components, sensors, and bench-test records (simulation/reference).",
+   "status": "PACKAGE-DRAFT hub record (not pushed, not live); link target is SHARD-PENDING",
+   "url": ""
+  },
+  {
+   "id": "LAB-15",
+   "name": "Robotics Lab (simulation)",
+   "category": "engineering",
+   "description": "Robot design, control, and movement in simulation before any hardware build.",
+   "status": "PACKAGE-DRAFT hub record (not pushed, not live); link target is LIVE",
+   "url": ""
+  },
+  {
+   "id": "LAB-16",
+   "name": "Medical Simulation Lab",
+   "category": "medical sim",
+   "description": "Training simulations and anatomy/physiology models only \u2014 not medical advice, diagnosis, or a medical device.",
+   "status": "PACKAGE-DRAFT hub record (not pushed, not live); link target is SHARD-PENDING",
+   "url": ""
+  },
+  {
+   "id": "LAB-17",
+   "name": "Health & Fitness Lab",
+   "category": "medical sim",
+   "description": "Exercise, nutrition, and wellness tracking experiments; general information only.",
+   "status": "PACKAGE-DRAFT hub record (not pushed, not live); link target is LIVE",
+   "url": ""
+  },
+  {
+   "id": "LAB-18",
+   "name": "Environment Lab",
+   "category": "science",
+   "description": "Air, water, energy, recycling, and climate-data observation and models.",
+   "status": "PACKAGE-DRAFT hub record (not pushed, not live); link target is SHARD-PENDING",
+   "url": ""
+  },
+  {
+   "id": "LAB-19",
+   "name": "Energy Lab",
+   "category": "engineering",
+   "description": "Solar, wind, batteries, and efficiency calculations and simulations.",
+   "status": "PACKAGE-DRAFT hub record (not pushed, not live); link target is LIVE",
+   "url": ""
+  },
+  {
+   "id": "LAB-20",
+   "name": "Materials Lab",
+   "category": "engineering",
+   "description": "Material properties, comparisons, and selection for builds.",
+   "status": "PACKAGE-DRAFT hub record (not pushed, not live); link target is SHARD-PENDING",
+   "url": ""
+  },
+  {
+   "id": "LAB-21",
+   "name": "Food & Kitchen Lab",
+   "category": "science",
+   "description": "Recipes as experiments: ratios, temperatures, timing, and results logs.",
+   "status": "PACKAGE-DRAFT hub record (not pushed, not live); link target is LIVE",
+   "url": ""
+  },
+  {
+   "id": "LAB-22",
+   "name": "Music & Audio Lab",
+   "category": "design",
+   "description": "Sound, instruments, recording, and music-making experiments.",
+   "status": "PACKAGE-DRAFT hub record (not pushed, not live); link target is LIVE",
+   "url": ""
+  },
+  {
+   "id": "LAB-23",
+   "name": "Video & Animation Lab",
+   "category": "design",
+   "description": "Video, animation, and visual-effects experiments and workflows.",
+   "status": "PACKAGE-DRAFT hub record (not pushed, not live); link target is SHARD-PENDING",
+   "url": ""
+  },
+  {
+   "id": "LAB-24",
+   "name": "Game Lab",
+   "category": "code",
+   "description": "Game design, prototypes, levels, and playtest records.",
+   "status": "PACKAGE-DRAFT hub record (not pushed, not live); link target is LIVE",
+   "url": ""
+  },
+  {
+   "id": "LAB-25",
+   "name": "Education / Learning Lab",
+   "category": "education",
+   "description": "Lessons, quizzes, study methods, and learning experiments.",
+   "status": "PACKAGE-DRAFT hub record (not pushed, not live); link target is LIVE",
+   "url": ""
+  },
+  {
+   "id": "LAB-26",
+   "name": "Accessibility Lab",
+   "category": "design",
+   "description": "Screen-reader, plain-text, large-type, keyboard, and reduced-motion testing.",
+   "status": "PACKAGE-DRAFT hub record (not pushed, not live); link target is LIVE",
+   "url": ""
+  },
+  {
+   "id": "LAB-27",
+   "name": "Security Lab (defensive)",
+   "category": "code",
+   "description": "Defensive security: passwords, backups, privacy checks, and safe configuration.",
+   "status": "PACKAGE-DRAFT hub record (not pushed, not live); link target is LIVE",
+   "url": ""
+  },
+  {
+   "id": "LAB-28",
+   "name": "Data Lab",
+   "category": "code",
+   "description": "Datasets, charts, cleaning, and analysis experiments with provenance labels.",
+   "status": "PACKAGE-DRAFT hub record (not pushed, not live); link target is LIVE",
+   "url": ""
+  },
+  {
+   "id": "LAB-29",
+   "name": "Future Technology Lab",
+   "category": "future",
+   "description": "Future-tech concepts and simulators, clearly labeled speculative where unbuilt.",
+   "status": "PACKAGE-DRAFT hub record (not pushed, not live); link target is LIVE",
+   "url": ""
+  },
+  {
+   "id": "LAB-30",
+   "name": "Invention Lab",
+   "category": "future",
+   "description": "Idea-to-spec bench: sketch, measure, prototype plan, then hand off to Specks/Patents.",
+   "status": "PACKAGE-DRAFT hub record (not pushed, not live); link target is LIVE",
+   "url": ""
+  }
+ ],
+ "checksum": "b90e32da4c13018e0bc659bdf23b8ab75f64b93ac9569cd109a62ab7655cb499"
+}

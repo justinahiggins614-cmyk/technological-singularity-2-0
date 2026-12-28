@@ -15,7 +15,7 @@
  "ecosystem": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/ecosystem/",
  "mall": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/mall/",
  "free_label": "Free to use",
- "signature_math": "Signature Math — deterministic, proven by executed tests. It either works or it doesn't. Test it. No claim of consciousness or self-awareness is made.",
+ "signature_math": "Signature Math \u2014 deterministic, proven by executed tests. It either works or it doesn't. Test it. No claim of consciousness or self-awareness is made.",
  "updated": "2026-12-28",
  "snapshot": {
   "date": "2026-12-21",
@@ -146,7 +146,7 @@
  "capability_registry": {
   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/capabilities/",
   "json": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/capabilities/capabilities.json",
-  "capabilities": 904,
+  "capabilities": 919,
   "imports": "Maker 453 entries / 264 website types + 72 profession ELFs + 9 Signature network"
  },
  "links_visual_wave": {
@@ -161,9 +161,9 @@
  "ai_brain_weekly": {
   "date": "2026-12-28",
   "pulse": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/brain/#weekly",
-  "registry": 904,
+  "registry": 919,
   "checksum": "30/30",
-  "databases": 1949,
+  "databases": 1959,
   "honest": "cloud NOT deployed; backups/checker live 2026-12-28"
  },
  "boundless_upgrades": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/upgrades/",
@@ -246,10 +246,10 @@
   "honest": "Fact scope arithmetic/dates/comparisons/claim-vs-source; unsupported=GAP. Browser subset labeled."
  },
  "counts_sync": {
-  "capabilities": 904,
+  "capabilities": 919,
   "checksum": "30/30",
-  "databases": 1949,
-  "section_databases": 41,
+  "databases": 1959,
+  "section_databases": 51,
   "jobs_occupations": 1858,
   "jobs_pages": 1860,
   "jobs_note": "1,860 pages = 1,858 occupations + computer-chip-maker + nothing-maker"
@@ -283,19 +283,19 @@
  "separation_five": {
   "rule": "Linked, not same. Separate catalogs/counts/lanes/pages.",
   "books": {
-   "name": "Books — Signature Library",
+   "name": "Books \u2014 Signature Library",
    "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/library/",
    "stored_books": 131
   },
   "math": {
-   "name": "Math — Universal Math + Math & Science Laws Archive",
+   "name": "Math \u2014 Universal Math + Math & Science Laws Archive",
    "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/universal-math/",
    "laws_archive": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/laws/",
    "math_science_laws": 155,
    "rules": 55
   },
   "laws_legal": {
-   "name": "Laws (legal) — Statutes & Precedents",
+   "name": "Laws (legal) \u2014 Statutes & Precedents",
    "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/legal-laws/",
    "records": 23,
    "elf": "ELF legal (route via legal-laws/)"
@@ -303,7 +303,7 @@
   "databases_generators": {
    "name": "Databases & Generators",
    "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/databases-generators/",
-   "databases": 1949,
+   "databases": 1959,
    "generators": 8
   },
   "links": {
@@ -324,6 +324,40 @@
  },
  "databases_generators": {
   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/databases-generators/",
-  "databases": 1949
+  "databases": 1959
+ },
+ "all_things_separation": {
+  "rule": "Linked, not same. Every thing separate catalog/count/lane/page.",
+  "map": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/all-things/",
+  "hubs": {
+   "labs": {
+    "name": "Labs",
+    "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/labs/",
+    "records": 30
+   },
+   "programs-code": {
+    "name": "Programs / Code",
+    "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/programs-code/",
+    "records": 30
+   },
+   "tools": {
+    "name": "Tools",
+    "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/tools/",
+    "records": 38
+   },
+   "patents-specks": {
+    "name": "Patents / Specks",
+    "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/patents-specks/",
+    "records": 24
+   },
+   "all-things": {
+    "name": "All Things Map",
+    "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/all-things/",
+    "records": 56
+   }
+  },
+  "audit_entries": 102,
+  "registry": 919,
+  "databases": 1959
  }
 }
