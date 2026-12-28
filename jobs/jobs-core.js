@@ -403,12 +403,89 @@
       '','Filed: '+hashId(job.id+':industry:'+industry)+' · Template to tailor, no industry statistics claimed · By Anonymous of Peace.');
     return L.join('\n');
   }
+
+  /* Hourly queue #6 (2026-12-28): complete-set package per occupation.
+     Live in-page generator for every job: database pair records,
+     generator, calculator, AI context, speck/patent draft, official-
+     version spec, app + accessible parity. Catalog merge of these
+     packages stays Justin's call (package-only); nothing here claims
+     a filed patent, researched depth, or a merged catalog entry. */
+  function completeSet(D, job){
+    var svc=serviceFor(job), calcDef=CALCS[job.calc]||CALCS.rate;
+    var works=(job.works||[]).map(function(id){ var j=byId(D,id);
+      return j?{id:j.id,title:j.title,href:'job.html?id='+j.id}:null; }).filter(Boolean);
+    var components=[
+      ['service-website-2.0','live','job.html?id='+job.id],
+      ['original-plain-website','live','job-original.html?id='+job.id],
+      ['public-database-record','generated-in-page','databases/database.html?db=job:'+job.id],
+      ['signature-database-record','generated-in-page','databases/database-original.html?db=job:'+job.id],
+      ['generator','live-in-page','checklist + spec + task + guided-fix generators on this page'],
+      ['calculator','live-in-page',calcDef.label],
+      ['ai-context','live-route','Singularity solver with this job as context; answers-only'],
+      ['speck-patent-draft','generated-draft-not-filed','full speck route: Make a '+job.title+' speck'],
+      ['official-version-spec','generated-in-page','this package, official-version section'],
+      ['separate-app-package','generated-in-page',job.id+'-app-package.json'],
+      ['accessible-parity','live','accessible.html + accessible.txt']];
+    var record={ id:job.id, title:job.title, field:job.field, family:job.family,
+      kind:svc.kind, tasks:job.tasks, tools:job.tools, outputs:job.outputs,
+      organizationRole:job.org, calculator:job.calc, worksWith:works,
+      specialties:specialtiesFor(job).map(function(s){return s.title;}),
+      industries:INDUSTRIES.slice(), safety:safetyFor(job),
+      symptoms:symptomsFor(job) };
+    var manifest={ packageId:hashId('complete:'+job.id), job:job.id, title:job.title,
+      field:job.field, family:job.family, kind:svc.kind, free:true,
+      catalogMerge:'package-only — merge is Justin\'s call, not merged by this generator',
+      components:components.map(function(c){return {name:c[0],status:c[1],where:c[2]};}),
+      publicRecord:record,
+      signatureRecord:{ id:'SIG-'+job.id, source:job.id,
+        note:'Signature edition: same facts, Signature presentation; generated, labeled, never reduced.',
+        record:record },
+      generator:{ inputs:['goal','problem description','photo/video on-device','calculator numbers'],
+        outputs:['checklist','spec sheet','task plan','guided fix plan','organization plan','this complete-set package'] },
+      ai:{ route:'Singularity solver, job context attached', answersOnly:true,
+        cloudVision:'not deployed — photo/video stays on device, no fake vision claim' },
+      speckDraft:{ title:job.title+' — service speck (draft, not filed)',
+        sections:['purpose','inputs','safety + escalation','tools/parts','steps','calculator','verify','record','failure modes'] },
+      officialVersion:{ name:'The Signature '+job.title+' Service',
+        rule:'official version = this package + live page; template-derived until researched depth lands' },
+      honestLabels:['template-derived family starting point, not per-job researched depth',
+        'no salary/employment statistics','no fake employees, credentials, or vision',
+        'licensing/permits verified locally where required','patent/speck is a draft, not filed'] };
+    manifest.checksum=hashId(JSON.stringify([manifest.packageId,job.id,job.title,job.tasks,job.tools,job.outputs,works.map(function(w){return w.id;})]));
+    var L=[job.title+' — COMPLETE-SET PACKAGE (ready to go, self-sufficient)',
+      svc.headline,'Free to use. No fake employees. Package: '+manifest.packageId+' · Checksum: '+manifest.checksum,
+      'Field: '+job.field+' · Family: '+job.family+' · Kind: '+svc.kind,'',
+      'COMPONENTS (honest status each)'];
+    components.forEach(function(c,i){ L.push('  '+(i+1)+'. '+c[0]+' ['+c[1]+'] — '+c[2]); });
+    L.push('','DATABASE PAIR','  Public record: '+job.id+' — tasks/tools/outputs/works-with below, full file, never reduced.',
+      '  Signature record: SIG-'+job.id+' — same facts, Signature presentation, generated + labeled.',
+      '  Catalog merge: package-only — merging into the master catalog is Justin\'s call; this download does not merge anything.','',
+      'TASKS'); (job.tasks||[]).forEach(function(t){ L.push('  - '+t); });
+    L.push('','TOOLS','  '+(job.tools||[]).join(' · '),'','DELIVERABLES');
+    (job.outputs||[]).forEach(function(o){ L.push('  - '+o); });
+    L.push('','GENERATOR','  Give: goal / problem / photo-video (on-device) / numbers. Get: checklist, spec, task plan, guided fix, organization plan, this package — downloadable .txt + .json.',
+      '','CALCULATOR','  '+calcDef.label+' — real math, your numbers, on this page.','',
+      'AI','  Singularity solver with job context, answers-only. Cloud vision not deployed; no fake vision claim.','',
+      'SPECK / PATENT DRAFT (not filed)','  Sections: purpose · inputs · safety+escalation · tools/parts · steps · calculator · verify · record · failure modes.',
+      '  Full route: ask Singularity "Make a '+job.title+' speck".','',
+      'OFFICIAL VERSION','  The Signature '+job.title+' Service = live page + this package.','',
+      'WORKS-WITH SERVICE NETWORK');
+    works.forEach(function(w){ L.push('  - '+w.title+' — job.html?id='+w.id); });
+    L.push('','SAFETY + ESCALATION','  '+safetyFor(job),
+      '  License/permit/emergency line crossed = stop, licensed professional or emergency services, bring this package.','',
+      'HONEST LABELS');
+    manifest.honestLabels.forEach(function(h){ L.push('  - '+h); });
+    L.push('','Filed: '+manifest.packageId+' · By Anonymous of Peace.');
+    return { text:L.join('\n'), manifest:manifest, json:JSON.stringify(manifest,null,1),
+      components:components, checksum:manifest.checksum };
+  }
   var api = { expand: expand, byId: byId, search: search, CALCS: CALCS, calc: calc, money: money,
     hashId: hashId, checklist: checklist, orgPlan: orgPlan, specSheet: specSheet, makeNeed: makeNeed,
     serviceFor: serviceFor, safetyFor: safetyFor, symptomsFor: symptomsFor, guidedFix: guidedFix,
     PRODUCTS: PRODUCTS, productById: productById, specialtiesFor: specialtiesFor, taskPlan: taskPlan,
     ORG_TYPES: ORG_TYPES, orgTypeById: orgTypeById, orgTypePlan: orgTypePlan,
-    INDUSTRIES: INDUSTRIES, industriesFor: industriesFor, industryPlan: industryPlan };
+    INDUSTRIES: INDUSTRIES, industriesFor: industriesFor, industryPlan: industryPlan,
+    completeSet: completeSet };
   g.JobsCore = api;
   if (typeof module !== 'undefined' && module.exports) module.exports = api;
 })(typeof window !== 'undefined' ? window : globalThis);

@@ -86,7 +86,14 @@ job.tasks.map(function(t){return '<li>'+esc(t)+'</li>';}).join('')+'</ul>'+
 '<button id="orgCopy" class="alt" type="button" disabled>Copy network plan</button></p>'+
 '<pre id="orgOut" hidden></pre></section>'+
 
-'<p class="small muted">Honest label: template-derived starting point to tailor — family tasks/tools/outputs, no salary or employment statistics. Check licensing/credential requirements where required. Full complete-set for this job (database pair, generator, AI, patent/spec) is in the hourly coverage queue.</p>'+
+'<section class="card"><h2>Complete-set package — everything for this job, one download</h2>'+
+'<p class="muted">Give: one tap. Get: database pair records (public + Signature), generator, calculator, AI context, speck/patent draft (not filed), official-version spec, app + accessible parity — honest status per component. Catalog merge stays package-only, Justin\'s call.</p>'+
+'<p><button id="setBtn" type="button">Generate complete-set package</button>'+
+'<button id="setDownload" class="alt" type="button" disabled>Download (.txt)</button>'+
+'<button id="setJson" class="alt" type="button" disabled>Download (.json)</button>'+
+'<button id="setCopy" class="alt" type="button" disabled>Copy</button></p>'+
+'<pre id="setOut" hidden></pre></section>'+
+'<p class="small muted">Honest label: template-derived starting point to tailor — family tasks/tools/outputs, no salary or employment statistics. Check licensing/credential requirements where required. Complete-set package generates live above; master-catalog merge is package-only pending Justin\'s call, and per-job researched depth is still in the hourly queue.</p>'+
 '<p>Own database + database AI: <a href="../databases/database.html?db=job:'+job.id+'">2.0 database</a> · <a href="../databases/database-original.html?db=job:'+job.id+'">original database</a> · <a href="../databases/">all databases</a> (separate phone app linked there)</p>'+
 '<p><button id="appPkgBtn" class="alt" type="button">Download separate app package (.json)</button></p>'+
 '<p class="small muted">Free to use. By Anonymous of Peace. Filed: '+C.hashId(job.id)+' · Original: <a href="job-original.html?id='+job.id+'">plain version</a> · <a href="./">All jobs</a> · <a href="fields/">All fields</a> · <a href="../capabilities/">Registry</a> · <a href="accessible.txt">Plain text index</a></p>';
@@ -143,6 +150,13 @@ document.getElementById('fixBtn').onclick=function(){
  document.getElementById('fixDownload').disabled=false;document.getElementById('fixCopy').disabled=false;};
 document.getElementById('fixDownload').onclick=function(){if(lastFix)download(job.id+'-guided-fix-plan.txt',lastFix);};
 document.getElementById('fixCopy').onclick=function(){if(lastFix)copyText(lastFix);};
+var lastSet=null;
+document.getElementById('setBtn').onclick=function(){lastSet=C.completeSet(D,job);
+ var o=document.getElementById('setOut');o.hidden=false;o.textContent=lastSet.text;
+ document.getElementById('setDownload').disabled=false;document.getElementById('setJson').disabled=false;document.getElementById('setCopy').disabled=false;};
+document.getElementById('setDownload').onclick=function(){if(lastSet)download(job.id+'-complete-set.txt',lastSet.text);};
+document.getElementById('setJson').onclick=function(){if(lastSet)download(job.id+'-complete-set.json',lastSet.json);};
+document.getElementById('setCopy').onclick=function(){if(lastSet)copyText(lastSet.text);};
 document.getElementById('appPkgBtn').onclick=function(){var pkg={name:job.title+' — service app',short_name:job.title.slice(0,24),
  start_url:'job.html?id='+job.id,scope:'./',display:'standalone',
  note:'Separate app identity for this service; platform scope limits mean install uses the Jobs section manifest — this package is its standalone identity/spec, labeled honestly. Original app: job-original.html?id='+job.id};
