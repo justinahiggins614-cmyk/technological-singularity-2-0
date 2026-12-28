@@ -696,4 +696,4 @@ Signature Site Index A-Z Original [LIVE] (Website original (Signature network))
 All sections categorized/alphabetized, definitions
 https://justinahiggins614-cmyk.github.io/signature-math/site-index/
 
-All-links registry sync 2026-12-28: 270 entries, 262 LIVE (200-verified), 1 MISSING, 7 SHARD-PENDING. Miss-none NOT claimed.
+All-links registry sync 2026-12-28: 280 entries, 272 LIVE (200-verified), 1 MISSING, 7 SHARD-PENDING. Miss-none NOT claimed.
