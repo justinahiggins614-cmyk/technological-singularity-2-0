@@ -27,7 +27,7 @@
     el('aiName').textContent = (db.ai && db.ai.name) || (db.name + ' AI');
     function render(list) {
       el('count').textContent = list.length + ' of ' + records.length + ' records';
-      el('records').innerHTML = list.slice(0, 300).map(function (r) {
+      el('records').innerHTML = (!list.length ? '<div class="card"><b>No records match.</b><p>Try fewer words, ask the database AI above, or download all records. Nothing is hidden — this database holds ' + records.length + ' records.</p></div>' : '') + list.slice(0, 300).map(function (r) {
         return '<div class="card"><b>' + esc(r.title) + '</b> <span class="badge">' + esc(r.category) + '</span><p>' + esc(r.summary || '') + '</p>' +
           (r.url ? '<a href="' + esc(r.url) + '">Open</a> ' : '') +
           (r.database ? '<a href="' + esc(r.database) + '">Its own database + AI</a>' : '') + '</div>';

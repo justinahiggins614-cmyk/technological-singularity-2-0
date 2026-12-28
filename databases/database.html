@@ -1,14 +1,14 @@
 <!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Database 2.0 — Singularity</title>
-<link rel="manifest" href="manifest.webmanifest"><meta name="theme-color" content="#07142e">
-<style>body{margin:0;font-family:system-ui;background:#07142e;color:#eef3ff}main{max-width:860px;margin:auto;padding:28px 18px 90px}h1{color:#f5c451}.card{background:rgba(20,44,96,.55);border:1px solid #2a4a8a;border-radius:16px;padding:16px;margin:12px 0;backdrop-filter:blur(8px)}a{color:#8fc1ff}input,button{font-size:17px;padding:12px;border-radius:12px}button{background:#f5c451;border:0;font-weight:700}.badge{color:#f5c451;font-weight:700}pre{white-space:pre-wrap}</style></head><body><main>
+<link rel="manifest" href="manifest.webmanifest"><meta name="description" content="Own database explorer with its own database AI: browse, search, ask, download. Original and 2.0, separate phone app, networked to Singularity AI. Free to use."><meta name="theme-color" content="#07142e">
+<style>body{margin:0;font-family:system-ui;background:#07142e;color:#eef3ff}main{max-width:860px;margin:auto;padding:28px 18px 90px}h1{color:#f5c451}.card{background:rgba(20,44,96,.55);border:1px solid #2a4a8a;border-radius:16px;padding:16px;margin:12px 0;backdrop-filter:blur(8px)}a{color:#8fc1ff}input,button{font-size:17px;padding:12px;border-radius:12px}button{background:#f5c451;border:0;font-weight:700}.badge{color:#f5c451;font-weight:700}pre{white-space:pre-wrap}input:focus,button:focus,a:focus{outline:3px solid #f5c451;outline-offset:2px}button{min-height:44px}input{min-height:44px}</style></head><body><main>
 <p>2.0 SERVICE · LIVE</p><h1 id="dbTitle">Database</h1><p id="dbMeta">Loading records…</p>
 <h2 id="ai">Database AI: <span id="aiName">…</span></h2>
 <p>Ask this database's own AI — it checks the records, pulls matches, reorganizes, delivers. Local/static; cloud database AI NOT deployed.</p>
-<input id="aiInput" placeholder="e.g. how many / categories / find plumber" style="width:65%"> <button id="aiBtn" type="button">Ask database AI</button>
-<div id="aiLog"></div>
+<label for="aiInput">Ask this database AI</label><br><input id="aiInput" aria-label="Ask this database AI" placeholder="e.g. how many / categories / find plumber" style="width:65%"> <button id="aiBtn" type="button">Ask database AI</button>
+<div id="aiLog" aria-live="polite"></div>
 <h2>Browse / search records</h2>
-<input id="search" placeholder="Search records" style="width:65%"> <span id="count"></span>
+<label for="search">Search records</label><br><input id="search" aria-label="Search records" placeholder="Search records" style="width:65%"> <span id="count" aria-live="polite"></span>
 <p><button id="dlTxt" type="button">Download records (.txt)</button> <button id="dlJson" type="button">Download database (.json)</button> <button id="appPkg" type="button">Download separate phone-app package (.json)</button></p>
 <div id="records"></div>
 <p>Free to use. By Anonymous of Peace. Networked: <a href="./">All databases</a> · <a href="../">Singularity AI Solver</a> · <a href="../capabilities/">Registry</a></p>
