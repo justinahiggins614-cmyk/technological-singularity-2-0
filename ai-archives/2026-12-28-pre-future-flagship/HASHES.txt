@@ -1,0 +1,13 @@
+Preserved prior HEAD e6df4f2 before Future flagship + coordinator patch 2026-12-28.
+Rollback: git revert <wave commit> (or reset to e6df4f2 in a fresh clone). Prior versions preserved in git history + these hashes.
+e58c747212862a6a07236a0e370fab41b2ee05523a8f5a8ab92a7143391342fd  api.json  (pre-wave HEAD e6df4f2)
+961d47fa831d985d9edf220d88589517f972a3cda37910b600cc34c2f3511932  llms.txt  (pre-wave HEAD e6df4f2)
+fac7edd5f01eb074285dff0be5f34b184fcf94554cc7d54a50e8d5d3aff861f4  index.html  (pre-wave HEAD e6df4f2)
+b9a2de83a541b5399af5ea35367caf7857668ac78b079854253f91f9ae2d6851  sw.js  (pre-wave HEAD e6df4f2)
+1fffafdcdf60a8470761a42c83d04293cd5ed89d108a42653773b033339cbb6b  master-ai.js  (pre-wave HEAD e6df4f2)
+eb10e85cb7bf25b939b09591e2c10fc2ac1733ef4681c07b48c5e8963be7e3f1  capabilities/capabilities.json  (pre-wave HEAD e6df4f2)
+7600d6c6f6718024138e1786e1776c71458dab7b5148205afd72d3a6d21db8e3  brain/brain.json  (pre-wave HEAD e6df4f2)
+aa5caeda2dba717a4e974f0cb22c6c8a3646f938e55c4809517db3d659338f4b  brain/brain-data.json  (pre-wave HEAD e6df4f2)
+cf28780020640a2d1d2654f7964321fe97f9957a6ab27bb17902f5bc70e94c2b  databases/databases.json  (pre-wave HEAD e6df4f2)
+82263f35c4be673f7ee36acab4d1a83dc7e1c331030e6f774ec03642a3d5ca5c  links/front-doors.json  (pre-wave HEAD e6df4f2)
+ac00e516129c6092ce70916cdf894b3a9b55a06a4c245c0792f0aa3f0bad31a3  totals.txt  (pre-wave HEAD e6df4f2)

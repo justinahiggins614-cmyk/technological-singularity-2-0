@@ -1,12 +1,12 @@
 {
- "name": "Databases & Generators — Catalog",
- "thing": "DATABASES & GENERATORS — separate thing: linked, not same as Books, Math, Laws, or Links",
+ "name": "Databases & Generators \u2014 Catalog",
+ "thing": "DATABASES & GENERATORS \u2014 separate thing: linked, not same as Books, Math, Laws, or Links",
  "author": "Anonymous of Peace",
  "free": true,
  "updated": "2026-12-28",
  "section_databases": 41,
  "per_service_databases": 1908,
- "total_databases": 4855,
+ "total_databases": 5191,
  "generators": 8,
  "honest": "Catalog of databases + generator hub. Per-item AI/generator stays with its item (book/math/law/job); this catalog is its own thing. Cloud DB AI not deployed.",
  "records": [

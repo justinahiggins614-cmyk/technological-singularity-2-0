@@ -1,5 +1,5 @@
 {
- "name": "Universal Capability API — Singularity 2.0",
+ "name": "Universal Capability API \u2014 Singularity 2.0",
  "author": "Anonymous of Peace",
  "free": true,
  "updated": "2026-12-28",
@@ -22,9 +22,9 @@
   "live": 823,
   "package": 100,
   "pending": 2,
-  "scope_note": "919 was pre-proof registry; now 925. Container 150 = compartment registry scope. Ecosystem 43 = member homes scope. Different scopes, labeled, not conflicting.",
-  "capabilities": 949,
-  "databases": 4855
+  "scope_note": "Registry 949->959 (+future 3, Maker B 4, merge shard C 3). Singularity databases 4,855->5,167 (+312). Maker 15,128 + shard 724 separate scopes not summed.",
+  "capabilities": 962,
+  "databases": 5191
  },
  "capabilities": [
   {
@@ -74,7 +74,7 @@
   },
   {
    "id": "jobs-services",
-   "name": "Jobs services — 1,858 occupations",
+   "name": "Jobs services \u2014 1,858 occupations",
    "category": "service",
    "status": "live",
    "offline": true,
@@ -578,7 +578,7 @@
   },
   {
    "id": "container-signature-case-advocate",
-   "name": "ELF 2.0 — Empire (Pre) Law Firm",
+   "name": "ELF 2.0 \u2014 Empire (Pre) Law Firm",
    "category": "website-type",
    "status": "live",
    "offline": true,
@@ -965,7 +965,7 @@
   },
   {
    "id": "container-ai-build-hardware-abstraction-layer-builder",
-   "name": "AI Build Tool: Hardware Abstraction Layer Builder — Signature Edition",
+   "name": "AI Build Tool: Hardware Abstraction Layer Builder \u2014 Signature Edition",
    "category": "tool",
    "status": "package",
    "offline": false,
@@ -974,7 +974,7 @@
   },
   {
    "id": "container-ai-build-video-metadata-extractor",
-   "name": "AI Build Tool: Video Metadata Extractor — Signature Edition",
+   "name": "AI Build Tool: Video Metadata Extractor \u2014 Signature Edition",
    "category": "tool",
    "status": "package",
    "offline": false,
@@ -1010,7 +1010,7 @@
   },
   {
    "id": "container-fundamental-medicine-signature",
-   "name": "Fundamentals of Medicine — Signature Edition Database",
+   "name": "Fundamentals of Medicine \u2014 Signature Edition Database",
    "category": "data",
    "status": "package",
    "offline": false,
@@ -1136,7 +1136,7 @@
   },
   {
    "id": "container-progtool-desktop-application-framework-signature",
-   "name": "Programmer Tool: Desktop Application Framework — Signature Edition",
+   "name": "Programmer Tool: Desktop Application Framework \u2014 Signature Edition",
    "category": "tool",
    "status": "package",
    "offline": false,
@@ -1235,7 +1235,7 @@
   },
   {
    "id": "container-system-wide-dependency-risk",
-   "name": "System-Wide Dependency Risk Database — JAH Databases",
+   "name": "System-Wide Dependency Risk Database \u2014 JAH Databases",
    "category": "data",
    "status": "package",
    "offline": false,
@@ -1253,7 +1253,7 @@
   },
   {
    "id": "container-algorithm-analysis-generator-signature",
-   "name": "The Algorithm Analysis Generator Database — Signature Edition",
+   "name": "The Algorithm Analysis Generator Database \u2014 Signature Edition",
    "category": "generator",
    "status": "package",
    "offline": false,
@@ -1460,7 +1460,7 @@
   },
   {
    "id": "container-laplacian-operator-generator-signature",
-   "name": "The Laplacian Operator Generator Database — Signature Edition",
+   "name": "The Laplacian Operator Generator Database \u2014 Signature Edition",
    "category": "generator",
    "status": "package",
    "offline": false,
@@ -1523,7 +1523,7 @@
   },
   {
    "id": "container-partial-derivative-generator-signature",
-   "name": "The Partial Derivative Generator Database — Signature Edition",
+   "name": "The Partial Derivative Generator Database \u2014 Signature Edition",
    "category": "generator",
    "status": "package",
    "offline": false,
@@ -1595,7 +1595,7 @@
   },
   {
    "id": "container-ai-build-three-dimensional-reconstruction-tool-signature",
-   "name": "The Signature AI Build Tool: Three-Dimensional Reconstruction Tool — Signature Edition",
+   "name": "The Signature AI Build Tool: Three-Dimensional Reconstruction Tool \u2014 Signature Edition",
    "category": "tool",
    "status": "package",
    "offline": false,
@@ -1604,7 +1604,7 @@
   },
   {
    "id": "container-ai-build-websocket-server-builder-pub-signature",
-   "name": "The Signature AI Build Tool: WebSocket Server Builder — Public Edition",
+   "name": "The Signature AI Build Tool: WebSocket Server Builder \u2014 Public Edition",
    "category": "tool",
    "status": "package",
    "offline": false,
@@ -1847,7 +1847,7 @@
   },
   {
    "id": "container-future-underwater-hotel-concepts-signature",
-   "name": "Underwater Hotel Concepts Future Technology Database — Signature Edition",
+   "name": "Underwater Hotel Concepts Future Technology Database \u2014 Signature Edition",
    "category": "data",
    "status": "package",
    "offline": false,
@@ -2045,7 +2045,7 @@
   },
   {
    "id": "databases-hub",
-   "name": "Databases hub — every website own database",
+   "name": "Databases hub \u2014 every website own database",
    "category": "data",
    "status": "live",
    "offline": true,
@@ -8030,7 +8030,7 @@
   },
   {
    "id": "signature-library",
-   "name": "Books — Signature Library",
+   "name": "Books \u2014 Signature Library",
    "category": "education",
    "status": "live",
    "offline": true,
@@ -8057,7 +8057,7 @@
   },
   {
    "id": "signature-laws-archive",
-   "name": "Math — Math & Science Laws Archive",
+   "name": "Math \u2014 Math & Science Laws Archive",
    "category": "science",
    "status": "live",
    "offline": true,
@@ -8084,7 +8084,7 @@
   },
   {
    "id": "universal-math-domain",
-   "name": "Math — Universal Math Domain",
+   "name": "Math \u2014 Universal Math Domain",
    "category": "science",
    "status": "live",
    "offline": true,
@@ -8111,7 +8111,7 @@
   },
   {
    "id": "legal-laws",
-   "name": "Laws (Legal) — Statutes & Precedents",
+   "name": "Laws (Legal) \u2014 Statutes & Precedents",
    "category": "service",
    "status": "live",
    "offline": false,
@@ -8567,6 +8567,240 @@
    "offline": true,
    "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/visual-templates/",
    "test_report": "tests/test-live-wave-1228.js"
+  },
+  {
+   "id": "future-flagship-website",
+   "name": "Future Flagship website",
+   "version": "future-flagship-2026-12-28",
+   "status": "live",
+   "execution": "static",
+   "test_report": "tests/test-future-flagship-1228.js",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/future/",
+   "inputs": [
+    "text"
+   ],
+   "outputs": [
+    "answer/artifact"
+   ],
+   "dependencies": [],
+   "permissions": [],
+   "offline": true
+  },
+  {
+   "id": "future-flagship-databases",
+   "name": "Future Flagship databases",
+   "version": "future-flagship-2026-12-28",
+   "status": "live",
+   "execution": "static",
+   "test_report": "tests/test-future-flagship-1228.js",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/databases/database.html?db=future-2-0",
+   "inputs": [
+    "text"
+   ],
+   "outputs": [
+    "answer/artifact"
+   ],
+   "dependencies": [],
+   "permissions": [],
+   "offline": true
+  },
+  {
+   "id": "future-flagship-generator",
+   "name": "Future Flagship generator",
+   "version": "future-flagship-2026-12-28",
+   "status": "live",
+   "execution": "static",
+   "test_report": "tests/test-future-flagship-1228.js",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/future/generator.html",
+   "inputs": [
+    "text"
+   ],
+   "outputs": [
+    "answer/artifact"
+   ],
+   "dependencies": [],
+   "permissions": [],
+   "offline": true
+  },
+  {
+   "id": "maker-skills-store",
+   "name": "Maker Skills Store (Builder B)",
+   "version": "future-flagship-2026-12-28",
+   "status": "live",
+   "execution": "static",
+   "test_report": "tests/test-future-flagship-1228.js",
+   "url": "https://justinahiggins614-cmyk.github.io/signature-anything-maker-2-0/skills-store/",
+   "inputs": [
+    "text"
+   ],
+   "outputs": [
+    "answer/artifact"
+   ],
+   "dependencies": [],
+   "permissions": [],
+   "offline": true
+  },
+  {
+   "id": "maker-skills-databases",
+   "name": "Maker Skills databases (Builder B)",
+   "version": "future-flagship-2026-12-28",
+   "status": "live",
+   "execution": "static",
+   "test_report": "tests/test-future-flagship-1228.js",
+   "url": "https://justinahiggins614-cmyk.github.io/signature-anything-maker-2-0/skills-store/data/manifest.json",
+   "inputs": [
+    "text"
+   ],
+   "outputs": [
+    "answer/artifact"
+   ],
+   "dependencies": [],
+   "permissions": [],
+   "offline": true
+  },
+  {
+   "id": "maker-skills-generator",
+   "name": "Maker Skills generator (Builder B)",
+   "version": "future-flagship-2026-12-28",
+   "status": "live",
+   "execution": "static",
+   "test_report": "tests/test-future-flagship-1228.js",
+   "url": "https://justinahiggins614-cmyk.github.io/signature-anything-maker-2-0/skills-store/",
+   "inputs": [
+    "text"
+   ],
+   "outputs": [
+    "answer/artifact"
+   ],
+   "dependencies": [],
+   "permissions": [],
+   "offline": true
+  },
+  {
+   "id": "maker-design-templates",
+   "name": "Maker Design Templates (Builder B)",
+   "version": "future-flagship-2026-12-28",
+   "status": "live",
+   "execution": "static",
+   "test_report": "tests/test-future-flagship-1228.js",
+   "url": "https://justinahiggins614-cmyk.github.io/signature-anything-maker-2-0/design-system/templates.html",
+   "inputs": [
+    "text"
+   ],
+   "outputs": [
+    "answer/artifact"
+   ],
+   "dependencies": [],
+   "permissions": [],
+   "offline": true
+  },
+  {
+   "id": "merge-shard-01-hub",
+   "name": "JAH Databases Merge Shard 01 hub (Builder C)",
+   "version": "future-flagship-2026-12-28",
+   "status": "live",
+   "execution": "static",
+   "test_report": "tests/test-future-flagship-1228.js",
+   "url": "https://justinahiggins614-cmyk.github.io/jah-databases-merge-shard-01/",
+   "inputs": [
+    "text"
+   ],
+   "outputs": [
+    "answer/artifact"
+   ],
+   "dependencies": [],
+   "permissions": [],
+   "offline": true
+  },
+  {
+   "id": "merge-shard-01-databases",
+   "name": "Merge Shard 01 databases (Builder C)",
+   "version": "future-flagship-2026-12-28",
+   "status": "live",
+   "execution": "static",
+   "test_report": "tests/test-future-flagship-1228.js",
+   "url": "https://justinahiggins614-cmyk.github.io/jah-databases-merge-shard-01/api.json",
+   "inputs": [
+    "text"
+   ],
+   "outputs": [
+    "answer/artifact"
+   ],
+   "dependencies": [],
+   "permissions": [],
+   "offline": true
+  },
+  {
+   "id": "merge-shard-01-generator",
+   "name": "Merge Shard 01 generators/AIs (Builder C)",
+   "version": "future-flagship-2026-12-28",
+   "status": "live",
+   "execution": "static",
+   "test_report": "tests/test-future-flagship-1228.js",
+   "url": "https://justinahiggins614-cmyk.github.io/jah-databases-merge-shard-01/SINGULARITY-PATCH.json",
+   "inputs": [
+    "text"
+   ],
+   "outputs": [
+    "answer/artifact"
+   ],
+   "dependencies": [],
+   "permissions": [],
+   "offline": true
+  },
+  {
+   "id": "image-studio",
+   "name": "image-studio",
+   "version": "future-flagship-2026-12-28",
+   "status": "live",
+   "execution": "static",
+   "test_report": "tests/test-future-flagship-1228.js",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/future/image-studio/",
+   "inputs": [
+    "text"
+   ],
+   "outputs": [
+    "artifact"
+   ],
+   "dependencies": [],
+   "permissions": [],
+   "offline": true
+  },
+  {
+   "id": "3d-studio",
+   "name": "3d-studio",
+   "version": "future-flagship-2026-12-28",
+   "status": "live",
+   "execution": "static",
+   "test_report": "tests/test-future-flagship-1228.js",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/future/3d-studio/",
+   "inputs": [
+    "text"
+   ],
+   "outputs": [
+    "artifact"
+   ],
+   "dependencies": [],
+   "permissions": [],
+   "offline": true
+  },
+  {
+   "id": "master-instance",
+   "name": "master-instance",
+   "version": "future-flagship-2026-12-28",
+   "status": "live",
+   "execution": "static",
+   "test_report": "tests/test-future-flagship-1228.js",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/future/master-instance/",
+   "inputs": [
+    "text"
+   ],
+   "outputs": [
+    "artifact"
+   ],
+   "dependencies": [],
+   "permissions": [],
+   "offline": true
   }
  ]
 }

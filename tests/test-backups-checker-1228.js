@@ -38,23 +38,23 @@ ok('checker DB AI pull',/Link Bot/.test(DBC.answerQuery({name:'Checker'},json('d
 
 // registry / checksum / counts sync
 const reg=json('capabilities/capabilities.json');
-ok('registry 949',reg.capabilities.length===949,reg.capabilities.length);
+ok('registry 962',reg.capabilities.length===962,reg.capabilities.length);
 for(const id of ['backup-system','backup-calculator','database-backups','database-backups-signature','checker-fleet','checker-fleet-runner','database-checker','database-checker-signature'])
   ok('cap '+id,reg.capabilities.some(c=>c.id===id&&c.status==='live'));
 const cs=Reg.checksum(reg);ok('checksum 30/30',cs.total===30&&cs.all_done,cs.passed+'/'+cs.total+' '+cs.remaining);
 ok('router invoke backups',Reg.invoke('backup-system','',reg).ok&&/3-2-1-1-0/.test(Reg.invoke('backup-system','',reg).text));
 ok('router invoke checker',Reg.invoke('checker-fleet','',reg).ok&&/9 bots/.test(Reg.invoke('checker-fleet','',reg).text));
 const bd=json('brain/brain-data.json');
-ok('brain-data sync',bd.counts.capabilities===949&&bd.counts.total_databases===4855&&bd.counts.section_databases===41&&bd.counts.checksum==='30/30');
-ok('homepage sync',/data-countup="904"/.test(read('index.html'))&&/data-countup="4855"/.test(read('index.html'))&&read('index.html').includes('href="backups/"')&&read('index.html').includes('href="checker/"'));
-ok('brain sync',/949 capabilities/.test(read('brain/index.html'))&&/30\/30/.test(read('brain/index.html'))&&/Checker Fleet/.test(read('brain/index.html')));
+ok('brain-data sync',bd.counts.capabilities===962&&bd.counts.total_databases===5191&&bd.counts.section_databases===41&&bd.counts.checksum==='30/30');
+ok('homepage sync',/data-countup="904"/.test(read('index.html'))&&/data-countup="5191"/.test(read('index.html'))&&read('index.html').includes('href="backups/"')&&read('index.html').includes('href="checker/"'));
+ok('brain sync',/962 capabilities/.test(read('brain/index.html'))&&/30\/30/.test(read('brain/index.html'))&&/Checker Fleet/.test(read('brain/index.html')));
 const api=json('api.json');
-ok('api sync + sections',api.counts_sync.capabilities===949&&api.counts_sync.databases===4855&&api.backup_system.records===24&&api.checker_fleet.bots===9&&api.databases_hub.total===4855&&api.databases_hub.section_databases===41);
-ok('llms sync',/949 capabilities/.test(read('llms.txt'))&&/Checker Fleet/.test(read('llms.txt'))&&/Backup System/.test(read('llms.txt')));
+ok('api sync + sections',api.counts_sync.capabilities===962&&api.counts_sync.databases===5191&&api.backup_system.records===24&&api.checker_fleet.bots===9&&api.databases_hub.total===5191&&api.databases_hub.section_databases===41);
+ok('llms sync',/962 capabilities/.test(read('llms.txt'))&&/Checker Fleet/.test(read('llms.txt'))&&/Backup System/.test(read('llms.txt')));
 ok('SW 2.0.30 precache new',read('sw.js').includes('2.0.30')&&read('sw.js').includes('./backups/index.html')&&read('sw.js').includes('./checker/index.html')&&read('sw.js').includes('data/checker.json'));
 
 // MEDs
-ok('MED 856 gone from surfaces',!/856/.test(read('api.json'))&&!/856 registered/.test(read('capabilities/index.html'))&&/949 registered/.test(read('capabilities/index.html')));
+ok('MED 856 gone from surfaces',!/856/.test(read('api.json'))&&!/856 registered/.test(read('capabilities/index.html'))&&/962 registered/.test(read('capabilities/index.html')));
 ok('MED jobs 1858/1860 clarified',/1,858 occupations \+ 2 product/.test(read('index.html'))&&api.counts_sync.jobs_occupations===1858&&api.counts_sync.jobs_pages===1860);
 ok('MED org-builder accessible fixed',!/org builder per job/.test(read('accessible.txt'))&&/no fake employees/.test(read('accessible.txt')));
 ok('MED percent brain',/17% of 240 = 240 × 0\.17 = 40\.8 \(work: 17% = 17\/100 = 0\.17\)/.test(Brain.createBrain().reply('17% of 240').text));

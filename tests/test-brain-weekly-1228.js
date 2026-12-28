@@ -10,7 +10,7 @@ for(const p of ['brain/index.html','brain/original.html']){const s=read(p);
  ok(!s.includes('21/21')&&s.includes('30/30'),p+' checksum current');
  ok(s.includes("'Weekly Pulse','core'")&&s.includes("'Self-Model','ai'"),p+' KG nodes');}
 const bd=json('brain/brain-data.json');
-ok(bd.counts.capabilities===949&&bd.counts.total_databases===4855&&bd.counts.checksum==='30/30','brain-data counts');
+ok(bd.counts.capabilities===962&&bd.counts.total_databases===5191&&bd.counts.checksum==='30/30','brain-data counts');
 ok(bd.counts.jobs_specialties===10094&&bd.counts.jobs_industry_pages===33444,'brain-data jobs');
 ok(/Weekly Pulse/.test(bd.recent_activity.map(r=>r.what).join(' ')),'recent activity weekly first');
 const bj=json('brain/brain.json');
@@ -19,7 +19,7 @@ ok(!JSON.stringify(bj).includes('321,000'),'brain.json stale links gone');
 ok(read('brain/accessible.txt').includes('Weekly Pulse'),'accessible txt weekly');
 ok(read('brain/accessible.html').includes('Weekly Pulse'),'accessible html weekly');
 const reg=json('capabilities/capabilities.json');
-ok(reg.capabilities.length===949&&reg.meta.brain_weekly==='2026-12-28','registry auto-patched 904');
+ok(reg.capabilities.length===962&&reg.meta.brain_weekly==='2026-12-28','registry auto-patched 904');
 const Registry=require(path.join(R,'capabilities/registry.js'));
 const cs=Registry.checksum(reg);ok(cs.total===30&&cs.all_done,'checksum recount 30/30 '+cs.passed+'/'+cs.total);
 ok(Registry.expand(Registry.collapse(reg),reg).hash_matches===true,'collapse/expand round-trip');

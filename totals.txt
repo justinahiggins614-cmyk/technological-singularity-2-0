@@ -8,3 +8,5 @@ Live URL:
 https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/
 
 Live wave 2026-12-28: registry 925 -> 949; databases 1,959 -> 4,855; sections: civ-future-tech, ai-additions, knowledge-libraries, defense-grade-ai, mind-blowing, master-ai-upgrades, grand-list; grand list 141 -> 277 items; cloud NOT deployed where named.
+
+Future flagship + coordinator 2026-12-28: registry 949 -> 959; Singularity databases 4,855 -> 5,167 (+312, 76 items). Maker skills 3,782 sets / 15,128 db (Maker scope) and merge shard 362 sets / 724 db (shard scope) registered, NOT summed.

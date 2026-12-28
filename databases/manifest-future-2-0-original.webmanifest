@@ -1,0 +1,16 @@
+{
+ "name": "Future Database-2-0 -original",
+ "short_name": "Future DB",
+ "display": "standalone",
+ "start_url": "./database.html?db=future-2-0",
+ "scope": "./",
+ "background_color": "#050a24",
+ "theme_color": "#050a24",
+ "icons": [
+  {
+   "src": "../icon-192.png",
+   "sizes": "192x192",
+   "type": "image/png"
+  }
+ ]
+}

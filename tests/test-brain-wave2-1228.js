@@ -12,7 +12,7 @@ ok(res.connectors.length>=12&&res.recipes.length>=8&&res.pricing.length>=8,'conn
 ok(!/discount code|sign up now|use code/i.test(JSON.stringify(res)),'no promo copied');
 for(const p of ['brain/index.html','brain/original.html']){const s=read(p);
  ok(/Shared Brain Vault/.test(s)&&/Unified Agent Memory/.test(s)&&/context pack/i.test(s)&&/brain-wave2\.js/.test(s),p+' wave2 sections');
- ok(/949 capabilities/.test(s)&&/4,855 databases/.test(s)&&/30\/30/.test(s),p+' counts updated');
+ ok(/962 capabilities/.test(s)&&/5,191 databases/.test(s)&&/30\/30/.test(s),p+' counts updated');
  ok(/NOT deployed/.test(s)&&!/consciousness claim is made\./.test(s.replace('No consciousness or self-awareness claim is made','')),p+' honest');}
 const js=read('brain/brain-wave2.js');
 ok(/AGENTS\.md/.test(js)&&/Personal\//.test(js)&&/Business\//.test(js)&&/Projects\//.test(js)&&/System\//.test(js),'vault folders+rulebook');
@@ -26,7 +26,7 @@ for(const id of ['shared-brain-vault','unified-agent-memory','brain-research-lib
  ok(json('databases/data/'+id+'.json').records.length===d.records_count,'db records match '+id);}
 ok(json('databases/data/brain.json').records.length>=50,'brain db wave2 records');
 const reg=json('capabilities/capabilities.json');
-ok(reg.capabilities.length===949,'registry 949');
+ok(reg.capabilities.length===962,'registry 962');
 for(const id of ['shared-brain-vault','unified-agent-memory','brain-connectors','brain-pricing-auth','brain-research-library','database-shared-brain-vault','database-unified-agent-memory','database-brain-research-library'])
  ok(reg.capabilities.some(c=>c.id===id),'registry '+id);
 const Registry=require(path.join(R,'capabilities/registry.js'));
@@ -35,7 +35,7 @@ ok(Registry.expand(Registry.collapse(reg),reg).hash_matches===true,'collapse/exp
 const ab=read('abilities.js');
 ok(/return 'vault'/.test(ab)&&/shared brain/.test(ab)&&/agent memory/.test(ab),'solver routes vault/shared brain/agent memory');
 ok(read('sw.js').includes('2.0.30')&&read('sw.js').includes('brain-wave2.js'),'SW 2.0.22 + wave2 assets');
-ok(json('api.json').ai_brain_wave2&&json('api.json').databases_hub.total===4855,'api wave2 + 1930');
+ok(json('api.json').ai_brain_wave2&&json('api.json').databases_hub.total===5191,'api wave2 + 1930');
 ok(/Shared Brain Vault/.test(read('llms.txt')),'llms wave2');
 console.log(`brain-wave2: ${pass}/${pass+fail} pass`);
 process.exit(fail?1:0);

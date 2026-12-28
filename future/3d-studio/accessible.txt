@@ -1,0 +1,4 @@
+3D / Hologram Studio
+WebGL-style 3D wireframe/galaxy/black-hole, hologram tilt/glass cards, parallax depth, AR/VR simulator records, shader-art canvas. On-device now; WebGPU/Three-style upgrade path cited.
+Free, by Anonymous of Peace. Cloud ready-for-tap NOT deployed.
+https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/future/3d-studio/

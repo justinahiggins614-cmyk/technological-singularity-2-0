@@ -1,12 +1,12 @@
 {
- "name": "Brain data — generated from registries, weekly refresh source",
+ "name": "Brain data \u2014 generated from registries, weekly refresh source",
  "generated": "2026-12-28",
  "author": "Anonymous of Peace",
  "counts": {
-  "capabilities": 949,
-  "section_databases": 1163,
+  "capabilities": 962,
+  "section_databases": 1499,
   "per_service_databases": 2560,
-  "total_databases": 4855,
+  "total_databases": 5191,
   "jobs": 1860,
   "agents": 48,
   "links": 4577377,
@@ -93,7 +93,10 @@
   "checker_fleet": true,
   "checker_bots": 9,
   "checker_tests": "14/14",
-  "jobs_occupations": 1858
+  "jobs_occupations": 1858,
+  "future_flagship": 76,
+  "maker_skills_sets": 3782,
+  "merge_shard_sets": 362
  },
  "recent_activity": [
   {
