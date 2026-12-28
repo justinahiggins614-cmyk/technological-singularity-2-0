@@ -190,6 +190,23 @@ job.tasks.map(function(t){return '<li>'+esc(t)+'</li>';}).join('')+'</ul>'+
 '<button id="diyDownload" class="alt" type="button" disabled>Download check (.txt)</button>'+
 '<button id="diyCopy" class="alt" type="button" disabled>Copy check</button></p>'+
 '<pre id="diyOut" hidden aria-live="polite"></pre></section>'+
+'<section class="card" aria-label="Schedule planner"><h2>Schedule it — sessions, milestones, calendar file</h2>'+
+'<p class="muted">Give: task, start date/time, work hours, hours per day and buffer. Get: dated sessions, prep/midpoint/finish/follow-up milestones and a .ics calendar file to import. Your dates only, on this device; nothing is booked or sent for you.</p>'+
+'<label>Task<input id="schTask" placeholder="e.g. Replace kitchen faucet"></label>'+
+'<div class="calcgrid">'+
+'<label>Start date<input id="schDate" type="date"></label>'+
+'<label>Start time<input id="schTime" type="time" value="09:00"></label>'+
+'<label>Work hours (estimate)<input id="schHours" type="number" min="0" step="any" value="0"></label>'+
+'<label>Hours per day<input id="schPerDay" type="number" min="1" max="16" step="any" value="8"></label>'+
+'<label>Buffer (%)<input id="schBuffer" type="number" min="0" max="200" step="any" value="25"></label>'+
+'<label>Prep days before start<input id="schPrep" type="number" min="0" step="1" value="2"></label>'+
+'<label>Follow-up days after finish<input id="schFollow" type="number" min="0" step="1" value="7"></label></div>'+
+'<label><input id="schSkip" type="checkbox" style="width:auto"> Skip weekends</label><br>'+
+'<p><button id="schBtn" type="button">Build schedule</button>'+
+'<button id="schDownload" class="alt" type="button" disabled>Download plan (.txt)</button>'+
+'<button id="schIcs" class="alt" type="button" disabled>Download calendar (.ics)</button>'+
+'<button id="schCopy" class="alt" type="button" disabled>Copy plan</button></p>'+
+'<pre id="schOut" hidden aria-live="polite"></pre></section>'+
 '<section class="card"><h2>'+esc(calc.label)+'</h2><p class="muted">Real math, your numbers. Nothing is sent anywhere.</p>'+
 '<div class="calcgrid">'+calc.fields.map(function(f){return '<label>'+esc(f[1])+'<input data-k="'+f[0]+'" type="number" step="any" value="'+f[2]+'"></label>';}).join('')+'</div>'+
 '<p><button id="calcBtn" type="button">Calculate</button></p><div id="calcOut" aria-live="polite"></div></section>'+
@@ -418,6 +435,21 @@ document.getElementById('diyBtn').onclick=function(){
  document.getElementById('diyCopy').disabled=false;};
 document.getElementById('diyDownload').onclick=function(){if(lastDiy)download(job.id+'-diy-readiness.txt',lastDiy);};
 document.getElementById('diyCopy').onclick=function(){if(lastDiy)copyText(lastDiy);};
+var lastSch=null;
+document.getElementById('schBtn').onclick=function(){
+ function v(id){return document.getElementById(id).value;}
+ lastSch=C.planSchedule(job,{ task:v('schTask'), startDate:v('schDate'),
+  startTime:v('schTime'), workHours:v('schHours'), hoursPerDay:v('schPerDay'),
+  bufferPct:v('schBuffer'), prepDaysBefore:v('schPrep'),
+  followUpDaysAfter:v('schFollow'),
+  skipWeekends:document.getElementById('schSkip').checked });
+ var o=document.getElementById('schOut');o.hidden=false;o.textContent=lastSch.text;
+ document.getElementById('schDownload').disabled=false;
+ document.getElementById('schIcs').disabled=!lastSch.startDate;
+ document.getElementById('schCopy').disabled=false;};
+document.getElementById('schDownload').onclick=function(){if(lastSch)download(job.id+'-schedule.txt',lastSch.text);};
+document.getElementById('schIcs').onclick=function(){if(lastSch)download(job.id+'-schedule.ics',lastSch.ics);};
+document.getElementById('schCopy').onclick=function(){if(lastSch)copyText(lastSch.text);};
 var lastSet=null;
 document.getElementById('setBtn').onclick=function(){lastSet=C.completeSet(D,job);
  var o=document.getElementById('setOut');o.hidden=false;o.textContent=lastSet.text;

@@ -1303,6 +1303,126 @@
       savings:savings, savingsPerHour:savingsPerHour, score:score,
       verdict:verdict, flags:flags, text:L.join('\n') };
   }
+  /* Hourly 2026-12-28 18:12: schedule planner. Readiness (17:12) says
+     whether to start and the guided fix says how, but nothing turned
+     that into dated sessions. This closes the planning stage: start
+     date/time + work hours + hours per day + buffer -> work sessions
+     (optionally skipping weekends), prep-by / midpoint / finish /
+     follow-up milestones, flags, and a real .ics calendar file the
+     user can import. User dates only, built on-device; nothing is
+     booked, sent or reminded by this page — the .ics is theirs. */
+  var DAYNAMES=['Sunday','Monday','Tuesday','Wednesday','Thursday','Friday','Saturday'];
+  function parseDay(s){ var m=/^(\d{4})-(\d{2})-(\d{2})$/.exec(String(s||''));
+    if(!m) return null; var d=new Date(Date.UTC(+m[1],+m[2]-1,+m[3],12));
+    return (d.getUTCFullYear()===+m[1]&&d.getUTCMonth()===+m[2]-1&&d.getUTCDate()===+m[3])?d:null; }
+  function fmtDay(d){ return d.toISOString().slice(0,10); }
+  function addDays(d,n){ return new Date(d.getTime()+n*86400000); }
+  function parseTime(s){ var m=/^(\d{1,2}):(\d{2})$/.exec(String(s||''));
+    if(!m) return null; var h=+m[1], mi=+m[2];
+    return (h<=23&&mi<=59)?{h:h,m:mi}:null; }
+  function fmtTime(t){ return (t.h<10?'0':'')+t.h+':'+(t.m<10?'0':'')+t.m; }
+  function addHoursTime(t,hrs){ var total=t.h*60+t.m+Math.round(hrs*60);
+    return { time:{h:Math.floor(total/60)%24,m:total%60}, extraDays:Math.floor(total/1440) }; }
+  function icsEsc(s){ return String(s).replace(/\\/g,'\\\\').replace(/;/g,'\\;')
+    .replace(/,/g,'\\,').replace(/\n/g,'\\n'); }
+  function icsStamp(day,t){ return fmtDay(day).replace(/-/g,'')+'T'+fmtTime(t).replace(':','')+'00'; }
+  function planSchedule(job, input){
+    input=input||{};
+    var task=clip(input.task,300);
+    var start=parseDay(input.startDate);
+    var startTime=parseTime(input.startTime)||{h:9,m:0};
+    var workHours=qnum(input.workHours,100000);
+    var hoursPerDay=Math.min(16,qnum(input.hoursPerDay,16)||8);
+    var bufferPct=Math.min(200,qnum(input.bufferPct,200));
+    var prepDays=Math.round(qnum(input.prepDaysBefore,365));
+    var followUpDays=Math.round(qnum(input.followUpDaysAfter,3650));
+    var skipWeekends=!!input.skipWeekends;
+    var today=parseDay(input.today)||parseDay(fmtDay(new Date()));
+    var bufferedHours=num(workHours*(1+bufferPct/100));
+    var workDays=workHours>0?Math.max(1,Math.ceil(bufferedHours/hoursPerDay)):0;
+    var flags=[], sessions=[], milestones=[];
+    if(!task) flags.push('no task written yet — name what these sessions are for');
+    if(!start) flags.push('no valid start date entered (YYYY-MM-DD) — milestones and calendar need one');
+    if(workHours<=0) flags.push('no work hours entered — estimate honestly; first attempts usually run long');
+    if(bufferPct===0&&workHours>0) flags.push('no buffer — one surprise eats the whole plan; 20-50% is a common planning cushion, your call');
+    if(hoursPerDay>12) flags.push(hoursPerDay+' hours/day is a very long day — fatigue is where mistakes and injuries happen; consider splitting');
+    var prepBy=null, finish=null, finishTime=null, followUp=null, midpoint=null;
+    if(start&&workDays>0){
+      var d=start, guard=0;
+      while(sessions.length<workDays&&guard++<workDays*3+14){
+        var dow=d.getUTCDay();
+        if(skipWeekends&&(dow===0||dow===6)){ d=addDays(d,1); continue; }
+        var left=num(bufferedHours-sessions.length*hoursPerDay);
+        var hrs=Math.min(hoursPerDay,left);
+        var end=addHoursTime(startTime,hrs);
+        sessions.push({ date:fmtDay(d), weekday:DAYNAMES[dow], hours:hrs,
+          start:fmtTime(startTime), end:fmtTime(end.time) });
+        d=addDays(d,1);
+      }
+      prepBy=addDays(start,-prepDays);
+      finish=parseDay(sessions[sessions.length-1].date);
+      finishTime=sessions[sessions.length-1].end;
+      midpoint=sessions[Math.ceil(workDays/2)-1];
+      followUp=addDays(finish,followUpDays);
+      milestones=[
+        {label:'Prep done by (tools/parts/permits on hand)',date:fmtDay(prepBy),weekday:DAYNAMES[prepBy.getUTCDay()]},
+        {label:'Start',date:fmtDay(start),weekday:DAYNAMES[start.getUTCDay()],time:fmtTime(startTime)},
+        {label:'Midpoint check (half the sessions done — still on plan?)',date:midpoint.date,weekday:midpoint.weekday},
+        {label:'Finish + verify it works (photo/video record)',date:fmtDay(finish),weekday:DAYNAMES[finish.getUTCDay()],time:finishTime},
+        {label:'Follow-up check (still working? warranty/aftercare dates)',date:fmtDay(followUp),weekday:DAYNAMES[followUp.getUTCDay()]}];
+      if(today&&start<today) flags.push('start date '+fmtDay(start)+' is in the past — pick a real future date');
+      if(today&&prepDays>0&&prepBy<today&&start>=today)
+        flags.push('prep-by date '+fmtDay(prepBy)+' is already past — prep now or move the start');
+      if(workDays===1&&bufferedHours>10) flags.push('one very long session ('+bufferedHours+'h with buffer) — splitting across days usually beats one marathon');
+      if(workDays>60) flags.push(workDays+' sessions — the .ics includes the first 60 session events plus milestones; re-plan in phases');
+    }
+    var title=job.title+(task?' — '+task:'');
+    var icsLines=['BEGIN:VCALENDAR','VERSION:2.0','PRODID:-//Anonymous of Peace//Jobs Schedule//EN','CALSCALE:GREGORIAN'];
+    function icsEvent(uid,day,t0,t1,summary,desc){
+      icsLines.push('BEGIN:VEVENT','UID:'+uid+'@jobs-singularity',
+        'DTSTAMP:'+(start?fmtDay(start).replace(/-/g,''):'19700101')+'T000000Z',
+        'DTSTART:'+icsStamp(day,t0),'DTEND:'+icsStamp(day,t1),
+        'SUMMARY:'+icsEsc(summary),'DESCRIPTION:'+icsEsc(desc),'END:VEVENT'); }
+    if(start&&workDays>0){
+      if(prepDays>0) icsEvent(hashId(job.id+':prep:'+fmtDay(start)),prepBy,{h:9,m:0},{h:10,m:0},
+        'Prep: '+title,'Tools, parts, permits and safety gear on hand. '+safetyFor(job));
+      sessions.slice(0,60).forEach(function(s,i){
+        icsEvent(hashId(job.id+':session:'+fmtDay(start)+':'+i),parseDay(s.date),
+          parseTime(s.start),parseTime(s.end),
+          title+' (session '+(i+1)+'/'+workDays+')',
+          'Guided plan on the job page. Stop conditions apply. '+safetyFor(job)); });
+      if(followUpDays>0) icsEvent(hashId(job.id+':followup:'+fmtDay(start)),followUp,{h:9,m:0},{h:9,m:30},
+        'Follow-up check: '+title,'Still working? Check warranty/aftercare dates on the job page.');
+    }
+    icsLines.push('END:VCALENDAR');
+    var L=[job.title+' — SCHEDULE PLAN (your dates, built on this device)',
+      'Free to use. No fake employees. Nothing is booked, sent or reminded',
+      'by this page — import the .ics into your own calendar if you want',
+      'reminders. Times are local floating time, as entered.','',
+      'TASK: '+(task||'not written yet'),
+      'WORK: '+workHours+'h + '+bufferPct+'% buffer = '+bufferedHours+'h planned, '+
+        hoursPerDay+'h/day = '+workDays+' session(s)'+(skipWeekends?', weekends skipped':'')];
+    if(milestones.length){ L.push('','MILESTONES');
+      milestones.forEach(function(m){ L.push('  '+m.date+' ('+m.weekday+')'+(m.time?' '+m.time:'')+' — '+m.label); }); }
+    if(sessions.length){ L.push('','SESSIONS');
+      sessions.slice(0,60).forEach(function(s,i){ L.push('  '+(i+1)+'. '+s.date+' ('+s.weekday+') '+
+        s.start+'-'+s.end+' · '+s.hours+'h'); });
+      if(sessions.length>60) L.push('  ... and '+(sessions.length-60)+' more session(s)'); }
+    L.push('','BEFORE THE FIRST SESSION','  [ ] '+safetyFor(job),
+      '  [ ] Readiness check above passed (danger/license/permit)',
+      '  [ ] Tools/parts on hand by the prep-by date',
+      '  [ ] Someone knows the plan and the stop conditions','');
+    if(flags.length){ L.push('FLAGS'); flags.forEach(function(f){ L.push('  ! '+f); }); L.push(''); }
+    L.push('Next on this page: guided fix plan (how), quote comparator,',
+      'job tracker, aftercare planner, resolution packet.',
+      'By Anonymous of Peace.');
+    return { task:task, startDate:start?fmtDay(start):null, startTime:fmtTime(startTime),
+      workHours:workHours, hoursPerDay:hoursPerDay, bufferPct:bufferPct,
+      bufferedHours:bufferedHours, workDays:workDays, skipWeekends:skipWeekends,
+      sessions:sessions, milestones:milestones, flags:flags,
+      finishDate:finish?fmtDay(finish):null, text:L.join('\n'),
+      ics:icsLines.join('\r\n')+'\r\n' };
+  }
   var api = { expand: expand, byId: byId, search: search, CALCS: CALCS, calc: calc, money: money,
     hashId: hashId, checklist: checklist, orgPlan: orgPlan, specSheet: specSheet, makeNeed: makeNeed,
     serviceFor: serviceFor, safetyFor: safetyFor, symptomsFor: symptomsFor, guidedFix: guidedFix,
@@ -1316,7 +1436,7 @@
     normalizeQuote: normalizeQuote, compareQuotes: compareQuotes, trackJob: trackJob,
     planAftercare: planAftercare, resolveProblem: resolveProblem,
     RESOLUTION_STAGES: RESOLUTION_STAGES, assessReadiness: assessReadiness,
-    READINESS_STATES: READINESS_STATES };
+    READINESS_STATES: READINESS_STATES, planSchedule: planSchedule };
   g.JobsCore = api;
   if (typeof module !== 'undefined' && module.exports) module.exports = api;
 })(typeof window !== 'undefined' ? window : globalThis);
