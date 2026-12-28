@@ -64,6 +64,20 @@ nav.top{display:flex;flex-wrap:wrap;gap:14px;padding:14px 16px;border-bottom:1px
 <a class="btn alt" href="job.html?id=restaurant-manager">Restaurant Manager</a>
 <a class="btn alt" href="job.html?id=ai-engineer">AI Engineer</a>
 </p>
+<h3>Organization types — ready-to-go service bundles with budget math</h3>
+<p class="muted">Startup, clinic, restaurant, factory, school, farm, shop, studio and more: each bundle is doable services/products plus break-even math and a 30/60/90 plan. No fake staff chart.</p>
+<label>Organization type<select id="orgType"></select></label>
+<div class="chips" style="display:grid;grid-template-columns:repeat(auto-fit,minmax(160px,1fr));gap:10px">
+<label>Setup cost ($)<input id="orgSetup" type="number" value="5000"></label>
+<label>Monthly fixed ($)<input id="orgFixed" type="number" value="3000"></label>
+<label>Variable cost / customer ($)<input id="orgVar" type="number" value="20"></label>
+<label>Price / customer ($)<input id="orgPrice" type="number" value="80"></label>
+<label>Customers / month<input id="orgCustomers" type="number" value="60"></label>
+</div>
+<p><button id="orgTypeBtn" type="button">Build organization plan</button>
+<button id="orgTypeDownload" class="btn alt" type="button" disabled>Download plan (.txt)</button>
+<button id="orgTypeCopy" class="btn alt" type="button" disabled>Copy plan</button></p>
+<pre id="orgTypeOut" hidden></pre>
 </section>
 
 <section class="card"><h2 style="margin-top:0">Product websites — things made, not people faked</h2>
@@ -120,5 +134,16 @@ document.getElementById('needDownload').onclick=function(){if(lastNeed)download(
 document.getElementById('needCopy').onclick=function(){if(!lastNeed)return;var t=lastNeed.text;
  if(navigator.clipboard&&navigator.clipboard.writeText)navigator.clipboard.writeText(t).then(function(){alert('Copied.');},function(){prompt('Copy the spec:',t);});
  else prompt('Copy the spec:',t);};
+var orgSel=document.getElementById('orgType');
+C.ORG_TYPES.forEach(function(t){var o=document.createElement('option');o.value=t.id;o.textContent=t.title;orgSel.appendChild(o);});
+var lastOrgType=null;
+document.getElementById('orgTypeBtn').onclick=function(){
+ lastOrgType=C.orgTypePlan(D,orgSel.value,{setup:document.getElementById('orgSetup').value,fixed:document.getElementById('orgFixed').value,varCost:document.getElementById('orgVar').value,price:document.getElementById('orgPrice').value,customers:document.getElementById('orgCustomers').value});
+ var out=document.getElementById('orgTypeOut');out.hidden=false;out.textContent=lastOrgType.text;
+ document.getElementById('orgTypeDownload').disabled=false;document.getElementById('orgTypeCopy').disabled=false;};
+document.getElementById('orgTypeDownload').onclick=function(){if(lastOrgType)download(lastOrgType.type.id+'-organization-plan.txt',lastOrgType.text);};
+document.getElementById('orgTypeCopy').onclick=function(){if(!lastOrgType)return;var t=lastOrgType.text;
+ if(navigator.clipboard&&navigator.clipboard.writeText)navigator.clipboard.writeText(t).then(function(){alert('Copied.');},function(){prompt('Copy the plan:',t);});
+ else prompt('Copy the plan:',t);};
 })();
 </script><script src="../app-shell.js"></script></body></html>

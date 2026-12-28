@@ -303,10 +303,112 @@
       '','By Anonymous of Peace.');
     return L.join('\n');
   }
+
+  /* Hourly queue #4/#5 (2026-12-28): organization TYPES + industry
+     verticals. Corrected framing: an organization type is a bundle of
+     doable in-page services/products with budget math and a 30/60/90
+     operating plan — never a fake staff/hire chart. Human/licensed
+     roles are escalation points, labeled. Industry verticals reuse the
+     same guided shell, generated on the spot, labeled template. */
+  var ORG_TYPES = [
+    ['startup','Startup','entrepreneur','Validate an offer, price it, ship the first version, measure.'],
+    ['software-product','Software product company','product-manager-software','Roadmap, build, QA, support and pricing services for one product.'],
+    ['clinic','Clinic / health practice','clinic-manager','Intake, scheduling, records organization, follow-up. Care itself is licensed-human work.'],
+    ['restaurant','Restaurant / cafe','restaurant-manager','Menu costing, prep checklists, ordering, service flow, food safety.'],
+    ['bakery-food','Bakery / food production','bakery-production-worker','Batch planning, costing, food-safety and sell-through tracking.'],
+    ['factory','Factory / manufacturing plant','manufacturing-engineer','Throughput, quality, maintenance and safety services for a line.'],
+    ['workshop','Workshop / maker studio','art-director','Design, spec, make, price and sell physical products.'],
+    ['agency','Agency / consultancy','marketing-manager','Client intake, deliverables, pricing and reporting services.'],
+    ['nonprofit','Nonprofit / community org','nonprofit-program-manager','Programs, grants, volunteers coordination and impact records.'],
+    ['school','School / training center','school-administrator-public','Classes, scheduling, learner records and assessment services.'],
+    ['childcare','Childcare center','childcare-provider','Daily care routines, safety, family communication. Licensing is real and local.'],
+    ['farm','Farm / food business','farm-manager','Planting/livestock plans, inputs, harvest and direct-sales math.'],
+    ['retail-shop','Retail shop','store-manager','Stock, pricing, display, sales and restock services.'],
+    ['ecommerce','E-commerce store','sales-manager','Listings, pricing, fulfillment checklists and returns flow.'],
+    ['construction','Construction firm','general-contractor','Estimating, scheduling, safety and subcontractor coordination.'],
+    ['trades-service','Trades service company','plumber','Dispatch-style intake, guided fix, quoting and invoicing checklists.'],
+    ['repair-shop','Repair shop','auto-mechanic','Diagnosis intake, estimate, repair record and verify steps.'],
+    ['law-office','Law office','attorney','Intake, evidence organization, documents and deadlines. Advice is licensed-human work.'],
+    ['logistics','Logistics / fleet operation','fleet-manager','Routes, loads, maintenance and delivery proof services.'],
+    ['hotel','Hotel / lodging','hotel-manager','Booking, housekeeping, maintenance and guest-service flows.'],
+    ['real-estate','Real estate brokerage','real-estate-broker','Listings, showings, offers paperwork organization, closing checklist.'],
+    ['gym','Gym / fitness studio','gym-manager','Classes, memberships, programming and safety services.'],
+    ['events','Event company','event-planner','Run-of-show, vendors, budget and day-of checklists.'],
+    ['research-lab','Research lab','laboratory-manager','Experiments, records, safety and reporting services.'],
+    ['creator-business','Creator business','content-creator','Content pipeline, offers, audience and revenue tracking.'],
+    ['government-office','Government / public office','city-manager-support','Permits, records, public requests and meeting organization.'],
+    ['energy-service','Energy / utility service','electrician','Install, inspect, maintain and document energy systems safely.'],
+    ['general-business','General small business','business-owner','Offer, money, operations and customer services in one bundle.']
+  ].map(function(o){ return { id:o[0], title:o[1], center:o[2], does:o[3] }; });
+  function orgTypeById(id){ for(var i=0;i<ORG_TYPES.length;i++) if(ORG_TYPES[i].id===id) return ORG_TYPES[i]; return null; }
+  function orgTypePlan(D, typeId, input){
+    var t = orgTypeById(typeId) || ORG_TYPES[ORG_TYPES.length-1];
+    input = input || {};
+    function n(k,d){ var x=parseFloat(input[k]); return isFinite(x)&&x>=0?x:d; }
+    var fixed=n('fixed',3000), varCost=n('varCost',20), price=n('price',80), customers=n('customers',60), setup=n('setup',5000);
+    var margin=price-varCost, breakEven=margin>0?Math.ceil(fixed/margin):0;
+    var rev=price*customers, costs=fixed+varCost*customers, profit=rev-costs;
+    var center=byId(D,t.center), net=center?orgPlan(D,center,8):null;
+    var L=[t.title+' — organization service bundle (ready to go, self-sufficient)',
+      'What it does: '+t.does,
+      'Free to use. No fake employees — every function below is a service/product page that does the work in-page with you; licensed/human roles are escalation points, never faked.',
+      'Center service: '+(center?center.title+' (job.html?id='+center.id+')':t.center),'',
+      'BUDGET / BREAK-EVEN (your numbers, real math)',
+      '  One-time setup: '+money(setup),
+      '  Monthly fixed costs: '+money(fixed)+' · Variable cost per customer: '+money(varCost)+' · Price per customer: '+money(price),
+      '  Margin per customer: '+money(margin),
+      margin>0 ? '  Break-even: '+breakEven+' customers/month ('+breakEven+' x '+money(margin)+' covers '+money(fixed)+' fixed)'
+               : '  Break-even: NEVER at this price — price must exceed variable cost per customer.',
+      '  At '+customers+' customers/month: revenue '+money(rev)+' - costs '+money(costs)+' = '+(profit>=0?'profit ':'loss ')+money(Math.abs(profit))+'/month',
+      profit>0 ? '  Setup payback at that rate: '+num(setup/profit,1)+' months' : '  Setup payback: not until monthly profit is positive.','',
+      'SERVICE NETWORK (functions, in cover order)'];
+    if(net) net.services.forEach(function(j,i){ L.push('  '+(i+1)+'. '+j.title+' ['+serviceFor(j).kind+'] — job.html?id='+j.id+' — outputs: '+j.outputs.slice(0,2).join('; ')); });
+    L.push('','30 / 60 / 90 DAY OPERATING PLAN',
+      '[ ] Days 1-30: offer + prices written, tools/checklists live, first customers/cases through the service pages, safety + licensing check done',
+      '[ ] Days 31-60: fix the biggest bottleneck, document repeat work as checklists, track break-even weekly against the math above',
+      '[ ] Days 61-90: quality + money review, add the next service from the network only where demand proved out, decide scale/stay/pivot','',
+      'DAILY / WEEKLY',
+      '[ ] Daily: intake, guided-fix/service queue, money in/out, safety check',
+      '[ ] Weekly: numbers vs break-even, quality spot-check, next need from the universal generator','',
+      'HONEST LABELS',
+      '- Template bundle to tailor; no revenue, salary or market statistics claimed. Your inputs drive every number above.',
+      '- Permits, licensing, tax and employment law are local and real — verify before operating; this plan organizes, it does not authorize.',
+      '- Static: generated in your browser, free, nothing uploaded. Photo/video intake on each service page stays on device; cloud vision not deployed.',
+      'Filed: '+hashId('org:'+t.id)+' · By Anonymous of Peace.');
+    return { text:L.join('\n'), type:t, breakEven:breakEven, profit:profit, revenue:rev, costs:costs };
+  }
+  var INDUSTRIES = ['Healthcare','Finance & insurance','Manufacturing','Construction','Retail & e-commerce','Hospitality & food','Education','Government & public sector','Energy & utilities','Transportation & logistics','Agriculture & food','Media & entertainment','Real estate','Legal services','Nonprofit & community','Technology & software','Sports & fitness','Home & personal services'];
+  function industriesFor(job){
+    return INDUSTRIES.map(function(ind){
+      var title=job.title+' in '+ind;
+      return { industry:ind, title:title, generated:true,
+        href:'job.html?need='+encodeURIComponent(title)+'&field='+encodeURIComponent(job.field)+'&about='+encodeURIComponent('Industry vertical: '+job.title+' working in '+ind+'. Same guided photo/video shell, calculator, generator, service network. What changes: customers, vocabulary, compliance, tools, metrics, safety.') };
+    });
+  }
+  function industryPlan(D, job, industry){
+    industry=(industry||'').trim()||INDUSTRIES[0];
+    var L=[job.title+' in '+industry+' — industry vertical plan (generated, same guided shell)',
+      serviceFor(job).headline,'Free to use. No fake employees, no fake credentials.',
+      '','WHAT CHANGES IN '+industry.toUpperCase(),
+      '[ ] Customers/users here: name them, their words for the problem, what done looks like to them',
+      '[ ] Vocabulary + documents: learn the forms, records and handoffs this industry actually uses',
+      '[ ] Compliance: list licenses/permits/privacy/safety rules that apply here — verify locally, never assume',
+      '[ ] Tools: '+(job.tools||[]).join(' · ')+' — mark which change for '+industry,
+      '[ ] Metrics: pick 3 numbers (time, cost, quality) and track them weekly with the calculator on this page',
+      '','DO THE WORK','  Safety: '+safetyFor(job)];
+    (job.tasks||[]).forEach(function(t,i){ L.push('  [ ] '+(i+1)+'. '+t+' — adapted for '+industry); });
+    L.push('','VERIFY + RECORD','[ ] Deliverables: '+(job.outputs||[]).join('; '),
+      '[ ] Photo/video before-after stays on device; cloud vision not deployed, no fake vision claim',
+      '[ ] Escalate licensed/emergency lines to real professionals with this plan attached',
+      '','Filed: '+hashId(job.id+':industry:'+industry)+' · Template to tailor, no industry statistics claimed · By Anonymous of Peace.');
+    return L.join('\n');
+  }
   var api = { expand: expand, byId: byId, search: search, CALCS: CALCS, calc: calc, money: money,
     hashId: hashId, checklist: checklist, orgPlan: orgPlan, specSheet: specSheet, makeNeed: makeNeed,
     serviceFor: serviceFor, safetyFor: safetyFor, symptomsFor: symptomsFor, guidedFix: guidedFix,
-    PRODUCTS: PRODUCTS, productById: productById, specialtiesFor: specialtiesFor, taskPlan: taskPlan };
+    PRODUCTS: PRODUCTS, productById: productById, specialtiesFor: specialtiesFor, taskPlan: taskPlan,
+    ORG_TYPES: ORG_TYPES, orgTypeById: orgTypeById, orgTypePlan: orgTypePlan,
+    INDUSTRIES: INDUSTRIES, industriesFor: industriesFor, industryPlan: industryPlan };
   g.JobsCore = api;
   if (typeof module !== 'undefined' && module.exports) module.exports = api;
 })(typeof window !== 'undefined' ? window : globalThis);
