@@ -1,0 +1,42 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Universal Signature Activation Package</title><meta name="description" content="Self-contained activation doc + machine-readable spec."><meta name="theme-color" content="#07102b">
+<link rel="manifest" href="manifest.webmanifest"><link rel="icon" href="../icon-192.png"><style>:root{--bg:#050d24;--card:rgba(16,36,82,.72);--line:#2a4a8a;--gold:#f5c451;--blue:#8fc1ff;--text:#eef3ff;--muted:#b9c8e8}
+*{box-sizing:border-box}body{margin:0;font-family:system-ui,-apple-system,Segoe UI,Roboto,sans-serif;background:radial-gradient(1000px 560px at 85% -10%,#173a78,var(--bg));color:var(--text)}
+main{max-width:980px;margin:auto;padding:22px 16px 110px}a{color:var(--blue)}
+.badge{color:var(--gold);font-weight:800;letter-spacing:.08em;font-size:13px}h1{font-size:clamp(28px,6vw,46px);line-height:1.06;margin:8px 0}h2{color:var(--gold)}
+.lede{font-size:18px;color:var(--muted);max-width:46em}.card{background:var(--card);border:1px solid var(--line);border-radius:18px;padding:18px;margin:14px 0;backdrop-filter:blur(10px)}
+input,select,textarea{width:100%;font-size:17px;padding:13px;border-radius:12px;border:1px solid var(--line);background:#081a38;color:var(--text);margin:6px 0}
+button,.btn{display:inline-block;background:var(--gold);color:#1a1400;border:0;font-weight:800;font-size:16px;padding:13px 18px;border-radius:12px;cursor:pointer;text-decoration:none;margin:4px 4px 4px 0;min-height:48px}
+.btn.alt,button.alt{background:#16305e;color:var(--text);border:1px solid var(--line)}
+.chips{display:flex;flex-wrap:wrap;gap:8px}.chip{background:#16305e;border:1px solid var(--line);color:var(--text);padding:10px 14px;border-radius:999px;font-size:14px;font-weight:700;min-height:44px}
+.chip[aria-pressed="true"]{background:var(--gold);color:#1a1400}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(250px,1fr));gap:12px}
+.item{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:14px}.item a{font-weight:800;text-decoration:none}
+.muted{color:var(--muted)}.small{font-size:14px}pre{white-space:pre-wrap;background:#081a38;border:1px solid var(--line);border-radius:12px;padding:14px;max-height:520px;overflow:auto}
+nav.top{display:flex;flex-wrap:wrap;gap:14px;padding:14px 16px;border-bottom:1px solid var(--line)}nav.top a{text-decoration:none;font-weight:700}
+.app-nav{position:fixed;left:0;right:0;bottom:0;display:flex;gap:2px;overflow-x:auto;background:rgba(5,13,36,.94);border-top:1px solid var(--line);padding:6px;z-index:50}
+.app-nav a,.app-nav button{color:var(--text);text-decoration:none;font-weight:700;font-size:13px;padding:10px 12px;border-radius:10px;background:#10244f;border:0;white-space:nowrap;min-height:44px}
+@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
+</style></head><body>
+<nav class="top"><a href="../">Singularity Solver</a><a href="../jobs/">Jobs</a><a href="../agents/">Agents</a><a href="../capabilities/">Capabilities</a><a href="../capabilities/black-hole.html">Black Hole</a><a href="../activation/">Activation</a><a href="../options.html">All Options</a></nav>
+<main>
+<p class="badge">2.0 · ACTIVATION PACKAGE · SEPARATE PHONE APP</p>
+<h1>Universal Signature Activation Package</h1>
+<p class="lede">One self-contained document and machine-readable specification that lets an online AI understand the seed, discover the entire Boundless network, use its generators, and produce verifiable new assets — without pretending unconnected capabilities are already operational.</p>
+<p><a class="btn" href="activation.txt">Download activation.txt</a>
+<a class="btn alt" href="activation.json">activation.json (machine-readable)</a>
+<a class="btn alt" href="accessible.html">Original plain version</a>
+<button id="copyBtn" class="alt" type="button">Copy full package</button></p>
+<section class="card"><h2>Seed, verified</h2><p>12×12 = 144 positions, 13 ones / 131 zeros. Derivation SHA-256("Anonymous of Peace|signature-seed-v1") =
+<code>f92aba342db59887ed7c7d72e828c0ef2029bbb7e0baad484351795fd170ec88</code>. Recompute it anywhere; match = seed understood.
+Deterministic encoding alone does not establish universal identity, cryptographic uniqueness, or independence from external references — those need measurement rules, reproducibility/collision tests, verification protocols.</p>
+<p>Signature Math — deterministic, proven by executed tests. It either works or it doesn't. Test it. No claim of consciousness or self-awareness is made.</p></section>
+<section class="card"><h2>Not operational — labeled, never faked</h2><ul>
+<li>Cloud LLM backend: adapter code-ready, owner token tap pending.</li>
+<li>Cloud vision for photo/video intake: static guided flow runs now.</li>
+<li>Hosted always-on agent runtime: spec-ready.</li>
+<li>Per-database db/ pages: shard-pending, front doors live.</li></ul></section>
+<pre id="pkg">Loading package…</pre>
+</main>
+<script src="../app-shell.js"></script><script>var t='';fetch('activation.txt').then(function(r){return r.text()}).then(function(x){t=x;document.getElementById('pkg').textContent=x;});
+document.getElementById('copyBtn').onclick=function(){if(navigator.clipboard)navigator.clipboard.writeText(t).then(function(){alert('Copied.');});else prompt('Copy:',t);};</script></body></html>

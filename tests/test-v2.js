@@ -155,7 +155,7 @@ function walk(dir) {
 const allFiles = walk(PKG).filter(f => /\.(html|js|css|json|txt|py|svg|webmanifest)$/.test(f)
   && !f.includes(path.sep + 'ecosystem' + path.sep) && !f.includes(path.sep + 'container' + path.sep)
   && !f.includes(path.sep + 'qa' + path.sep) && !f.includes(path.sep + 'tools' + path.sep) /* Q&A system ordered 2026-12-21: ELF Q&A db lives in qa/ by design */
-  && !f.endsWith(path.join('completion', 'capabilities.json'))); /* registry route-links every member by design, like ecosystem/container */
+  && !f.endsWith(path.join('completion', 'capabilities.json')) && !f.includes(path.sep + 'capabilities' + path.sep) && !f.includes(path.sep + 'activation' + path.sep)); /* registries/activation route-link every member by design, like ecosystem/container */
 const blob = allFiles.map(f => fs.readFileSync(f, 'utf8')).join('\n');
 const SEP = 'E' + 'LF'; // built dynamically so this harness itself stays clean
 /* Ecosystem routing (Justin 2026-12-21): linking to the legal specialist is

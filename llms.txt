@@ -11,7 +11,7 @@ Privacy: questions stay on device; only public lookups with topic keywords leave
 - Plain text: https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/accessible.txt
 - API: https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/api.json
 - Ecosystem hub (live): https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/ecosystem/
-- Jobs Universe (live wave 1: 1,858 job websites across 18 fields, software in depth; each job page has tasks, calculator, generator, AI help, works-with network, organization builder; universal generator makes any new job/need on the spot; complete-set per job in hourly queue): https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/jobs/ — fields: https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/jobs/fields/ — job page pattern: https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/jobs/job.html?id=JOB-ID
+- Jobs Universe (live wave 1: 1,858 job websites across 18 fields, software in depth; each job page has tasks, calculator, generator, AI help, works-with network, service network, guided fix + image/video chat, free, no fake employees; universal generator makes any new job/need on the spot; complete-set per job in hourly queue): https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/jobs/ — fields: https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/jobs/fields/ — job page pattern: https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/jobs/job.html?id=JOB-ID
 - Singularity Mall (live, every link back to its original with a paragraph each): https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/mall/
 - ELF 2.0 (legal-only): https://justinahiggins614-cmyk.github.io/signature-case-advocate/v2/
 - Anything Maker 2.0: https://justinahiggins614-cmyk.github.io/signature-anything-maker-2-0/
@@ -42,3 +42,12 @@ Required Fixes phases1-4 wired: required-fixes-core.js identical Singularity2+Si
 LLM engine (identical Signature core): llm-engine.js — cloud SSE / WebLLM WebGPU / Ollama NDJSON streaming, context scrubbed, solver fallback.
 
 Two pages: All-in-One Solver https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/ and All Options https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/options.html (workspaces, tools, network, registry, Q&A, ecosystem, container; same 2.0 graphics).
+
+- Capability registry (224 capabilities, static vs non-static labeled): https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/capabilities/ — JSON: https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/capabilities/capabilities.json
+- Black hole collapse/expand + all-done bare-minimum checksum: https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/capabilities/black-hole.html
+- Signature-to-Boundless acceptance demo: https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/capabilities/acceptance.html
+- Agents + bots (48 types + universal maker): https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/agents/
+- Universal Signature Activation Package: https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/activation/ — JSON: https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/activation/activation.json
+- Computer chip maker (product website): https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/jobs/job.html?id=computer-chip-maker
+- Nothing maker: https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/jobs/job.html?id=nothing-maker
+Phone app: separate installable PWA per section/service, original and 2.0 separate, networked into Singularity.

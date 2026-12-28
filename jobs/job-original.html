@@ -1,0 +1,46 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Job service — Original</title><meta name="description" content="Original plain job service page, same data as 2.0."><meta name="theme-color" content="#07102b">
+<link rel="manifest" href="manifest-original.webmanifest"><link rel="icon" href="../icon-192.png"><style>:root{--bg:#050d24;--card:rgba(16,36,82,.72);--line:#2a4a8a;--gold:#f5c451;--blue:#8fc1ff;--text:#eef3ff;--muted:#b9c8e8}
+*{box-sizing:border-box}body{margin:0;font-family:system-ui,-apple-system,Segoe UI,Roboto,sans-serif;background:radial-gradient(1000px 560px at 85% -10%,#173a78,var(--bg));color:var(--text)}
+main{max-width:980px;margin:auto;padding:22px 16px 110px}a{color:var(--blue)}
+.badge{color:var(--gold);font-weight:800;letter-spacing:.08em;font-size:13px}h1{font-size:clamp(28px,6vw,46px);line-height:1.06;margin:8px 0}h2{color:var(--gold)}
+.lede{font-size:18px;color:var(--muted);max-width:46em}.card{background:var(--card);border:1px solid var(--line);border-radius:18px;padding:18px;margin:14px 0;backdrop-filter:blur(10px)}
+input,select,textarea{width:100%;font-size:17px;padding:13px;border-radius:12px;border:1px solid var(--line);background:#081a38;color:var(--text);margin:6px 0}
+button,.btn{display:inline-block;background:var(--gold);color:#1a1400;border:0;font-weight:800;font-size:16px;padding:13px 18px;border-radius:12px;cursor:pointer;text-decoration:none;margin:4px 4px 4px 0;min-height:48px}
+.btn.alt,button.alt{background:#16305e;color:var(--text);border:1px solid var(--line)}
+.chips{display:flex;flex-wrap:wrap;gap:8px}.chip{background:#16305e;border:1px solid var(--line);color:var(--text);padding:10px 14px;border-radius:999px;font-size:14px;font-weight:700;min-height:44px}
+.chip[aria-pressed="true"]{background:var(--gold);color:#1a1400}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(250px,1fr));gap:12px}
+.item{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:14px}.item a{font-weight:800;text-decoration:none}
+.muted{color:var(--muted)}.small{font-size:14px}pre{white-space:pre-wrap;background:#081a38;border:1px solid var(--line);border-radius:12px;padding:14px;max-height:520px;overflow:auto}
+nav.top{display:flex;flex-wrap:wrap;gap:14px;padding:14px 16px;border-bottom:1px solid var(--line)}nav.top a{text-decoration:none;font-weight:700}
+.app-nav{position:fixed;left:0;right:0;bottom:0;display:flex;gap:2px;overflow-x:auto;background:rgba(5,13,36,.94);border-top:1px solid var(--line);padding:6px;z-index:50}
+.app-nav a,.app-nav button{color:var(--text);text-decoration:none;font-weight:700;font-size:13px;padding:10px 12px;border-radius:10px;background:#10244f;border:0;white-space:nowrap;min-height:44px}
+@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
+</style></head><body>
+<nav class="top"><a href="../">Singularity Solver</a><a href="../jobs/">Jobs</a><a href="../agents/">Agents</a><a href="../capabilities/">Capabilities</a><a href="../capabilities/black-hole.html">Black Hole</a><a href="../activation/">Activation</a><a href="../options.html">All Options</a></nav>
+<main><p class="badge">ORIGINAL PLAIN · JOB SERVICE · SEPARATE PHONE APP</p><div id="main"><p>Loading…</p></div></main>
+<script src="../app-shell.js"></script><script src="jobs-data.js"></script><script src="jobs-core.js"></script><script>
+(function(){var D=window.JOBS_DATA,C=window.JobsCore,p=new URLSearchParams(location.search);
+var job=p.get('need')?C.makeNeed(D,p.get('need'),p.get('field')||'',p.get('about')||'').job:(C.byId(D,p.get('id')||'')||C.productById(p.get('id')||''));
+function esc(s){return String(s).replace(/&/g,'&amp;').replace(/</g,'&lt;');}
+if(!job){document.getElementById('main').innerHTML='<h1>Make it now</h1><p><a href="./">Universal generator</a></p>';return;}
+document.title=job.title+' — Original';
+document.getElementById('main').innerHTML='<h1>'+esc(job.title)+' (Original)</h1><p>'+esc(C.serviceFor(job).headline)+'</p>'+
+'<p>Free to use. No fake employees. Static service runs now; non-static upgrades spec-ready, not deployed.</p>'+
+'<h2>Tasks</h2><ul>'+job.tasks.map(function(t){return '<li>'+esc(t)+'</li>';}).join('')+'</ul>'+
+'<p><b>Tools:</b> '+esc(job.tools.join(' · '))+'<br><b>Deliverables:</b> '+esc(job.outputs.join(' · '))+'</p>'+
+'<label>Problem<textarea id="problem" rows="3"></textarea></label>'+
+'<label>Photo/video (stays on device)<input id="mediaInput" type="file" accept="image/*,video/*" capture="environment" multiple></label><div id="prev"></div>'+
+'<p><button id="fixBtn" type="button">Guided fix plan</button> <button id="dlBtn" class="alt" type="button" disabled>Download plan</button></p><pre id="out" hidden></pre>'+
+'<p>2.0 version: <a href="job.html?id='+job.id+'">job.html?id='+job.id+'</a> · <a href="./">All jobs</a> · <a href="../capabilities/">Registry</a></p>';
+var meta=[],last='';
+document.getElementById('mediaInput').addEventListener('change',function(e){meta=[];
+ Array.prototype.forEach.call(e.target.files||[],function(f){meta.push({name:f.name,type:f.type,size:f.size});});
+ document.getElementById('prev').textContent=meta.map(function(m){return m.name;}).join(', ')+' (preview on device only; cloud vision NOT deployed)';});
+document.getElementById('fixBtn').onclick=function(){last=C.guidedFix(D,job,{problem:document.getElementById('problem').value,media:meta});
+ var o=document.getElementById('out');o.hidden=false;o.textContent=last;document.getElementById('dlBtn').disabled=false;};
+document.getElementById('dlBtn').onclick=function(){var a=document.createElement('a');
+ a.href=URL.createObjectURL(new Blob([last],{type:'text/plain'}));a.download=job.id+'-guided-fix-plan.txt';
+ document.body.appendChild(a);a.click();a.remove();};
+})();</script></body></html>

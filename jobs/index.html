@@ -1,7 +1,7 @@
 <!doctype html>
 <html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Jobs Universe — every job gets a website | Singularity 2.0</title>
-<meta name="description" content="Give a job, task, field, or organization need. Get its website, calculator, generator, AI help, and organization network. 1,858 job websites across 18 fields, plus a universal generator for any new need.">
+<link rel="manifest" href="manifest.webmanifest"><link rel="icon" href="../icon-192.png"><meta name="description" content="Give a job, task, field, or organization need. Get a service the program does with you — guided fix, calculator, generator, image/video chat, AI help — or a product website. Free to use. No fake employees. 1,858 job websites across 18 fields, plus a universal generator for any new need.">
 <style>
 :root{--bg:#07142e;--card:#0d2148;--line:#2a4a8a;--gold:#f5c451;--blue:#8fc1ff;--text:#eef3ff;--muted:#b9c8e8}
 *{box-sizing:border-box}body{margin:0;font-family:system-ui,-apple-system,Segoe UI,Roboto,sans-serif;background:radial-gradient(900px 500px at 80% -10%,#14356e,var(--bg));color:var(--text)}
@@ -26,8 +26,8 @@ nav.top{display:flex;flex-wrap:wrap;gap:14px;padding:14px 16px;border-bottom:1px
 <p class="badge">2.0 SERVICE · JOBS UNIVERSE · WAVE 1 LIVE</p>
 <h1>Every job gets a website.</h1>
 <div class="giveget">
-<div><b>Give:</b> a job, task, field, or organization need — “electrician”, “ML engineer”, “start a bakery team”, anything.</div>
-<div><b>Get:</b> its own website with tasks, a real calculator, a document generator, AI help, and the organization network it works with. Not listed? The universal generator makes it on the spot.</div>
+<div><b>Give:</b> a job, task, field, product, or organization need — “plumber, leak under sink”, “computer chip maker”, anything.</div>
+<div><b>Get:</b> a service page that does the work with you (guided fix, image/video chat intake, calculator, generator, AI help) or a product website. Free to use. No fake employees — every page does the work or makes the product. Not listed? The universal generator makes it on the spot.</div>
 </div>
 <p class="lede" id="counts">Loading the directory…</p>
 
@@ -54,8 +54,8 @@ nav.top{display:flex;flex-wrap:wrap;gap:14px;padding:14px 16px;border-bottom:1px
 </section>
 
 <section class="card">
-<h2 style="margin-top:0">Build an organization</h2>
-<p class="muted">Pick any job page and use its Organization Builder: it networks the jobs that work together into a team, in hire order, with a downloadable 30-day plan. Start with one of these centers:</p>
+<h2 style="margin-top:0">Cover an organization with services</h2>
+<p class="muted">Pick any service page and build its service network: connected services/products that actually do each part of the work, with a downloadable 30-day coverage plan. No fake employees. Start with one of these centers:</p>
 <p>
 <a class="btn alt" href="job.html?id=operations-manager">Operations Manager</a>
 <a class="btn alt" href="job.html?id=engineering-manager">Engineering Manager</a>
@@ -66,6 +66,16 @@ nav.top{display:flex;flex-wrap:wrap;gap:14px;padding:14px 16px;border-bottom:1px
 </p>
 </section>
 
+<section class="card"><h2 style="margin-top:0">Product websites — things made, not people faked</h2>
+<p class="muted">Some pages make a product: design it, price it, spec it, package it — free, in-page.</p>
+<p><a class="btn alt" href="job.html?id=computer-chip-maker">Computer Chip Maker</a>
+<a class="btn alt" href="job.html?id=semiconductor-engineer">Semiconductor Engineer</a>
+<a class="btn alt" href="job.html?id=cabinet-maker">Cabinet Maker</a>
+<a class="btn alt" href="job.html?id=furniture-maker">Furniture Maker</a>
+<a class="btn alt" href="job.html?id=cheese-maker">Cheese Maker</a>
+<a class="btn alt" href="job.html?id=watchmaker">Watchmaker</a>
+<a class="btn alt" href="job.html?id=nothing-maker">Nothing Maker</a></p>
+<p class="small muted">Static services run now on this page, free and offline after first load. Non-static upgrades (cloud vision, saved cases, live handoff) are spec-ready in the <a href="../capabilities/">capability registry</a>, not deployed — labeled, never faked.</p></section>
 <p class="small muted">Honest label: wave 1 is a template-derived directory (structured family templates + explicit role lists) with a dynamic service page per job. Tasks/tools are starting points to tailor. No salary or employment statistics are claimed. Check licensing/credential requirements where required. The full complete-set per job — database pair, generator, AI, patent/spec — is the hourly queue, checked hourly until all possible jobs are covered.</p>
 <p class="small muted">Free to use. By Anonymous of Peace. Questions stay on your device; AI help routes to the Singularity solver with job context.</p>
 <p class="small">Plain links: <a href="accessible.txt">accessible.txt</a> · <a href="fields/">fields index</a> · <a href="../">Solver</a> · <a href="../mall/">Mall</a></p>
@@ -86,7 +96,7 @@ function render(){
  current=C.search(D,document.getElementById('q').value,field);
  document.getElementById('resultCount').textContent=current.length.toLocaleString()+' job websites match'+(field?' in '+field:'')+'. Showing '+Math.min(shown,current.length)+'.';
  document.getElementById('results').innerHTML=current.slice(0,shown).map(function(j){
-  return '<div class="job"><a href="job.html?id='+j.id+'">'+esc(j.title)+'</a><div class="small muted">'+esc(j.field)+' · '+esc(j.family)+'</div><div class="small">Calculator · Generator · AI help · Org network</div></div>';}).join('')
+  return '<div class="job"><a href="job.html?id='+j.id+'">'+esc(j.title)+'</a><div class="small muted">'+esc(j.field)+' · '+esc(j.family)+'</div><div class="small">Guided fix · Calculator · Generator · Image/video chat</div></div>';}).join('')
   || '<p>No match in the directory yet — use the generator below and make it now. It files the new job for hourly coverage.</p>';
  document.getElementById('moreBtn').disabled=shown>=current.length;
 }
@@ -111,4 +121,4 @@ document.getElementById('needCopy').onclick=function(){if(!lastNeed)return;var t
  if(navigator.clipboard&&navigator.clipboard.writeText)navigator.clipboard.writeText(t).then(function(){alert('Copied.');},function(){prompt('Copy the spec:',t);});
  else prompt('Copy the spec:',t);};
 })();
-</script></body></html>
+</script><script src="../app-shell.js"></script></body></html>

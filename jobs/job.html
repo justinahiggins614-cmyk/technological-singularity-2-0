@@ -1,6 +1,6 @@
 <!doctype html>
 <html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Job website — Singularity Jobs Universe</title>
+<title>Job website — Singularity Jobs Universe</title><link rel="manifest" href="manifest.webmanifest"><link rel="icon" href="../icon-192.png">
 <style>
 :root{--bg:#07142e;--card:#0d2148;--line:#2a4a8a;--gold:#f5c451;--blue:#8fc1ff;--text:#eef3ff;--muted:#b9c8e8}
 *{box-sizing:border-box}body{margin:0;font-family:system-ui,-apple-system,Segoe UI,Roboto,sans-serif;background:radial-gradient(900px 500px at 80% -10%,#14356e,var(--bg));color:var(--text)}
@@ -27,7 +27,7 @@ li{margin:6px 0}.works a{font-weight:700}
 var D=window.JOBS_DATA,C=window.JobsCore,main=document.getElementById('main');
 var p=new URLSearchParams(location.search),job=null,generated=false;
 if(p.get('need')){job=C.makeNeed(D,p.get('need'),p.get('field')||'',p.get('about')||'').job;generated=true;}
-else job=C.byId(D,p.get('id')||'');
+else job=C.byId(D,p.get('id')||'')||C.productById(p.get('id')||'');
 function esc(s){return String(s).replace(/&/g,'&amp;').replace(/</g,'&lt;');}
 if(!job){
  var guess=(p.get('id')||'new job').replace(/-/g,' ');
@@ -43,7 +43,8 @@ main.innerHTML=
 '<p class="badge">2.0 JOB WEBSITE · '+esc(job.field.toUpperCase())+' · '+esc(job.family.toUpperCase())+(generated?' · GENERATED ON THE SPOT':'')+'</p>'+
 '<h1>'+esc(job.title)+'</h1>'+
 '<div class="giveget"><div><b>Give:</b> your goal, numbers, or organization need for this job.</div>'+
-'<div><b>Get:</b> tasks checklist, a working calculator, downloadable documents, AI help, and the team this job networks with.</div></div>'+
+'<div><b>Get:</b> the service done with you here — guided fix, calculator, downloadable documents, image/video chat intake, AI help, service network. Free to use. No fake employees — every page does the work or makes the product.</div></div>'+
+'<p class="small muted">'+esc(C.serviceFor(job).headline)+' '+esc(C.serviceFor(job).runtimeLabel)+' '+esc(C.serviceFor(job).upgrade)+'</p>'+
 
 '<section class="card"><h2>What this job does</h2><p class="muted">Organization role: '+esc(job.org)+'</p><ul>'+
 job.tasks.map(function(t){return '<li>'+esc(t)+'</li>';}).join('')+'</ul>'+
@@ -55,25 +56,36 @@ job.tasks.map(function(t){return '<li>'+esc(t)+'</li>';}).join('')+'</ul>'+
 '<p><button id="genDownload" class="alt" type="button" disabled>Download (.txt)</button>'+
 '<button id="genCopy" class="alt" type="button" disabled>Copy</button></p></section>'+
 
+'<section class="card"><h2>Image / video chat — show the problem, get the guided fix</h2>'+
+'<p class="muted">Take or upload a photo/video and describe the problem. Files stay on your device (preview only, nothing uploaded). Cloud vision is NOT deployed — no fake vision claim: the program guides from your description, symptom answers, and file metadata, and still delivers the full fix plan.</p>'+
+'<label>Photo or video<input id="mediaInput" type="file" accept="image/*,video/*" capture="environment" multiple></label>'+
+'<div id="mediaPreview" aria-live="polite"></div>'+
+'<label>Describe the problem<textarea id="problem" rows="3" placeholder="e.g. Leak under the kitchen sink, drip from the trap, started today"></textarea></label>'+
+'<div id="symptoms"></div>'+
+'<p><button id="fixBtn" type="button">Generate guided fix plan</button>'+
+'<button id="fixDownload" class="alt" type="button" disabled>Download fix plan (.txt)</button>'+
+'<button id="fixCopy" class="alt" type="button" disabled>Copy fix plan</button></p>'+
+'<pre id="fixOut" hidden></pre></section>'+
 '<section class="card"><h2>'+esc(calc.label)+'</h2><p class="muted">Real math, your numbers. Nothing is sent anywhere.</p>'+
 '<div class="calcgrid">'+calc.fields.map(function(f){return '<label>'+esc(f[1])+'<input data-k="'+f[0]+'" type="number" step="any" value="'+f[2]+'"></label>';}).join('')+'</div>'+
 '<p><button id="calcBtn" type="button">Calculate</button></p><div id="calcOut" aria-live="polite"></div></section>'+
 
 '<section class="card"><h2>AI help for this job</h2>'+
-'<label>Ask anything about being / hiring / organizing a '+esc(job.title)+'<textarea id="ask" rows="3" placeholder="e.g. Make a first-week plan and a price list"></textarea></label>'+
+'<label>Ask anything about this service — '+esc(job.title)+'<textarea id="ask" rows="3" placeholder="e.g. Make a first-week plan and a price list"></textarea></label>'+
 '<p><button id="askBtn" type="button">Ask Singularity</button> '+
 '<a class="btn alt" href="../?q='+encodeURIComponent('Make a '+job.title+' speck')+'">Make the full speck</a></p>'+
 '<p class="small muted">Routes to the all-in-one solver with this job as context. Answers-only; your question stays on your device until you send it there.</p></section>'+
 
-'<section class="card"><h2>Works with — organization network</h2><ul>'+works+'</ul>'+
-'<label>Organization size (people)<input id="orgSize" type="number" min="1" max="50" value="5"></label>'+
-'<p><button id="orgBtn" type="button">Build organization plan</button>'+
-'<button id="orgDownload" class="alt" type="button" disabled>Download org plan (.txt)</button>'+
-'<button id="orgCopy" class="alt" type="button" disabled>Copy org plan</button></p>'+
+'<section class="card"><h2>Works with — service network (organization coverage)</h2><p class="muted">An organization is covered by networking services/products that actually do the work — not fake employees.</p><ul>'+works+'</ul>'+
+'<label>Services in network<input id="orgSize" type="number" min="1" max="50" value="5"></label>'+
+'<p><button id="orgBtn" type="button">Build service-network plan</button>'+
+'<button id="orgDownload" class="alt" type="button" disabled>Download network plan (.txt)</button>'+
+'<button id="orgCopy" class="alt" type="button" disabled>Copy network plan</button></p>'+
 '<pre id="orgOut" hidden></pre></section>'+
 
 '<p class="small muted">Honest label: template-derived starting point to tailor — family tasks/tools/outputs, no salary or employment statistics. Check licensing/credential requirements where required. Full complete-set for this job (database pair, generator, AI, patent/spec) is in the hourly coverage queue.</p>'+
-'<p class="small muted">Free to use. By Anonymous of Peace. Filed: '+C.hashId(job.id)+' · <a href="./">All jobs</a> · <a href="fields/">All fields</a> · <a href="accessible.txt">Plain text index</a></p>';
+'<p><button id="appPkgBtn" class="alt" type="button">Download separate app package (.json)</button></p>'+
+'<p class="small muted">Free to use. By Anonymous of Peace. Filed: '+C.hashId(job.id)+' · Original: <a href="job-original.html?id='+job.id+'">plain version</a> · <a href="./">All jobs</a> · <a href="fields/">All fields</a> · <a href="../capabilities/">Registry</a> · <a href="accessible.txt">Plain text index</a></p>';
 
 function download(name,text){var a=document.createElement('a');a.href=URL.createObjectURL(new Blob([text],{type:'text/plain'}));a.download=name;document.body.appendChild(a);a.click();a.remove();}
 function copyText(t){if(navigator.clipboard&&navigator.clipboard.writeText)navigator.clipboard.writeText(t).then(function(){alert('Copied.');},function(){prompt('Copy:',t);});else prompt('Copy:',t);}
@@ -99,5 +111,37 @@ document.getElementById('orgBtn').onclick=function(){
  document.getElementById('orgDownload').disabled=false;document.getElementById('orgCopy').disabled=false;};
 document.getElementById('orgDownload').onclick=function(){if(lastOrg)download(job.id+'-organization-plan.txt',lastOrg);};
 document.getElementById('orgCopy').onclick=function(){if(lastOrg)copyText(lastOrg);};
+var mediaMeta=[];
+document.getElementById('symptoms').innerHTML='<p><b>Quick symptom check</b></p>'+C.symptomsFor(job).map(function(q,i){
+ return '<label><input type="checkbox" class="sym" value="'+esc(q)+'" style="width:auto"> '+esc(q)+'</label>';}).join('');
+document.getElementById('mediaInput').addEventListener('change',function(e){
+ mediaMeta=[];var prev=document.getElementById('mediaPreview');prev.innerHTML='';
+ Array.prototype.forEach.call(e.target.files||[],function(f){
+  var meta={name:f.name,type:f.type||'file',size:f.size};mediaMeta.push(meta);
+  var url=URL.createObjectURL(f),el;
+  if(/^image\//.test(f.type)){el=document.createElement('img');el.alt='Your uploaded photo preview (on-device only)';
+   el.onload=function(){meta.width=el.naturalWidth;meta.height=el.naturalHeight;};}
+  else if(/^video\//.test(f.type)){el=document.createElement('video');el.controls=true;
+   el.onloadedmetadata=function(){meta.width=el.videoWidth;meta.height=el.videoHeight;};}
+  else {el=document.createElement('p');el.textContent=f.name;}
+  el.style.maxWidth='100%';el.style.borderRadius='12px';if(el.tagName!=='P')el.src=url;prev.appendChild(el);
+  var cap=document.createElement('p');cap.className='small muted';
+  cap.textContent=f.name+' · '+(f.type||'file')+' · '+Math.round(f.size/1024)+' KB · stays on your device';
+  prev.appendChild(cap);});
+});
+var lastFix='';
+document.getElementById('fixBtn').onclick=function(){
+ var syms=Array.prototype.map.call(document.querySelectorAll('.sym:checked'),function(x){return x.value;});
+ var prob=document.getElementById('problem').value.trim()+(syms.length?' [Symptoms checked: '+syms.join('; ')+']':'');
+ lastFix=C.guidedFix(D,job,{problem:prob,media:mediaMeta});
+ var o=document.getElementById('fixOut');o.hidden=false;o.textContent=lastFix;
+ document.getElementById('fixDownload').disabled=false;document.getElementById('fixCopy').disabled=false;};
+document.getElementById('fixDownload').onclick=function(){if(lastFix)download(job.id+'-guided-fix-plan.txt',lastFix);};
+document.getElementById('fixCopy').onclick=function(){if(lastFix)copyText(lastFix);};
+document.getElementById('appPkgBtn').onclick=function(){var pkg={name:job.title+' — service app',short_name:job.title.slice(0,24),
+ start_url:'job.html?id='+job.id,scope:'./',display:'standalone',
+ note:'Separate app identity for this service; platform scope limits mean install uses the Jobs section manifest — this package is its standalone identity/spec, labeled honestly. Original app: job-original.html?id='+job.id};
+ download(job.id+'-app-package.json',JSON.stringify(pkg,null,1));};
+
 })();
-</script></body></html>
+</script><script src="../app-shell.js"></script></body></html>

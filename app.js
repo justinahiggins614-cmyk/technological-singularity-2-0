@@ -23,6 +23,7 @@
     if (savedBrain) brain = window.SingularityBrain.createBrain(savedBrain);
   } catch (e) {}
   var lastArtifact = null, lastPackage = null, lastZip = null;
+  var workMode = 'chat', sendToken = 0, lastUserText = '';
   /* MasterAI: identical engine in Singularity + Signature AI (subject via
      config only). Tool/build intents execute locally; existing brain/Q&A
      keep everything else. Cloud/WebGPU/Ollama code-ready, not deployed. */
@@ -134,6 +135,20 @@
       lab.textContent = engineLabel;
       d.appendChild(lab);
     }
+    var acts = document.createElement('div'); acts.className = 'msg-actions';
+    var copyB = document.createElement('button'); copyB.type = 'button'; copyB.textContent = 'Copy';
+    copyB.onclick = function () { if (navigator.clipboard) navigator.clipboard.writeText(text); };
+    acts.appendChild(copyB);
+    if (role === 'user') {
+      var editB = document.createElement('button'); editB.type = 'button'; editB.textContent = 'Edit & resend';
+      editB.onclick = function () { var i = $('chatInput'); if (i) { i.value = text; i.focus(); } };
+      acts.appendChild(editB);
+    } else {
+      var reB = document.createElement('button'); reB.type = 'button'; reB.textContent = 'Regenerate';
+      reB.onclick = function () { if (lastUserText) send(lastUserText); };
+      acts.appendChild(reB);
+    }
+    d.appendChild(acts);
     var logEl = $('chatLog'); if (logEl) { logEl.appendChild(d); logEl.scrollTop = logEl.scrollHeight; }
     if (!skipHistory) { var h = loadHistory(); h.push({ role: role, text: scrubHist(text) }); saveHistory(h); }
     return d;
@@ -309,6 +324,11 @@
   }
   function send(text) {
     var v = String(text || '').trim(); if (!v) return;
+    var myToken = ++sendToken; lastUserText = v;
+    if (workMode === 'research' && !/^research\b/i.test(v)) v = 'Research ' + v;
+    else if (workMode === 'build' && !/^(build|make|create)\b/i.test(v)) v = 'Build ' + v;
+    else if (workMode === 'analyze' && !/^analyze\b/i.test(v)) v = 'Analyze: ' + v;
+    else if (workMode === 'agent' && !/^agent\b/i.test(v)) v = 'Agent plan, step by step with verification: ' + v;
     /* reset stale pipeline on every new request */
     ['stageResponse','stageArtifact','stageTested','stageDeployed'].forEach(function (id) { stage(id, false); });
     lastArtifact = null; lastPackage = null; lastZip = null;
@@ -393,6 +413,7 @@
     if (qaPreHit) log('Q&A database hit before generic fallback: ' + qaPreHit.entry.id +
       ' score ' + qaPreHit.score.toFixed(2));
     viaAdapter.then(function (res) {
+      if (myToken !== sendToken) return { text: 'Stopped. Nothing was sent anywhere; ask again when ready.', kind: 'answer', artifact: null, engineLabel: 'Engine: stopped by user' };
       /* Tie solver to generators/AI/patents/specks on all websites:
          speck/build orders present first, then actual registry routes
          are searched and appended (answers-only). */
@@ -438,6 +459,16 @@
     });
   }
 
+  document.querySelectorAll('[data-mode]').forEach(function (btn) {
+    btn.addEventListener('click', function () {
+      workMode = btn.getAttribute('data-mode');
+      document.querySelectorAll('[data-mode]').forEach(function (x) { x.setAttribute('aria-pressed', x === btn ? 'true' : 'false'); });
+      var i = $('chatInput'); if (i) i.placeholder = workMode === 'chat' ? 'Ask anything — a speck for anything, a calculation, an essay, a build…'
+        : workMode[0].toUpperCase() + workMode.slice(1) + ' mode — describe the task…';
+      log('working mode: ' + workMode);
+    });
+  });
+  on('stopBtn', 'click', function () { sendToken++; log('stop requested by user'); });
   on('chatForm', 'submit', function (e) {
     e.preventDefault(); var v = $('chatInput').value; $('chatInput').value = ''; send(v);
   });

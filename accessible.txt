@@ -77,3 +77,8 @@ https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/qa/elf.tx
 LLM engine (identical Signature core): llm-engine.js — cloud SSE / WebLLM WebGPU / Ollama NDJSON streaming, context scrubbed, solver fallback.
 
 Two pages: All-in-One Solver https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/ and All Options https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/options.html (workspaces, tools, network, registry, Q&A, ecosystem, container; same 2.0 graphics).
+
+Capabilities: https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/capabilities/
+Agents: https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/agents/
+Activation: https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/activation/
+Black hole: https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/capabilities/black-hole.html

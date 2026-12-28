@@ -1,0 +1,30 @@
+/* 2030 future-grade design tokens + flagship components.
+   Shared language, per-product identity. Original graphics only.
+   Mobile-first, reduced-motion safe, functionality preserved. */
+:root{--bg2030:#050d24;--glass:rgba(16,36,82,.66);--line2030:#2a4a8a;--gold2030:#f5c451;
+--blue2030:#8fc1ff;--cyan2030:#67e8f9;--text2030:#eef3ff;--muted2030:#b9c8e8;--radius2030:18px}
+.hero2030{position:relative;overflow:hidden;border:1px solid var(--line2030);border-radius:24px;
+ padding:26px 20px;margin:18px 0;background:radial-gradient(900px 420px at 85% -20%,rgba(38,92,190,.55),transparent),
+ linear-gradient(135deg,rgba(10,28,64,.92),rgba(5,13,36,.96));backdrop-filter:blur(12px)}
+.hero2030 h1{font-size:clamp(32px,7vw,58px);line-height:1.02;margin:6px 0;letter-spacing:-.02em}
+.hero2030 .grad{background:linear-gradient(90deg,#fff,var(--blue2030),var(--gold2030));
+ -webkit-background-clip:text;background-clip:text;color:transparent}
+.hero2030 p{color:var(--muted2030);font-size:17px;max-width:46em}
+.statgrid{display:grid;grid-template-columns:repeat(auto-fit,minmax(140px,1fr));gap:10px;margin:16px 0}
+.stat2030{background:var(--glass);border:1px solid var(--line2030);border-radius:14px;padding:12px}
+.stat2030 b{font-size:24px;color:var(--gold2030);display:block}
+.bar2030{height:8px;border-radius:99px;background:#10244f;overflow:hidden;margin-top:8px}
+.bar2030 i{display:block;height:100%;background:linear-gradient(90deg,var(--blue2030),var(--gold2030))}
+.modechips{display:flex;flex-wrap:wrap;gap:8px;margin:10px 0}
+.modechip{background:#16305e;border:1px solid var(--line2030);color:var(--text2030);
+ padding:10px 16px;border-radius:999px;font-weight:800;min-height:44px;cursor:pointer}
+.modechip[aria-pressed="true"]{background:var(--gold2030);color:#1a1400}
+.msg-actions{display:flex;gap:6px;margin-top:8px;flex-wrap:wrap}
+.msg-actions button{background:transparent;border:1px solid var(--line2030);color:var(--muted2030);
+ border-radius:8px;padding:6px 10px;font-size:12px;cursor:pointer;min-height:32px}
+.app-nav{position:fixed;left:0;right:0;bottom:0;display:flex;gap:2px;overflow-x:auto;
+ background:rgba(5,13,36,.94);border-top:1px solid var(--line2030);padding:6px;z-index:50}
+.app-nav a,.app-nav button{color:var(--text2030);text-decoration:none;font-weight:700;font-size:13px;
+ padding:10px 12px;border-radius:10px;background:#10244f;border:0;white-space:nowrap;min-height:44px}
+body{padding-bottom:64px}
+@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}

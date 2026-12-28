@@ -1,4 +1,5 @@
-/* Singularity Jobs Universe core — calculator, generator, org builder,
+/* Singularity Jobs Universe core — service/product pages, calculator,
+   generator, service-network builder, guided-fix intake,
    universal new-need maker. Pure logic, browser + Node. Answers-only:
    generates artifacts for the user, never rewrites Singularity. */
 (function (g) {
@@ -11,7 +12,7 @@
   }
   function byId(D, id) {
     for (var i = 0; i < D.jobs.length; i++) if (D.jobs[i].id === id) return expand(D, D.jobs[i]);
-    return null;
+    return productById(id);
   }
   function search(D, q, field) {
     q = (q || '').toLowerCase().trim();
@@ -64,7 +65,7 @@
   }
   function checklist(job, goal) {
     var L = [job.title + ' — work checklist', 'Field: ' + job.field + ' · Family: ' + job.family,
-      'Goal: ' + (goal || 'Do the job well, safely, and prove it with the outputs below.'), '', 'CORE TASKS'];
+      'Goal: ' + (goal || 'Do the work well, safely, and prove it with the outputs below.'), serviceFor(job).headline, 'Free to use. No fake employees.', '', 'CORE TASKS'];
     job.tasks.forEach(function (t, i) { L.push('[ ] ' + (i + 1) + '. ' + t); });
     L.push('', 'TOOLS', job.tools.join(' · '), '', 'DELIVERABLES TO PRODUCE');
     job.outputs.forEach(function (o) { L.push('[ ] ' + o); });
@@ -73,6 +74,100 @@
       '[ ] Safety + privacy check for people, data and property',
       '', 'Filed in Singularity Jobs Universe · ' + hashId(job.id) + ' · Free to use · By Anonymous of Peace');
     return L.join('\n');
+  }
+
+  /* Dec 24 correction: a job website is a SERVICE the AI/program
+     actually does in-page, or a PRODUCT website. No fake employees.
+     Organization = network of doable services/products. All free.
+     Static = runs now on Pages; non-static = backend upgrade path,
+     spec ready, NOT deployed (honest label, no fake backend). */
+  var PRODUCT_RE = /maker|manufactur|fabricat|chip|semiconductor|foundry|bakery|brew|distill|farm|grower|printer|publisher|studio|workshop/i;
+  var PRODUCTS = [
+    { id:'computer-chip-maker', title:'Computer Chip Maker', field:'Engineering', family:'Product website — chips & hardware', calc:'throughput',
+      works:['semiconductor-engineer','semiconductor-fabrication-technician','embedded-software-engineer','operations-manager'],
+      tasks:['Design the chip: purpose, pins/interfaces, power budget, process node target','Simulate logic + timing before any fabrication','Generate the spec/BOM/test plan package','Estimate yield, cost per good die, and throughput with the calculator','Document bring-up tests and failure modes'],
+      tools:['HDL + simulator','Spec generator on this page','Throughput calculator','Singularity speck maker','Test-plan checklist'],
+      outputs:['Chip specification (speck)','Bill of materials','Yield/cost estimate','Bring-up test plan'],
+      org:'Product center — design service + fabrication partners network', product:true },
+    { id:'nothing-maker', title:'Nothing Maker', field:'Creator, Gig & AI-Era', family:'Product website — nothing/void/zero', calc:'rate',
+      works:['operations-manager','accountant'],
+      tasks:['Generate certified nothing: empty file, blank page, zero record','Measure nothing: count, weigh and verify emptiness','Design empty states that help instead of confuse','Void/zero specification on request'],
+      tools:['Nothing generator on this page','Zero calculator','Empty-state checklist'],
+      outputs:['Empty artifact + verification record','Zero/void specification','Empty-state design'],
+      org:'Product center — nothing, done properly', product:true }
+  ];
+  function productById(id){ for(var i=0;i<PRODUCTS.length;i++) if(PRODUCTS[i].id===id) return PRODUCTS[i]; return null; }
+  function serviceFor(job){
+    var product = !!job.product || PRODUCT_RE.test(job.title+' '+job.family);
+    return { kind: product?'product':'service',
+      headline: product ? job.title+' — product website: design it, price it, spec it, make the package here.'
+                        : job.title+' — service the program does with you here: diagnose, calculate, generate, guide.',
+      doesNow:['Guided fix / guided work flow with safety + escalation','Working calculator (real math, your numbers)',
+        'Checklist + spec generator (downloadable)','Image/video chat intake (on-device preview, guided questions)',
+        'AI help route with this occupation as context','Full speck on request'],
+      runtime:'static', runtimeLabel:'Static — runs now in this page, free, works offline after first load.',
+      upgrade:'Non-static upgrade path (spec ready, NOT deployed): cloud vision for photo/video diagnosis, saved cases, live specialist handoff — API contract in the capability registry; nothing is sent anywhere today.' };
+  }
+  var SAFETY = [
+    [/plumb|pipe|water|drain|sewer/i,'Shut off the water at the fixture valve or main before opening anything. Relieve pressure, drain into a bucket, keep electrics dry. Sewage/gas smell = stop, ventilate, call emergency/licensed pro.'],
+    [/electric|power|wiring|lineman|solar/i,'Turn power OFF at the breaker and verify dead with a tester before touching conductors. Never work live. Panel/service work and permits = licensed electrician.'],
+    [/gas|hvac|furnace|boiler|refriger/i,'Gas smell or CO alarm = leave, call emergency from outside. Shut gas/power only if safe. Refrigerant and gas-line work = licensed professional.'],
+    [/health|nurse|medical|clinic|patient|dental|therapy/i,'Emergency symptoms (chest pain, breathing trouble, severe bleeding, stroke signs) = call emergency services first. This service organizes and guides; it does not diagnose or treat.'],
+    [/law|legal|court|police|security/i,'Imminent danger = emergency services first. This service organizes facts and documents; it is not a lawyer and never auto-sends anything.'],
+    [/vehicle|auto|truck|brake|tire/i,'Park level, brake on, wheels chocked; never go under a vehicle on a jack alone — use stands. Brake/steering faults = do not drive; tow to a shop.'],
+    [/roof|ladder|height|scaffold|tree/i,'Falls kill: stable ladder/footing, three points of contact, no roof work in wind/rain/dark. Steep/high work = licensed pro with fall protection.'],
+    [/software|computer|data|network|security|ai/i,'Back up first. Never paste passwords/keys into chat. Test on a copy; production/irreversible changes need a rollback plan.'],
+    [/food|cook|kitchen|farm|animal/i,'Wash hands/surfaces, separate raw/cooked, respect temperatures and allergies. Sick animals/people = vet/doctor, not guesswork.'],
+    [/child|teach|school|care/i,'Child safety first: supervision, allergies/meds, safeguarding rules. Abuse/neglect concern = report through official channels.']
+  ];
+  function safetyFor(job){
+    var hay=job.title+' '+job.field+' '+job.family;
+    for(var i=0;i<SAFETY.length;i++) if(SAFETY[i][0].test(hay)) return SAFETY[i][1];
+    return 'Safety first: stop if anyone could be hurt, power/pressure/heat is uncontrolled, or the work needs a license/permit. When in doubt, escalate to a licensed professional or emergency services.';
+  }
+  var SYMPTOMS = [
+    [/plumb|pipe|drain/i,['Leak (where exactly? drip or spray?)','No water / low pressure','Clog / slow drain','Running toilet','Water heater issue','Sewer smell / backup']],
+    [/electric/i,['No power in one area','Breaker keeps tripping','Flickering lights','Dead outlet/switch','Burning smell / sparks (emergency)']],
+    [/software|computer|app|web|data|ai/i,['Error message (exact text)','Slow / freezing','Data wrong or missing','Login/access problem','New feature needed']],
+    [/health|nurse|medical/i,['New symptom (when did it start?)','Medication question','Appointment/records help','Care plan organization','Emergency signs?']],
+    [/vehicle|auto|mechanic/i,['Won\\u2019t start','Noise/vibration','Warning light','Leak','Brake/steering feel (do not drive)']]
+  ];
+  function symptomsFor(job){
+    var hay=job.title+' '+job.field+' '+job.family;
+    for(var i=0;i<SYMPTOMS.length;i++) if(SYMPTOMS[i][0].test(hay)) return SYMPTOMS[i][1];
+    return ['What is broken / needed, in one sentence?','When did it start / when is it due?','What changed right before?','What does done look like?','Any safety, license or deadline constraint?'];
+  }
+  function guidedFix(D, job, input){
+    input=input||{}; var svc=serviceFor(job);
+    var problem=(input.problem||'').trim()||'(describe the problem in the chat box)';
+    var media=input.media||[];
+    var L=[job.title+' — guided '+(svc.kind==='product'?'make':'fix')+' plan (ready to go, self-sufficient)',
+      svc.headline,'Free to use. No fake employees — this page does the work with you.',
+      svc.runtimeLabel, svc.upgrade,'',
+      '1) IDENTIFY THE PROBLEM','Problem as described: '+problem];
+    if(media.length){ L.push('Photo/video intake (stays on your device; preview only — cloud vision is NOT deployed, so the program guides from your description + answers, never a fake vision claim):');
+      media.forEach(function(m){ L.push('  - '+m.name+' ('+m.type+', '+Math.round((m.size||0)/1024)+' KB)'+(m.width?' '+m.width+'x'+m.height:'')); }); }
+    else L.push('Photo/video: none attached yet — add one on the page for your own before/after record; it stays on your device.');
+    L.push('Answer these so the fix fits your case:');
+    symptomsFor(job).forEach(function(q){ L.push('  [ ] '+q); });
+    L.push('','2) SAFETY FIRST',safetyFor(job),'',
+      '3) TOOLS & PARTS (price them with the calculator on this page)');
+    job.tools.forEach(function(t){ L.push('  [ ] '+t); });
+    L.push('  [ ] Parts/materials for: '+problem,'  [ ] Phone camera for before/during/after record','',
+      '4) STEP BY STEP');
+    job.tasks.forEach(function(t,i){ L.push('  [ ] Step '+(i+1)+': '+t); });
+    L.push('  [ ] Work in small checkable steps; photograph each stage','  [ ] If a step needs a license, permit, or special tool you do not have — stop and escalate (below)','',
+      '5) TEST / VERIFY','  [ ] Run/operate it the normal way; check for leaks, errors, heat, noise, smell',
+      '  [ ] Compare against the deliverables: '+job.outputs.join('; '),'  [ ] Repeat the test twice; write down the result','',
+      '6) DOCUMENT','  [ ] Save before/after photos with this plan','  [ ] Note parts, costs (calculator), time, and what fixed it',
+      '  [ ] File: '+hashId(job.id+':'+problem),'',
+      '7) ESCALATE — LICENSED PROFESSIONAL / EMERGENCY WHEN:',
+      '  - Anyone is in danger, or gas/fire/flood/electrical hazard is uncontrolled: emergency services first.',
+      '  - The work legally needs a license/permit (gas lines, panel/service electrical, structural, refrigerant, medical/legal decisions).',
+      '  - The fix fails twice, damage is spreading, or cost/risk outgrows DIY — bring this plan + photos to a licensed pro; it saves them time and you money.',
+      '','Static service: this plan was generated in your browser, free, no account. Non-static upgrades (cloud vision, saved cases, live handoff) are spec-ready in the capability registry, not deployed — nothing was uploaded.',
+      'By Anonymous of Peace.');
+    return L.join('\\n');
   }
   function orgPlan(D, job, size) {
     size = Math.max(1, Math.min(50, parseInt(size, 10) || 5));
@@ -83,32 +178,34 @@
       var j = byId(D, id); if (!j) continue;
       team.push(j); (j.works || []).forEach(function (w) { if (!seen[w]) queue.push(w); });
     }
-    var L = ['Organization plan — built around ' + job.title, 'Field: ' + job.field + ' · Team size: ' + team.length, '',
-      'TEAM (hire/assign in this order)'];
+    var L = ['Organization plan — service network built around ' + job.title,
+      'Field: ' + job.field + ' · Services/products in network: ' + team.length,
+      'Free to use. No fake employees — every entry below is a service the AI/program does in-page or a product website; an organization is covered by networking those services, not by pretending people are hired.', '',
+      'SERVICE NETWORK (cover needs in this order)'];
     team.forEach(function (j, i) {
-      L.push((i + 1) + '. ' + j.title + ' — ' + (j.org || j.family));
-      L.push('   Owns: ' + j.outputs.slice(0, 2).join('; '));
+      var sv = serviceFor(j);
+      L.push((i + 1) + '. ' + j.title + ' [' + sv.kind + ' · static, free] — ' + (j.org || j.family));
+      L.push('   Does now: guided flow + calculator + generator + AI help. Outputs: ' + j.outputs.slice(0, 2).join('; '));
       L.push('   Page: job.html?id=' + j.id);
     });
-    L.push('', 'HOW THEY NETWORK',
-      '- ' + job.title + ' is the center; each teammate hands off through the deliverables above.',
-      '- Daily: 15-minute standup on blockers. Weekly: numbers, quality, next week plan.',
-      '- Every role gets its own website page (above) with calculator + generator + AI help.',
-      '- Add roles from the works-with network as demand proves out; do not hire ahead of work.',
-      '', 'FIRST 30 DAYS', '[ ] Week 1: offers, prices, tools, checklists live',
-      '[ ] Week 2: first customers/cases, measure time and quality',
+    L.push('', 'HOW THE NETWORK COVERS THE ORGANIZATION',
+      '- ' + job.title + ' is the center service; each connected service hands off through its deliverables above.',
+      '- Daily: run the checklists. Weekly: numbers, quality, next need. Add services from the works-with network as demand proves out.',
+      '- Human/licensed help is escalated honestly where law or safety requires it — never faked.',
+      '', 'FIRST 30 DAYS', '[ ] Week 1: offers, prices (calculators), tools, checklists live',
+      '[ ] Week 2: first customers/cases through the service pages, measure time and quality',
       '[ ] Week 3: fix the biggest bottleneck, document the process',
-      '[ ] Week 4: review money, safety, satisfaction; decide next hire',
+      '[ ] Week 4: review money, safety, satisfaction; decide next service to add',
       '', 'Filed in Singularity Jobs Universe · ' + hashId(job.id + ':' + size) + ' · Free to use · By Anonymous of Peace');
-    return { text: L.join('\n'), team: team };
+    return { text: L.join('\n'), team: team, services: team };
   }
   function specSheet(D, job) {
-    var L = [job.title + ' — job website specification', 'Filed: ' + hashId(job.id),
+    var L = [job.title + ' — ' + serviceFor(job).kind + ' website specification', serviceFor(job).headline, 'Filed: ' + hashId(job.id),
       'Field: ' + job.field + ' · Family: ' + job.family + ' · Organization role: ' + job.org, '',
       'WHAT THIS JOB DOES', job.tasks.map(function (t) { return '- ' + t; }).join('\n'), '',
       'TOOLS', job.tools.join(' · '), '', 'GENERATOR OUTPUTS', job.outputs.map(function (o) { return '- ' + o; }).join('\n'), '',
       'CALCULATOR', (CALCS[job.calc] || CALCS.rate).label + ' — real math on the job page, your numbers in, answer out.', '',
-      'WORKS WITH (organization network)'];
+      'WORKS WITH (service network — organization coverage)'];
     (job.works || []).forEach(function (id) { var j = byId(D, id); if (j) L.push('- ' + j.title + ' (job.html?id=' + id + ')'); });
     L.push('', 'AI HELP', 'Ask Singularity with this job as context from the job page; answers-only, questions stay on device.',
       '', 'HONEST LABEL', 'Template-derived starting point to tailor. No salary/employment statistics. Check licensing where required.',
@@ -147,12 +244,14 @@
         'Deliver, document, and ask for feedback', 'Improve the checklist every job; automate repeats'],
       tools: ['Phone/computer', 'Checklist + calendar', 'Calculator on this page', 'Singularity AI help', 'Payment/invoice tool'],
       outputs: ['Written offer + price', 'Work checklist', 'Delivered result + proof', 'Follow-up / next-step note'],
-      org: 'New role — center of its own organization network' };
+      org: 'New service — center of its own service network' };
     var text = specSheet(D, job) + '\n\nGENERATED ON THE SPOT\nThis job was not in the directory, so the universal generator made its full website spec now.\nFiled locally as ' + hashId(id + ':' + need) + '. Hourly coverage adds it to the directory permanently.\nSpeck route: ask Singularity "Make a ' + title + ' speck" for the full specification.';
     return { job: job, text: text, filedId: hashId(id + ':' + need) };
   }
   var api = { expand: expand, byId: byId, search: search, CALCS: CALCS, calc: calc, money: money,
-    hashId: hashId, checklist: checklist, orgPlan: orgPlan, specSheet: specSheet, makeNeed: makeNeed };
+    hashId: hashId, checklist: checklist, orgPlan: orgPlan, specSheet: specSheet, makeNeed: makeNeed,
+    serviceFor: serviceFor, safetyFor: safetyFor, symptomsFor: symptomsFor, guidedFix: guidedFix,
+    PRODUCTS: PRODUCTS, productById: productById };
   g.JobsCore = api;
   if (typeof module !== 'undefined' && module.exports) module.exports = api;
 })(typeof window !== 'undefined' ? window : globalThis);

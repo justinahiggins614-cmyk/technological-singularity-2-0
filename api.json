@@ -1,89 +1,109 @@
 {
-  "name": "Signature Singularity 2.0",
-  "author": "Anonymous of Peace",
-  "free": true,
-  "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/",
-  "accessible": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/accessible.html",
-  "plain_text": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/accessible.txt",
-  "llms": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/llms.txt",
-  "subject_profile": {
-    "subject": "general builder and ecosystem coordinator",
-    "rule": "All-in-one solver first + LLM-able: exact solver for spec/math/build/research; real LLM (cloud adapter not deployed / WebLLM on-device enable / Ollama local) for open-ended when live, else deterministic fallback labelled",
-    "brain": "LLM-able engine wired; no cloud model deployed yet"
+ "name": "Signature Singularity 2.0",
+ "author": "Anonymous of Peace",
+ "free": true,
+ "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/",
+ "accessible": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/accessible.html",
+ "plain_text": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/accessible.txt",
+ "llms": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/llms.txt",
+ "subject_profile": {
+  "subject": "general builder and ecosystem coordinator",
+  "rule": "All-in-one solver first + LLM-able: exact solver for spec/math/build/research; real LLM (cloud adapter not deployed / WebLLM on-device enable / Ollama local) for open-ended when live, else deterministic fallback labelled",
+  "brain": "LLM-able engine wired; no cloud model deployed yet"
+ },
+ "privacy": "questions on device only; public keyword lookups only; no analytics",
+ "ecosystem": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/ecosystem/",
+ "mall": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/mall/",
+ "free_label": "Free to use",
+ "signature_math": "Signature Math \u2014 deterministic, proven by executed tests. It either works or it doesn't. Test it. No claim of consciousness or self-awareness is made.",
+ "updated": "2026-12-22",
+ "snapshot": {
+  "date": "2026-12-21",
+  "databases_main": 88336,
+  "databases_live_shell": 88336,
+  "websites_main": 92247,
+  "records_main": 15215211,
+  "note": "Verified snapshot 2026-12-21; counts move as it grows. Per-database pages shard-pending, not labeled serving."
+ },
+ "classic": "https://justinahiggins614-cmyk.github.io/technological-singularity/",
+ "container": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/container/",
+ "qa": {
+  "index": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/qa/",
+  "api": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/qa/api.json",
+  "singularity": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/qa/singularity.json",
+  "elf": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/qa/elf.txt",
+  "databases": 44,
+  "answers": 1323,
+  "note": "Per-AI Q&A databases, full long answers; broad likely-question coverage, not literally every question. ELF Q&A is general legal information only.",
+  "accessible": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/qa/accessible.html",
+  "plain_text": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/qa/accessible.txt"
+ },
+ "completion": {
+  "capabilities": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/completion/capabilities.json",
+  "audit": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/completion/audit.json",
+  "report": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/completion/REPORT.txt",
+  "registry_entries": 150,
+  "registry_unique_slugs": 145,
+  "registry_note": "150 entries = 145 unique slugs; 5 package entries duplicate live compartments (batch1); 45 live / 105 package",
+  "live": 45,
+  "package": 105,
+  "final_report": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/completion/FINAL-REPORT.txt",
+  "signature_seed": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/completion/SIGNATURE-SEED.txt",
+  "signature_seed_html": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/completion/signature-seed.html",
+  "llms": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/completion/llms.txt",
+  "api": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/completion/api.json",
+  "accessible": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/completion/accessible.html",
+  "plain_text": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/completion/accessible.txt"
+ },
+ "llm_engine": {
+  "file": "llm-engine.js",
+  "identical_signature_backup": "llm-engine-signature-backup.js",
+  "routes": {
+   "cloud": "adapter ready, backendUrl null = NOT deployed (owner Cloudflare token tap pending); SSE streaming; 429 daily-limit message; key server-side only",
+   "webllm": "on-device LLM via WebGPU, explicit user enable + model download (Llama-3.2-1B-Instruct-q4f16_1-MLC default), streaming",
+   "ollama": "local LLM localhost:11434, explicit check, NDJSON streaming",
+   "solver": "deterministic brain/tools/Q&A/research fallback, exact work first"
   },
-  "privacy": "questions on device only; public keyword lookups only; no analytics",
-  "ecosystem": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/ecosystem/",
-  "mall": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/mall/",
-  "free_label": "Free to use",
-  "signature_math": "Signature Math \u2014 deterministic, proven by executed tests. It either works or it doesn't. Test it. No claim of consciousness or self-awareness is made.",
-  "updated": "2026-12-22",
-  "snapshot": {
-    "date": "2026-12-21",
-    "databases_main": 88336,
-    "databases_live_shell": 88336,
-    "websites_main": 92247,
-    "records_main": 15215211,
-    "note": "Verified snapshot 2026-12-21; counts move as it grows. Per-database pages shard-pending, not labeled serving."
-  },
-  "classic": "https://justinahiggins614-cmyk.github.io/technological-singularity/",
-  "container": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/container/",
-  "qa": {
-    "index": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/qa/",
-    "api": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/qa/api.json",
-    "singularity": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/qa/singularity.json",
-    "elf": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/qa/elf.txt",
-    "databases": 44,
-    "answers": 1323,
-    "note": "Per-AI Q&A databases, full long answers; broad likely-question coverage, not literally every question. ELF Q&A is general legal information only.",
-    "accessible": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/qa/accessible.html",
-    "plain_text": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/qa/accessible.txt"
-  },
-  "completion": {
-    "capabilities": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/completion/capabilities.json",
-    "audit": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/completion/audit.json",
-    "report": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/completion/REPORT.txt",
-    "registry_entries": 150,
-    "registry_unique_slugs": 145,
-    "registry_note": "150 entries = 145 unique slugs; 5 package entries duplicate live compartments (batch1); 45 live / 105 package",
-    "live": 45,
-    "package": 105,
-    "final_report": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/completion/FINAL-REPORT.txt",
-    "signature_seed": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/completion/SIGNATURE-SEED.txt",
-    "signature_seed_html": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/completion/signature-seed.html",
-    "llms": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/completion/llms.txt",
-    "api": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/completion/api.json",
-    "accessible": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/completion/accessible.html",
-    "plain_text": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/completion/accessible.txt"
-  },
-  "llm_engine": {
-    "file": "llm-engine.js",
-    "identical_signature_backup": "llm-engine-signature-backup.js",
-    "routes": {
-      "cloud": "adapter ready, backendUrl null = NOT deployed (owner Cloudflare token tap pending); SSE streaming; 429 daily-limit message; key server-side only",
-      "webllm": "on-device LLM via WebGPU, explicit user enable + model download (Llama-3.2-1B-Instruct-q4f16_1-MLC default), streaming",
-      "ollama": "local LLM localhost:11434, explicit check, NDJSON streaming",
-      "solver": "deterministic brain/tools/Q&A/research fallback, exact work first"
-    },
-    "routing": "spec/math/build/research -> solver/research; open-ended -> live LLM if one actually responds, else solver labelled",
-    "honest": "no LLM claim until a model returns text; status chip shows each route",
-    "context": "last 12 turns, SSN/card/password patterns scrubbed before any model call",
-    "answers_only": "user questions never rewrite Singularity"
-  },
-  "pages": {
-    "solver": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/",
-    "options": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/options.html",
-    "note": "Separate All-in-One Solver page (one chat: spec/calculation/essay/build, polished answer first, backend behind) + All Options page as before (workspaces/tools/network/registry/Q&A/ecosystem/container), same navy/blue/gold 2.0 graphics, cross-linked"
-  },
-  "jobs": {
-    "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/jobs/",
-    "fields": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/jobs/fields/",
-    "job_page_pattern": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/jobs/job.html?id=JOB-ID",
-    "accessible": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/jobs/accessible.html",
-    "plain_text": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/jobs/accessible.txt",
-    "wave": 1,
-    "job_websites": 1858,
-    "fields_count": 18,
-    "software_jobs": 387,
-    "note": "Template-derived directory + dynamic service page per job (calculator/generator/AI/org builder) + universal new-need generator. Complete-set per job in hourly queue, not claimed done."
-  }
+  "routing": "spec/math/build/research -> solver/research; open-ended -> live LLM if one actually responds, else solver labelled",
+  "honest": "no LLM claim until a model returns text; status chip shows each route",
+  "context": "last 12 turns, SSN/card/password patterns scrubbed before any model call",
+  "answers_only": "user questions never rewrite Singularity"
+ },
+ "pages": {
+  "solver": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/",
+  "options": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/options.html",
+  "note": "Separate All-in-One Solver page (one chat: spec/calculation/essay/build, polished answer first, backend behind) + All Options page as before (workspaces/tools/network/registry/Q&A/ecosystem/container), same navy/blue/gold 2.0 graphics, cross-linked"
+ },
+ "jobs": {
+  "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/jobs/",
+  "fields": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/jobs/fields/",
+  "job_page_pattern": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/jobs/job.html?id=JOB-ID",
+  "accessible": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/jobs/accessible.html",
+  "plain_text": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/jobs/accessible.txt",
+  "wave": 1,
+  "job_websites": 1858,
+  "fields_count": 18,
+  "software_jobs": 387,
+  "note": "Service/product pages: guided fix + image/video chat + calculator + generator; free, no fake employees; organization = service network. Original + 2.0, separate phone apps.",
+  "product_pages": 2
+ },
+ "capabilities": {
+  "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/capabilities/",
+  "json": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/capabilities/capabilities.json",
+  "black_hole": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/capabilities/black-hole.html",
+  "acceptance": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/capabilities/acceptance.html",
+  "note": "Universal registry, static vs non-static labeled; collapse/expand/checksum computed."
+ },
+ "agents": {
+  "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/agents/",
+  "types": 48,
+  "note": "Static spec + maker; hosted runtime not deployed."
+ },
+ "activation": {
+  "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/activation/",
+  "json": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/activation/activation.json",
+  "txt": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/activation/activation.txt"
+ },
+ "phone_app": "Separate installable PWA per section/service (own manifest identity), networked into Singularity; original and 2.0 separate.",
+ "wave1_updated": "2026-12-27"
 }

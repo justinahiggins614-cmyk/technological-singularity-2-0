@@ -1,0 +1,160 @@
+/* Universal capability registry + black-hole collapse/expand +
+   all-done bare-minimum checksum. Browser + Node.
+   Honest: the seed/hash is identity + verification of the manifest;
+   144 bits cannot contain the network — data lives in the registry,
+   expansion regenerates the organized list from manifest + registry.
+   Static = runs now on Pages. Non-static = backend spec ready,
+   NOT deployed. Answers-only: never rewrites Singularity. */
+(function (g) {
+  'use strict';
+  var SEED_REF = 'signature-seed-v1';
+  var SEED_VECTOR = 'f92aba342db59887ed7c7d72e828c0ef2029bbb7e0baad484351795fd170ec88'; /* SHA-256("Anonymous of Peace|signature-seed-v1") */
+  function fnv(str) {
+    var h1 = 0x811c9dc5, h2 = 0x01000193;
+    for (var i = 0; i < str.length; i++) {
+      h1 ^= str.charCodeAt(i); h1 = Math.imul(h1, 0x01000193) >>> 0;
+      h2 = Math.imul(h2 ^ str.charCodeAt(i), 0x85ebca6b) >>> 0;
+    }
+    return ('0000000' + h1.toString(16)).slice(-8) + ('0000000' + h2.toString(16)).slice(-8);
+  }
+  function sha256Sync(str) {
+    try {
+      if (typeof require !== 'undefined') {
+        return require('crypto').createHash('sha256').update(str, 'utf8').digest('hex');
+      }
+    } catch (e) {}
+    return null;
+  }
+  function canonicalLines(reg) {
+    return (reg.capabilities || []).map(function (c) {
+      return [c.id, c.category, c.status, c.runtime, (c.invocation && c.invocation.url) || ''].join('|');
+    }).sort();
+  }
+  function countsBy(reg, key) {
+    var out = {};
+    (reg.capabilities || []).forEach(function (c) { out[c[key]] = (out[c[key]] || 0) + 1; });
+    return out;
+  }
+  /* Bare-minimum criteria: the floor, not the finish. ALL DONE only
+     when every category passes; otherwise exact remaining is named. */
+  var CRITERIA = [
+    { id: 'jobs-services', label: 'Jobs services (every occupation a doable service/product, guided fix + image/video chat)',
+      need: function (m) { return (m.jobs_total || 0) >= 1858 && m.jobs_guided_fix === true && m.jobs_no_fake_employees === true; },
+      have: function (m) { return (m.jobs_total || 0) + ' occupation pages'; }, missing: 'occupation pages below 1,858 or guided-fix/no-fake-employees missing' },
+    { id: 'agents-bots', label: 'Agents + bots library (types + universal maker)',
+      need: function (m) { return (m.agents_total || 0) >= 40 && m.agents_maker === true; },
+      have: function (m) { return (m.agents_total || 0) + ' agent/bot types'; }, missing: 'agent/bot types below 40 or maker missing' },
+    { id: 'website-types', label: 'Website types (static to non-static, all types)',
+      need: function (m) { return (m.website_types || 0) >= 20; },
+      have: function (m) { return (m.website_types || 0) + ' website types'; }, missing: 'website types below 20' },
+    { id: 'capabilities', label: 'Capability registry (data/service/product/tool/app/lab/AI/generator/story-theme/standards/education/science/future-grade)',
+      need: function (m, reg) { return (reg.capabilities || []).length >= 200; },
+      have: function (m, reg) { return (reg.capabilities || []).length + ' capabilities registered'; }, missing: 'registered capabilities below 200' },
+    { id: 'nothing', label: 'Nothing entries (nothing/void/zero/empty/null/blank/silence/none, working in-page)',
+      need: function (m) { return (m.nothing_total || 0) >= 6; },
+      have: function (m) { return (m.nothing_total || 0) + ' nothing entries'; }, missing: 'nothing entries below 6' },
+    { id: 'static-nonstatic', label: 'Static vs non-static labeled, upgrade path spec-ready, no fake backend',
+      need: function (m, reg) { return (reg.capabilities || []).every(function (c) { return c.runtime && c.upgrade; }); },
+      have: function () { return 'every capability runtime-labeled'; }, missing: 'capabilities without runtime/upgrade label' },
+    { id: 'original-2-0', label: 'Original + 2.0 version of each (jobs, agents, capabilities, activation, nothing), cross-linked, same data',
+      need: function (m) { return m.original_and_2_0 === true; },
+      have: function () { return 'original plain + 2.0 service-first, cross-linked'; }, missing: 'original/2.0 pair missing for some item (named in ledger)' },
+    { id: 'phone-app', label: 'Phone app in all of them (PWA manifest+icons+SW offline, install, app nav, camera capture)',
+      need: function (m) { return m.phone_app === true; },
+      have: function () { return 'installable standalone, offline shell'; }, missing: 'PWA manifest/icons/SW/install missing' },
+    { id: 'activation', label: 'Universal Signature Activation Package (doc + machine-readable spec)',
+      need: function (m) { return m.activation === true; },
+      have: function () { return 'activation package live'; }, missing: 'activation package missing' }
+  ];
+  function checksum(reg) {
+    var m = reg.meta || {};
+    var rows = CRITERIA.map(function (c) {
+      var pass = false; try { pass = !!c.need(m, reg); } catch (e) {}
+      return { id: c.id, label: c.label, pass: pass, have: c.have(m, reg), missing: pass ? null : c.missing };
+    });
+    var passed = rows.filter(function (r) { return r.pass; }).length;
+    return { rows: rows, passed: passed, total: rows.length,
+      coverage_pct: Math.round(passed / rows.length * 100),
+      all_done: passed === rows.length,
+      remaining: rows.filter(function (r) { return !r.pass; }).map(function (r) { return r.id + ': ' + r.missing; }) };
+  }
+  function collapse(reg) {
+    var lines = canonicalLines(reg);
+    var canon = lines.join('\n');
+    var sha = sha256Sync(canon);
+    var cs = checksum(reg);
+    return {
+      record: 'BLACK-HOLE COLLAPSE — universal seed output record',
+      version: reg.version, date: reg.updated,
+      seed: { ref: SEED_REF, sha256_vector: SEED_VECTOR,
+        note: 'Seed = identity/address + verification of this manifest. 144 bits cannot contain the network; the data lives in the registry and expansion regenerates the organized list from manifest + registry (manifest + generator expansion, labeled plainly).' },
+      manifest_hash: sha || fnv(canon),
+      hash_algorithm: sha ? 'SHA-256' : 'FNV-1a-64 (browser fallback; recompute SHA-256 from canonical lines to verify)',
+      canonical_lines: lines.length,
+      counts: { total: (reg.capabilities || []).length, by_category: countsBy(reg, 'category'),
+        by_status: countsBy(reg, 'status'), by_runtime: countsBy(reg, 'runtime'), meta: reg.meta || {} },
+      checksum: cs,
+      expand: 'Say "expand" in the Solver or open capabilities/black-hole.html — the full organized list regenerates from this record + capabilities.json. Round-trip: collapse → expand → collapse = identical hash.'
+    };
+  }
+  function expand(record, reg) {
+    var groups = {};
+    (reg.capabilities || []).slice().sort(function (a, b) {
+      return (a.category + a.name).localeCompare(b.category + b.name);
+    }).forEach(function (c) { (groups[c.category] = groups[c.category] || []).push(c); });
+    var re = collapse(reg);
+    return { groups: groups, total: (reg.capabilities || []).length,
+      hash_matches: record ? (re.manifest_hash === record.manifest_hash || fnv(canonicalLines(reg).join('\n')) === record.manifest_hash) : null,
+      recollapse_hash: re.manifest_hash, checksum: re.checksum };
+  }
+  function collapseText(reg) {
+    var r = collapse(reg), L = [r.record, 'Version: ' + r.version + ' · Date: ' + r.date,
+      'Seed: ' + r.seed.ref + ' · SHA-256 vector: ' + r.seed.sha256_vector, r.seed.note,
+      'Manifest hash (' + r.hash_algorithm + '): ' + r.manifest_hash,
+      'Canonical lines: ' + r.canonical_lines + ' · Capabilities: ' + r.counts.total,
+      'By category: ' + JSON.stringify(r.counts.by_category),
+      'By status: ' + JSON.stringify(r.counts.by_status),
+      'By runtime: ' + JSON.stringify(r.counts.by_runtime), '',
+      'ALL-DONE BARE-MINIMUM CHECKSUM: ' + r.checksum.passed + '/' + r.checksum.total +
+      ' categories (' + r.checksum.coverage_pct + '%) — ' + (r.checksum.all_done ? 'ALL DONE (bare minimum)' : 'NOT all done')];
+    r.checksum.rows.forEach(function (x) { L.push((x.pass ? '[PASS] ' : '[FAIL] ') + x.label + ' — ' + x.have); });
+    if (r.checksum.remaining.length) L.push('Remaining: ' + r.checksum.remaining.join('; '));
+    L.push('', r.expand, 'Free to use. By Anonymous of Peace.');
+    return L.join('\n');
+  }
+  /* In-page invocation lanes (static, execute here, report used ids). */
+  function invoke(id, input, reg) {
+    input = String(input || '');
+    if (id === 'solver-calculator') {
+      var m = input.match(/([\d.]+)\s*%\s*of\s*([\d.]+)/i);
+      if (m) return { ok: true, used: [id], text: m[1] + '% of ' + m[2] + ' = ' + (parseFloat(m[1]) / 100 * parseFloat(m[2])) };
+      var a = input.match(/^(-?[\d.]+)\s*([+\-*/x])\s*(-?[\d.]+)$/);
+      if (a) { var x = +a[1], y = +a[3], r = { '+': x + y, '-': x - y, '*': x * y, x: x * y, '/': y ? x / y : NaN }[a[2]];
+        return { ok: true, used: [id], text: input + ' = ' + r }; }
+      return { ok: false, used: [id], text: 'Calculator lane: give me "15% of 240" or "12*9".' };
+    }
+    if (id === 'nothing-generator') {
+      return { ok: true, used: [id], text: 'Nothing generated. Verified: 0 items, 0 bytes of content, empty by design. (Working in-page; nothing was uploaded, because there is nothing.)' };
+    }
+    if (id === 'black-hole-collapse') return { ok: true, used: [id], text: collapseText(reg) };
+    if (id === 'black-hole-expand') {
+      var ex = expand(null, reg);
+      return { ok: true, used: [id], text: 'Expanded on beckon: ' + ex.total + ' capabilities in ' +
+        Object.keys(ex.groups).length + ' categories. Full searchable list: capabilities/black-hole.html' };
+    }
+    var cap = (reg.capabilities || []).filter(function (c) { return c.id === id; })[0];
+    if (!cap) return { ok: false, used: [], text: 'No such capability registered: ' + id };
+    return { ok: true, used: [id], text: cap.name + ' [' + cap.status + ' · ' + cap.runtime + '] — ' + cap.description +
+      (cap.invocation && cap.invocation.url ? '\nOpen: ' + cap.invocation.url : '') };
+  }
+  function search(reg, q, limit) {
+    q = String(q || '').toLowerCase();
+    return (reg.capabilities || []).filter(function (c) {
+      return !q || (c.name + ' ' + c.category + ' ' + c.description).toLowerCase().indexOf(q) >= 0;
+    }).slice(0, limit || 20);
+  }
+  var api = { collapse: collapse, expand: expand, checksum: checksum, collapseText: collapseText,
+    canonicalLines: canonicalLines, invoke: invoke, search: search, CRITERIA: CRITERIA, fnv: fnv };
+  g.SingularityRegistry = api;
+  if (typeof module !== 'undefined' && module.exports) module.exports = api;
+})(typeof window !== 'undefined' ? window : globalThis);

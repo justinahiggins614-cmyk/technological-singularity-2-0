@@ -17,6 +17,12 @@
   function intent(v){
     var t = norm(v);
     if (/\b(speck|spec|specification|essay|article|speech)\b/.test(t)) return null;
+    if (/\b(collapse|black hole)\b/.test(t)) return 'collapse';
+    if (/^expand\b|\bexpand on beckon\b/.test(t)) return 'expand';
+    if (/\ball done\b|\bchecksum\b/.test(t)) return 'checksum';
+    if (/\bcapabilit(y|ies)\b/.test(t)) return 'capabilities';
+    if (/\b(agents?|bots?)\b/.test(t)) return 'agents';
+    if (/\bactivation\b/.test(t)) return 'activation';
     if (/\b(jobs?|careers?|occupations?|professions?|hiring|hire|organization builder|build (an? )?(organization|team|company)|jobs universe)\b/.test(t)) return 'jobs';
     if (/\ball options\b|\boptions page\b/.test(t)) return 'options';
     if (/^(help|what can you do|abilities|all abilities|what abilities|menu|options)\b/.test(t)) return 'help';
@@ -83,7 +89,10 @@
       '• Q&A: long answers from 44 compartment databases, fetched on demand\n' +
       '• Legal: brief help here, then ELF 2.0 specialist route (never auto-send)\n' +
       '• LLM: Auto/Local/WebLLM/Ollama/Cloud modes above — real model only when one actually responds, solver fallback labeled\n' +
-      '• Jobs: “Show me jobs”, “I need to hire”, “Build an organization” — Jobs Universe, 1,858 job websites with calculator/generator/AI/org network\n' +
+      '• Jobs: “Plumber, leak under sink”, “Computer chip maker” — 1,860 occupation service/product pages, guided fix + image/video chat, free, no fake employees\n' +
+      '• Agents: “Show agents” — 48 agent/bot types + universal maker\n' +
+      '• Black hole: “Collapse”, “Expand”, “All done?” — seed manifest + bare-minimum checksum\n' +
+      '• Activation: “Activation package” — self-contained spec for any online AI\n' +
       '• Tools/workspaces: “Show all options”\n' +
       'Answers-only: your questions never rewrite Singularity.';
   }
@@ -130,7 +139,28 @@
       if (!kind) return Promise.resolve(null);
       if (kind === 'help') return Promise.resolve({text:helpText(),kind:'help',artifact:null,engineLabel:'Engine: Ability router — all website abilities behind one chat'});
       if (kind === 'spellcheck') return Promise.resolve({text:spellcheck(v),kind:'answer',artifact:null,engineLabel:'Engine: Spell-check ability (on-device) + ecosystem specialist'});
-      if (kind === 'jobs') return Promise.resolve({text:'Jobs Universe — every job gets a website: 1,858 job pages across 18 fields (software in depth), each with tasks, a real calculator, a document generator, AI help, and an organization builder that networks the jobs that work together. Not listed? The universal generator makes any new job/need on the spot.\n' + BASE + 'jobs/\nBrowse fields: ' + BASE + 'jobs/fields/\nOr name the job here — e.g. “electrician quote”, “hire a frontend engineer”, “build a bakery team” — and I will route you to its page.',kind:'answer',artifact:null,engineLabel:'Engine: Ability router — Jobs Universe (wave 1 live, complete-set per job in hourly queue)'});
+      if (kind === 'jobs') return Promise.resolve({text:'Jobs services — every occupation is a service the program does with you (guided fix, image/video chat intake, calculator, generator, AI help) or a product website like the computer chip maker. Free to use. No fake employees. 1,860 pages across 18 fields; an organization is covered by networking services, not fake hiring.\n' + BASE + 'jobs/\nChip maker: ' + BASE + 'jobs/job.html?id=computer-chip-maker\nPlumber guided fix: ' + BASE + 'jobs/job.html?id=plumber\nNot listed? The universal generator makes it on the spot.',kind:'answer',artifact:null,engineLabel:'Engine: Ability router — Jobs services (static, free; cloud vision non-static pending)'});
+      if (kind === 'agents') return Promise.resolve({text:'Agents + bots library — 48 types (chat, research, coding, data, ops, legal-prep, repair, orchestrators, nothing/silence, future-grade) plus a universal maker for new types. Static spec + in-page maker runs now; hosted runtime spec-ready, not deployed. No fake deployed agents.\n' + BASE + 'agents/',kind:'answer',artifact:null,engineLabel:'Engine: Ability router — Agents + bots'});
+      if (kind === 'activation') return Promise.resolve({text:'Universal Signature Activation Package — self-contained doc + machine-readable spec: seed verification, network discovery, generator use, verifiable assets, honest not-operational list.\n' + BASE + 'activation/\nJSON: ' + BASE + 'activation/activation.json',kind:'answer',artifact:null,engineLabel:'Engine: Ability router — Activation package'});
+      if (kind === 'capabilities' || kind === 'collapse' || kind === 'expand' || kind === 'checksum') {
+        return getJson('capabilities/capabilities.json').then(function (reg) {
+          var Rg = global.SingularityRegistry;
+          if (!Rg) return { text: 'Capability registry: ' + BASE + 'capabilities/', kind: 'answer', artifact: null, engineLabel: 'Engine: Ability router — registry link' };
+          if (kind === 'collapse') return { text: Rg.collapseText(reg) + '\n\nDownload + visual: ' + BASE + 'capabilities/black-hole.html', kind: 'answer', artifact: null, engineLabel: 'Engine: Black-hole collapse — capabilities used: black-hole-collapse, capability-registry' };
+          if (kind === 'expand') { var ex = Rg.expand(null, reg);
+            return { text: 'Expanded on beckon: ' + ex.total + ' capabilities in ' + Object.keys(ex.groups).length + ' categories (' +
+              Object.keys(ex.groups).sort().map(function (c) { return c + ' ' + ex.groups[c].length; }).join(', ') +
+              ').\nFull searchable list: ' + BASE + 'capabilities/black-hole.html', kind: 'answer', artifact: null, engineLabel: 'Engine: Black-hole expand — capabilities used: black-hole-expand' }; }
+          if (kind === 'checksum') { var cs = Rg.checksum(reg);
+            return { text: 'ALL-DONE BARE-MINIMUM CHECKSUM: ' + cs.passed + '/' + cs.total + ' (' + cs.coverage_pct + '%) — ' +
+              (cs.all_done ? 'ALL DONE (bare minimum). Deeper complete-sets remain in hourly queue, labeled.' : 'NOT all done. Remaining: ' + cs.remaining.join('; ')) +
+              '\n' + cs.rows.map(function (r) { return (r.pass ? '[PASS] ' : '[FAIL] ') + r.label + ' — ' + r.have; }).join('\n'),
+              kind: 'answer', artifact: null, engineLabel: 'Engine: All-done checksum — computed state, never vibes' }; }
+          return { text: 'Universal capability registry — ' + reg.capabilities.length + ' capabilities, categories: ' + reg.categories.join(', ') +
+            '. Static runs now; non-static spec-ready not deployed.\n' + BASE + 'capabilities/\nJSON: ' + BASE + 'capabilities/capabilities.json',
+            kind: 'answer', artifact: null, engineLabel: 'Engine: Ability router — capability registry' };
+        }).catch(function () { return { text: 'Capability registry: ' + BASE + 'capabilities/', kind: 'answer', artifact: null, engineLabel: 'Engine: Ability router — registry link' }; });
+      }
       if (kind === 'options') return Promise.resolve({text:'All Options page — workspaces (Research/File/Database/Generator/App), tools, network, registry, Q&A, history:\n' + BASE + 'options.html\nOr stay here: this chat can use those abilities directly — name the task.',kind:'answer',artifact:null,engineLabel:'Engine: Ability router — options/workspaces'});
       return loadAll().then(function(all){
         var t = norm(v);

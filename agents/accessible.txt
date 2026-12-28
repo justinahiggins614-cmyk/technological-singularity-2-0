@@ -1,0 +1,102 @@
+AGENTS + BOTS — ORIGINAL PLAIN VERSION (same data as 2.0)
+Free to use. By Anonymous of Peace.
+Static spec + maker runs now; hosted runtime NOT deployed.
+
+Chat Assistant [chat] — Answer, explain, draft in conversation
+  https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/agents/agent.html?id=chat-assistant
+Research Agent [research] — Multi-source research with citations
+  https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/agents/agent.html?id=research-agent
+Coding Agent [coding] — Write, test, repair code
+  https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/agents/agent.html?id=coding-agent
+Code Review Agent [coding] — Review diffs for bugs/security
+  https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/agents/agent.html?id=code-review-agent
+Data Analyst Agent [data] — Clean, analyze, chart data
+  https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/agents/agent.html?id=data-analyst-agent
+Database Agent [data] — Search/organize databases, provenance
+  https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/agents/agent.html?id=database-agent
+Operations Agent [ops] — Checklists, schedules, follow-through
+  https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/agents/agent.html?id=ops-agent
+Support Agent [support] — Triage and resolve help requests
+  https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/agents/agent.html?id=support-agent
+Sales Agent [sales] — Offers, quotes, follow-up drafts (no auto-send)
+  https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/agents/agent.html?id=sales-agent
+Marketing Agent [sales] — Campaigns, content, funnels
+  https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/agents/agent.html?id=marketing-agent
+Legal Preparation Agent [legal-prep] — Organize evidence/timeline, ELF route; not a lawyer
+  https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/agents/agent.html?id=legal-prep-agent
+Medical Information Agent [medical-info] — Organize health info/questions; not diagnosis
+  https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/agents/agent.html?id=medical-info-agent
+Finance Agent [finance] — Budgets, invoices, calculators
+  https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/agents/agent.html?id=finance-agent
+Education Tutor Agent [education] — Teach step by step, quizzes
+  https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/agents/agent.html?id=education-tutor-agent
+Creative Writer Agent [creative] — Stories, poems, scripts
+  https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/agents/agent.html?id=creative-writer-agent
+Design Agent [creative] — 2030 layouts, graphics, themes
+  https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/agents/agent.html?id=design-agent
+Security Defensive Agent [security-defensive] — Authorized defensive checks, hardening
+  https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/agents/agent.html?id=security-defensive-agent
+Automation Agent [automation] — Workflows, reminders, pipelines
+  https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/agents/agent.html?id=automation-agent
+Multi-Agent Orchestrator [orchestration] — Plan + route specialist agents, verify
+  https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/agents/agent.html?id=orchestrator-agent
+Planner Agent [ops] — Break goals into steps/dates
+  https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/agents/agent.html?id=planner-agent
+Summarizer Agent [chat] — Condense documents/threads
+  https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/agents/agent.html?id=summarizer-agent
+Translator Agent [chat] — Translate preserving meaning
+  https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/agents/agent.html?id=translator-agent
+Email Agent [support] — Draft/triage email, approval before send
+  https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/agents/agent.html?id=email-agent
+Calendar Agent [ops] — Schedule, reminders, conflicts
+  https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/agents/agent.html?id=calendar-agent
+Shopping Agent [sales] — Compare products, carts, honest prices
+  https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/agents/agent.html?id=shopping-agent
+Travel Agent [ops] — Trips, routes, bookings prep
+  https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/agents/agent.html?id=travel-agent
+Home Agent [ops] — Home maintenance guided fixes
+  https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/agents/agent.html?id=home-agent
+Repair Agent [ops] — Diagnose + guided repair (image/video intake)
+  https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/agents/agent.html?id=repair-agent
+Science Agent [science] — Experiments, simulators, citations
+  https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/agents/agent.html?id=science-agent
+Math Agent [science] — Exact calculation + proof steps
+  https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/agents/agent.html?id=math-agent
+Speck Agent [coding] — Full specifications for anything
+  https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/agents/agent.html?id=speck-agent
+Generator Agent [creative] — Generate assets from seed/registry
+  https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/agents/agent.html?id=generator-agent
+QA / Stress Agent [coding] — Adversarial tests, regression
+  https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/agents/agent.html?id=qa-agent
+Independent Checker Agent [orchestration] — Verify others work, no self-grading
+  https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/agents/agent.html?id=checker-agent
+Memory Agent [data] — Project memory with user control
+  https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/agents/agent.html?id=memory-agent
+Voice Agent [chat] — Speech in/out where supported
+  https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/agents/agent.html?id=voice-agent
+Vision Intake Agent [medical-info] — Photo/video intake; static guided, cloud vision pending
+  https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/agents/agent.html?id=vision-intake-agent
+Document Agent [data] — Read/organize/generate documents
+  https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/agents/agent.html?id=document-agent
+Spreadsheet Agent [data] — Tables, formulas, analysis
+  https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/agents/agent.html?id=spreadsheet-agent
+Presentation Agent [creative] — Decks and posters
+  https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/agents/agent.html?id=presentation-agent
+Music Agent [creative] — Original songs/beats specs
+  https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/agents/agent.html?id=music-agent
+Video Agent [creative] — Video scripts/storyboards
+  https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/agents/agent.html?id=video-agent
+Game Agent [creative] — Game design + playable prototypes
+  https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/agents/agent.html?id=game-agent
+Robotics Agent [science] — Robot specs/simulators, safety first
+  https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/agents/agent.html?id=robotics-agent
+Nothing Agent [nothing] — Nothing/void/zero: generate, measure, empty states
+  https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/agents/agent.html?id=nothing-agent
+Silence Agent [nothing] — Blank/silence/none handling, quiet by design
+  https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/agents/agent.html?id=silence-agent
+Future-Grade Agent [future-grade] — 2030 design + frontier gap trawl
+  https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/agents/agent.html?id=future-agent
+Universal Agent Maker [orchestration] — Make any new agent/bot type on the spot
+  https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/agents/agent.html?id=universal-agent-maker
+
+2.0: https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/agents/

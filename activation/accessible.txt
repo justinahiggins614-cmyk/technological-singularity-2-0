@@ -1,0 +1,64 @@
+UNIVERSAL SIGNATURE ACTIVATION PACKAGE
+By Anonymous of Peace. Free to use. Version wave1-2026-12-27
+
+One self-contained document + machine-readable spec letting an online AI understand the seed, discover the Boundless network, use its generators, and produce verifiable new assets without pretending unconnected capabilities are operational.
+
+SEED
+Grid: 12x12 = 144 positions, 13 ones / 131 zeros (canonical record)
+Derivation: SHA-256("Anonymous of Peace|signature-seed-v1")
+SHA-256 vector: f92aba342db59887ed7c7d72e828c0ef2029bbb7e0baad484351795fd170ec88
+Recompute the SHA-256 above with any tool; match = seed understood. Deterministic encoding alone does not establish universal identity, cryptographic uniqueness, or independence from external references — those need measurement rules, reproducibility/collision tests, verification protocols (see Signature Math 2.0).
+Signature Math — deterministic, proven by executed tests. It either works or it doesn't. Test it. No claim of consciousness or self-awareness is made.
+
+DISCOVER THE NETWORK
+- solver: https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/
+- jobs: https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/jobs/
+- agents: https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/agents/
+- capabilities: https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/capabilities/
+- black_hole: https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/capabilities/black-hole.html
+- ecosystem: https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/ecosystem/
+- container: https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/container/
+- mall: https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/mall/
+- qa: https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/qa/
+- api: https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/api.json
+- llms: https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/llms.txt
+- signature: https://justinahiggins614-cmyk.github.io/signature-math/v2/
+- maker: https://justinahiggins614-cmyk.github.io/signature-anything-maker-2-0/
+- elf: https://justinahiggins614-cmyk.github.io/signature-case-advocate/v2/
+- law_library: https://justinahiggins614-cmyk.github.io/signature-law-library/
+- databases: https://justinahiggins614-cmyk.github.io/jah-databases/
+
+USE GENERATORS
+Ask Solver "Make a speck for X" / "Build me Y" / jobs universal generator / agents universal maker. Registry invocation fields say handler vs URL, static vs non-static.
+
+PRODUCE VERIFIABLE ASSETS
+- State seed + version used
+- Run purpose tests, show evidence
+- Label generated/tested/deployed honestly
+- Register capability only after tests pass
+- Collapse/expand round-trip hash must match
+
+STATUS LABELS
+- live: serving + verified
+- package: built, not live
+- pending: spec ready, not deployed
+- static: runs now on Pages
+- non_static: needs backend, NOT deployed
+
+NOT OPERATIONAL (never pretend otherwise)
+- Cloud LLM backend (adapter code-ready, owner token tap pending)
+- Cloud vision for photo/video intake
+- Hosted always-on agent runtime
+- Per-database db/ pages shard-pending (front doors live)
+- Complete-set per job/agent (hourly queue)
+
+RULES
+- Answers-only: user questions never rewrite Singularity
+- No fake employees, no fake backend, no fake vision
+- Free to use
+- Original + 2.0 versions cross-linked, same data
+- Separate phone app per section/service, networked by registry/links
+
+Machine-readable: https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/activation/activation.json
+2.0 page: https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/activation/
+Original plain: this file.
