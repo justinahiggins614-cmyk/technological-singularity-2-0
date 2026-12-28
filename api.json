@@ -108,9 +108,9 @@
  "wave1_updated": "2026-12-27",
  "databases_hub": {
   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/databases/",
-  "section_databases": 19,
+  "section_databases": 22,
   "per_service_databases": 1908,
-  "total": 1927,
+  "total": 1930,
   "database_ai": "own AI per database, local/static; cloud NOT deployed",
   "versions": "original + 2.0 explorer each",
   "phone_app": "separate identity per database/section/service",
@@ -158,5 +158,14 @@
   "tests": "all 31 suites pass incl links-visual 55/55 databases 121/121 wave1 86/86 v2 480/480"
  },
  "ai_brain": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/brain/",
- "boundless_upgrades": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/upgrades/"
+ "boundless_upgrades": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/upgrades/",
+ "ai_brain_wave2": {
+  "vault": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/brain/#vault",
+  "memory": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/brain/#memory",
+  "connectors": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/brain/#connectors",
+  "pricing": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/brain/#pricing",
+  "research": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/brain/#research",
+  "research_json": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/brain/research.json",
+  "honest": "On-device demo + spec; hosted memory/API NOT deployed."
+ }
 }

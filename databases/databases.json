@@ -628,9 +628,9 @@
    "id": "brain",
    "name": "AI Brain Database",
    "website": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/brain/",
-   "description": "Brain regions, memory graph, learning log, routing",
+   "description": "Brain regions, memory graph, learning log, routing, shared vault, unified memory, research library",
    "records_file": "data/brain.json",
-   "records_count": 11,
+   "records_count": 56,
    "explorer_2_0": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/databases/database.html?db=brain",
    "explorer_original": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/databases/database-original.html?db=brain",
    "ai": {
@@ -674,6 +674,93 @@
    },
    "network": {
     "registry_capability": "database-boundless-upgrades",
+    "singularity_solver": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/",
+    "works_with": [
+     "capabilities",
+     "brain",
+     "boundless-upgrades"
+    ]
+   }
+  },
+  {
+   "id": "shared-brain-vault",
+   "name": "Shared Brain Vault Database",
+   "website": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/brain/",
+   "description": "Vendor-agnostic markdown vault: folders, rulebook, interview, sync guide",
+   "records_file": "data/shared-brain-vault.json",
+   "records_count": 8,
+   "explorer_2_0": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/databases/database.html?db=shared-brain-vault",
+   "explorer_original": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/databases/database-original.html?db=shared-brain-vault",
+   "ai": {
+    "name": "Shared Brain Vault Database AI",
+    "route": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/databases/database.html?db=shared-brain-vault#ai",
+    "does": "Checks this database records, pulls matches, reorganizes, delivers. Local/static; cloud not deployed."
+   },
+   "phone_app": {
+    "name": "Shared Brain Vault Database",
+    "manifest": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/databases/manifest-shared-brain-vault.webmanifest",
+    "manifest_original": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/databases/manifest-shared-brain-vault-original.webmanifest"
+   },
+   "network": {
+    "registry_capability": "database-shared-brain-vault",
+    "singularity_solver": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/",
+    "works_with": [
+     "capabilities",
+     "brain",
+     "boundless-upgrades"
+    ]
+   }
+  },
+  {
+   "id": "unified-agent-memory",
+   "name": "Unified Agent Memory Database",
+   "website": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/brain/",
+   "description": "Pull/store memory, relevance retrieval, context packs, API spec",
+   "records_file": "data/unified-agent-memory.json",
+   "records_count": 13,
+   "explorer_2_0": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/databases/database.html?db=unified-agent-memory",
+   "explorer_original": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/databases/database-original.html?db=unified-agent-memory",
+   "ai": {
+    "name": "Unified Agent Memory Database AI",
+    "route": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/databases/database.html?db=unified-agent-memory#ai",
+    "does": "Checks this database records, pulls matches, reorganizes, delivers. Local/static; cloud not deployed."
+   },
+   "phone_app": {
+    "name": "Unified Agent Memory Database",
+    "manifest": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/databases/manifest-unified-agent-memory.webmanifest",
+    "manifest_original": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/databases/manifest-unified-agent-memory-original.webmanifest"
+   },
+   "network": {
+    "registry_capability": "database-unified-agent-memory",
+    "singularity_solver": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/",
+    "works_with": [
+     "capabilities",
+     "brain",
+     "boundless-upgrades"
+    ]
+   }
+  },
+  {
+   "id": "brain-research-library",
+   "name": "Brain Research Library Database",
+   "website": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/brain/",
+   "description": "Video/topic patterns sourced, connectors, recipes, pricing/auth records",
+   "records_file": "data/brain-research-library.json",
+   "records_count": 45,
+   "explorer_2_0": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/databases/database.html?db=brain-research-library",
+   "explorer_original": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/databases/database-original.html?db=brain-research-library",
+   "ai": {
+    "name": "Brain Research Library Database AI",
+    "route": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/databases/database.html?db=brain-research-library#ai",
+    "does": "Checks this database records, pulls matches, reorganizes, delivers. Local/static; cloud not deployed."
+   },
+   "phone_app": {
+    "name": "Brain Research Library Database",
+    "manifest": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/databases/manifest-brain-research-library.webmanifest",
+    "manifest_original": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/databases/manifest-brain-research-library-original.webmanifest"
+   },
+   "network": {
+    "registry_capability": "database-brain-research-library",
     "singularity_solver": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/",
     "works_with": [
      "capabilities",

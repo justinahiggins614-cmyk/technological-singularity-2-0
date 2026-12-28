@@ -132,6 +132,41 @@
    "category": "Brain systems",
    "summary": "Cloud LLM/vision/hosted runtime NOT deployed; local brain labeled plainly.",
    "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/brain/"
+  },
+  {
+   "id": "RESEARCH-V1",
+   "title": "OAuth sign-in vs API pricing switch for agents",
+   "summary": "Subscription sign-in (OAuth) caps usage in a plan; API keys bill per token and suit automation. Switching changes cost shape, not just price.",
+   "made": "Pricing/auth calculator + records in Brain wave 2",
+   "source": "https://youtube.com/shorts/ivUxsDkrNn0"
+  },
+  {
+   "id": "RESEARCH-V2",
+   "title": "One AI brain for every chat tool",
+   "summary": "Tools do not share memory; a vendor-agnostic markdown vault is the shared brain any tool reads, built by interview, synced by Git.",
+   "made": "Shared Brain Vault interview builder + ZIP in Brain wave 2",
+   "source": "https://youtu.be/LqkglPK9SUE"
+  },
+  {
+   "id": "RESEARCH-V3",
+   "title": "Claude + Obsidian second brain",
+   "summary": "Personalized AI memory in notes, task automation, generated code/artifacts, connectors and plugins integrated with the vault.",
+   "made": "Connectors/plugins/artifacts registry + recipes in Brain wave 2",
+   "source": "https://youtube.com/shorts/06QicSg8dQk"
+  },
+  {
+   "id": "RESEARCH-V4",
+   "title": "Unified local memory all agents share",
+   "summary": "One local memory store every agent pulls from and stores to, reachable remotely, instead of per-tool silos.",
+   "made": "Unified Agent Memory demo + API spec + context packs in Brain wave 2",
+   "source": "https://youtube.com/shorts/eeJcKl72qoQ"
+  },
+  {
+   "id": "RESEARCH-V5",
+   "title": "Stop re-explaining projects",
+   "summary": "Connected ideas/projects/learning knowledge base; the agent pulls relevant notes and picks up where work left off.",
+   "made": "Relevance retrieval + context pack generator in Brain wave 2",
+   "source": "https://youtube.com/shorts/M6Bu9zED9EE"
   }
  ]
 }

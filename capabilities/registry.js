@@ -100,7 +100,13 @@
       have: function (m) { return (m.brain_regions || 0) + ' brain regions linked to real parts'; }, missing: 'AI brain incomplete' },
     { id: 'boundless-upgrades', label: 'Boundless Upgrades database (all fields/types/data fields, most advanced binary possible, honest limits, universal maker)',
       need: function (m) { return (m.upgrades_total || 0) >= 200 && (m.upgrades_fields || 0) >= 20; },
-      have: function (m) { return (m.upgrades_total || 0) + ' upgrades, ' + (m.upgrades_fields || 0) + ' fields, ' + (m.upgrades_signature_pair || 0) + ' Signature pair'; }, missing: 'boundless upgrades below 200 records / 20 fields' }
+      have: function (m) { return (m.upgrades_total || 0) + ' upgrades, ' + (m.upgrades_fields || 0) + ' fields, ' + (m.upgrades_signature_pair || 0) + ' Signature pair'; }, missing: 'boundless upgrades below 200 records / 20 fields' },
+    { id: 'shared-brain-vault', label: 'Shared Brain Vault (vendor-agnostic markdown, interview builder, AGENTS.md, ZIP, sync guide, own database+AI+apps)',
+      need: function (m) { return m.shared_brain_vault === true; },
+      have: function () { return 'vault generator + interview + import/export live in Brain'; }, missing: 'shared brain vault missing' },
+    { id: 'unified-agent-memory', label: 'Unified Agent Memory + research library (pull/store, relevance, context packs, connectors/pricing records sourced)',
+      need: function (m) { return m.unified_agent_memory === true && (m.brain_research_records || 0) >= 15; },
+      have: function (m) { return (m.brain_research_records || 0) + ' research, ' + (m.brain_connectors || 0) + ' connectors, ' + (m.brain_pricing_records || 0) + ' pricing records'; }, missing: 'unified memory / research library incomplete' }
   ];
   function checksum(reg) {
     var m = reg.meta || {};

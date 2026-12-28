@@ -14,3 +14,10 @@ Separate system: not ELF, not Anything Maker. Skills Store and Blueprint Maker
 live in Anything Maker 2.0, not here.
 
 Tests: node tests/test-v2.js
+
+## Changelog 2026-12-28 — AI Brain wave 2
+Shared Brain Vault (interview builder, markdown ZIP, AGENTS.md), Unified Agent Memory
+(pull/store demo, relevance, context packs, API spec), connectors/plugins/artifacts +
+automation recipes, OAuth-vs-API pricing calculator, sourced research library (5 videos +
+like-topic public research) inside /brain/ original+2.0. Registry 868, checksum 23/23,
+databases 22 section / 1,930 total, SW 2.0.22. Hosted memory/API NOT deployed.

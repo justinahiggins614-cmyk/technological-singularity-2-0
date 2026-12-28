@@ -1,0 +1,61 @@
+{
+ "name": "Shared Brain Vault Database",
+ "records": [
+  {
+   "id": "RESEARCH-V1",
+   "title": "OAuth sign-in vs API pricing switch for agents",
+   "category": "Brain wave 2",
+   "summary": "Subscription sign-in (OAuth) caps usage in a plan; API keys bill per token and suit automation. Switching changes cost shape, not just price. Made: Pricing/auth calculator + records in Brain wave 2",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/brain/"
+  },
+  {
+   "id": "RESEARCH-V2",
+   "title": "One AI brain for every chat tool",
+   "category": "Brain wave 2",
+   "summary": "Tools do not share memory; a vendor-agnostic markdown vault is the shared brain any tool reads, built by interview, synced by Git. Made: Shared Brain Vault interview builder + ZIP in Brain wave 2",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/brain/"
+  },
+  {
+   "id": "RESEARCH-V3",
+   "title": "Claude + Obsidian second brain",
+   "category": "Brain wave 2",
+   "summary": "Personalized AI memory in notes, task automation, generated code/artifacts, connectors and plugins integrated with the vault. Made: Connectors/plugins/artifacts registry + recipes in Brain wave 2",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/brain/"
+  },
+  {
+   "id": "RESEARCH-V4",
+   "title": "Unified local memory all agents share",
+   "category": "Brain wave 2",
+   "summary": "One local memory store every agent pulls from and stores to, reachable remotely, instead of per-tool silos. Made: Unified Agent Memory demo + API spec + context packs in Brain wave 2",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/brain/"
+  },
+  {
+   "id": "RESEARCH-V5",
+   "title": "Stop re-explaining projects",
+   "category": "Brain wave 2",
+   "summary": "Connected ideas/projects/learning knowledge base; the agent pulls relevant notes and picks up where work left off. Made: Relevance retrieval + context pack generator in Brain wave 2",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/brain/"
+  },
+  {
+   "id": "CONN-1",
+   "title": "Filesystem connector (vault folder)",
+   "category": "Brain wave 2",
+   "summary": "AI reads/writes the markdown vault directly; zero conversion. Made: Vault ZIP + AGENTS.md rulebook live; any file-reading AI connects by folder.",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/brain/"
+  },
+  {
+   "id": "CONN-2",
+   "title": "MCP server connector",
+   "category": "Brain wave 2",
+   "summary": "Structured tool API over the vault: search, read, create, edit notes locally. Made: API spec in vault System/memory-api.md + in-page demo; hosted MCP NOT deployed.",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/brain/"
+  },
+  {
+   "id": "CONN-3",
+   "title": "Local REST connector",
+   "category": "Brain wave 2",
+   "summary": "Notes app exposes a local API while running; agents call it on the same machine. Made: Pattern recorded; needs owner machine + app running, not a Pages feature.",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/brain/"
+  }
+ ]
+}

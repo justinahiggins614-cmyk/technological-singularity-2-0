@@ -34,7 +34,7 @@
   "original_and_2_0": true,
   "phone_app": true,
   "note": "jobs_total = 1,858 directory + computer-chip-maker + nothing-maker product pages",
-  "databases_total": 19,
+  "databases_total": 22,
   "per_service_databases": 1908,
   "database_ai": true,
   "database_2_0": true,
@@ -62,7 +62,14 @@
   "brain_regions": 6,
   "upgrades_total": 220,
   "upgrades_fields": 22,
-  "upgrades_signature_pair": 220
+  "upgrades_signature_pair": 220,
+  "brain_wave2": true,
+  "shared_brain_vault": true,
+  "unified_agent_memory": true,
+  "brain_research_records": 17,
+  "brain_connectors": 12,
+  "brain_recipes": 8,
+  "brain_pricing_records": 8
  },
  "capabilities": [
   {
@@ -16704,6 +16711,222 @@
    "test": "tests/test-brain-upgrades-1228.js",
    "version": "2026-12-28",
    "provenance": "Justin order 2026-12-28 00:30 EST"
+  },
+  {
+   "id": "shared-brain-vault",
+   "name": "Shared Brain Vault",
+   "category": "AI",
+   "description": "Vendor-agnostic markdown vault generator: interview builder, folders Personal/Business/Projects/System, AGENTS.md + per-AI pointers, ZIP/JSON import-export, GitHub sync guide",
+   "status": "live",
+   "runtime": "static",
+   "upgrade": "Non-static cloud/backend spec-ready, NOT deployed; static runs now on Pages.",
+   "invocation": {
+    "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/brain/#vault",
+    "route": "Solver: \"vault\" / \"shared brain\" / \"agent memory\""
+   },
+   "inputs": [
+    "interview / memory entry / query"
+   ],
+   "outputs": [
+    "vault ZIP / context pack / records"
+   ],
+   "dependencies": [
+    "ai-brain",
+    "capability-registry",
+    "databases-hub"
+   ],
+   "test": "tests/test-brain-wave2-1228.js",
+   "version": "2026-12-28",
+   "provenance": "Justin order 2026-12-28 00:43 EST videos + like research"
+  },
+  {
+   "id": "unified-agent-memory",
+   "name": "Unified Agent Memory",
+   "category": "AI",
+   "description": "Pull/store memory demo, relevance retrieval, context pack generator for any AI, API spec; hosted NOT deployed",
+   "status": "live",
+   "runtime": "static",
+   "upgrade": "Non-static cloud/backend spec-ready, NOT deployed; static runs now on Pages.",
+   "invocation": {
+    "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/brain/#memory",
+    "route": "Solver: \"vault\" / \"shared brain\" / \"agent memory\""
+   },
+   "inputs": [
+    "interview / memory entry / query"
+   ],
+   "outputs": [
+    "vault ZIP / context pack / records"
+   ],
+   "dependencies": [
+    "ai-brain",
+    "capability-registry",
+    "databases-hub"
+   ],
+   "test": "tests/test-brain-wave2-1228.js",
+   "version": "2026-12-28",
+   "provenance": "Justin order 2026-12-28 00:43 EST videos + like research"
+  },
+  {
+   "id": "brain-connectors",
+   "name": "Brain Connectors + Recipes",
+   "category": "AI",
+   "description": "Connector/plugin/artifact records + task automation recipes + Maker/code routes",
+   "status": "live",
+   "runtime": "static",
+   "upgrade": "Non-static cloud/backend spec-ready, NOT deployed; static runs now on Pages.",
+   "invocation": {
+    "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/brain/#connectors",
+    "route": "Solver: \"vault\" / \"shared brain\" / \"agent memory\""
+   },
+   "inputs": [
+    "interview / memory entry / query"
+   ],
+   "outputs": [
+    "vault ZIP / context pack / records"
+   ],
+   "dependencies": [
+    "ai-brain",
+    "capability-registry",
+    "databases-hub"
+   ],
+   "test": "tests/test-brain-wave2-1228.js",
+   "version": "2026-12-28",
+   "provenance": "Justin order 2026-12-28 00:43 EST videos + like research"
+  },
+  {
+   "id": "brain-pricing-auth",
+   "name": "Brain Pricing/Auth Calculator",
+   "category": "AI",
+   "description": "OAuth subscription vs API per-token break-even calculator + pricing records, honest estimates",
+   "status": "live",
+   "runtime": "static",
+   "upgrade": "Non-static cloud/backend spec-ready, NOT deployed; static runs now on Pages.",
+   "invocation": {
+    "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/brain/#pricing",
+    "route": "Solver: \"vault\" / \"shared brain\" / \"agent memory\""
+   },
+   "inputs": [
+    "interview / memory entry / query"
+   ],
+   "outputs": [
+    "vault ZIP / context pack / records"
+   ],
+   "dependencies": [
+    "ai-brain",
+    "capability-registry",
+    "databases-hub"
+   ],
+   "test": "tests/test-brain-wave2-1228.js",
+   "version": "2026-12-28",
+   "provenance": "Justin order 2026-12-28 00:43 EST videos + like research"
+  },
+  {
+   "id": "brain-research-library",
+   "name": "Brain Research Library",
+   "category": "AI",
+   "description": "Sourced video/topic pattern records, what was made from each",
+   "status": "live",
+   "runtime": "static",
+   "upgrade": "Non-static cloud/backend spec-ready, NOT deployed; static runs now on Pages.",
+   "invocation": {
+    "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/brain/#research",
+    "route": "Solver: \"vault\" / \"shared brain\" / \"agent memory\""
+   },
+   "inputs": [
+    "interview / memory entry / query"
+   ],
+   "outputs": [
+    "vault ZIP / context pack / records"
+   ],
+   "dependencies": [
+    "ai-brain",
+    "capability-registry",
+    "databases-hub"
+   ],
+   "test": "tests/test-brain-wave2-1228.js",
+   "version": "2026-12-28",
+   "provenance": "Justin order 2026-12-28 00:43 EST videos + like research"
+  },
+  {
+   "id": "database-shared-brain-vault",
+   "name": "Shared Brain Vault Database + AI",
+   "category": "AI",
+   "description": "Own database + DB AI + original/2.0 + separate phone app",
+   "status": "live",
+   "runtime": "static",
+   "upgrade": "Non-static cloud/backend spec-ready, NOT deployed; static runs now on Pages.",
+   "invocation": {
+    "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/databases/database.html?db=shared-brain-vault",
+    "route": "Solver: \"vault\" / \"shared brain\" / \"agent memory\""
+   },
+   "inputs": [
+    "interview / memory entry / query"
+   ],
+   "outputs": [
+    "vault ZIP / context pack / records"
+   ],
+   "dependencies": [
+    "ai-brain",
+    "capability-registry",
+    "databases-hub"
+   ],
+   "test": "tests/test-brain-wave2-1228.js",
+   "version": "2026-12-28",
+   "provenance": "Justin order 2026-12-28 00:43 EST videos + like research"
+  },
+  {
+   "id": "database-unified-agent-memory",
+   "name": "Unified Agent Memory Database + AI",
+   "category": "AI",
+   "description": "Own database + DB AI + original/2.0 + separate phone app",
+   "status": "live",
+   "runtime": "static",
+   "upgrade": "Non-static cloud/backend spec-ready, NOT deployed; static runs now on Pages.",
+   "invocation": {
+    "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/databases/database.html?db=unified-agent-memory",
+    "route": "Solver: \"vault\" / \"shared brain\" / \"agent memory\""
+   },
+   "inputs": [
+    "interview / memory entry / query"
+   ],
+   "outputs": [
+    "vault ZIP / context pack / records"
+   ],
+   "dependencies": [
+    "ai-brain",
+    "capability-registry",
+    "databases-hub"
+   ],
+   "test": "tests/test-brain-wave2-1228.js",
+   "version": "2026-12-28",
+   "provenance": "Justin order 2026-12-28 00:43 EST videos + like research"
+  },
+  {
+   "id": "database-brain-research-library",
+   "name": "Brain Research Library Database + AI",
+   "category": "AI",
+   "description": "Own database + DB AI + original/2.0 + separate phone app",
+   "status": "live",
+   "runtime": "static",
+   "upgrade": "Non-static cloud/backend spec-ready, NOT deployed; static runs now on Pages.",
+   "invocation": {
+    "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/databases/database.html?db=brain-research-library",
+    "route": "Solver: \"vault\" / \"shared brain\" / \"agent memory\""
+   },
+   "inputs": [
+    "interview / memory entry / query"
+   ],
+   "outputs": [
+    "vault ZIP / context pack / records"
+   ],
+   "dependencies": [
+    "ai-brain",
+    "capability-registry",
+    "databases-hub"
+   ],
+   "test": "tests/test-brain-wave2-1228.js",
+   "version": "2026-12-28",
+   "provenance": "Justin order 2026-12-28 00:43 EST videos + like research"
   }
  ]
 }

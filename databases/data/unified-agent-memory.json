@@ -1,0 +1,96 @@
+{
+ "name": "Unified Agent Memory Database",
+ "records": [
+  {
+   "id": "RESEARCH-S1",
+   "title": "Shared memory vault: read before guessing, write what outlives the session",
+   "category": "Brain wave 2",
+   "summary": "Plain-markdown vault, AGENTS.md rules every agent follows, hot/index/log files, nightly journal with evidence, human reads/edits in a notes app. Made: Compiled into Brain wave 2 vault/memory/connectors/pricing (original implementation)",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/brain/"
+  },
+  {
+   "id": "RESEARCH-S2",
+   "title": "One rulebook + portable skills + one memory place",
+   "category": "Brain wave 2",
+   "summary": "AGENTS.md read by all agents, per-tool pointer files, inbox/daily/projects/system folders, pause checkpoints, secret scan before push, private repo only. Made: Compiled into Brain wave 2 vault/memory/connectors/pricing (original implementation)",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/brain/"
+  },
+  {
+   "id": "RESEARCH-S3",
+   "title": "Agent memory vault: human-gated principles",
+   "category": "Brain wave 2",
+   "summary": "Rules folder human-only, agents propose graduations; one folder per project with memory + feedback; sources and maps separated. Made: Compiled into Brain wave 2 vault/memory/connectors/pricing (original implementation)",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/brain/"
+  },
+  {
+   "id": "RESEARCH-S4",
+   "title": "Plain markdown as single source of truth",
+   "category": "Brain wave 2",
+   "summary": "Vault over harness storage: markdown is readable, searchable, parseable by any model, version-controlled; working-context handoff checkpoint. Made: Compiled into Brain wave 2 vault/memory/connectors/pricing (original implementation)",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/brain/"
+  },
+  {
+   "id": "RESEARCH-S5",
+   "title": "Connect AI to a notes vault: MCP, plugins, skills",
+   "category": "Brain wave 2",
+   "summary": "Three routes: MCP server (filesystem or local REST), editor plugins, agent skills; two-phase remember/commit memory protocol. Made: Compiled into Brain wave 2 vault/memory/connectors/pricing (original implementation)",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/brain/"
+  },
+  {
+   "id": "RECIPE-1",
+   "title": "Morning brief",
+   "category": "Brain wave 2",
+   "summary": "Read hot.md + yesterday journal + project state; produce today's priorities. Made: Context pack generator does this shape on-device.",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/brain/"
+  },
+  {
+   "id": "RECIPE-2",
+   "title": "End-of-day checkpoint",
+   "category": "Brain wave 2",
+   "summary": "Empty inbox, write state.md next step, append log, commit private repo. Made: Vault templates + log pattern live.",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/brain/"
+  },
+  {
+   "id": "RECIPE-3",
+   "title": "Interview seeding",
+   "category": "Brain wave 2",
+   "summary": "AI interviews owner, fills who/preferences/projects seed notes. Made: Interview builder on this page generates the filled vault.",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/brain/"
+  },
+  {
+   "id": "RECIPE-4",
+   "title": "Decision capture",
+   "category": "Brain wave 2",
+   "summary": "Every decision: date, choice, why, evidence \u2014 in project decisions.md. Made: Template in generated vault.",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/brain/"
+  },
+  {
+   "id": "RECIPE-5",
+   "title": "Research filing",
+   "category": "Brain wave 2",
+   "summary": "Clip source to raw/, write source note, link into wiki/graph. Made: Research library on this page is the worked example.",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/brain/"
+  },
+  {
+   "id": "RECIPE-6",
+   "title": "Pick-up-where-left-off",
+   "category": "Brain wave 2",
+   "summary": "New tool reads AGENTS.md + state.md + context pack before acting. Made: Context pack copy/download live.",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/brain/"
+  },
+  {
+   "id": "RECIPE-7",
+   "title": "Weekly brain update",
+   "category": "Brain wave 2",
+   "summary": "Refresh graph/counts/activity with new stuff made; name gaps. Made: Brain weekly update Mondays (cron) + brain-data.json.",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/brain/"
+  },
+  {
+   "id": "RECIPE-8",
+   "title": "Secret-scan gate",
+   "category": "Brain wave 2",
+   "summary": "Scan vault for keys/tokens before any push; fail closed. Made: Rule in AGENTS.md + sync guide; never store credentials in vault.",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/brain/"
+  }
+ ]
+}

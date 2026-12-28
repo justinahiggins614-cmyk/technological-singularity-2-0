@@ -1,0 +1,392 @@
+{
+ "name": "AI Brain Research Library",
+ "author": "Anonymous of Peace",
+ "free": true,
+ "updated": "2026-12-28",
+ "honest": "Public patterns compiled in original wording with sources; no copied content/branding/promo. Hosted memory/MCP/API NOT deployed; on-device demo + spec live.",
+ "records": [
+  {
+   "id": "RESEARCH-V1",
+   "title": "OAuth sign-in vs API pricing switch for agents",
+   "pattern": "Subscription sign-in (OAuth) caps usage in a plan; API keys bill per token and suit automation. Switching changes cost shape, not just price.",
+   "made": "Pricing/auth calculator + records in Brain wave 2",
+   "status": "live",
+   "source": "https://youtube.com/shorts/ivUxsDkrNn0",
+   "kind": "video"
+  },
+  {
+   "id": "RESEARCH-V2",
+   "title": "One AI brain for every chat tool",
+   "pattern": "Tools do not share memory; a vendor-agnostic markdown vault is the shared brain any tool reads, built by interview, synced by Git.",
+   "made": "Shared Brain Vault interview builder + ZIP in Brain wave 2",
+   "status": "live",
+   "source": "https://youtu.be/LqkglPK9SUE",
+   "kind": "video"
+  },
+  {
+   "id": "RESEARCH-V3",
+   "title": "Claude + Obsidian second brain",
+   "pattern": "Personalized AI memory in notes, task automation, generated code/artifacts, connectors and plugins integrated with the vault.",
+   "made": "Connectors/plugins/artifacts registry + recipes in Brain wave 2",
+   "status": "live",
+   "source": "https://youtube.com/shorts/06QicSg8dQk",
+   "kind": "video"
+  },
+  {
+   "id": "RESEARCH-V4",
+   "title": "Unified local memory all agents share",
+   "pattern": "One local memory store every agent pulls from and stores to, reachable remotely, instead of per-tool silos.",
+   "made": "Unified Agent Memory demo + API spec + context packs in Brain wave 2",
+   "status": "live",
+   "source": "https://youtube.com/shorts/eeJcKl72qoQ",
+   "kind": "video"
+  },
+  {
+   "id": "RESEARCH-V5",
+   "title": "Stop re-explaining projects",
+   "pattern": "Connected ideas/projects/learning knowledge base; the agent pulls relevant notes and picks up where work left off.",
+   "made": "Relevance retrieval + context pack generator in Brain wave 2",
+   "status": "live",
+   "source": "https://youtube.com/shorts/M6Bu9zED9EE",
+   "kind": "video"
+  },
+  {
+   "id": "RESEARCH-S1",
+   "title": "Shared memory vault: read before guessing, write what outlives the session",
+   "pattern": "Plain-markdown vault, AGENTS.md rules every agent follows, hot/index/log files, nightly journal with evidence, human reads/edits in a notes app.",
+   "made": "Compiled into Brain wave 2 vault/memory/connectors/pricing (original implementation)",
+   "status": "live",
+   "source": "https://github.com/tdotlab/wake",
+   "kind": "public-research"
+  },
+  {
+   "id": "RESEARCH-S2",
+   "title": "One rulebook + portable skills + one memory place",
+   "pattern": "AGENTS.md read by all agents, per-tool pointer files, inbox/daily/projects/system folders, pause checkpoints, secret scan before push, private repo only.",
+   "made": "Compiled into Brain wave 2 vault/memory/connectors/pricing (original implementation)",
+   "status": "live",
+   "source": "https://www.obsidianvaulthub.com/r/sschemel/second-brain-starter",
+   "kind": "public-research"
+  },
+  {
+   "id": "RESEARCH-S3",
+   "title": "Agent memory vault: human-gated principles",
+   "pattern": "Rules folder human-only, agents propose graduations; one folder per project with memory + feedback; sources and maps separated.",
+   "made": "Compiled into Brain wave 2 vault/memory/connectors/pricing (original implementation)",
+   "status": "live",
+   "source": "https://github.com/cindyxu1030/agent-memory-vault",
+   "kind": "public-research"
+  },
+  {
+   "id": "RESEARCH-S4",
+   "title": "Plain markdown as single source of truth",
+   "pattern": "Vault over harness storage: markdown is readable, searchable, parseable by any model, version-controlled; working-context handoff checkpoint.",
+   "made": "Compiled into Brain wave 2 vault/memory/connectors/pricing (original implementation)",
+   "status": "live",
+   "source": "https://www.stratenschemel.com/writing/how-to-build-your-own-ai-second-brain",
+   "kind": "public-research"
+  },
+  {
+   "id": "RESEARCH-S5",
+   "title": "Connect AI to a notes vault: MCP, plugins, skills",
+   "pattern": "Three routes: MCP server (filesystem or local REST), editor plugins, agent skills; two-phase remember/commit memory protocol.",
+   "made": "Compiled into Brain wave 2 vault/memory/connectors/pricing (original implementation)",
+   "status": "live",
+   "source": "https://softhints.com/how-to-connect-claude-code-to-my-obsidian-vault-the-complete-guide/",
+   "kind": "public-research"
+  },
+  {
+   "id": "RESEARCH-S6",
+   "title": "Local embeddings + one MCP door for every agent",
+   "pattern": "Notes embedded locally, small MCP server serves semantic search to every agent, no API keys, nothing leaves the machine; vault as superset folder.",
+   "made": "Compiled into Brain wave 2 vault/memory/connectors/pricing (original implementation)",
+   "status": "live",
+   "source": "https://www.simonchapman.tech/articles/obsidian-second-brain-for-ai-agents/",
+   "kind": "public-research"
+  },
+  {
+   "id": "RESEARCH-S7",
+   "title": "Vault + memory MCP: eyes and mind",
+   "pattern": "Vault connector reads/writes notes; memory server persists preferences/structure across sessions; seed memory first.",
+   "made": "Compiled into Brain wave 2 vault/memory/connectors/pricing (original implementation)",
+   "status": "live",
+   "source": "https://medium.com/@koter.artur/i-gave-my-obsidian-second-brain-a-brain-claudes-brain-heres-how-e62d9ac0be80",
+   "kind": "public-research"
+  },
+  {
+   "id": "RESEARCH-S8",
+   "title": "Portable second brain: markdown + Git + universal MCP",
+   "pattern": "Zero databases/Docker/lock-in; brief/recall with verified claim bands, honest out-of-scope rejection, thin host plugins, phone access via private network + OAuth.",
+   "made": "Compiled into Brain wave 2 vault/memory/connectors/pricing (original implementation)",
+   "status": "live",
+   "source": "https://github.com/EduardoMoraga/edu",
+   "kind": "public-research"
+  },
+  {
+   "id": "RESEARCH-S9",
+   "title": "Seat vs API pricing: break-even math",
+   "pattern": "Seat = fixed monthly allowance; API = per-token. Monthly API cost sums token types; break-even = seat price / daily API cost; automation belongs on API keys.",
+   "made": "Compiled into Brain wave 2 vault/memory/connectors/pricing (original implementation)",
+   "status": "live",
+   "source": "https://www.aionas.ai/glossary/seat-vs-api-pricing/",
+   "kind": "public-research"
+  },
+  {
+   "id": "RESEARCH-S10",
+   "title": "Subscription vs API billing: three numbers",
+   "pattern": "Break-even volume, output/reasoning multiplier, cache/batch discounts; cache reads 5-10% of input, batch about half price.",
+   "made": "Compiled into Brain wave 2 vault/memory/connectors/pricing (original implementation)",
+   "status": "live",
+   "source": "https://aithauma.com/blog/en-US/ai-subscription-vs-api-billing",
+   "kind": "public-research"
+  },
+  {
+   "id": "RESEARCH-S11",
+   "title": "Blended cost: cache, output asymmetry, pool vs turn-cap",
+   "pattern": "Raw input price misleads: output costs more, cache writes carry premium, gateway fees add up, seats split into turn-caps vs credit pools.",
+   "made": "Compiled into Brain wave 2 vault/memory/connectors/pricing (original implementation)",
+   "status": "live",
+   "source": "https://dev.to/usoftglobal/llm-api-token-pricing-vs-flat-rate-ai-coding-plans-2026-modeling-true-blended-cost-cache-hits-345h",
+   "kind": "public-research"
+  },
+  {
+   "id": "RESEARCH-S12",
+   "title": "Subscription token vs API key precedence",
+   "pattern": "Sign-in subscription counts against plan limits; an API key present in the environment can switch billing to per-token \u2014 know which credential wins.",
+   "made": "Compiled into Brain wave 2 vault/memory/connectors/pricing (original implementation)",
+   "status": "live",
+   "source": "https://byoklist.com/guides/claude-code-api-key",
+   "kind": "public-research"
+  }
+ ],
+ "connectors": [
+  {
+   "id": "CONN-1",
+   "title": "Filesystem connector (vault folder)",
+   "pattern": "AI reads/writes the markdown vault directly; zero conversion.",
+   "made": "Vault ZIP + AGENTS.md rulebook live; any file-reading AI connects by folder.",
+   "status": "live",
+   "source": "https://softhints.com/how-to-connect-claude-code-to-my-obsidian-vault-the-complete-guide/"
+  },
+  {
+   "id": "CONN-2",
+   "title": "MCP server connector",
+   "pattern": "Structured tool API over the vault: search, read, create, edit notes locally.",
+   "made": "API spec in vault System/memory-api.md + in-page demo; hosted MCP NOT deployed.",
+   "status": "spec",
+   "source": "https://www.simonchapman.tech/articles/obsidian-second-brain-for-ai-agents/"
+  },
+  {
+   "id": "CONN-3",
+   "title": "Local REST connector",
+   "pattern": "Notes app exposes a local API while running; agents call it on the same machine.",
+   "made": "Pattern recorded; needs owner machine + app running, not a Pages feature.",
+   "status": "spec",
+   "source": "https://medium.com/@koter.artur/i-gave-my-obsidian-second-brain-a-brain-claudes-brain-heres-how-e62d9ac0be80"
+  },
+  {
+   "id": "CONN-4",
+   "title": "Semantic search plugin (local embeddings)",
+   "pattern": "Notes embedded on-device; meaning search over the whole vault, no cloud.",
+   "made": "Knowledge graph + relevance retrieval live in Brain; embedding index is a local-machine upgrade.",
+   "status": "live-labeled",
+   "source": "https://www.simonchapman.tech/articles/obsidian-second-brain-for-ai-agents/"
+  },
+  {
+   "id": "CONN-5",
+   "title": "Graph view plugin",
+   "pattern": "Visual node/edge map of connected notes for the human.",
+   "made": "Brain knowledge graph + wave-2 graph live, made of real data.",
+   "status": "live",
+   "source": ""
+  },
+  {
+   "id": "CONN-6",
+   "title": "Git sync connector",
+   "pattern": "Private repo syncs vault across devices/tools with history.",
+   "made": "GitHub sync guide inside every generated vault; secret scan before push.",
+   "status": "live",
+   "source": "https://www.obsidianvaulthub.com/r/sschemel/second-brain-starter"
+  },
+  {
+   "id": "CONN-7",
+   "title": "Artifact maker",
+   "pattern": "Generated code/pages/apps saved back into the vault as artifacts.",
+   "made": "Maker route: https://justinahiggins614-cmyk.github.io/signature-anything-maker-2-0/ + Solver artifact ZIPs.",
+   "status": "live",
+   "source": ""
+  },
+  {
+   "id": "CONN-8",
+   "title": "Code generation route",
+   "pattern": "Agent writes code with vault context: rules, state, decisions loaded first.",
+   "made": "Solver build lane + context pack generator live; hosted coding runtime not deployed.",
+   "status": "live-labeled",
+   "source": ""
+  },
+  {
+   "id": "CONN-9",
+   "title": "Journal / nightly review",
+   "pattern": "Day's work summarized into a dated note with evidence quotes.",
+   "made": "Journal template in vault + learning log on Brain page.",
+   "status": "live",
+   "source": "https://github.com/tdotlab/wake"
+  },
+  {
+   "id": "CONN-10",
+   "title": "Web clipper / inbox capture",
+   "pattern": "Outside material lands in inbox/raw untouched, then a source note is written.",
+   "made": "Research library records pattern; inbox folder in generated vault.",
+   "status": "live",
+   "source": "https://github.com/tdotlab/wake"
+  },
+  {
+   "id": "CONN-11",
+   "title": "Skills folder (portable workflows)",
+   "pattern": "One skills folder every agent runs; symlinks/pointers per tool.",
+   "made": "Skills store in Maker; vault AGENTS.md points tools at shared rules.",
+   "status": "live",
+   "source": "https://www.obsidianvaulthub.com/r/sschemel/second-brain-starter"
+  },
+  {
+   "id": "CONN-12",
+   "title": "Remote tap-in (private network + OAuth)",
+   "pattern": "Reach the same memory from phone/other machines over a private network.",
+   "made": "Spec recorded; hosted/remote memory NOT deployed, never expose vault publicly.",
+   "status": "spec",
+   "source": "https://github.com/EduardoMoraga/edu"
+  }
+ ],
+ "recipes": [
+  {
+   "id": "RECIPE-1",
+   "title": "Morning brief",
+   "pattern": "Read hot.md + yesterday journal + project state; produce today's priorities.",
+   "made": "Context pack generator does this shape on-device.",
+   "status": "live",
+   "source": ""
+  },
+  {
+   "id": "RECIPE-2",
+   "title": "End-of-day checkpoint",
+   "pattern": "Empty inbox, write state.md next step, append log, commit private repo.",
+   "made": "Vault templates + log pattern live.",
+   "status": "live",
+   "source": ""
+  },
+  {
+   "id": "RECIPE-3",
+   "title": "Interview seeding",
+   "pattern": "AI interviews owner, fills who/preferences/projects seed notes.",
+   "made": "Interview builder on this page generates the filled vault.",
+   "status": "live",
+   "source": ""
+  },
+  {
+   "id": "RECIPE-4",
+   "title": "Decision capture",
+   "pattern": "Every decision: date, choice, why, evidence \u2014 in project decisions.md.",
+   "made": "Template in generated vault.",
+   "status": "live",
+   "source": ""
+  },
+  {
+   "id": "RECIPE-5",
+   "title": "Research filing",
+   "pattern": "Clip source to raw/, write source note, link into wiki/graph.",
+   "made": "Research library on this page is the worked example.",
+   "status": "live",
+   "source": ""
+  },
+  {
+   "id": "RECIPE-6",
+   "title": "Pick-up-where-left-off",
+   "pattern": "New tool reads AGENTS.md + state.md + context pack before acting.",
+   "made": "Context pack copy/download live.",
+   "status": "live",
+   "source": ""
+  },
+  {
+   "id": "RECIPE-7",
+   "title": "Weekly brain update",
+   "pattern": "Refresh graph/counts/activity with new stuff made; name gaps.",
+   "made": "Brain weekly update Mondays (cron) + brain-data.json.",
+   "status": "live",
+   "source": ""
+  },
+  {
+   "id": "RECIPE-8",
+   "title": "Secret-scan gate",
+   "pattern": "Scan vault for keys/tokens before any push; fail closed.",
+   "made": "Rule in AGENTS.md + sync guide; never store credentials in vault.",
+   "status": "live",
+   "source": ""
+  }
+ ],
+ "pricing": [
+  {
+   "id": "PRICE-1",
+   "title": "OAuth subscription seat",
+   "pattern": "Fixed monthly fee, capped allowance, sign-in identity; interactive use; rolling limits.",
+   "made": "Calculator compares seat vs API with your numbers.",
+   "status": "live",
+   "source": "https://www.aionas.ai/glossary/seat-vs-api-pricing/"
+  },
+  {
+   "id": "PRICE-2",
+   "title": "API pay-per-token",
+   "pattern": "Input/output/cache token rates per million; no seat cap; suits automation/CI.",
+   "made": "Calculator: per-task + monthly + break-even tasks/day.",
+   "status": "live",
+   "source": "https://aithauma.com/blog/en-US/ai-subscription-vs-api-billing"
+  },
+  {
+   "id": "PRICE-3",
+   "title": "Output/reasoning multiplier",
+   "pattern": "Output and thinking tokens commonly cost several times input; long answers dominate bills.",
+   "made": "Calculator separates in/out tokens and rates.",
+   "status": "live",
+   "source": "https://dev.to/usoftglobal/llm-api-token-pricing-vs-flat-rate-ai-coding-plans-2026-modeling-true-blended-cost-cache-hits-345h"
+  },
+  {
+   "id": "PRICE-4",
+   "title": "Prompt cache",
+   "pattern": "Repeated context read from cache at a small fraction of input price; writes may carry a premium.",
+   "made": "Cache-hit slider in calculator (10% read assumption, labeled).",
+   "status": "live",
+   "source": "https://aithauma.com/blog/en-US/ai-subscription-vs-api-billing"
+  },
+  {
+   "id": "PRICE-5",
+   "title": "Batch discount",
+   "pattern": "Non-urgent bulk work via batch endpoints commonly about half price.",
+   "made": "Recorded pattern; apply to nightly journal/research jobs.",
+   "status": "live",
+   "source": "https://aithauma.com/blog/en-US/ai-subscription-vs-api-billing"
+  },
+  {
+   "id": "PRICE-6",
+   "title": "Credential precedence trap",
+   "pattern": "An API key in the environment can override subscription sign-in and bill per token.",
+   "made": "Check which credential your tool uses before heavy runs; no keys in chat/vault.",
+   "status": "live",
+   "source": "https://byoklist.com/guides/claude-code-api-key"
+  },
+  {
+   "id": "PRICE-7",
+   "title": "Turn-cap vs credit-pool seats",
+   "pattern": "Some seats cap turns/windows; others convert fee to expiring API credits \u2014 different economics.",
+   "made": "Compare pool value vs your API monthly estimate.",
+   "status": "live",
+   "source": "https://dev.to/usoftglobal/llm-api-token-pricing-vs-flat-rate-ai-coding-plans-2026-modeling-true-blended-cost-cache-hits-345h"
+  },
+  {
+   "id": "PRICE-8",
+   "title": "Gateway/top-up fees",
+   "pattern": "Aggregators may add percentage fees on credits; same model, different route, different bill.",
+   "made": "Recorded; calculator uses your effective rates.",
+   "status": "live",
+   "source": "https://dev.to/usoftglobal/llm-api-token-pricing-vs-flat-rate-ai-coding-plans-2026-modeling-true-blended-cost-cache-hits-345h"
+  }
+ ]
+}
