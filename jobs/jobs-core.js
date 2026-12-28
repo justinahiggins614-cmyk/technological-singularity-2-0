@@ -1100,6 +1100,112 @@
       noticedDate:iso(noticed), evidence:evidence, evidenceDone:evidenceDone,
       flags:flags, text:L.join('\n') };
   }
+  /* Hourly 2026-12-28 16:12: problem-resolution packet. Aftercare
+     (11:12, live 15:12) ends at gathering a claim packet; this closes
+     the next stage when a problem is refused, ignored or unresolved:
+     an ordered evidence timeline, amount at stake, evidence score,
+     a copy-ready written message built only from user entries, and a
+     generic escalation ladder. User facts/dates/amounts only,
+     on-device; nothing is sent or filed here, this is not legal
+     advice, and any deadline or agency must be verified with the
+     official source — no deadline, law or outcome is invented. */
+  var RESOLUTION_STAGES=['not-contacted','waiting-response','no-response','refused','partial-offer','agency-or-third-party'];
+  function resolveProblem(job, input){
+    input=input||{};
+    function iso(d){ return d?d.toISOString().slice(0,10):null; }
+    var issue=clip(input.issue,500);
+    var otherParty=clip(input.otherParty,120);
+    var desired=clip(input.desiredOutcome,300);
+    var stage=RESOLUTION_STAGES.indexOf(input.stage)>=0?input.stage:'not-contacted';
+    var paid=qnum(input.amountPaid);
+    var claimed=qnum(input.amountClaimed);
+    var atStake=num(claimed>0?claimed:paid);
+    var today=isoDate(input.today);
+    var deadline=isoDate(input.deadlineDate);
+    var deadlineDays=(deadline&&today)?Math.round((deadline-today)/86400000):null;
+    var events=(Array.isArray(input.events)?input.events:[]).slice(0,12)
+      .map(function(e){ e=e||{}; return { date:isoDate(e.date), label:clip(e.label,200) }; })
+      .filter(function(e){ return e.date||e.label; })
+      .sort(function(a,b){ if(!a.date) return 1; if(!b.date) return -1; return a.date-b.date; });
+    var dated=events.filter(function(e){ return e.date; });
+    var firstEvent=dated.length?dated[0].date:null;
+    var lastEvent=dated.length?dated[dated.length-1].date:null;
+    var daysOpen=(firstEvent&&today)?Math.round((today-firstEvent)/86400000):null;
+    var daysSinceLast=(lastEvent&&today)?Math.round((today-lastEvent)/86400000):null;
+    var ev=input.evidence||{};
+    var evidence={ photos:!!ev.photos, receipts:!!ev.receipts,
+      contract:!!ev.contract, messages:!!ev.messages,
+      warrantyPaper:!!ev.warrantyPaper, inspection:!!ev.inspection };
+    var evidenceDone=Object.keys(evidence).filter(function(k){return evidence[k];}).length;
+    var written=!!input.writtenContact;
+    var flags=[];
+    if(!issue) flags.push('no issue written yet — one plain sentence: what is wrong, since when');
+    if(!desired) flags.push('no desired outcome written — repair, redo, refund or other; a clear ask gets answered faster');
+    if(!events.length) flags.push('no timeline events entered — dates in order are the backbone of any complaint');
+    if(events.some(function(e){ return !e.date; })) flags.push('some timeline events have no date — add dates; undated claims are easy to dispute');
+    if(!written&&stage!=='not-contacted') flags.push('contact so far is not in writing — put it in writing (email/letter) and keep a copy; phone calls are hard to prove');
+    if(stage==='no-response'&&daysSinceLast!=null&&daysSinceLast>=14)
+      flags.push('no response for '+daysSinceLast+' days since your last dated event — a written follow-up with a reply-by date is the usual next step');
+    if(stage==='refused') flags.push('refused — ask for the refusal and reason in writing, then work the escalation ladder below one rung at a time');
+    if(deadlineDays!=null&&deadlineDays<0) flags.push('your entered deadline passed '+(-deadlineDays)+' days ago ('+iso(deadline)+') — verify what that deadline controls with the official source; it is not verified here');
+    if(deadlineDays!=null&&deadlineDays>=0&&deadlineDays<=14) flags.push('your entered deadline is in '+deadlineDays+' days ('+iso(deadline)+') — verify it officially and act before it; not verified here');
+    if(evidenceDone<6) flags.push('evidence '+evidenceDone+'/6 — gather the missing items below; originals stay with you, send copies');
+    if(atStake<=0) flags.push('no amount entered — add what you paid / are claiming so the packet states the stakes');
+    var draft=['Hello'+(otherParty?' '+otherParty:'')+',','',
+      'I am writing about: '+(issue||'[describe the problem in one sentence]'),
+      dated.length?('Timeline: '+dated.map(function(e){
+        return iso(e.date)+(e.label?' — '+e.label:''); }).join('; ')+'.'):'Timeline: [dates in order].',
+      atStake>0?('Amount involved: '+money(atStake)+'.'):'Amount involved: [what you paid / are claiming].',
+      'What I am asking for: '+(desired||'[repair / redo / refund / other]')+'.',
+      'Please reply in writing'+(deadline?' by '+iso(deadline):' with a date')+
+        ' saying whether you will do this, and if not, why not.',
+      'I have kept copies of my records and can share them. Thank you.'];
+    var L=[job.title+' — PROBLEM-RESOLUTION PACKET (your facts, built on this device)',
+      'Free to use. No fake employees. Nothing sent or filed here — you send it.',
+      'Only facts, dates and amounts you entered are used. This is not legal',
+      'advice and no deadline, law or outcome is promised; verify any deadline',
+      'or agency with the official source.','',
+      'ISSUE: '+(issue||'not written yet'),
+      'OTHER PARTY (as you entered it): '+(otherParty||'not entered'),
+      'STAGE: '+stage,
+      'DESIRED OUTCOME: '+(desired||'not written yet'),
+      'AMOUNT PAID: '+money(paid)+' · AMOUNT CLAIMED: '+money(claimed)+
+        ' · AT STAKE: '+money(atStake),
+      'OPEN: '+(daysOpen==null?'enter dated events + today':daysOpen+' days since first dated event')+
+        (daysSinceLast==null?'':' · '+daysSinceLast+' days since last dated event'),
+      'YOUR ENTERED DEADLINE: '+(iso(deadline)||'none entered')+
+        (deadlineDays==null?'':' ('+(deadlineDays>=0?deadlineDays+' days left':'passed '+(-deadlineDays)+' days ago')+'; verify officially)'),'',
+      'TIMELINE (in date order)'];
+    if(events.length) events.forEach(function(e){
+      L.push('  '+(iso(e.date)||'no date')+' · '+(e.label||'(no label)')); });
+    else L.push('  none entered yet — add: hired/paid, problem noticed, each contact, each reply');
+    L.push('','EVIDENCE ('+evidenceDone+'/6 — originals stay with you, send copies)',
+      '  ['+(evidence.photos?'x':' ')+'] Photos/video of the problem (dated if possible)',
+      '  ['+(evidence.receipts?'x':' ')+'] Receipts / proof of payment',
+      '  ['+(evidence.contract?'x':' ')+'] Signed contract / scope / written quote',
+      '  ['+(evidence.messages?'x':' ')+'] Messages/emails with the other party',
+      '  ['+(evidence.warrantyPaper?'x':' ')+'] Warranty paper',
+      '  ['+(evidence.inspection?'x':' ')+'] Independent inspection / second opinion in writing',
+      '','COPY-READY MESSAGE (edit before sending; send it yourself)','');
+    draft.forEach(function(d){ L.push('  '+d); });
+    L.push('','ESCALATION LADDER (one rung at a time, keep copies of everything)',
+      '  1. Written ask to the other party with a reply-by date (draft above)',
+      '  2. Manufacturer / warrantor, if a product or warranty is involved',
+      '  3. Licensing board or consumer-protection office — verify the right',
+      '     office and its rules with the official source before filing',
+      '  4. Mediation, if offered where you live',
+      '  5. Court options are legal questions — get legal advice; none is given here','');
+    if(flags.length){ L.push('FLAGS'); flags.forEach(function(f){ L.push('  ! '+f); }); L.push(''); }
+    L.push('Safety: danger now = emergency services first. Licensed/permitted work = licensed pro.',
+      'By Anonymous of Peace.');
+    return { issue:issue, otherParty:otherParty, desiredOutcome:desired,
+      stage:stage, amountPaid:paid, amountClaimed:claimed, atStake:atStake,
+      events:events.map(function(e){ return { date:iso(e.date), label:e.label }; }),
+      daysOpen:daysOpen, daysSinceLast:daysSinceLast,
+      deadlineDate:iso(deadline), deadlineDays:deadlineDays,
+      evidence:evidence, evidenceDone:evidenceDone, writtenContact:written,
+      draft:draft.join('\n'), flags:flags, text:L.join('\n') };
+  }
   var api = { expand: expand, byId: byId, search: search, CALCS: CALCS, calc: calc, money: money,
     hashId: hashId, checklist: checklist, orgPlan: orgPlan, specSheet: specSheet, makeNeed: makeNeed,
     serviceFor: serviceFor, safetyFor: safetyFor, symptomsFor: symptomsFor, guidedFix: guidedFix,
@@ -1111,7 +1217,8 @@
     CASE_STATUSES: CASE_STATUSES, caseRecord: caseRecord, validateCase: validateCase, caseText: caseText,
     importCase: importCase, importCases: importCases, handoffPacket: handoffPacket,
     normalizeQuote: normalizeQuote, compareQuotes: compareQuotes, trackJob: trackJob,
-    planAftercare: planAftercare };
+    planAftercare: planAftercare, resolveProblem: resolveProblem,
+    RESOLUTION_STAGES: RESOLUTION_STAGES };
   g.JobsCore = api;
   if (typeof module !== 'undefined' && module.exports) module.exports = api;
 })(typeof window !== 'undefined' ? window : globalThis);

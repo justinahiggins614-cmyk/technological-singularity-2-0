@@ -142,6 +142,29 @@ job.tasks.map(function(t){return '<li>'+esc(t)+'</li>';}).join('')+'</ul>'+
 '<button id="aftDownload" class="alt" type="button" disabled>Download aftercare plan (.txt)</button>'+
 '<button id="aftCopy" class="alt" type="button" disabled>Copy plan</button></p>'+
 '<pre id="aftOut" hidden aria-live="polite"></pre></section>'+
+'<section class="card" aria-label="Problem-resolution packet"><h2>Problem unresolved? Resolution packet</h2>'+
+'<p class="muted">Give: the issue, who it is with, a dated timeline, amounts and evidence you have. Get: an ordered packet, evidence score, a copy-ready written message and an escalation ladder. Your facts only, on this device; nothing is sent or filed here and this is not legal advice — verify any deadline or agency officially.</p>'+
+'<label>Issue<input id="resIssue" placeholder="e.g. Leak returned, repair refused"></label>'+
+'<label>Other party (company/person, as you know it)<input id="resParty" placeholder="e.g. ABC Plumbing"></label>'+
+'<label>Desired outcome<input id="resDesired" placeholder="e.g. Repair under warranty or refund"></label>'+
+'<label>Stage<select id="resStage">'+
+[['not-contacted','Not contacted yet'],['waiting-response','Waiting for response'],['no-response','No response'],['refused','Refused'],['partial-offer','Partial offer made'],['agency-or-third-party','With agency / third party']]
+.map(function(v){return '<option value="'+v[0]+'">'+v[1]+'</option>';}).join('')+'</select></label>'+
+'<div class="calcgrid">'+
+'<label>Amount paid ($)<input id="resPaid" type="number" min="0" step="any" value="0"></label>'+
+'<label>Amount claimed ($)<input id="resClaimed" type="number" min="0" step="any" value="0"></label>'+
+'<label>Deadline you were given / set<input id="resDeadline" type="date"></label></div>'+
+[1,2,3,4].map(function(n){return '<div class="calcgrid">'+
+'<label>Timeline '+n+' date<input id="resEv'+n+'date" type="date"></label>'+
+'<label>Timeline '+n+' what happened<input id="resEv'+n+'label" placeholder="e.g. Paid deposit / leak noticed / called, no answer"></label></div>';}).join('')+
+'<label><input id="resWritten" type="checkbox" style="width:auto"> I have contacted them in writing (email/letter) and kept a copy</label><br>'+
+'<p class="muted">Evidence you have:</p>'+
+[['resEvPhotos','Photos/video'],['resEvReceipts','Receipts / proof of payment'],['resEvContract','Contract / written quote'],['resEvMessages','Messages/emails'],['resEvPaper','Warranty paper'],['resEvInspection','Independent inspection in writing']]
+.map(function(v){return '<label><input id="'+v[0]+'" type="checkbox" style="width:auto"> '+v[1]+'</label><br>';}).join('')+
+'<p><button id="resBtn" type="button">Build resolution packet</button>'+
+'<button id="resDownload" class="alt" type="button" disabled>Download packet (.txt)</button>'+
+'<button id="resCopy" class="alt" type="button" disabled>Copy packet</button></p>'+
+'<pre id="resOut" hidden aria-live="polite"></pre></section>'+
 '<section class="card"><h2>'+esc(calc.label)+'</h2><p class="muted">Real math, your numbers. Nothing is sent anywhere.</p>'+
 '<div class="calcgrid">'+calc.fields.map(function(f){return '<label>'+esc(f[1])+'<input data-k="'+f[0]+'" type="number" step="any" value="'+f[2]+'"></label>';}).join('')+'</div>'+
 '<p><button id="calcBtn" type="button">Calculate</button></p><div id="calcOut" aria-live="polite"></div></section>'+
@@ -338,6 +361,24 @@ document.getElementById('aftBtn').onclick=function(){
  document.getElementById('aftCopy').disabled=false;};
 document.getElementById('aftDownload').onclick=function(){if(lastAft)download(job.id+'-aftercare.txt',lastAft);};
 document.getElementById('aftCopy').onclick=function(){if(lastAft)copyText(lastAft);};
+var lastRes='';
+document.getElementById('resBtn').onclick=function(){
+ function v(id){return document.getElementById(id).value;}
+ function c(id){return document.getElementById(id).checked;}
+ lastRes=C.resolveProblem(job,{ issue:v('resIssue'), otherParty:v('resParty'),
+  desiredOutcome:v('resDesired'), stage:v('resStage'),
+  amountPaid:v('resPaid'), amountClaimed:v('resClaimed'),
+  deadlineDate:v('resDeadline'), today:new Date().toISOString().slice(0,10),
+  writtenContact:c('resWritten'),
+  events:[1,2,3,4].map(function(n){return {date:v('resEv'+n+'date'),label:v('resEv'+n+'label')};}),
+  evidence:{ photos:c('resEvPhotos'), receipts:c('resEvReceipts'),
+   contract:c('resEvContract'), messages:c('resEvMessages'),
+   warrantyPaper:c('resEvPaper'), inspection:c('resEvInspection') } }).text;
+ var o=document.getElementById('resOut');o.hidden=false;o.textContent=lastRes;
+ document.getElementById('resDownload').disabled=false;
+ document.getElementById('resCopy').disabled=false;};
+document.getElementById('resDownload').onclick=function(){if(lastRes)download(job.id+'-resolution-packet.txt',lastRes);};
+document.getElementById('resCopy').onclick=function(){if(lastRes)copyText(lastRes);};
 var lastSet=null;
 document.getElementById('setBtn').onclick=function(){lastSet=C.completeSet(D,job);
  var o=document.getElementById('setOut');o.hidden=false;o.textContent=lastSet.text;
