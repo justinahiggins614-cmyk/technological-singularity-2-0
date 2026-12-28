@@ -1,0 +1,38 @@
+<!DOCTYPE html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Lesson Archives Original — PC + Textbook Lessons | Singularity</title>
+<meta name="description" content="248 free lessons: PC lessons, textbook chapters, all subjects. Player, quiz, flashcards, paths, textbook maker.">
+<link rel="manifest" href="manifest-original.webmanifest"><link rel="icon" href="../favicon.svg">
+<style>
+:root{--bg:#04101f;--panel:rgba(13,38,66,.72);--line:rgba(56,189,248,.35);--tx:#eaf4ff;--mut:#9fc3e8;--gold:#d4af37;--blue:#38bdf8}
+*{box-sizing:border-box}body{margin:0;font-family:system-ui,sans-serif;background:radial-gradient(1000px 500px at 80% -10%,#0b3a66,transparent),radial-gradient(800px 400px at 0 110%,#3a2c05,transparent),var(--bg);color:var(--tx)}
+header,main{max-width:1100px;margin:auto;padding:20px}h1{font-size:clamp(30px,6vw,54px);margin:.2em 0;background:linear-gradient(90deg,#fff,var(--blue),var(--gold));-webkit-background-clip:text;background-clip:text;color:transparent}
+.glass{background:var(--panel);border:1px solid var(--line);border-radius:18px;padding:18px;backdrop-filter:blur(10px);margin:16px 0;box-shadow:0 18px 50px rgba(0,0,0,.35)}
+input,select,button{font:inherit;border-radius:10px;border:1px solid var(--line);background:#08233f;color:var(--tx);padding:10px 12px}
+button{cursor:pointer}button:hover{border-color:var(--gold)}.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(230px,1fr));gap:10px}
+.card{text-align:left;display:flex;flex-direction:column;gap:6px}.card span,.muted{color:var(--mut);font-size:.9em}
+.bar{height:8px;background:#0a2a4a;border-radius:99px;overflow:hidden}.bar i{display:block;height:100%;background:linear-gradient(90deg,var(--blue),var(--gold))}
+.path{margin:8px 0}.flash{border:1px dashed var(--gold);border-radius:14px;padding:22px;margin:10px 0;cursor:pointer;text-align:center;font-size:1.1em}
+a{color:var(--blue)}canvas{width:100%}@media print{header .noprint,#listwrap,#maker{display:none}body{background:#fff;color:#000}}
+@media(prefers-reduced-motion:reduce){*{scroll-behavior:auto!important;transition:none!important}}
+</style></head><body>
+<header><p><a href="../">← Singularity 2.0</a> · <a href="../brain/">AI Brain</a> · <a href="original.html">Original version</a> · <a href="../databases/database.html?db=lessons">Database + AI</a></p>
+<h1>Lesson Archives</h1><p id="counts">Loading lessons…</p>
+<p>Give → Get: pick a lesson, learn it with steps, quiz and flashcards, track progress on your device. PC lessons and textbook chapters included. Free to use. No payment needed. By Anonymous of Peace.</p>
+<p class="muted">Honest: original generated lessons, not accredited. Completion is a personal record, not a certificate. Safety-critical topics teach awareness and escalation.</p></header>
+<main>
+<section class="glass"><h2>Subjects at a glance</h2><canvas id="chart" height="130" aria-label="Lessons per subject chart"></canvas></section>
+<section class="glass" id="listwrap"><h2>Find a lesson</h2>
+<p><input id="q" type="search" placeholder="Search lessons…" aria-label="Search lessons">
+<select id="subject" aria-label="Subject"></select>
+<select id="type" aria-label="Type"><option>All</option><option>lesson</option><option>pc-lesson</option><option>textbook-chapter</option></select></p>
+<p id="showing" class="muted"></p><div id="list" class="grid"></div></section>
+<section class="glass" id="player"><h2>Lesson player</h2><p>Pick a lesson above. Steps, worked example, quiz, spaced-repetition flashcards, calculator/simulator and download live here.</p></section>
+<section class="glass"><h2>Curriculum paths</h2><div id="paths"></div></section>
+<section class="glass" id="maker"><h2>Lesson Maker + Textbook Maker</h2>
+<p>Fill whatever is missing: make a new lesson, or download a printable textbook (chapter → sections → examples → exercises → answers) for the selected subject.</p>
+<p><input id="mtitle" placeholder="New lesson title"> <input id="msubject" placeholder="Subject"> <button id="make">Make lesson .txt</button></p>
+<p><button id="book">Download textbook .txt</button> <button id="printbook">Print this page</button></p>
+<p class="muted">Coverage audit — covered: PC, Math, Science, Code, Language, History, Art, Music, Business, Health, Life Skills, Trades, AI, Signature System. Missing named: accredited degree curriculum, licensed-trade certification, languages beyond starter, advanced lab practicums, per-lesson researched depth (deepening weekly).</p></section>
+<section class="glass"><p><b>As always: original + 2.0</b> · <a href="./">2.0</a> · <a href="original.html">Original</a> · <a href="../databases/database.html?db=lessons">Database 2.0 + DB AI</a> · <a href="../databases/database-original.html?db=lessons">Database original</a> · separate phone app (install from browser menu) · networked into Singularity registry + checksum</p>
+<p class="muted"><a href="accessible.html">Accessible version</a> · <a href="accessible.txt">Plain text</a> · <a href="lessons.json">lessons.json</a></p></section>
+</main><script src="lessons.js"></script></body></html>

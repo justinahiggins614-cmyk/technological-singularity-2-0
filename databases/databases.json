@@ -768,6 +768,101 @@
      "boundless-upgrades"
     ]
    }
+  },
+  {
+   "id": "lessons",
+   "name": "Lesson Archives Database",
+   "website": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/lessons/",
+   "description": "248 lessons: PC, textbook chapters, all subjects; full rundown + Signature version each",
+   "records_file": "data/lessons.json",
+   "records_count": 248,
+   "explorer_2_0": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/databases/database.html?db=lessons",
+   "explorer_original": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/databases/database-original.html?db=lessons",
+   "ai": {
+    "name": "Lesson Archives Database AI",
+    "route": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/databases/database.html?db=lessons#ai",
+    "does": "Checks lesson records, pulls matches, reorganizes by subject/type, delivers answer + download. Local/static; cloud not deployed."
+   },
+   "phone_app": {
+    "name": "Lesson Archives Database",
+    "manifest": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/databases/manifest-lessons.webmanifest",
+    "manifest_original": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/databases/manifest-lessons-original.webmanifest",
+    "note": "Separate installable app identity; original and 2.0 separate."
+   },
+   "network": {
+    "registry_capability": "database-lessons",
+    "singularity_solver": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/",
+    "hub": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/databases/",
+    "works_with": [
+     "ai-brain",
+     "lesson-archives",
+     "pc-lessons",
+     "textbook-lessons"
+    ]
+   },
+   "status": "live",
+   "runtime": "static",
+   "upgrade": "Non-static API + cloud database AI spec-ready, NOT deployed."
+  },
+  {
+   "id": "cool-programs",
+   "name": "Cool Programs Database",
+   "website": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/software/cool.html",
+   "description": "220 cool programs/software/code, 24 live demos, Signature versions, full rundowns",
+   "records_file": "data/cool-programs.json",
+   "records_count": 220,
+   "explorer_2_0": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/databases/database.html?db=cool-programs",
+   "explorer_original": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/databases/database-original.html?db=cool-programs",
+   "ai": {
+    "name": "Cool Programs Database AI",
+    "route": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/databases/database.html?db=cool-programs#ai",
+    "does": "Checks this database records, pulls matches, reorganizes, delivers. Local/static; cloud not deployed."
+   },
+   "phone_app": {
+    "name": "Cool Programs Database",
+    "manifest": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/databases/manifest-cool-programs.webmanifest",
+    "manifest_original": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/databases/manifest-cool-programs-original.webmanifest"
+   },
+   "network": {
+    "registry_capability": "database-cool-programs",
+    "singularity_solver": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/",
+    "works_with": [
+     "capabilities",
+     "brain",
+     "software",
+     "technologies"
+    ]
+   }
+  },
+  {
+   "id": "future-grade-technology",
+   "name": "Future-Grade Technology Database",
+   "website": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/technologies/future.html",
+   "description": "220 future-grade technologies, civ levels, make-or-replacement, speculative labeled",
+   "records_file": "data/future-grade-technology.json",
+   "records_count": 220,
+   "explorer_2_0": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/databases/database.html?db=future-grade-technology",
+   "explorer_original": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/databases/database-original.html?db=future-grade-technology",
+   "ai": {
+    "name": "Future-Grade Technology Database AI",
+    "route": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/databases/database.html?db=future-grade-technology#ai",
+    "does": "Checks this database records, pulls matches, reorganizes, delivers. Local/static; cloud not deployed."
+   },
+   "phone_app": {
+    "name": "Future-Grade Technology Database",
+    "manifest": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/databases/manifest-future-grade-technology.webmanifest",
+    "manifest_original": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/databases/manifest-future-grade-technology-original.webmanifest"
+   },
+   "network": {
+    "registry_capability": "database-future-grade-technology",
+    "singularity_solver": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/",
+    "works_with": [
+     "capabilities",
+     "brain",
+     "software",
+     "technologies"
+    ]
+   }
   }
  ],
  "per_service": {

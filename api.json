@@ -108,9 +108,9 @@
  "wave1_updated": "2026-12-27",
  "databases_hub": {
   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/databases/",
-  "section_databases": 22,
+  "section_databases": 23,
   "per_service_databases": 1908,
-  "total": 1930,
+  "total": 1931,
   "database_ai": "own AI per database, local/static; cloud NOT deployed",
   "versions": "original + 2.0 explorer each",
   "phone_app": "separate identity per database/section/service",
@@ -167,5 +167,15 @@
   "research": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/brain/#research",
   "research_json": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/brain/research.json",
   "honest": "On-device demo + spec; hosted memory/API NOT deployed."
+ },
+ "lesson_archives": {
+  "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/lessons/",
+  "original": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/lessons/original.html",
+  "records": 248,
+  "subjects": 14,
+  "pc_lessons": 36,
+  "textbook_chapters": 75,
+  "database": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/databases/database.html?db=lessons",
+  "honest": "Original generated, not accredited; static, cloud NOT deployed."
  }
 }

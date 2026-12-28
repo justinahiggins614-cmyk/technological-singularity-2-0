@@ -2,7 +2,7 @@
  "name": "Universal Capability Registry \u2014 Singularity 2.0",
  "author": "Anonymous of Peace",
  "free": true,
- "version": "brain-upgrades-2026-12-28",
+ "version": "cool-future-2026-12-28",
  "updated": "2026-12-28",
  "rule": "Static = runs now on Pages. Non-static = backend spec ready, NOT deployed. Package = built, not live. No fake backend, no fake employees.",
  "categories": [
@@ -34,7 +34,7 @@
   "original_and_2_0": true,
   "phone_app": true,
   "note": "jobs_total = 1,858 directory + computer-chip-maker + nothing-maker product pages",
-  "databases_total": 22,
+  "databases_total": 24,
   "per_service_databases": 1908,
   "database_ai": true,
   "database_2_0": true,
@@ -69,7 +69,18 @@
   "brain_research_records": 17,
   "brain_connectors": 12,
   "brain_recipes": 8,
-  "brain_pricing_records": 8
+  "brain_pricing_records": 8,
+  "lessons_total": 248,
+  "lessons_subjects": 14,
+  "pc_lessons": 36,
+  "textbook_chapters": 75,
+  "lesson_archives": true,
+  "cool_programs_total": 220,
+  "cool_programs_demos": 24,
+  "cool_programs_categories": 11,
+  "future_grade_total": 220,
+  "future_grade_fields": 11,
+  "future_grade_civ_levels": 4
  },
  "capabilities": [
   {
@@ -16927,6 +16938,222 @@
    "test": "tests/test-brain-wave2-1228.js",
    "version": "2026-12-28",
    "provenance": "Justin order 2026-12-28 00:43 EST videos + like research"
+  },
+  {
+   "id": "lesson-archives",
+   "name": "Lesson Archives (248 lessons, player, quiz, SM-2 flashcards, paths, maker)",
+   "category": "education",
+   "description": "Original + 2.0, own database + DB AI, separate phone apps, full rundown + Signature version",
+   "status": "live",
+   "runtime": "static",
+   "upgrade": "Non-static cloud/backend spec-ready, NOT deployed; static runs now on Pages.",
+   "invocation": {
+    "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/lessons/",
+    "route": "Solver: \"lessons\" / \"learn\" / \"course\" / \"pc lessons\" / \"textbook\""
+   },
+   "inputs": [
+    "subject / search / quiz answer"
+   ],
+   "outputs": [
+    "lesson / textbook txt / progress"
+   ],
+   "dependencies": [
+    "ai-brain",
+    "capability-registry",
+    "databases-hub"
+   ],
+   "test": "tests/test-lessons-1228.js",
+   "version": "2026-12-28",
+   "provenance": "Justin order 2026-12-28 01:42-01:43 EST lesson archives + PC/textbook + fill missing"
+  },
+  {
+   "id": "pc-lessons",
+   "name": "PC Lessons (36: hardware, OS, files, internet, coding, troubleshooting, building, safety)",
+   "category": "education",
+   "description": "Original + 2.0, own database + DB AI, separate phone apps, full rundown + Signature version",
+   "status": "live",
+   "runtime": "static",
+   "upgrade": "Non-static cloud/backend spec-ready, NOT deployed; static runs now on Pages.",
+   "invocation": {
+    "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/lessons/?type=pc",
+    "route": "Solver: \"lessons\" / \"learn\" / \"course\" / \"pc lessons\" / \"textbook\""
+   },
+   "inputs": [
+    "subject / search / quiz answer"
+   ],
+   "outputs": [
+    "lesson / textbook txt / progress"
+   ],
+   "dependencies": [
+    "ai-brain",
+    "capability-registry",
+    "databases-hub"
+   ],
+   "test": "tests/test-lessons-1228.js",
+   "version": "2026-12-28",
+   "provenance": "Justin order 2026-12-28 01:42-01:43 EST lesson archives + PC/textbook + fill missing"
+  },
+  {
+   "id": "textbook-lessons",
+   "name": "Textbook Lessons (75 chapters + printable textbook maker)",
+   "category": "education",
+   "description": "Original + 2.0, own database + DB AI, separate phone apps, full rundown + Signature version",
+   "status": "live",
+   "runtime": "static",
+   "upgrade": "Non-static cloud/backend spec-ready, NOT deployed; static runs now on Pages.",
+   "invocation": {
+    "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/lessons/#maker",
+    "route": "Solver: \"lessons\" / \"learn\" / \"course\" / \"pc lessons\" / \"textbook\""
+   },
+   "inputs": [
+    "subject / search / quiz answer"
+   ],
+   "outputs": [
+    "lesson / textbook txt / progress"
+   ],
+   "dependencies": [
+    "ai-brain",
+    "capability-registry",
+    "databases-hub"
+   ],
+   "test": "tests/test-lessons-1228.js",
+   "version": "2026-12-28",
+   "provenance": "Justin order 2026-12-28 01:42-01:43 EST lesson archives + PC/textbook + fill missing"
+  },
+  {
+   "id": "database-lessons",
+   "name": "Lesson Archives Database + AI",
+   "category": "education",
+   "description": "Original + 2.0, own database + DB AI, separate phone apps, full rundown + Signature version",
+   "status": "live",
+   "runtime": "static",
+   "upgrade": "Non-static cloud/backend spec-ready, NOT deployed; static runs now on Pages.",
+   "invocation": {
+    "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/databases/database.html?db=lessons",
+    "route": "Solver: \"lessons\" / \"learn\" / \"course\" / \"pc lessons\" / \"textbook\""
+   },
+   "inputs": [
+    "subject / search / quiz answer"
+   ],
+   "outputs": [
+    "lesson / textbook txt / progress"
+   ],
+   "dependencies": [
+    "ai-brain",
+    "capability-registry",
+    "databases-hub"
+   ],
+   "test": "tests/test-lessons-1228.js",
+   "version": "2026-12-28",
+   "provenance": "Justin order 2026-12-28 01:42-01:43 EST lesson archives + PC/textbook + fill missing"
+  },
+  {
+   "id": "cool-programs",
+   "name": "Cool Programs Library",
+   "category": "data",
+   "description": "220 cool programs/software/code, 11 categories, 24 live original demos, Signature version + full rundown each, maker",
+   "status": "live",
+   "runtime": "static",
+   "upgrade": "Non-static cloud/backend spec-ready, NOT deployed; static runs now on Pages.",
+   "invocation": {
+    "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/software/cool.html",
+    "route": "Solver: \"cool programs\" / \"future grade\" / \"future technology\""
+   },
+   "inputs": [
+    "question or record"
+   ],
+   "outputs": [
+    "demo / rundown / spec download"
+   ],
+   "dependencies": [
+    "capability-registry",
+    "databases-hub",
+    "ai-brain"
+   ],
+   "test": "tests/test-cool-future-1228.js",
+   "version": "2026-12-28",
+   "provenance": "Justin orders 2026-12-28 01:40-01:43 EST"
+  },
+  {
+   "id": "future-grade-technology",
+   "name": "Future-Grade Technology",
+   "category": "data",
+   "description": "220 future-grade technologies, 11 fields, civ ladder present-next to speculative-top, make-or-replacement, Signature versions",
+   "status": "live",
+   "runtime": "static",
+   "upgrade": "Non-static cloud/backend spec-ready, NOT deployed; static runs now on Pages.",
+   "invocation": {
+    "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/technologies/future.html",
+    "route": "Solver: \"cool programs\" / \"future grade\" / \"future technology\""
+   },
+   "inputs": [
+    "question or record"
+   ],
+   "outputs": [
+    "demo / rundown / spec download"
+   ],
+   "dependencies": [
+    "capability-registry",
+    "databases-hub",
+    "ai-brain"
+   ],
+   "test": "tests/test-cool-future-1228.js",
+   "version": "2026-12-28",
+   "provenance": "Justin orders 2026-12-28 01:40-01:43 EST"
+  },
+  {
+   "id": "database-cool-programs",
+   "name": "Cool Programs Database",
+   "category": "data",
+   "description": "Own database + DB AI + original/2.0 + separate apps for Cool Programs",
+   "status": "live",
+   "runtime": "static",
+   "upgrade": "Non-static cloud/backend spec-ready, NOT deployed; static runs now on Pages.",
+   "invocation": {
+    "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/databases/database.html?db=cool-programs",
+    "route": "Solver: \"cool programs\" / \"future grade\" / \"future technology\""
+   },
+   "inputs": [
+    "question or record"
+   ],
+   "outputs": [
+    "demo / rundown / spec download"
+   ],
+   "dependencies": [
+    "capability-registry",
+    "databases-hub",
+    "ai-brain"
+   ],
+   "test": "tests/test-cool-future-1228.js",
+   "version": "2026-12-28",
+   "provenance": "Justin orders 2026-12-28 01:40-01:43 EST"
+  },
+  {
+   "id": "database-future-grade-technology",
+   "name": "Future-Grade Technology Database",
+   "category": "data",
+   "description": "Own database + DB AI + original/2.0 + separate apps for Future-Grade Technology",
+   "status": "live",
+   "runtime": "static",
+   "upgrade": "Non-static cloud/backend spec-ready, NOT deployed; static runs now on Pages.",
+   "invocation": {
+    "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/databases/database.html?db=future-grade-technology",
+    "route": "Solver: \"cool programs\" / \"future grade\" / \"future technology\""
+   },
+   "inputs": [
+    "question or record"
+   ],
+   "outputs": [
+    "demo / rundown / spec download"
+   ],
+   "dependencies": [
+    "capability-registry",
+    "databases-hub",
+    "ai-brain"
+   ],
+   "test": "tests/test-cool-future-1228.js",
+   "version": "2026-12-28",
+   "provenance": "Justin orders 2026-12-28 01:40-01:43 EST"
   }
  ]
 }

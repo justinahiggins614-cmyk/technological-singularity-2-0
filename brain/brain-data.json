@@ -3,10 +3,10 @@
  "generated": "2026-12-28",
  "author": "Anonymous of Peace",
  "counts": {
-  "capabilities": 868,
-  "section_databases": 22,
+  "capabilities": 872,
+  "section_databases": 23,
   "per_service_databases": 1908,
-  "total_databases": 1930,
+  "total_databases": 1931,
   "jobs": 1860,
   "agents": 48,
   "links": 321000,
@@ -14,8 +14,9 @@
   "profession_elfs": 72,
   "upgrades": 220,
   "upgrade_fields": 22,
-  "checksum": "23/23",
-  "brain_research_records": 17
+  "checksum": "24/24",
+  "brain_research_records": 17,
+  "lessons": 248
  },
  "meta": {
   "jobs_total": 1860,
@@ -60,6 +61,10 @@
   "upgrades_signature_pair": 220
  },
  "recent_activity": [
+  {
+   "date": "2026-12-28",
+   "what": "Lesson Archives live: 248 lessons, PC + textbook, player/quiz/flashcards/paths/maker"
+  },
   "2026-12-28 Brain wave 2: Shared Brain Vault, Unified Agent Memory, connectors, pricing, research library live",
   "AI Brain + Boundless Upgrades live",
   "Knowledge graph that thinks",

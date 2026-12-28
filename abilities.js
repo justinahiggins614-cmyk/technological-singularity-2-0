@@ -25,6 +25,7 @@
     if (/\b(agents?|bots?)\b/.test(t)) return 'agents';
     if (/\bactivation\b/.test(t)) return 'activation';
     if (/\b(links? library|all links|link database|links)\b/.test(t)) return 'links';
+    if (/\b(lessons?|learn|courses?|textbooks?|pc lessons?|study|flashcards?)\b/.test(t)) return 'lessons';
     if (/\b(ai brain|brain)\b/.test(t)) return 'brain';
     if (/\b(boundless upgrades?|most advanced binary|binary upgrades?|binary)\b/.test(t)) return 'upgrades';
     if (/\b(sectors?|industries|markets?|econom(y|ies))\b/.test(t)) return 'sectors';
@@ -106,6 +107,7 @@
       '• Sectors: “Sectors” — industries/markets/economies past/present/future\n' +
       '• Technologies/Software: “Technologies”, “Software atlas” — ways to use AI/websites, dogfooded demos\n' +
       '• Vault/Memory: “Shared brain”, “Vault”, “Agent memory”, “Context pack” — one markdown brain every AI reads\n' +
+      '• Lessons: “Lessons”, “Learn”, “PC lessons”, “Textbook” — 248 lessons, player, quiz, flashcards, textbook maker\n' +
       '• Brain/Upgrades: “Brain”, “Boundless upgrades”, “Binary” — AI brain memory graph + 220 upgrades to most advanced binary possible\n' +
       '• Tools/workspaces: “Show all options”\n' +
       'Answers-only: your questions never rewrite Singularity.';
@@ -154,6 +156,7 @@
       if (kind === 'help') return Promise.resolve({text:helpText(),kind:'help',artifact:null,engineLabel:'Engine: Ability router — all website abilities behind one chat'});
       if (kind === 'spellcheck') return Promise.resolve({text:spellcheck(v),kind:'answer',artifact:null,engineLabel:'Engine: Spell-check ability (on-device) + ecosystem specialist'});
       if (kind === 'jobs') return Promise.resolve({text:'Jobs services — every occupation is a service the program does with you (guided fix, image/video chat intake, calculator, generator, AI help) or a product website like the computer chip maker. Free to use. No fake employees. 1,860 pages across 18 fields; an organization is covered by networking services, not fake hiring.\n' + BASE + 'jobs/\nChip maker: ' + BASE + 'jobs/job.html?id=computer-chip-maker\nPlumber guided fix: ' + BASE + 'jobs/job.html?id=plumber\nNot listed? The universal generator makes it on the spot.',kind:'answer',artifact:null,engineLabel:'Engine: Ability router — Jobs services (static, free; cloud vision non-static pending)'});
+      if (kind === 'lessons') return Promise.resolve({text:'Lesson Archives — 248 free lessons, 14 subjects, 36 PC lessons, 75 textbook chapters. Player with steps, quiz, spaced-repetition flashcards, curriculum paths, lesson maker and printable textbook maker. Original generated, not accredited.\n' + BASE + 'lessons/\nOriginal: ' + BASE + 'lessons/original.html\nDatabase + AI: ' + BASE + 'databases/database.html?db=lessons',kind:'answer',artifact:null,engineLabel:'Engine: Ability router — Lesson Archives'});
       if (kind === 'vault') return Promise.resolve({text:'Shared Brain Vault + Unified Agent Memory — one vendor-agnostic markdown brain every AI reads (Personal/Business/Projects/System, AGENTS.md rulebook, interview builder, ZIP download, GitHub sync guide), pull/store memory with relevance retrieval and context packs so any AI picks up where work left off. On-device demo + API spec live; hosted memory NOT deployed.\n' + BASE + 'brain/#vault\nMemory: ' + BASE + 'brain/#memory\nResearch library: ' + BASE + 'brain/#research',kind:'answer',artifact:null,engineLabel:'Engine: Ability router — Shared Brain Vault / Unified Agent Memory'});
       if (kind === 'agents') return Promise.resolve({text:'Agents + bots library — 48 types (chat, research, coding, data, ops, legal-prep, repair, orchestrators, nothing/silence, future-grade) plus a universal maker for new types. Static spec + in-page maker runs now; hosted runtime spec-ready, not deployed. No fake deployed agents.\n' + BASE + 'agents/',kind:'answer',artifact:null,engineLabel:'Engine: Ability router — Agents + bots'});
       if (kind === 'activation') return Promise.resolve({text:'Universal Signature Activation Package — self-contained doc + machine-readable spec: seed verification, network discovery, generator use, verifiable assets, honest not-operational list.\n' + BASE + 'activation/\nJSON: ' + BASE + 'activation/activation.json',kind:'answer',artifact:null,engineLabel:'Engine: Ability router — Activation package'});

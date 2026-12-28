@@ -106,7 +106,10 @@
       have: function () { return 'vault generator + interview + import/export live in Brain'; }, missing: 'shared brain vault missing' },
     { id: 'unified-agent-memory', label: 'Unified Agent Memory + research library (pull/store, relevance, context packs, connectors/pricing records sourced)',
       need: function (m) { return m.unified_agent_memory === true && (m.brain_research_records || 0) >= 15; },
-      have: function (m) { return (m.brain_research_records || 0) + ' research, ' + (m.brain_connectors || 0) + ' connectors, ' + (m.brain_pricing_records || 0) + ' pricing records'; }, missing: 'unified memory / research library incomplete' }
+      have: function (m) { return (m.brain_research_records || 0) + ' research, ' + (m.brain_connectors || 0) + ' connectors, ' + (m.brain_pricing_records || 0) + ' pricing records'; }, missing: 'unified memory / research library incomplete' },
+    { id: 'lesson-archives', label: 'Lesson Archives (all subjects + PC lessons + textbook chapters, player/quiz/SM-2/paths/maker, original+2.0, own database+AI+apps)',
+      need: function (m) { return m.lesson_archives === true && (m.lessons_total || 0) >= 200 && (m.pc_lessons || 0) >= 30 && (m.textbook_chapters || 0) >= 50; },
+      have: function (m) { return (m.lessons_total || 0) + ' lessons, ' + (m.pc_lessons || 0) + ' PC, ' + (m.textbook_chapters || 0) + ' textbook chapters, ' + (m.lessons_subjects || 0) + ' subjects'; }, missing: 'lesson archives below 200 / PC below 30 / textbook below 50' }
   ];
   function checksum(reg) {
     var m = reg.meta || {};
