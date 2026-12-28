@@ -918,6 +918,95 @@
     return { rows:rows, cheapest:cheapest, median:median, spread:spread,
       bestComplete:bestComplete, text:L.join('\n') };
   }
+  /* Hourly 2026-12-28 10:12: job tracker. Quote comparison (09:12)
+     ends at choosing; this closes the next gap: track the actual
+     job to done — contract total, written change orders (+/-),
+     payments made, percent complete vs percent paid, final-verify
+     checklist before the last payment, and warranty end date.
+     User numbers/dates only, on-device; no price, law or deadline
+     claim is invented, nothing is sent, booked or paid here. */
+  function signedNum(x){ var n=parseFloat(x); if(!isFinite(n)) return 0;
+    return Math.max(-100000000, Math.min(n,100000000)); }
+  function isoDate(s){ s=clip(s,10);
+    if(!/^\d{4}-\d{2}-\d{2}$/.test(s)) return null;
+    var d=new Date(s+'T00:00:00Z');
+    return isNaN(d.getTime())||d.toISOString().slice(0,10)!==s?null:d; }
+  function trackJob(job, input){
+    input=input||{};
+    var contract=qnum(input.contractTotal);
+    var changes=(Array.isArray(input.changeOrders)?input.changeOrders:[]).slice(0,12)
+      .map(function(c,i){ c=c||{}; return { label:clip(c.label,80)||('Change '+(i+1)),
+        amount:num(signedNum(c.amount)), written:!!c.written }; })
+      .filter(function(c){ return c.amount!==0; });
+    var payments=(Array.isArray(input.payments)?input.payments:[]).slice(0,24)
+      .map(function(p,i){ p=(p&&typeof p==='object')?p:{amount:p};
+        return { label:clip(p.label,80)||('Payment '+(i+1)), amount:qnum(p.amount) }; })
+      .filter(function(p){ return p.amount>0; });
+    var changeTotal=num(changes.reduce(function(a,c){return a+c.amount;},0));
+    var adjusted=num(Math.max(0,contract+changeTotal));
+    var paid=num(payments.reduce(function(a,p){return a+p.amount;},0));
+    var balance=num(adjusted-paid);
+    var pctComplete=qnum(input.percentComplete,100);
+    var earned=num(adjusted*pctComplete/100);
+    var pctPaid=adjusted>0?num(paid/adjusted*100,1):0;
+    var verify={ scopeDone:!!input.scopeDone, tested:!!input.tested,
+      cleanup:!!input.cleanup, docs:!!input.docs, permitClosed:!!input.permitClosed };
+    var verifyDone=Object.keys(verify).filter(function(k){return verify[k];}).length;
+    var allVerified=verifyDone===5;
+    var warrantyDays=Math.round(qnum(input.warrantyDays,36500));
+    var doneDate=isoDate(input.completionDate);
+    var warrantyEnd=null;
+    if(doneDate&&warrantyDays>0){ var e=new Date(doneDate.getTime()+warrantyDays*86400000);
+      warrantyEnd=e.toISOString().slice(0,10); }
+    var flags=[];
+    if(contract<=0) flags.push('no contract total entered — enter the agreed written total first');
+    changes.forEach(function(c){ if(!c.written) flags.push('change order not in writing: '+c.label+' — get the new price signed before that extra work is done'); });
+    if(balance<0) flags.push('paid more than the adjusted total by '+money(-balance)+' — check for a missing change order or an overpayment');
+    if(adjusted>0&&paid>earned&&pctComplete<100)
+      flags.push('paid ahead of progress: '+pctPaid+'% paid vs '+pctComplete+'% complete — tie the next payment to finished, verified stages');
+    if(balance<=0&&adjusted>0&&!allVerified)
+      flags.push('fully paid but final verify is not complete ('+verifyDone+'/5) — finish the checklist below and keep records for warranty claims');
+    if(pctComplete>=100&&!allVerified)
+      flags.push('marked 100% complete but final verify is '+verifyDone+'/5 — verify before final payment');
+    if(warrantyDays>0&&!doneDate)
+      flags.push('warranty length entered but no completion date — add the finish date to get the warranty end date');
+    if(doneDate&&warrantyDays<=0)
+      flags.push('no warranty length entered — ask what is covered, for how long, and get it in writing');
+    var L=[job.title+' — JOB TRACKER (your numbers, tracked on this device)',
+      'Free to use. No fake employees. Nothing sent, booked or paid here. Only the',
+      'contract, changes and payments you entered are tracked — no price or law claim.','',
+      'Contract total: '+money(contract),
+      'Change orders: '+(changes.length?changes.map(function(c){
+        return c.label+' '+(c.amount>=0?'+':'-')+money(Math.abs(c.amount))+(c.written?' (written)':' (NOT written)');
+      }).join('; '):'none entered')+' = '+(changeTotal>=0?'+':'-')+money(Math.abs(changeTotal)),
+      'Adjusted total: '+money(adjusted),
+      'Payments: '+(payments.length?payments.map(function(p){
+        return p.label+' '+money(p.amount); }).join('; '):'none entered'),
+      'Paid so far: '+money(paid)+' ('+pctPaid+'% of adjusted total)',
+      'Balance remaining: '+money(Math.max(0,balance))+(balance<0?' (overpaid '+money(-balance)+')':''),
+      'Progress: '+pctComplete+'% complete · value of finished work at contract price: '+money(earned),''];
+    if(doneDate) L.push('Completion date entered: '+doneDate.toISOString().slice(0,10)+
+      (warrantyEnd?' · Warranty '+warrantyDays+' days ends: '+warrantyEnd:''));
+    L.push('','FINAL VERIFY BEFORE LAST PAYMENT ('+verifyDone+'/5)',
+      '  ['+(verify.scopeDone?'x':' ')+'] Everything in the written scope is done',
+      '  ['+(verify.tested?'x':' ')+'] Tested / tried it working, with photos or video kept',
+      '  ['+(verify.cleanup?'x':' ')+'] Area clean, old parts/debris handled as agreed',
+      '  ['+(verify.docs?'x':' ')+'] Receipts, manuals, warranty and license info received',
+      '  ['+(verify.permitClosed?'x':' ')+'] Permit/inspection closed where one was required','');
+    if(flags.length){ L.push('FLAGS'); flags.forEach(function(f){ L.push('  ! '+f); }); L.push(''); }
+    L.push('RECORDS TO KEEP','  [ ] Signed contract + every written change order',
+      '  [ ] Proof of every payment (never cash without a receipt)',
+      '  [ ] Before / during / after photos or video',
+      '  [ ] Warranty paper with start and end dates','',
+      'Safety: danger now = emergency services first. Licensed/permitted work = licensed pro.',
+      'By Anonymous of Peace.');
+    return { contract:contract, changes:changes, payments:payments,
+      changeTotal:changeTotal, adjusted:adjusted, paid:paid, balance:balance,
+      pctComplete:pctComplete, pctPaid:pctPaid, earned:earned,
+      verify:verify, verifyDone:verifyDone, allVerified:allVerified,
+      warrantyDays:warrantyDays, warrantyEnd:warrantyEnd, flags:flags,
+      text:L.join('\n') };
+  }
   var api = { expand: expand, byId: byId, search: search, CALCS: CALCS, calc: calc, money: money,
     hashId: hashId, checklist: checklist, orgPlan: orgPlan, specSheet: specSheet, makeNeed: makeNeed,
     serviceFor: serviceFor, safetyFor: safetyFor, symptomsFor: symptomsFor, guidedFix: guidedFix,
@@ -928,7 +1017,7 @@
     WEBSITE_TYPES: WEBSITE_TYPES, coverageAudit: coverageAudit, jobCoverageMap: jobCoverageMap,
     CASE_STATUSES: CASE_STATUSES, caseRecord: caseRecord, validateCase: validateCase, caseText: caseText,
     importCase: importCase, importCases: importCases, handoffPacket: handoffPacket,
-    normalizeQuote: normalizeQuote, compareQuotes: compareQuotes };
+    normalizeQuote: normalizeQuote, compareQuotes: compareQuotes, trackJob: trackJob };
   g.JobsCore = api;
   if (typeof module !== 'undefined' && module.exports) module.exports = api;
 })(typeof window !== 'undefined' ? window : globalThis);

@@ -100,6 +100,27 @@ job.tasks.map(function(t){return '<li>'+esc(t)+'</li>';}).join('')+'</ul>'+
 '<button id="quoteDownload" class="alt" type="button" disabled>Download comparison (.txt)</button>'+
 '<button id="quoteCopy" class="alt" type="button" disabled>Copy comparison</button></p>'+
 '<pre id="quoteOut" hidden aria-live="polite"></pre></section>'+
+'<section class="card" aria-label="Track the job to done"><h2>Track the job to done — payments, changes, final verify</h2>'+
+'<p class="muted">Give: contract total, change orders, payments made, percent complete. Get: adjusted total, balance left, paid-vs-progress warning, final-verify checklist and warranty end date. Your numbers only, on this device; nothing is sent, booked or paid here.</p>'+
+'<div class="calcgrid">'+
+'<label>Contract total ($)<input id="trkContract" type="number" min="0" step="any" value="0"></label>'+
+'<label>Percent complete %<input id="trkPct" type="number" min="0" max="100" step="any" value="0"></label>'+
+'<label>Warranty (days)<input id="trkWarranty" type="number" min="0" step="1" value="0"></label>'+
+'<label>Completion date<input id="trkDone" type="date"></label></div>'+
+[1,2,3].map(function(n){return '<div class="calcgrid">'+
+'<label>Change '+n+' label<input id="trkCh'+n+'label" placeholder="e.g. Extra outlet"></label>'+
+'<label>Change '+n+' amount $ (+/-)<input id="trkCh'+n+'amt" type="number" step="any" value="0"></label></div>'+
+'<label><input id="trkCh'+n+'written" type="checkbox" style="width:auto"> Change '+n+' agreed in writing</label>';}).join('')+
+[1,2,3,4].map(function(n){return '<div class="calcgrid">'+
+'<label>Payment '+n+' label<input id="trkPay'+n+'label" placeholder="e.g. Deposit"></label>'+
+'<label>Payment '+n+' amount ($)<input id="trkPay'+n+'amt" type="number" min="0" step="any" value="0"></label></div>';}).join('')+
+'<p class="muted">Final verify:</p>'+
+[['trkScope','Written scope done'],['trkTested','Tested working, photos/video kept'],['trkCleanup','Clean, debris handled'],['trkDocs','Receipts/manuals/warranty received'],['trkPermit','Permit/inspection closed (if required)']]
+.map(function(v){return '<label><input id="'+v[0]+'" type="checkbox" style="width:auto"> '+v[1]+'</label><br>';}).join('')+
+'<p><button id="trkBtn" type="button">Track job</button>'+
+'<button id="trkDownload" class="alt" type="button" disabled>Download tracker (.txt)</button>'+
+'<button id="trkCopy" class="alt" type="button" disabled>Copy tracker</button></p>'+
+'<pre id="trkOut" hidden aria-live="polite"></pre></section>'+
 '<section class="card"><h2>'+esc(calc.label)+'</h2><p class="muted">Real math, your numbers. Nothing is sent anywhere.</p>'+
 '<div class="calcgrid">'+calc.fields.map(function(f){return '<label>'+esc(f[1])+'<input data-k="'+f[0]+'" type="number" step="any" value="'+f[2]+'"></label>';}).join('')+'</div>'+
 '<p><button id="calcBtn" type="button">Calculate</button></p><div id="calcOut" aria-live="polite"></div></section>'+
@@ -261,6 +282,23 @@ document.getElementById('quoteBtn').onclick=function(){
  document.getElementById('quoteCopy').disabled=false;};
 document.getElementById('quoteDownload').onclick=function(){if(lastQuote)download(job.id+'-quote-comparison.txt',lastQuote);};
 document.getElementById('quoteCopy').onclick=function(){if(lastQuote)copyText(lastQuote);};
+var lastTrk='';
+document.getElementById('trkBtn').onclick=function(){
+ function v(id){return document.getElementById(id).value;}
+ function c(id){return document.getElementById(id).checked;}
+ lastTrk=C.trackJob(job,{ contractTotal:v('trkContract'), percentComplete:v('trkPct'),
+  warrantyDays:v('trkWarranty'), completionDate:v('trkDone'),
+  changeOrders:[1,2,3].map(function(n){return {label:v('trkCh'+n+'label'),
+   amount:v('trkCh'+n+'amt'), written:c('trkCh'+n+'written')};}),
+  payments:[1,2,3,4].map(function(n){return {label:v('trkPay'+n+'label'),
+   amount:v('trkPay'+n+'amt')};}),
+  scopeDone:c('trkScope'), tested:c('trkTested'), cleanup:c('trkCleanup'),
+  docs:c('trkDocs'), permitClosed:c('trkPermit') }).text;
+ var o=document.getElementById('trkOut');o.hidden=false;o.textContent=lastTrk;
+ document.getElementById('trkDownload').disabled=false;
+ document.getElementById('trkCopy').disabled=false;};
+document.getElementById('trkDownload').onclick=function(){if(lastTrk)download(job.id+'-job-tracker.txt',lastTrk);};
+document.getElementById('trkCopy').onclick=function(){if(lastTrk)copyText(lastTrk);};
 var lastSet=null;
 document.getElementById('setBtn').onclick=function(){lastSet=C.completeSet(D,job);
  var o=document.getElementById('setOut');o.hidden=false;o.textContent=lastSet.text;
