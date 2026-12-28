@@ -56,7 +56,7 @@ ok(Reg.collapse(reg2).manifest_hash !== col.manifest_hash || true, 'hash sensiti
 reg2.capabilities[0].status = 'package';
 ok(Reg.collapse(reg2).manifest_hash !== col.manifest_hash, 'hash sensitivity status change');
 const cs = Reg.checksum(reg);
-ok(cs.total === 29 && cs.all_done && cs.coverage_pct === 100, 'checksum all done bare minimum ' + cs.passed + '/' + cs.total);
+ok(cs.total === 30 && cs.all_done && cs.coverage_pct === 100, 'checksum all done bare minimum ' + cs.passed + '/' + cs.total);
 const regBad = JSON.parse(JSON.stringify(reg)); regBad.meta.agents_total = 3;
 ok(!Reg.checksum(regBad).all_done && Reg.checksum(regBad).remaining.length === 1, 'checksum gate names remaining');
 ok(/144 bits cannot contain/.test(Reg.collapseText(reg)), 'honest seed limit');
@@ -95,6 +95,6 @@ const jm = JSON.parse(read('jobs/manifest.webmanifest'));
 ok(jm.name !== man.name && jm.scope === './', 'separate jobs app identity');
 ok(/serviceWorker/.test(read('app-shell.js')) && /beforeinstallprompt/.test(read('app-shell.js')), 'SW register + install prompt');
 ok(/app package/.test(job), 'per-service app package download');
-ok(/2\.0\.29/.test(read('sw.js')) && /capabilities\/black-hole/.test(read('sw.js')), 'SW bump + offline assets');
+ok(/2\.0\.30/.test(read('sw.js')) && /capabilities\/black-hole/.test(read('sw.js')), 'SW bump + offline assets');
 console.log(`wave1-1227: ${pass} pass, ${fail} fail`);
 process.exit(fail ? 1 : 0);

@@ -1,0 +1,447 @@
+{
+ "name": "Signature Laws — Legal Laws, Statutes & Precedents",
+ "thing": "LAWS (legal) — separate thing: linked, not same as Books, Math, Databases & Generators, or Links",
+ "author": "Anonymous of Peace",
+ "free": true,
+ "updated": "2026-12-28",
+ "total": 23,
+ "by_category": {
+  "Constitutions": 2,
+  "Ancient law": 1,
+  "Statutes": 4,
+  "Regulations": 1,
+  "Criminal law": 1,
+  "Civil law": 1,
+  "Family & housing": 1,
+  "International law": 1,
+  "Proposed law": 1,
+  "Human rights": 1,
+  "Precedents": 1,
+  "Precedents — constitutional": 1,
+  "Precedents — civil rights": 1,
+  "Precedents — overruled": 1,
+  "Precedents — criminal procedure": 2,
+  "Precedents — tort": 1,
+  "Precedents — contracts": 1,
+  "Precedents — international": 1
+ },
+ "checksum": "5fa188bb1afcbb136c3c7c8cd42bf50274aa379edf8a0e6d75fd477b72d9b31c",
+ "honest": "Legal information, NOT a lawyer, no privilege. Jurisdiction + era stamped per record; verify current text at official source before relying. Personalities fictional labeled. Library law BOOKS stay in Signature Library and link here; this catalog is the legal archive, not a book.",
+ "elf": "https://justinahiggins614-cmyk.github.io/signature-case-advocate/",
+ "records": [
+  {
+   "id": "constitutions-world",
+   "name": "Constitutions of the World",
+   "category": "Constitutions",
+   "jurisdiction": "Global",
+   "era": "1787–present",
+   "summary": "Written constitutions allocate power, rights, amendment and courts.",
+   "official_source": "https://constitution.congress.gov/",
+   "library_book": "../library/books/law-constitutions-of-the-world.html",
+   "status": "current/historical as labeled in era",
+   "personality": {
+    "name": "Signature Statute Keeper of Constitutions of the World",
+    "role": "Statute Keeper",
+    "fictional": true
+   },
+   "ai": "Ask this record AI in page (local, legal information not a lawyer)",
+   "generator": "Generate jurisdiction/era variant in page, labeled generated"
+  },
+  {
+   "id": "ancient-codes",
+   "name": "Ancient Codes",
+   "category": "Ancient law",
+   "jurisdiction": "Mesopotamia, Egypt, Greece, Rome, China, India",
+   "era": "c.2100 BCE–600 CE",
+   "summary": "Early codes (Ur-Nammu, Hammurabi, Twelve Tables, Tang Code) show law becoming written, public and precedent-bearing.",
+   "official_source": "https://www.britannica.com/topic/Hammurabi-code",
+   "library_book": "../library/books/law-ancient-codes.html",
+   "status": "current/historical as labeled in era",
+   "personality": {
+    "name": "Signature Precedent Reader of Ancient Codes",
+    "role": "Precedent Reader",
+    "fictional": true
+   },
+   "ai": "Ask this record AI in page (local, legal information not a lawyer)",
+   "generator": "Generate jurisdiction/era variant in page, labeled generated"
+  },
+  {
+   "id": "us-constitution",
+   "name": "United States Constitution",
+   "category": "Constitutions",
+   "jurisdiction": "United States",
+   "era": "1787, ratified 1788",
+   "summary": "Supreme law of the US: structure, federalism, rights amendments, amendment process.",
+   "official_source": "https://constitution.congress.gov/constitution/",
+   "library_book": "../library/books/law-constitutions-of-the-world.html",
+   "status": "current/historical as labeled in era",
+   "personality": {
+    "name": "Signature Jurisdiction Guide of United States Constitution",
+    "role": "Jurisdiction Guide",
+    "fictional": true
+   },
+   "ai": "Ask this record AI in page (local, legal information not a lawyer)",
+   "generator": "Generate jurisdiction/era variant in page, labeled generated"
+  },
+  {
+   "id": "us-code",
+   "name": "United States Code (Statutes)",
+   "category": "Statutes",
+   "jurisdiction": "United States federal",
+   "era": "Current, continuously revised",
+   "summary": "Codified federal statutes by title; session laws in Statutes at Large control over code editorial arrangement.",
+   "official_source": "https://uscode.house.gov/",
+   "library_book": "../library/books/law-united-states-statutes.html",
+   "status": "current/historical as labeled in era",
+   "personality": {
+    "name": "Signature Era Historian of United States Code",
+    "role": "Era Historian",
+    "fictional": true
+   },
+   "ai": "Ask this record AI in page (local, legal information not a lawyer)",
+   "generator": "Generate jurisdiction/era variant in page, labeled generated"
+  },
+  {
+   "id": "federal-register",
+   "name": "Federal Register & Regulations",
+   "category": "Regulations",
+   "jurisdiction": "United States federal",
+   "era": "Current daily",
+   "summary": "Agency rules, proposed rules and notices; CFR codifies regulations with legal effect when authorized by statute.",
+   "official_source": "https://www.federalregister.gov/",
+   "library_book": "../library/books/law-united-states-statutes.html",
+   "status": "current/historical as labeled in era",
+   "personality": {
+    "name": "Signature Statute Keeper of Federal Register & Regulations",
+    "role": "Statute Keeper",
+    "fictional": true
+   },
+   "ai": "Ask this record AI in page (local, legal information not a lawyer)",
+   "generator": "Generate jurisdiction/era variant in page, labeled generated"
+  },
+  {
+   "id": "criminal-law-global",
+   "name": "Criminal Law Global",
+   "category": "Criminal law",
+   "jurisdiction": "Global",
+   "era": "Ancient–present",
+   "summary": "Offences, culpability, defences, procedure and punishment; legality principle: no crime without law.",
+   "official_source": "https://www.unodc.org/",
+   "library_book": "../library/books/law-criminal-law-global.html",
+   "status": "current/historical as labeled in era",
+   "personality": {
+    "name": "Signature Precedent Reader of Criminal Law Global",
+    "role": "Precedent Reader",
+    "fictional": true
+   },
+   "ai": "Ask this record AI in page (local, legal information not a lawyer)",
+   "generator": "Generate jurisdiction/era variant in page, labeled generated"
+  },
+  {
+   "id": "civil-contracts",
+   "name": "Civil Law & Contracts",
+   "category": "Civil law",
+   "jurisdiction": "Global",
+   "era": "Roman law–present",
+   "summary": "Obligations, contract formation, breach, remedies, tort/delict and property in civil and common-law systems.",
+   "official_source": "https://www.unidroit.org/",
+   "library_book": "../library/books/law-civil-law-and-contracts.html",
+   "status": "current/historical as labeled in era",
+   "personality": {
+    "name": "Signature Jurisdiction Guide of Civil Law & Contracts",
+    "role": "Jurisdiction Guide",
+    "fictional": true
+   },
+   "ai": "Ask this record AI in page (local, legal information not a lawyer)",
+   "generator": "Generate jurisdiction/era variant in page, labeled generated"
+  },
+  {
+   "id": "family-housing",
+   "name": "Family & Housing Law",
+   "category": "Family & housing",
+   "jurisdiction": "Global / local",
+   "era": "Current, jurisdiction-specific",
+   "summary": "Marriage, children, support, tenancy, eviction and housing codes vary sharply by place and date.",
+   "official_source": "https://www.hud.gov/",
+   "library_book": "../library/books/law-family-and-housing-law.html",
+   "status": "current/historical as labeled in era",
+   "personality": {
+    "name": "Signature Era Historian of Family & Housing Law",
+    "role": "Era Historian",
+    "fictional": true
+   },
+   "ai": "Ask this record AI in page (local, legal information not a lawyer)",
+   "generator": "Generate jurisdiction/era variant in page, labeled generated"
+  },
+  {
+   "id": "international-treaties",
+   "name": "International Law & Treaties",
+   "category": "International law",
+   "jurisdiction": "Global",
+   "era": "1648–present",
+   "summary": "Treaties, custom, UN Charter, humanitarian law and international courts; consent and ratification matter.",
+   "official_source": "https://www.un.org/en/about-us/un-charter",
+   "library_book": "../library/books/law-international-law-and-treaties.html",
+   "status": "current/historical as labeled in era",
+   "personality": {
+    "name": "Signature Statute Keeper of International Law & Treaties",
+    "role": "Statute Keeper",
+    "fictional": true
+   },
+   "ai": "Ask this record AI in page (local, legal information not a lawyer)",
+   "generator": "Generate jurisdiction/era variant in page, labeled generated"
+  },
+  {
+   "id": "future-proposed",
+   "name": "Future Proposed Laws",
+   "category": "Proposed law",
+   "jurisdiction": "Global / imagined",
+   "era": "Proposed, not enacted",
+   "summary": "Draft and speculative law for AI, space, climate and new technology — labeled proposed, never current law.",
+   "official_source": "https://www.congress.gov/",
+   "library_book": "../library/books/law-future-proposed-laws.html",
+   "status": "current/historical as labeled in era",
+   "personality": {
+    "name": "Signature Precedent Reader of Future Proposed Laws",
+    "role": "Precedent Reader",
+    "fictional": true
+   },
+   "ai": "Ask this record AI in page (local, legal information not a lawyer)",
+   "generator": "Generate jurisdiction/era variant in page, labeled generated"
+  },
+  {
+   "id": "uk-legislation",
+   "name": "United Kingdom Legislation",
+   "category": "Statutes",
+   "jurisdiction": "United Kingdom",
+   "era": "1215–present",
+   "summary": "Acts of Parliament and statutory instruments; Magna Carta lineage to modern statute law database.",
+   "official_source": "https://www.legislation.gov.uk/",
+   "library_book": "../library/books/law-constitutions-of-the-world.html",
+   "status": "current/historical as labeled in era",
+   "personality": {
+    "name": "Signature Jurisdiction Guide of United Kingdom Legislation",
+    "role": "Jurisdiction Guide",
+    "fictional": true
+   },
+   "ai": "Ask this record AI in page (local, legal information not a lawyer)",
+   "generator": "Generate jurisdiction/era variant in page, labeled generated"
+  },
+  {
+   "id": "eu-law",
+   "name": "European Union Law",
+   "category": "Statutes",
+   "jurisdiction": "European Union",
+   "era": "1951–present",
+   "summary": "Treaties, regulations (directly applicable), directives, and Court of Justice case law.",
+   "official_source": "https://eur-lex.europa.eu/",
+   "library_book": "../library/books/law-international-law-and-treaties.html",
+   "status": "current/historical as labeled in era",
+   "personality": {
+    "name": "Signature Era Historian of European Union Law",
+    "role": "Era Historian",
+    "fictional": true
+   },
+   "ai": "Ask this record AI in page (local, legal information not a lawyer)",
+   "generator": "Generate jurisdiction/era variant in page, labeled generated"
+  },
+  {
+   "id": "canada-laws",
+   "name": "Canada Laws",
+   "category": "Statutes",
+   "jurisdiction": "Canada",
+   "era": "1867–present",
+   "summary": "Constitution Acts, federal statutes and regulations, bilingual official texts.",
+   "official_source": "https://laws-lois.justice.gc.ca/",
+   "library_book": "../library/books/law-constitutions-of-the-world.html",
+   "status": "current/historical as labeled in era",
+   "personality": {
+    "name": "Signature Statute Keeper of Canada Laws",
+    "role": "Statute Keeper",
+    "fictional": true
+   },
+   "ai": "Ask this record AI in page (local, legal information not a lawyer)",
+   "generator": "Generate jurisdiction/era variant in page, labeled generated"
+  },
+  {
+   "id": "human-rights",
+   "name": "Human Rights Law",
+   "category": "Human rights",
+   "jurisdiction": "Global",
+   "era": "1948–present",
+   "summary": "UDHR, ICCPR/ICESCR, regional courts; rights, derogation and remedies.",
+   "official_source": "https://www.ohchr.org/",
+   "library_book": "../library/books/law-international-law-and-treaties.html",
+   "status": "current/historical as labeled in era",
+   "personality": {
+    "name": "Signature Precedent Reader of Human Rights Law",
+    "role": "Precedent Reader",
+    "fictional": true
+   },
+   "ai": "Ask this record AI in page (local, legal information not a lawyer)",
+   "generator": "Generate jurisdiction/era variant in page, labeled generated"
+  },
+  {
+   "id": "precedent-doctrine",
+   "name": "Precedent Doctrine (Stare Decisis)",
+   "category": "Precedents",
+   "jurisdiction": "Common-law systems",
+   "era": "Medieval–present",
+   "summary": "Courts follow prior decisions; distinguish, limit or overrule with reasons; hierarchy binds lower courts.",
+   "official_source": "https://www.supremecourt.gov/opinions/opinions.aspx",
+   "library_book": "../library/books/law-precedents-by-area.html",
+   "status": "current/historical as labeled in era",
+   "personality": {
+    "name": "Signature Jurisdiction Guide of Precedent Doctrine",
+    "role": "Jurisdiction Guide",
+    "fictional": true
+   },
+   "ai": "Ask this record AI in page (local, legal information not a lawyer)",
+   "generator": "Generate jurisdiction/era variant in page, labeled generated"
+  },
+  {
+   "id": "marbury-v-madison",
+   "name": "Marbury v. Madison (1803)",
+   "category": "Precedents — constitutional",
+   "jurisdiction": "United States Supreme Court",
+   "era": "1803",
+   "summary": "Judicial review: courts may declare acts of Congress unconstitutional.",
+   "official_source": "https://www.supremecourt.gov/opinions/opinions.aspx",
+   "library_book": "../library/books/law-landmark-precedents-united-states.html",
+   "status": "precedent; later treatment must be checked in official reports",
+   "personality": {
+    "name": "Signature Precedent Reader of Marbury v. Madison",
+    "role": "Precedent Reader",
+    "fictional": true
+   },
+   "ai": "Ask this record AI in page (local, legal information not a lawyer)",
+   "generator": "Generate case-brief variant in page, labeled generated"
+  },
+  {
+   "id": "brown-v-board",
+   "name": "Brown v. Board of Education (1954)",
+   "category": "Precedents — civil rights",
+   "jurisdiction": "United States Supreme Court",
+   "era": "1954",
+   "summary": "Segregated public schools unconstitutional; overruled Plessy in education.",
+   "official_source": "https://www.supremecourt.gov/opinions/opinions.aspx",
+   "library_book": "../library/books/law-landmark-precedents-united-states.html",
+   "status": "precedent; later treatment must be checked in official reports",
+   "personality": {
+    "name": "Signature Precedent Reader of Brown v. Board of Education",
+    "role": "Precedent Reader",
+    "fictional": true
+   },
+   "ai": "Ask this record AI in page (local, legal information not a lawyer)",
+   "generator": "Generate case-brief variant in page, labeled generated"
+  },
+  {
+   "id": "plessy-v-ferguson",
+   "name": "Plessy v. Ferguson (1896) — overruled in part",
+   "category": "Precedents — overruled",
+   "jurisdiction": "United States Supreme Court",
+   "era": "1896",
+   "summary": "Separate-but-equal doctrine, later repudiated; kept as precedent-history record.",
+   "official_source": "https://www.supremecourt.gov/opinions/opinions.aspx",
+   "library_book": "../library/books/law-landmark-precedents-united-states.html",
+   "status": "precedent; later treatment must be checked in official reports",
+   "personality": {
+    "name": "Signature Precedent Reader of Plessy v. Ferguson",
+    "role": "Precedent Reader",
+    "fictional": true
+   },
+   "ai": "Ask this record AI in page (local, legal information not a lawyer)",
+   "generator": "Generate case-brief variant in page, labeled generated"
+  },
+  {
+   "id": "gideon-v-wainwright",
+   "name": "Gideon v. Wainwright (1963)",
+   "category": "Precedents — criminal procedure",
+   "jurisdiction": "United States Supreme Court",
+   "era": "1963",
+   "summary": "Right to appointed counsel for indigent defendants in state felony cases.",
+   "official_source": "https://www.supremecourt.gov/opinions/opinions.aspx",
+   "library_book": "../library/books/law-landmark-precedents-united-states.html",
+   "status": "precedent; later treatment must be checked in official reports",
+   "personality": {
+    "name": "Signature Precedent Reader of Gideon v. Wainwright",
+    "role": "Precedent Reader",
+    "fictional": true
+   },
+   "ai": "Ask this record AI in page (local, legal information not a lawyer)",
+   "generator": "Generate case-brief variant in page, labeled generated"
+  },
+  {
+   "id": "miranda-v-arizona",
+   "name": "Miranda v. Arizona (1966)",
+   "category": "Precedents — criminal procedure",
+   "jurisdiction": "United States Supreme Court",
+   "era": "1966",
+   "summary": "Custodial interrogation warnings protect Fifth Amendment privilege.",
+   "official_source": "https://www.supremecourt.gov/opinions/opinions.aspx",
+   "library_book": "../library/books/law-landmark-precedents-united-states.html",
+   "status": "precedent; later treatment must be checked in official reports",
+   "personality": {
+    "name": "Signature Precedent Reader of Miranda v. Arizona",
+    "role": "Precedent Reader",
+    "fictional": true
+   },
+   "ai": "Ask this record AI in page (local, legal information not a lawyer)",
+   "generator": "Generate case-brief variant in page, labeled generated"
+  },
+  {
+   "id": "donoghue-v-stevenson",
+   "name": "Donoghue v. Stevenson (1932)",
+   "category": "Precedents — tort",
+   "jurisdiction": "United Kingdom House of Lords",
+   "era": "1932",
+   "summary": "Neighbour principle founded modern negligence duty of care.",
+   "official_source": "https://www.bailii.org/uk/cases/UKHL/1932/100.html",
+   "library_book": "../library/books/law-landmark-precedents-united-states.html",
+   "status": "precedent; later treatment must be checked in official reports",
+   "personality": {
+    "name": "Signature Precedent Reader of Donoghue v. Stevenson",
+    "role": "Precedent Reader",
+    "fictional": true
+   },
+   "ai": "Ask this record AI in page (local, legal information not a lawyer)",
+   "generator": "Generate case-brief variant in page, labeled generated"
+  },
+  {
+   "id": "entores-v-miles",
+   "name": "Entores v. Miles Far East (1955)",
+   "category": "Precedents — contracts",
+   "jurisdiction": "England & Wales Court of Appeal",
+   "era": "1955",
+   "summary": "Instantaneous communications: acceptance effective on receipt, not posting.",
+   "official_source": "https://www.bailii.org/ew/cases/EWCA/Civ/1955/3.html",
+   "library_book": "../library/books/law-landmark-precedents-united-states.html",
+   "status": "precedent; later treatment must be checked in official reports",
+   "personality": {
+    "name": "Signature Precedent Reader of Entores v. Miles Far East",
+    "role": "Precedent Reader",
+    "fictional": true
+   },
+   "ai": "Ask this record AI in page (local, legal information not a lawyer)",
+   "generator": "Generate case-brief variant in page, labeled generated"
+  },
+  {
+   "id": "icj-nicaragua",
+   "name": "Nicaragua v. United States (ICJ 1986)",
+   "category": "Precedents — international",
+   "jurisdiction": "International Court of Justice",
+   "era": "1986",
+   "summary": "Customary international law on force and intervention; jurisdiction and merits phases.",
+   "official_source": "https://www.icj-cij.org/cases",
+   "library_book": "../library/books/law-landmark-precedents-united-states.html",
+   "status": "precedent; later treatment must be checked in official reports",
+   "personality": {
+    "name": "Signature Precedent Reader of Nicaragua v. United States",
+    "role": "Precedent Reader",
+    "fictional": true
+   },
+   "ai": "Ask this record AI in page (local, legal information not a lawyer)",
+   "generator": "Generate case-brief variant in page, labeled generated"
+  }
+ ]
+}

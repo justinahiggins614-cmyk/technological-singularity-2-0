@@ -10,6 +10,6 @@ const law=fs.readFileSync(path.join(root,'laws/law.html'),'utf8');
 ok(/own AI/.test(law)&&/own generator/.test(law)&&/speechSynthesis/.test(law)&&/portrait/.test(law),'law AI+generator+audio+portrait');
 ok(fs.existsSync(path.join(root,'laws/original.html'))&&fs.existsSync(path.join(root,'laws/law-original.html'))&&fs.existsSync(path.join(root,'laws/accessible.txt')),'original+accessible');
 const cap=JSON.parse(fs.readFileSync(path.join(root,'capabilities/capabilities.json'),'utf8'));
-ok(cap.capabilities.length===898&&cap.capabilities.some(c=>c.id==='signature-laws-archive'),'registry 898 patched');
+ok(cap.capabilities.length===904&&cap.capabilities.some(c=>c.id==='signature-laws-archive'),'registry 904 patched');
 const A=require(path.join(root,'abilities.js'));ok(A.intent('debunk a law in the laws archive')==='laws','router laws intent');
 console.log('signature-laws: '+p+' pass, '+f+' fail');process.exit(f?1:0);

@@ -1,0 +1,374 @@
+{
+ "name": "Databases & Generators — Catalog",
+ "thing": "DATABASES & GENERATORS — separate thing: linked, not same as Books, Math, Laws, or Links",
+ "author": "Anonymous of Peace",
+ "free": true,
+ "updated": "2026-12-28",
+ "section_databases": 41,
+ "per_service_databases": 1908,
+ "total_databases": 1949,
+ "generators": 8,
+ "honest": "Catalog of databases + generator hub. Per-item AI/generator stays with its item (book/math/law/job); this catalog is its own thing. Cloud DB AI not deployed.",
+ "records": [
+  {
+   "id": "db-singularity",
+   "name": "Singularity Database",
+   "category": "Database",
+   "records": 12,
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/databases/database.html?db=singularity",
+   "website": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/"
+  },
+  {
+   "id": "db-jobs",
+   "name": "Jobs services Database",
+   "category": "Database",
+   "records": 1860,
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/databases/database.html?db=jobs",
+   "website": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/jobs/"
+  },
+  {
+   "id": "db-agents",
+   "name": "Agents + bots Database",
+   "category": "Database",
+   "records": 48,
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/databases/database.html?db=agents",
+   "website": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/agents/"
+  },
+  {
+   "id": "db-capabilities",
+   "name": "Capabilities Database",
+   "category": "Database",
+   "records": 240,
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/databases/database.html?db=capabilities",
+   "website": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/capabilities/"
+  },
+  {
+   "id": "db-activation",
+   "name": "Activation Database",
+   "category": "Database",
+   "records": 26,
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/databases/database.html?db=activation",
+   "website": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/activation/"
+  },
+  {
+   "id": "db-ecosystem",
+   "name": "Ecosystem Database",
+   "category": "Database",
+   "records": 43,
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/databases/database.html?db=ecosystem",
+   "website": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/ecosystem/"
+  },
+  {
+   "id": "db-container",
+   "name": "Container Database",
+   "category": "Database",
+   "records": 150,
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/databases/database.html?db=container",
+   "website": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/container/"
+  },
+  {
+   "id": "db-qa",
+   "name": "Q&A Database",
+   "category": "Database",
+   "records": 44,
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/databases/database.html?db=qa",
+   "website": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/qa/"
+  },
+  {
+   "id": "db-mall",
+   "name": "Mall Database",
+   "category": "Database",
+   "records": 10,
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/databases/database.html?db=mall",
+   "website": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/mall/"
+  },
+  {
+   "id": "db-completion",
+   "name": "Completion Database",
+   "category": "Database",
+   "records": 150,
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/databases/database.html?db=completion",
+   "website": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/completion/"
+  },
+  {
+   "id": "db-construction-engine",
+   "name": "Construction Engine Database",
+   "category": "Database",
+   "records": 3,
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/databases/database.html?db=construction-engine",
+   "website": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/construction-engine/"
+  },
+  {
+   "id": "db-nothing",
+   "name": "Nothing Database",
+   "category": "Database",
+   "records": 6,
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/databases/database.html?db=nothing",
+   "website": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/capabilities/"
+  },
+  {
+   "id": "db-options",
+   "name": "Options Database",
+   "category": "Database",
+   "records": 7,
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/databases/database.html?db=options",
+   "website": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/options.html"
+  },
+  {
+   "id": "db-links",
+   "name": "Links Database",
+   "category": "Database",
+   "records": 190,
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/databases/database.html?db=links",
+   "website": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/links/"
+  },
+  {
+   "id": "db-sectors",
+   "name": "Sectors Database",
+   "category": "Database",
+   "records": 204,
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/databases/database.html?db=sectors",
+   "website": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/sectors/"
+  },
+  {
+   "id": "db-technologies",
+   "name": "Technologies Database",
+   "category": "Database",
+   "records": 36,
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/databases/database.html?db=technologies",
+   "website": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/technologies/"
+  },
+  {
+   "id": "db-software",
+   "name": "Software Database",
+   "category": "Database",
+   "records": 16,
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/databases/database.html?db=software",
+   "website": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/software/"
+  },
+  {
+   "id": "db-brain",
+   "name": "AI Brain Database",
+   "category": "Database",
+   "records": 56,
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/databases/database.html?db=brain",
+   "website": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/brain/"
+  },
+  {
+   "id": "db-boundless-upgrades",
+   "name": "Boundless Upgrades Database",
+   "category": "Database",
+   "records": 440,
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/databases/database.html?db=boundless-upgrades",
+   "website": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/upgrades/"
+  },
+  {
+   "id": "db-shared-brain-vault",
+   "name": "Shared Brain Vault Database",
+   "category": "Database",
+   "records": 8,
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/databases/database.html?db=shared-brain-vault",
+   "website": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/brain/"
+  },
+  {
+   "id": "db-unified-agent-memory",
+   "name": "Unified Agent Memory Database",
+   "category": "Database",
+   "records": 13,
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/databases/database.html?db=unified-agent-memory",
+   "website": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/brain/"
+  },
+  {
+   "id": "db-brain-research-library",
+   "name": "Brain Research Library Database",
+   "category": "Database",
+   "records": 45,
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/databases/database.html?db=brain-research-library",
+   "website": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/brain/"
+  },
+  {
+   "id": "db-lessons",
+   "name": "Lesson Archives Database",
+   "category": "Database",
+   "records": 248,
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/databases/database.html?db=lessons",
+   "website": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/lessons/"
+  },
+  {
+   "id": "db-cool-programs",
+   "name": "Cool Programs Database",
+   "category": "Database",
+   "records": 220,
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/databases/database.html?db=cool-programs",
+   "website": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/software/cool.html"
+  },
+  {
+   "id": "db-future-grade-technology",
+   "name": "Future-Grade Technology Database",
+   "category": "Database",
+   "records": 220,
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/databases/database.html?db=future-grade-technology",
+   "website": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/technologies/future.html"
+  },
+  {
+   "id": "db-self-model",
+   "name": "AI Self-Model Database",
+   "category": "Database",
+   "records": 45,
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/databases/database.html?db=self-model",
+   "website": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/self-model/"
+  },
+  {
+   "id": "db-self-model-signature",
+   "name": "AI Self-Model Signature Database",
+   "category": "Database",
+   "records": 45,
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/databases/database.html?db=self-model-signature",
+   "website": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/self-model/"
+  },
+  {
+   "id": "db-backups",
+   "name": "Backup System Database",
+   "category": "Database",
+   "records": 24,
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/databases/database.html?db=backups",
+   "website": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/backups/"
+  },
+  {
+   "id": "db-backups-signature",
+   "name": "Backup System Signature Database",
+   "category": "Database",
+   "records": 24,
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/databases/database.html?db=backups-signature",
+   "website": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/backups/"
+  },
+  {
+   "id": "db-checker",
+   "name": "Checker Fleet Database",
+   "category": "Database",
+   "records": 10,
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/databases/database.html?db=checker",
+   "website": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/checker/"
+  },
+  {
+   "id": "db-checker-signature",
+   "name": "Checker Fleet Signature Database",
+   "category": "Database",
+   "records": 10,
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/databases/database.html?db=checker-signature",
+   "website": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/checker/"
+  },
+  {
+   "id": "db-library",
+   "name": "Signature Library Database",
+   "category": "Database",
+   "records": 131,
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/databases/database.html?db=library",
+   "website": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/library/"
+  },
+  {
+   "id": "db-library-signature",
+   "name": "Signature Library Signature Database",
+   "category": "Database",
+   "records": 131,
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/databases/database.html?db=library-signature",
+   "website": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/library/"
+  },
+  {
+   "id": "db-laws",
+   "name": "Math & Science Laws Archive Database",
+   "category": "Database",
+   "records": 155,
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/databases/database.html?db=laws",
+   "website": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/laws/"
+  },
+  {
+   "id": "db-laws-signature",
+   "name": "Math & Science Laws Archive Signature Database",
+   "category": "Database",
+   "records": 155,
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/databases/database.html?db=laws-signature",
+   "website": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/laws/"
+  },
+  {
+   "id": "db-universal-math",
+   "name": "Universal Math Database",
+   "category": "Database",
+   "records": 55,
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/databases/database.html?db=universal-math",
+   "website": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/universal-math/"
+  },
+  {
+   "id": "db-universal-math-signature",
+   "name": "Universal Math Signature Database",
+   "category": "Database",
+   "records": 55,
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/databases/database.html?db=universal-math-signature",
+   "website": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/universal-math/"
+  },
+  {
+   "id": "gen-any-new-book",
+   "name": "Any-New-Book Generator",
+   "category": "Generator",
+   "records": "generated labeled",
+   "url": "../library/",
+   "website": "../library/"
+  },
+  {
+   "id": "gen-any-law-math",
+   "name": "Any Math/Science Law Generator",
+   "category": "Generator",
+   "records": "generated labeled",
+   "url": "../laws/",
+   "website": "../laws/"
+  },
+  {
+   "id": "gen-any-rule",
+   "name": "Any Universal Math Rule Generator",
+   "category": "Generator",
+   "records": "generated labeled",
+   "url": "../universal-math/",
+   "website": "../universal-math/"
+  },
+  {
+   "id": "gen-any-legal-record",
+   "name": "Any Legal Record Generator",
+   "category": "Generator",
+   "records": "generated labeled",
+   "url": "../legal-laws/",
+   "website": "../legal-laws/"
+  },
+  {
+   "id": "gen-jobs-new-need",
+   "name": "Jobs Universal New-Need Generator",
+   "category": "Generator",
+   "records": "generated labeled",
+   "url": "../jobs/",
+   "website": "../jobs/"
+  },
+  {
+   "id": "gen-agents-maker",
+   "name": "Agents/Bots Maker",
+   "category": "Generator",
+   "records": "generated labeled",
+   "url": "../agents/",
+   "website": "../agents/"
+  },
+  {
+   "id": "gen-website-types",
+   "name": "Website Types Generator (Maker)",
+   "category": "Generator",
+   "records": "generated labeled",
+   "url": "https://justinahiggins614-cmyk.github.io/signature-anything-maker-2-0/website-types/",
+   "website": "https://justinahiggins614-cmyk.github.io/signature-anything-maker-2-0/website-types/"
+  },
+  {
+   "id": "gen-nothing",
+   "name": "Nothing Generator",
+   "category": "Generator",
+   "records": "generated labeled",
+   "url": "../capabilities/",
+   "website": "../capabilities/"
+  }
+ ]
+}

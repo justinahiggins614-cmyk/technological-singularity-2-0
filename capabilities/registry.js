@@ -38,6 +38,7 @@
   /* Bare-minimum criteria: the floor, not the finish. ALL DONE only
      when every category passes; otherwise exact remaining is named. */
   var CRITERIA = [
+    { id: 'separation-five', label: 'Five separate things linked not same (Books/Math/Laws/Databases&Generators/Links)', need: function(m){return m.legal_laws_total>=23 && m.databases_generators_total>=1900;}, have: function(m){return 'legal '+(m.legal_laws_total||0)+' · db/gen '+(m.databases_generators_total||0);}, missing:'separation five incomplete' },
     { id: 'jobs-services', label: 'Jobs services (every occupation a doable service/product, guided fix + image/video chat)',
       need: function (m) { return (m.jobs_total || 0) >= 1858 && m.jobs_guided_fix === true && m.jobs_no_fake_employees === true; },
       have: function (m) { return (m.jobs_total || 0) + ' occupation pages'; }, missing: 'occupation pages below 1,858 or guided-fix/no-fake-employees missing' },
@@ -204,6 +205,10 @@
     }
     if (id === 'backup-system' || id === 'backup-calculator') return { ok: true, used: [id], text: 'Signature Backup System — 3-2-1-1-0 (3 copies, 2 media, 1 offsite, 1 offline/immutable, 0 unverified errors). Sample restore 3/3 checksum-identical; full-workspace restore, physical offline copy, production export/delete backend NOT done/deployed (gaps named). Open: https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/backups/ Database+AI: https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/databases/database.html?db=backups Receipt: registry lane backup-system, answers-only.' };
     if (id === 'checker-fleet' || id === 'checker-fleet-runner') return { ok: true, used: [id], text: 'Checker Fleet — 9 bots (link, button, count, citation, fact, accessibility, security, backup/restore, gates), pass/fail/gap, nobody grades their own homework, unit tests 14/14. Fact scope: arithmetic/dates/comparisons/claim-vs-source; unsupported = GAP. Open: https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/checker/ Database+AI: https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/databases/database.html?db=checker Receipt: registry lane checker-fleet, answers-only.' };
+    if (id==='legal-laws') return {ok:true,used:[id],text:'3 LAWS (legal) — separate thing, linked not same. Statutes globally over time + precedents, official sources, legal information not a lawyer, ELF linked. Open: https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/legal-laws/'};
+    if (id==='databases-generators') return {ok:true,used:[id],text:'4 DATABASES & GENERATORS — separate catalog/hub, linked not same. Open: https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/databases-generators/'};
+    if (id==='signature-library') return {ok:true,used:[id],text:'1 BOOKS Library — books only, linked not same. Open: https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/library/'};
+    if (id==='signature-laws-archive'||id==='universal-math-domain') return {ok:true,used:[id],text:'2 MATH — Math & Science Laws Archive + Universal Math, not legal laws. Open: https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/laws/ and https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/universal-math/'};
     var cap = (reg.capabilities || []).filter(function (c) { return c.id === id; })[0];
     if (!cap) return { ok: false, used: [], text: 'No such capability registered: ' + id };
     return { ok: true, used: [id], text: cap.name + ' [' + cap.status + ' · ' + cap.runtime + '] — ' + cap.description +

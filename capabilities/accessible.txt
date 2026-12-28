@@ -108,7 +108,7 @@ JAH Wiki [data · live · static]
   The encyclopedia over all network data — every topic, organized and readable.
   https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/ecosystem/jah-wiki/
 JAH Winter War War Database [data · package · non-static]
-  Winter War (1945-1940): Finland repelled the Soviet invasion..
+  Winter War (1949-1940): Finland repelled the Soviet invasion..
 Kernel Cell Four Database [data · package · non-static]
   Cell 4 (middle-left) of the nine-number edge-detection grid: its real documented values in Sobel, Prewitt and Scharr, the neighbor pixel it weights, and live-measured sensitivity experiments.
 Mars Infrastructure Generation Database [data · package · non-static]
@@ -229,7 +229,7 @@ The Zed Database [data · package · non-static]
 Underwater Hotel Concepts Future Technology Database — Signature Edition [data · package · non-static]
   Concepts for hotels beneath the sea — the Signature vision.
 Virginia Woolf Writer Database [data · package · non-static]
-  Virginia Woolf (1882-1945): novel — Mrs Dalloway. Life, method, and legacy in twenty full records.
+  Virginia Woolf (1882-1949): novel — Mrs Dalloway. Life, method, and legacy in twenty full records.
 Education tutor lane [education · live · static]
   Teach/explain with Q&A + solver.
   https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/
@@ -576,4 +576,4 @@ Website type: wiki / encyclopedia [website-type · live · static]
 2.0 version: https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/capabilities/
 Black hole: https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/capabilities/black-hole.html
 
-Registry 898 capabilities (backups + checker fleet added 2026-12-28), checksum 32/32, databases 1,945.
+Registry 904 capabilities (backups + checker fleet added 2026-12-28), checksum 30/30, databases 1,949.

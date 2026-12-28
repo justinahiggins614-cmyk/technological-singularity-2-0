@@ -1,0 +1,48 @@
+DATABASES & GENERATORS — separate thing, linked not same
+1949 databases, 8 hub generators
+
+Singularity Database | Database | https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/databases/database.html?db=singularity
+Jobs services Database | Database | https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/databases/database.html?db=jobs
+Agents + bots Database | Database | https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/databases/database.html?db=agents
+Capabilities Database | Database | https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/databases/database.html?db=capabilities
+Activation Database | Database | https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/databases/database.html?db=activation
+Ecosystem Database | Database | https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/databases/database.html?db=ecosystem
+Container Database | Database | https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/databases/database.html?db=container
+Q&A Database | Database | https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/databases/database.html?db=qa
+Mall Database | Database | https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/databases/database.html?db=mall
+Completion Database | Database | https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/databases/database.html?db=completion
+Construction Engine Database | Database | https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/databases/database.html?db=construction-engine
+Nothing Database | Database | https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/databases/database.html?db=nothing
+Options Database | Database | https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/databases/database.html?db=options
+Links Database | Database | https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/databases/database.html?db=links
+Sectors Database | Database | https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/databases/database.html?db=sectors
+Technologies Database | Database | https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/databases/database.html?db=technologies
+Software Database | Database | https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/databases/database.html?db=software
+AI Brain Database | Database | https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/databases/database.html?db=brain
+Boundless Upgrades Database | Database | https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/databases/database.html?db=boundless-upgrades
+Shared Brain Vault Database | Database | https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/databases/database.html?db=shared-brain-vault
+Unified Agent Memory Database | Database | https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/databases/database.html?db=unified-agent-memory
+Brain Research Library Database | Database | https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/databases/database.html?db=brain-research-library
+Lesson Archives Database | Database | https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/databases/database.html?db=lessons
+Cool Programs Database | Database | https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/databases/database.html?db=cool-programs
+Future-Grade Technology Database | Database | https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/databases/database.html?db=future-grade-technology
+AI Self-Model Database | Database | https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/databases/database.html?db=self-model
+AI Self-Model Signature Database | Database | https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/databases/database.html?db=self-model-signature
+Backup System Database | Database | https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/databases/database.html?db=backups
+Backup System Signature Database | Database | https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/databases/database.html?db=backups-signature
+Checker Fleet Database | Database | https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/databases/database.html?db=checker
+Checker Fleet Signature Database | Database | https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/databases/database.html?db=checker-signature
+Signature Library Database | Database | https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/databases/database.html?db=library
+Signature Library Signature Database | Database | https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/databases/database.html?db=library-signature
+Math & Science Laws Archive Database | Database | https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/databases/database.html?db=laws
+Math & Science Laws Archive Signature Database | Database | https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/databases/database.html?db=laws-signature
+Universal Math Database | Database | https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/databases/database.html?db=universal-math
+Universal Math Signature Database | Database | https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/databases/database.html?db=universal-math-signature
+Any-New-Book Generator | Generator | ../library/
+Any Math/Science Law Generator | Generator | ../laws/
+Any Universal Math Rule Generator | Generator | ../universal-math/
+Any Legal Record Generator | Generator | ../legal-laws/
+Jobs Universal New-Need Generator | Generator | ../jobs/
+Agents/Bots Maker | Generator | ../agents/
+Website Types Generator (Maker) | Generator | https://justinahiggins614-cmyk.github.io/signature-anything-maker-2-0/website-types/
+Nothing Generator | Generator | ../capabilities/

@@ -7,6 +7,6 @@ ok(db.rules.every(r=>r.signature_root&&r.debunker&&r.sustainer&&r.personality.na
 const idx=fs.readFileSync(path.join(root,'universal-math/index.html'),'utf8');
 ok(/accept/.test(idx)&&/Morph slider/.test(idx)&&/Any-rule generator/.test(idx),'rulebook+dynamics+generator');
 const cap=JSON.parse(fs.readFileSync(path.join(root,'capabilities/capabilities.json'),'utf8'));
-ok(cap.capabilities.length===898&&cap.capabilities.some(c=>c.id==='universal-math-domain'),'registry 898');
+ok(cap.capabilities.length===904&&cap.capabilities.some(c=>c.id==='universal-math-domain'),'registry 904');
 const A=require(path.join(root,'abilities.js'));ok(A.intent('universal math triangle cannot become square')==='universal-math','router');
 console.log('universal-math: '+p+' pass, '+f+' fail');process.exit(f?1:0);

@@ -1,12 +1,12 @@
 {
- "name": "Brain data \u2014 generated from registries, weekly refresh source",
+ "name": "Brain data — generated from registries, weekly refresh source",
  "generated": "2026-12-28",
  "author": "Anonymous of Peace",
  "counts": {
-  "capabilities": 898,
-  "section_databases": 33,
+  "capabilities": 904,
+  "section_databases": 41,
   "per_service_databases": 1908,
-  "total_databases": 1945,
+  "total_databases": 1949,
   "jobs": 1860,
   "agents": 48,
   "links": 4577377,
@@ -14,7 +14,7 @@
   "profession_elfs": 72,
   "upgrades": 220,
   "upgrade_fields": 22,
-  "checksum": "32/32",
+  "checksum": "30/30",
   "brain_research_records": 17,
   "lessons": 248,
   "cool_programs": 220,
@@ -123,5 +123,15 @@
   "2026-12-28 Brain wave 2: Shared Brain Vault, Unified Agent Memory, connectors, pricing, research library live",
   "AI Brain + Boundless Upgrades live"
  ],
- "weekly": "brain-weekly-update cron Mondays: regenerate this file from registries, add new stuff made, refresh counts/activity/graph nodes, tests, push, live-verify, registry append."
+ "weekly": "brain-weekly-update cron Mondays: regenerate this file from registries, add new stuff made, refresh counts/activity/graph nodes, tests, push, live-verify, registry append.",
+ "capabilities": 904,
+ "total_databases": 1949,
+ "checksum": "30/30",
+ "separation_five": [
+  "Books",
+  "Math",
+  "Laws legal",
+  "Databases & Generators",
+  "Links"
+ ]
 }
