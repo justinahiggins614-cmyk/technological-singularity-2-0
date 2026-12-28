@@ -7,7 +7,7 @@
  "total_unique_urls": 4577377,
  "curated_library_entries": 174568,
  "research_pair_entries": 8295,
- "front_doors_shown": 251,
+ "front_doors_shown": 284,
  "by_type": {
   "Website original (Signature network)": 2638288,
   "Database page (catalog, mostly shard-pending)": 80665,
@@ -29,7 +29,7 @@
  },
  "by_status": {
   "MISSING": 1,
-  "LIVE": 137,
+  "LIVE": 170,
   "UNVERIFIED": 320855,
   "SHARD-PENDING": 7
  },
@@ -1920,15 +1920,246 @@
    "category": "Future flagship + coordinator 2026-12-28 (Builder F)",
    "status": "LIVE",
    "description": "Separate product, master-instance networked"
+  },
+  {
+   "name": "Signature Image + 3D Master Instance Hub \u2014 2.0 website",
+   "url": "https://justinahiggins614-cmyk.github.io/signature-anything-maker-2-0/image-3d/",
+   "category": "Maker Image + 3D 2026-12-28 (Builder G/H)",
+   "status": "LIVE",
+   "description": "Master Instance hub networking separate Image Studio, 3D/Holographic Studio and Image Fixer products into one master Singularity AI; on-device engines live, cloud ready-for-tap. Form: 2.0 website. Separate product networked to master Singularity instance. Maker scope databases, not summed into Singularity total."
+  },
+  {
+   "name": "Signature Image + 3D Master Instance Hub \u2014 normal/original website",
+   "url": "https://justinahiggins614-cmyk.github.io/signature-anything-maker-2-0/image-3d/original.html",
+   "category": "Maker Image + 3D 2026-12-28 (Builder G/H)",
+   "status": "LIVE",
+   "description": "Master Instance hub networking separate Image Studio, 3D/Holographic Studio and Image Fixer products into one master Singularity AI; on-device engines live, cloud ready-for-tap. Form: normal/original website. Separate product networked to master Singularity instance. Maker scope databases, not summed into Singularity total."
+  },
+  {
+   "name": "Signature Image + 3D Master Instance Hub \u2014 phone app",
+   "url": "https://justinahiggins614-cmyk.github.io/signature-anything-maker-2-0/image-3d/app.html",
+   "category": "Maker Image + 3D 2026-12-28 (Builder G/H)",
+   "status": "LIVE",
+   "description": "Master Instance hub networking separate Image Studio, 3D/Holographic Studio and Image Fixer products into one master Singularity AI; on-device engines live, cloud ready-for-tap. Form: phone app. Separate product networked to master Singularity instance. Maker scope databases, not summed into Singularity total."
+  },
+  {
+   "name": "Signature Image + 3D Master Instance Hub \u2014 accessible plain text",
+   "url": "https://justinahiggins614-cmyk.github.io/signature-anything-maker-2-0/image-3d/accessible.txt",
+   "category": "Maker Image + 3D 2026-12-28 (Builder G/H)",
+   "status": "LIVE",
+   "description": "Master Instance hub networking separate Image Studio, 3D/Holographic Studio and Image Fixer products into one master Singularity AI; on-device engines live, cloud ready-for-tap. Form: accessible plain text. Separate product networked to master Singularity instance. Maker scope databases, not summed into Singularity total."
+  },
+  {
+   "name": "Signature Image + 3D Master Instance Hub \u2014 database website with DB AI",
+   "url": "https://justinahiggins614-cmyk.github.io/signature-anything-maker-2-0/image-3d/database.html",
+   "category": "Maker Image + 3D 2026-12-28 (Builder G/H)",
+   "status": "LIVE",
+   "description": "Master Instance hub networking separate Image Studio, 3D/Holographic Studio and Image Fixer products into one master Singularity AI; on-device engines live, cloud ready-for-tap. Form: database website with DB AI. Separate product networked to master Singularity instance. Maker scope databases, not summed into Singularity total."
+  },
+  {
+   "name": "Signature Image + 3D Master Instance Hub \u2014 independent linked generator",
+   "url": "https://justinahiggins614-cmyk.github.io/signature-anything-maker-2-0/image-3d/generator.html",
+   "category": "Maker Image + 3D 2026-12-28 (Builder G/H)",
+   "status": "LIVE",
+   "description": "Master Instance hub networking separate Image Studio, 3D/Holographic Studio and Image Fixer products into one master Singularity AI; on-device engines live, cloud ready-for-tap. Form: independent linked generator. Separate product networked to master Singularity instance. Maker scope databases, not summed into Singularity total."
+  },
+  {
+   "name": "Signature Image + 3D Master Instance Hub \u2014 database records JSON",
+   "url": "https://justinahiggins614-cmyk.github.io/signature-anything-maker-2-0/image-3d/data.json",
+   "category": "Maker Image + 3D 2026-12-28 (Builder G/H)",
+   "status": "LIVE",
+   "description": "Master Instance hub networking separate Image Studio, 3D/Holographic Studio and Image Fixer products into one master Singularity AI; on-device engines live, cloud ready-for-tap. Form: database records JSON. Separate product networked to master Singularity instance. Maker scope databases, not summed into Singularity total."
+  },
+  {
+   "name": "Signature Image + 3D Master Instance Hub \u2014 phone app manifest",
+   "url": "https://justinahiggins614-cmyk.github.io/signature-anything-maker-2-0/image-3d/manifest.webmanifest",
+   "category": "Maker Image + 3D 2026-12-28 (Builder G/H)",
+   "status": "LIVE",
+   "description": "Master Instance hub networking separate Image Studio, 3D/Holographic Studio and Image Fixer products into one master Singularity AI; on-device engines live, cloud ready-for-tap. Form: phone app manifest. Separate product networked to master Singularity instance. Maker scope databases, not summed into Singularity total."
+  },
+  {
+   "name": "Signature Image Studio (Maker) \u2014 2.0 website",
+   "url": "https://justinahiggins614-cmyk.github.io/signature-anything-maker-2-0/image-3d/image-studio/",
+   "category": "Maker Image + 3D 2026-12-28 (Builder G/H)",
+   "status": "LIVE",
+   "description": "Separate product: prompt to procedural SVG/canvas poster/cover/thumbnail/logo art, PNG/SVG download; cloud AI image ready-for-tap, honestly labelled. Form: 2.0 website. Separate product networked to master Singularity instance. Maker scope databases, not summed into Singularity total."
+  },
+  {
+   "name": "Signature Image Studio (Maker) \u2014 normal/original website",
+   "url": "https://justinahiggins614-cmyk.github.io/signature-anything-maker-2-0/image-3d/image-studio/original.html",
+   "category": "Maker Image + 3D 2026-12-28 (Builder G/H)",
+   "status": "LIVE",
+   "description": "Separate product: prompt to procedural SVG/canvas poster/cover/thumbnail/logo art, PNG/SVG download; cloud AI image ready-for-tap, honestly labelled. Form: normal/original website. Separate product networked to master Singularity instance. Maker scope databases, not summed into Singularity total."
+  },
+  {
+   "name": "Signature Image Studio (Maker) \u2014 phone app",
+   "url": "https://justinahiggins614-cmyk.github.io/signature-anything-maker-2-0/image-3d/image-studio/app.html",
+   "category": "Maker Image + 3D 2026-12-28 (Builder G/H)",
+   "status": "LIVE",
+   "description": "Separate product: prompt to procedural SVG/canvas poster/cover/thumbnail/logo art, PNG/SVG download; cloud AI image ready-for-tap, honestly labelled. Form: phone app. Separate product networked to master Singularity instance. Maker scope databases, not summed into Singularity total."
+  },
+  {
+   "name": "Signature Image Studio (Maker) \u2014 accessible plain text",
+   "url": "https://justinahiggins614-cmyk.github.io/signature-anything-maker-2-0/image-3d/image-studio/accessible.txt",
+   "category": "Maker Image + 3D 2026-12-28 (Builder G/H)",
+   "status": "LIVE",
+   "description": "Separate product: prompt to procedural SVG/canvas poster/cover/thumbnail/logo art, PNG/SVG download; cloud AI image ready-for-tap, honestly labelled. Form: accessible plain text. Separate product networked to master Singularity instance. Maker scope databases, not summed into Singularity total."
+  },
+  {
+   "name": "Signature Image Studio (Maker) \u2014 database website with DB AI",
+   "url": "https://justinahiggins614-cmyk.github.io/signature-anything-maker-2-0/image-3d/image-studio/database.html",
+   "category": "Maker Image + 3D 2026-12-28 (Builder G/H)",
+   "status": "LIVE",
+   "description": "Separate product: prompt to procedural SVG/canvas poster/cover/thumbnail/logo art, PNG/SVG download; cloud AI image ready-for-tap, honestly labelled. Form: database website with DB AI. Separate product networked to master Singularity instance. Maker scope databases, not summed into Singularity total."
+  },
+  {
+   "name": "Signature Image Studio (Maker) \u2014 independent linked generator",
+   "url": "https://justinahiggins614-cmyk.github.io/signature-anything-maker-2-0/image-3d/image-studio/generator.html",
+   "category": "Maker Image + 3D 2026-12-28 (Builder G/H)",
+   "status": "LIVE",
+   "description": "Separate product: prompt to procedural SVG/canvas poster/cover/thumbnail/logo art, PNG/SVG download; cloud AI image ready-for-tap, honestly labelled. Form: independent linked generator. Separate product networked to master Singularity instance. Maker scope databases, not summed into Singularity total."
+  },
+  {
+   "name": "Signature Image Studio (Maker) \u2014 database records JSON",
+   "url": "https://justinahiggins614-cmyk.github.io/signature-anything-maker-2-0/image-3d/image-studio/data.json",
+   "category": "Maker Image + 3D 2026-12-28 (Builder G/H)",
+   "status": "LIVE",
+   "description": "Separate product: prompt to procedural SVG/canvas poster/cover/thumbnail/logo art, PNG/SVG download; cloud AI image ready-for-tap, honestly labelled. Form: database records JSON. Separate product networked to master Singularity instance. Maker scope databases, not summed into Singularity total."
+  },
+  {
+   "name": "Signature Image Studio (Maker) \u2014 phone app manifest",
+   "url": "https://justinahiggins614-cmyk.github.io/signature-anything-maker-2-0/image-3d/image-studio/manifest.webmanifest",
+   "category": "Maker Image + 3D 2026-12-28 (Builder G/H)",
+   "status": "LIVE",
+   "description": "Separate product: prompt to procedural SVG/canvas poster/cover/thumbnail/logo art, PNG/SVG download; cloud AI image ready-for-tap, honestly labelled. Form: phone app manifest. Separate product networked to master Singularity instance. Maker scope databases, not summed into Singularity total."
+  },
+  {
+   "name": "Signature 3D / Holographic Studio (Maker) \u2014 2.0 website",
+   "url": "https://justinahiggins614-cmyk.github.io/signature-anything-maker-2-0/image-3d/holo-3d-studio/",
+   "category": "Maker Image + 3D 2026-12-28 (Builder G/H)",
+   "status": "LIVE",
+   "description": "Separate product: canvas 3D wireframe/solid/holographic objects, rotate/zoom, PNG + OBJ export; cloud text/image-to-3D ready-for-tap. Form: 2.0 website. Separate product networked to master Singularity instance. Maker scope databases, not summed into Singularity total."
+  },
+  {
+   "name": "Signature 3D / Holographic Studio (Maker) \u2014 normal/original website",
+   "url": "https://justinahiggins614-cmyk.github.io/signature-anything-maker-2-0/image-3d/holo-3d-studio/original.html",
+   "category": "Maker Image + 3D 2026-12-28 (Builder G/H)",
+   "status": "LIVE",
+   "description": "Separate product: canvas 3D wireframe/solid/holographic objects, rotate/zoom, PNG + OBJ export; cloud text/image-to-3D ready-for-tap. Form: normal/original website. Separate product networked to master Singularity instance. Maker scope databases, not summed into Singularity total."
+  },
+  {
+   "name": "Signature 3D / Holographic Studio (Maker) \u2014 phone app",
+   "url": "https://justinahiggins614-cmyk.github.io/signature-anything-maker-2-0/image-3d/holo-3d-studio/app.html",
+   "category": "Maker Image + 3D 2026-12-28 (Builder G/H)",
+   "status": "LIVE",
+   "description": "Separate product: canvas 3D wireframe/solid/holographic objects, rotate/zoom, PNG + OBJ export; cloud text/image-to-3D ready-for-tap. Form: phone app. Separate product networked to master Singularity instance. Maker scope databases, not summed into Singularity total."
+  },
+  {
+   "name": "Signature 3D / Holographic Studio (Maker) \u2014 accessible plain text",
+   "url": "https://justinahiggins614-cmyk.github.io/signature-anything-maker-2-0/image-3d/holo-3d-studio/accessible.txt",
+   "category": "Maker Image + 3D 2026-12-28 (Builder G/H)",
+   "status": "LIVE",
+   "description": "Separate product: canvas 3D wireframe/solid/holographic objects, rotate/zoom, PNG + OBJ export; cloud text/image-to-3D ready-for-tap. Form: accessible plain text. Separate product networked to master Singularity instance. Maker scope databases, not summed into Singularity total."
+  },
+  {
+   "name": "Signature 3D / Holographic Studio (Maker) \u2014 database website with DB AI",
+   "url": "https://justinahiggins614-cmyk.github.io/signature-anything-maker-2-0/image-3d/holo-3d-studio/database.html",
+   "category": "Maker Image + 3D 2026-12-28 (Builder G/H)",
+   "status": "LIVE",
+   "description": "Separate product: canvas 3D wireframe/solid/holographic objects, rotate/zoom, PNG + OBJ export; cloud text/image-to-3D ready-for-tap. Form: database website with DB AI. Separate product networked to master Singularity instance. Maker scope databases, not summed into Singularity total."
+  },
+  {
+   "name": "Signature 3D / Holographic Studio (Maker) \u2014 independent linked generator",
+   "url": "https://justinahiggins614-cmyk.github.io/signature-anything-maker-2-0/image-3d/holo-3d-studio/generator.html",
+   "category": "Maker Image + 3D 2026-12-28 (Builder G/H)",
+   "status": "LIVE",
+   "description": "Separate product: canvas 3D wireframe/solid/holographic objects, rotate/zoom, PNG + OBJ export; cloud text/image-to-3D ready-for-tap. Form: independent linked generator. Separate product networked to master Singularity instance. Maker scope databases, not summed into Singularity total."
+  },
+  {
+   "name": "Signature 3D / Holographic Studio (Maker) \u2014 database records JSON",
+   "url": "https://justinahiggins614-cmyk.github.io/signature-anything-maker-2-0/image-3d/holo-3d-studio/data.json",
+   "category": "Maker Image + 3D 2026-12-28 (Builder G/H)",
+   "status": "LIVE",
+   "description": "Separate product: canvas 3D wireframe/solid/holographic objects, rotate/zoom, PNG + OBJ export; cloud text/image-to-3D ready-for-tap. Form: database records JSON. Separate product networked to master Singularity instance. Maker scope databases, not summed into Singularity total."
+  },
+  {
+   "name": "Signature 3D / Holographic Studio (Maker) \u2014 phone app manifest",
+   "url": "https://justinahiggins614-cmyk.github.io/signature-anything-maker-2-0/image-3d/holo-3d-studio/manifest.webmanifest",
+   "category": "Maker Image + 3D 2026-12-28 (Builder G/H)",
+   "status": "LIVE",
+   "description": "Separate product: canvas 3D wireframe/solid/holographic objects, rotate/zoom, PNG + OBJ export; cloud text/image-to-3D ready-for-tap. Form: phone app manifest. Separate product networked to master Singularity instance. Maker scope databases, not summed into Singularity total."
+  },
+  {
+   "name": "Signature Image Fixer + Brand Kit (Maker) \u2014 2.0 website",
+   "url": "https://justinahiggins614-cmyk.github.io/signature-anything-maker-2-0/image-3d/image-fixer/",
+   "category": "Maker Image + 3D 2026-12-28 (Builder G/H)",
+   "status": "LIVE",
+   "description": "Separate product: on-device image fixing, background keying, palette extraction and brand-kit SVG; true AI upscale/cutout ready-for-tap. Form: 2.0 website. Separate product networked to master Singularity instance. Maker scope databases, not summed into Singularity total."
+  },
+  {
+   "name": "Signature Image Fixer + Brand Kit (Maker) \u2014 normal/original website",
+   "url": "https://justinahiggins614-cmyk.github.io/signature-anything-maker-2-0/image-3d/image-fixer/original.html",
+   "category": "Maker Image + 3D 2026-12-28 (Builder G/H)",
+   "status": "LIVE",
+   "description": "Separate product: on-device image fixing, background keying, palette extraction and brand-kit SVG; true AI upscale/cutout ready-for-tap. Form: normal/original website. Separate product networked to master Singularity instance. Maker scope databases, not summed into Singularity total."
+  },
+  {
+   "name": "Signature Image Fixer + Brand Kit (Maker) \u2014 phone app",
+   "url": "https://justinahiggins614-cmyk.github.io/signature-anything-maker-2-0/image-3d/image-fixer/app.html",
+   "category": "Maker Image + 3D 2026-12-28 (Builder G/H)",
+   "status": "LIVE",
+   "description": "Separate product: on-device image fixing, background keying, palette extraction and brand-kit SVG; true AI upscale/cutout ready-for-tap. Form: phone app. Separate product networked to master Singularity instance. Maker scope databases, not summed into Singularity total."
+  },
+  {
+   "name": "Signature Image Fixer + Brand Kit (Maker) \u2014 accessible plain text",
+   "url": "https://justinahiggins614-cmyk.github.io/signature-anything-maker-2-0/image-3d/image-fixer/accessible.txt",
+   "category": "Maker Image + 3D 2026-12-28 (Builder G/H)",
+   "status": "LIVE",
+   "description": "Separate product: on-device image fixing, background keying, palette extraction and brand-kit SVG; true AI upscale/cutout ready-for-tap. Form: accessible plain text. Separate product networked to master Singularity instance. Maker scope databases, not summed into Singularity total."
+  },
+  {
+   "name": "Signature Image Fixer + Brand Kit (Maker) \u2014 database website with DB AI",
+   "url": "https://justinahiggins614-cmyk.github.io/signature-anything-maker-2-0/image-3d/image-fixer/database.html",
+   "category": "Maker Image + 3D 2026-12-28 (Builder G/H)",
+   "status": "LIVE",
+   "description": "Separate product: on-device image fixing, background keying, palette extraction and brand-kit SVG; true AI upscale/cutout ready-for-tap. Form: database website with DB AI. Separate product networked to master Singularity instance. Maker scope databases, not summed into Singularity total."
+  },
+  {
+   "name": "Signature Image Fixer + Brand Kit (Maker) \u2014 independent linked generator",
+   "url": "https://justinahiggins614-cmyk.github.io/signature-anything-maker-2-0/image-3d/image-fixer/generator.html",
+   "category": "Maker Image + 3D 2026-12-28 (Builder G/H)",
+   "status": "LIVE",
+   "description": "Separate product: on-device image fixing, background keying, palette extraction and brand-kit SVG; true AI upscale/cutout ready-for-tap. Form: independent linked generator. Separate product networked to master Singularity instance. Maker scope databases, not summed into Singularity total."
+  },
+  {
+   "name": "Signature Image Fixer + Brand Kit (Maker) \u2014 database records JSON",
+   "url": "https://justinahiggins614-cmyk.github.io/signature-anything-maker-2-0/image-3d/image-fixer/data.json",
+   "category": "Maker Image + 3D 2026-12-28 (Builder G/H)",
+   "status": "LIVE",
+   "description": "Separate product: on-device image fixing, background keying, palette extraction and brand-kit SVG; true AI upscale/cutout ready-for-tap. Form: database records JSON. Separate product networked to master Singularity instance. Maker scope databases, not summed into Singularity total."
+  },
+  {
+   "name": "Signature Image Fixer + Brand Kit (Maker) \u2014 phone app manifest",
+   "url": "https://justinahiggins614-cmyk.github.io/signature-anything-maker-2-0/image-3d/image-fixer/manifest.webmanifest",
+   "category": "Maker Image + 3D 2026-12-28 (Builder G/H)",
+   "status": "LIVE",
+   "description": "Separate product: on-device image fixing, background keying, palette extraction and brand-kit SVG; true AI upscale/cutout ready-for-tap. Form: phone app manifest. Separate product networked to master Singularity instance. Maker scope databases, not summed into Singularity total."
+  },
+  {
+   "name": "Signature Image + 3D Singularity Registry JSON",
+   "url": "https://justinahiggins614-cmyk.github.io/signature-anything-maker-2-0/image-3d/singularity-registry.json",
+   "category": "Maker Image + 3D 2026-12-28 (Builder G/H)",
+   "status": "LIVE",
+   "description": "Machine-readable registry export for the Image + 3D Master Instance: products, routes, 16 Maker-scope databases / 292 records, sources, cloud ready-for-tap and ChatGPT BLOCKED honest labels."
   }
  ],
  "registry_sync_2026_12_28": {
-  "all_links_registry_total": 280,
-  "live": 272,
+  "all_links_registry_total": 458,
+  "live": 450,
   "missing": 1,
   "shard_pending": 7,
   "updated": "2026-12-28",
-  "note": "Curated all-links registry (txt/json/csv synced, LIVE only 200-verified, never delete). Harvest 4,577,377 unique / 174,568 curated unchanged; pattern variants UNVERIFIED, miss-none NOT claimed."
+  "note": "Curated all-links registry (txt/json/csv synced, LIVE only 200-verified, never delete). Builder H appended 33 Maker Image+3D URLs. Harvest 4,577,377 unique / 174,568 curated unchanged; pattern variants UNVERIFIED, miss-none NOT claimed."
  },
  "live_wave_2026_12_28": {
   "added": 64,
@@ -1948,5 +2179,12 @@
   "added": 11,
   "registry": "949->959",
   "singularity_databases": "4855->5167"
+ },
+ "maker_image_3d_2026_12_28": {
+  "added": 33,
+  "registry": "962->966",
+  "singularity_databases": "5191 unchanged",
+  "maker_scope_databases": 16,
+  "note": "All Builder G front-door forms curl-200 verified 2026-12-28; appended same run, deduped."
  }
 }

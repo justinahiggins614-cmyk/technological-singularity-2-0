@@ -1,10 +1,10 @@
 {
  "name": "Tools",
- "thing": "Tools — separate thing, linked not same",
+ "thing": "Tools \u2014 separate thing, linked not same",
  "author": "Anonymous of Peace",
  "free": true,
  "updated": "2026-12-28",
- "total": 41,
+ "total": 45,
  "records": [
   {
    "id": "TOOL-001-universal-calculator",
@@ -333,7 +333,39 @@
    "description": "Coordinator-registered 2026-12-28; scopes labeled.",
    "status": "live hub record",
    "url": "https://justinahiggins614-cmyk.github.io/jah-databases-merge-shard-01/"
+  },
+  {
+   "id": "TOOL-MAKER-IMAGE-3D-HUB",
+   "name": "Signature Image + 3D Master Instance Hub",
+   "category": "maker/image-3d",
+   "description": "Master Instance hub networking separate Image Studio, 3D/Holographic Studio and Image Fixer products into one master Singularity AI; on-device engines live, cloud ready-for-tap.",
+   "status": "live hub record",
+   "url": "https://justinahiggins614-cmyk.github.io/signature-anything-maker-2-0/image-3d/"
+  },
+  {
+   "id": "TOOL-MAKER-IMAGE-STUDIO",
+   "name": "Signature Image Studio (Maker)",
+   "category": "maker/image-3d",
+   "description": "Separate product: prompt to procedural SVG/canvas poster/cover/thumbnail/logo art, PNG/SVG download; cloud AI image ready-for-tap, honestly labelled.",
+   "status": "live hub record",
+   "url": "https://justinahiggins614-cmyk.github.io/signature-anything-maker-2-0/image-3d/image-studio/"
+  },
+  {
+   "id": "TOOL-MAKER-HOLO-3D-STUDIO",
+   "name": "Signature 3D / Holographic Studio (Maker)",
+   "category": "maker/image-3d",
+   "description": "Separate product: canvas 3D wireframe/solid/holographic objects, rotate/zoom, PNG + OBJ export; cloud text/image-to-3D ready-for-tap.",
+   "status": "live hub record",
+   "url": "https://justinahiggins614-cmyk.github.io/signature-anything-maker-2-0/image-3d/holo-3d-studio/"
+  },
+  {
+   "id": "TOOL-MAKER-IMAGE-FIXER",
+   "name": "Signature Image Fixer + Brand Kit (Maker)",
+   "category": "maker/image-3d",
+   "description": "Separate product: on-device image fixing, background keying, palette extraction and brand-kit SVG; true AI upscale/cutout ready-for-tap.",
+   "status": "live hub record",
+   "url": "https://justinahiggins614-cmyk.github.io/signature-anything-maker-2-0/image-3d/image-fixer/"
   }
  ],
- "checksum": "38c3a00bc3b54173aa753dc1078df0a7b296fa955853580b77752ef9d4b3559d"
+ "checksum": "562398e46d8784aeab3e025d0c12d7de15028df101202747c161682d8ba6768b"
 }

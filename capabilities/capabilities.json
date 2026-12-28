@@ -138,7 +138,11 @@
   "maker_skills_databases_scope": 15128,
   "merge_shard_sets": 362,
   "merge_shard_databases_scope": 724,
-  "counts_scope_note": "Singularity db 5,167; Maker 15,128 and shard 724 separate scopes, not summed."
+  "counts_scope_note": "Singularity db 5,167; Maker 15,128 and shard 724 separate scopes, not summed.",
+  "maker_image_3d_products": 4,
+  "maker_image_3d_databases_maker_scope": 16,
+  "maker_image_3d_records": 292,
+  "maker_image_3d_note": "Registry 962->966 (+4 hub/products). Singularity databases unchanged 5,191; Maker 16 databases / 292 records separate scope, NOT summed, no double count."
  },
  "capabilities": [
   {
@@ -19187,6 +19191,82 @@
    "upgrade": "Cloud image/LLM ready-for-tap NOT deployed.",
    "version": "future-flagship-2026-12-28",
    "provenance": "Separate products networked to master instance"
+  },
+  {
+   "id": "maker-image-3d-hub",
+   "name": "Signature Image + 3D Master Instance Hub",
+   "category": "website-type",
+   "description": "Master Instance hub networking separate Image Studio, 3D/Holographic Studio and Image Fixer products into one master Singularity AI; on-device engines live, cloud ready-for-tap. Normal+2.0+phone+accessible, normal database pair + 2.0 database pair + DB AI + database website, independent linked generator.",
+   "inputs": "text",
+   "outputs": "answer/artifact",
+   "invocation": {
+    "type": "link",
+    "url": "https://justinahiggins614-cmyk.github.io/signature-anything-maker-2-0/image-3d/"
+   },
+   "dependencies": [],
+   "test": "tests/test-maker-image-3d-patch-1228.js",
+   "status": "live",
+   "runtime": "static",
+   "upgrade": "Cloud image/3D/upscale ready-for-tap NOT deployed.",
+   "version": "maker-image-3d-2026-12-28",
+   "provenance": "Builder G Maker commit 3e91954; separate product networked to master Singularity instance; Maker-scope databases not summed"
+  },
+  {
+   "id": "maker-image-studio",
+   "name": "Signature Image Studio (Maker)",
+   "category": "website-type",
+   "description": "Separate product: prompt to procedural SVG/canvas poster/cover/thumbnail/logo art, PNG/SVG download; cloud AI image ready-for-tap, honestly labelled. Normal+2.0+phone+accessible, normal database pair + 2.0 database pair + DB AI + database website, independent linked generator.",
+   "inputs": "text",
+   "outputs": "answer/artifact",
+   "invocation": {
+    "type": "link",
+    "url": "https://justinahiggins614-cmyk.github.io/signature-anything-maker-2-0/image-3d/image-studio/"
+   },
+   "dependencies": [],
+   "test": "tests/test-maker-image-3d-patch-1228.js",
+   "status": "live",
+   "runtime": "static",
+   "upgrade": "Cloud image/3D/upscale ready-for-tap NOT deployed.",
+   "version": "maker-image-3d-2026-12-28",
+   "provenance": "Builder G Maker commit 3e91954; separate product networked to master Singularity instance; Maker-scope databases not summed"
+  },
+  {
+   "id": "maker-holo-3d-studio",
+   "name": "Signature 3D / Holographic Studio (Maker)",
+   "category": "website-type",
+   "description": "Separate product: canvas 3D wireframe/solid/holographic objects, rotate/zoom, PNG + OBJ export; cloud text/image-to-3D ready-for-tap. Normal+2.0+phone+accessible, normal database pair + 2.0 database pair + DB AI + database website, independent linked generator.",
+   "inputs": "text",
+   "outputs": "answer/artifact",
+   "invocation": {
+    "type": "link",
+    "url": "https://justinahiggins614-cmyk.github.io/signature-anything-maker-2-0/image-3d/holo-3d-studio/"
+   },
+   "dependencies": [],
+   "test": "tests/test-maker-image-3d-patch-1228.js",
+   "status": "live",
+   "runtime": "static",
+   "upgrade": "Cloud image/3D/upscale ready-for-tap NOT deployed.",
+   "version": "maker-image-3d-2026-12-28",
+   "provenance": "Builder G Maker commit 3e91954; separate product networked to master Singularity instance; Maker-scope databases not summed"
+  },
+  {
+   "id": "maker-image-fixer",
+   "name": "Signature Image Fixer + Brand Kit (Maker)",
+   "category": "website-type",
+   "description": "Separate product: on-device image fixing, background keying, palette extraction and brand-kit SVG; true AI upscale/cutout ready-for-tap. Normal+2.0+phone+accessible, normal database pair + 2.0 database pair + DB AI + database website, independent linked generator.",
+   "inputs": "text",
+   "outputs": "answer/artifact",
+   "invocation": {
+    "type": "link",
+    "url": "https://justinahiggins614-cmyk.github.io/signature-anything-maker-2-0/image-3d/image-fixer/"
+   },
+   "dependencies": [],
+   "test": "tests/test-maker-image-3d-patch-1228.js",
+   "status": "live",
+   "runtime": "static",
+   "upgrade": "Cloud image/3D/upscale ready-for-tap NOT deployed.",
+   "version": "maker-image-3d-2026-12-28",
+   "provenance": "Builder G Maker commit 3e91954; separate product networked to master Singularity instance; Maker-scope databases not summed"
   }
  ]
 }

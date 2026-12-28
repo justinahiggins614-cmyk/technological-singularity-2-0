@@ -3,7 +3,7 @@
  "generated": "2026-12-28",
  "author": "Anonymous of Peace",
  "counts": {
-  "capabilities": 962,
+  "capabilities": 966,
   "section_databases": 1499,
   "per_service_databases": 2560,
   "total_databases": 5191,
@@ -96,9 +96,15 @@
   "jobs_occupations": 1858,
   "future_flagship": 76,
   "maker_skills_sets": 3782,
-  "merge_shard_sets": 362
+  "merge_shard_sets": 362,
+  "maker_image_3d_products": 4,
+  "maker_image_3d_databases_maker_scope": 16
  },
  "recent_activity": [
+  {
+   "date": "2026-12-28",
+   "what": "Maker Image + 3D Master Instance (Builder G) patched into master Singularity: hub + Image Studio + 3D/Holographic Studio + Image Fixer, registry 962->966, Singularity databases 5,191 unchanged, Maker 16 db/292 records separate scope not summed, 33 URLs curl-200 verified and appended to links archive."
+  },
   {
    "date": "2026-12-28",
    "what": "Signature Library live: 79 stored books 77 fields + Whole System + Trajectory, 12 chapters audio, 70,224 generated mix-kind, registry 892 checksum 30/30 databases 1941"

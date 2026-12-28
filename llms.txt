@@ -114,3 +114,6 @@ Upgrade Proposals: https://justinahiggins614-cmyk.github.io/technological-singul
 - 3D Studio: https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/future/3d-studio/
 - Master Instance Hub: https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/future/master-instance/
 - Registry 962, Singularity databases 5,191. ChatGPT review BLOCKED/not consulted 2026-12-28, recorded honestly in flagship sources note.
+
+- Maker Image + 3D Master Instance (Builder G, patched Builder H; registry 962 -> 966, Singularity databases 5,191 unchanged, Maker 16 db / 292 records separate scope NOT summed): hub https://justinahiggins614-cmyk.github.io/signature-anything-maker-2-0/image-3d/ — Image Studio https://justinahiggins614-cmyk.github.io/signature-anything-maker-2-0/image-3d/image-studio/ — 3D/Holographic https://justinahiggins614-cmyk.github.io/signature-anything-maker-2-0/image-3d/holo-3d-studio/ — Image Fixer https://justinahiggins614-cmyk.github.io/signature-anything-maker-2-0/image-3d/image-fixer/ — registry https://justinahiggins614-cmyk.github.io/signature-anything-maker-2-0/image-3d/singularity-registry.json — each normal/original.html + app.html phone + accessible.txt + database.html + generator.html + data.json + manifest.webmanifest. On-device live; cloud ready-for-tap NOT deployed.
+- Registry 966, Singularity databases 5,191.

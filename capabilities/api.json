@@ -22,8 +22,8 @@
   "live": 823,
   "package": 100,
   "pending": 2,
-  "scope_note": "Registry 949->959 (+future 3, Maker B 4, merge shard C 3). Singularity databases 4,855->5,167 (+312). Maker 15,128 + shard 724 separate scopes not summed.",
-  "capabilities": 962,
+  "scope_note": "Registry 949->959 (+future 3, Maker B 4, merge shard C 3). Singularity databases 4,855->5,167 (+312). Maker 15,128 + shard 724 separate scopes not summed. Builder H: registry 962->966 (+4 Maker Image+3D hub/products); Singularity databases unchanged 5,191, Maker 16 db/292 records separate scope NOT summed.",
+  "capabilities": 966,
   "databases": 5191
  },
  "capabilities": [
@@ -8792,6 +8792,78 @@
    "execution": "static",
    "test_report": "tests/test-future-flagship-1228.js",
    "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/future/master-instance/",
+   "inputs": [
+    "text"
+   ],
+   "outputs": [
+    "artifact"
+   ],
+   "dependencies": [],
+   "permissions": [],
+   "offline": true
+  },
+  {
+   "id": "maker-image-3d-hub",
+   "name": "maker-image-3d-hub",
+   "version": "maker-image-3d-2026-12-28",
+   "status": "live",
+   "execution": "static",
+   "test_report": "tests/test-maker-image-3d-patch-1228.js",
+   "url": "https://justinahiggins614-cmyk.github.io/signature-anything-maker-2-0/image-3d/",
+   "inputs": [
+    "text"
+   ],
+   "outputs": [
+    "artifact"
+   ],
+   "dependencies": [],
+   "permissions": [],
+   "offline": true
+  },
+  {
+   "id": "maker-image-studio",
+   "name": "maker-image-studio",
+   "version": "maker-image-3d-2026-12-28",
+   "status": "live",
+   "execution": "static",
+   "test_report": "tests/test-maker-image-3d-patch-1228.js",
+   "url": "https://justinahiggins614-cmyk.github.io/signature-anything-maker-2-0/image-3d/image-studio/",
+   "inputs": [
+    "text"
+   ],
+   "outputs": [
+    "artifact"
+   ],
+   "dependencies": [],
+   "permissions": [],
+   "offline": true
+  },
+  {
+   "id": "maker-holo-3d-studio",
+   "name": "maker-holo-3d-studio",
+   "version": "maker-image-3d-2026-12-28",
+   "status": "live",
+   "execution": "static",
+   "test_report": "tests/test-maker-image-3d-patch-1228.js",
+   "url": "https://justinahiggins614-cmyk.github.io/signature-anything-maker-2-0/image-3d/holo-3d-studio/",
+   "inputs": [
+    "text"
+   ],
+   "outputs": [
+    "artifact"
+   ],
+   "dependencies": [],
+   "permissions": [],
+   "offline": true
+  },
+  {
+   "id": "maker-image-fixer",
+   "name": "maker-image-fixer",
+   "version": "maker-image-3d-2026-12-28",
+   "status": "live",
+   "execution": "static",
+   "test_report": "tests/test-maker-image-3d-patch-1228.js",
+   "url": "https://justinahiggins614-cmyk.github.io/signature-anything-maker-2-0/image-3d/image-fixer/",
    "inputs": [
     "text"
    ],

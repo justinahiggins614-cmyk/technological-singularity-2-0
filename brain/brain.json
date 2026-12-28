@@ -328,6 +328,34 @@
    "category": "future-flagship-coordinator",
    "summary": "Per-set generator/AI forms in shard, patch file linked. Linked master Singularity AI registry/brain/router/tools.",
    "url": "https://justinahiggins614-cmyk.github.io/jah-databases-merge-shard-01/SINGULARITY-PATCH.json"
+  },
+  {
+   "id": "WAVE-maker-image-3d-hub",
+   "title": "Signature Image + 3D Master Instance Hub",
+   "category": "maker-image-3d",
+   "summary": "Master Instance hub networking separate Image Studio, 3D/Holographic Studio and Image Fixer products into one master Singularity AI; on-device engines live, cloud ready-for-tap. Linked master Singularity AI registry/brain/router/tools. Maker-scope databases not summed.",
+   "url": "https://justinahiggins614-cmyk.github.io/signature-anything-maker-2-0/image-3d/"
+  },
+  {
+   "id": "WAVE-maker-image-studio",
+   "title": "Signature Image Studio (Maker)",
+   "category": "maker-image-3d",
+   "summary": "Separate product: prompt to procedural SVG/canvas poster/cover/thumbnail/logo art, PNG/SVG download; cloud AI image ready-for-tap, honestly labelled. Linked master Singularity AI registry/brain/router/tools. Maker-scope databases not summed.",
+   "url": "https://justinahiggins614-cmyk.github.io/signature-anything-maker-2-0/image-3d/image-studio/"
+  },
+  {
+   "id": "WAVE-maker-holo-3d-studio",
+   "title": "Signature 3D / Holographic Studio (Maker)",
+   "category": "maker-image-3d",
+   "summary": "Separate product: canvas 3D wireframe/solid/holographic objects, rotate/zoom, PNG + OBJ export; cloud text/image-to-3D ready-for-tap. Linked master Singularity AI registry/brain/router/tools. Maker-scope databases not summed.",
+   "url": "https://justinahiggins614-cmyk.github.io/signature-anything-maker-2-0/image-3d/holo-3d-studio/"
+  },
+  {
+   "id": "WAVE-maker-image-fixer",
+   "title": "Signature Image Fixer + Brand Kit (Maker)",
+   "category": "maker-image-3d",
+   "summary": "Separate product: on-device image fixing, background keying, palette extraction and brand-kit SVG; true AI upscale/cutout ready-for-tap. Linked master Singularity AI registry/brain/router/tools. Maker-scope databases not summed.",
+   "url": "https://justinahiggins614-cmyk.github.io/signature-anything-maker-2-0/image-3d/image-fixer/"
   }
  ]
 }

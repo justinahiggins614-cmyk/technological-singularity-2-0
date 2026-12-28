@@ -2,9 +2,9 @@ const fs=require('fs'),assert=require('assert');let n=0;const t=(name,fn)=>{fn()
 const SECS=['civ-future-tech','ai-additions','knowledge-libraries','defense-grade-ai','mind-blowing','master-ai-upgrades','grand-list'];
 const ITEMS={'civ-future-tech':33,'ai-additions':7,'knowledge-libraries':24,'defense-grade-ai':14,'mind-blowing':163,'master-ai-upgrades':16,'grand-list':435};
 t('forms each section normal+2.0+phone+accessible+generator forms',()=>{for(const s of SECS)for(const f of ['index.html','original.html','app.html','accessible.html','accessible.txt','manifest.webmanifest','manifest-original.webmanifest','generator.html','generator-original.html','generator-app.html','generator.js','generator.py','data.json','data-signature.json'])assert(fs.existsSync(s+'/'+f),s+'/'+f)});
-t('registry 962 databases 5191 recount',()=>{const cap=JSON.parse(fs.readFileSync('capabilities/capabilities.json'));assert(cap.capabilities.length===962);
+t('registry 966 databases 5191 recount',()=>{const cap=JSON.parse(fs.readFileSync('capabilities/capabilities.json'));assert(cap.capabilities.length===966);
  const db=JSON.parse(fs.readFileSync('databases/databases.json'));const total=db.databases.length+Object.values(db.per_service).reduce((a,v)=>a+v.count,0);assert(total===5191,total);
- const api=JSON.parse(fs.readFileSync('capabilities/api.json'));assert(api.capabilities.length===962)});
+ const api=JSON.parse(fs.readFileSync('capabilities/api.json'));assert(api.capabilities.length===966)});
 t('per-item 4 database forms files exist (sample all sections)',()=>{const db=JSON.parse(fs.readFileSync('databases/databases.json'));
  for(const e of db.databases.filter(e=>/^(civ|ai-add|knowledge|defense|master-ai|grand)-/.test(e.id)))assert(fs.existsSync('databases/'+e.records_file),e.id);
  assert(db.per_service.mind_blowing.count===652);
@@ -28,7 +28,7 @@ t('brain/api/llms/sw patched',()=>{assert(fs.readFileSync('llms.txt','utf8').inc
  assert(JSON.parse(fs.readFileSync('api.json')).live_wave_2026_12_28.databases_after===4855);
  assert(fs.readFileSync('sw.js','utf8').includes('grand-list'));
  assert(JSON.parse(fs.readFileSync('brain/brain.json')).records.some(r=>r.id==='WAVE-grand-list'))});
-console.log(n+'/'+n+' live-wave pass registry 962 databases 5191');
+console.log(n+'/'+n+' live-wave pass registry 966 databases 5191');
 // design wave assertions (appended)
 (function(){const VT=require('../visual-templates/templates.js');const assert2=require('assert');
 assert2(VT.TEMPLATES.length===24);assert2(VT.pickTemplate('space civ future').template.name.includes('Golden Orbit'));

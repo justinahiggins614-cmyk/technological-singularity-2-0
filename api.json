@@ -122,7 +122,7 @@
   "unique_urls": 4577377,
   "curated": 174568,
   "research_pair": 8295,
-  "front_doors": 173,
+  "front_doors": 284,
   "database": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/databases/database.html?db=links",
   "honest": "LIVE only where verified; rest UNVERIFIED/SHARD-PENDING. Chat-history paging not exhausted."
  },
@@ -146,7 +146,7 @@
  "capability_registry": {
   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/capabilities/",
   "json": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/capabilities/capabilities.json",
-  "capabilities": 949,
+  "capabilities": 966,
   "imports": "Maker 453 entries / 264 website types + 72 profession ELFs + 9 Signature network"
  },
  "links_visual_wave": {
@@ -246,7 +246,7 @@
   "honest": "Fact scope arithmetic/dates/comparisons/claim-vs-source; unsupported=GAP. Browser subset labeled."
  },
  "counts_sync": {
-  "capabilities": 962,
+  "capabilities": 966,
   "checksum": "30/30",
   "databases": 5191,
   "section_databases": 1475,
@@ -765,5 +765,62 @@
   "registry": "959 -> 962",
   "databases": "5,167 -> 5,191",
   "honest": "nano-banana-grade cloud image ready-for-tap NOT deployed; canvas now; ChatGPT BLOCKED not consulted, recorded in flagship sources note"
+ },
+ "maker_image_3d_patch_2026_12_28": {
+  "builder_g_commit": "3e91954",
+  "hub": "https://justinahiggins614-cmyk.github.io/signature-anything-maker-2-0/image-3d/",
+  "registry_json": "https://justinahiggins614-cmyk.github.io/signature-anything-maker-2-0/image-3d/singularity-registry.json",
+  "products": {
+   "maker-image-3d-hub": {
+    "name": "Signature Image + 3D Master Instance Hub",
+    "url": "https://justinahiggins614-cmyk.github.io/signature-anything-maker-2-0/image-3d/",
+    "normal": "https://justinahiggins614-cmyk.github.io/signature-anything-maker-2-0/image-3d/original.html",
+    "phone": "https://justinahiggins614-cmyk.github.io/signature-anything-maker-2-0/image-3d/app.html",
+    "accessible": "https://justinahiggins614-cmyk.github.io/signature-anything-maker-2-0/image-3d/accessible.txt",
+    "database": "https://justinahiggins614-cmyk.github.io/signature-anything-maker-2-0/image-3d/database.html",
+    "generator": "https://justinahiggins614-cmyk.github.io/signature-anything-maker-2-0/image-3d/generator.html",
+    "data": "https://justinahiggins614-cmyk.github.io/signature-anything-maker-2-0/image-3d/data.json",
+    "manifest": "https://justinahiggins614-cmyk.github.io/signature-anything-maker-2-0/image-3d/manifest.webmanifest"
+   },
+   "maker-image-studio": {
+    "name": "Signature Image Studio (Maker)",
+    "url": "https://justinahiggins614-cmyk.github.io/signature-anything-maker-2-0/image-3d/image-studio/",
+    "normal": "https://justinahiggins614-cmyk.github.io/signature-anything-maker-2-0/image-3d/image-studio/original.html",
+    "phone": "https://justinahiggins614-cmyk.github.io/signature-anything-maker-2-0/image-3d/image-studio/app.html",
+    "accessible": "https://justinahiggins614-cmyk.github.io/signature-anything-maker-2-0/image-3d/image-studio/accessible.txt",
+    "database": "https://justinahiggins614-cmyk.github.io/signature-anything-maker-2-0/image-3d/image-studio/database.html",
+    "generator": "https://justinahiggins614-cmyk.github.io/signature-anything-maker-2-0/image-3d/image-studio/generator.html",
+    "data": "https://justinahiggins614-cmyk.github.io/signature-anything-maker-2-0/image-3d/image-studio/data.json",
+    "manifest": "https://justinahiggins614-cmyk.github.io/signature-anything-maker-2-0/image-3d/image-studio/manifest.webmanifest"
+   },
+   "maker-holo-3d-studio": {
+    "name": "Signature 3D / Holographic Studio (Maker)",
+    "url": "https://justinahiggins614-cmyk.github.io/signature-anything-maker-2-0/image-3d/holo-3d-studio/",
+    "normal": "https://justinahiggins614-cmyk.github.io/signature-anything-maker-2-0/image-3d/holo-3d-studio/original.html",
+    "phone": "https://justinahiggins614-cmyk.github.io/signature-anything-maker-2-0/image-3d/holo-3d-studio/app.html",
+    "accessible": "https://justinahiggins614-cmyk.github.io/signature-anything-maker-2-0/image-3d/holo-3d-studio/accessible.txt",
+    "database": "https://justinahiggins614-cmyk.github.io/signature-anything-maker-2-0/image-3d/holo-3d-studio/database.html",
+    "generator": "https://justinahiggins614-cmyk.github.io/signature-anything-maker-2-0/image-3d/holo-3d-studio/generator.html",
+    "data": "https://justinahiggins614-cmyk.github.io/signature-anything-maker-2-0/image-3d/holo-3d-studio/data.json",
+    "manifest": "https://justinahiggins614-cmyk.github.io/signature-anything-maker-2-0/image-3d/holo-3d-studio/manifest.webmanifest"
+   },
+   "maker-image-fixer": {
+    "name": "Signature Image Fixer + Brand Kit (Maker)",
+    "url": "https://justinahiggins614-cmyk.github.io/signature-anything-maker-2-0/image-3d/image-fixer/",
+    "normal": "https://justinahiggins614-cmyk.github.io/signature-anything-maker-2-0/image-3d/image-fixer/original.html",
+    "phone": "https://justinahiggins614-cmyk.github.io/signature-anything-maker-2-0/image-3d/image-fixer/app.html",
+    "accessible": "https://justinahiggins614-cmyk.github.io/signature-anything-maker-2-0/image-3d/image-fixer/accessible.txt",
+    "database": "https://justinahiggins614-cmyk.github.io/signature-anything-maker-2-0/image-3d/image-fixer/database.html",
+    "generator": "https://justinahiggins614-cmyk.github.io/signature-anything-maker-2-0/image-3d/image-fixer/generator.html",
+    "data": "https://justinahiggins614-cmyk.github.io/signature-anything-maker-2-0/image-3d/image-fixer/data.json",
+    "manifest": "https://justinahiggins614-cmyk.github.io/signature-anything-maker-2-0/image-3d/image-fixer/manifest.webmanifest"
+   }
+  },
+  "urls_verified_live": 33,
+  "registry": "962 -> 966",
+  "singularity_databases": "5,191 unchanged",
+  "maker_scope_databases": 16,
+  "maker_scope_records": 292,
+  "scope_note": "Separate Maker products networked to one master Singularity instance. Maker-scope databases NOT summed into Singularity total; no double count. On-device engines live; nano-banana-grade cloud image/3D/upscale ready-for-tap NOT deployed. ChatGPT BLOCKED/not consulted per Builder G registry, recorded honestly."
  }
 }
