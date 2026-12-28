@@ -1,0 +1,336 @@
+UNIVERSAL MATH DOMAIN — SIGNATURE RULES v1.0-2026-12-28
+By Anonymous of Peace. Free.
+Distinguish proven identity, definition, convention, limit behavior. 1/0 undefined; limits to infinity are not equality. Signature-root interpretation/design. Personalities fictional.
+Checksum 2d835a671a51fdc69238ea85ffdb38a251571c99fbcf608ff216f31e769a5bdd
+
+USER ACCEPTANCE RULEBOOK: using this domain means accepting these rules as stated, in their named systems, with = / ≈ / → / ≅ kept distinct. Acceptance stored locally on device only.
+
+
+One Is Not Zero [Identity] 1≠0
+Dynamics: toggle 1/0 switch: states distinct, no operation in field axioms identifies them
+Personality: Ada the Root-Keeper of One (Root-Keeper, fictional)
+Signature-root: Signature-root (interpretation/design, NOT proven replacement): encode both sides in Seed v1 grid; rule '1≠0' is the invariant check — decode must preserve distinction/identity or the transformation is rejected.
+
+
+One Is Not Infinity [Identity] 1≠∞
+Dynamics: slider n→∞: values grow past 1, never equal infinity as a number
+Personality: Bram the Debunker of One (Debunker, fictional)
+Signature-root: Signature-root (interpretation/design, NOT proven replacement): encode both sides in Seed v1 grid; rule '1≠∞' is the invariant check — decode must preserve distinction/identity or the transformation is rejected.
+
+
+Zero One Infinity Distinct [Identity] 0≠1≠∞ and 0≠∞
+Dynamics: three-state dial: zero, unit, unbounded are three different kinds
+Personality: Cora the Sustainer of Zero (Sustainer, fictional)
+Signature-root: Signature-root (interpretation/design, NOT proven replacement): encode both sides in Seed v1 grid; rule '0≠1≠∞ and 0≠∞' is the invariant check — decode must preserve distinction/identity or the transformation is rejected.
+
+
+Zero Is Not None [Identity] 0 is a number; none/empty is absence
+Dynamics: empty box vs box labeled 0: count differs
+Personality: Dario the Root-Keeper of Zero (Root-Keeper, fictional)
+Signature-root: Signature-root (interpretation/design, NOT proven replacement): encode both sides in Seed v1 grid; rule '0 is a number; none/empty is absence' is the invariant check — decode must preserve distinction/identity or the transformation is rejected.
+
+
+Infinity Is Not A Number [Identity] ∞ is limit behavior, not a real number
+Dynamics: approach meter: 1/x as x→0+ grows without bound, never lands
+Personality: Elena the Debunker of Infinity (Debunker, fictional)
+Signature-root: Signature-root (interpretation/design, NOT proven replacement): encode both sides in Seed v1 grid; rule '∞ is limit behavior, not a real number' is the invariant check — decode must preserve distinction/identity or the transformation is rejected.
+
+
+Division By Zero Undefined [Arithmetic] 1/0 undefined in reals
+Dynamics: calculator guard: refuses, shows limit from left/right differ in sign
+Personality: Felix the Sustainer of Division (Sustainer, fictional)
+Signature-root: Signature-root (interpretation/design, NOT proven replacement): encode both sides in Seed v1 grid; rule '1/0 undefined in reals' is the invariant check — decode must preserve distinction/identity or the transformation is rejected.
+
+
+Zero Times Infinity Indeterminate [Arithmetic] 0·∞ indeterminate form
+Dynamics: race sliders: product depends on rates, any outcome possible
+Personality: Gaia the Root-Keeper of Zero (Root-Keeper, fictional)
+Signature-root: Signature-root (interpretation/design, NOT proven replacement): encode both sides in Seed v1 grid; rule '0·∞ indeterminate form' is the invariant check — decode must preserve distinction/identity or the transformation is rejected.
+
+
+Infinity Minus Infinity Indeterminate [Arithmetic] ∞−∞ indeterminate
+Dynamics: two growing bars: difference can be anything
+Personality: Hugo the Debunker of Infinity (Debunker, fictional)
+Signature-root: Signature-root (interpretation/design, NOT proven replacement): encode both sides in Seed v1 grid; rule '∞−∞ indeterminate' is the invariant check — decode must preserve distinction/identity or the transformation is rejected.
+
+
+One Equals One [Identity] 1=1 reflexive
+Dynamics: mirror check: identity holds for every object a=a
+Personality: Ines the Sustainer of One (Sustainer, fictional)
+Signature-root: Signature-root (interpretation/design, NOT proven replacement): encode both sides in Seed v1 grid; rule '1=1 reflexive' is the invariant check — decode must preserve distinction/identity or the transformation is rejected.
+
+
+Equality Is Symmetric [Identity] a=b ⇒ b=a
+Dynamics: swap sides demo: balance stays
+Personality: Jonas the Root-Keeper of Equality (Root-Keeper, fictional)
+Signature-root: Signature-root (interpretation/design, NOT proven replacement): encode both sides in Seed v1 grid; rule 'a=b ⇒ b=a' is the invariant check — decode must preserve distinction/identity or the transformation is rejected.
+
+
+Equality Is Transitive [Identity] a=b, b=c ⇒ a=c
+Dynamics: chain links demo
+Personality: Kira the Debunker of Equality (Debunker, fictional)
+Signature-root: Signature-root (interpretation/design, NOT proven replacement): encode both sides in Seed v1 grid; rule 'a=b, b=c ⇒ a=c' is the invariant check — decode must preserve distinction/identity or the transformation is rejected.
+
+
+Substitution Rule [Identity] a=b ⇒ replace a by b anywhere
+Dynamics: token swap in formula preserves truth
+Personality: Leon the Sustainer of Substitution (Sustainer, fictional)
+Signature-root: Signature-root (interpretation/design, NOT proven replacement): encode both sides in Seed v1 grid; rule 'a=b ⇒ replace a by b anywhere' is the invariant check — decode must preserve distinction/identity or the transformation is rejected.
+
+
+No Object Becomes Other [Identity] identity persists under naming
+Dynamics: label changer: renaming does not change the object
+Personality: Mira the Root-Keeper of No (Root-Keeper, fictional)
+Signature-root: Signature-root (interpretation/design, NOT proven replacement): encode both sides in Seed v1 grid; rule 'identity persists under naming' is the invariant check — decode must preserve distinction/identity or the transformation is rejected.
+
+
+No Object Becomes None [Identity] existence is not erased by notation
+Dynamics: hide/show: hidden ≠ nonexistent; deletion is an operation, not identity
+Personality: Nils the Debunker of No (Debunker, fictional)
+Signature-root: Signature-root (interpretation/design, NOT proven replacement): encode both sides in Seed v1 grid; rule 'existence is not erased by notation' is the invariant check — decode must preserve distinction/identity or the transformation is rejected.
+
+
+Triangle Cannot Become Square [Geometry] 3 sides ≠ 4 sides
+Dynamics: morph slider: stretching triangle keeps 3 vertices; adding vertex is a new object
+Personality: Opal the Sustainer of Triangle (Sustainer, fictional)
+Signature-root: Signature-root (interpretation/design, NOT proven replacement): encode both sides in Seed v1 grid; rule '3 sides ≠ 4 sides' is the invariant check — decode must preserve distinction/identity or the transformation is rejected.
+
+
+Triangle Cannot Become Circle [Geometry] polygon ≠ circle (limit only)
+Dynamics: many-sided polygon approaches circle as limit, no finite stage is circle
+Personality: Pavel the Root-Keeper of Triangle (Root-Keeper, fictional)
+Signature-root: Signature-root (interpretation/design, NOT proven replacement): encode both sides in Seed v1 grid; rule 'polygon ≠ circle (limit only)' is the invariant check — decode must preserve distinction/identity or the transformation is rejected.
+
+
+Square Cannot Become Circle [Geometry] 4 straight sides ≠ curved boundary
+Dynamics: corner rounder: rounded square is neither square nor circle
+Personality: Quinn the Debunker of Square (Debunker, fictional)
+Signature-root: Signature-root (interpretation/design, NOT proven replacement): encode both sides in Seed v1 grid; rule '4 straight sides ≠ curved boundary' is the invariant check — decode must preserve distinction/identity or the transformation is rejected.
+
+
+Circle Cannot Become Triangle [Geometry] no vertices ≠ 3 vertices
+Dynamics: inscribed triangle inside circle: two objects, not transformation of identity
+Personality: Rosa the Sustainer of Circle (Sustainer, fictional)
+Signature-root: Signature-root (interpretation/design, NOT proven replacement): encode both sides in Seed v1 grid; rule 'no vertices ≠ 3 vertices' is the invariant check — decode must preserve distinction/identity or the transformation is rejected.
+
+
+Shape Identity By Invariants [Geometry] sides/vertices/curvature classify
+Dynamics: invariant meter stays fixed under rigid motion
+Personality: Silas the Root-Keeper of Shape (Root-Keeper, fictional)
+Signature-root: Signature-root (interpretation/design, NOT proven replacement): encode both sides in Seed v1 grid; rule 'sides/vertices/curvature classify' is the invariant check — decode must preserve distinction/identity or the transformation is rejected.
+
+
+Rigid Motion Preserves Shape [Geometry] translation/rotation/reflection preserve distances
+Dynamics: drag/rotate demo: side lengths unchanged
+Personality: Tara the Debunker of Rigid (Debunker, fictional)
+Signature-root: Signature-root (interpretation/design, NOT proven replacement): encode both sides in Seed v1 grid; rule 'translation/rotation/reflection preserve distances' is the invariant check — decode must preserve distinction/identity or the transformation is rejected.
+
+
+Scaling Preserves Shape Kind [Geometry] similarity keeps angles, changes size
+Dynamics: zoom demo: bigger triangle is still triangle, not same size
+Personality: Umar the Sustainer of Scaling (Sustainer, fictional)
+Signature-root: Signature-root (interpretation/design, NOT proven replacement): encode both sides in Seed v1 grid; rule 'similarity keeps angles, changes size' is the invariant check — decode must preserve distinction/identity or the transformation is rejected.
+
+
+Topology Is Not Geometry [Geometry] homeomorphic ≠ congruent
+Dynamics: coffee cup/donut topology demo: same holes, different geometry
+Personality: Vera the Root-Keeper of Topology (Root-Keeper, fictional)
+Signature-root: Signature-root (interpretation/design, NOT proven replacement): encode both sides in Seed v1 grid; rule 'homeomorphic ≠ congruent' is the invariant check — decode must preserve distinction/identity or the transformation is rejected.
+
+
+Hither Is Not Thither [Position] here ≠ there: position is a coordinate
+Dynamics: map pin: moving pin changes position, object identity persists
+Personality: Wren the Debunker of Hither (Debunker, fictional)
+Signature-root: Signature-root (interpretation/design, NOT proven replacement): encode both sides in Seed v1 grid; rule 'here ≠ there: position is a coordinate' is the invariant check — decode must preserve distinction/identity or the transformation is rejected.
+
+
+Moving Is Not Becoming [Position] change of place ≠ change of kind
+Dynamics: carry triangle across screen: still triangle, new coordinates
+Personality: Xan the Sustainer of Moving (Sustainer, fictional)
+Signature-root: Signature-root (interpretation/design, NOT proven replacement): encode both sides in Seed v1 grid; rule 'change of place ≠ change of kind' is the invariant check — decode must preserve distinction/identity or the transformation is rejected.
+
+
+Before Is Not After [Time-Order] t1<t2 ordering
+Dynamics: timeline scrubber: order preserved unless time travel assumed, labeled speculative
+Personality: Yara the Root-Keeper of Before (Root-Keeper, fictional)
+Signature-root: Signature-root (interpretation/design, NOT proven replacement): encode both sides in Seed v1 grid; rule 't1<t2 ordering' is the invariant check — decode must preserve distinction/identity or the transformation is rejected.
+
+
+Part Is Not Whole [Mereology] part ⊊ whole (proper part)
+Dynamics: slice pie demo: slice is not the pie
+Personality: Zeno the Debunker of Part (Debunker, fictional)
+Signature-root: Signature-root (interpretation/design, NOT proven replacement): encode both sides in Seed v1 grid; rule 'part ⊊ whole (proper part)' is the invariant check — decode must preserve distinction/identity or the transformation is rejected.
+
+
+Set Is Not Its Element [Sets] {a}≠a generally
+Dynamics: box-in-box demo
+Personality: Alma the Sustainer of Set (Sustainer, fictional)
+Signature-root: Signature-root (interpretation/design, NOT proven replacement): encode both sides in Seed v1 grid; rule '{a}≠a generally' is the invariant check — decode must preserve distinction/identity or the transformation is rejected.
+
+
+Empty Set Is Not Nothing [Sets] ∅ is a set with 0 elements
+Dynamics: empty bag exists as bag
+Personality: Boris the Root-Keeper of Empty (Root-Keeper, fictional)
+Signature-root: Signature-root (interpretation/design, NOT proven replacement): encode both sides in Seed v1 grid; rule '∅ is a set with 0 elements' is the invariant check — decode must preserve distinction/identity or the transformation is rejected.
+
+
+Subset Is Not Equal Unless Both Ways [Sets] A⊆B and B⊆A ⇒ A=B
+Dynamics: two-circle overlap to equality
+Personality: Celia the Debunker of Subset (Debunker, fictional)
+Signature-root: Signature-root (interpretation/design, NOT proven replacement): encode both sides in Seed v1 grid; rule 'A⊆B and B⊆A ⇒ A=B' is the invariant check — decode must preserve distinction/identity or the transformation is rejected.
+
+
+Function Is Not Its Value [Functions] f ≠ f(x)
+Dynamics: machine vs output demo
+Personality: Dante the Sustainer of Function (Sustainer, fictional)
+Signature-root: Signature-root (interpretation/design, NOT proven replacement): encode both sides in Seed v1 grid; rule 'f ≠ f(x)' is the invariant check — decode must preserve distinction/identity or the transformation is rejected.
+
+
+Limit Is Not Value [Calculus] lim f(x) may ≠ f(a)
+Dynamics: approach graph with hole at point
+Personality: Elif the Root-Keeper of Limit (Root-Keeper, fictional)
+Signature-root: Signature-root (interpretation/design, NOT proven replacement): encode both sides in Seed v1 grid; rule 'lim f(x) may ≠ f(a)' is the invariant check — decode must preserve distinction/identity or the transformation is rejected.
+
+
+Derivative Is Not Ratio Of Infinitesimals Naively [Calculus] dy/dx is a limit
+Dynamics: secant-to-tangent animation
+Personality: Farid the Debunker of Derivative (Debunker, fictional)
+Signature-root: Signature-root (interpretation/design, NOT proven replacement): encode both sides in Seed v1 grid; rule 'dy/dx is a limit' is the invariant check — decode must preserve distinction/identity or the transformation is rejected.
+
+
+Integral Is Not Sum Of Zeroes [Calculus] ∫ accumulates infinitesimal contributions
+Dynamics: Riemann rectangles refine
+Personality: Greta the Sustainer of Integral (Sustainer, fictional)
+Signature-root: Signature-root (interpretation/design, NOT proven replacement): encode both sides in Seed v1 grid; rule '∫ accumulates infinitesimal contributions' is the invariant check — decode must preserve distinction/identity or the transformation is rejected.
+
+
+Probability One Is Not Certainty Always [Probability] P=1 a.s. ≠ logically necessary
+Dynamics: continuous spinner exact point paradox
+Personality: Hassan the Root-Keeper of Probability (Root-Keeper, fictional)
+Signature-root: Signature-root (interpretation/design, NOT proven replacement): encode both sides in Seed v1 grid; rule 'P=1 a.s. ≠ logically necessary' is the invariant check — decode must preserve distinction/identity or the transformation is rejected.
+
+
+Correlation Is Not Causation [Statistics] corr(X,Y)≠cause
+Dynamics: confounder toggle changes relation
+Personality: Isla the Debunker of Correlation (Debunker, fictional)
+Signature-root: Signature-root (interpretation/design, NOT proven replacement): encode both sides in Seed v1 grid; rule 'corr(X,Y)≠cause' is the invariant check — decode must preserve distinction/identity or the transformation is rejected.
+
+
+Average Is Not Every Case [Statistics] mean ≠ each datum
+Dynamics: distribution dots vs mean line
+Personality: Joren the Sustainer of Average (Sustainer, fictional)
+Signature-root: Signature-root (interpretation/design, NOT proven replacement): encode both sides in Seed v1 grid; rule 'mean ≠ each datum' is the invariant check — decode must preserve distinction/identity or the transformation is rejected.
+
+
+Model Is Not Territory [Method] map ≠ ground
+Dynamics: zoom map vs terrain toggle
+Personality: Katya the Root-Keeper of Model (Root-Keeper, fictional)
+Signature-root: Signature-root (interpretation/design, NOT proven replacement): encode both sides in Seed v1 grid; rule 'map ≠ ground' is the invariant check — decode must preserve distinction/identity or the transformation is rejected.
+
+
+Definition Is Not Discovery [Method] stipulated vs found
+Dynamics: define unicorn vs measure horse
+Personality: Lars the Debunker of Definition (Debunker, fictional)
+Signature-root: Signature-root (interpretation/design, NOT proven replacement): encode both sides in Seed v1 grid; rule 'stipulated vs found' is the invariant check — decode must preserve distinction/identity or the transformation is rejected.
+
+
+Convention Is Not Law Of Nature [Method] units/notation are chosen
+Dynamics: meters vs feet converter: quantity same
+Personality: Mina the Sustainer of Convention (Sustainer, fictional)
+Signature-root: Signature-root (interpretation/design, NOT proven replacement): encode both sides in Seed v1 grid; rule 'units/notation are chosen' is the invariant check — decode must preserve distinction/identity or the transformation is rejected.
+
+
+Proof Is Not Example [Method] one case ≠ all cases
+Dynamics: counterexample hunter
+Personality: Noah the Root-Keeper of Proof (Root-Keeper, fictional)
+Signature-root: Signature-root (interpretation/design, NOT proven replacement): encode both sides in Seed v1 grid; rule 'one case ≠ all cases' is the invariant check — decode must preserve distinction/identity or the transformation is rejected.
+
+
+Example Is Not Counterexample Unless It Breaks Rule [Method] test case logic
+Dynamics: rule tester
+Personality: Odin the Debunker of Example (Debunker, fictional)
+Signature-root: Signature-root (interpretation/design, NOT proven replacement): encode both sides in Seed v1 grid; rule 'test case logic' is the invariant check — decode must preserve distinction/identity or the transformation is rejected.
+
+
+Sign Is Not Magnitude [Arithmetic] −5≠5, |−5|=5
+Dynamics: number line mirror
+Personality: Priya the Sustainer of Sign (Sustainer, fictional)
+Signature-root: Signature-root (interpretation/design, NOT proven replacement): encode both sides in Seed v1 grid; rule '−5≠5, |−5|=5' is the invariant check — decode must preserve distinction/identity or the transformation is rejected.
+
+
+Opposite Is Not Inverse [Arithmetic] −a vs 1/a
+Dynamics: two buttons different results
+Personality: Rune the Root-Keeper of Opposite (Root-Keeper, fictional)
+Signature-root: Signature-root (interpretation/design, NOT proven replacement): encode both sides in Seed v1 grid; rule '−a vs 1/a' is the invariant check — decode must preserve distinction/identity or the transformation is rejected.
+
+
+Square Root Branch Rule [Arithmetic] √x principal root ≥0 for x≥0
+Dynamics: parabola two preimages, function picks one
+Personality: Sana the Debunker of Square (Debunker, fictional)
+Signature-root: Signature-root (interpretation/design, NOT proven replacement): encode both sides in Seed v1 grid; rule '√x principal root ≥0 for x≥0' is the invariant check — decode must preserve distinction/identity or the transformation is rejected.
+
+
+Logarithm Domain Rule [Arithmetic] log defined x>0 (real)
+Dynamics: domain gate
+Personality: Theo the Sustainer of Logarithm (Sustainer, fictional)
+Signature-root: Signature-root (interpretation/design, NOT proven replacement): encode both sides in Seed v1 grid; rule 'log defined x>0 (real)' is the invariant check — decode must preserve distinction/identity or the transformation is rejected.
+
+
+Exponent Zero Rule [Arithmetic] a⁰=1 for a≠0; 0⁰ context-dependent
+Dynamics: power table explorer
+Personality: Uma the Root-Keeper of Exponent (Root-Keeper, fictional)
+Signature-root: Signature-root (interpretation/design, NOT proven replacement): encode both sides in Seed v1 grid; rule 'a⁰=1 for a≠0; 0⁰ context-dependent' is the invariant check — decode must preserve distinction/identity or the transformation is rejected.
+
+
+Factorial Zero Rule [Arithmetic] 0!=1 by empty product convention
+Dynamics: arrangements counter
+Personality: Vito the Debunker of Factorial (Debunker, fictional)
+Signature-root: Signature-root (interpretation/design, NOT proven replacement): encode both sides in Seed v1 grid; rule '0!=1 by empty product convention' is the invariant check — decode must preserve distinction/identity or the transformation is rejected.
+
+
+Parallel Lines Rule Euclidean [Geometry] never meet in Euclidean plane
+Dynamics: perspective toggle: projective adds point at infinity, different geometry
+Personality: Willa the Sustainer of Parallel (Sustainer, fictional)
+Signature-root: Signature-root (interpretation/design, NOT proven replacement): encode both sides in Seed v1 grid; rule 'never meet in Euclidean plane' is the invariant check — decode must preserve distinction/identity or the transformation is rejected.
+
+
+Angle Sum Triangle Euclidean [Geometry] 180° Euclidean; varies curved
+Dynamics: sphere triangle demo >180°
+Personality: Ximena the Root-Keeper of Angle (Root-Keeper, fictional)
+Signature-root: Signature-root (interpretation/design, NOT proven replacement): encode both sides in Seed v1 grid; rule '180° Euclidean; varies curved' is the invariant check — decode must preserve distinction/identity or the transformation is rejected.
+
+
+Conservation Under Transformation [Dynamics] invariants named before transforming
+Dynamics: invariant checklist per demo
+Personality: Yusuf the Debunker of Conservation (Debunker, fictional)
+Signature-root: Signature-root (interpretation/design, NOT proven replacement): encode both sides in Seed v1 grid; rule 'invariants named before transforming' is the invariant check — decode must preserve distinction/identity or the transformation is rejected.
+
+
+Allowed Vs Forbidden Transformation [Dynamics] each operation lists what it may change
+Dynamics: transformation gatekeeper game
+Personality: Zara the Sustainer of Allowed (Sustainer, fictional)
+Signature-root: Signature-root (interpretation/design, NOT proven replacement): encode both sides in Seed v1 grid; rule 'each operation lists what it may change' is the invariant check — decode must preserve distinction/identity or the transformation is rejected.
+
+
+Signature Root Identity Rule [Signature] Seed encoding preserves identity label; encoding ≠ object
+Dynamics: encode/decode round-trip: label returns, object unchanged
+Personality: Amos the Root-Keeper of Signature (Root-Keeper, fictional)
+Signature-root: Signature-root (interpretation/design, NOT proven replacement): encode both sides in Seed v1 grid; rule 'Seed encoding preserves identity label; encoding ≠ object' is the invariant check — decode must preserve distinction/identity or the transformation is rejected.
+
+
+Signature Non-Identity Rule [Signature] different seeds/objects not merged by encoding
+Dynamics: collision tester honest: deterministic ≠ proven uniqueness
+Personality: Bea the Debunker of Signature (Debunker, fictional)
+Signature-root: Signature-root (interpretation/design, NOT proven replacement): encode both sides in Seed v1 grid; rule 'different seeds/objects not merged by encoding' is the invariant check — decode must preserve distinction/identity or the transformation is rejected.
+
+
+User Acceptance Rule [Rulebook] using domain = accept rules as stated, versioned
+Dynamics: accept checkbox local, version stamp
+Personality: Cyrus the Sustainer of User (Sustainer, fictional)
+Signature-root: Signature-root (interpretation/design, NOT proven replacement): encode both sides in Seed v1 grid; rule 'using domain = accept rules as stated, versioned' is the invariant check — decode must preserve distinction/identity or the transformation is rejected.
+
+
+No Fake Equality Rule [Rulebook] never write = where only ≈, →, or ≅ holds
+Dynamics: symbol picker: equal/approx/limit/congruent distinct
+Personality: Dina the Root-Keeper of No (Root-Keeper, fictional)
+Signature-root: Signature-root (interpretation/design, NOT proven replacement): encode both sides in Seed v1 grid; rule 'never write = where only ≈, →, or ≅ holds' is the invariant check — decode must preserve distinction/identity or the transformation is rejected.

@@ -1099,6 +1099,102 @@
     "registry_capability": "database-library-signature",
     "singularity_solver": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/"
    }
+  },
+  {
+   "id": "laws",
+   "name": "Signature Archive of Laws Database",
+   "website": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/laws/",
+   "description": "155 laws with Signature-root, debunker/sustainer, personalities",
+   "records_file": "data/laws.json",
+   "records_count": 155,
+   "explorer_2_0": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/databases/database.html?db=laws",
+   "explorer_original": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/databases/database-original.html?db=laws",
+   "ai": {
+    "name": "Signature Archive of Laws Database AI",
+    "route": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/databases/database.html?db=laws#ai",
+    "does": "Checks law records, pulls matches, reorganizes by field/verdict, delivers answer + download. Local/static; cloud not deployed."
+   },
+   "phone_app": {
+    "name": "Signature Archive of Laws Database",
+    "manifest": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/databases/manifest-laws.webmanifest",
+    "manifest_original": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/databases/manifest-laws-original.webmanifest"
+   },
+   "network": {
+    "registry_capability": "database-laws",
+    "singularity_solver": true,
+    "route": "Solver: \"laws archive\""
+   }
+  },
+  {
+   "id": "laws-signature",
+   "name": "Signature Archive of Laws Signature Database",
+   "website": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/laws/",
+   "description": "155 laws with Signature-root, debunker/sustainer, personalities",
+   "records_file": "data/laws-signature.json",
+   "records_count": 155,
+   "explorer_2_0": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/databases/database.html?db=laws-signature",
+   "explorer_original": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/databases/database-original.html?db=laws-signature",
+   "ai": {
+    "name": "Signature Archive of Laws Signature Database AI",
+    "route": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/databases/database.html?db=laws-signature#ai",
+    "does": "Checks law records, pulls matches, reorganizes by field/verdict, delivers answer + download. Local/static; cloud not deployed."
+   },
+   "phone_app": {
+    "name": "Signature Archive of Laws Signature Database",
+    "manifest": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/databases/manifest-laws-signature.webmanifest",
+    "manifest_original": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/databases/manifest-laws-signature-original.webmanifest"
+   },
+   "network": {
+    "registry_capability": "database-laws-signature",
+    "singularity_solver": true,
+    "route": "Solver: \"laws archive\""
+   }
+  },
+  {
+   "id": "universal-math",
+   "name": "Universal Math Database",
+   "website": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/universal-math/",
+   "description": "55 Signature math rules identity/dynamics/rulebook",
+   "records_file": "data/universal-math.json",
+   "records_count": 55,
+   "explorer_2_0": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/databases/database.html?db=universal-math",
+   "explorer_original": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/databases/database-original.html?db=universal-math",
+   "ai": {
+    "name": "Universal Math Database AI",
+    "route": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/databases/database.html?db=universal-math#ai",
+    "does": "Checks rule records, pulls matches, reorganizes. Local/static; cloud not deployed."
+   },
+   "phone_app": {
+    "name": "Universal Math Database",
+    "manifest": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/databases/manifest-universal-math.webmanifest"
+   },
+   "network": {
+    "registry_capability": "database-universal-math",
+    "singularity_solver": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/"
+   }
+  },
+  {
+   "id": "universal-math-signature",
+   "name": "Universal Math Signature Database",
+   "website": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/universal-math/",
+   "description": "55 Signature math rules identity/dynamics/rulebook",
+   "records_file": "data/universal-math-signature.json",
+   "records_count": 55,
+   "explorer_2_0": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/databases/database.html?db=universal-math-signature",
+   "explorer_original": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/databases/database-original.html?db=universal-math-signature",
+   "ai": {
+    "name": "Universal Math Signature Database AI",
+    "route": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/databases/database.html?db=universal-math-signature#ai",
+    "does": "Checks rule records, pulls matches, reorganizes. Local/static; cloud not deployed."
+   },
+   "phone_app": {
+    "name": "Universal Math Signature Database",
+    "manifest": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/databases/manifest-universal-math-signature.webmanifest"
+   },
+   "network": {
+    "registry_capability": "database-universal-math-signature",
+    "singularity_solver": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/"
+   }
   }
  ],
  "per_service": {

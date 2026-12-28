@@ -2,7 +2,7 @@
  "name": "Universal Capability Registry \u2014 Singularity 2.0",
  "author": "Anonymous of Peace",
  "free": true,
- "version": "signature-library-2026-12-28",
+ "version": "universal-math-2026-12-28",
  "updated": "2026-12-28",
  "rule": "Static = runs now on Pages. Non-static = backend spec ready, NOT deployed. Package = built, not live. No fake backend, no fake employees.",
  "categories": [
@@ -34,7 +34,7 @@
   "original_and_2_0": true,
   "phone_app": true,
   "note": "jobs_total = 1,858 directory + computer-chip-maker + nothing-maker product pages",
-  "databases_total": 31,
+  "databases_total": 37,
   "per_service_databases": 1908,
   "database_ai": true,
   "database_2_0": true,
@@ -102,7 +102,11 @@
   "jobs_pages_note": "1,860 pages = 1,858 occupations + computer-chip-maker + nothing-maker product pages",
   "library_books_stored": 131,
   "library_fields": 129,
-  "library_mix_kind_generated": 214656
+  "library_mix_kind_generated": 214656,
+  "laws_total": 155,
+  "laws_personalities": 155,
+  "laws_checksum": "86293d354f5c22fb",
+  "universal_math_rules": 55
  },
  "capabilities": [
   {
@@ -17608,6 +17612,165 @@
    "test": "tests/test-signature-library-1228.js",
    "version": "2026-12-28",
    "provenance": "Justin orders 2026-12-28 12:54-12:57 EST books every subject/mix/kind, biggest library, all fields, >=12 chapters"
+  },
+  {
+   "id": "signature-laws-archive",
+   "name": "Signature Archive of Laws",
+   "category": "science",
+   "description": "155 math/science laws, Signature-root + debunker/sustainer versions, personality per law, original+2.0, own AI+generator each",
+   "status": "live",
+   "runtime": "static",
+   "upgrade": "Deepen proof/history waves; cloud personality LLM not deployed.",
+   "invocation": {
+    "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/laws/",
+    "route": "Solver: \"laws archive\" / \"debunk a law\""
+   },
+   "inputs": [
+    "law / field / verdict"
+   ],
+   "outputs": [
+    "law / personality chat / generated example"
+   ],
+   "dependencies": [
+    "ai-brain",
+    "capability-registry",
+    "databases-hub",
+    "signature-library"
+   ],
+   "test": "tests/test-signature-laws-1228.js",
+   "version": "2026-12-28",
+   "provenance": "Justin order 2026-12-28 13:05 EST every math/science law signature archive + signature version root/debunker/sustainer personalities 2.0 AI generator patch main Singularity"
+  },
+  {
+   "id": "database-laws",
+   "name": "Signature Archive of Laws Database + AI",
+   "category": "data",
+   "description": "155 law records, DB AI, original/2.0 explorers, separate apps",
+   "status": "live",
+   "runtime": "static",
+   "upgrade": "Generated examples labeled.",
+   "invocation": {
+    "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/databases/database.html?db=laws",
+    "route": "Solver: \"laws archive\""
+   },
+   "inputs": [
+    "law query"
+   ],
+   "outputs": [
+    "records"
+   ],
+   "dependencies": [
+    "ai-brain",
+    "databases-hub"
+   ],
+   "test": "tests/test-signature-laws-1228.js",
+   "version": "2026-12-28",
+   "provenance": "Justin order 2026-12-28 13:05 EST"
+  },
+  {
+   "id": "database-laws-signature",
+   "name": "Signature Archive of Laws Signature Database + AI",
+   "category": "data",
+   "description": "155 Signature law records seed-stamped checksum, DB AI, separate apps",
+   "status": "live",
+   "runtime": "static",
+   "upgrade": "Signature-root interpretation labeled.",
+   "invocation": {
+    "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/databases/database.html?db=laws-signature",
+    "route": "Solver: \"laws archive\""
+   },
+   "inputs": [
+    "law query"
+   ],
+   "outputs": [
+    "records"
+   ],
+   "dependencies": [
+    "ai-brain",
+    "databases-hub"
+   ],
+   "test": "tests/test-signature-laws-1228.js",
+   "version": "2026-12-28",
+   "provenance": "Justin order 2026-12-28 13:05 EST"
+  },
+  {
+   "id": "universal-math-domain",
+   "name": "Universal Math Domain \u2014 Signature Rules",
+   "category": "science",
+   "description": "55 identity/arithmetic/geometry/position rules (1\u22600, 1\u2260\u221e, triangle\u2260square/circle, hither/thither), dynamics, rulebook, personality+AI+generator each",
+   "status": "live",
+   "runtime": "static",
+   "upgrade": "More rules waves; cloud not deployed.",
+   "invocation": {
+    "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/universal-math/",
+    "route": "Solver: \"universal math\" / \"triangle cannot become square\""
+   },
+   "inputs": [
+    "rule"
+   ],
+   "outputs": [
+    "dynamics demo / personality chat"
+   ],
+   "dependencies": [
+    "signature-laws-archive",
+    "ai-brain",
+    "databases-hub"
+   ],
+   "test": "tests/test-universal-math-1228.js",
+   "version": "2026-12-28",
+   "provenance": "Justin order 2026-12-28 13:09 EST universal math domain all rules signature"
+  },
+  {
+   "id": "database-universal-math",
+   "name": "Universal Math Database + AI",
+   "category": "data",
+   "description": "55 rule records, DB AI, original/2.0, apps",
+   "status": "live",
+   "runtime": "static",
+   "upgrade": "Generated challenges labeled.",
+   "invocation": {
+    "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/databases/database.html?db=universal-math",
+    "route": "Solver: \"universal math\""
+   },
+   "inputs": [
+    "rule query"
+   ],
+   "outputs": [
+    "records"
+   ],
+   "dependencies": [
+    "ai-brain",
+    "databases-hub"
+   ],
+   "test": "tests/test-universal-math-1228.js",
+   "version": "2026-12-28",
+   "provenance": "Justin 2026-12-28 13:09 EST"
+  },
+  {
+   "id": "database-universal-math-signature",
+   "name": "Universal Math Signature Database + AI",
+   "category": "data",
+   "description": "55 Signature rule records seed-stamped, DB AI, apps",
+   "status": "live",
+   "runtime": "static",
+   "upgrade": "Interpretation labeled.",
+   "invocation": {
+    "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/databases/database.html?db=universal-math-signature",
+    "route": "Solver: \"universal math\""
+   },
+   "inputs": [
+    "rule query"
+   ],
+   "outputs": [
+    "records"
+   ],
+   "dependencies": [
+    "ai-brain",
+    "databases-hub"
+   ],
+   "test": "tests/test-universal-math-1228.js",
+   "version": "2026-12-28",
+   "provenance": "Justin 2026-12-28 13:09 EST"
   }
  ]
 }

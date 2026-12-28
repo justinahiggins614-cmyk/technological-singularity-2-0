@@ -1,0 +1,12 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Law — Original</title><link rel="manifest" href="manifest-original.webmanifest"><style>body{font-family:Georgia,serif;max-width:860px;margin:auto;padding:20px;background:#fdf8ec;color:#1a1a2e}a{color:#173a6e}button,input{font:inherit;padding:10px;min-height:44px}pre{white-space:pre-wrap}</style></head><body>
+<p><a href="original.html">← All laws (original)</a> · <a id="v2" href="law.html">2.0 version</a></p><div id="app">Loading…</div>
+<script src="laws.js"></script><script>const id=new URLSearchParams(location.search).get('id');v2.href='law.html?id='+id;
+loadLaws().then(d=>{const l=d.laws.find(x=>x.id===id)||d.laws[0];document.title=l.name+' — Original';
+app.innerHTML=`<h1>${esc(l.name)}</h1><p>[${esc(l.field)}] verdict ${esc(l.verdict)}</p>${portrait(l,180)}<p><b>${esc(l.formula)}</b></p><p>${esc(l.statement)}</p>
+<h2>Signature personality</h2><p>${esc(l.personality.name)} (${esc(l.personality.role)}, fictional). ${esc(l.personality.greeting)}</p>
+<h2>Signature-root version</h2><p>${esc(l.signature_root)}</p><h2>Debunker / Sustainer</h2><p>${esc(l.debunker)}</p><p>${esc(l.sustainer)}</p>
+<h2>Limits</h2><p>${esc(l.domain_limits)}</p><h2>Alike real published works</h2>${l.alike.map(a=>`<p><a href="${a.url}">${esc(a.title)}</a> — ${esc(a.author)} (${esc(a.year)})</p>`).join('')}
+<h2>Ask this law's AI</h2><input id="ask" placeholder="formula? limits? debunk?"> <button id="go">Ask</button><pre id="out"></pre>
+<h2>Generator</h2><button id="gen">Generate example</button><pre id="genout"></pre>`;
+go.onclick=()=>{const t=ask.value.toLowerCase();out.textContent=l.personality.name+': '+(t.includes('debunk')?l.debunker:t.includes('limit')?l.domain_limits:l.statement)};
+gen.onclick=()=>genout.textContent='GENERATED example: apply '+l.formula+' — '+l.statement;});</script></body></html>

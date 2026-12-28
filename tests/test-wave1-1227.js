@@ -95,6 +95,6 @@ const jm = JSON.parse(read('jobs/manifest.webmanifest'));
 ok(jm.name !== man.name && jm.scope === './', 'separate jobs app identity');
 ok(/serviceWorker/.test(read('app-shell.js')) && /beforeinstallprompt/.test(read('app-shell.js')), 'SW register + install prompt');
 ok(/app package/.test(job), 'per-service app package download');
-ok(/2\.0\.27/.test(read('sw.js')) && /capabilities\/black-hole/.test(read('sw.js')), 'SW bump + offline assets');
+ok(/2\.0\.29/.test(read('sw.js')) && /capabilities\/black-hole/.test(read('sw.js')), 'SW bump + offline assets');
 console.log(`wave1-1227: ${pass} pass, ${fail} fail`);
 process.exit(fail ? 1 : 0);

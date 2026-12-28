@@ -1,0 +1,15 @@
+const fs=require('fs'),path=require('path');let p=0,f=0;const ok=(c,n)=>{c?p++:(f++,console.log('FAIL',n))};
+const root=path.join(__dirname,'..');const db=JSON.parse(fs.readFileSync(path.join(root,'laws/laws.json'),'utf8'));
+ok(db.total===155&&db.laws.length===155,'155 laws');
+ok(db.laws.every(l=>l.signature_root&&l.debunker&&l.sustainer&&l.personality.name&&l.alike.length>=2),'root+debunker+sustainer+personality+alike each');
+ok(new Set(db.laws.map(l=>l.id)).size===155,'unique ids');
+ok(/never a proven replacement|NOT a proven replacement/.test(db.laws[0].signature_root),'honest root label');
+const idx=fs.readFileSync(path.join(root,'laws/index.html'),'utf8');
+ok(/Universal any-law generator/.test(idx)&&/Catalog A/.test(idx),'generator+catalog');
+const law=fs.readFileSync(path.join(root,'laws/law.html'),'utf8');
+ok(/own AI/.test(law)&&/own generator/.test(law)&&/speechSynthesis/.test(law)&&/portrait/.test(law),'law AI+generator+audio+portrait');
+ok(fs.existsSync(path.join(root,'laws/original.html'))&&fs.existsSync(path.join(root,'laws/law-original.html'))&&fs.existsSync(path.join(root,'laws/accessible.txt')),'original+accessible');
+const cap=JSON.parse(fs.readFileSync(path.join(root,'capabilities/capabilities.json'),'utf8'));
+ok(cap.capabilities.length===898&&cap.capabilities.some(c=>c.id==='signature-laws-archive'),'registry 898 patched');
+const A=require(path.join(root,'abilities.js'));ok(A.intent('debunk a law in the laws archive')==='laws','router laws intent');
+console.log('signature-laws: '+p+' pass, '+f+' fail');process.exit(f?1:0);

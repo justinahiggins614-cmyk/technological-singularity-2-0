@@ -1,0 +1,20 @@
+{
+ "name": "Universal Math Database 2.0",
+ "short_name": "Universal Math DB",
+ "start_url": "database.html?db=universal-math",
+ "display": "standalone",
+ "background_color": "#071426",
+ "theme_color": "#0b1e3a",
+ "icons": [
+  {
+   "src": "../icon-192.png",
+   "sizes": "192x192",
+   "type": "image/png"
+  },
+  {
+   "src": "../icon-512.png",
+   "sizes": "512x512",
+   "type": "image/png"
+  }
+ ]
+}

@@ -1,0 +1,12 @@
+const fs=require('fs'),path=require('path');let p=0,f=0;const ok=(c,n)=>{c?p++:(f++,console.log('FAIL',n))};
+const root=path.join(__dirname,'..');const db=JSON.parse(fs.readFileSync(path.join(root,'universal-math/rules.json'),'utf8'));
+ok(db.total===55,'55 rules');
+ok(db.rules.some(r=>r.statement.includes('1≠0'))&&db.rules.some(r=>r.statement.includes('0≠1≠∞')),'identity rules');
+ok(db.rules.some(r=>/Triangle Cannot Become Square/.test(r.name))&&db.rules.some(r=>/Hither/.test(r.name)),'triangle+hither');
+ok(db.rules.every(r=>r.signature_root&&r.debunker&&r.sustainer&&r.personality.name&&r.dynamics),'treatment each');
+const idx=fs.readFileSync(path.join(root,'universal-math/index.html'),'utf8');
+ok(/accept/.test(idx)&&/Morph slider/.test(idx)&&/Any-rule generator/.test(idx),'rulebook+dynamics+generator');
+const cap=JSON.parse(fs.readFileSync(path.join(root,'capabilities/capabilities.json'),'utf8'));
+ok(cap.capabilities.length===898&&cap.capabilities.some(c=>c.id==='universal-math-domain'),'registry 898');
+const A=require(path.join(root,'abilities.js'));ok(A.intent('universal math triangle cannot become square')==='universal-math','router');
+console.log('universal-math: '+p+' pass, '+f+' fail');process.exit(f?1:0);

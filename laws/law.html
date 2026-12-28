@@ -1,0 +1,33 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Law — Signature Archive of Laws 2.0</title><link rel="manifest" href="manifest.webmanifest"><style>
+:root{color-scheme:dark}body{margin:0;font-family:system-ui;background:radial-gradient(1000px 600px at 20% 0,#173a6e,#071426 60%);color:#eef4ff}main{max-width:980px;margin:auto;padding:20px}.glass{background:rgba(255,255,255,.07);border:1px solid rgba(245,197,66,.35);border-radius:20px;padding:20px;margin:16px 0}h1{font-size:clamp(1.8rem,5vw,3.2rem)}.gold{color:#f5c542}a{color:#8fc3ff}button,input,textarea{font:inherit;padding:12px;border-radius:12px;border:1px solid #f5c542;background:#0b1e3a;color:#fff;min-height:48px}button{background:#f5c542;color:#071426;font-weight:800;cursor:pointer}pre{white-space:pre-wrap}.flex{display:flex;gap:18px;flex-wrap:wrap}.pill{display:inline-block;padding:3px 10px;border:1px solid #f5c542;border-radius:99px}
+</style></head><body><main><p><a href="./">← All laws</a> · <a id="orig" href="law-original.html">Original version</a> · <a href="accessible.txt">Plain text</a> · <a href="../databases/database.html?db=laws">Database + DB AI</a></p><div id="app">Loading…</div></main>
+<script src="laws.js"></script><script>
+const id=new URLSearchParams(location.search).get('id');orig.href='law-original.html?id='+id;
+loadLaws().then(d=>{const l=d.laws.find(x=>x.id===id)||d.laws[0];document.title=l.name+' — Signature Archive of Laws';
+app.innerHTML=`<section class="glass"><div class="flex"><div>${portrait(l,220)}<p><button id="dl">Download portrait SVG</button></p></div><div style="flex:1;min-width:260px">
+<p class="gold">${esc(l.field)} · verdict: ${esc(l.verdict)} · 2.0</p><h1>${esc(l.name)}</h1><p style="font-size:1.3rem"><b>${esc(l.formula)}</b></p><p>${esc(l.statement)}</p>
+<p><span class="pill">🎭 ${esc(l.personality.name)}</span> <span class="pill">${esc(l.personality.role)}</span> <span class="pill">fictional persona</span></p><p>${esc(l.personality.greeting)}</p>
+<p><button id="speak">🔊 Audio read</button> <button id="stop">Stop</button></p></div></div></section>
+<section class="glass"><h2>The law</h2><p><b>Proof / evidence:</b> ${esc(l.proof_evidence)}</p><p><b>Domain &amp; limits:</b> ${esc(l.domain_limits)}</p><p><b>History:</b> ${esc(l.history)}</p><p><b>Applications:</b> ${esc(l.applications)}</p>
+<h3>Alike real published works</h3>${l.alike.map(a=>`<p>📚 <a href="${a.url}">${esc(a.title)}</a> — ${esc(a.author)} (${esc(a.year)}), via ${esc(a.source)}</p>`).join('')}</section>
+<section class="glass"><h2>Signature-root version</h2><p>${esc(l.signature_root)}</p></section>
+<section class="glass"><h2>Debunker / Sustainer</h2><p>⚔️ ${esc(l.debunker)}</p><p>🛡️ ${esc(l.sustainer)}</p><p><b>Verdict: ${esc(l.verdict)}</b></p></section>
+<section class="glass"><h2>Talk to ${esc(l.personality.name)} — this law's own AI</h2><p>${esc(l.personality.voice)} Local on-device AI; cloud not deployed. Questions stay on device.</p>
+<input id="ask" placeholder="Ask: formula? limits? debunk? sustain? example?" style="width:min(560px,90%)"> <button id="go">Ask</button><pre id="out"></pre></section>
+<section class="glass"><h2>This law's own generator + calculator/simulator</h2>
+<button id="gen">Generate example / problem / edition</button> <button id="sim">Run simulator</button><pre id="genout"></pre><canvas id="cv" width="640" height="220" style="width:100%;background:#071426;border-radius:12px"></canvas>
+<p>Calculator: <input id="expr" placeholder="e.g. 17% of 240 or 3^2+4^2" style="width:min(360px,80%)"> <button id="calc">Calculate with work</button></p><pre id="calcout"></pre></section>`;
+let n=0;gen.onclick=()=>{n++;genout.textContent=`GENERATED (labeled) edition ${n} of ${l.name}:\nExample ${n}: apply ${l.formula} inside its domain — ${l.statement}\nProblem: state the assumptions, compute, then run the debunker check: what breaks first?\nPersonality variant: ${l.personality.name} explains it as ${l.personality.role}.`};
+go.onclick=()=>{const t=ask.value.toLowerCase();out.textContent=l.personality.name+': '+(t.includes('debunk')?l.debunker:t.includes('sustain')||t.includes('evidence')?l.sustainer:t.includes('limit')?l.domain_limits:t.includes('formula')?l.formula+' — '+l.statement:t.includes('signature')||t.includes('root')?l.signature_root:t.includes('example')?'Try the generator below — edition generated on device.':l.statement+' Ask me formula, limits, debunk, sustain, or Signature-root.')};
+speak.onclick=()=>{speechSynthesis.cancel();speechSynthesis.speak(new SpeechSynthesisUtterance(l.name+'. '+l.statement+' Formula: '+l.formula+'. '+l.signature_root))};
+stop.onclick=()=>speechSynthesis.cancel();
+dl.onclick=()=>{const a=document.createElement('a');a.href=URL.createObjectURL(new Blob([portrait(l,400)],{type:'image/svg+xml'}));a.download=l.id+'-portrait.svg';a.click()};
+calc.onclick=()=>{let e=expr.value.replace(/(\d+(?:\.\d+)?)% of (\d+(?:\.\d+)?)/,'($1/100)*$2').replace(/\^/g,'**');
+if(!/^[0-9+\-*/(). ]+$/.test(e)){calcout.textContent='Numbers and + - * / ( ) ^ % of only.';return}
+const v=Function('return('+e+')')();calcout.textContent=`Work: ${expr.value} = ${e.replace(/\*\*/g,'^')} = ${v}`};
+sim.onclick=()=>{const c=cv.getContext('2d');let t=0;const step=()=>{c.clearRect(0,0,640,220);c.strokeStyle='#f5c542';c.lineWidth=3;c.beginPath();
+for(let x=0;x<640;x+=4){const y=110+80*Math.sin(x/60+t)*Math.cos(x/140);x?c.lineTo(x,y):c.moveTo(x,y)}c.stroke();
+c.fillStyle='#8fc3ff';c.font='16px system-ui';c.fillText(l.name+' simulator — '+l.formula,12,24);t+=.08;if(t<6)requestAnimationFrame(step)};step();
+genout.textContent='Simulator ran: wave/field sketch labeled illustrative, formula above is the law.'};
+});
+</script></body></html>

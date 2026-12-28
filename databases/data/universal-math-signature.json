@@ -1,0 +1,3771 @@
+{
+ "name": "Universal Math Domain \u2014 Signature Rules",
+ "author": "Anonymous of Peace",
+ "free": true,
+ "updated": "2026-12-28",
+ "total": 55,
+ "by_category": {
+  "Identity": 11,
+  "Arithmetic": 9,
+  "Geometry": 10,
+  "Position": 2,
+  "Time-Order": 1,
+  "Mereology": 1,
+  "Sets": 3,
+  "Functions": 1,
+  "Calculus": 3,
+  "Probability": 1,
+  "Statistics": 2,
+  "Method": 5,
+  "Dynamics": 2,
+  "Signature": 2,
+  "Rulebook": 2
+ },
+ "checksum": "2d835a671a51fdc69238ea85ffdb38a251571c99fbcf608ff216f31e769a5bdd",
+ "honest": "Distinguish proven identity, definition, convention, limit behavior. 1/0 undefined; limits to infinity are not equality. Signature-root interpretation/design. Personalities fictional.",
+ "rulebook_version": "1.0-2026-12-28",
+ "rules": [
+  {
+   "id": "one-is-not-zero",
+   "name": "One Is Not Zero",
+   "category": "Identity",
+   "statement": "1\u22600",
+   "dynamics": "toggle 1/0 switch: states distinct, no operation in field axioms identifies them",
+   "kind": "proven identity/definition",
+   "signature_root": "Signature-root (interpretation/design, NOT proven replacement): encode both sides in Seed v1 grid; rule '1\u22600' is the invariant check \u2014 decode must preserve distinction/identity or the transformation is rejected.",
+   "debunker": "Debunker: hunt a counterexample, change geometry/logic/system, check limit vs equality confusion. If it holds only in a system, name the system.",
+   "sustainer": "Sustainer: axioms/definitions plus proof or measurement inside the named system; dynamics demo shows invariant preserved.",
+   "verdict": "sustained",
+   "personality": {
+    "name": "Ada the Root-Keeper of One",
+    "role": "Root-Keeper",
+    "voice": "Root-Keeper voice; fictional Signature persona, labeled.",
+    "greeting": "I guard the rule: 1\u22600. Ask me why, debunk it, or run the dynamics."
+   },
+   "alike": [
+    {
+     "title": "Euclid Elements",
+     "author": "Euclid",
+     "year": "c.300 BCE",
+     "url": "https://openlibrary.org/search?q=Euclid+Elements"
+    },
+    {
+     "title": "Introduction to Mathematical Philosophy",
+     "author": "Russell",
+     "year": "1919",
+     "url": "https://openlibrary.org/search?q=Introduction+to+Mathematical+Philosophy+Russell"
+    }
+   ],
+   "author": "Anonymous of Peace",
+   "free": true
+  },
+  {
+   "id": "one-is-not-infinity",
+   "name": "One Is Not Infinity",
+   "category": "Identity",
+   "statement": "1\u2260\u221e",
+   "dynamics": "slider n\u2192\u221e: values grow past 1, never equal infinity as a number",
+   "kind": "proven identity/definition",
+   "signature_root": "Signature-root (interpretation/design, NOT proven replacement): encode both sides in Seed v1 grid; rule '1\u2260\u221e' is the invariant check \u2014 decode must preserve distinction/identity or the transformation is rejected.",
+   "debunker": "Debunker: hunt a counterexample, change geometry/logic/system, check limit vs equality confusion. If it holds only in a system, name the system.",
+   "sustainer": "Sustainer: axioms/definitions plus proof or measurement inside the named system; dynamics demo shows invariant preserved.",
+   "verdict": "sustained",
+   "personality": {
+    "name": "Bram the Debunker of One",
+    "role": "Debunker",
+    "voice": "Debunker voice; fictional Signature persona, labeled.",
+    "greeting": "I guard the rule: 1\u2260\u221e. Ask me why, debunk it, or run the dynamics."
+   },
+   "alike": [
+    {
+     "title": "Euclid Elements",
+     "author": "Euclid",
+     "year": "c.300 BCE",
+     "url": "https://openlibrary.org/search?q=Euclid+Elements"
+    },
+    {
+     "title": "Introduction to Mathematical Philosophy",
+     "author": "Russell",
+     "year": "1919",
+     "url": "https://openlibrary.org/search?q=Introduction+to+Mathematical+Philosophy+Russell"
+    }
+   ],
+   "author": "Anonymous of Peace",
+   "free": true
+  },
+  {
+   "id": "zero-one-infinity-distinct",
+   "name": "Zero One Infinity Distinct",
+   "category": "Identity",
+   "statement": "0\u22601\u2260\u221e and 0\u2260\u221e",
+   "dynamics": "three-state dial: zero, unit, unbounded are three different kinds",
+   "kind": "proven identity/definition",
+   "signature_root": "Signature-root (interpretation/design, NOT proven replacement): encode both sides in Seed v1 grid; rule '0\u22601\u2260\u221e and 0\u2260\u221e' is the invariant check \u2014 decode must preserve distinction/identity or the transformation is rejected.",
+   "debunker": "Debunker: hunt a counterexample, change geometry/logic/system, check limit vs equality confusion. If it holds only in a system, name the system.",
+   "sustainer": "Sustainer: axioms/definitions plus proof or measurement inside the named system; dynamics demo shows invariant preserved.",
+   "verdict": "sustained",
+   "personality": {
+    "name": "Cora the Sustainer of Zero",
+    "role": "Sustainer",
+    "voice": "Sustainer voice; fictional Signature persona, labeled.",
+    "greeting": "I guard the rule: 0\u22601\u2260\u221e and 0\u2260\u221e. Ask me why, debunk it, or run the dynamics."
+   },
+   "alike": [
+    {
+     "title": "Euclid Elements",
+     "author": "Euclid",
+     "year": "c.300 BCE",
+     "url": "https://openlibrary.org/search?q=Euclid+Elements"
+    },
+    {
+     "title": "Introduction to Mathematical Philosophy",
+     "author": "Russell",
+     "year": "1919",
+     "url": "https://openlibrary.org/search?q=Introduction+to+Mathematical+Philosophy+Russell"
+    }
+   ],
+   "author": "Anonymous of Peace",
+   "free": true
+  },
+  {
+   "id": "zero-is-not-none",
+   "name": "Zero Is Not None",
+   "category": "Identity",
+   "statement": "0 is a number; none/empty is absence",
+   "dynamics": "empty box vs box labeled 0: count differs",
+   "kind": "proven identity/definition",
+   "signature_root": "Signature-root (interpretation/design, NOT proven replacement): encode both sides in Seed v1 grid; rule '0 is a number; none/empty is absence' is the invariant check \u2014 decode must preserve distinction/identity or the transformation is rejected.",
+   "debunker": "Debunker: hunt a counterexample, change geometry/logic/system, check limit vs equality confusion. If it holds only in a system, name the system.",
+   "sustainer": "Sustainer: axioms/definitions plus proof or measurement inside the named system; dynamics demo shows invariant preserved.",
+   "verdict": "sustained",
+   "personality": {
+    "name": "Dario the Root-Keeper of Zero",
+    "role": "Root-Keeper",
+    "voice": "Root-Keeper voice; fictional Signature persona, labeled.",
+    "greeting": "I guard the rule: 0 is a number; none/empty is absence. Ask me why, debunk it, or run the dynamics."
+   },
+   "alike": [
+    {
+     "title": "Euclid Elements",
+     "author": "Euclid",
+     "year": "c.300 BCE",
+     "url": "https://openlibrary.org/search?q=Euclid+Elements"
+    },
+    {
+     "title": "Introduction to Mathematical Philosophy",
+     "author": "Russell",
+     "year": "1919",
+     "url": "https://openlibrary.org/search?q=Introduction+to+Mathematical+Philosophy+Russell"
+    }
+   ],
+   "author": "Anonymous of Peace",
+   "free": true
+  },
+  {
+   "id": "infinity-is-not-a-number",
+   "name": "Infinity Is Not A Number",
+   "category": "Identity",
+   "statement": "\u221e is limit behavior, not a real number",
+   "dynamics": "approach meter: 1/x as x\u21920+ grows without bound, never lands",
+   "kind": "proven identity/definition",
+   "signature_root": "Signature-root (interpretation/design, NOT proven replacement): encode both sides in Seed v1 grid; rule '\u221e is limit behavior, not a real number' is the invariant check \u2014 decode must preserve distinction/identity or the transformation is rejected.",
+   "debunker": "Debunker: hunt a counterexample, change geometry/logic/system, check limit vs equality confusion. If it holds only in a system, name the system.",
+   "sustainer": "Sustainer: axioms/definitions plus proof or measurement inside the named system; dynamics demo shows invariant preserved.",
+   "verdict": "sustained",
+   "personality": {
+    "name": "Elena the Debunker of Infinity",
+    "role": "Debunker",
+    "voice": "Debunker voice; fictional Signature persona, labeled.",
+    "greeting": "I guard the rule: \u221e is limit behavior, not a real number. Ask me why, debunk it, or run the dynamics."
+   },
+   "alike": [
+    {
+     "title": "Euclid Elements",
+     "author": "Euclid",
+     "year": "c.300 BCE",
+     "url": "https://openlibrary.org/search?q=Euclid+Elements"
+    },
+    {
+     "title": "Introduction to Mathematical Philosophy",
+     "author": "Russell",
+     "year": "1919",
+     "url": "https://openlibrary.org/search?q=Introduction+to+Mathematical+Philosophy+Russell"
+    }
+   ],
+   "author": "Anonymous of Peace",
+   "free": true
+  },
+  {
+   "id": "division-by-zero-undefined",
+   "name": "Division By Zero Undefined",
+   "category": "Arithmetic",
+   "statement": "1/0 undefined in reals",
+   "dynamics": "calculator guard: refuses, shows limit from left/right differ in sign",
+   "kind": "established rule with domain limits",
+   "signature_root": "Signature-root (interpretation/design, NOT proven replacement): encode both sides in Seed v1 grid; rule '1/0 undefined in reals' is the invariant check \u2014 decode must preserve distinction/identity or the transformation is rejected.",
+   "debunker": "Debunker: hunt a counterexample, change geometry/logic/system, check limit vs equality confusion. If it holds only in a system, name the system.",
+   "sustainer": "Sustainer: axioms/definitions plus proof or measurement inside the named system; dynamics demo shows invariant preserved.",
+   "verdict": "sustained",
+   "personality": {
+    "name": "Felix the Sustainer of Division",
+    "role": "Sustainer",
+    "voice": "Sustainer voice; fictional Signature persona, labeled.",
+    "greeting": "I guard the rule: 1/0 undefined in reals. Ask me why, debunk it, or run the dynamics."
+   },
+   "alike": [
+    {
+     "title": "Euclid Elements",
+     "author": "Euclid",
+     "year": "c.300 BCE",
+     "url": "https://openlibrary.org/search?q=Euclid+Elements"
+    },
+    {
+     "title": "Introduction to Mathematical Philosophy",
+     "author": "Russell",
+     "year": "1919",
+     "url": "https://openlibrary.org/search?q=Introduction+to+Mathematical+Philosophy+Russell"
+    }
+   ],
+   "author": "Anonymous of Peace",
+   "free": true
+  },
+  {
+   "id": "zero-times-infinity-indeterminate",
+   "name": "Zero Times Infinity Indeterminate",
+   "category": "Arithmetic",
+   "statement": "0\u00b7\u221e indeterminate form",
+   "dynamics": "race sliders: product depends on rates, any outcome possible",
+   "kind": "established rule with domain limits",
+   "signature_root": "Signature-root (interpretation/design, NOT proven replacement): encode both sides in Seed v1 grid; rule '0\u00b7\u221e indeterminate form' is the invariant check \u2014 decode must preserve distinction/identity or the transformation is rejected.",
+   "debunker": "Debunker: hunt a counterexample, change geometry/logic/system, check limit vs equality confusion. If it holds only in a system, name the system.",
+   "sustainer": "Sustainer: axioms/definitions plus proof or measurement inside the named system; dynamics demo shows invariant preserved.",
+   "verdict": "sustained",
+   "personality": {
+    "name": "Gaia the Root-Keeper of Zero",
+    "role": "Root-Keeper",
+    "voice": "Root-Keeper voice; fictional Signature persona, labeled.",
+    "greeting": "I guard the rule: 0\u00b7\u221e indeterminate form. Ask me why, debunk it, or run the dynamics."
+   },
+   "alike": [
+    {
+     "title": "Euclid Elements",
+     "author": "Euclid",
+     "year": "c.300 BCE",
+     "url": "https://openlibrary.org/search?q=Euclid+Elements"
+    },
+    {
+     "title": "Introduction to Mathematical Philosophy",
+     "author": "Russell",
+     "year": "1919",
+     "url": "https://openlibrary.org/search?q=Introduction+to+Mathematical+Philosophy+Russell"
+    }
+   ],
+   "author": "Anonymous of Peace",
+   "free": true
+  },
+  {
+   "id": "infinity-minus-infinity-indeterminate",
+   "name": "Infinity Minus Infinity Indeterminate",
+   "category": "Arithmetic",
+   "statement": "\u221e\u2212\u221e indeterminate",
+   "dynamics": "two growing bars: difference can be anything",
+   "kind": "established rule with domain limits",
+   "signature_root": "Signature-root (interpretation/design, NOT proven replacement): encode both sides in Seed v1 grid; rule '\u221e\u2212\u221e indeterminate' is the invariant check \u2014 decode must preserve distinction/identity or the transformation is rejected.",
+   "debunker": "Debunker: hunt a counterexample, change geometry/logic/system, check limit vs equality confusion. If it holds only in a system, name the system.",
+   "sustainer": "Sustainer: axioms/definitions plus proof or measurement inside the named system; dynamics demo shows invariant preserved.",
+   "verdict": "sustained",
+   "personality": {
+    "name": "Hugo the Debunker of Infinity",
+    "role": "Debunker",
+    "voice": "Debunker voice; fictional Signature persona, labeled.",
+    "greeting": "I guard the rule: \u221e\u2212\u221e indeterminate. Ask me why, debunk it, or run the dynamics."
+   },
+   "alike": [
+    {
+     "title": "Euclid Elements",
+     "author": "Euclid",
+     "year": "c.300 BCE",
+     "url": "https://openlibrary.org/search?q=Euclid+Elements"
+    },
+    {
+     "title": "Introduction to Mathematical Philosophy",
+     "author": "Russell",
+     "year": "1919",
+     "url": "https://openlibrary.org/search?q=Introduction+to+Mathematical+Philosophy+Russell"
+    }
+   ],
+   "author": "Anonymous of Peace",
+   "free": true
+  },
+  {
+   "id": "one-equals-one",
+   "name": "One Equals One",
+   "category": "Identity",
+   "statement": "1=1 reflexive",
+   "dynamics": "mirror check: identity holds for every object a=a",
+   "kind": "proven identity/definition",
+   "signature_root": "Signature-root (interpretation/design, NOT proven replacement): encode both sides in Seed v1 grid; rule '1=1 reflexive' is the invariant check \u2014 decode must preserve distinction/identity or the transformation is rejected.",
+   "debunker": "Debunker: hunt a counterexample, change geometry/logic/system, check limit vs equality confusion. If it holds only in a system, name the system.",
+   "sustainer": "Sustainer: axioms/definitions plus proof or measurement inside the named system; dynamics demo shows invariant preserved.",
+   "verdict": "sustained",
+   "personality": {
+    "name": "Ines the Sustainer of One",
+    "role": "Sustainer",
+    "voice": "Sustainer voice; fictional Signature persona, labeled.",
+    "greeting": "I guard the rule: 1=1 reflexive. Ask me why, debunk it, or run the dynamics."
+   },
+   "alike": [
+    {
+     "title": "Euclid Elements",
+     "author": "Euclid",
+     "year": "c.300 BCE",
+     "url": "https://openlibrary.org/search?q=Euclid+Elements"
+    },
+    {
+     "title": "Introduction to Mathematical Philosophy",
+     "author": "Russell",
+     "year": "1919",
+     "url": "https://openlibrary.org/search?q=Introduction+to+Mathematical+Philosophy+Russell"
+    }
+   ],
+   "author": "Anonymous of Peace",
+   "free": true
+  },
+  {
+   "id": "equality-is-symmetric",
+   "name": "Equality Is Symmetric",
+   "category": "Identity",
+   "statement": "a=b \u21d2 b=a",
+   "dynamics": "swap sides demo: balance stays",
+   "kind": "proven identity/definition",
+   "signature_root": "Signature-root (interpretation/design, NOT proven replacement): encode both sides in Seed v1 grid; rule 'a=b \u21d2 b=a' is the invariant check \u2014 decode must preserve distinction/identity or the transformation is rejected.",
+   "debunker": "Debunker: hunt a counterexample, change geometry/logic/system, check limit vs equality confusion. If it holds only in a system, name the system.",
+   "sustainer": "Sustainer: axioms/definitions plus proof or measurement inside the named system; dynamics demo shows invariant preserved.",
+   "verdict": "sustained",
+   "personality": {
+    "name": "Jonas the Root-Keeper of Equality",
+    "role": "Root-Keeper",
+    "voice": "Root-Keeper voice; fictional Signature persona, labeled.",
+    "greeting": "I guard the rule: a=b \u21d2 b=a. Ask me why, debunk it, or run the dynamics."
+   },
+   "alike": [
+    {
+     "title": "Euclid Elements",
+     "author": "Euclid",
+     "year": "c.300 BCE",
+     "url": "https://openlibrary.org/search?q=Euclid+Elements"
+    },
+    {
+     "title": "Introduction to Mathematical Philosophy",
+     "author": "Russell",
+     "year": "1919",
+     "url": "https://openlibrary.org/search?q=Introduction+to+Mathematical+Philosophy+Russell"
+    }
+   ],
+   "author": "Anonymous of Peace",
+   "free": true
+  },
+  {
+   "id": "equality-is-transitive",
+   "name": "Equality Is Transitive",
+   "category": "Identity",
+   "statement": "a=b, b=c \u21d2 a=c",
+   "dynamics": "chain links demo",
+   "kind": "proven identity/definition",
+   "signature_root": "Signature-root (interpretation/design, NOT proven replacement): encode both sides in Seed v1 grid; rule 'a=b, b=c \u21d2 a=c' is the invariant check \u2014 decode must preserve distinction/identity or the transformation is rejected.",
+   "debunker": "Debunker: hunt a counterexample, change geometry/logic/system, check limit vs equality confusion. If it holds only in a system, name the system.",
+   "sustainer": "Sustainer: axioms/definitions plus proof or measurement inside the named system; dynamics demo shows invariant preserved.",
+   "verdict": "sustained",
+   "personality": {
+    "name": "Kira the Debunker of Equality",
+    "role": "Debunker",
+    "voice": "Debunker voice; fictional Signature persona, labeled.",
+    "greeting": "I guard the rule: a=b, b=c \u21d2 a=c. Ask me why, debunk it, or run the dynamics."
+   },
+   "alike": [
+    {
+     "title": "Euclid Elements",
+     "author": "Euclid",
+     "year": "c.300 BCE",
+     "url": "https://openlibrary.org/search?q=Euclid+Elements"
+    },
+    {
+     "title": "Introduction to Mathematical Philosophy",
+     "author": "Russell",
+     "year": "1919",
+     "url": "https://openlibrary.org/search?q=Introduction+to+Mathematical+Philosophy+Russell"
+    }
+   ],
+   "author": "Anonymous of Peace",
+   "free": true
+  },
+  {
+   "id": "substitution-rule",
+   "name": "Substitution Rule",
+   "category": "Identity",
+   "statement": "a=b \u21d2 replace a by b anywhere",
+   "dynamics": "token swap in formula preserves truth",
+   "kind": "proven identity/definition",
+   "signature_root": "Signature-root (interpretation/design, NOT proven replacement): encode both sides in Seed v1 grid; rule 'a=b \u21d2 replace a by b anywhere' is the invariant check \u2014 decode must preserve distinction/identity or the transformation is rejected.",
+   "debunker": "Debunker: hunt a counterexample, change geometry/logic/system, check limit vs equality confusion. If it holds only in a system, name the system.",
+   "sustainer": "Sustainer: axioms/definitions plus proof or measurement inside the named system; dynamics demo shows invariant preserved.",
+   "verdict": "sustained",
+   "personality": {
+    "name": "Leon the Sustainer of Substitution",
+    "role": "Sustainer",
+    "voice": "Sustainer voice; fictional Signature persona, labeled.",
+    "greeting": "I guard the rule: a=b \u21d2 replace a by b anywhere. Ask me why, debunk it, or run the dynamics."
+   },
+   "alike": [
+    {
+     "title": "Euclid Elements",
+     "author": "Euclid",
+     "year": "c.300 BCE",
+     "url": "https://openlibrary.org/search?q=Euclid+Elements"
+    },
+    {
+     "title": "Introduction to Mathematical Philosophy",
+     "author": "Russell",
+     "year": "1919",
+     "url": "https://openlibrary.org/search?q=Introduction+to+Mathematical+Philosophy+Russell"
+    }
+   ],
+   "author": "Anonymous of Peace",
+   "free": true
+  },
+  {
+   "id": "no-object-becomes-other",
+   "name": "No Object Becomes Other",
+   "category": "Identity",
+   "statement": "identity persists under naming",
+   "dynamics": "label changer: renaming does not change the object",
+   "kind": "proven identity/definition",
+   "signature_root": "Signature-root (interpretation/design, NOT proven replacement): encode both sides in Seed v1 grid; rule 'identity persists under naming' is the invariant check \u2014 decode must preserve distinction/identity or the transformation is rejected.",
+   "debunker": "Debunker: hunt a counterexample, change geometry/logic/system, check limit vs equality confusion. If it holds only in a system, name the system.",
+   "sustainer": "Sustainer: axioms/definitions plus proof or measurement inside the named system; dynamics demo shows invariant preserved.",
+   "verdict": "sustained",
+   "personality": {
+    "name": "Mira the Root-Keeper of No",
+    "role": "Root-Keeper",
+    "voice": "Root-Keeper voice; fictional Signature persona, labeled.",
+    "greeting": "I guard the rule: identity persists under naming. Ask me why, debunk it, or run the dynamics."
+   },
+   "alike": [
+    {
+     "title": "Euclid Elements",
+     "author": "Euclid",
+     "year": "c.300 BCE",
+     "url": "https://openlibrary.org/search?q=Euclid+Elements"
+    },
+    {
+     "title": "Introduction to Mathematical Philosophy",
+     "author": "Russell",
+     "year": "1919",
+     "url": "https://openlibrary.org/search?q=Introduction+to+Mathematical+Philosophy+Russell"
+    }
+   ],
+   "author": "Anonymous of Peace",
+   "free": true
+  },
+  {
+   "id": "no-object-becomes-none",
+   "name": "No Object Becomes None",
+   "category": "Identity",
+   "statement": "existence is not erased by notation",
+   "dynamics": "hide/show: hidden \u2260 nonexistent; deletion is an operation, not identity",
+   "kind": "proven identity/definition",
+   "signature_root": "Signature-root (interpretation/design, NOT proven replacement): encode both sides in Seed v1 grid; rule 'existence is not erased by notation' is the invariant check \u2014 decode must preserve distinction/identity or the transformation is rejected.",
+   "debunker": "Debunker: hunt a counterexample, change geometry/logic/system, check limit vs equality confusion. If it holds only in a system, name the system.",
+   "sustainer": "Sustainer: axioms/definitions plus proof or measurement inside the named system; dynamics demo shows invariant preserved.",
+   "verdict": "sustained",
+   "personality": {
+    "name": "Nils the Debunker of No",
+    "role": "Debunker",
+    "voice": "Debunker voice; fictional Signature persona, labeled.",
+    "greeting": "I guard the rule: existence is not erased by notation. Ask me why, debunk it, or run the dynamics."
+   },
+   "alike": [
+    {
+     "title": "Euclid Elements",
+     "author": "Euclid",
+     "year": "c.300 BCE",
+     "url": "https://openlibrary.org/search?q=Euclid+Elements"
+    },
+    {
+     "title": "Introduction to Mathematical Philosophy",
+     "author": "Russell",
+     "year": "1919",
+     "url": "https://openlibrary.org/search?q=Introduction+to+Mathematical+Philosophy+Russell"
+    }
+   ],
+   "author": "Anonymous of Peace",
+   "free": true
+  },
+  {
+   "id": "triangle-cannot-become-square",
+   "name": "Triangle Cannot Become Square",
+   "category": "Geometry",
+   "statement": "3 sides \u2260 4 sides",
+   "dynamics": "morph slider: stretching triangle keeps 3 vertices; adding vertex is a new object",
+   "kind": "established rule with domain limits",
+   "signature_root": "Signature-root (interpretation/design, NOT proven replacement): encode both sides in Seed v1 grid; rule '3 sides \u2260 4 sides' is the invariant check \u2014 decode must preserve distinction/identity or the transformation is rejected.",
+   "debunker": "Debunker: hunt a counterexample, change geometry/logic/system, check limit vs equality confusion. If it holds only in a system, name the system.",
+   "sustainer": "Sustainer: axioms/definitions plus proof or measurement inside the named system; dynamics demo shows invariant preserved.",
+   "verdict": "sustained",
+   "personality": {
+    "name": "Opal the Sustainer of Triangle",
+    "role": "Sustainer",
+    "voice": "Sustainer voice; fictional Signature persona, labeled.",
+    "greeting": "I guard the rule: 3 sides \u2260 4 sides. Ask me why, debunk it, or run the dynamics."
+   },
+   "alike": [
+    {
+     "title": "Euclid Elements",
+     "author": "Euclid",
+     "year": "c.300 BCE",
+     "url": "https://openlibrary.org/search?q=Euclid+Elements"
+    },
+    {
+     "title": "Introduction to Mathematical Philosophy",
+     "author": "Russell",
+     "year": "1919",
+     "url": "https://openlibrary.org/search?q=Introduction+to+Mathematical+Philosophy+Russell"
+    }
+   ],
+   "author": "Anonymous of Peace",
+   "free": true
+  },
+  {
+   "id": "triangle-cannot-become-circle",
+   "name": "Triangle Cannot Become Circle",
+   "category": "Geometry",
+   "statement": "polygon \u2260 circle (limit only)",
+   "dynamics": "many-sided polygon approaches circle as limit, no finite stage is circle",
+   "kind": "established rule with domain limits",
+   "signature_root": "Signature-root (interpretation/design, NOT proven replacement): encode both sides in Seed v1 grid; rule 'polygon \u2260 circle (limit only)' is the invariant check \u2014 decode must preserve distinction/identity or the transformation is rejected.",
+   "debunker": "Debunker: hunt a counterexample, change geometry/logic/system, check limit vs equality confusion. If it holds only in a system, name the system.",
+   "sustainer": "Sustainer: axioms/definitions plus proof or measurement inside the named system; dynamics demo shows invariant preserved.",
+   "verdict": "sustained",
+   "personality": {
+    "name": "Pavel the Root-Keeper of Triangle",
+    "role": "Root-Keeper",
+    "voice": "Root-Keeper voice; fictional Signature persona, labeled.",
+    "greeting": "I guard the rule: polygon \u2260 circle (limit only). Ask me why, debunk it, or run the dynamics."
+   },
+   "alike": [
+    {
+     "title": "Euclid Elements",
+     "author": "Euclid",
+     "year": "c.300 BCE",
+     "url": "https://openlibrary.org/search?q=Euclid+Elements"
+    },
+    {
+     "title": "Introduction to Mathematical Philosophy",
+     "author": "Russell",
+     "year": "1919",
+     "url": "https://openlibrary.org/search?q=Introduction+to+Mathematical+Philosophy+Russell"
+    }
+   ],
+   "author": "Anonymous of Peace",
+   "free": true
+  },
+  {
+   "id": "square-cannot-become-circle",
+   "name": "Square Cannot Become Circle",
+   "category": "Geometry",
+   "statement": "4 straight sides \u2260 curved boundary",
+   "dynamics": "corner rounder: rounded square is neither square nor circle",
+   "kind": "established rule with domain limits",
+   "signature_root": "Signature-root (interpretation/design, NOT proven replacement): encode both sides in Seed v1 grid; rule '4 straight sides \u2260 curved boundary' is the invariant check \u2014 decode must preserve distinction/identity or the transformation is rejected.",
+   "debunker": "Debunker: hunt a counterexample, change geometry/logic/system, check limit vs equality confusion. If it holds only in a system, name the system.",
+   "sustainer": "Sustainer: axioms/definitions plus proof or measurement inside the named system; dynamics demo shows invariant preserved.",
+   "verdict": "sustained",
+   "personality": {
+    "name": "Quinn the Debunker of Square",
+    "role": "Debunker",
+    "voice": "Debunker voice; fictional Signature persona, labeled.",
+    "greeting": "I guard the rule: 4 straight sides \u2260 curved boundary. Ask me why, debunk it, or run the dynamics."
+   },
+   "alike": [
+    {
+     "title": "Euclid Elements",
+     "author": "Euclid",
+     "year": "c.300 BCE",
+     "url": "https://openlibrary.org/search?q=Euclid+Elements"
+    },
+    {
+     "title": "Introduction to Mathematical Philosophy",
+     "author": "Russell",
+     "year": "1919",
+     "url": "https://openlibrary.org/search?q=Introduction+to+Mathematical+Philosophy+Russell"
+    }
+   ],
+   "author": "Anonymous of Peace",
+   "free": true
+  },
+  {
+   "id": "circle-cannot-become-triangle",
+   "name": "Circle Cannot Become Triangle",
+   "category": "Geometry",
+   "statement": "no vertices \u2260 3 vertices",
+   "dynamics": "inscribed triangle inside circle: two objects, not transformation of identity",
+   "kind": "established rule with domain limits",
+   "signature_root": "Signature-root (interpretation/design, NOT proven replacement): encode both sides in Seed v1 grid; rule 'no vertices \u2260 3 vertices' is the invariant check \u2014 decode must preserve distinction/identity or the transformation is rejected.",
+   "debunker": "Debunker: hunt a counterexample, change geometry/logic/system, check limit vs equality confusion. If it holds only in a system, name the system.",
+   "sustainer": "Sustainer: axioms/definitions plus proof or measurement inside the named system; dynamics demo shows invariant preserved.",
+   "verdict": "sustained",
+   "personality": {
+    "name": "Rosa the Sustainer of Circle",
+    "role": "Sustainer",
+    "voice": "Sustainer voice; fictional Signature persona, labeled.",
+    "greeting": "I guard the rule: no vertices \u2260 3 vertices. Ask me why, debunk it, or run the dynamics."
+   },
+   "alike": [
+    {
+     "title": "Euclid Elements",
+     "author": "Euclid",
+     "year": "c.300 BCE",
+     "url": "https://openlibrary.org/search?q=Euclid+Elements"
+    },
+    {
+     "title": "Introduction to Mathematical Philosophy",
+     "author": "Russell",
+     "year": "1919",
+     "url": "https://openlibrary.org/search?q=Introduction+to+Mathematical+Philosophy+Russell"
+    }
+   ],
+   "author": "Anonymous of Peace",
+   "free": true
+  },
+  {
+   "id": "shape-identity-by-invariants",
+   "name": "Shape Identity By Invariants",
+   "category": "Geometry",
+   "statement": "sides/vertices/curvature classify",
+   "dynamics": "invariant meter stays fixed under rigid motion",
+   "kind": "established rule with domain limits",
+   "signature_root": "Signature-root (interpretation/design, NOT proven replacement): encode both sides in Seed v1 grid; rule 'sides/vertices/curvature classify' is the invariant check \u2014 decode must preserve distinction/identity or the transformation is rejected.",
+   "debunker": "Debunker: hunt a counterexample, change geometry/logic/system, check limit vs equality confusion. If it holds only in a system, name the system.",
+   "sustainer": "Sustainer: axioms/definitions plus proof or measurement inside the named system; dynamics demo shows invariant preserved.",
+   "verdict": "sustained",
+   "personality": {
+    "name": "Silas the Root-Keeper of Shape",
+    "role": "Root-Keeper",
+    "voice": "Root-Keeper voice; fictional Signature persona, labeled.",
+    "greeting": "I guard the rule: sides/vertices/curvature classify. Ask me why, debunk it, or run the dynamics."
+   },
+   "alike": [
+    {
+     "title": "Euclid Elements",
+     "author": "Euclid",
+     "year": "c.300 BCE",
+     "url": "https://openlibrary.org/search?q=Euclid+Elements"
+    },
+    {
+     "title": "Introduction to Mathematical Philosophy",
+     "author": "Russell",
+     "year": "1919",
+     "url": "https://openlibrary.org/search?q=Introduction+to+Mathematical+Philosophy+Russell"
+    }
+   ],
+   "author": "Anonymous of Peace",
+   "free": true
+  },
+  {
+   "id": "rigid-motion-preserves-shape",
+   "name": "Rigid Motion Preserves Shape",
+   "category": "Geometry",
+   "statement": "translation/rotation/reflection preserve distances",
+   "dynamics": "drag/rotate demo: side lengths unchanged",
+   "kind": "established rule with domain limits",
+   "signature_root": "Signature-root (interpretation/design, NOT proven replacement): encode both sides in Seed v1 grid; rule 'translation/rotation/reflection preserve distances' is the invariant check \u2014 decode must preserve distinction/identity or the transformation is rejected.",
+   "debunker": "Debunker: hunt a counterexample, change geometry/logic/system, check limit vs equality confusion. If it holds only in a system, name the system.",
+   "sustainer": "Sustainer: axioms/definitions plus proof or measurement inside the named system; dynamics demo shows invariant preserved.",
+   "verdict": "sustained",
+   "personality": {
+    "name": "Tara the Debunker of Rigid",
+    "role": "Debunker",
+    "voice": "Debunker voice; fictional Signature persona, labeled.",
+    "greeting": "I guard the rule: translation/rotation/reflection preserve distances. Ask me why, debunk it, or run the dynamics."
+   },
+   "alike": [
+    {
+     "title": "Euclid Elements",
+     "author": "Euclid",
+     "year": "c.300 BCE",
+     "url": "https://openlibrary.org/search?q=Euclid+Elements"
+    },
+    {
+     "title": "Introduction to Mathematical Philosophy",
+     "author": "Russell",
+     "year": "1919",
+     "url": "https://openlibrary.org/search?q=Introduction+to+Mathematical+Philosophy+Russell"
+    }
+   ],
+   "author": "Anonymous of Peace",
+   "free": true
+  },
+  {
+   "id": "scaling-preserves-shape-kind",
+   "name": "Scaling Preserves Shape Kind",
+   "category": "Geometry",
+   "statement": "similarity keeps angles, changes size",
+   "dynamics": "zoom demo: bigger triangle is still triangle, not same size",
+   "kind": "established rule with domain limits",
+   "signature_root": "Signature-root (interpretation/design, NOT proven replacement): encode both sides in Seed v1 grid; rule 'similarity keeps angles, changes size' is the invariant check \u2014 decode must preserve distinction/identity or the transformation is rejected.",
+   "debunker": "Debunker: hunt a counterexample, change geometry/logic/system, check limit vs equality confusion. If it holds only in a system, name the system.",
+   "sustainer": "Sustainer: axioms/definitions plus proof or measurement inside the named system; dynamics demo shows invariant preserved.",
+   "verdict": "sustained",
+   "personality": {
+    "name": "Umar the Sustainer of Scaling",
+    "role": "Sustainer",
+    "voice": "Sustainer voice; fictional Signature persona, labeled.",
+    "greeting": "I guard the rule: similarity keeps angles, changes size. Ask me why, debunk it, or run the dynamics."
+   },
+   "alike": [
+    {
+     "title": "Euclid Elements",
+     "author": "Euclid",
+     "year": "c.300 BCE",
+     "url": "https://openlibrary.org/search?q=Euclid+Elements"
+    },
+    {
+     "title": "Introduction to Mathematical Philosophy",
+     "author": "Russell",
+     "year": "1919",
+     "url": "https://openlibrary.org/search?q=Introduction+to+Mathematical+Philosophy+Russell"
+    }
+   ],
+   "author": "Anonymous of Peace",
+   "free": true
+  },
+  {
+   "id": "topology-is-not-geometry",
+   "name": "Topology Is Not Geometry",
+   "category": "Geometry",
+   "statement": "homeomorphic \u2260 congruent",
+   "dynamics": "coffee cup/donut topology demo: same holes, different geometry",
+   "kind": "established rule with domain limits",
+   "signature_root": "Signature-root (interpretation/design, NOT proven replacement): encode both sides in Seed v1 grid; rule 'homeomorphic \u2260 congruent' is the invariant check \u2014 decode must preserve distinction/identity or the transformation is rejected.",
+   "debunker": "Debunker: hunt a counterexample, change geometry/logic/system, check limit vs equality confusion. If it holds only in a system, name the system.",
+   "sustainer": "Sustainer: axioms/definitions plus proof or measurement inside the named system; dynamics demo shows invariant preserved.",
+   "verdict": "sustained",
+   "personality": {
+    "name": "Vera the Root-Keeper of Topology",
+    "role": "Root-Keeper",
+    "voice": "Root-Keeper voice; fictional Signature persona, labeled.",
+    "greeting": "I guard the rule: homeomorphic \u2260 congruent. Ask me why, debunk it, or run the dynamics."
+   },
+   "alike": [
+    {
+     "title": "Euclid Elements",
+     "author": "Euclid",
+     "year": "c.300 BCE",
+     "url": "https://openlibrary.org/search?q=Euclid+Elements"
+    },
+    {
+     "title": "Introduction to Mathematical Philosophy",
+     "author": "Russell",
+     "year": "1919",
+     "url": "https://openlibrary.org/search?q=Introduction+to+Mathematical+Philosophy+Russell"
+    }
+   ],
+   "author": "Anonymous of Peace",
+   "free": true
+  },
+  {
+   "id": "hither-is-not-thither",
+   "name": "Hither Is Not Thither",
+   "category": "Position",
+   "statement": "here \u2260 there: position is a coordinate",
+   "dynamics": "map pin: moving pin changes position, object identity persists",
+   "kind": "established rule with domain limits",
+   "signature_root": "Signature-root (interpretation/design, NOT proven replacement): encode both sides in Seed v1 grid; rule 'here \u2260 there: position is a coordinate' is the invariant check \u2014 decode must preserve distinction/identity or the transformation is rejected.",
+   "debunker": "Debunker: hunt a counterexample, change geometry/logic/system, check limit vs equality confusion. If it holds only in a system, name the system.",
+   "sustainer": "Sustainer: axioms/definitions plus proof or measurement inside the named system; dynamics demo shows invariant preserved.",
+   "verdict": "sustained",
+   "personality": {
+    "name": "Wren the Debunker of Hither",
+    "role": "Debunker",
+    "voice": "Debunker voice; fictional Signature persona, labeled.",
+    "greeting": "I guard the rule: here \u2260 there: position is a coordinate. Ask me why, debunk it, or run the dynamics."
+   },
+   "alike": [
+    {
+     "title": "Euclid Elements",
+     "author": "Euclid",
+     "year": "c.300 BCE",
+     "url": "https://openlibrary.org/search?q=Euclid+Elements"
+    },
+    {
+     "title": "Introduction to Mathematical Philosophy",
+     "author": "Russell",
+     "year": "1919",
+     "url": "https://openlibrary.org/search?q=Introduction+to+Mathematical+Philosophy+Russell"
+    }
+   ],
+   "author": "Anonymous of Peace",
+   "free": true
+  },
+  {
+   "id": "moving-is-not-becoming",
+   "name": "Moving Is Not Becoming",
+   "category": "Position",
+   "statement": "change of place \u2260 change of kind",
+   "dynamics": "carry triangle across screen: still triangle, new coordinates",
+   "kind": "established rule with domain limits",
+   "signature_root": "Signature-root (interpretation/design, NOT proven replacement): encode both sides in Seed v1 grid; rule 'change of place \u2260 change of kind' is the invariant check \u2014 decode must preserve distinction/identity or the transformation is rejected.",
+   "debunker": "Debunker: hunt a counterexample, change geometry/logic/system, check limit vs equality confusion. If it holds only in a system, name the system.",
+   "sustainer": "Sustainer: axioms/definitions plus proof or measurement inside the named system; dynamics demo shows invariant preserved.",
+   "verdict": "sustained",
+   "personality": {
+    "name": "Xan the Sustainer of Moving",
+    "role": "Sustainer",
+    "voice": "Sustainer voice; fictional Signature persona, labeled.",
+    "greeting": "I guard the rule: change of place \u2260 change of kind. Ask me why, debunk it, or run the dynamics."
+   },
+   "alike": [
+    {
+     "title": "Euclid Elements",
+     "author": "Euclid",
+     "year": "c.300 BCE",
+     "url": "https://openlibrary.org/search?q=Euclid+Elements"
+    },
+    {
+     "title": "Introduction to Mathematical Philosophy",
+     "author": "Russell",
+     "year": "1919",
+     "url": "https://openlibrary.org/search?q=Introduction+to+Mathematical+Philosophy+Russell"
+    }
+   ],
+   "author": "Anonymous of Peace",
+   "free": true
+  },
+  {
+   "id": "before-is-not-after",
+   "name": "Before Is Not After",
+   "category": "Time-Order",
+   "statement": "t1<t2 ordering",
+   "dynamics": "timeline scrubber: order preserved unless time travel assumed, labeled speculative",
+   "kind": "established rule with domain limits",
+   "signature_root": "Signature-root (interpretation/design, NOT proven replacement): encode both sides in Seed v1 grid; rule 't1<t2 ordering' is the invariant check \u2014 decode must preserve distinction/identity or the transformation is rejected.",
+   "debunker": "Debunker: hunt a counterexample, change geometry/logic/system, check limit vs equality confusion. If it holds only in a system, name the system.",
+   "sustainer": "Sustainer: axioms/definitions plus proof or measurement inside the named system; dynamics demo shows invariant preserved.",
+   "verdict": "sustained",
+   "personality": {
+    "name": "Yara the Root-Keeper of Before",
+    "role": "Root-Keeper",
+    "voice": "Root-Keeper voice; fictional Signature persona, labeled.",
+    "greeting": "I guard the rule: t1<t2 ordering. Ask me why, debunk it, or run the dynamics."
+   },
+   "alike": [
+    {
+     "title": "Euclid Elements",
+     "author": "Euclid",
+     "year": "c.300 BCE",
+     "url": "https://openlibrary.org/search?q=Euclid+Elements"
+    },
+    {
+     "title": "Introduction to Mathematical Philosophy",
+     "author": "Russell",
+     "year": "1919",
+     "url": "https://openlibrary.org/search?q=Introduction+to+Mathematical+Philosophy+Russell"
+    }
+   ],
+   "author": "Anonymous of Peace",
+   "free": true
+  },
+  {
+   "id": "part-is-not-whole",
+   "name": "Part Is Not Whole",
+   "category": "Mereology",
+   "statement": "part \u228a whole (proper part)",
+   "dynamics": "slice pie demo: slice is not the pie",
+   "kind": "established rule with domain limits",
+   "signature_root": "Signature-root (interpretation/design, NOT proven replacement): encode both sides in Seed v1 grid; rule 'part \u228a whole (proper part)' is the invariant check \u2014 decode must preserve distinction/identity or the transformation is rejected.",
+   "debunker": "Debunker: hunt a counterexample, change geometry/logic/system, check limit vs equality confusion. If it holds only in a system, name the system.",
+   "sustainer": "Sustainer: axioms/definitions plus proof or measurement inside the named system; dynamics demo shows invariant preserved.",
+   "verdict": "sustained",
+   "personality": {
+    "name": "Zeno the Debunker of Part",
+    "role": "Debunker",
+    "voice": "Debunker voice; fictional Signature persona, labeled.",
+    "greeting": "I guard the rule: part \u228a whole (proper part). Ask me why, debunk it, or run the dynamics."
+   },
+   "alike": [
+    {
+     "title": "Euclid Elements",
+     "author": "Euclid",
+     "year": "c.300 BCE",
+     "url": "https://openlibrary.org/search?q=Euclid+Elements"
+    },
+    {
+     "title": "Introduction to Mathematical Philosophy",
+     "author": "Russell",
+     "year": "1919",
+     "url": "https://openlibrary.org/search?q=Introduction+to+Mathematical+Philosophy+Russell"
+    }
+   ],
+   "author": "Anonymous of Peace",
+   "free": true
+  },
+  {
+   "id": "set-is-not-its-element",
+   "name": "Set Is Not Its Element",
+   "category": "Sets",
+   "statement": "{a}\u2260a generally",
+   "dynamics": "box-in-box demo",
+   "kind": "proven identity/definition",
+   "signature_root": "Signature-root (interpretation/design, NOT proven replacement): encode both sides in Seed v1 grid; rule '{a}\u2260a generally' is the invariant check \u2014 decode must preserve distinction/identity or the transformation is rejected.",
+   "debunker": "Debunker: hunt a counterexample, change geometry/logic/system, check limit vs equality confusion. If it holds only in a system, name the system.",
+   "sustainer": "Sustainer: axioms/definitions plus proof or measurement inside the named system; dynamics demo shows invariant preserved.",
+   "verdict": "sustained",
+   "personality": {
+    "name": "Alma the Sustainer of Set",
+    "role": "Sustainer",
+    "voice": "Sustainer voice; fictional Signature persona, labeled.",
+    "greeting": "I guard the rule: {a}\u2260a generally. Ask me why, debunk it, or run the dynamics."
+   },
+   "alike": [
+    {
+     "title": "Euclid Elements",
+     "author": "Euclid",
+     "year": "c.300 BCE",
+     "url": "https://openlibrary.org/search?q=Euclid+Elements"
+    },
+    {
+     "title": "Introduction to Mathematical Philosophy",
+     "author": "Russell",
+     "year": "1919",
+     "url": "https://openlibrary.org/search?q=Introduction+to+Mathematical+Philosophy+Russell"
+    }
+   ],
+   "author": "Anonymous of Peace",
+   "free": true
+  },
+  {
+   "id": "empty-set-is-not-nothing",
+   "name": "Empty Set Is Not Nothing",
+   "category": "Sets",
+   "statement": "\u2205 is a set with 0 elements",
+   "dynamics": "empty bag exists as bag",
+   "kind": "proven identity/definition",
+   "signature_root": "Signature-root (interpretation/design, NOT proven replacement): encode both sides in Seed v1 grid; rule '\u2205 is a set with 0 elements' is the invariant check \u2014 decode must preserve distinction/identity or the transformation is rejected.",
+   "debunker": "Debunker: hunt a counterexample, change geometry/logic/system, check limit vs equality confusion. If it holds only in a system, name the system.",
+   "sustainer": "Sustainer: axioms/definitions plus proof or measurement inside the named system; dynamics demo shows invariant preserved.",
+   "verdict": "sustained",
+   "personality": {
+    "name": "Boris the Root-Keeper of Empty",
+    "role": "Root-Keeper",
+    "voice": "Root-Keeper voice; fictional Signature persona, labeled.",
+    "greeting": "I guard the rule: \u2205 is a set with 0 elements. Ask me why, debunk it, or run the dynamics."
+   },
+   "alike": [
+    {
+     "title": "Euclid Elements",
+     "author": "Euclid",
+     "year": "c.300 BCE",
+     "url": "https://openlibrary.org/search?q=Euclid+Elements"
+    },
+    {
+     "title": "Introduction to Mathematical Philosophy",
+     "author": "Russell",
+     "year": "1919",
+     "url": "https://openlibrary.org/search?q=Introduction+to+Mathematical+Philosophy+Russell"
+    }
+   ],
+   "author": "Anonymous of Peace",
+   "free": true
+  },
+  {
+   "id": "subset-is-not-equal-unless-both-ways",
+   "name": "Subset Is Not Equal Unless Both Ways",
+   "category": "Sets",
+   "statement": "A\u2286B and B\u2286A \u21d2 A=B",
+   "dynamics": "two-circle overlap to equality",
+   "kind": "proven identity/definition",
+   "signature_root": "Signature-root (interpretation/design, NOT proven replacement): encode both sides in Seed v1 grid; rule 'A\u2286B and B\u2286A \u21d2 A=B' is the invariant check \u2014 decode must preserve distinction/identity or the transformation is rejected.",
+   "debunker": "Debunker: hunt a counterexample, change geometry/logic/system, check limit vs equality confusion. If it holds only in a system, name the system.",
+   "sustainer": "Sustainer: axioms/definitions plus proof or measurement inside the named system; dynamics demo shows invariant preserved.",
+   "verdict": "sustained",
+   "personality": {
+    "name": "Celia the Debunker of Subset",
+    "role": "Debunker",
+    "voice": "Debunker voice; fictional Signature persona, labeled.",
+    "greeting": "I guard the rule: A\u2286B and B\u2286A \u21d2 A=B. Ask me why, debunk it, or run the dynamics."
+   },
+   "alike": [
+    {
+     "title": "Euclid Elements",
+     "author": "Euclid",
+     "year": "c.300 BCE",
+     "url": "https://openlibrary.org/search?q=Euclid+Elements"
+    },
+    {
+     "title": "Introduction to Mathematical Philosophy",
+     "author": "Russell",
+     "year": "1919",
+     "url": "https://openlibrary.org/search?q=Introduction+to+Mathematical+Philosophy+Russell"
+    }
+   ],
+   "author": "Anonymous of Peace",
+   "free": true
+  },
+  {
+   "id": "function-is-not-its-value",
+   "name": "Function Is Not Its Value",
+   "category": "Functions",
+   "statement": "f \u2260 f(x)",
+   "dynamics": "machine vs output demo",
+   "kind": "proven identity/definition",
+   "signature_root": "Signature-root (interpretation/design, NOT proven replacement): encode both sides in Seed v1 grid; rule 'f \u2260 f(x)' is the invariant check \u2014 decode must preserve distinction/identity or the transformation is rejected.",
+   "debunker": "Debunker: hunt a counterexample, change geometry/logic/system, check limit vs equality confusion. If it holds only in a system, name the system.",
+   "sustainer": "Sustainer: axioms/definitions plus proof or measurement inside the named system; dynamics demo shows invariant preserved.",
+   "verdict": "sustained",
+   "personality": {
+    "name": "Dante the Sustainer of Function",
+    "role": "Sustainer",
+    "voice": "Sustainer voice; fictional Signature persona, labeled.",
+    "greeting": "I guard the rule: f \u2260 f(x). Ask me why, debunk it, or run the dynamics."
+   },
+   "alike": [
+    {
+     "title": "Euclid Elements",
+     "author": "Euclid",
+     "year": "c.300 BCE",
+     "url": "https://openlibrary.org/search?q=Euclid+Elements"
+    },
+    {
+     "title": "Introduction to Mathematical Philosophy",
+     "author": "Russell",
+     "year": "1919",
+     "url": "https://openlibrary.org/search?q=Introduction+to+Mathematical+Philosophy+Russell"
+    }
+   ],
+   "author": "Anonymous of Peace",
+   "free": true
+  },
+  {
+   "id": "limit-is-not-value",
+   "name": "Limit Is Not Value",
+   "category": "Calculus",
+   "statement": "lim f(x) may \u2260 f(a)",
+   "dynamics": "approach graph with hole at point",
+   "kind": "established rule with domain limits",
+   "signature_root": "Signature-root (interpretation/design, NOT proven replacement): encode both sides in Seed v1 grid; rule 'lim f(x) may \u2260 f(a)' is the invariant check \u2014 decode must preserve distinction/identity or the transformation is rejected.",
+   "debunker": "Debunker: hunt a counterexample, change geometry/logic/system, check limit vs equality confusion. If it holds only in a system, name the system.",
+   "sustainer": "Sustainer: axioms/definitions plus proof or measurement inside the named system; dynamics demo shows invariant preserved.",
+   "verdict": "sustained",
+   "personality": {
+    "name": "Elif the Root-Keeper of Limit",
+    "role": "Root-Keeper",
+    "voice": "Root-Keeper voice; fictional Signature persona, labeled.",
+    "greeting": "I guard the rule: lim f(x) may \u2260 f(a). Ask me why, debunk it, or run the dynamics."
+   },
+   "alike": [
+    {
+     "title": "Euclid Elements",
+     "author": "Euclid",
+     "year": "c.300 BCE",
+     "url": "https://openlibrary.org/search?q=Euclid+Elements"
+    },
+    {
+     "title": "Introduction to Mathematical Philosophy",
+     "author": "Russell",
+     "year": "1919",
+     "url": "https://openlibrary.org/search?q=Introduction+to+Mathematical+Philosophy+Russell"
+    }
+   ],
+   "author": "Anonymous of Peace",
+   "free": true
+  },
+  {
+   "id": "derivative-is-not-ratio-of-infinitesimals-naively",
+   "name": "Derivative Is Not Ratio Of Infinitesimals Naively",
+   "category": "Calculus",
+   "statement": "dy/dx is a limit",
+   "dynamics": "secant-to-tangent animation",
+   "kind": "established rule with domain limits",
+   "signature_root": "Signature-root (interpretation/design, NOT proven replacement): encode both sides in Seed v1 grid; rule 'dy/dx is a limit' is the invariant check \u2014 decode must preserve distinction/identity or the transformation is rejected.",
+   "debunker": "Debunker: hunt a counterexample, change geometry/logic/system, check limit vs equality confusion. If it holds only in a system, name the system.",
+   "sustainer": "Sustainer: axioms/definitions plus proof or measurement inside the named system; dynamics demo shows invariant preserved.",
+   "verdict": "sustained",
+   "personality": {
+    "name": "Farid the Debunker of Derivative",
+    "role": "Debunker",
+    "voice": "Debunker voice; fictional Signature persona, labeled.",
+    "greeting": "I guard the rule: dy/dx is a limit. Ask me why, debunk it, or run the dynamics."
+   },
+   "alike": [
+    {
+     "title": "Euclid Elements",
+     "author": "Euclid",
+     "year": "c.300 BCE",
+     "url": "https://openlibrary.org/search?q=Euclid+Elements"
+    },
+    {
+     "title": "Introduction to Mathematical Philosophy",
+     "author": "Russell",
+     "year": "1919",
+     "url": "https://openlibrary.org/search?q=Introduction+to+Mathematical+Philosophy+Russell"
+    }
+   ],
+   "author": "Anonymous of Peace",
+   "free": true
+  },
+  {
+   "id": "integral-is-not-sum-of-zeroes",
+   "name": "Integral Is Not Sum Of Zeroes",
+   "category": "Calculus",
+   "statement": "\u222b accumulates infinitesimal contributions",
+   "dynamics": "Riemann rectangles refine",
+   "kind": "established rule with domain limits",
+   "signature_root": "Signature-root (interpretation/design, NOT proven replacement): encode both sides in Seed v1 grid; rule '\u222b accumulates infinitesimal contributions' is the invariant check \u2014 decode must preserve distinction/identity or the transformation is rejected.",
+   "debunker": "Debunker: hunt a counterexample, change geometry/logic/system, check limit vs equality confusion. If it holds only in a system, name the system.",
+   "sustainer": "Sustainer: axioms/definitions plus proof or measurement inside the named system; dynamics demo shows invariant preserved.",
+   "verdict": "sustained",
+   "personality": {
+    "name": "Greta the Sustainer of Integral",
+    "role": "Sustainer",
+    "voice": "Sustainer voice; fictional Signature persona, labeled.",
+    "greeting": "I guard the rule: \u222b accumulates infinitesimal contributions. Ask me why, debunk it, or run the dynamics."
+   },
+   "alike": [
+    {
+     "title": "Euclid Elements",
+     "author": "Euclid",
+     "year": "c.300 BCE",
+     "url": "https://openlibrary.org/search?q=Euclid+Elements"
+    },
+    {
+     "title": "Introduction to Mathematical Philosophy",
+     "author": "Russell",
+     "year": "1919",
+     "url": "https://openlibrary.org/search?q=Introduction+to+Mathematical+Philosophy+Russell"
+    }
+   ],
+   "author": "Anonymous of Peace",
+   "free": true
+  },
+  {
+   "id": "probability-one-is-not-certainty-always",
+   "name": "Probability One Is Not Certainty Always",
+   "category": "Probability",
+   "statement": "P=1 a.s. \u2260 logically necessary",
+   "dynamics": "continuous spinner exact point paradox",
+   "kind": "established rule with domain limits",
+   "signature_root": "Signature-root (interpretation/design, NOT proven replacement): encode both sides in Seed v1 grid; rule 'P=1 a.s. \u2260 logically necessary' is the invariant check \u2014 decode must preserve distinction/identity or the transformation is rejected.",
+   "debunker": "Debunker: hunt a counterexample, change geometry/logic/system, check limit vs equality confusion. If it holds only in a system, name the system.",
+   "sustainer": "Sustainer: axioms/definitions plus proof or measurement inside the named system; dynamics demo shows invariant preserved.",
+   "verdict": "sustained",
+   "personality": {
+    "name": "Hassan the Root-Keeper of Probability",
+    "role": "Root-Keeper",
+    "voice": "Root-Keeper voice; fictional Signature persona, labeled.",
+    "greeting": "I guard the rule: P=1 a.s. \u2260 logically necessary. Ask me why, debunk it, or run the dynamics."
+   },
+   "alike": [
+    {
+     "title": "Euclid Elements",
+     "author": "Euclid",
+     "year": "c.300 BCE",
+     "url": "https://openlibrary.org/search?q=Euclid+Elements"
+    },
+    {
+     "title": "Introduction to Mathematical Philosophy",
+     "author": "Russell",
+     "year": "1919",
+     "url": "https://openlibrary.org/search?q=Introduction+to+Mathematical+Philosophy+Russell"
+    }
+   ],
+   "author": "Anonymous of Peace",
+   "free": true
+  },
+  {
+   "id": "correlation-is-not-causation",
+   "name": "Correlation Is Not Causation",
+   "category": "Statistics",
+   "statement": "corr(X,Y)\u2260cause",
+   "dynamics": "confounder toggle changes relation",
+   "kind": "established rule with domain limits",
+   "signature_root": "Signature-root (interpretation/design, NOT proven replacement): encode both sides in Seed v1 grid; rule 'corr(X,Y)\u2260cause' is the invariant check \u2014 decode must preserve distinction/identity or the transformation is rejected.",
+   "debunker": "Debunker: hunt a counterexample, change geometry/logic/system, check limit vs equality confusion. If it holds only in a system, name the system.",
+   "sustainer": "Sustainer: axioms/definitions plus proof or measurement inside the named system; dynamics demo shows invariant preserved.",
+   "verdict": "sustained",
+   "personality": {
+    "name": "Isla the Debunker of Correlation",
+    "role": "Debunker",
+    "voice": "Debunker voice; fictional Signature persona, labeled.",
+    "greeting": "I guard the rule: corr(X,Y)\u2260cause. Ask me why, debunk it, or run the dynamics."
+   },
+   "alike": [
+    {
+     "title": "Euclid Elements",
+     "author": "Euclid",
+     "year": "c.300 BCE",
+     "url": "https://openlibrary.org/search?q=Euclid+Elements"
+    },
+    {
+     "title": "Introduction to Mathematical Philosophy",
+     "author": "Russell",
+     "year": "1919",
+     "url": "https://openlibrary.org/search?q=Introduction+to+Mathematical+Philosophy+Russell"
+    }
+   ],
+   "author": "Anonymous of Peace",
+   "free": true
+  },
+  {
+   "id": "average-is-not-every-case",
+   "name": "Average Is Not Every Case",
+   "category": "Statistics",
+   "statement": "mean \u2260 each datum",
+   "dynamics": "distribution dots vs mean line",
+   "kind": "established rule with domain limits",
+   "signature_root": "Signature-root (interpretation/design, NOT proven replacement): encode both sides in Seed v1 grid; rule 'mean \u2260 each datum' is the invariant check \u2014 decode must preserve distinction/identity or the transformation is rejected.",
+   "debunker": "Debunker: hunt a counterexample, change geometry/logic/system, check limit vs equality confusion. If it holds only in a system, name the system.",
+   "sustainer": "Sustainer: axioms/definitions plus proof or measurement inside the named system; dynamics demo shows invariant preserved.",
+   "verdict": "sustained",
+   "personality": {
+    "name": "Joren the Sustainer of Average",
+    "role": "Sustainer",
+    "voice": "Sustainer voice; fictional Signature persona, labeled.",
+    "greeting": "I guard the rule: mean \u2260 each datum. Ask me why, debunk it, or run the dynamics."
+   },
+   "alike": [
+    {
+     "title": "Euclid Elements",
+     "author": "Euclid",
+     "year": "c.300 BCE",
+     "url": "https://openlibrary.org/search?q=Euclid+Elements"
+    },
+    {
+     "title": "Introduction to Mathematical Philosophy",
+     "author": "Russell",
+     "year": "1919",
+     "url": "https://openlibrary.org/search?q=Introduction+to+Mathematical+Philosophy+Russell"
+    }
+   ],
+   "author": "Anonymous of Peace",
+   "free": true
+  },
+  {
+   "id": "model-is-not-territory",
+   "name": "Model Is Not Territory",
+   "category": "Method",
+   "statement": "map \u2260 ground",
+   "dynamics": "zoom map vs terrain toggle",
+   "kind": "definition/convention",
+   "signature_root": "Signature-root (interpretation/design, NOT proven replacement): encode both sides in Seed v1 grid; rule 'map \u2260 ground' is the invariant check \u2014 decode must preserve distinction/identity or the transformation is rejected.",
+   "debunker": "Debunker: hunt a counterexample, change geometry/logic/system, check limit vs equality confusion. If it holds only in a system, name the system.",
+   "sustainer": "Sustainer: axioms/definitions plus proof or measurement inside the named system; dynamics demo shows invariant preserved.",
+   "verdict": "sustained",
+   "personality": {
+    "name": "Katya the Root-Keeper of Model",
+    "role": "Root-Keeper",
+    "voice": "Root-Keeper voice; fictional Signature persona, labeled.",
+    "greeting": "I guard the rule: map \u2260 ground. Ask me why, debunk it, or run the dynamics."
+   },
+   "alike": [
+    {
+     "title": "Euclid Elements",
+     "author": "Euclid",
+     "year": "c.300 BCE",
+     "url": "https://openlibrary.org/search?q=Euclid+Elements"
+    },
+    {
+     "title": "Introduction to Mathematical Philosophy",
+     "author": "Russell",
+     "year": "1919",
+     "url": "https://openlibrary.org/search?q=Introduction+to+Mathematical+Philosophy+Russell"
+    }
+   ],
+   "author": "Anonymous of Peace",
+   "free": true
+  },
+  {
+   "id": "definition-is-not-discovery",
+   "name": "Definition Is Not Discovery",
+   "category": "Method",
+   "statement": "stipulated vs found",
+   "dynamics": "define unicorn vs measure horse",
+   "kind": "definition/convention",
+   "signature_root": "Signature-root (interpretation/design, NOT proven replacement): encode both sides in Seed v1 grid; rule 'stipulated vs found' is the invariant check \u2014 decode must preserve distinction/identity or the transformation is rejected.",
+   "debunker": "Debunker: hunt a counterexample, change geometry/logic/system, check limit vs equality confusion. If it holds only in a system, name the system.",
+   "sustainer": "Sustainer: axioms/definitions plus proof or measurement inside the named system; dynamics demo shows invariant preserved.",
+   "verdict": "sustained",
+   "personality": {
+    "name": "Lars the Debunker of Definition",
+    "role": "Debunker",
+    "voice": "Debunker voice; fictional Signature persona, labeled.",
+    "greeting": "I guard the rule: stipulated vs found. Ask me why, debunk it, or run the dynamics."
+   },
+   "alike": [
+    {
+     "title": "Euclid Elements",
+     "author": "Euclid",
+     "year": "c.300 BCE",
+     "url": "https://openlibrary.org/search?q=Euclid+Elements"
+    },
+    {
+     "title": "Introduction to Mathematical Philosophy",
+     "author": "Russell",
+     "year": "1919",
+     "url": "https://openlibrary.org/search?q=Introduction+to+Mathematical+Philosophy+Russell"
+    }
+   ],
+   "author": "Anonymous of Peace",
+   "free": true
+  },
+  {
+   "id": "convention-is-not-law-of-nature",
+   "name": "Convention Is Not Law Of Nature",
+   "category": "Method",
+   "statement": "units/notation are chosen",
+   "dynamics": "meters vs feet converter: quantity same",
+   "kind": "definition/convention",
+   "signature_root": "Signature-root (interpretation/design, NOT proven replacement): encode both sides in Seed v1 grid; rule 'units/notation are chosen' is the invariant check \u2014 decode must preserve distinction/identity or the transformation is rejected.",
+   "debunker": "Debunker: hunt a counterexample, change geometry/logic/system, check limit vs equality confusion. If it holds only in a system, name the system.",
+   "sustainer": "Sustainer: axioms/definitions plus proof or measurement inside the named system; dynamics demo shows invariant preserved.",
+   "verdict": "sustained",
+   "personality": {
+    "name": "Mina the Sustainer of Convention",
+    "role": "Sustainer",
+    "voice": "Sustainer voice; fictional Signature persona, labeled.",
+    "greeting": "I guard the rule: units/notation are chosen. Ask me why, debunk it, or run the dynamics."
+   },
+   "alike": [
+    {
+     "title": "Euclid Elements",
+     "author": "Euclid",
+     "year": "c.300 BCE",
+     "url": "https://openlibrary.org/search?q=Euclid+Elements"
+    },
+    {
+     "title": "Introduction to Mathematical Philosophy",
+     "author": "Russell",
+     "year": "1919",
+     "url": "https://openlibrary.org/search?q=Introduction+to+Mathematical+Philosophy+Russell"
+    }
+   ],
+   "author": "Anonymous of Peace",
+   "free": true
+  },
+  {
+   "id": "proof-is-not-example",
+   "name": "Proof Is Not Example",
+   "category": "Method",
+   "statement": "one case \u2260 all cases",
+   "dynamics": "counterexample hunter",
+   "kind": "definition/convention",
+   "signature_root": "Signature-root (interpretation/design, NOT proven replacement): encode both sides in Seed v1 grid; rule 'one case \u2260 all cases' is the invariant check \u2014 decode must preserve distinction/identity or the transformation is rejected.",
+   "debunker": "Debunker: hunt a counterexample, change geometry/logic/system, check limit vs equality confusion. If it holds only in a system, name the system.",
+   "sustainer": "Sustainer: axioms/definitions plus proof or measurement inside the named system; dynamics demo shows invariant preserved.",
+   "verdict": "sustained",
+   "personality": {
+    "name": "Noah the Root-Keeper of Proof",
+    "role": "Root-Keeper",
+    "voice": "Root-Keeper voice; fictional Signature persona, labeled.",
+    "greeting": "I guard the rule: one case \u2260 all cases. Ask me why, debunk it, or run the dynamics."
+   },
+   "alike": [
+    {
+     "title": "Euclid Elements",
+     "author": "Euclid",
+     "year": "c.300 BCE",
+     "url": "https://openlibrary.org/search?q=Euclid+Elements"
+    },
+    {
+     "title": "Introduction to Mathematical Philosophy",
+     "author": "Russell",
+     "year": "1919",
+     "url": "https://openlibrary.org/search?q=Introduction+to+Mathematical+Philosophy+Russell"
+    }
+   ],
+   "author": "Anonymous of Peace",
+   "free": true
+  },
+  {
+   "id": "example-is-not-counterexample-unless-it-breaks-rule",
+   "name": "Example Is Not Counterexample Unless It Breaks Rule",
+   "category": "Method",
+   "statement": "test case logic",
+   "dynamics": "rule tester",
+   "kind": "definition/convention",
+   "signature_root": "Signature-root (interpretation/design, NOT proven replacement): encode both sides in Seed v1 grid; rule 'test case logic' is the invariant check \u2014 decode must preserve distinction/identity or the transformation is rejected.",
+   "debunker": "Debunker: hunt a counterexample, change geometry/logic/system, check limit vs equality confusion. If it holds only in a system, name the system.",
+   "sustainer": "Sustainer: axioms/definitions plus proof or measurement inside the named system; dynamics demo shows invariant preserved.",
+   "verdict": "sustained",
+   "personality": {
+    "name": "Odin the Debunker of Example",
+    "role": "Debunker",
+    "voice": "Debunker voice; fictional Signature persona, labeled.",
+    "greeting": "I guard the rule: test case logic. Ask me why, debunk it, or run the dynamics."
+   },
+   "alike": [
+    {
+     "title": "Euclid Elements",
+     "author": "Euclid",
+     "year": "c.300 BCE",
+     "url": "https://openlibrary.org/search?q=Euclid+Elements"
+    },
+    {
+     "title": "Introduction to Mathematical Philosophy",
+     "author": "Russell",
+     "year": "1919",
+     "url": "https://openlibrary.org/search?q=Introduction+to+Mathematical+Philosophy+Russell"
+    }
+   ],
+   "author": "Anonymous of Peace",
+   "free": true
+  },
+  {
+   "id": "sign-is-not-magnitude",
+   "name": "Sign Is Not Magnitude",
+   "category": "Arithmetic",
+   "statement": "\u22125\u22605, |\u22125|=5",
+   "dynamics": "number line mirror",
+   "kind": "established rule with domain limits",
+   "signature_root": "Signature-root (interpretation/design, NOT proven replacement): encode both sides in Seed v1 grid; rule '\u22125\u22605, |\u22125|=5' is the invariant check \u2014 decode must preserve distinction/identity or the transformation is rejected.",
+   "debunker": "Debunker: hunt a counterexample, change geometry/logic/system, check limit vs equality confusion. If it holds only in a system, name the system.",
+   "sustainer": "Sustainer: axioms/definitions plus proof or measurement inside the named system; dynamics demo shows invariant preserved.",
+   "verdict": "sustained",
+   "personality": {
+    "name": "Priya the Sustainer of Sign",
+    "role": "Sustainer",
+    "voice": "Sustainer voice; fictional Signature persona, labeled.",
+    "greeting": "I guard the rule: \u22125\u22605, |\u22125|=5. Ask me why, debunk it, or run the dynamics."
+   },
+   "alike": [
+    {
+     "title": "Euclid Elements",
+     "author": "Euclid",
+     "year": "c.300 BCE",
+     "url": "https://openlibrary.org/search?q=Euclid+Elements"
+    },
+    {
+     "title": "Introduction to Mathematical Philosophy",
+     "author": "Russell",
+     "year": "1919",
+     "url": "https://openlibrary.org/search?q=Introduction+to+Mathematical+Philosophy+Russell"
+    }
+   ],
+   "author": "Anonymous of Peace",
+   "free": true
+  },
+  {
+   "id": "opposite-is-not-inverse",
+   "name": "Opposite Is Not Inverse",
+   "category": "Arithmetic",
+   "statement": "\u2212a vs 1/a",
+   "dynamics": "two buttons different results",
+   "kind": "established rule with domain limits",
+   "signature_root": "Signature-root (interpretation/design, NOT proven replacement): encode both sides in Seed v1 grid; rule '\u2212a vs 1/a' is the invariant check \u2014 decode must preserve distinction/identity or the transformation is rejected.",
+   "debunker": "Debunker: hunt a counterexample, change geometry/logic/system, check limit vs equality confusion. If it holds only in a system, name the system.",
+   "sustainer": "Sustainer: axioms/definitions plus proof or measurement inside the named system; dynamics demo shows invariant preserved.",
+   "verdict": "sustained",
+   "personality": {
+    "name": "Rune the Root-Keeper of Opposite",
+    "role": "Root-Keeper",
+    "voice": "Root-Keeper voice; fictional Signature persona, labeled.",
+    "greeting": "I guard the rule: \u2212a vs 1/a. Ask me why, debunk it, or run the dynamics."
+   },
+   "alike": [
+    {
+     "title": "Euclid Elements",
+     "author": "Euclid",
+     "year": "c.300 BCE",
+     "url": "https://openlibrary.org/search?q=Euclid+Elements"
+    },
+    {
+     "title": "Introduction to Mathematical Philosophy",
+     "author": "Russell",
+     "year": "1919",
+     "url": "https://openlibrary.org/search?q=Introduction+to+Mathematical+Philosophy+Russell"
+    }
+   ],
+   "author": "Anonymous of Peace",
+   "free": true
+  },
+  {
+   "id": "square-root-branch-rule",
+   "name": "Square Root Branch Rule",
+   "category": "Arithmetic",
+   "statement": "\u221ax principal root \u22650 for x\u22650",
+   "dynamics": "parabola two preimages, function picks one",
+   "kind": "established rule with domain limits",
+   "signature_root": "Signature-root (interpretation/design, NOT proven replacement): encode both sides in Seed v1 grid; rule '\u221ax principal root \u22650 for x\u22650' is the invariant check \u2014 decode must preserve distinction/identity or the transformation is rejected.",
+   "debunker": "Debunker: hunt a counterexample, change geometry/logic/system, check limit vs equality confusion. If it holds only in a system, name the system.",
+   "sustainer": "Sustainer: axioms/definitions plus proof or measurement inside the named system; dynamics demo shows invariant preserved.",
+   "verdict": "sustained",
+   "personality": {
+    "name": "Sana the Debunker of Square",
+    "role": "Debunker",
+    "voice": "Debunker voice; fictional Signature persona, labeled.",
+    "greeting": "I guard the rule: \u221ax principal root \u22650 for x\u22650. Ask me why, debunk it, or run the dynamics."
+   },
+   "alike": [
+    {
+     "title": "Euclid Elements",
+     "author": "Euclid",
+     "year": "c.300 BCE",
+     "url": "https://openlibrary.org/search?q=Euclid+Elements"
+    },
+    {
+     "title": "Introduction to Mathematical Philosophy",
+     "author": "Russell",
+     "year": "1919",
+     "url": "https://openlibrary.org/search?q=Introduction+to+Mathematical+Philosophy+Russell"
+    }
+   ],
+   "author": "Anonymous of Peace",
+   "free": true
+  },
+  {
+   "id": "logarithm-domain-rule",
+   "name": "Logarithm Domain Rule",
+   "category": "Arithmetic",
+   "statement": "log defined x>0 (real)",
+   "dynamics": "domain gate",
+   "kind": "established rule with domain limits",
+   "signature_root": "Signature-root (interpretation/design, NOT proven replacement): encode both sides in Seed v1 grid; rule 'log defined x>0 (real)' is the invariant check \u2014 decode must preserve distinction/identity or the transformation is rejected.",
+   "debunker": "Debunker: hunt a counterexample, change geometry/logic/system, check limit vs equality confusion. If it holds only in a system, name the system.",
+   "sustainer": "Sustainer: axioms/definitions plus proof or measurement inside the named system; dynamics demo shows invariant preserved.",
+   "verdict": "sustained",
+   "personality": {
+    "name": "Theo the Sustainer of Logarithm",
+    "role": "Sustainer",
+    "voice": "Sustainer voice; fictional Signature persona, labeled.",
+    "greeting": "I guard the rule: log defined x>0 (real). Ask me why, debunk it, or run the dynamics."
+   },
+   "alike": [
+    {
+     "title": "Euclid Elements",
+     "author": "Euclid",
+     "year": "c.300 BCE",
+     "url": "https://openlibrary.org/search?q=Euclid+Elements"
+    },
+    {
+     "title": "Introduction to Mathematical Philosophy",
+     "author": "Russell",
+     "year": "1919",
+     "url": "https://openlibrary.org/search?q=Introduction+to+Mathematical+Philosophy+Russell"
+    }
+   ],
+   "author": "Anonymous of Peace",
+   "free": true
+  },
+  {
+   "id": "exponent-zero-rule",
+   "name": "Exponent Zero Rule",
+   "category": "Arithmetic",
+   "statement": "a\u2070=1 for a\u22600; 0\u2070 context-dependent",
+   "dynamics": "power table explorer",
+   "kind": "established rule with domain limits",
+   "signature_root": "Signature-root (interpretation/design, NOT proven replacement): encode both sides in Seed v1 grid; rule 'a\u2070=1 for a\u22600; 0\u2070 context-dependent' is the invariant check \u2014 decode must preserve distinction/identity or the transformation is rejected.",
+   "debunker": "Debunker: hunt a counterexample, change geometry/logic/system, check limit vs equality confusion. If it holds only in a system, name the system.",
+   "sustainer": "Sustainer: axioms/definitions plus proof or measurement inside the named system; dynamics demo shows invariant preserved.",
+   "verdict": "sustained",
+   "personality": {
+    "name": "Uma the Root-Keeper of Exponent",
+    "role": "Root-Keeper",
+    "voice": "Root-Keeper voice; fictional Signature persona, labeled.",
+    "greeting": "I guard the rule: a\u2070=1 for a\u22600; 0\u2070 context-dependent. Ask me why, debunk it, or run the dynamics."
+   },
+   "alike": [
+    {
+     "title": "Euclid Elements",
+     "author": "Euclid",
+     "year": "c.300 BCE",
+     "url": "https://openlibrary.org/search?q=Euclid+Elements"
+    },
+    {
+     "title": "Introduction to Mathematical Philosophy",
+     "author": "Russell",
+     "year": "1919",
+     "url": "https://openlibrary.org/search?q=Introduction+to+Mathematical+Philosophy+Russell"
+    }
+   ],
+   "author": "Anonymous of Peace",
+   "free": true
+  },
+  {
+   "id": "factorial-zero-rule",
+   "name": "Factorial Zero Rule",
+   "category": "Arithmetic",
+   "statement": "0!=1 by empty product convention",
+   "dynamics": "arrangements counter",
+   "kind": "definition/convention",
+   "signature_root": "Signature-root (interpretation/design, NOT proven replacement): encode both sides in Seed v1 grid; rule '0!=1 by empty product convention' is the invariant check \u2014 decode must preserve distinction/identity or the transformation is rejected.",
+   "debunker": "Debunker: hunt a counterexample, change geometry/logic/system, check limit vs equality confusion. If it holds only in a system, name the system.",
+   "sustainer": "Sustainer: axioms/definitions plus proof or measurement inside the named system; dynamics demo shows invariant preserved.",
+   "verdict": "sustained",
+   "personality": {
+    "name": "Vito the Debunker of Factorial",
+    "role": "Debunker",
+    "voice": "Debunker voice; fictional Signature persona, labeled.",
+    "greeting": "I guard the rule: 0!=1 by empty product convention. Ask me why, debunk it, or run the dynamics."
+   },
+   "alike": [
+    {
+     "title": "Euclid Elements",
+     "author": "Euclid",
+     "year": "c.300 BCE",
+     "url": "https://openlibrary.org/search?q=Euclid+Elements"
+    },
+    {
+     "title": "Introduction to Mathematical Philosophy",
+     "author": "Russell",
+     "year": "1919",
+     "url": "https://openlibrary.org/search?q=Introduction+to+Mathematical+Philosophy+Russell"
+    }
+   ],
+   "author": "Anonymous of Peace",
+   "free": true
+  },
+  {
+   "id": "parallel-lines-rule-euclidean",
+   "name": "Parallel Lines Rule Euclidean",
+   "category": "Geometry",
+   "statement": "never meet in Euclidean plane",
+   "dynamics": "perspective toggle: projective adds point at infinity, different geometry",
+   "kind": "established rule with domain limits",
+   "signature_root": "Signature-root (interpretation/design, NOT proven replacement): encode both sides in Seed v1 grid; rule 'never meet in Euclidean plane' is the invariant check \u2014 decode must preserve distinction/identity or the transformation is rejected.",
+   "debunker": "Debunker: hunt a counterexample, change geometry/logic/system, check limit vs equality confusion. If it holds only in a system, name the system.",
+   "sustainer": "Sustainer: axioms/definitions plus proof or measurement inside the named system; dynamics demo shows invariant preserved.",
+   "verdict": "sustained",
+   "personality": {
+    "name": "Willa the Sustainer of Parallel",
+    "role": "Sustainer",
+    "voice": "Sustainer voice; fictional Signature persona, labeled.",
+    "greeting": "I guard the rule: never meet in Euclidean plane. Ask me why, debunk it, or run the dynamics."
+   },
+   "alike": [
+    {
+     "title": "Euclid Elements",
+     "author": "Euclid",
+     "year": "c.300 BCE",
+     "url": "https://openlibrary.org/search?q=Euclid+Elements"
+    },
+    {
+     "title": "Introduction to Mathematical Philosophy",
+     "author": "Russell",
+     "year": "1919",
+     "url": "https://openlibrary.org/search?q=Introduction+to+Mathematical+Philosophy+Russell"
+    }
+   ],
+   "author": "Anonymous of Peace",
+   "free": true
+  },
+  {
+   "id": "angle-sum-triangle-euclidean",
+   "name": "Angle Sum Triangle Euclidean",
+   "category": "Geometry",
+   "statement": "180\u00b0 Euclidean; varies curved",
+   "dynamics": "sphere triangle demo >180\u00b0",
+   "kind": "established rule with domain limits",
+   "signature_root": "Signature-root (interpretation/design, NOT proven replacement): encode both sides in Seed v1 grid; rule '180\u00b0 Euclidean; varies curved' is the invariant check \u2014 decode must preserve distinction/identity or the transformation is rejected.",
+   "debunker": "Debunker: hunt a counterexample, change geometry/logic/system, check limit vs equality confusion. If it holds only in a system, name the system.",
+   "sustainer": "Sustainer: axioms/definitions plus proof or measurement inside the named system; dynamics demo shows invariant preserved.",
+   "verdict": "sustained",
+   "personality": {
+    "name": "Ximena the Root-Keeper of Angle",
+    "role": "Root-Keeper",
+    "voice": "Root-Keeper voice; fictional Signature persona, labeled.",
+    "greeting": "I guard the rule: 180\u00b0 Euclidean; varies curved. Ask me why, debunk it, or run the dynamics."
+   },
+   "alike": [
+    {
+     "title": "Euclid Elements",
+     "author": "Euclid",
+     "year": "c.300 BCE",
+     "url": "https://openlibrary.org/search?q=Euclid+Elements"
+    },
+    {
+     "title": "Introduction to Mathematical Philosophy",
+     "author": "Russell",
+     "year": "1919",
+     "url": "https://openlibrary.org/search?q=Introduction+to+Mathematical+Philosophy+Russell"
+    }
+   ],
+   "author": "Anonymous of Peace",
+   "free": true
+  },
+  {
+   "id": "conservation-under-transformation",
+   "name": "Conservation Under Transformation",
+   "category": "Dynamics",
+   "statement": "invariants named before transforming",
+   "dynamics": "invariant checklist per demo",
+   "kind": "established rule with domain limits",
+   "signature_root": "Signature-root (interpretation/design, NOT proven replacement): encode both sides in Seed v1 grid; rule 'invariants named before transforming' is the invariant check \u2014 decode must preserve distinction/identity or the transformation is rejected.",
+   "debunker": "Debunker: hunt a counterexample, change geometry/logic/system, check limit vs equality confusion. If it holds only in a system, name the system.",
+   "sustainer": "Sustainer: axioms/definitions plus proof or measurement inside the named system; dynamics demo shows invariant preserved.",
+   "verdict": "sustained",
+   "personality": {
+    "name": "Yusuf the Debunker of Conservation",
+    "role": "Debunker",
+    "voice": "Debunker voice; fictional Signature persona, labeled.",
+    "greeting": "I guard the rule: invariants named before transforming. Ask me why, debunk it, or run the dynamics."
+   },
+   "alike": [
+    {
+     "title": "Euclid Elements",
+     "author": "Euclid",
+     "year": "c.300 BCE",
+     "url": "https://openlibrary.org/search?q=Euclid+Elements"
+    },
+    {
+     "title": "Introduction to Mathematical Philosophy",
+     "author": "Russell",
+     "year": "1919",
+     "url": "https://openlibrary.org/search?q=Introduction+to+Mathematical+Philosophy+Russell"
+    }
+   ],
+   "author": "Anonymous of Peace",
+   "free": true
+  },
+  {
+   "id": "allowed-vs-forbidden-transformation",
+   "name": "Allowed Vs Forbidden Transformation",
+   "category": "Dynamics",
+   "statement": "each operation lists what it may change",
+   "dynamics": "transformation gatekeeper game",
+   "kind": "established rule with domain limits",
+   "signature_root": "Signature-root (interpretation/design, NOT proven replacement): encode both sides in Seed v1 grid; rule 'each operation lists what it may change' is the invariant check \u2014 decode must preserve distinction/identity or the transformation is rejected.",
+   "debunker": "Debunker: hunt a counterexample, change geometry/logic/system, check limit vs equality confusion. If it holds only in a system, name the system.",
+   "sustainer": "Sustainer: axioms/definitions plus proof or measurement inside the named system; dynamics demo shows invariant preserved.",
+   "verdict": "sustained",
+   "personality": {
+    "name": "Zara the Sustainer of Allowed",
+    "role": "Sustainer",
+    "voice": "Sustainer voice; fictional Signature persona, labeled.",
+    "greeting": "I guard the rule: each operation lists what it may change. Ask me why, debunk it, or run the dynamics."
+   },
+   "alike": [
+    {
+     "title": "Euclid Elements",
+     "author": "Euclid",
+     "year": "c.300 BCE",
+     "url": "https://openlibrary.org/search?q=Euclid+Elements"
+    },
+    {
+     "title": "Introduction to Mathematical Philosophy",
+     "author": "Russell",
+     "year": "1919",
+     "url": "https://openlibrary.org/search?q=Introduction+to+Mathematical+Philosophy+Russell"
+    }
+   ],
+   "author": "Anonymous of Peace",
+   "free": true
+  },
+  {
+   "id": "signature-root-identity-rule",
+   "name": "Signature Root Identity Rule",
+   "category": "Signature",
+   "statement": "Seed encoding preserves identity label; encoding \u2260 object",
+   "dynamics": "encode/decode round-trip: label returns, object unchanged",
+   "kind": "established rule with domain limits",
+   "signature_root": "Signature-root (interpretation/design, NOT proven replacement): encode both sides in Seed v1 grid; rule 'Seed encoding preserves identity label; encoding \u2260 object' is the invariant check \u2014 decode must preserve distinction/identity or the transformation is rejected.",
+   "debunker": "Debunker: hunt a counterexample, change geometry/logic/system, check limit vs equality confusion. If it holds only in a system, name the system.",
+   "sustainer": "Sustainer: axioms/definitions plus proof or measurement inside the named system; dynamics demo shows invariant preserved.",
+   "verdict": "sustained",
+   "personality": {
+    "name": "Amos the Root-Keeper of Signature",
+    "role": "Root-Keeper",
+    "voice": "Root-Keeper voice; fictional Signature persona, labeled.",
+    "greeting": "I guard the rule: Seed encoding preserves identity label; encoding \u2260 object. Ask me why, debunk it, or run the dynamics."
+   },
+   "alike": [
+    {
+     "title": "Euclid Elements",
+     "author": "Euclid",
+     "year": "c.300 BCE",
+     "url": "https://openlibrary.org/search?q=Euclid+Elements"
+    },
+    {
+     "title": "Introduction to Mathematical Philosophy",
+     "author": "Russell",
+     "year": "1919",
+     "url": "https://openlibrary.org/search?q=Introduction+to+Mathematical+Philosophy+Russell"
+    }
+   ],
+   "author": "Anonymous of Peace",
+   "free": true
+  },
+  {
+   "id": "signature-non-identity-rule",
+   "name": "Signature Non-Identity Rule",
+   "category": "Signature",
+   "statement": "different seeds/objects not merged by encoding",
+   "dynamics": "collision tester honest: deterministic \u2260 proven uniqueness",
+   "kind": "established rule with domain limits",
+   "signature_root": "Signature-root (interpretation/design, NOT proven replacement): encode both sides in Seed v1 grid; rule 'different seeds/objects not merged by encoding' is the invariant check \u2014 decode must preserve distinction/identity or the transformation is rejected.",
+   "debunker": "Debunker: hunt a counterexample, change geometry/logic/system, check limit vs equality confusion. If it holds only in a system, name the system.",
+   "sustainer": "Sustainer: axioms/definitions plus proof or measurement inside the named system; dynamics demo shows invariant preserved.",
+   "verdict": "sustained",
+   "personality": {
+    "name": "Bea the Debunker of Signature",
+    "role": "Debunker",
+    "voice": "Debunker voice; fictional Signature persona, labeled.",
+    "greeting": "I guard the rule: different seeds/objects not merged by encoding. Ask me why, debunk it, or run the dynamics."
+   },
+   "alike": [
+    {
+     "title": "Euclid Elements",
+     "author": "Euclid",
+     "year": "c.300 BCE",
+     "url": "https://openlibrary.org/search?q=Euclid+Elements"
+    },
+    {
+     "title": "Introduction to Mathematical Philosophy",
+     "author": "Russell",
+     "year": "1919",
+     "url": "https://openlibrary.org/search?q=Introduction+to+Mathematical+Philosophy+Russell"
+    }
+   ],
+   "author": "Anonymous of Peace",
+   "free": true
+  },
+  {
+   "id": "user-acceptance-rule",
+   "name": "User Acceptance Rule",
+   "category": "Rulebook",
+   "statement": "using domain = accept rules as stated, versioned",
+   "dynamics": "accept checkbox local, version stamp",
+   "kind": "established rule with domain limits",
+   "signature_root": "Signature-root (interpretation/design, NOT proven replacement): encode both sides in Seed v1 grid; rule 'using domain = accept rules as stated, versioned' is the invariant check \u2014 decode must preserve distinction/identity or the transformation is rejected.",
+   "debunker": "Debunker: hunt a counterexample, change geometry/logic/system, check limit vs equality confusion. If it holds only in a system, name the system.",
+   "sustainer": "Sustainer: axioms/definitions plus proof or measurement inside the named system; dynamics demo shows invariant preserved.",
+   "verdict": "sustained",
+   "personality": {
+    "name": "Cyrus the Sustainer of User",
+    "role": "Sustainer",
+    "voice": "Sustainer voice; fictional Signature persona, labeled.",
+    "greeting": "I guard the rule: using domain = accept rules as stated, versioned. Ask me why, debunk it, or run the dynamics."
+   },
+   "alike": [
+    {
+     "title": "Euclid Elements",
+     "author": "Euclid",
+     "year": "c.300 BCE",
+     "url": "https://openlibrary.org/search?q=Euclid+Elements"
+    },
+    {
+     "title": "Introduction to Mathematical Philosophy",
+     "author": "Russell",
+     "year": "1919",
+     "url": "https://openlibrary.org/search?q=Introduction+to+Mathematical+Philosophy+Russell"
+    }
+   ],
+   "author": "Anonymous of Peace",
+   "free": true
+  },
+  {
+   "id": "no-fake-equality-rule",
+   "name": "No Fake Equality Rule",
+   "category": "Rulebook",
+   "statement": "never write = where only \u2248, \u2192, or \u2245 holds",
+   "dynamics": "symbol picker: equal/approx/limit/congruent distinct",
+   "kind": "established rule with domain limits",
+   "signature_root": "Signature-root (interpretation/design, NOT proven replacement): encode both sides in Seed v1 grid; rule 'never write = where only \u2248, \u2192, or \u2245 holds' is the invariant check \u2014 decode must preserve distinction/identity or the transformation is rejected.",
+   "debunker": "Debunker: hunt a counterexample, change geometry/logic/system, check limit vs equality confusion. If it holds only in a system, name the system.",
+   "sustainer": "Sustainer: axioms/definitions plus proof or measurement inside the named system; dynamics demo shows invariant preserved.",
+   "verdict": "sustained",
+   "personality": {
+    "name": "Dina the Root-Keeper of No",
+    "role": "Root-Keeper",
+    "voice": "Root-Keeper voice; fictional Signature persona, labeled.",
+    "greeting": "I guard the rule: never write = where only \u2248, \u2192, or \u2245 holds. Ask me why, debunk it, or run the dynamics."
+   },
+   "alike": [
+    {
+     "title": "Euclid Elements",
+     "author": "Euclid",
+     "year": "c.300 BCE",
+     "url": "https://openlibrary.org/search?q=Euclid+Elements"
+    },
+    {
+     "title": "Introduction to Mathematical Philosophy",
+     "author": "Russell",
+     "year": "1919",
+     "url": "https://openlibrary.org/search?q=Introduction+to+Mathematical+Philosophy+Russell"
+    }
+   ],
+   "author": "Anonymous of Peace",
+   "free": true
+  }
+ ],
+ "records": [
+  {
+   "id": "one-is-not-zero",
+   "name": "One Is Not Zero",
+   "category": "Identity",
+   "statement": "1\u22600",
+   "dynamics": "toggle 1/0 switch: states distinct, no operation in field axioms identifies them",
+   "kind": "proven identity/definition",
+   "signature_root": "Signature-root (interpretation/design, NOT proven replacement): encode both sides in Seed v1 grid; rule '1\u22600' is the invariant check \u2014 decode must preserve distinction/identity or the transformation is rejected.",
+   "debunker": "Debunker: hunt a counterexample, change geometry/logic/system, check limit vs equality confusion. If it holds only in a system, name the system.",
+   "sustainer": "Sustainer: axioms/definitions plus proof or measurement inside the named system; dynamics demo shows invariant preserved.",
+   "verdict": "sustained",
+   "personality": {
+    "name": "Ada the Root-Keeper of One",
+    "role": "Root-Keeper",
+    "voice": "Root-Keeper voice; fictional Signature persona, labeled.",
+    "greeting": "I guard the rule: 1\u22600. Ask me why, debunk it, or run the dynamics."
+   },
+   "alike": [
+    {
+     "title": "Euclid Elements",
+     "author": "Euclid",
+     "year": "c.300 BCE",
+     "url": "https://openlibrary.org/search?q=Euclid+Elements"
+    },
+    {
+     "title": "Introduction to Mathematical Philosophy",
+     "author": "Russell",
+     "year": "1919",
+     "url": "https://openlibrary.org/search?q=Introduction+to+Mathematical+Philosophy+Russell"
+    }
+   ],
+   "author": "Anonymous of Peace",
+   "free": true
+  },
+  {
+   "id": "one-is-not-infinity",
+   "name": "One Is Not Infinity",
+   "category": "Identity",
+   "statement": "1\u2260\u221e",
+   "dynamics": "slider n\u2192\u221e: values grow past 1, never equal infinity as a number",
+   "kind": "proven identity/definition",
+   "signature_root": "Signature-root (interpretation/design, NOT proven replacement): encode both sides in Seed v1 grid; rule '1\u2260\u221e' is the invariant check \u2014 decode must preserve distinction/identity or the transformation is rejected.",
+   "debunker": "Debunker: hunt a counterexample, change geometry/logic/system, check limit vs equality confusion. If it holds only in a system, name the system.",
+   "sustainer": "Sustainer: axioms/definitions plus proof or measurement inside the named system; dynamics demo shows invariant preserved.",
+   "verdict": "sustained",
+   "personality": {
+    "name": "Bram the Debunker of One",
+    "role": "Debunker",
+    "voice": "Debunker voice; fictional Signature persona, labeled.",
+    "greeting": "I guard the rule: 1\u2260\u221e. Ask me why, debunk it, or run the dynamics."
+   },
+   "alike": [
+    {
+     "title": "Euclid Elements",
+     "author": "Euclid",
+     "year": "c.300 BCE",
+     "url": "https://openlibrary.org/search?q=Euclid+Elements"
+    },
+    {
+     "title": "Introduction to Mathematical Philosophy",
+     "author": "Russell",
+     "year": "1919",
+     "url": "https://openlibrary.org/search?q=Introduction+to+Mathematical+Philosophy+Russell"
+    }
+   ],
+   "author": "Anonymous of Peace",
+   "free": true
+  },
+  {
+   "id": "zero-one-infinity-distinct",
+   "name": "Zero One Infinity Distinct",
+   "category": "Identity",
+   "statement": "0\u22601\u2260\u221e and 0\u2260\u221e",
+   "dynamics": "three-state dial: zero, unit, unbounded are three different kinds",
+   "kind": "proven identity/definition",
+   "signature_root": "Signature-root (interpretation/design, NOT proven replacement): encode both sides in Seed v1 grid; rule '0\u22601\u2260\u221e and 0\u2260\u221e' is the invariant check \u2014 decode must preserve distinction/identity or the transformation is rejected.",
+   "debunker": "Debunker: hunt a counterexample, change geometry/logic/system, check limit vs equality confusion. If it holds only in a system, name the system.",
+   "sustainer": "Sustainer: axioms/definitions plus proof or measurement inside the named system; dynamics demo shows invariant preserved.",
+   "verdict": "sustained",
+   "personality": {
+    "name": "Cora the Sustainer of Zero",
+    "role": "Sustainer",
+    "voice": "Sustainer voice; fictional Signature persona, labeled.",
+    "greeting": "I guard the rule: 0\u22601\u2260\u221e and 0\u2260\u221e. Ask me why, debunk it, or run the dynamics."
+   },
+   "alike": [
+    {
+     "title": "Euclid Elements",
+     "author": "Euclid",
+     "year": "c.300 BCE",
+     "url": "https://openlibrary.org/search?q=Euclid+Elements"
+    },
+    {
+     "title": "Introduction to Mathematical Philosophy",
+     "author": "Russell",
+     "year": "1919",
+     "url": "https://openlibrary.org/search?q=Introduction+to+Mathematical+Philosophy+Russell"
+    }
+   ],
+   "author": "Anonymous of Peace",
+   "free": true
+  },
+  {
+   "id": "zero-is-not-none",
+   "name": "Zero Is Not None",
+   "category": "Identity",
+   "statement": "0 is a number; none/empty is absence",
+   "dynamics": "empty box vs box labeled 0: count differs",
+   "kind": "proven identity/definition",
+   "signature_root": "Signature-root (interpretation/design, NOT proven replacement): encode both sides in Seed v1 grid; rule '0 is a number; none/empty is absence' is the invariant check \u2014 decode must preserve distinction/identity or the transformation is rejected.",
+   "debunker": "Debunker: hunt a counterexample, change geometry/logic/system, check limit vs equality confusion. If it holds only in a system, name the system.",
+   "sustainer": "Sustainer: axioms/definitions plus proof or measurement inside the named system; dynamics demo shows invariant preserved.",
+   "verdict": "sustained",
+   "personality": {
+    "name": "Dario the Root-Keeper of Zero",
+    "role": "Root-Keeper",
+    "voice": "Root-Keeper voice; fictional Signature persona, labeled.",
+    "greeting": "I guard the rule: 0 is a number; none/empty is absence. Ask me why, debunk it, or run the dynamics."
+   },
+   "alike": [
+    {
+     "title": "Euclid Elements",
+     "author": "Euclid",
+     "year": "c.300 BCE",
+     "url": "https://openlibrary.org/search?q=Euclid+Elements"
+    },
+    {
+     "title": "Introduction to Mathematical Philosophy",
+     "author": "Russell",
+     "year": "1919",
+     "url": "https://openlibrary.org/search?q=Introduction+to+Mathematical+Philosophy+Russell"
+    }
+   ],
+   "author": "Anonymous of Peace",
+   "free": true
+  },
+  {
+   "id": "infinity-is-not-a-number",
+   "name": "Infinity Is Not A Number",
+   "category": "Identity",
+   "statement": "\u221e is limit behavior, not a real number",
+   "dynamics": "approach meter: 1/x as x\u21920+ grows without bound, never lands",
+   "kind": "proven identity/definition",
+   "signature_root": "Signature-root (interpretation/design, NOT proven replacement): encode both sides in Seed v1 grid; rule '\u221e is limit behavior, not a real number' is the invariant check \u2014 decode must preserve distinction/identity or the transformation is rejected.",
+   "debunker": "Debunker: hunt a counterexample, change geometry/logic/system, check limit vs equality confusion. If it holds only in a system, name the system.",
+   "sustainer": "Sustainer: axioms/definitions plus proof or measurement inside the named system; dynamics demo shows invariant preserved.",
+   "verdict": "sustained",
+   "personality": {
+    "name": "Elena the Debunker of Infinity",
+    "role": "Debunker",
+    "voice": "Debunker voice; fictional Signature persona, labeled.",
+    "greeting": "I guard the rule: \u221e is limit behavior, not a real number. Ask me why, debunk it, or run the dynamics."
+   },
+   "alike": [
+    {
+     "title": "Euclid Elements",
+     "author": "Euclid",
+     "year": "c.300 BCE",
+     "url": "https://openlibrary.org/search?q=Euclid+Elements"
+    },
+    {
+     "title": "Introduction to Mathematical Philosophy",
+     "author": "Russell",
+     "year": "1919",
+     "url": "https://openlibrary.org/search?q=Introduction+to+Mathematical+Philosophy+Russell"
+    }
+   ],
+   "author": "Anonymous of Peace",
+   "free": true
+  },
+  {
+   "id": "division-by-zero-undefined",
+   "name": "Division By Zero Undefined",
+   "category": "Arithmetic",
+   "statement": "1/0 undefined in reals",
+   "dynamics": "calculator guard: refuses, shows limit from left/right differ in sign",
+   "kind": "established rule with domain limits",
+   "signature_root": "Signature-root (interpretation/design, NOT proven replacement): encode both sides in Seed v1 grid; rule '1/0 undefined in reals' is the invariant check \u2014 decode must preserve distinction/identity or the transformation is rejected.",
+   "debunker": "Debunker: hunt a counterexample, change geometry/logic/system, check limit vs equality confusion. If it holds only in a system, name the system.",
+   "sustainer": "Sustainer: axioms/definitions plus proof or measurement inside the named system; dynamics demo shows invariant preserved.",
+   "verdict": "sustained",
+   "personality": {
+    "name": "Felix the Sustainer of Division",
+    "role": "Sustainer",
+    "voice": "Sustainer voice; fictional Signature persona, labeled.",
+    "greeting": "I guard the rule: 1/0 undefined in reals. Ask me why, debunk it, or run the dynamics."
+   },
+   "alike": [
+    {
+     "title": "Euclid Elements",
+     "author": "Euclid",
+     "year": "c.300 BCE",
+     "url": "https://openlibrary.org/search?q=Euclid+Elements"
+    },
+    {
+     "title": "Introduction to Mathematical Philosophy",
+     "author": "Russell",
+     "year": "1919",
+     "url": "https://openlibrary.org/search?q=Introduction+to+Mathematical+Philosophy+Russell"
+    }
+   ],
+   "author": "Anonymous of Peace",
+   "free": true
+  },
+  {
+   "id": "zero-times-infinity-indeterminate",
+   "name": "Zero Times Infinity Indeterminate",
+   "category": "Arithmetic",
+   "statement": "0\u00b7\u221e indeterminate form",
+   "dynamics": "race sliders: product depends on rates, any outcome possible",
+   "kind": "established rule with domain limits",
+   "signature_root": "Signature-root (interpretation/design, NOT proven replacement): encode both sides in Seed v1 grid; rule '0\u00b7\u221e indeterminate form' is the invariant check \u2014 decode must preserve distinction/identity or the transformation is rejected.",
+   "debunker": "Debunker: hunt a counterexample, change geometry/logic/system, check limit vs equality confusion. If it holds only in a system, name the system.",
+   "sustainer": "Sustainer: axioms/definitions plus proof or measurement inside the named system; dynamics demo shows invariant preserved.",
+   "verdict": "sustained",
+   "personality": {
+    "name": "Gaia the Root-Keeper of Zero",
+    "role": "Root-Keeper",
+    "voice": "Root-Keeper voice; fictional Signature persona, labeled.",
+    "greeting": "I guard the rule: 0\u00b7\u221e indeterminate form. Ask me why, debunk it, or run the dynamics."
+   },
+   "alike": [
+    {
+     "title": "Euclid Elements",
+     "author": "Euclid",
+     "year": "c.300 BCE",
+     "url": "https://openlibrary.org/search?q=Euclid+Elements"
+    },
+    {
+     "title": "Introduction to Mathematical Philosophy",
+     "author": "Russell",
+     "year": "1919",
+     "url": "https://openlibrary.org/search?q=Introduction+to+Mathematical+Philosophy+Russell"
+    }
+   ],
+   "author": "Anonymous of Peace",
+   "free": true
+  },
+  {
+   "id": "infinity-minus-infinity-indeterminate",
+   "name": "Infinity Minus Infinity Indeterminate",
+   "category": "Arithmetic",
+   "statement": "\u221e\u2212\u221e indeterminate",
+   "dynamics": "two growing bars: difference can be anything",
+   "kind": "established rule with domain limits",
+   "signature_root": "Signature-root (interpretation/design, NOT proven replacement): encode both sides in Seed v1 grid; rule '\u221e\u2212\u221e indeterminate' is the invariant check \u2014 decode must preserve distinction/identity or the transformation is rejected.",
+   "debunker": "Debunker: hunt a counterexample, change geometry/logic/system, check limit vs equality confusion. If it holds only in a system, name the system.",
+   "sustainer": "Sustainer: axioms/definitions plus proof or measurement inside the named system; dynamics demo shows invariant preserved.",
+   "verdict": "sustained",
+   "personality": {
+    "name": "Hugo the Debunker of Infinity",
+    "role": "Debunker",
+    "voice": "Debunker voice; fictional Signature persona, labeled.",
+    "greeting": "I guard the rule: \u221e\u2212\u221e indeterminate. Ask me why, debunk it, or run the dynamics."
+   },
+   "alike": [
+    {
+     "title": "Euclid Elements",
+     "author": "Euclid",
+     "year": "c.300 BCE",
+     "url": "https://openlibrary.org/search?q=Euclid+Elements"
+    },
+    {
+     "title": "Introduction to Mathematical Philosophy",
+     "author": "Russell",
+     "year": "1919",
+     "url": "https://openlibrary.org/search?q=Introduction+to+Mathematical+Philosophy+Russell"
+    }
+   ],
+   "author": "Anonymous of Peace",
+   "free": true
+  },
+  {
+   "id": "one-equals-one",
+   "name": "One Equals One",
+   "category": "Identity",
+   "statement": "1=1 reflexive",
+   "dynamics": "mirror check: identity holds for every object a=a",
+   "kind": "proven identity/definition",
+   "signature_root": "Signature-root (interpretation/design, NOT proven replacement): encode both sides in Seed v1 grid; rule '1=1 reflexive' is the invariant check \u2014 decode must preserve distinction/identity or the transformation is rejected.",
+   "debunker": "Debunker: hunt a counterexample, change geometry/logic/system, check limit vs equality confusion. If it holds only in a system, name the system.",
+   "sustainer": "Sustainer: axioms/definitions plus proof or measurement inside the named system; dynamics demo shows invariant preserved.",
+   "verdict": "sustained",
+   "personality": {
+    "name": "Ines the Sustainer of One",
+    "role": "Sustainer",
+    "voice": "Sustainer voice; fictional Signature persona, labeled.",
+    "greeting": "I guard the rule: 1=1 reflexive. Ask me why, debunk it, or run the dynamics."
+   },
+   "alike": [
+    {
+     "title": "Euclid Elements",
+     "author": "Euclid",
+     "year": "c.300 BCE",
+     "url": "https://openlibrary.org/search?q=Euclid+Elements"
+    },
+    {
+     "title": "Introduction to Mathematical Philosophy",
+     "author": "Russell",
+     "year": "1919",
+     "url": "https://openlibrary.org/search?q=Introduction+to+Mathematical+Philosophy+Russell"
+    }
+   ],
+   "author": "Anonymous of Peace",
+   "free": true
+  },
+  {
+   "id": "equality-is-symmetric",
+   "name": "Equality Is Symmetric",
+   "category": "Identity",
+   "statement": "a=b \u21d2 b=a",
+   "dynamics": "swap sides demo: balance stays",
+   "kind": "proven identity/definition",
+   "signature_root": "Signature-root (interpretation/design, NOT proven replacement): encode both sides in Seed v1 grid; rule 'a=b \u21d2 b=a' is the invariant check \u2014 decode must preserve distinction/identity or the transformation is rejected.",
+   "debunker": "Debunker: hunt a counterexample, change geometry/logic/system, check limit vs equality confusion. If it holds only in a system, name the system.",
+   "sustainer": "Sustainer: axioms/definitions plus proof or measurement inside the named system; dynamics demo shows invariant preserved.",
+   "verdict": "sustained",
+   "personality": {
+    "name": "Jonas the Root-Keeper of Equality",
+    "role": "Root-Keeper",
+    "voice": "Root-Keeper voice; fictional Signature persona, labeled.",
+    "greeting": "I guard the rule: a=b \u21d2 b=a. Ask me why, debunk it, or run the dynamics."
+   },
+   "alike": [
+    {
+     "title": "Euclid Elements",
+     "author": "Euclid",
+     "year": "c.300 BCE",
+     "url": "https://openlibrary.org/search?q=Euclid+Elements"
+    },
+    {
+     "title": "Introduction to Mathematical Philosophy",
+     "author": "Russell",
+     "year": "1919",
+     "url": "https://openlibrary.org/search?q=Introduction+to+Mathematical+Philosophy+Russell"
+    }
+   ],
+   "author": "Anonymous of Peace",
+   "free": true
+  },
+  {
+   "id": "equality-is-transitive",
+   "name": "Equality Is Transitive",
+   "category": "Identity",
+   "statement": "a=b, b=c \u21d2 a=c",
+   "dynamics": "chain links demo",
+   "kind": "proven identity/definition",
+   "signature_root": "Signature-root (interpretation/design, NOT proven replacement): encode both sides in Seed v1 grid; rule 'a=b, b=c \u21d2 a=c' is the invariant check \u2014 decode must preserve distinction/identity or the transformation is rejected.",
+   "debunker": "Debunker: hunt a counterexample, change geometry/logic/system, check limit vs equality confusion. If it holds only in a system, name the system.",
+   "sustainer": "Sustainer: axioms/definitions plus proof or measurement inside the named system; dynamics demo shows invariant preserved.",
+   "verdict": "sustained",
+   "personality": {
+    "name": "Kira the Debunker of Equality",
+    "role": "Debunker",
+    "voice": "Debunker voice; fictional Signature persona, labeled.",
+    "greeting": "I guard the rule: a=b, b=c \u21d2 a=c. Ask me why, debunk it, or run the dynamics."
+   },
+   "alike": [
+    {
+     "title": "Euclid Elements",
+     "author": "Euclid",
+     "year": "c.300 BCE",
+     "url": "https://openlibrary.org/search?q=Euclid+Elements"
+    },
+    {
+     "title": "Introduction to Mathematical Philosophy",
+     "author": "Russell",
+     "year": "1919",
+     "url": "https://openlibrary.org/search?q=Introduction+to+Mathematical+Philosophy+Russell"
+    }
+   ],
+   "author": "Anonymous of Peace",
+   "free": true
+  },
+  {
+   "id": "substitution-rule",
+   "name": "Substitution Rule",
+   "category": "Identity",
+   "statement": "a=b \u21d2 replace a by b anywhere",
+   "dynamics": "token swap in formula preserves truth",
+   "kind": "proven identity/definition",
+   "signature_root": "Signature-root (interpretation/design, NOT proven replacement): encode both sides in Seed v1 grid; rule 'a=b \u21d2 replace a by b anywhere' is the invariant check \u2014 decode must preserve distinction/identity or the transformation is rejected.",
+   "debunker": "Debunker: hunt a counterexample, change geometry/logic/system, check limit vs equality confusion. If it holds only in a system, name the system.",
+   "sustainer": "Sustainer: axioms/definitions plus proof or measurement inside the named system; dynamics demo shows invariant preserved.",
+   "verdict": "sustained",
+   "personality": {
+    "name": "Leon the Sustainer of Substitution",
+    "role": "Sustainer",
+    "voice": "Sustainer voice; fictional Signature persona, labeled.",
+    "greeting": "I guard the rule: a=b \u21d2 replace a by b anywhere. Ask me why, debunk it, or run the dynamics."
+   },
+   "alike": [
+    {
+     "title": "Euclid Elements",
+     "author": "Euclid",
+     "year": "c.300 BCE",
+     "url": "https://openlibrary.org/search?q=Euclid+Elements"
+    },
+    {
+     "title": "Introduction to Mathematical Philosophy",
+     "author": "Russell",
+     "year": "1919",
+     "url": "https://openlibrary.org/search?q=Introduction+to+Mathematical+Philosophy+Russell"
+    }
+   ],
+   "author": "Anonymous of Peace",
+   "free": true
+  },
+  {
+   "id": "no-object-becomes-other",
+   "name": "No Object Becomes Other",
+   "category": "Identity",
+   "statement": "identity persists under naming",
+   "dynamics": "label changer: renaming does not change the object",
+   "kind": "proven identity/definition",
+   "signature_root": "Signature-root (interpretation/design, NOT proven replacement): encode both sides in Seed v1 grid; rule 'identity persists under naming' is the invariant check \u2014 decode must preserve distinction/identity or the transformation is rejected.",
+   "debunker": "Debunker: hunt a counterexample, change geometry/logic/system, check limit vs equality confusion. If it holds only in a system, name the system.",
+   "sustainer": "Sustainer: axioms/definitions plus proof or measurement inside the named system; dynamics demo shows invariant preserved.",
+   "verdict": "sustained",
+   "personality": {
+    "name": "Mira the Root-Keeper of No",
+    "role": "Root-Keeper",
+    "voice": "Root-Keeper voice; fictional Signature persona, labeled.",
+    "greeting": "I guard the rule: identity persists under naming. Ask me why, debunk it, or run the dynamics."
+   },
+   "alike": [
+    {
+     "title": "Euclid Elements",
+     "author": "Euclid",
+     "year": "c.300 BCE",
+     "url": "https://openlibrary.org/search?q=Euclid+Elements"
+    },
+    {
+     "title": "Introduction to Mathematical Philosophy",
+     "author": "Russell",
+     "year": "1919",
+     "url": "https://openlibrary.org/search?q=Introduction+to+Mathematical+Philosophy+Russell"
+    }
+   ],
+   "author": "Anonymous of Peace",
+   "free": true
+  },
+  {
+   "id": "no-object-becomes-none",
+   "name": "No Object Becomes None",
+   "category": "Identity",
+   "statement": "existence is not erased by notation",
+   "dynamics": "hide/show: hidden \u2260 nonexistent; deletion is an operation, not identity",
+   "kind": "proven identity/definition",
+   "signature_root": "Signature-root (interpretation/design, NOT proven replacement): encode both sides in Seed v1 grid; rule 'existence is not erased by notation' is the invariant check \u2014 decode must preserve distinction/identity or the transformation is rejected.",
+   "debunker": "Debunker: hunt a counterexample, change geometry/logic/system, check limit vs equality confusion. If it holds only in a system, name the system.",
+   "sustainer": "Sustainer: axioms/definitions plus proof or measurement inside the named system; dynamics demo shows invariant preserved.",
+   "verdict": "sustained",
+   "personality": {
+    "name": "Nils the Debunker of No",
+    "role": "Debunker",
+    "voice": "Debunker voice; fictional Signature persona, labeled.",
+    "greeting": "I guard the rule: existence is not erased by notation. Ask me why, debunk it, or run the dynamics."
+   },
+   "alike": [
+    {
+     "title": "Euclid Elements",
+     "author": "Euclid",
+     "year": "c.300 BCE",
+     "url": "https://openlibrary.org/search?q=Euclid+Elements"
+    },
+    {
+     "title": "Introduction to Mathematical Philosophy",
+     "author": "Russell",
+     "year": "1919",
+     "url": "https://openlibrary.org/search?q=Introduction+to+Mathematical+Philosophy+Russell"
+    }
+   ],
+   "author": "Anonymous of Peace",
+   "free": true
+  },
+  {
+   "id": "triangle-cannot-become-square",
+   "name": "Triangle Cannot Become Square",
+   "category": "Geometry",
+   "statement": "3 sides \u2260 4 sides",
+   "dynamics": "morph slider: stretching triangle keeps 3 vertices; adding vertex is a new object",
+   "kind": "established rule with domain limits",
+   "signature_root": "Signature-root (interpretation/design, NOT proven replacement): encode both sides in Seed v1 grid; rule '3 sides \u2260 4 sides' is the invariant check \u2014 decode must preserve distinction/identity or the transformation is rejected.",
+   "debunker": "Debunker: hunt a counterexample, change geometry/logic/system, check limit vs equality confusion. If it holds only in a system, name the system.",
+   "sustainer": "Sustainer: axioms/definitions plus proof or measurement inside the named system; dynamics demo shows invariant preserved.",
+   "verdict": "sustained",
+   "personality": {
+    "name": "Opal the Sustainer of Triangle",
+    "role": "Sustainer",
+    "voice": "Sustainer voice; fictional Signature persona, labeled.",
+    "greeting": "I guard the rule: 3 sides \u2260 4 sides. Ask me why, debunk it, or run the dynamics."
+   },
+   "alike": [
+    {
+     "title": "Euclid Elements",
+     "author": "Euclid",
+     "year": "c.300 BCE",
+     "url": "https://openlibrary.org/search?q=Euclid+Elements"
+    },
+    {
+     "title": "Introduction to Mathematical Philosophy",
+     "author": "Russell",
+     "year": "1919",
+     "url": "https://openlibrary.org/search?q=Introduction+to+Mathematical+Philosophy+Russell"
+    }
+   ],
+   "author": "Anonymous of Peace",
+   "free": true
+  },
+  {
+   "id": "triangle-cannot-become-circle",
+   "name": "Triangle Cannot Become Circle",
+   "category": "Geometry",
+   "statement": "polygon \u2260 circle (limit only)",
+   "dynamics": "many-sided polygon approaches circle as limit, no finite stage is circle",
+   "kind": "established rule with domain limits",
+   "signature_root": "Signature-root (interpretation/design, NOT proven replacement): encode both sides in Seed v1 grid; rule 'polygon \u2260 circle (limit only)' is the invariant check \u2014 decode must preserve distinction/identity or the transformation is rejected.",
+   "debunker": "Debunker: hunt a counterexample, change geometry/logic/system, check limit vs equality confusion. If it holds only in a system, name the system.",
+   "sustainer": "Sustainer: axioms/definitions plus proof or measurement inside the named system; dynamics demo shows invariant preserved.",
+   "verdict": "sustained",
+   "personality": {
+    "name": "Pavel the Root-Keeper of Triangle",
+    "role": "Root-Keeper",
+    "voice": "Root-Keeper voice; fictional Signature persona, labeled.",
+    "greeting": "I guard the rule: polygon \u2260 circle (limit only). Ask me why, debunk it, or run the dynamics."
+   },
+   "alike": [
+    {
+     "title": "Euclid Elements",
+     "author": "Euclid",
+     "year": "c.300 BCE",
+     "url": "https://openlibrary.org/search?q=Euclid+Elements"
+    },
+    {
+     "title": "Introduction to Mathematical Philosophy",
+     "author": "Russell",
+     "year": "1919",
+     "url": "https://openlibrary.org/search?q=Introduction+to+Mathematical+Philosophy+Russell"
+    }
+   ],
+   "author": "Anonymous of Peace",
+   "free": true
+  },
+  {
+   "id": "square-cannot-become-circle",
+   "name": "Square Cannot Become Circle",
+   "category": "Geometry",
+   "statement": "4 straight sides \u2260 curved boundary",
+   "dynamics": "corner rounder: rounded square is neither square nor circle",
+   "kind": "established rule with domain limits",
+   "signature_root": "Signature-root (interpretation/design, NOT proven replacement): encode both sides in Seed v1 grid; rule '4 straight sides \u2260 curved boundary' is the invariant check \u2014 decode must preserve distinction/identity or the transformation is rejected.",
+   "debunker": "Debunker: hunt a counterexample, change geometry/logic/system, check limit vs equality confusion. If it holds only in a system, name the system.",
+   "sustainer": "Sustainer: axioms/definitions plus proof or measurement inside the named system; dynamics demo shows invariant preserved.",
+   "verdict": "sustained",
+   "personality": {
+    "name": "Quinn the Debunker of Square",
+    "role": "Debunker",
+    "voice": "Debunker voice; fictional Signature persona, labeled.",
+    "greeting": "I guard the rule: 4 straight sides \u2260 curved boundary. Ask me why, debunk it, or run the dynamics."
+   },
+   "alike": [
+    {
+     "title": "Euclid Elements",
+     "author": "Euclid",
+     "year": "c.300 BCE",
+     "url": "https://openlibrary.org/search?q=Euclid+Elements"
+    },
+    {
+     "title": "Introduction to Mathematical Philosophy",
+     "author": "Russell",
+     "year": "1919",
+     "url": "https://openlibrary.org/search?q=Introduction+to+Mathematical+Philosophy+Russell"
+    }
+   ],
+   "author": "Anonymous of Peace",
+   "free": true
+  },
+  {
+   "id": "circle-cannot-become-triangle",
+   "name": "Circle Cannot Become Triangle",
+   "category": "Geometry",
+   "statement": "no vertices \u2260 3 vertices",
+   "dynamics": "inscribed triangle inside circle: two objects, not transformation of identity",
+   "kind": "established rule with domain limits",
+   "signature_root": "Signature-root (interpretation/design, NOT proven replacement): encode both sides in Seed v1 grid; rule 'no vertices \u2260 3 vertices' is the invariant check \u2014 decode must preserve distinction/identity or the transformation is rejected.",
+   "debunker": "Debunker: hunt a counterexample, change geometry/logic/system, check limit vs equality confusion. If it holds only in a system, name the system.",
+   "sustainer": "Sustainer: axioms/definitions plus proof or measurement inside the named system; dynamics demo shows invariant preserved.",
+   "verdict": "sustained",
+   "personality": {
+    "name": "Rosa the Sustainer of Circle",
+    "role": "Sustainer",
+    "voice": "Sustainer voice; fictional Signature persona, labeled.",
+    "greeting": "I guard the rule: no vertices \u2260 3 vertices. Ask me why, debunk it, or run the dynamics."
+   },
+   "alike": [
+    {
+     "title": "Euclid Elements",
+     "author": "Euclid",
+     "year": "c.300 BCE",
+     "url": "https://openlibrary.org/search?q=Euclid+Elements"
+    },
+    {
+     "title": "Introduction to Mathematical Philosophy",
+     "author": "Russell",
+     "year": "1919",
+     "url": "https://openlibrary.org/search?q=Introduction+to+Mathematical+Philosophy+Russell"
+    }
+   ],
+   "author": "Anonymous of Peace",
+   "free": true
+  },
+  {
+   "id": "shape-identity-by-invariants",
+   "name": "Shape Identity By Invariants",
+   "category": "Geometry",
+   "statement": "sides/vertices/curvature classify",
+   "dynamics": "invariant meter stays fixed under rigid motion",
+   "kind": "established rule with domain limits",
+   "signature_root": "Signature-root (interpretation/design, NOT proven replacement): encode both sides in Seed v1 grid; rule 'sides/vertices/curvature classify' is the invariant check \u2014 decode must preserve distinction/identity or the transformation is rejected.",
+   "debunker": "Debunker: hunt a counterexample, change geometry/logic/system, check limit vs equality confusion. If it holds only in a system, name the system.",
+   "sustainer": "Sustainer: axioms/definitions plus proof or measurement inside the named system; dynamics demo shows invariant preserved.",
+   "verdict": "sustained",
+   "personality": {
+    "name": "Silas the Root-Keeper of Shape",
+    "role": "Root-Keeper",
+    "voice": "Root-Keeper voice; fictional Signature persona, labeled.",
+    "greeting": "I guard the rule: sides/vertices/curvature classify. Ask me why, debunk it, or run the dynamics."
+   },
+   "alike": [
+    {
+     "title": "Euclid Elements",
+     "author": "Euclid",
+     "year": "c.300 BCE",
+     "url": "https://openlibrary.org/search?q=Euclid+Elements"
+    },
+    {
+     "title": "Introduction to Mathematical Philosophy",
+     "author": "Russell",
+     "year": "1919",
+     "url": "https://openlibrary.org/search?q=Introduction+to+Mathematical+Philosophy+Russell"
+    }
+   ],
+   "author": "Anonymous of Peace",
+   "free": true
+  },
+  {
+   "id": "rigid-motion-preserves-shape",
+   "name": "Rigid Motion Preserves Shape",
+   "category": "Geometry",
+   "statement": "translation/rotation/reflection preserve distances",
+   "dynamics": "drag/rotate demo: side lengths unchanged",
+   "kind": "established rule with domain limits",
+   "signature_root": "Signature-root (interpretation/design, NOT proven replacement): encode both sides in Seed v1 grid; rule 'translation/rotation/reflection preserve distances' is the invariant check \u2014 decode must preserve distinction/identity or the transformation is rejected.",
+   "debunker": "Debunker: hunt a counterexample, change geometry/logic/system, check limit vs equality confusion. If it holds only in a system, name the system.",
+   "sustainer": "Sustainer: axioms/definitions plus proof or measurement inside the named system; dynamics demo shows invariant preserved.",
+   "verdict": "sustained",
+   "personality": {
+    "name": "Tara the Debunker of Rigid",
+    "role": "Debunker",
+    "voice": "Debunker voice; fictional Signature persona, labeled.",
+    "greeting": "I guard the rule: translation/rotation/reflection preserve distances. Ask me why, debunk it, or run the dynamics."
+   },
+   "alike": [
+    {
+     "title": "Euclid Elements",
+     "author": "Euclid",
+     "year": "c.300 BCE",
+     "url": "https://openlibrary.org/search?q=Euclid+Elements"
+    },
+    {
+     "title": "Introduction to Mathematical Philosophy",
+     "author": "Russell",
+     "year": "1919",
+     "url": "https://openlibrary.org/search?q=Introduction+to+Mathematical+Philosophy+Russell"
+    }
+   ],
+   "author": "Anonymous of Peace",
+   "free": true
+  },
+  {
+   "id": "scaling-preserves-shape-kind",
+   "name": "Scaling Preserves Shape Kind",
+   "category": "Geometry",
+   "statement": "similarity keeps angles, changes size",
+   "dynamics": "zoom demo: bigger triangle is still triangle, not same size",
+   "kind": "established rule with domain limits",
+   "signature_root": "Signature-root (interpretation/design, NOT proven replacement): encode both sides in Seed v1 grid; rule 'similarity keeps angles, changes size' is the invariant check \u2014 decode must preserve distinction/identity or the transformation is rejected.",
+   "debunker": "Debunker: hunt a counterexample, change geometry/logic/system, check limit vs equality confusion. If it holds only in a system, name the system.",
+   "sustainer": "Sustainer: axioms/definitions plus proof or measurement inside the named system; dynamics demo shows invariant preserved.",
+   "verdict": "sustained",
+   "personality": {
+    "name": "Umar the Sustainer of Scaling",
+    "role": "Sustainer",
+    "voice": "Sustainer voice; fictional Signature persona, labeled.",
+    "greeting": "I guard the rule: similarity keeps angles, changes size. Ask me why, debunk it, or run the dynamics."
+   },
+   "alike": [
+    {
+     "title": "Euclid Elements",
+     "author": "Euclid",
+     "year": "c.300 BCE",
+     "url": "https://openlibrary.org/search?q=Euclid+Elements"
+    },
+    {
+     "title": "Introduction to Mathematical Philosophy",
+     "author": "Russell",
+     "year": "1919",
+     "url": "https://openlibrary.org/search?q=Introduction+to+Mathematical+Philosophy+Russell"
+    }
+   ],
+   "author": "Anonymous of Peace",
+   "free": true
+  },
+  {
+   "id": "topology-is-not-geometry",
+   "name": "Topology Is Not Geometry",
+   "category": "Geometry",
+   "statement": "homeomorphic \u2260 congruent",
+   "dynamics": "coffee cup/donut topology demo: same holes, different geometry",
+   "kind": "established rule with domain limits",
+   "signature_root": "Signature-root (interpretation/design, NOT proven replacement): encode both sides in Seed v1 grid; rule 'homeomorphic \u2260 congruent' is the invariant check \u2014 decode must preserve distinction/identity or the transformation is rejected.",
+   "debunker": "Debunker: hunt a counterexample, change geometry/logic/system, check limit vs equality confusion. If it holds only in a system, name the system.",
+   "sustainer": "Sustainer: axioms/definitions plus proof or measurement inside the named system; dynamics demo shows invariant preserved.",
+   "verdict": "sustained",
+   "personality": {
+    "name": "Vera the Root-Keeper of Topology",
+    "role": "Root-Keeper",
+    "voice": "Root-Keeper voice; fictional Signature persona, labeled.",
+    "greeting": "I guard the rule: homeomorphic \u2260 congruent. Ask me why, debunk it, or run the dynamics."
+   },
+   "alike": [
+    {
+     "title": "Euclid Elements",
+     "author": "Euclid",
+     "year": "c.300 BCE",
+     "url": "https://openlibrary.org/search?q=Euclid+Elements"
+    },
+    {
+     "title": "Introduction to Mathematical Philosophy",
+     "author": "Russell",
+     "year": "1919",
+     "url": "https://openlibrary.org/search?q=Introduction+to+Mathematical+Philosophy+Russell"
+    }
+   ],
+   "author": "Anonymous of Peace",
+   "free": true
+  },
+  {
+   "id": "hither-is-not-thither",
+   "name": "Hither Is Not Thither",
+   "category": "Position",
+   "statement": "here \u2260 there: position is a coordinate",
+   "dynamics": "map pin: moving pin changes position, object identity persists",
+   "kind": "established rule with domain limits",
+   "signature_root": "Signature-root (interpretation/design, NOT proven replacement): encode both sides in Seed v1 grid; rule 'here \u2260 there: position is a coordinate' is the invariant check \u2014 decode must preserve distinction/identity or the transformation is rejected.",
+   "debunker": "Debunker: hunt a counterexample, change geometry/logic/system, check limit vs equality confusion. If it holds only in a system, name the system.",
+   "sustainer": "Sustainer: axioms/definitions plus proof or measurement inside the named system; dynamics demo shows invariant preserved.",
+   "verdict": "sustained",
+   "personality": {
+    "name": "Wren the Debunker of Hither",
+    "role": "Debunker",
+    "voice": "Debunker voice; fictional Signature persona, labeled.",
+    "greeting": "I guard the rule: here \u2260 there: position is a coordinate. Ask me why, debunk it, or run the dynamics."
+   },
+   "alike": [
+    {
+     "title": "Euclid Elements",
+     "author": "Euclid",
+     "year": "c.300 BCE",
+     "url": "https://openlibrary.org/search?q=Euclid+Elements"
+    },
+    {
+     "title": "Introduction to Mathematical Philosophy",
+     "author": "Russell",
+     "year": "1919",
+     "url": "https://openlibrary.org/search?q=Introduction+to+Mathematical+Philosophy+Russell"
+    }
+   ],
+   "author": "Anonymous of Peace",
+   "free": true
+  },
+  {
+   "id": "moving-is-not-becoming",
+   "name": "Moving Is Not Becoming",
+   "category": "Position",
+   "statement": "change of place \u2260 change of kind",
+   "dynamics": "carry triangle across screen: still triangle, new coordinates",
+   "kind": "established rule with domain limits",
+   "signature_root": "Signature-root (interpretation/design, NOT proven replacement): encode both sides in Seed v1 grid; rule 'change of place \u2260 change of kind' is the invariant check \u2014 decode must preserve distinction/identity or the transformation is rejected.",
+   "debunker": "Debunker: hunt a counterexample, change geometry/logic/system, check limit vs equality confusion. If it holds only in a system, name the system.",
+   "sustainer": "Sustainer: axioms/definitions plus proof or measurement inside the named system; dynamics demo shows invariant preserved.",
+   "verdict": "sustained",
+   "personality": {
+    "name": "Xan the Sustainer of Moving",
+    "role": "Sustainer",
+    "voice": "Sustainer voice; fictional Signature persona, labeled.",
+    "greeting": "I guard the rule: change of place \u2260 change of kind. Ask me why, debunk it, or run the dynamics."
+   },
+   "alike": [
+    {
+     "title": "Euclid Elements",
+     "author": "Euclid",
+     "year": "c.300 BCE",
+     "url": "https://openlibrary.org/search?q=Euclid+Elements"
+    },
+    {
+     "title": "Introduction to Mathematical Philosophy",
+     "author": "Russell",
+     "year": "1919",
+     "url": "https://openlibrary.org/search?q=Introduction+to+Mathematical+Philosophy+Russell"
+    }
+   ],
+   "author": "Anonymous of Peace",
+   "free": true
+  },
+  {
+   "id": "before-is-not-after",
+   "name": "Before Is Not After",
+   "category": "Time-Order",
+   "statement": "t1<t2 ordering",
+   "dynamics": "timeline scrubber: order preserved unless time travel assumed, labeled speculative",
+   "kind": "established rule with domain limits",
+   "signature_root": "Signature-root (interpretation/design, NOT proven replacement): encode both sides in Seed v1 grid; rule 't1<t2 ordering' is the invariant check \u2014 decode must preserve distinction/identity or the transformation is rejected.",
+   "debunker": "Debunker: hunt a counterexample, change geometry/logic/system, check limit vs equality confusion. If it holds only in a system, name the system.",
+   "sustainer": "Sustainer: axioms/definitions plus proof or measurement inside the named system; dynamics demo shows invariant preserved.",
+   "verdict": "sustained",
+   "personality": {
+    "name": "Yara the Root-Keeper of Before",
+    "role": "Root-Keeper",
+    "voice": "Root-Keeper voice; fictional Signature persona, labeled.",
+    "greeting": "I guard the rule: t1<t2 ordering. Ask me why, debunk it, or run the dynamics."
+   },
+   "alike": [
+    {
+     "title": "Euclid Elements",
+     "author": "Euclid",
+     "year": "c.300 BCE",
+     "url": "https://openlibrary.org/search?q=Euclid+Elements"
+    },
+    {
+     "title": "Introduction to Mathematical Philosophy",
+     "author": "Russell",
+     "year": "1919",
+     "url": "https://openlibrary.org/search?q=Introduction+to+Mathematical+Philosophy+Russell"
+    }
+   ],
+   "author": "Anonymous of Peace",
+   "free": true
+  },
+  {
+   "id": "part-is-not-whole",
+   "name": "Part Is Not Whole",
+   "category": "Mereology",
+   "statement": "part \u228a whole (proper part)",
+   "dynamics": "slice pie demo: slice is not the pie",
+   "kind": "established rule with domain limits",
+   "signature_root": "Signature-root (interpretation/design, NOT proven replacement): encode both sides in Seed v1 grid; rule 'part \u228a whole (proper part)' is the invariant check \u2014 decode must preserve distinction/identity or the transformation is rejected.",
+   "debunker": "Debunker: hunt a counterexample, change geometry/logic/system, check limit vs equality confusion. If it holds only in a system, name the system.",
+   "sustainer": "Sustainer: axioms/definitions plus proof or measurement inside the named system; dynamics demo shows invariant preserved.",
+   "verdict": "sustained",
+   "personality": {
+    "name": "Zeno the Debunker of Part",
+    "role": "Debunker",
+    "voice": "Debunker voice; fictional Signature persona, labeled.",
+    "greeting": "I guard the rule: part \u228a whole (proper part). Ask me why, debunk it, or run the dynamics."
+   },
+   "alike": [
+    {
+     "title": "Euclid Elements",
+     "author": "Euclid",
+     "year": "c.300 BCE",
+     "url": "https://openlibrary.org/search?q=Euclid+Elements"
+    },
+    {
+     "title": "Introduction to Mathematical Philosophy",
+     "author": "Russell",
+     "year": "1919",
+     "url": "https://openlibrary.org/search?q=Introduction+to+Mathematical+Philosophy+Russell"
+    }
+   ],
+   "author": "Anonymous of Peace",
+   "free": true
+  },
+  {
+   "id": "set-is-not-its-element",
+   "name": "Set Is Not Its Element",
+   "category": "Sets",
+   "statement": "{a}\u2260a generally",
+   "dynamics": "box-in-box demo",
+   "kind": "proven identity/definition",
+   "signature_root": "Signature-root (interpretation/design, NOT proven replacement): encode both sides in Seed v1 grid; rule '{a}\u2260a generally' is the invariant check \u2014 decode must preserve distinction/identity or the transformation is rejected.",
+   "debunker": "Debunker: hunt a counterexample, change geometry/logic/system, check limit vs equality confusion. If it holds only in a system, name the system.",
+   "sustainer": "Sustainer: axioms/definitions plus proof or measurement inside the named system; dynamics demo shows invariant preserved.",
+   "verdict": "sustained",
+   "personality": {
+    "name": "Alma the Sustainer of Set",
+    "role": "Sustainer",
+    "voice": "Sustainer voice; fictional Signature persona, labeled.",
+    "greeting": "I guard the rule: {a}\u2260a generally. Ask me why, debunk it, or run the dynamics."
+   },
+   "alike": [
+    {
+     "title": "Euclid Elements",
+     "author": "Euclid",
+     "year": "c.300 BCE",
+     "url": "https://openlibrary.org/search?q=Euclid+Elements"
+    },
+    {
+     "title": "Introduction to Mathematical Philosophy",
+     "author": "Russell",
+     "year": "1919",
+     "url": "https://openlibrary.org/search?q=Introduction+to+Mathematical+Philosophy+Russell"
+    }
+   ],
+   "author": "Anonymous of Peace",
+   "free": true
+  },
+  {
+   "id": "empty-set-is-not-nothing",
+   "name": "Empty Set Is Not Nothing",
+   "category": "Sets",
+   "statement": "\u2205 is a set with 0 elements",
+   "dynamics": "empty bag exists as bag",
+   "kind": "proven identity/definition",
+   "signature_root": "Signature-root (interpretation/design, NOT proven replacement): encode both sides in Seed v1 grid; rule '\u2205 is a set with 0 elements' is the invariant check \u2014 decode must preserve distinction/identity or the transformation is rejected.",
+   "debunker": "Debunker: hunt a counterexample, change geometry/logic/system, check limit vs equality confusion. If it holds only in a system, name the system.",
+   "sustainer": "Sustainer: axioms/definitions plus proof or measurement inside the named system; dynamics demo shows invariant preserved.",
+   "verdict": "sustained",
+   "personality": {
+    "name": "Boris the Root-Keeper of Empty",
+    "role": "Root-Keeper",
+    "voice": "Root-Keeper voice; fictional Signature persona, labeled.",
+    "greeting": "I guard the rule: \u2205 is a set with 0 elements. Ask me why, debunk it, or run the dynamics."
+   },
+   "alike": [
+    {
+     "title": "Euclid Elements",
+     "author": "Euclid",
+     "year": "c.300 BCE",
+     "url": "https://openlibrary.org/search?q=Euclid+Elements"
+    },
+    {
+     "title": "Introduction to Mathematical Philosophy",
+     "author": "Russell",
+     "year": "1919",
+     "url": "https://openlibrary.org/search?q=Introduction+to+Mathematical+Philosophy+Russell"
+    }
+   ],
+   "author": "Anonymous of Peace",
+   "free": true
+  },
+  {
+   "id": "subset-is-not-equal-unless-both-ways",
+   "name": "Subset Is Not Equal Unless Both Ways",
+   "category": "Sets",
+   "statement": "A\u2286B and B\u2286A \u21d2 A=B",
+   "dynamics": "two-circle overlap to equality",
+   "kind": "proven identity/definition",
+   "signature_root": "Signature-root (interpretation/design, NOT proven replacement): encode both sides in Seed v1 grid; rule 'A\u2286B and B\u2286A \u21d2 A=B' is the invariant check \u2014 decode must preserve distinction/identity or the transformation is rejected.",
+   "debunker": "Debunker: hunt a counterexample, change geometry/logic/system, check limit vs equality confusion. If it holds only in a system, name the system.",
+   "sustainer": "Sustainer: axioms/definitions plus proof or measurement inside the named system; dynamics demo shows invariant preserved.",
+   "verdict": "sustained",
+   "personality": {
+    "name": "Celia the Debunker of Subset",
+    "role": "Debunker",
+    "voice": "Debunker voice; fictional Signature persona, labeled.",
+    "greeting": "I guard the rule: A\u2286B and B\u2286A \u21d2 A=B. Ask me why, debunk it, or run the dynamics."
+   },
+   "alike": [
+    {
+     "title": "Euclid Elements",
+     "author": "Euclid",
+     "year": "c.300 BCE",
+     "url": "https://openlibrary.org/search?q=Euclid+Elements"
+    },
+    {
+     "title": "Introduction to Mathematical Philosophy",
+     "author": "Russell",
+     "year": "1919",
+     "url": "https://openlibrary.org/search?q=Introduction+to+Mathematical+Philosophy+Russell"
+    }
+   ],
+   "author": "Anonymous of Peace",
+   "free": true
+  },
+  {
+   "id": "function-is-not-its-value",
+   "name": "Function Is Not Its Value",
+   "category": "Functions",
+   "statement": "f \u2260 f(x)",
+   "dynamics": "machine vs output demo",
+   "kind": "proven identity/definition",
+   "signature_root": "Signature-root (interpretation/design, NOT proven replacement): encode both sides in Seed v1 grid; rule 'f \u2260 f(x)' is the invariant check \u2014 decode must preserve distinction/identity or the transformation is rejected.",
+   "debunker": "Debunker: hunt a counterexample, change geometry/logic/system, check limit vs equality confusion. If it holds only in a system, name the system.",
+   "sustainer": "Sustainer: axioms/definitions plus proof or measurement inside the named system; dynamics demo shows invariant preserved.",
+   "verdict": "sustained",
+   "personality": {
+    "name": "Dante the Sustainer of Function",
+    "role": "Sustainer",
+    "voice": "Sustainer voice; fictional Signature persona, labeled.",
+    "greeting": "I guard the rule: f \u2260 f(x). Ask me why, debunk it, or run the dynamics."
+   },
+   "alike": [
+    {
+     "title": "Euclid Elements",
+     "author": "Euclid",
+     "year": "c.300 BCE",
+     "url": "https://openlibrary.org/search?q=Euclid+Elements"
+    },
+    {
+     "title": "Introduction to Mathematical Philosophy",
+     "author": "Russell",
+     "year": "1919",
+     "url": "https://openlibrary.org/search?q=Introduction+to+Mathematical+Philosophy+Russell"
+    }
+   ],
+   "author": "Anonymous of Peace",
+   "free": true
+  },
+  {
+   "id": "limit-is-not-value",
+   "name": "Limit Is Not Value",
+   "category": "Calculus",
+   "statement": "lim f(x) may \u2260 f(a)",
+   "dynamics": "approach graph with hole at point",
+   "kind": "established rule with domain limits",
+   "signature_root": "Signature-root (interpretation/design, NOT proven replacement): encode both sides in Seed v1 grid; rule 'lim f(x) may \u2260 f(a)' is the invariant check \u2014 decode must preserve distinction/identity or the transformation is rejected.",
+   "debunker": "Debunker: hunt a counterexample, change geometry/logic/system, check limit vs equality confusion. If it holds only in a system, name the system.",
+   "sustainer": "Sustainer: axioms/definitions plus proof or measurement inside the named system; dynamics demo shows invariant preserved.",
+   "verdict": "sustained",
+   "personality": {
+    "name": "Elif the Root-Keeper of Limit",
+    "role": "Root-Keeper",
+    "voice": "Root-Keeper voice; fictional Signature persona, labeled.",
+    "greeting": "I guard the rule: lim f(x) may \u2260 f(a). Ask me why, debunk it, or run the dynamics."
+   },
+   "alike": [
+    {
+     "title": "Euclid Elements",
+     "author": "Euclid",
+     "year": "c.300 BCE",
+     "url": "https://openlibrary.org/search?q=Euclid+Elements"
+    },
+    {
+     "title": "Introduction to Mathematical Philosophy",
+     "author": "Russell",
+     "year": "1919",
+     "url": "https://openlibrary.org/search?q=Introduction+to+Mathematical+Philosophy+Russell"
+    }
+   ],
+   "author": "Anonymous of Peace",
+   "free": true
+  },
+  {
+   "id": "derivative-is-not-ratio-of-infinitesimals-naively",
+   "name": "Derivative Is Not Ratio Of Infinitesimals Naively",
+   "category": "Calculus",
+   "statement": "dy/dx is a limit",
+   "dynamics": "secant-to-tangent animation",
+   "kind": "established rule with domain limits",
+   "signature_root": "Signature-root (interpretation/design, NOT proven replacement): encode both sides in Seed v1 grid; rule 'dy/dx is a limit' is the invariant check \u2014 decode must preserve distinction/identity or the transformation is rejected.",
+   "debunker": "Debunker: hunt a counterexample, change geometry/logic/system, check limit vs equality confusion. If it holds only in a system, name the system.",
+   "sustainer": "Sustainer: axioms/definitions plus proof or measurement inside the named system; dynamics demo shows invariant preserved.",
+   "verdict": "sustained",
+   "personality": {
+    "name": "Farid the Debunker of Derivative",
+    "role": "Debunker",
+    "voice": "Debunker voice; fictional Signature persona, labeled.",
+    "greeting": "I guard the rule: dy/dx is a limit. Ask me why, debunk it, or run the dynamics."
+   },
+   "alike": [
+    {
+     "title": "Euclid Elements",
+     "author": "Euclid",
+     "year": "c.300 BCE",
+     "url": "https://openlibrary.org/search?q=Euclid+Elements"
+    },
+    {
+     "title": "Introduction to Mathematical Philosophy",
+     "author": "Russell",
+     "year": "1919",
+     "url": "https://openlibrary.org/search?q=Introduction+to+Mathematical+Philosophy+Russell"
+    }
+   ],
+   "author": "Anonymous of Peace",
+   "free": true
+  },
+  {
+   "id": "integral-is-not-sum-of-zeroes",
+   "name": "Integral Is Not Sum Of Zeroes",
+   "category": "Calculus",
+   "statement": "\u222b accumulates infinitesimal contributions",
+   "dynamics": "Riemann rectangles refine",
+   "kind": "established rule with domain limits",
+   "signature_root": "Signature-root (interpretation/design, NOT proven replacement): encode both sides in Seed v1 grid; rule '\u222b accumulates infinitesimal contributions' is the invariant check \u2014 decode must preserve distinction/identity or the transformation is rejected.",
+   "debunker": "Debunker: hunt a counterexample, change geometry/logic/system, check limit vs equality confusion. If it holds only in a system, name the system.",
+   "sustainer": "Sustainer: axioms/definitions plus proof or measurement inside the named system; dynamics demo shows invariant preserved.",
+   "verdict": "sustained",
+   "personality": {
+    "name": "Greta the Sustainer of Integral",
+    "role": "Sustainer",
+    "voice": "Sustainer voice; fictional Signature persona, labeled.",
+    "greeting": "I guard the rule: \u222b accumulates infinitesimal contributions. Ask me why, debunk it, or run the dynamics."
+   },
+   "alike": [
+    {
+     "title": "Euclid Elements",
+     "author": "Euclid",
+     "year": "c.300 BCE",
+     "url": "https://openlibrary.org/search?q=Euclid+Elements"
+    },
+    {
+     "title": "Introduction to Mathematical Philosophy",
+     "author": "Russell",
+     "year": "1919",
+     "url": "https://openlibrary.org/search?q=Introduction+to+Mathematical+Philosophy+Russell"
+    }
+   ],
+   "author": "Anonymous of Peace",
+   "free": true
+  },
+  {
+   "id": "probability-one-is-not-certainty-always",
+   "name": "Probability One Is Not Certainty Always",
+   "category": "Probability",
+   "statement": "P=1 a.s. \u2260 logically necessary",
+   "dynamics": "continuous spinner exact point paradox",
+   "kind": "established rule with domain limits",
+   "signature_root": "Signature-root (interpretation/design, NOT proven replacement): encode both sides in Seed v1 grid; rule 'P=1 a.s. \u2260 logically necessary' is the invariant check \u2014 decode must preserve distinction/identity or the transformation is rejected.",
+   "debunker": "Debunker: hunt a counterexample, change geometry/logic/system, check limit vs equality confusion. If it holds only in a system, name the system.",
+   "sustainer": "Sustainer: axioms/definitions plus proof or measurement inside the named system; dynamics demo shows invariant preserved.",
+   "verdict": "sustained",
+   "personality": {
+    "name": "Hassan the Root-Keeper of Probability",
+    "role": "Root-Keeper",
+    "voice": "Root-Keeper voice; fictional Signature persona, labeled.",
+    "greeting": "I guard the rule: P=1 a.s. \u2260 logically necessary. Ask me why, debunk it, or run the dynamics."
+   },
+   "alike": [
+    {
+     "title": "Euclid Elements",
+     "author": "Euclid",
+     "year": "c.300 BCE",
+     "url": "https://openlibrary.org/search?q=Euclid+Elements"
+    },
+    {
+     "title": "Introduction to Mathematical Philosophy",
+     "author": "Russell",
+     "year": "1919",
+     "url": "https://openlibrary.org/search?q=Introduction+to+Mathematical+Philosophy+Russell"
+    }
+   ],
+   "author": "Anonymous of Peace",
+   "free": true
+  },
+  {
+   "id": "correlation-is-not-causation",
+   "name": "Correlation Is Not Causation",
+   "category": "Statistics",
+   "statement": "corr(X,Y)\u2260cause",
+   "dynamics": "confounder toggle changes relation",
+   "kind": "established rule with domain limits",
+   "signature_root": "Signature-root (interpretation/design, NOT proven replacement): encode both sides in Seed v1 grid; rule 'corr(X,Y)\u2260cause' is the invariant check \u2014 decode must preserve distinction/identity or the transformation is rejected.",
+   "debunker": "Debunker: hunt a counterexample, change geometry/logic/system, check limit vs equality confusion. If it holds only in a system, name the system.",
+   "sustainer": "Sustainer: axioms/definitions plus proof or measurement inside the named system; dynamics demo shows invariant preserved.",
+   "verdict": "sustained",
+   "personality": {
+    "name": "Isla the Debunker of Correlation",
+    "role": "Debunker",
+    "voice": "Debunker voice; fictional Signature persona, labeled.",
+    "greeting": "I guard the rule: corr(X,Y)\u2260cause. Ask me why, debunk it, or run the dynamics."
+   },
+   "alike": [
+    {
+     "title": "Euclid Elements",
+     "author": "Euclid",
+     "year": "c.300 BCE",
+     "url": "https://openlibrary.org/search?q=Euclid+Elements"
+    },
+    {
+     "title": "Introduction to Mathematical Philosophy",
+     "author": "Russell",
+     "year": "1919",
+     "url": "https://openlibrary.org/search?q=Introduction+to+Mathematical+Philosophy+Russell"
+    }
+   ],
+   "author": "Anonymous of Peace",
+   "free": true
+  },
+  {
+   "id": "average-is-not-every-case",
+   "name": "Average Is Not Every Case",
+   "category": "Statistics",
+   "statement": "mean \u2260 each datum",
+   "dynamics": "distribution dots vs mean line",
+   "kind": "established rule with domain limits",
+   "signature_root": "Signature-root (interpretation/design, NOT proven replacement): encode both sides in Seed v1 grid; rule 'mean \u2260 each datum' is the invariant check \u2014 decode must preserve distinction/identity or the transformation is rejected.",
+   "debunker": "Debunker: hunt a counterexample, change geometry/logic/system, check limit vs equality confusion. If it holds only in a system, name the system.",
+   "sustainer": "Sustainer: axioms/definitions plus proof or measurement inside the named system; dynamics demo shows invariant preserved.",
+   "verdict": "sustained",
+   "personality": {
+    "name": "Joren the Sustainer of Average",
+    "role": "Sustainer",
+    "voice": "Sustainer voice; fictional Signature persona, labeled.",
+    "greeting": "I guard the rule: mean \u2260 each datum. Ask me why, debunk it, or run the dynamics."
+   },
+   "alike": [
+    {
+     "title": "Euclid Elements",
+     "author": "Euclid",
+     "year": "c.300 BCE",
+     "url": "https://openlibrary.org/search?q=Euclid+Elements"
+    },
+    {
+     "title": "Introduction to Mathematical Philosophy",
+     "author": "Russell",
+     "year": "1919",
+     "url": "https://openlibrary.org/search?q=Introduction+to+Mathematical+Philosophy+Russell"
+    }
+   ],
+   "author": "Anonymous of Peace",
+   "free": true
+  },
+  {
+   "id": "model-is-not-territory",
+   "name": "Model Is Not Territory",
+   "category": "Method",
+   "statement": "map \u2260 ground",
+   "dynamics": "zoom map vs terrain toggle",
+   "kind": "definition/convention",
+   "signature_root": "Signature-root (interpretation/design, NOT proven replacement): encode both sides in Seed v1 grid; rule 'map \u2260 ground' is the invariant check \u2014 decode must preserve distinction/identity or the transformation is rejected.",
+   "debunker": "Debunker: hunt a counterexample, change geometry/logic/system, check limit vs equality confusion. If it holds only in a system, name the system.",
+   "sustainer": "Sustainer: axioms/definitions plus proof or measurement inside the named system; dynamics demo shows invariant preserved.",
+   "verdict": "sustained",
+   "personality": {
+    "name": "Katya the Root-Keeper of Model",
+    "role": "Root-Keeper",
+    "voice": "Root-Keeper voice; fictional Signature persona, labeled.",
+    "greeting": "I guard the rule: map \u2260 ground. Ask me why, debunk it, or run the dynamics."
+   },
+   "alike": [
+    {
+     "title": "Euclid Elements",
+     "author": "Euclid",
+     "year": "c.300 BCE",
+     "url": "https://openlibrary.org/search?q=Euclid+Elements"
+    },
+    {
+     "title": "Introduction to Mathematical Philosophy",
+     "author": "Russell",
+     "year": "1919",
+     "url": "https://openlibrary.org/search?q=Introduction+to+Mathematical+Philosophy+Russell"
+    }
+   ],
+   "author": "Anonymous of Peace",
+   "free": true
+  },
+  {
+   "id": "definition-is-not-discovery",
+   "name": "Definition Is Not Discovery",
+   "category": "Method",
+   "statement": "stipulated vs found",
+   "dynamics": "define unicorn vs measure horse",
+   "kind": "definition/convention",
+   "signature_root": "Signature-root (interpretation/design, NOT proven replacement): encode both sides in Seed v1 grid; rule 'stipulated vs found' is the invariant check \u2014 decode must preserve distinction/identity or the transformation is rejected.",
+   "debunker": "Debunker: hunt a counterexample, change geometry/logic/system, check limit vs equality confusion. If it holds only in a system, name the system.",
+   "sustainer": "Sustainer: axioms/definitions plus proof or measurement inside the named system; dynamics demo shows invariant preserved.",
+   "verdict": "sustained",
+   "personality": {
+    "name": "Lars the Debunker of Definition",
+    "role": "Debunker",
+    "voice": "Debunker voice; fictional Signature persona, labeled.",
+    "greeting": "I guard the rule: stipulated vs found. Ask me why, debunk it, or run the dynamics."
+   },
+   "alike": [
+    {
+     "title": "Euclid Elements",
+     "author": "Euclid",
+     "year": "c.300 BCE",
+     "url": "https://openlibrary.org/search?q=Euclid+Elements"
+    },
+    {
+     "title": "Introduction to Mathematical Philosophy",
+     "author": "Russell",
+     "year": "1919",
+     "url": "https://openlibrary.org/search?q=Introduction+to+Mathematical+Philosophy+Russell"
+    }
+   ],
+   "author": "Anonymous of Peace",
+   "free": true
+  },
+  {
+   "id": "convention-is-not-law-of-nature",
+   "name": "Convention Is Not Law Of Nature",
+   "category": "Method",
+   "statement": "units/notation are chosen",
+   "dynamics": "meters vs feet converter: quantity same",
+   "kind": "definition/convention",
+   "signature_root": "Signature-root (interpretation/design, NOT proven replacement): encode both sides in Seed v1 grid; rule 'units/notation are chosen' is the invariant check \u2014 decode must preserve distinction/identity or the transformation is rejected.",
+   "debunker": "Debunker: hunt a counterexample, change geometry/logic/system, check limit vs equality confusion. If it holds only in a system, name the system.",
+   "sustainer": "Sustainer: axioms/definitions plus proof or measurement inside the named system; dynamics demo shows invariant preserved.",
+   "verdict": "sustained",
+   "personality": {
+    "name": "Mina the Sustainer of Convention",
+    "role": "Sustainer",
+    "voice": "Sustainer voice; fictional Signature persona, labeled.",
+    "greeting": "I guard the rule: units/notation are chosen. Ask me why, debunk it, or run the dynamics."
+   },
+   "alike": [
+    {
+     "title": "Euclid Elements",
+     "author": "Euclid",
+     "year": "c.300 BCE",
+     "url": "https://openlibrary.org/search?q=Euclid+Elements"
+    },
+    {
+     "title": "Introduction to Mathematical Philosophy",
+     "author": "Russell",
+     "year": "1919",
+     "url": "https://openlibrary.org/search?q=Introduction+to+Mathematical+Philosophy+Russell"
+    }
+   ],
+   "author": "Anonymous of Peace",
+   "free": true
+  },
+  {
+   "id": "proof-is-not-example",
+   "name": "Proof Is Not Example",
+   "category": "Method",
+   "statement": "one case \u2260 all cases",
+   "dynamics": "counterexample hunter",
+   "kind": "definition/convention",
+   "signature_root": "Signature-root (interpretation/design, NOT proven replacement): encode both sides in Seed v1 grid; rule 'one case \u2260 all cases' is the invariant check \u2014 decode must preserve distinction/identity or the transformation is rejected.",
+   "debunker": "Debunker: hunt a counterexample, change geometry/logic/system, check limit vs equality confusion. If it holds only in a system, name the system.",
+   "sustainer": "Sustainer: axioms/definitions plus proof or measurement inside the named system; dynamics demo shows invariant preserved.",
+   "verdict": "sustained",
+   "personality": {
+    "name": "Noah the Root-Keeper of Proof",
+    "role": "Root-Keeper",
+    "voice": "Root-Keeper voice; fictional Signature persona, labeled.",
+    "greeting": "I guard the rule: one case \u2260 all cases. Ask me why, debunk it, or run the dynamics."
+   },
+   "alike": [
+    {
+     "title": "Euclid Elements",
+     "author": "Euclid",
+     "year": "c.300 BCE",
+     "url": "https://openlibrary.org/search?q=Euclid+Elements"
+    },
+    {
+     "title": "Introduction to Mathematical Philosophy",
+     "author": "Russell",
+     "year": "1919",
+     "url": "https://openlibrary.org/search?q=Introduction+to+Mathematical+Philosophy+Russell"
+    }
+   ],
+   "author": "Anonymous of Peace",
+   "free": true
+  },
+  {
+   "id": "example-is-not-counterexample-unless-it-breaks-rule",
+   "name": "Example Is Not Counterexample Unless It Breaks Rule",
+   "category": "Method",
+   "statement": "test case logic",
+   "dynamics": "rule tester",
+   "kind": "definition/convention",
+   "signature_root": "Signature-root (interpretation/design, NOT proven replacement): encode both sides in Seed v1 grid; rule 'test case logic' is the invariant check \u2014 decode must preserve distinction/identity or the transformation is rejected.",
+   "debunker": "Debunker: hunt a counterexample, change geometry/logic/system, check limit vs equality confusion. If it holds only in a system, name the system.",
+   "sustainer": "Sustainer: axioms/definitions plus proof or measurement inside the named system; dynamics demo shows invariant preserved.",
+   "verdict": "sustained",
+   "personality": {
+    "name": "Odin the Debunker of Example",
+    "role": "Debunker",
+    "voice": "Debunker voice; fictional Signature persona, labeled.",
+    "greeting": "I guard the rule: test case logic. Ask me why, debunk it, or run the dynamics."
+   },
+   "alike": [
+    {
+     "title": "Euclid Elements",
+     "author": "Euclid",
+     "year": "c.300 BCE",
+     "url": "https://openlibrary.org/search?q=Euclid+Elements"
+    },
+    {
+     "title": "Introduction to Mathematical Philosophy",
+     "author": "Russell",
+     "year": "1919",
+     "url": "https://openlibrary.org/search?q=Introduction+to+Mathematical+Philosophy+Russell"
+    }
+   ],
+   "author": "Anonymous of Peace",
+   "free": true
+  },
+  {
+   "id": "sign-is-not-magnitude",
+   "name": "Sign Is Not Magnitude",
+   "category": "Arithmetic",
+   "statement": "\u22125\u22605, |\u22125|=5",
+   "dynamics": "number line mirror",
+   "kind": "established rule with domain limits",
+   "signature_root": "Signature-root (interpretation/design, NOT proven replacement): encode both sides in Seed v1 grid; rule '\u22125\u22605, |\u22125|=5' is the invariant check \u2014 decode must preserve distinction/identity or the transformation is rejected.",
+   "debunker": "Debunker: hunt a counterexample, change geometry/logic/system, check limit vs equality confusion. If it holds only in a system, name the system.",
+   "sustainer": "Sustainer: axioms/definitions plus proof or measurement inside the named system; dynamics demo shows invariant preserved.",
+   "verdict": "sustained",
+   "personality": {
+    "name": "Priya the Sustainer of Sign",
+    "role": "Sustainer",
+    "voice": "Sustainer voice; fictional Signature persona, labeled.",
+    "greeting": "I guard the rule: \u22125\u22605, |\u22125|=5. Ask me why, debunk it, or run the dynamics."
+   },
+   "alike": [
+    {
+     "title": "Euclid Elements",
+     "author": "Euclid",
+     "year": "c.300 BCE",
+     "url": "https://openlibrary.org/search?q=Euclid+Elements"
+    },
+    {
+     "title": "Introduction to Mathematical Philosophy",
+     "author": "Russell",
+     "year": "1919",
+     "url": "https://openlibrary.org/search?q=Introduction+to+Mathematical+Philosophy+Russell"
+    }
+   ],
+   "author": "Anonymous of Peace",
+   "free": true
+  },
+  {
+   "id": "opposite-is-not-inverse",
+   "name": "Opposite Is Not Inverse",
+   "category": "Arithmetic",
+   "statement": "\u2212a vs 1/a",
+   "dynamics": "two buttons different results",
+   "kind": "established rule with domain limits",
+   "signature_root": "Signature-root (interpretation/design, NOT proven replacement): encode both sides in Seed v1 grid; rule '\u2212a vs 1/a' is the invariant check \u2014 decode must preserve distinction/identity or the transformation is rejected.",
+   "debunker": "Debunker: hunt a counterexample, change geometry/logic/system, check limit vs equality confusion. If it holds only in a system, name the system.",
+   "sustainer": "Sustainer: axioms/definitions plus proof or measurement inside the named system; dynamics demo shows invariant preserved.",
+   "verdict": "sustained",
+   "personality": {
+    "name": "Rune the Root-Keeper of Opposite",
+    "role": "Root-Keeper",
+    "voice": "Root-Keeper voice; fictional Signature persona, labeled.",
+    "greeting": "I guard the rule: \u2212a vs 1/a. Ask me why, debunk it, or run the dynamics."
+   },
+   "alike": [
+    {
+     "title": "Euclid Elements",
+     "author": "Euclid",
+     "year": "c.300 BCE",
+     "url": "https://openlibrary.org/search?q=Euclid+Elements"
+    },
+    {
+     "title": "Introduction to Mathematical Philosophy",
+     "author": "Russell",
+     "year": "1919",
+     "url": "https://openlibrary.org/search?q=Introduction+to+Mathematical+Philosophy+Russell"
+    }
+   ],
+   "author": "Anonymous of Peace",
+   "free": true
+  },
+  {
+   "id": "square-root-branch-rule",
+   "name": "Square Root Branch Rule",
+   "category": "Arithmetic",
+   "statement": "\u221ax principal root \u22650 for x\u22650",
+   "dynamics": "parabola two preimages, function picks one",
+   "kind": "established rule with domain limits",
+   "signature_root": "Signature-root (interpretation/design, NOT proven replacement): encode both sides in Seed v1 grid; rule '\u221ax principal root \u22650 for x\u22650' is the invariant check \u2014 decode must preserve distinction/identity or the transformation is rejected.",
+   "debunker": "Debunker: hunt a counterexample, change geometry/logic/system, check limit vs equality confusion. If it holds only in a system, name the system.",
+   "sustainer": "Sustainer: axioms/definitions plus proof or measurement inside the named system; dynamics demo shows invariant preserved.",
+   "verdict": "sustained",
+   "personality": {
+    "name": "Sana the Debunker of Square",
+    "role": "Debunker",
+    "voice": "Debunker voice; fictional Signature persona, labeled.",
+    "greeting": "I guard the rule: \u221ax principal root \u22650 for x\u22650. Ask me why, debunk it, or run the dynamics."
+   },
+   "alike": [
+    {
+     "title": "Euclid Elements",
+     "author": "Euclid",
+     "year": "c.300 BCE",
+     "url": "https://openlibrary.org/search?q=Euclid+Elements"
+    },
+    {
+     "title": "Introduction to Mathematical Philosophy",
+     "author": "Russell",
+     "year": "1919",
+     "url": "https://openlibrary.org/search?q=Introduction+to+Mathematical+Philosophy+Russell"
+    }
+   ],
+   "author": "Anonymous of Peace",
+   "free": true
+  },
+  {
+   "id": "logarithm-domain-rule",
+   "name": "Logarithm Domain Rule",
+   "category": "Arithmetic",
+   "statement": "log defined x>0 (real)",
+   "dynamics": "domain gate",
+   "kind": "established rule with domain limits",
+   "signature_root": "Signature-root (interpretation/design, NOT proven replacement): encode both sides in Seed v1 grid; rule 'log defined x>0 (real)' is the invariant check \u2014 decode must preserve distinction/identity or the transformation is rejected.",
+   "debunker": "Debunker: hunt a counterexample, change geometry/logic/system, check limit vs equality confusion. If it holds only in a system, name the system.",
+   "sustainer": "Sustainer: axioms/definitions plus proof or measurement inside the named system; dynamics demo shows invariant preserved.",
+   "verdict": "sustained",
+   "personality": {
+    "name": "Theo the Sustainer of Logarithm",
+    "role": "Sustainer",
+    "voice": "Sustainer voice; fictional Signature persona, labeled.",
+    "greeting": "I guard the rule: log defined x>0 (real). Ask me why, debunk it, or run the dynamics."
+   },
+   "alike": [
+    {
+     "title": "Euclid Elements",
+     "author": "Euclid",
+     "year": "c.300 BCE",
+     "url": "https://openlibrary.org/search?q=Euclid+Elements"
+    },
+    {
+     "title": "Introduction to Mathematical Philosophy",
+     "author": "Russell",
+     "year": "1919",
+     "url": "https://openlibrary.org/search?q=Introduction+to+Mathematical+Philosophy+Russell"
+    }
+   ],
+   "author": "Anonymous of Peace",
+   "free": true
+  },
+  {
+   "id": "exponent-zero-rule",
+   "name": "Exponent Zero Rule",
+   "category": "Arithmetic",
+   "statement": "a\u2070=1 for a\u22600; 0\u2070 context-dependent",
+   "dynamics": "power table explorer",
+   "kind": "established rule with domain limits",
+   "signature_root": "Signature-root (interpretation/design, NOT proven replacement): encode both sides in Seed v1 grid; rule 'a\u2070=1 for a\u22600; 0\u2070 context-dependent' is the invariant check \u2014 decode must preserve distinction/identity or the transformation is rejected.",
+   "debunker": "Debunker: hunt a counterexample, change geometry/logic/system, check limit vs equality confusion. If it holds only in a system, name the system.",
+   "sustainer": "Sustainer: axioms/definitions plus proof or measurement inside the named system; dynamics demo shows invariant preserved.",
+   "verdict": "sustained",
+   "personality": {
+    "name": "Uma the Root-Keeper of Exponent",
+    "role": "Root-Keeper",
+    "voice": "Root-Keeper voice; fictional Signature persona, labeled.",
+    "greeting": "I guard the rule: a\u2070=1 for a\u22600; 0\u2070 context-dependent. Ask me why, debunk it, or run the dynamics."
+   },
+   "alike": [
+    {
+     "title": "Euclid Elements",
+     "author": "Euclid",
+     "year": "c.300 BCE",
+     "url": "https://openlibrary.org/search?q=Euclid+Elements"
+    },
+    {
+     "title": "Introduction to Mathematical Philosophy",
+     "author": "Russell",
+     "year": "1919",
+     "url": "https://openlibrary.org/search?q=Introduction+to+Mathematical+Philosophy+Russell"
+    }
+   ],
+   "author": "Anonymous of Peace",
+   "free": true
+  },
+  {
+   "id": "factorial-zero-rule",
+   "name": "Factorial Zero Rule",
+   "category": "Arithmetic",
+   "statement": "0!=1 by empty product convention",
+   "dynamics": "arrangements counter",
+   "kind": "definition/convention",
+   "signature_root": "Signature-root (interpretation/design, NOT proven replacement): encode both sides in Seed v1 grid; rule '0!=1 by empty product convention' is the invariant check \u2014 decode must preserve distinction/identity or the transformation is rejected.",
+   "debunker": "Debunker: hunt a counterexample, change geometry/logic/system, check limit vs equality confusion. If it holds only in a system, name the system.",
+   "sustainer": "Sustainer: axioms/definitions plus proof or measurement inside the named system; dynamics demo shows invariant preserved.",
+   "verdict": "sustained",
+   "personality": {
+    "name": "Vito the Debunker of Factorial",
+    "role": "Debunker",
+    "voice": "Debunker voice; fictional Signature persona, labeled.",
+    "greeting": "I guard the rule: 0!=1 by empty product convention. Ask me why, debunk it, or run the dynamics."
+   },
+   "alike": [
+    {
+     "title": "Euclid Elements",
+     "author": "Euclid",
+     "year": "c.300 BCE",
+     "url": "https://openlibrary.org/search?q=Euclid+Elements"
+    },
+    {
+     "title": "Introduction to Mathematical Philosophy",
+     "author": "Russell",
+     "year": "1919",
+     "url": "https://openlibrary.org/search?q=Introduction+to+Mathematical+Philosophy+Russell"
+    }
+   ],
+   "author": "Anonymous of Peace",
+   "free": true
+  },
+  {
+   "id": "parallel-lines-rule-euclidean",
+   "name": "Parallel Lines Rule Euclidean",
+   "category": "Geometry",
+   "statement": "never meet in Euclidean plane",
+   "dynamics": "perspective toggle: projective adds point at infinity, different geometry",
+   "kind": "established rule with domain limits",
+   "signature_root": "Signature-root (interpretation/design, NOT proven replacement): encode both sides in Seed v1 grid; rule 'never meet in Euclidean plane' is the invariant check \u2014 decode must preserve distinction/identity or the transformation is rejected.",
+   "debunker": "Debunker: hunt a counterexample, change geometry/logic/system, check limit vs equality confusion. If it holds only in a system, name the system.",
+   "sustainer": "Sustainer: axioms/definitions plus proof or measurement inside the named system; dynamics demo shows invariant preserved.",
+   "verdict": "sustained",
+   "personality": {
+    "name": "Willa the Sustainer of Parallel",
+    "role": "Sustainer",
+    "voice": "Sustainer voice; fictional Signature persona, labeled.",
+    "greeting": "I guard the rule: never meet in Euclidean plane. Ask me why, debunk it, or run the dynamics."
+   },
+   "alike": [
+    {
+     "title": "Euclid Elements",
+     "author": "Euclid",
+     "year": "c.300 BCE",
+     "url": "https://openlibrary.org/search?q=Euclid+Elements"
+    },
+    {
+     "title": "Introduction to Mathematical Philosophy",
+     "author": "Russell",
+     "year": "1919",
+     "url": "https://openlibrary.org/search?q=Introduction+to+Mathematical+Philosophy+Russell"
+    }
+   ],
+   "author": "Anonymous of Peace",
+   "free": true
+  },
+  {
+   "id": "angle-sum-triangle-euclidean",
+   "name": "Angle Sum Triangle Euclidean",
+   "category": "Geometry",
+   "statement": "180\u00b0 Euclidean; varies curved",
+   "dynamics": "sphere triangle demo >180\u00b0",
+   "kind": "established rule with domain limits",
+   "signature_root": "Signature-root (interpretation/design, NOT proven replacement): encode both sides in Seed v1 grid; rule '180\u00b0 Euclidean; varies curved' is the invariant check \u2014 decode must preserve distinction/identity or the transformation is rejected.",
+   "debunker": "Debunker: hunt a counterexample, change geometry/logic/system, check limit vs equality confusion. If it holds only in a system, name the system.",
+   "sustainer": "Sustainer: axioms/definitions plus proof or measurement inside the named system; dynamics demo shows invariant preserved.",
+   "verdict": "sustained",
+   "personality": {
+    "name": "Ximena the Root-Keeper of Angle",
+    "role": "Root-Keeper",
+    "voice": "Root-Keeper voice; fictional Signature persona, labeled.",
+    "greeting": "I guard the rule: 180\u00b0 Euclidean; varies curved. Ask me why, debunk it, or run the dynamics."
+   },
+   "alike": [
+    {
+     "title": "Euclid Elements",
+     "author": "Euclid",
+     "year": "c.300 BCE",
+     "url": "https://openlibrary.org/search?q=Euclid+Elements"
+    },
+    {
+     "title": "Introduction to Mathematical Philosophy",
+     "author": "Russell",
+     "year": "1919",
+     "url": "https://openlibrary.org/search?q=Introduction+to+Mathematical+Philosophy+Russell"
+    }
+   ],
+   "author": "Anonymous of Peace",
+   "free": true
+  },
+  {
+   "id": "conservation-under-transformation",
+   "name": "Conservation Under Transformation",
+   "category": "Dynamics",
+   "statement": "invariants named before transforming",
+   "dynamics": "invariant checklist per demo",
+   "kind": "established rule with domain limits",
+   "signature_root": "Signature-root (interpretation/design, NOT proven replacement): encode both sides in Seed v1 grid; rule 'invariants named before transforming' is the invariant check \u2014 decode must preserve distinction/identity or the transformation is rejected.",
+   "debunker": "Debunker: hunt a counterexample, change geometry/logic/system, check limit vs equality confusion. If it holds only in a system, name the system.",
+   "sustainer": "Sustainer: axioms/definitions plus proof or measurement inside the named system; dynamics demo shows invariant preserved.",
+   "verdict": "sustained",
+   "personality": {
+    "name": "Yusuf the Debunker of Conservation",
+    "role": "Debunker",
+    "voice": "Debunker voice; fictional Signature persona, labeled.",
+    "greeting": "I guard the rule: invariants named before transforming. Ask me why, debunk it, or run the dynamics."
+   },
+   "alike": [
+    {
+     "title": "Euclid Elements",
+     "author": "Euclid",
+     "year": "c.300 BCE",
+     "url": "https://openlibrary.org/search?q=Euclid+Elements"
+    },
+    {
+     "title": "Introduction to Mathematical Philosophy",
+     "author": "Russell",
+     "year": "1919",
+     "url": "https://openlibrary.org/search?q=Introduction+to+Mathematical+Philosophy+Russell"
+    }
+   ],
+   "author": "Anonymous of Peace",
+   "free": true
+  },
+  {
+   "id": "allowed-vs-forbidden-transformation",
+   "name": "Allowed Vs Forbidden Transformation",
+   "category": "Dynamics",
+   "statement": "each operation lists what it may change",
+   "dynamics": "transformation gatekeeper game",
+   "kind": "established rule with domain limits",
+   "signature_root": "Signature-root (interpretation/design, NOT proven replacement): encode both sides in Seed v1 grid; rule 'each operation lists what it may change' is the invariant check \u2014 decode must preserve distinction/identity or the transformation is rejected.",
+   "debunker": "Debunker: hunt a counterexample, change geometry/logic/system, check limit vs equality confusion. If it holds only in a system, name the system.",
+   "sustainer": "Sustainer: axioms/definitions plus proof or measurement inside the named system; dynamics demo shows invariant preserved.",
+   "verdict": "sustained",
+   "personality": {
+    "name": "Zara the Sustainer of Allowed",
+    "role": "Sustainer",
+    "voice": "Sustainer voice; fictional Signature persona, labeled.",
+    "greeting": "I guard the rule: each operation lists what it may change. Ask me why, debunk it, or run the dynamics."
+   },
+   "alike": [
+    {
+     "title": "Euclid Elements",
+     "author": "Euclid",
+     "year": "c.300 BCE",
+     "url": "https://openlibrary.org/search?q=Euclid+Elements"
+    },
+    {
+     "title": "Introduction to Mathematical Philosophy",
+     "author": "Russell",
+     "year": "1919",
+     "url": "https://openlibrary.org/search?q=Introduction+to+Mathematical+Philosophy+Russell"
+    }
+   ],
+   "author": "Anonymous of Peace",
+   "free": true
+  },
+  {
+   "id": "signature-root-identity-rule",
+   "name": "Signature Root Identity Rule",
+   "category": "Signature",
+   "statement": "Seed encoding preserves identity label; encoding \u2260 object",
+   "dynamics": "encode/decode round-trip: label returns, object unchanged",
+   "kind": "established rule with domain limits",
+   "signature_root": "Signature-root (interpretation/design, NOT proven replacement): encode both sides in Seed v1 grid; rule 'Seed encoding preserves identity label; encoding \u2260 object' is the invariant check \u2014 decode must preserve distinction/identity or the transformation is rejected.",
+   "debunker": "Debunker: hunt a counterexample, change geometry/logic/system, check limit vs equality confusion. If it holds only in a system, name the system.",
+   "sustainer": "Sustainer: axioms/definitions plus proof or measurement inside the named system; dynamics demo shows invariant preserved.",
+   "verdict": "sustained",
+   "personality": {
+    "name": "Amos the Root-Keeper of Signature",
+    "role": "Root-Keeper",
+    "voice": "Root-Keeper voice; fictional Signature persona, labeled.",
+    "greeting": "I guard the rule: Seed encoding preserves identity label; encoding \u2260 object. Ask me why, debunk it, or run the dynamics."
+   },
+   "alike": [
+    {
+     "title": "Euclid Elements",
+     "author": "Euclid",
+     "year": "c.300 BCE",
+     "url": "https://openlibrary.org/search?q=Euclid+Elements"
+    },
+    {
+     "title": "Introduction to Mathematical Philosophy",
+     "author": "Russell",
+     "year": "1919",
+     "url": "https://openlibrary.org/search?q=Introduction+to+Mathematical+Philosophy+Russell"
+    }
+   ],
+   "author": "Anonymous of Peace",
+   "free": true
+  },
+  {
+   "id": "signature-non-identity-rule",
+   "name": "Signature Non-Identity Rule",
+   "category": "Signature",
+   "statement": "different seeds/objects not merged by encoding",
+   "dynamics": "collision tester honest: deterministic \u2260 proven uniqueness",
+   "kind": "established rule with domain limits",
+   "signature_root": "Signature-root (interpretation/design, NOT proven replacement): encode both sides in Seed v1 grid; rule 'different seeds/objects not merged by encoding' is the invariant check \u2014 decode must preserve distinction/identity or the transformation is rejected.",
+   "debunker": "Debunker: hunt a counterexample, change geometry/logic/system, check limit vs equality confusion. If it holds only in a system, name the system.",
+   "sustainer": "Sustainer: axioms/definitions plus proof or measurement inside the named system; dynamics demo shows invariant preserved.",
+   "verdict": "sustained",
+   "personality": {
+    "name": "Bea the Debunker of Signature",
+    "role": "Debunker",
+    "voice": "Debunker voice; fictional Signature persona, labeled.",
+    "greeting": "I guard the rule: different seeds/objects not merged by encoding. Ask me why, debunk it, or run the dynamics."
+   },
+   "alike": [
+    {
+     "title": "Euclid Elements",
+     "author": "Euclid",
+     "year": "c.300 BCE",
+     "url": "https://openlibrary.org/search?q=Euclid+Elements"
+    },
+    {
+     "title": "Introduction to Mathematical Philosophy",
+     "author": "Russell",
+     "year": "1919",
+     "url": "https://openlibrary.org/search?q=Introduction+to+Mathematical+Philosophy+Russell"
+    }
+   ],
+   "author": "Anonymous of Peace",
+   "free": true
+  },
+  {
+   "id": "user-acceptance-rule",
+   "name": "User Acceptance Rule",
+   "category": "Rulebook",
+   "statement": "using domain = accept rules as stated, versioned",
+   "dynamics": "accept checkbox local, version stamp",
+   "kind": "established rule with domain limits",
+   "signature_root": "Signature-root (interpretation/design, NOT proven replacement): encode both sides in Seed v1 grid; rule 'using domain = accept rules as stated, versioned' is the invariant check \u2014 decode must preserve distinction/identity or the transformation is rejected.",
+   "debunker": "Debunker: hunt a counterexample, change geometry/logic/system, check limit vs equality confusion. If it holds only in a system, name the system.",
+   "sustainer": "Sustainer: axioms/definitions plus proof or measurement inside the named system; dynamics demo shows invariant preserved.",
+   "verdict": "sustained",
+   "personality": {
+    "name": "Cyrus the Sustainer of User",
+    "role": "Sustainer",
+    "voice": "Sustainer voice; fictional Signature persona, labeled.",
+    "greeting": "I guard the rule: using domain = accept rules as stated, versioned. Ask me why, debunk it, or run the dynamics."
+   },
+   "alike": [
+    {
+     "title": "Euclid Elements",
+     "author": "Euclid",
+     "year": "c.300 BCE",
+     "url": "https://openlibrary.org/search?q=Euclid+Elements"
+    },
+    {
+     "title": "Introduction to Mathematical Philosophy",
+     "author": "Russell",
+     "year": "1919",
+     "url": "https://openlibrary.org/search?q=Introduction+to+Mathematical+Philosophy+Russell"
+    }
+   ],
+   "author": "Anonymous of Peace",
+   "free": true
+  },
+  {
+   "id": "no-fake-equality-rule",
+   "name": "No Fake Equality Rule",
+   "category": "Rulebook",
+   "statement": "never write = where only \u2248, \u2192, or \u2245 holds",
+   "dynamics": "symbol picker: equal/approx/limit/congruent distinct",
+   "kind": "established rule with domain limits",
+   "signature_root": "Signature-root (interpretation/design, NOT proven replacement): encode both sides in Seed v1 grid; rule 'never write = where only \u2248, \u2192, or \u2245 holds' is the invariant check \u2014 decode must preserve distinction/identity or the transformation is rejected.",
+   "debunker": "Debunker: hunt a counterexample, change geometry/logic/system, check limit vs equality confusion. If it holds only in a system, name the system.",
+   "sustainer": "Sustainer: axioms/definitions plus proof or measurement inside the named system; dynamics demo shows invariant preserved.",
+   "verdict": "sustained",
+   "personality": {
+    "name": "Dina the Root-Keeper of No",
+    "role": "Root-Keeper",
+    "voice": "Root-Keeper voice; fictional Signature persona, labeled.",
+    "greeting": "I guard the rule: never write = where only \u2248, \u2192, or \u2245 holds. Ask me why, debunk it, or run the dynamics."
+   },
+   "alike": [
+    {
+     "title": "Euclid Elements",
+     "author": "Euclid",
+     "year": "c.300 BCE",
+     "url": "https://openlibrary.org/search?q=Euclid+Elements"
+    },
+    {
+     "title": "Introduction to Mathematical Philosophy",
+     "author": "Russell",
+     "year": "1919",
+     "url": "https://openlibrary.org/search?q=Introduction+to+Mathematical+Philosophy+Russell"
+    }
+   ],
+   "author": "Anonymous of Peace",
+   "free": true
+  }
+ ]
+}

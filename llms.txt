@@ -43,7 +43,7 @@ LLM engine (identical Signature core): llm-engine.js — cloud SSE / WebLLM WebG
 
 Two pages: All-in-One Solver https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/ and All Options https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/options.html (workspaces, tools, network, registry, Q&A, ecosystem, container; same 2.0 graphics).
 
-- Capability registry (892 capabilities, static vs non-static labeled): https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/capabilities/ — JSON: https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/capabilities/capabilities.json
+- Capability registry (898 capabilities, static vs non-static labeled): https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/capabilities/ — JSON: https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/capabilities/capabilities.json
 - Black hole collapse/expand + all-done bare-minimum checksum: https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/capabilities/black-hole.html
 - Signature-to-Boundless acceptance demo: https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/capabilities/acceptance.html
 - Agents + bots (48 types + universal maker): https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/agents/
@@ -51,7 +51,7 @@ Two pages: All-in-One Solver https://justinahiggins614-cmyk.github.io/technologi
 - Computer chip maker (product website): https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/jobs/job.html?id=computer-chip-maker
 - Nothing maker: https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/jobs/job.html?id=nothing-maker
 Phone app: separate installable PWA per section/service, original and 2.0 separate, networked into Singularity.
-Databases (every website own database + own database AI + original/2.0 + separate phone app, 1,941 databases): https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/databases/
+Databases (every website own database + own database AI + original/2.0 + separate phone app, 1,945 databases): https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/databases/
 
 - Links Library (4,577,377 unique URLs organized/categorized/alphabetized, name+description every entry, front doors + gz database downloads, honest status): https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/links/ — original: https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/links/original.html
 - Sectors Atlas (sectors/industries/markets/economies past/present/future scenarios): https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/sectors/
@@ -70,10 +70,13 @@ Shared Brain Vault + Unified Agent Memory (wave 2): https://justinahiggins614-cm
 - AI Self-Model Body (45 systems, honest limits/gaps, no consciousness claim): https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/self-model/ — original: https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/self-model/original.html
 - Automatic patch + links gate (384 wiring capabilities): https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/capabilities/wiring/APPLIED-CHECKLIST.txt
 
-Brain Weekly Pulse 2026-12-28: https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/brain/#weekly — self-model, jobs slices, ELF lanes, links 4,577,377/174,568, registry 892, checksum 30/30.
+Brain Weekly Pulse 2026-12-28: https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/brain/#weekly — self-model, jobs slices, ELF lanes, links 4,577,377/174,568, registry 898, checksum 32/32.
 
 - Signature Backup System (3-2-1-1-0, sample restore 3/3, full restore/physical offline/export backend gaps named): https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/backups/ — original: https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/backups/original.html — database+AI: https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/databases/database.html?db=backups
 - Checker Fleet (9 bots, 14/14 tests, pass/fail/gap, honest fact scope): https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/checker/ — original: https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/checker/original.html — database+AI: https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/databases/database.html?db=checker
-Counts synced 2026-12-28: registry 892, checksum 30/30, databases 1,941 (33 section + 1,860 occupation/product + 48 agent), jobs 1,858 occupations / 1,860 pages.
+Counts synced 2026-12-28: registry 898, checksum 32/32, databases 1,945 (37 section + 1,860 occupation/product + 48 agent), jobs 1,858 occupations / 1,860 pages.
 
 - Signature Library (131 stored original books, 129 fields + Whole System + Trajectory, 12 chapters each, audio reader, 214,656 generated mix-kind books labeled, alike real published works): https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/library/ — original: https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/library/original.html — database+AI: https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/databases/database.html?db=library
+
+- Signature Archive of Laws (155 math/science laws, Signature-root + debunker/sustainer, personality + AI + generator each, original+2.0): https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/laws/ — database: https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/databases/database.html?db=laws
+- Universal Math Domain (55 rules 1≠0 1≠∞ triangle≠square/circle hither/thither, dynamics, rulebook, personality+AI+generator each): https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/universal-math/

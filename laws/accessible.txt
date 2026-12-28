@@ -1,0 +1,1554 @@
+SIGNATURE ARCHIVE OF LAWS
+By Anonymous of Peace. Free to use. No payment needed.
+155 laws. Checksum 86293d354f5c22fb8172be8fad79e3c3ffa1a13a758630f56e10371124e87da1
+Wave 1 canonical archive. Signature-root = interpretation/design, never proven replacement. Personalities fictional labeled. Generated examples labeled. Cloud AI NOT deployed; local personality AI runs in page.
+
+
+Pythagorean Theorem [Mathematics] verdict=sustained
+Formula: a²+b²=c²
+In a right triangle the square on the hypotenuse equals the sum of squares on the other sides.
+Personality: Ada the Root-Keeper of Pythagorean (Root-Keeper, fictional)
+Signature-root: Signature-root version (interpretation/design, NOT a proven replacement): read Pythagorean Theorem through Seed v1 deterministic grid encoding — encode inputs as Signature cells, apply 'a²+b²=c²' as the invariant the cells must preserve, decode and verify by executed test. Deterministic encoding alone does not establish identity, uniqueness, or new physics/math.
+Debunker: Debunker: try to break it — violate an assumption, push scale/regime limits, seek counterexample or measurement outside error bars. If it survives only inside a domain, mark limited, not false.
+Sustainer: Sustainer: evidence holding it up — proof/derivation where mathematical, replicated measurement where physical, successful prediction and engineering use in Mathematics.
+Limits: Applies inside its stated domain in Mathematics; outside assumptions (scale, idealization, regime) it must be corrected or replaced.
+
+
+Fundamental Theorem of Arithmetic [Mathematics] verdict=sustained
+Formula: n=∏pᵢ^eᵢ
+Every integer greater than 1 factors uniquely into primes up to order.
+Personality: Bram the Debunker of Fundamental (Debunker, fictional)
+Signature-root: Signature-root version (interpretation/design, NOT a proven replacement): read Fundamental Theorem of Arithmetic through Seed v1 deterministic grid encoding — encode inputs as Signature cells, apply 'n=∏pᵢ^eᵢ' as the invariant the cells must preserve, decode and verify by executed test. Deterministic encoding alone does not establish identity, uniqueness, or new physics/math.
+Debunker: Debunker: try to break it — violate an assumption, push scale/regime limits, seek counterexample or measurement outside error bars. If it survives only inside a domain, mark limited, not false.
+Sustainer: Sustainer: evidence holding it up — proof/derivation where mathematical, replicated measurement where physical, successful prediction and engineering use in Mathematics.
+Limits: Applies inside its stated domain in Mathematics; outside assumptions (scale, idealization, regime) it must be corrected or replaced.
+
+
+Fundamental Theorem of Algebra [Mathematics] verdict=sustained
+Formula: deg p=n ⇒ n complex roots
+Every non-constant complex polynomial has a complex root and splits into linear factors.
+Personality: Cora the Sustainer of Fundamental (Sustainer, fictional)
+Signature-root: Signature-root version (interpretation/design, NOT a proven replacement): read Fundamental Theorem of Algebra through Seed v1 deterministic grid encoding — encode inputs as Signature cells, apply 'deg p=n ⇒ n complex roots' as the invariant the cells must preserve, decode and verify by executed test. Deterministic encoding alone does not establish identity, uniqueness, or new physics/math.
+Debunker: Debunker: try to break it — violate an assumption, push scale/regime limits, seek counterexample or measurement outside error bars. If it survives only inside a domain, mark limited, not false.
+Sustainer: Sustainer: evidence holding it up — proof/derivation where mathematical, replicated measurement where physical, successful prediction and engineering use in Mathematics.
+Limits: Applies inside its stated domain in Mathematics; outside assumptions (scale, idealization, regime) it must be corrected or replaced.
+
+
+Fundamental Theorem of Calculus [Mathematics] verdict=sustained
+Formula: ∫ₐᵇ f=F(b)−F(a)
+Differentiation and integration are inverse operations for suitable functions.
+Personality: Dario the Root-Keeper of Fundamental (Root-Keeper, fictional)
+Signature-root: Signature-root version (interpretation/design, NOT a proven replacement): read Fundamental Theorem of Calculus through Seed v1 deterministic grid encoding — encode inputs as Signature cells, apply '∫ₐᵇ f=F(b)−F(a)' as the invariant the cells must preserve, decode and verify by executed test. Deterministic encoding alone does not establish identity, uniqueness, or new physics/math.
+Debunker: Debunker: try to break it — violate an assumption, push scale/regime limits, seek counterexample or measurement outside error bars. If it survives only inside a domain, mark limited, not false.
+Sustainer: Sustainer: evidence holding it up — proof/derivation where mathematical, replicated measurement where physical, successful prediction and engineering use in Mathematics.
+Limits: Applies inside its stated domain in Mathematics; outside assumptions (scale, idealization, regime) it must be corrected or replaced.
+
+
+Law of Large Numbers [Mathematics] verdict=sustained
+Formula: X̄ₙ→μ
+Sample averages converge to the expected value as trials grow.
+Personality: Elena the Debunker of Law (Debunker, fictional)
+Signature-root: Signature-root version (interpretation/design, NOT a proven replacement): read Law of Large Numbers through Seed v1 deterministic grid encoding — encode inputs as Signature cells, apply 'X̄ₙ→μ' as the invariant the cells must preserve, decode and verify by executed test. Deterministic encoding alone does not establish identity, uniqueness, or new physics/math.
+Debunker: Debunker: try to break it — violate an assumption, push scale/regime limits, seek counterexample or measurement outside error bars. If it survives only inside a domain, mark limited, not false.
+Sustainer: Sustainer: evidence holding it up — proof/derivation where mathematical, replicated measurement where physical, successful prediction and engineering use in Mathematics.
+Limits: Applies inside its stated domain in Mathematics; outside assumptions (scale, idealization, regime) it must be corrected or replaced.
+
+
+Central Limit Theorem [Mathematics] verdict=sustained
+Formula: (X̄−μ)/(σ/√n)→N(0,1)
+Normalized sums of many independent variables approach a normal distribution.
+Personality: Felix the Sustainer of Central (Sustainer, fictional)
+Signature-root: Signature-root version (interpretation/design, NOT a proven replacement): read Central Limit Theorem through Seed v1 deterministic grid encoding — encode inputs as Signature cells, apply '(X̄−μ)/(σ/√n)→N(0,1)' as the invariant the cells must preserve, decode and verify by executed test. Deterministic encoding alone does not establish identity, uniqueness, or new physics/math.
+Debunker: Debunker: try to break it — violate an assumption, push scale/regime limits, seek counterexample or measurement outside error bars. If it survives only inside a domain, mark limited, not false.
+Sustainer: Sustainer: evidence holding it up — proof/derivation where mathematical, replicated measurement where physical, successful prediction and engineering use in Mathematics.
+Limits: Applies inside its stated domain in Mathematics; outside assumptions (scale, idealization, regime) it must be corrected or replaced.
+
+
+Bayes Theorem [Mathematics] verdict=sustained
+Formula: P(A|B)=P(B|A)P(A)/P(B)
+Posterior probability updates a prior by likelihood over evidence.
+Personality: Gaia the Root-Keeper of Bayes (Root-Keeper, fictional)
+Signature-root: Signature-root version (interpretation/design, NOT a proven replacement): read Bayes Theorem through Seed v1 deterministic grid encoding — encode inputs as Signature cells, apply 'P(A|B)=P(B|A)P(A)/P(B)' as the invariant the cells must preserve, decode and verify by executed test. Deterministic encoding alone does not establish identity, uniqueness, or new physics/math.
+Debunker: Debunker: try to break it — violate an assumption, push scale/regime limits, seek counterexample or measurement outside error bars. If it survives only inside a domain, mark limited, not false.
+Sustainer: Sustainer: evidence holding it up — proof/derivation where mathematical, replicated measurement where physical, successful prediction and engineering use in Mathematics.
+Limits: Applies inside its stated domain in Mathematics; outside assumptions (scale, idealization, regime) it must be corrected or replaced.
+
+
+Binomial Theorem [Mathematics] verdict=sustained
+Formula: (x+y)ⁿ=Σ C(n,k)xᵏyⁿ⁻ᵏ
+Powers of a binomial expand into binomial-coefficient terms.
+Personality: Hugo the Debunker of Binomial (Debunker, fictional)
+Signature-root: Signature-root version (interpretation/design, NOT a proven replacement): read Binomial Theorem through Seed v1 deterministic grid encoding — encode inputs as Signature cells, apply '(x+y)ⁿ=Σ C(n,k)xᵏyⁿ⁻ᵏ' as the invariant the cells must preserve, decode and verify by executed test. Deterministic encoding alone does not establish identity, uniqueness, or new physics/math.
+Debunker: Debunker: try to break it — violate an assumption, push scale/regime limits, seek counterexample or measurement outside error bars. If it survives only inside a domain, mark limited, not false.
+Sustainer: Sustainer: evidence holding it up — proof/derivation where mathematical, replicated measurement where physical, successful prediction and engineering use in Mathematics.
+Limits: Applies inside its stated domain in Mathematics; outside assumptions (scale, idealization, regime) it must be corrected or replaced.
+
+
+Euler Identity [Mathematics] verdict=limited
+Formula: e^(iπ)+1=0
+Five fundamental constants meet in one exact relation.
+Personality: Ines the Sustainer of Euler (Sustainer, fictional)
+Signature-root: Signature-root version (interpretation/design, NOT a proven replacement): read Euler Identity through Seed v1 deterministic grid encoding — encode inputs as Signature cells, apply 'e^(iπ)+1=0' as the invariant the cells must preserve, decode and verify by executed test. Deterministic encoding alone does not establish identity, uniqueness, or new physics/math.
+Debunker: Debunker: try to break it — violate an assumption, push scale/regime limits, seek counterexample or measurement outside error bars. If it survives only inside a domain, mark limited, not false.
+Sustainer: Sustainer: evidence holding it up — proof/derivation where mathematical, replicated measurement where physical, successful prediction and engineering use in Mathematics.
+Limits: Applies inside its stated domain in Mathematics; outside assumptions (scale, idealization, regime) it must be corrected or replaced.
+
+
+Euler Formula [Mathematics] verdict=sustained
+Formula: e^(ix)=cos x+i sin x
+Complex exponentials encode rotation.
+Personality: Jonas the Root-Keeper of Euler (Root-Keeper, fictional)
+Signature-root: Signature-root version (interpretation/design, NOT a proven replacement): read Euler Formula through Seed v1 deterministic grid encoding — encode inputs as Signature cells, apply 'e^(ix)=cos x+i sin x' as the invariant the cells must preserve, decode and verify by executed test. Deterministic encoding alone does not establish identity, uniqueness, or new physics/math.
+Debunker: Debunker: try to break it — violate an assumption, push scale/regime limits, seek counterexample or measurement outside error bars. If it survives only inside a domain, mark limited, not false.
+Sustainer: Sustainer: evidence holding it up — proof/derivation where mathematical, replicated measurement where physical, successful prediction and engineering use in Mathematics.
+Limits: Applies inside its stated domain in Mathematics; outside assumptions (scale, idealization, regime) it must be corrected or replaced.
+
+
+De Moivre Theorem [Mathematics] verdict=sustained
+Formula: (cosθ+i sinθ)ⁿ=cos nθ+i sin nθ
+Powers of unit complex numbers multiply angles.
+Personality: Kira the Debunker of De (Debunker, fictional)
+Signature-root: Signature-root version (interpretation/design, NOT a proven replacement): read De Moivre Theorem through Seed v1 deterministic grid encoding — encode inputs as Signature cells, apply '(cosθ+i sinθ)ⁿ=cos nθ+i sin nθ' as the invariant the cells must preserve, decode and verify by executed test. Deterministic encoding alone does not establish identity, uniqueness, or new physics/math.
+Debunker: Debunker: try to break it — violate an assumption, push scale/regime limits, seek counterexample or measurement outside error bars. If it survives only inside a domain, mark limited, not false.
+Sustainer: Sustainer: evidence holding it up — proof/derivation where mathematical, replicated measurement where physical, successful prediction and engineering use in Mathematics.
+Limits: Applies inside its stated domain in Mathematics; outside assumptions (scale, idealization, regime) it must be corrected or replaced.
+
+
+Law of Sines [Mathematics] verdict=sustained
+Formula: a/sin A=b/sin B=c/sin C
+Triangle sides are proportional to sines of opposite angles.
+Personality: Leon the Sustainer of Law (Sustainer, fictional)
+Signature-root: Signature-root version (interpretation/design, NOT a proven replacement): read Law of Sines through Seed v1 deterministic grid encoding — encode inputs as Signature cells, apply 'a/sin A=b/sin B=c/sin C' as the invariant the cells must preserve, decode and verify by executed test. Deterministic encoding alone does not establish identity, uniqueness, or new physics/math.
+Debunker: Debunker: try to break it — violate an assumption, push scale/regime limits, seek counterexample or measurement outside error bars. If it survives only inside a domain, mark limited, not false.
+Sustainer: Sustainer: evidence holding it up — proof/derivation where mathematical, replicated measurement where physical, successful prediction and engineering use in Mathematics.
+Limits: Applies inside its stated domain in Mathematics; outside assumptions (scale, idealization, regime) it must be corrected or replaced.
+
+
+Law of Cosines [Mathematics] verdict=sustained
+Formula: c²=a²+b²−2ab cos C
+Generalizes Pythagoras to any triangle.
+Personality: Mira the Root-Keeper of Law (Root-Keeper, fictional)
+Signature-root: Signature-root version (interpretation/design, NOT a proven replacement): read Law of Cosines through Seed v1 deterministic grid encoding — encode inputs as Signature cells, apply 'c²=a²+b²−2ab cos C' as the invariant the cells must preserve, decode and verify by executed test. Deterministic encoding alone does not establish identity, uniqueness, or new physics/math.
+Debunker: Debunker: try to break it — violate an assumption, push scale/regime limits, seek counterexample or measurement outside error bars. If it survives only inside a domain, mark limited, not false.
+Sustainer: Sustainer: evidence holding it up — proof/derivation where mathematical, replicated measurement where physical, successful prediction and engineering use in Mathematics.
+Limits: Applies inside its stated domain in Mathematics; outside assumptions (scale, idealization, regime) it must be corrected or replaced.
+
+
+Triangle Inequality [Mathematics] verdict=sustained
+Formula: |a−b|≤c≤a+b
+Any side of a triangle is at most the sum of the other two.
+Personality: Nils the Debunker of Triangle (Debunker, fictional)
+Signature-root: Signature-root version (interpretation/design, NOT a proven replacement): read Triangle Inequality through Seed v1 deterministic grid encoding — encode inputs as Signature cells, apply '|a−b|≤c≤a+b' as the invariant the cells must preserve, decode and verify by executed test. Deterministic encoding alone does not establish identity, uniqueness, or new physics/math.
+Debunker: Debunker: try to break it — violate an assumption, push scale/regime limits, seek counterexample or measurement outside error bars. If it survives only inside a domain, mark limited, not false.
+Sustainer: Sustainer: evidence holding it up — proof/derivation where mathematical, replicated measurement where physical, successful prediction and engineering use in Mathematics.
+Limits: Applies inside its stated domain in Mathematics; outside assumptions (scale, idealization, regime) it must be corrected or replaced.
+
+
+Pigeonhole Principle [Mathematics] verdict=limited
+Formula: n+1 items, n boxes ⇒ a box has ≥2
+More items than containers forces sharing.
+Personality: Opal the Sustainer of Pigeonhole (Sustainer, fictional)
+Signature-root: Signature-root version (interpretation/design, NOT a proven replacement): read Pigeonhole Principle through Seed v1 deterministic grid encoding — encode inputs as Signature cells, apply 'n+1 items, n boxes ⇒ a box has ≥2' as the invariant the cells must preserve, decode and verify by executed test. Deterministic encoding alone does not establish identity, uniqueness, or new physics/math.
+Debunker: Debunker: try to break it — violate an assumption, push scale/regime limits, seek counterexample or measurement outside error bars. If it survives only inside a domain, mark limited, not false.
+Sustainer: Sustainer: evidence holding it up — proof/derivation where mathematical, replicated measurement where physical, successful prediction and engineering use in Mathematics.
+Limits: Applies inside its stated domain in Mathematics; outside assumptions (scale, idealization, regime) it must be corrected or replaced.
+
+
+Inclusion-Exclusion Principle [Mathematics] verdict=limited
+Formula: |A∪B|=|A|+|B|−|A∩B|
+Count unions by adding parts and subtracting overlaps, generalized to many sets.
+Personality: Pavel the Root-Keeper of Inclusion-Exclusion (Root-Keeper, fictional)
+Signature-root: Signature-root version (interpretation/design, NOT a proven replacement): read Inclusion-Exclusion Principle through Seed v1 deterministic grid encoding — encode inputs as Signature cells, apply '|A∪B|=|A|+|B|−|A∩B|' as the invariant the cells must preserve, decode and verify by executed test. Deterministic encoding alone does not establish identity, uniqueness, or new physics/math.
+Debunker: Debunker: try to break it — violate an assumption, push scale/regime limits, seek counterexample or measurement outside error bars. If it survives only inside a domain, mark limited, not false.
+Sustainer: Sustainer: evidence holding it up — proof/derivation where mathematical, replicated measurement where physical, successful prediction and engineering use in Mathematics.
+Limits: Applies inside its stated domain in Mathematics; outside assumptions (scale, idealization, regime) it must be corrected or replaced.
+
+
+Law of Total Probability [Mathematics] verdict=sustained
+Formula: P(B)=ΣP(B|Aᵢ)P(Aᵢ)
+An event probability sums over a partition of cases.
+Personality: Quinn the Debunker of Law (Debunker, fictional)
+Signature-root: Signature-root version (interpretation/design, NOT a proven replacement): read Law of Total Probability through Seed v1 deterministic grid encoding — encode inputs as Signature cells, apply 'P(B)=ΣP(B|Aᵢ)P(Aᵢ)' as the invariant the cells must preserve, decode and verify by executed test. Deterministic encoding alone does not establish identity, uniqueness, or new physics/math.
+Debunker: Debunker: try to break it — violate an assumption, push scale/regime limits, seek counterexample or measurement outside error bars. If it survives only inside a domain, mark limited, not false.
+Sustainer: Sustainer: evidence holding it up — proof/derivation where mathematical, replicated measurement where physical, successful prediction and engineering use in Mathematics.
+Limits: Applies inside its stated domain in Mathematics; outside assumptions (scale, idealization, regime) it must be corrected or replaced.
+
+
+Markov Property [Mathematics] verdict=sustained
+Formula: P(Xₙ₊₁|X₀..Xₙ)=P(Xₙ₊₁|Xₙ)
+The future depends on the past only through the present state.
+Personality: Rosa the Sustainer of Markov (Sustainer, fictional)
+Signature-root: Signature-root version (interpretation/design, NOT a proven replacement): read Markov Property through Seed v1 deterministic grid encoding — encode inputs as Signature cells, apply 'P(Xₙ₊₁|X₀..Xₙ)=P(Xₙ₊₁|Xₙ)' as the invariant the cells must preserve, decode and verify by executed test. Deterministic encoding alone does not establish identity, uniqueness, or new physics/math.
+Debunker: Debunker: try to break it — violate an assumption, push scale/regime limits, seek counterexample or measurement outside error bars. If it survives only inside a domain, mark limited, not false.
+Sustainer: Sustainer: evidence holding it up — proof/derivation where mathematical, replicated measurement where physical, successful prediction and engineering use in Mathematics.
+Limits: Applies inside its stated domain in Mathematics; outside assumptions (scale, idealization, regime) it must be corrected or replaced.
+
+
+Gödel First Incompleteness Theorem [Mathematics] verdict=sustained
+Formula: consistent+expressive ⇒ undecidable sentence
+Any consistent formal system strong enough for arithmetic contains true statements it cannot prove.
+Personality: Silas the Root-Keeper of Gödel (Root-Keeper, fictional)
+Signature-root: Signature-root version (interpretation/design, NOT a proven replacement): read Gödel First Incompleteness Theorem through Seed v1 deterministic grid encoding — encode inputs as Signature cells, apply 'consistent+expressive ⇒ undecidable sentence' as the invariant the cells must preserve, decode and verify by executed test. Deterministic encoding alone does not establish identity, uniqueness, or new physics/math.
+Debunker: Debunker: try to break it — violate an assumption, push scale/regime limits, seek counterexample or measurement outside error bars. If it survives only inside a domain, mark limited, not false.
+Sustainer: Sustainer: evidence holding it up — proof/derivation where mathematical, replicated measurement where physical, successful prediction and engineering use in Mathematics.
+Limits: Applies inside its stated domain in Mathematics; outside assumptions (scale, idealization, regime) it must be corrected or replaced.
+
+
+Gödel Second Incompleteness Theorem [Mathematics] verdict=sustained
+Formula: Con(T) not provable in T
+Such a system cannot prove its own consistency from inside.
+Personality: Tara the Debunker of Gödel (Debunker, fictional)
+Signature-root: Signature-root version (interpretation/design, NOT a proven replacement): read Gödel Second Incompleteness Theorem through Seed v1 deterministic grid encoding — encode inputs as Signature cells, apply 'Con(T) not provable in T' as the invariant the cells must preserve, decode and verify by executed test. Deterministic encoding alone does not establish identity, uniqueness, or new physics/math.
+Debunker: Debunker: try to break it — violate an assumption, push scale/regime limits, seek counterexample or measurement outside error bars. If it survives only inside a domain, mark limited, not false.
+Sustainer: Sustainer: evidence holding it up — proof/derivation where mathematical, replicated measurement where physical, successful prediction and engineering use in Mathematics.
+Limits: Applies inside its stated domain in Mathematics; outside assumptions (scale, idealization, regime) it must be corrected or replaced.
+
+
+Cantor Diagonal Theorem [Mathematics] verdict=sustained
+Formula: |ℝ|>|ℕ|
+The real numbers cannot be listed; infinities come in sizes.
+Personality: Umar the Sustainer of Cantor (Sustainer, fictional)
+Signature-root: Signature-root version (interpretation/design, NOT a proven replacement): read Cantor Diagonal Theorem through Seed v1 deterministic grid encoding — encode inputs as Signature cells, apply '|ℝ|>|ℕ|' as the invariant the cells must preserve, decode and verify by executed test. Deterministic encoding alone does not establish identity, uniqueness, or new physics/math.
+Debunker: Debunker: try to break it — violate an assumption, push scale/regime limits, seek counterexample or measurement outside error bars. If it survives only inside a domain, mark limited, not false.
+Sustainer: Sustainer: evidence holding it up — proof/derivation where mathematical, replicated measurement where physical, successful prediction and engineering use in Mathematics.
+Limits: Applies inside its stated domain in Mathematics; outside assumptions (scale, idealization, regime) it must be corrected or replaced.
+
+
+Russell Paradox Boundary [Mathematics] verdict=sustained
+Formula: R={x:x∉x}
+Unrestricted set formation leads to contradiction, forcing axiomatic limits.
+Personality: Vera the Root-Keeper of Russell (Root-Keeper, fictional)
+Signature-root: Signature-root version (interpretation/design, NOT a proven replacement): read Russell Paradox Boundary through Seed v1 deterministic grid encoding — encode inputs as Signature cells, apply 'R={x:x∉x}' as the invariant the cells must preserve, decode and verify by executed test. Deterministic encoding alone does not establish identity, uniqueness, or new physics/math.
+Debunker: Debunker: try to break it — violate an assumption, push scale/regime limits, seek counterexample or measurement outside error bars. If it survives only inside a domain, mark limited, not false.
+Sustainer: Sustainer: evidence holding it up — proof/derivation where mathematical, replicated measurement where physical, successful prediction and engineering use in Mathematics.
+Limits: Applies inside its stated domain in Mathematics; outside assumptions (scale, idealization, regime) it must be corrected or replaced.
+
+
+Zorn Lemma [Mathematics] verdict=sustained
+Formula: maximal element exists
+If every chain has an upper bound, a maximal element exists (equivalent to choice).
+Personality: Wren the Debunker of Zorn (Debunker, fictional)
+Signature-root: Signature-root version (interpretation/design, NOT a proven replacement): read Zorn Lemma through Seed v1 deterministic grid encoding — encode inputs as Signature cells, apply 'maximal element exists' as the invariant the cells must preserve, decode and verify by executed test. Deterministic encoding alone does not establish identity, uniqueness, or new physics/math.
+Debunker: Debunker: try to break it — violate an assumption, push scale/regime limits, seek counterexample or measurement outside error bars. If it survives only inside a domain, mark limited, not false.
+Sustainer: Sustainer: evidence holding it up — proof/derivation where mathematical, replicated measurement where physical, successful prediction and engineering use in Mathematics.
+Limits: Applies inside its stated domain in Mathematics; outside assumptions (scale, idealization, regime) it must be corrected or replaced.
+
+
+Bolzano-Weierstrass Theorem [Mathematics] verdict=sustained
+Formula: bounded sequence ⇒ convergent subsequence
+Bounded infinite sequences in finite dimensions have accumulation points.
+Personality: Xan the Sustainer of Bolzano-Weierstrass (Sustainer, fictional)
+Signature-root: Signature-root version (interpretation/design, NOT a proven replacement): read Bolzano-Weierstrass Theorem through Seed v1 deterministic grid encoding — encode inputs as Signature cells, apply 'bounded sequence ⇒ convergent subsequence' as the invariant the cells must preserve, decode and verify by executed test. Deterministic encoding alone does not establish identity, uniqueness, or new physics/math.
+Debunker: Debunker: try to break it — violate an assumption, push scale/regime limits, seek counterexample or measurement outside error bars. If it survives only inside a domain, mark limited, not false.
+Sustainer: Sustainer: evidence holding it up — proof/derivation where mathematical, replicated measurement where physical, successful prediction and engineering use in Mathematics.
+Limits: Applies inside its stated domain in Mathematics; outside assumptions (scale, idealization, regime) it must be corrected or replaced.
+
+
+Intermediate Value Theorem [Mathematics] verdict=sustained
+Formula: f continuous, f(a)<y<f(b) ⇒ ∃c f(c)=y
+Continuous functions take every intermediate value.
+Personality: Yara the Root-Keeper of Intermediate (Root-Keeper, fictional)
+Signature-root: Signature-root version (interpretation/design, NOT a proven replacement): read Intermediate Value Theorem through Seed v1 deterministic grid encoding — encode inputs as Signature cells, apply 'f continuous, f(a)<y<f(b) ⇒ ∃c f(c)=y' as the invariant the cells must preserve, decode and verify by executed test. Deterministic encoding alone does not establish identity, uniqueness, or new physics/math.
+Debunker: Debunker: try to break it — violate an assumption, push scale/regime limits, seek counterexample or measurement outside error bars. If it survives only inside a domain, mark limited, not false.
+Sustainer: Sustainer: evidence holding it up — proof/derivation where mathematical, replicated measurement where physical, successful prediction and engineering use in Mathematics.
+Limits: Applies inside its stated domain in Mathematics; outside assumptions (scale, idealization, regime) it must be corrected or replaced.
+
+
+Mean Value Theorem [Mathematics] verdict=sustained
+Formula: f'(c)=(f(b)−f(a))/(b−a)
+Somewhere the instantaneous rate equals the average rate.
+Personality: Zeno the Debunker of Mean (Debunker, fictional)
+Signature-root: Signature-root version (interpretation/design, NOT a proven replacement): read Mean Value Theorem through Seed v1 deterministic grid encoding — encode inputs as Signature cells, apply 'f'(c)=(f(b)−f(a))/(b−a)' as the invariant the cells must preserve, decode and verify by executed test. Deterministic encoding alone does not establish identity, uniqueness, or new physics/math.
+Debunker: Debunker: try to break it — violate an assumption, push scale/regime limits, seek counterexample or measurement outside error bars. If it survives only inside a domain, mark limited, not false.
+Sustainer: Sustainer: evidence holding it up — proof/derivation where mathematical, replicated measurement where physical, successful prediction and engineering use in Mathematics.
+Limits: Applies inside its stated domain in Mathematics; outside assumptions (scale, idealization, regime) it must be corrected or replaced.
+
+
+Taylor Theorem [Mathematics] verdict=sustained
+Formula: f(x)=Σf⁽ᵏ⁾(a)(x−a)ᵏ/k!+Rₙ
+Smooth functions are approximated by polynomials with controlled remainder.
+Personality: Alma the Sustainer of Taylor (Sustainer, fictional)
+Signature-root: Signature-root version (interpretation/design, NOT a proven replacement): read Taylor Theorem through Seed v1 deterministic grid encoding — encode inputs as Signature cells, apply 'f(x)=Σf⁽ᵏ⁾(a)(x−a)ᵏ/k!+Rₙ' as the invariant the cells must preserve, decode and verify by executed test. Deterministic encoding alone does not establish identity, uniqueness, or new physics/math.
+Debunker: Debunker: try to break it — violate an assumption, push scale/regime limits, seek counterexample or measurement outside error bars. If it survives only inside a domain, mark limited, not false.
+Sustainer: Sustainer: evidence holding it up — proof/derivation where mathematical, replicated measurement where physical, successful prediction and engineering use in Mathematics.
+Limits: Applies inside its stated domain in Mathematics; outside assumptions (scale, idealization, regime) it must be corrected or replaced.
+
+
+Fourier Theorem [Mathematics] verdict=sustained
+Formula: f(x)=a₀/2+Σ(aₙcos nx+bₙsin nx)
+Periodic signals decompose into harmonics.
+Personality: Boris the Root-Keeper of Fourier (Root-Keeper, fictional)
+Signature-root: Signature-root version (interpretation/design, NOT a proven replacement): read Fourier Theorem through Seed v1 deterministic grid encoding — encode inputs as Signature cells, apply 'f(x)=a₀/2+Σ(aₙcos nx+bₙsin nx)' as the invariant the cells must preserve, decode and verify by executed test. Deterministic encoding alone does not establish identity, uniqueness, or new physics/math.
+Debunker: Debunker: try to break it — violate an assumption, push scale/regime limits, seek counterexample or measurement outside error bars. If it survives only inside a domain, mark limited, not false.
+Sustainer: Sustainer: evidence holding it up — proof/derivation where mathematical, replicated measurement where physical, successful prediction and engineering use in Mathematics.
+Limits: Applies inside its stated domain in Mathematics; outside assumptions (scale, idealization, regime) it must be corrected or replaced.
+
+
+Parseval Identity [Mathematics] verdict=sustained
+Formula: Σ|cₙ|²=(1/2π)∫|f|²
+Energy is preserved between signal and frequency domains.
+Personality: Celia the Debunker of Parseval (Debunker, fictional)
+Signature-root: Signature-root version (interpretation/design, NOT a proven replacement): read Parseval Identity through Seed v1 deterministic grid encoding — encode inputs as Signature cells, apply 'Σ|cₙ|²=(1/2π)∫|f|²' as the invariant the cells must preserve, decode and verify by executed test. Deterministic encoding alone does not establish identity, uniqueness, or new physics/math.
+Debunker: Debunker: try to break it — violate an assumption, push scale/regime limits, seek counterexample or measurement outside error bars. If it survives only inside a domain, mark limited, not false.
+Sustainer: Sustainer: evidence holding it up — proof/derivation where mathematical, replicated measurement where physical, successful prediction and engineering use in Mathematics.
+Limits: Applies inside its stated domain in Mathematics; outside assumptions (scale, idealization, regime) it must be corrected or replaced.
+
+
+Green Theorem [Mathematics] verdict=sustained
+Formula: ∮Pdx+Qdy=∬(∂Q/∂x−∂P/∂y)dA
+Boundary circulation equals interior curl flux in the plane.
+Personality: Dante the Sustainer of Green (Sustainer, fictional)
+Signature-root: Signature-root version (interpretation/design, NOT a proven replacement): read Green Theorem through Seed v1 deterministic grid encoding — encode inputs as Signature cells, apply '∮Pdx+Qdy=∬(∂Q/∂x−∂P/∂y)dA' as the invariant the cells must preserve, decode and verify by executed test. Deterministic encoding alone does not establish identity, uniqueness, or new physics/math.
+Debunker: Debunker: try to break it — violate an assumption, push scale/regime limits, seek counterexample or measurement outside error bars. If it survives only inside a domain, mark limited, not false.
+Sustainer: Sustainer: evidence holding it up — proof/derivation where mathematical, replicated measurement where physical, successful prediction and engineering use in Mathematics.
+Limits: Applies inside its stated domain in Mathematics; outside assumptions (scale, idealization, regime) it must be corrected or replaced.
+
+
+Stokes Theorem [Mathematics] verdict=sustained
+Formula: ∮_∂S F·dr=∬_S (∇×F)·dS
+Circulation around a surface boundary equals curl flux through it.
+Personality: Elif the Root-Keeper of Stokes (Root-Keeper, fictional)
+Signature-root: Signature-root version (interpretation/design, NOT a proven replacement): read Stokes Theorem through Seed v1 deterministic grid encoding — encode inputs as Signature cells, apply '∮_∂S F·dr=∬_S (∇×F)·dS' as the invariant the cells must preserve, decode and verify by executed test. Deterministic encoding alone does not establish identity, uniqueness, or new physics/math.
+Debunker: Debunker: try to break it — violate an assumption, push scale/regime limits, seek counterexample or measurement outside error bars. If it survives only inside a domain, mark limited, not false.
+Sustainer: Sustainer: evidence holding it up — proof/derivation where mathematical, replicated measurement where physical, successful prediction and engineering use in Mathematics.
+Limits: Applies inside its stated domain in Mathematics; outside assumptions (scale, idealization, regime) it must be corrected or replaced.
+
+
+Divergence Theorem [Mathematics] verdict=sustained
+Formula: ∯F·dS=∭∇·F dV
+Net outflow through a closed surface equals total interior divergence.
+Personality: Farid the Debunker of Divergence (Debunker, fictional)
+Signature-root: Signature-root version (interpretation/design, NOT a proven replacement): read Divergence Theorem through Seed v1 deterministic grid encoding — encode inputs as Signature cells, apply '∯F·dS=∭∇·F dV' as the invariant the cells must preserve, decode and verify by executed test. Deterministic encoding alone does not establish identity, uniqueness, or new physics/math.
+Debunker: Debunker: try to break it — violate an assumption, push scale/regime limits, seek counterexample or measurement outside error bars. If it survives only inside a domain, mark limited, not false.
+Sustainer: Sustainer: evidence holding it up — proof/derivation where mathematical, replicated measurement where physical, successful prediction and engineering use in Mathematics.
+Limits: Applies inside its stated domain in Mathematics; outside assumptions (scale, idealization, regime) it must be corrected or replaced.
+
+
+Cauchy Integral Theorem [Mathematics] verdict=sustained
+Formula: ∮f(z)dz=0
+Holomorphic functions integrate to zero around closed contours in simply connected domains.
+Personality: Greta the Sustainer of Cauchy (Sustainer, fictional)
+Signature-root: Signature-root version (interpretation/design, NOT a proven replacement): read Cauchy Integral Theorem through Seed v1 deterministic grid encoding — encode inputs as Signature cells, apply '∮f(z)dz=0' as the invariant the cells must preserve, decode and verify by executed test. Deterministic encoding alone does not establish identity, uniqueness, or new physics/math.
+Debunker: Debunker: try to break it — violate an assumption, push scale/regime limits, seek counterexample or measurement outside error bars. If it survives only inside a domain, mark limited, not false.
+Sustainer: Sustainer: evidence holding it up — proof/derivation where mathematical, replicated measurement where physical, successful prediction and engineering use in Mathematics.
+Limits: Applies inside its stated domain in Mathematics; outside assumptions (scale, idealization, regime) it must be corrected or replaced.
+
+
+Residue Theorem [Mathematics] verdict=sustained
+Formula: ∮f=2πiΣRes
+Contour integrals are computed from singular points inside.
+Personality: Hassan the Root-Keeper of Residue (Root-Keeper, fictional)
+Signature-root: Signature-root version (interpretation/design, NOT a proven replacement): read Residue Theorem through Seed v1 deterministic grid encoding — encode inputs as Signature cells, apply '∮f=2πiΣRes' as the invariant the cells must preserve, decode and verify by executed test. Deterministic encoding alone does not establish identity, uniqueness, or new physics/math.
+Debunker: Debunker: try to break it — violate an assumption, push scale/regime limits, seek counterexample or measurement outside error bars. If it survives only inside a domain, mark limited, not false.
+Sustainer: Sustainer: evidence holding it up — proof/derivation where mathematical, replicated measurement where physical, successful prediction and engineering use in Mathematics.
+Limits: Applies inside its stated domain in Mathematics; outside assumptions (scale, idealization, regime) it must be corrected or replaced.
+
+
+Prime Number Theorem [Mathematics] verdict=sustained
+Formula: π(x)~x/ln x
+Primes thin out at a predictable average rate.
+Personality: Isla the Debunker of Prime (Debunker, fictional)
+Signature-root: Signature-root version (interpretation/design, NOT a proven replacement): read Prime Number Theorem through Seed v1 deterministic grid encoding — encode inputs as Signature cells, apply 'π(x)~x/ln x' as the invariant the cells must preserve, decode and verify by executed test. Deterministic encoding alone does not establish identity, uniqueness, or new physics/math.
+Debunker: Debunker: try to break it — violate an assumption, push scale/regime limits, seek counterexample or measurement outside error bars. If it survives only inside a domain, mark limited, not false.
+Sustainer: Sustainer: evidence holding it up — proof/derivation where mathematical, replicated measurement where physical, successful prediction and engineering use in Mathematics.
+Limits: Applies inside its stated domain in Mathematics; outside assumptions (scale, idealization, regime) it must be corrected or replaced.
+
+
+Fermat Little Theorem [Mathematics] verdict=sustained
+Formula: aᵖ≡a (mod p)
+Modulo a prime, raising to the p-th power fixes residues.
+Personality: Joren the Sustainer of Fermat (Sustainer, fictional)
+Signature-root: Signature-root version (interpretation/design, NOT a proven replacement): read Fermat Little Theorem through Seed v1 deterministic grid encoding — encode inputs as Signature cells, apply 'aᵖ≡a (mod p)' as the invariant the cells must preserve, decode and verify by executed test. Deterministic encoding alone does not establish identity, uniqueness, or new physics/math.
+Debunker: Debunker: try to break it — violate an assumption, push scale/regime limits, seek counterexample or measurement outside error bars. If it survives only inside a domain, mark limited, not false.
+Sustainer: Sustainer: evidence holding it up — proof/derivation where mathematical, replicated measurement where physical, successful prediction and engineering use in Mathematics.
+Limits: Applies inside its stated domain in Mathematics; outside assumptions (scale, idealization, regime) it must be corrected or replaced.
+
+
+Quadratic Reciprocity [Mathematics] verdict=sustained
+Formula: (p/q)(q/p)=(−1)^((p−1)(q−1)/4)
+Solvability of quadratic congruences is reciprocal between odd primes.
+Personality: Katya the Root-Keeper of Quadratic (Root-Keeper, fictional)
+Signature-root: Signature-root version (interpretation/design, NOT a proven replacement): read Quadratic Reciprocity through Seed v1 deterministic grid encoding — encode inputs as Signature cells, apply '(p/q)(q/p)=(−1)^((p−1)(q−1)/4)' as the invariant the cells must preserve, decode and verify by executed test. Deterministic encoding alone does not establish identity, uniqueness, or new physics/math.
+Debunker: Debunker: try to break it — violate an assumption, push scale/regime limits, seek counterexample or measurement outside error bars. If it survives only inside a domain, mark limited, not false.
+Sustainer: Sustainer: evidence holding it up — proof/derivation where mathematical, replicated measurement where physical, successful prediction and engineering use in Mathematics.
+Limits: Applies inside its stated domain in Mathematics; outside assumptions (scale, idealization, regime) it must be corrected or replaced.
+
+
+Newton First Law [Physics] verdict=sustained
+Formula: ΣF=0 ⇒ v constant
+Objects keep their velocity unless a net force acts.
+Personality: Lars the Debunker of Newton (Debunker, fictional)
+Signature-root: Signature-root version (interpretation/design, NOT a proven replacement): read Newton First Law through Seed v1 deterministic grid encoding — encode inputs as Signature cells, apply 'ΣF=0 ⇒ v constant' as the invariant the cells must preserve, decode and verify by executed test. Deterministic encoding alone does not establish identity, uniqueness, or new physics/math.
+Debunker: Debunker: try to break it — violate an assumption, push scale/regime limits, seek counterexample or measurement outside error bars. If it survives only inside a domain, mark limited, not false.
+Sustainer: Sustainer: evidence holding it up — proof/derivation where mathematical, replicated measurement where physical, successful prediction and engineering use in Physics.
+Limits: Applies inside its stated domain in Physics; outside assumptions (scale, idealization, regime) it must be corrected or replaced.
+
+
+Newton Second Law [Physics] verdict=sustained
+Formula: F=ma
+Net force equals mass times acceleration.
+Personality: Mina the Sustainer of Newton (Sustainer, fictional)
+Signature-root: Signature-root version (interpretation/design, NOT a proven replacement): read Newton Second Law through Seed v1 deterministic grid encoding — encode inputs as Signature cells, apply 'F=ma' as the invariant the cells must preserve, decode and verify by executed test. Deterministic encoding alone does not establish identity, uniqueness, or new physics/math.
+Debunker: Debunker: try to break it — violate an assumption, push scale/regime limits, seek counterexample or measurement outside error bars. If it survives only inside a domain, mark limited, not false.
+Sustainer: Sustainer: evidence holding it up — proof/derivation where mathematical, replicated measurement where physical, successful prediction and engineering use in Physics.
+Limits: Applies inside its stated domain in Physics; outside assumptions (scale, idealization, regime) it must be corrected or replaced.
+
+
+Newton Third Law [Physics] verdict=sustained
+Formula: F₁₂=−F₂₁
+Forces come in equal opposite pairs.
+Personality: Noah the Root-Keeper of Newton (Root-Keeper, fictional)
+Signature-root: Signature-root version (interpretation/design, NOT a proven replacement): read Newton Third Law through Seed v1 deterministic grid encoding — encode inputs as Signature cells, apply 'F₁₂=−F₂₁' as the invariant the cells must preserve, decode and verify by executed test. Deterministic encoding alone does not establish identity, uniqueness, or new physics/math.
+Debunker: Debunker: try to break it — violate an assumption, push scale/regime limits, seek counterexample or measurement outside error bars. If it survives only inside a domain, mark limited, not false.
+Sustainer: Sustainer: evidence holding it up — proof/derivation where mathematical, replicated measurement where physical, successful prediction and engineering use in Physics.
+Limits: Applies inside its stated domain in Physics; outside assumptions (scale, idealization, regime) it must be corrected or replaced.
+
+
+Newton Law of Gravitation [Physics] verdict=sustained
+Formula: F=Gm₁m₂/r²
+Masses attract with inverse-square force.
+Personality: Odin the Debunker of Newton (Debunker, fictional)
+Signature-root: Signature-root version (interpretation/design, NOT a proven replacement): read Newton Law of Gravitation through Seed v1 deterministic grid encoding — encode inputs as Signature cells, apply 'F=Gm₁m₂/r²' as the invariant the cells must preserve, decode and verify by executed test. Deterministic encoding alone does not establish identity, uniqueness, or new physics/math.
+Debunker: Debunker: try to break it — violate an assumption, push scale/regime limits, seek counterexample or measurement outside error bars. If it survives only inside a domain, mark limited, not false.
+Sustainer: Sustainer: evidence holding it up — proof/derivation where mathematical, replicated measurement where physical, successful prediction and engineering use in Physics.
+Limits: Applies inside its stated domain in Physics; outside assumptions (scale, idealization, regime) it must be corrected or replaced.
+
+
+Conservation of Energy [Physics] verdict=sustained
+Formula: ΔE_total=0
+Energy changes form but total isolated energy is constant.
+Personality: Priya the Sustainer of Conservation (Sustainer, fictional)
+Signature-root: Signature-root version (interpretation/design, NOT a proven replacement): read Conservation of Energy through Seed v1 deterministic grid encoding — encode inputs as Signature cells, apply 'ΔE_total=0' as the invariant the cells must preserve, decode and verify by executed test. Deterministic encoding alone does not establish identity, uniqueness, or new physics/math.
+Debunker: Debunker: try to break it — violate an assumption, push scale/regime limits, seek counterexample or measurement outside error bars. If it survives only inside a domain, mark limited, not false.
+Sustainer: Sustainer: evidence holding it up — proof/derivation where mathematical, replicated measurement where physical, successful prediction and engineering use in Physics.
+Limits: Applies inside its stated domain in Physics; outside assumptions (scale, idealization, regime) it must be corrected or replaced.
+
+
+Conservation of Momentum [Physics] verdict=sustained
+Formula: Σp=constant
+Total momentum of an isolated system is constant.
+Personality: Rune the Root-Keeper of Conservation (Root-Keeper, fictional)
+Signature-root: Signature-root version (interpretation/design, NOT a proven replacement): read Conservation of Momentum through Seed v1 deterministic grid encoding — encode inputs as Signature cells, apply 'Σp=constant' as the invariant the cells must preserve, decode and verify by executed test. Deterministic encoding alone does not establish identity, uniqueness, or new physics/math.
+Debunker: Debunker: try to break it — violate an assumption, push scale/regime limits, seek counterexample or measurement outside error bars. If it survives only inside a domain, mark limited, not false.
+Sustainer: Sustainer: evidence holding it up — proof/derivation where mathematical, replicated measurement where physical, successful prediction and engineering use in Physics.
+Limits: Applies inside its stated domain in Physics; outside assumptions (scale, idealization, regime) it must be corrected or replaced.
+
+
+Conservation of Angular Momentum [Physics] verdict=sustained
+Formula: L=Iω=constant
+Rotational momentum is conserved without external torque.
+Personality: Sana the Debunker of Conservation (Debunker, fictional)
+Signature-root: Signature-root version (interpretation/design, NOT a proven replacement): read Conservation of Angular Momentum through Seed v1 deterministic grid encoding — encode inputs as Signature cells, apply 'L=Iω=constant' as the invariant the cells must preserve, decode and verify by executed test. Deterministic encoding alone does not establish identity, uniqueness, or new physics/math.
+Debunker: Debunker: try to break it — violate an assumption, push scale/regime limits, seek counterexample or measurement outside error bars. If it survives only inside a domain, mark limited, not false.
+Sustainer: Sustainer: evidence holding it up — proof/derivation where mathematical, replicated measurement where physical, successful prediction and engineering use in Physics.
+Limits: Applies inside its stated domain in Physics; outside assumptions (scale, idealization, regime) it must be corrected or replaced.
+
+
+First Law of Thermodynamics [Physics] verdict=sustained
+Formula: ΔU=Q−W
+Internal energy change equals heat in minus work out.
+Personality: Theo the Sustainer of First (Sustainer, fictional)
+Signature-root: Signature-root version (interpretation/design, NOT a proven replacement): read First Law of Thermodynamics through Seed v1 deterministic grid encoding — encode inputs as Signature cells, apply 'ΔU=Q−W' as the invariant the cells must preserve, decode and verify by executed test. Deterministic encoding alone does not establish identity, uniqueness, or new physics/math.
+Debunker: Debunker: try to break it — violate an assumption, push scale/regime limits, seek counterexample or measurement outside error bars. If it survives only inside a domain, mark limited, not false.
+Sustainer: Sustainer: evidence holding it up — proof/derivation where mathematical, replicated measurement where physical, successful prediction and engineering use in Physics.
+Limits: Applies inside its stated domain in Physics; outside assumptions (scale, idealization, regime) it must be corrected or replaced.
+
+
+Second Law of Thermodynamics [Physics] verdict=sustained
+Formula: ΔS_universe≥0
+Total entropy of an isolated system never decreases.
+Personality: Uma the Root-Keeper of Second (Root-Keeper, fictional)
+Signature-root: Signature-root version (interpretation/design, NOT a proven replacement): read Second Law of Thermodynamics through Seed v1 deterministic grid encoding — encode inputs as Signature cells, apply 'ΔS_universe≥0' as the invariant the cells must preserve, decode and verify by executed test. Deterministic encoding alone does not establish identity, uniqueness, or new physics/math.
+Debunker: Debunker: try to break it — violate an assumption, push scale/regime limits, seek counterexample or measurement outside error bars. If it survives only inside a domain, mark limited, not false.
+Sustainer: Sustainer: evidence holding it up — proof/derivation where mathematical, replicated measurement where physical, successful prediction and engineering use in Physics.
+Limits: Applies inside its stated domain in Physics; outside assumptions (scale, idealization, regime) it must be corrected or replaced.
+
+
+Third Law of Thermodynamics [Physics] verdict=sustained
+Formula: S→S₀ as T→0
+Entropy approaches a constant minimum near absolute zero.
+Personality: Vito the Debunker of Third (Debunker, fictional)
+Signature-root: Signature-root version (interpretation/design, NOT a proven replacement): read Third Law of Thermodynamics through Seed v1 deterministic grid encoding — encode inputs as Signature cells, apply 'S→S₀ as T→0' as the invariant the cells must preserve, decode and verify by executed test. Deterministic encoding alone does not establish identity, uniqueness, or new physics/math.
+Debunker: Debunker: try to break it — violate an assumption, push scale/regime limits, seek counterexample or measurement outside error bars. If it survives only inside a domain, mark limited, not false.
+Sustainer: Sustainer: evidence holding it up — proof/derivation where mathematical, replicated measurement where physical, successful prediction and engineering use in Physics.
+Limits: Applies inside its stated domain in Physics; outside assumptions (scale, idealization, regime) it must be corrected or replaced.
+
+
+Zeroth Law of Thermodynamics [Physics] verdict=sustained
+Formula: A~B, B~C ⇒ A~C
+Thermal equilibrium is transitive, defining temperature.
+Personality: Willa the Sustainer of Zeroth (Sustainer, fictional)
+Signature-root: Signature-root version (interpretation/design, NOT a proven replacement): read Zeroth Law of Thermodynamics through Seed v1 deterministic grid encoding — encode inputs as Signature cells, apply 'A~B, B~C ⇒ A~C' as the invariant the cells must preserve, decode and verify by executed test. Deterministic encoding alone does not establish identity, uniqueness, or new physics/math.
+Debunker: Debunker: try to break it — violate an assumption, push scale/regime limits, seek counterexample or measurement outside error bars. If it survives only inside a domain, mark limited, not false.
+Sustainer: Sustainer: evidence holding it up — proof/derivation where mathematical, replicated measurement where physical, successful prediction and engineering use in Physics.
+Limits: Applies inside its stated domain in Physics; outside assumptions (scale, idealization, regime) it must be corrected or replaced.
+
+
+Ideal Gas Law [Physics] verdict=sustained
+Formula: PV=nRT
+Pressure, volume, amount and temperature of an ideal gas are linked.
+Personality: Ximena the Root-Keeper of Ideal (Root-Keeper, fictional)
+Signature-root: Signature-root version (interpretation/design, NOT a proven replacement): read Ideal Gas Law through Seed v1 deterministic grid encoding — encode inputs as Signature cells, apply 'PV=nRT' as the invariant the cells must preserve, decode and verify by executed test. Deterministic encoding alone does not establish identity, uniqueness, or new physics/math.
+Debunker: Debunker: try to break it — violate an assumption, push scale/regime limits, seek counterexample or measurement outside error bars. If it survives only inside a domain, mark limited, not false.
+Sustainer: Sustainer: evidence holding it up — proof/derivation where mathematical, replicated measurement where physical, successful prediction and engineering use in Physics.
+Limits: Applies inside its stated domain in Physics; outside assumptions (scale, idealization, regime) it must be corrected or replaced.
+
+
+Coulomb Law [Physics] verdict=sustained
+Formula: F=kq₁q₂/r²
+Electric charges exert inverse-square force.
+Personality: Yusuf the Debunker of Coulomb (Debunker, fictional)
+Signature-root: Signature-root version (interpretation/design, NOT a proven replacement): read Coulomb Law through Seed v1 deterministic grid encoding — encode inputs as Signature cells, apply 'F=kq₁q₂/r²' as the invariant the cells must preserve, decode and verify by executed test. Deterministic encoding alone does not establish identity, uniqueness, or new physics/math.
+Debunker: Debunker: try to break it — violate an assumption, push scale/regime limits, seek counterexample or measurement outside error bars. If it survives only inside a domain, mark limited, not false.
+Sustainer: Sustainer: evidence holding it up — proof/derivation where mathematical, replicated measurement where physical, successful prediction and engineering use in Physics.
+Limits: Applies inside its stated domain in Physics; outside assumptions (scale, idealization, regime) it must be corrected or replaced.
+
+
+Gauss Law [Physics] verdict=sustained
+Formula: ∯E·dA=Q_enc/ε₀
+Electric flux through a closed surface counts enclosed charge.
+Personality: Zara the Sustainer of Gauss (Sustainer, fictional)
+Signature-root: Signature-root version (interpretation/design, NOT a proven replacement): read Gauss Law through Seed v1 deterministic grid encoding — encode inputs as Signature cells, apply '∯E·dA=Q_enc/ε₀' as the invariant the cells must preserve, decode and verify by executed test. Deterministic encoding alone does not establish identity, uniqueness, or new physics/math.
+Debunker: Debunker: try to break it — violate an assumption, push scale/regime limits, seek counterexample or measurement outside error bars. If it survives only inside a domain, mark limited, not false.
+Sustainer: Sustainer: evidence holding it up — proof/derivation where mathematical, replicated measurement where physical, successful prediction and engineering use in Physics.
+Limits: Applies inside its stated domain in Physics; outside assumptions (scale, idealization, regime) it must be corrected or replaced.
+
+
+Ampère Law [Physics] verdict=sustained
+Formula: ∮B·dl=μ₀I_enc
+Magnetic circulation counts enclosed current (with Maxwell correction).
+Personality: Amos the Root-Keeper of Ampère (Root-Keeper, fictional)
+Signature-root: Signature-root version (interpretation/design, NOT a proven replacement): read Ampère Law through Seed v1 deterministic grid encoding — encode inputs as Signature cells, apply '∮B·dl=μ₀I_enc' as the invariant the cells must preserve, decode and verify by executed test. Deterministic encoding alone does not establish identity, uniqueness, or new physics/math.
+Debunker: Debunker: try to break it — violate an assumption, push scale/regime limits, seek counterexample or measurement outside error bars. If it survives only inside a domain, mark limited, not false.
+Sustainer: Sustainer: evidence holding it up — proof/derivation where mathematical, replicated measurement where physical, successful prediction and engineering use in Physics.
+Limits: Applies inside its stated domain in Physics; outside assumptions (scale, idealization, regime) it must be corrected or replaced.
+
+
+Faraday Law of Induction [Physics] verdict=sustained
+Formula: ε=−dΦ_B/dt
+Changing magnetic flux induces electromotive force.
+Personality: Bea the Debunker of Faraday (Debunker, fictional)
+Signature-root: Signature-root version (interpretation/design, NOT a proven replacement): read Faraday Law of Induction through Seed v1 deterministic grid encoding — encode inputs as Signature cells, apply 'ε=−dΦ_B/dt' as the invariant the cells must preserve, decode and verify by executed test. Deterministic encoding alone does not establish identity, uniqueness, or new physics/math.
+Debunker: Debunker: try to break it — violate an assumption, push scale/regime limits, seek counterexample or measurement outside error bars. If it survives only inside a domain, mark limited, not false.
+Sustainer: Sustainer: evidence holding it up — proof/derivation where mathematical, replicated measurement where physical, successful prediction and engineering use in Physics.
+Limits: Applies inside its stated domain in Physics; outside assumptions (scale, idealization, regime) it must be corrected or replaced.
+
+
+Maxwell Equations [Physics] verdict=sustained
+Formula: ∇·E=ρ/ε₀, ∇×E=−∂B/∂t, …
+Four equations unify electricity, magnetism and light.
+Personality: Cyrus the Sustainer of Maxwell (Sustainer, fictional)
+Signature-root: Signature-root version (interpretation/design, NOT a proven replacement): read Maxwell Equations through Seed v1 deterministic grid encoding — encode inputs as Signature cells, apply '∇·E=ρ/ε₀, ∇×E=−∂B/∂t, …' as the invariant the cells must preserve, decode and verify by executed test. Deterministic encoding alone does not establish identity, uniqueness, or new physics/math.
+Debunker: Debunker: try to break it — violate an assumption, push scale/regime limits, seek counterexample or measurement outside error bars. If it survives only inside a domain, mark limited, not false.
+Sustainer: Sustainer: evidence holding it up — proof/derivation where mathematical, replicated measurement where physical, successful prediction and engineering use in Physics.
+Limits: Applies inside its stated domain in Physics; outside assumptions (scale, idealization, regime) it must be corrected or replaced.
+
+
+Ohm Law [Physics] verdict=sustained
+Formula: V=IR
+Voltage across a resistor equals current times resistance.
+Personality: Dina the Root-Keeper of Ohm (Root-Keeper, fictional)
+Signature-root: Signature-root version (interpretation/design, NOT a proven replacement): read Ohm Law through Seed v1 deterministic grid encoding — encode inputs as Signature cells, apply 'V=IR' as the invariant the cells must preserve, decode and verify by executed test. Deterministic encoding alone does not establish identity, uniqueness, or new physics/math.
+Debunker: Debunker: try to break it — violate an assumption, push scale/regime limits, seek counterexample or measurement outside error bars. If it survives only inside a domain, mark limited, not false.
+Sustainer: Sustainer: evidence holding it up — proof/derivation where mathematical, replicated measurement where physical, successful prediction and engineering use in Physics.
+Limits: Applies inside its stated domain in Physics; outside assumptions (scale, idealization, regime) it must be corrected or replaced.
+
+
+Kirchhoff Current Law [Physics] verdict=sustained
+Formula: ΣI_in=ΣI_out
+Charge does not pile up at a circuit node.
+Personality: Elias the Debunker of Kirchhoff (Debunker, fictional)
+Signature-root: Signature-root version (interpretation/design, NOT a proven replacement): read Kirchhoff Current Law through Seed v1 deterministic grid encoding — encode inputs as Signature cells, apply 'ΣI_in=ΣI_out' as the invariant the cells must preserve, decode and verify by executed test. Deterministic encoding alone does not establish identity, uniqueness, or new physics/math.
+Debunker: Debunker: try to break it — violate an assumption, push scale/regime limits, seek counterexample or measurement outside error bars. If it survives only inside a domain, mark limited, not false.
+Sustainer: Sustainer: evidence holding it up — proof/derivation where mathematical, replicated measurement where physical, successful prediction and engineering use in Physics.
+Limits: Applies inside its stated domain in Physics; outside assumptions (scale, idealization, regime) it must be corrected or replaced.
+
+
+Kirchhoff Voltage Law [Physics] verdict=sustained
+Formula: ΣV_loop=0
+Voltages around a closed loop sum to zero.
+Personality: Freya the Sustainer of Kirchhoff (Sustainer, fictional)
+Signature-root: Signature-root version (interpretation/design, NOT a proven replacement): read Kirchhoff Voltage Law through Seed v1 deterministic grid encoding — encode inputs as Signature cells, apply 'ΣV_loop=0' as the invariant the cells must preserve, decode and verify by executed test. Deterministic encoding alone does not establish identity, uniqueness, or new physics/math.
+Debunker: Debunker: try to break it — violate an assumption, push scale/regime limits, seek counterexample or measurement outside error bars. If it survives only inside a domain, mark limited, not false.
+Sustainer: Sustainer: evidence holding it up — proof/derivation where mathematical, replicated measurement where physical, successful prediction and engineering use in Physics.
+Limits: Applies inside its stated domain in Physics; outside assumptions (scale, idealization, regime) it must be corrected or replaced.
+
+
+Hooke Law [Physics] verdict=sustained
+Formula: F=−kx
+Spring restoring force is proportional to displacement.
+Personality: Gideon the Root-Keeper of Hooke (Root-Keeper, fictional)
+Signature-root: Signature-root version (interpretation/design, NOT a proven replacement): read Hooke Law through Seed v1 deterministic grid encoding — encode inputs as Signature cells, apply 'F=−kx' as the invariant the cells must preserve, decode and verify by executed test. Deterministic encoding alone does not establish identity, uniqueness, or new physics/math.
+Debunker: Debunker: try to break it — violate an assumption, push scale/regime limits, seek counterexample or measurement outside error bars. If it survives only inside a domain, mark limited, not false.
+Sustainer: Sustainer: evidence holding it up — proof/derivation where mathematical, replicated measurement where physical, successful prediction and engineering use in Physics.
+Limits: Applies inside its stated domain in Physics; outside assumptions (scale, idealization, regime) it must be corrected or replaced.
+
+
+Snell Law [Physics] verdict=sustained
+Formula: n₁sinθ₁=n₂sinθ₂
+Light bends at interfaces by refractive index ratio.
+Personality: Hana the Debunker of Snell (Debunker, fictional)
+Signature-root: Signature-root version (interpretation/design, NOT a proven replacement): read Snell Law through Seed v1 deterministic grid encoding — encode inputs as Signature cells, apply 'n₁sinθ₁=n₂sinθ₂' as the invariant the cells must preserve, decode and verify by executed test. Deterministic encoding alone does not establish identity, uniqueness, or new physics/math.
+Debunker: Debunker: try to break it — violate an assumption, push scale/regime limits, seek counterexample or measurement outside error bars. If it survives only inside a domain, mark limited, not false.
+Sustainer: Sustainer: evidence holding it up — proof/derivation where mathematical, replicated measurement where physical, successful prediction and engineering use in Physics.
+Limits: Applies inside its stated domain in Physics; outside assumptions (scale, idealization, regime) it must be corrected or replaced.
+
+
+Planck Law [Physics] verdict=sustained
+Formula: B_ν(T)=2hν³/c²·1/(e^(hν/kT)−1)
+Blackbody radiation spectrum is quantized.
+Personality: Ivan the Sustainer of Planck (Sustainer, fictional)
+Signature-root: Signature-root version (interpretation/design, NOT a proven replacement): read Planck Law through Seed v1 deterministic grid encoding — encode inputs as Signature cells, apply 'B_ν(T)=2hν³/c²·1/(e^(hν/kT)−1)' as the invariant the cells must preserve, decode and verify by executed test. Deterministic encoding alone does not establish identity, uniqueness, or new physics/math.
+Debunker: Debunker: try to break it — violate an assumption, push scale/regime limits, seek counterexample or measurement outside error bars. If it survives only inside a domain, mark limited, not false.
+Sustainer: Sustainer: evidence holding it up — proof/derivation where mathematical, replicated measurement where physical, successful prediction and engineering use in Physics.
+Limits: Applies inside its stated domain in Physics; outside assumptions (scale, idealization, regime) it must be corrected or replaced.
+
+
+Photoelectric Law [Physics] verdict=sustained
+Formula: K_max=hf−φ
+Electrons eject only above a threshold frequency.
+Personality: Jade the Root-Keeper of Photoelectric (Root-Keeper, fictional)
+Signature-root: Signature-root version (interpretation/design, NOT a proven replacement): read Photoelectric Law through Seed v1 deterministic grid encoding — encode inputs as Signature cells, apply 'K_max=hf−φ' as the invariant the cells must preserve, decode and verify by executed test. Deterministic encoding alone does not establish identity, uniqueness, or new physics/math.
+Debunker: Debunker: try to break it — violate an assumption, push scale/regime limits, seek counterexample or measurement outside error bars. If it survives only inside a domain, mark limited, not false.
+Sustainer: Sustainer: evidence holding it up — proof/derivation where mathematical, replicated measurement where physical, successful prediction and engineering use in Physics.
+Limits: Applies inside its stated domain in Physics; outside assumptions (scale, idealization, regime) it must be corrected or replaced.
+
+
+Heisenberg Uncertainty Principle [Physics] verdict=limited
+Formula: ΔxΔp≥ħ/2
+Position and momentum cannot both be arbitrarily sharp.
+Personality: Kofi the Debunker of Heisenberg (Debunker, fictional)
+Signature-root: Signature-root version (interpretation/design, NOT a proven replacement): read Heisenberg Uncertainty Principle through Seed v1 deterministic grid encoding — encode inputs as Signature cells, apply 'ΔxΔp≥ħ/2' as the invariant the cells must preserve, decode and verify by executed test. Deterministic encoding alone does not establish identity, uniqueness, or new physics/math.
+Debunker: Debunker: try to break it — violate an assumption, push scale/regime limits, seek counterexample or measurement outside error bars. If it survives only inside a domain, mark limited, not false.
+Sustainer: Sustainer: evidence holding it up — proof/derivation where mathematical, replicated measurement where physical, successful prediction and engineering use in Physics.
+Limits: Applies inside its stated domain in Physics; outside assumptions (scale, idealization, regime) it must be corrected or replaced.
+
+
+Pauli Exclusion Principle [Physics] verdict=limited
+Formula: no two fermions share a state
+Identical fermions cannot occupy the same quantum state.
+Personality: Lina the Sustainer of Pauli (Sustainer, fictional)
+Signature-root: Signature-root version (interpretation/design, NOT a proven replacement): read Pauli Exclusion Principle through Seed v1 deterministic grid encoding — encode inputs as Signature cells, apply 'no two fermions share a state' as the invariant the cells must preserve, decode and verify by executed test. Deterministic encoding alone does not establish identity, uniqueness, or new physics/math.
+Debunker: Debunker: try to break it — violate an assumption, push scale/regime limits, seek counterexample or measurement outside error bars. If it survives only inside a domain, mark limited, not false.
+Sustainer: Sustainer: evidence holding it up — proof/derivation where mathematical, replicated measurement where physical, successful prediction and engineering use in Physics.
+Limits: Applies inside its stated domain in Physics; outside assumptions (scale, idealization, regime) it must be corrected or replaced.
+
+
+Born Rule [Physics] verdict=limited
+Formula: P=|ψ|²
+Quantum probability is squared amplitude.
+Personality: Mateo the Root-Keeper of Born (Root-Keeper, fictional)
+Signature-root: Signature-root version (interpretation/design, NOT a proven replacement): read Born Rule through Seed v1 deterministic grid encoding — encode inputs as Signature cells, apply 'P=|ψ|²' as the invariant the cells must preserve, decode and verify by executed test. Deterministic encoding alone does not establish identity, uniqueness, or new physics/math.
+Debunker: Debunker: try to break it — violate an assumption, push scale/regime limits, seek counterexample or measurement outside error bars. If it survives only inside a domain, mark limited, not false.
+Sustainer: Sustainer: evidence holding it up — proof/derivation where mathematical, replicated measurement where physical, successful prediction and engineering use in Physics.
+Limits: Applies inside its stated domain in Physics; outside assumptions (scale, idealization, regime) it must be corrected or replaced.
+
+
+Schrödinger Equation [Physics] verdict=sustained
+Formula: iħ∂ψ/∂t=Ĥψ
+Quantum states evolve by the Hamiltonian.
+Personality: Nadia the Debunker of Schrödinger (Debunker, fictional)
+Signature-root: Signature-root version (interpretation/design, NOT a proven replacement): read Schrödinger Equation through Seed v1 deterministic grid encoding — encode inputs as Signature cells, apply 'iħ∂ψ/∂t=Ĥψ' as the invariant the cells must preserve, decode and verify by executed test. Deterministic encoding alone does not establish identity, uniqueness, or new physics/math.
+Debunker: Debunker: try to break it — violate an assumption, push scale/regime limits, seek counterexample or measurement outside error bars. If it survives only inside a domain, mark limited, not false.
+Sustainer: Sustainer: evidence holding it up — proof/derivation where mathematical, replicated measurement where physical, successful prediction and engineering use in Physics.
+Limits: Applies inside its stated domain in Physics; outside assumptions (scale, idealization, regime) it must be corrected or replaced.
+
+
+Special Relativity Postulates [Physics] verdict=sustained
+Formula: c invariant; laws inertial-invariant
+Light speed is constant and physics is frame-independent for inertial observers.
+Personality: Omar the Sustainer of Special (Sustainer, fictional)
+Signature-root: Signature-root version (interpretation/design, NOT a proven replacement): read Special Relativity Postulates through Seed v1 deterministic grid encoding — encode inputs as Signature cells, apply 'c invariant; laws inertial-invariant' as the invariant the cells must preserve, decode and verify by executed test. Deterministic encoding alone does not establish identity, uniqueness, or new physics/math.
+Debunker: Debunker: try to break it — violate an assumption, push scale/regime limits, seek counterexample or measurement outside error bars. If it survives only inside a domain, mark limited, not false.
+Sustainer: Sustainer: evidence holding it up — proof/derivation where mathematical, replicated measurement where physical, successful prediction and engineering use in Physics.
+Limits: Applies inside its stated domain in Physics; outside assumptions (scale, idealization, regime) it must be corrected or replaced.
+
+
+Mass-Energy Equivalence [Physics] verdict=sustained
+Formula: E=mc²
+Mass is a form of energy.
+Personality: Pia the Root-Keeper of Mass-Energy (Root-Keeper, fictional)
+Signature-root: Signature-root version (interpretation/design, NOT a proven replacement): read Mass-Energy Equivalence through Seed v1 deterministic grid encoding — encode inputs as Signature cells, apply 'E=mc²' as the invariant the cells must preserve, decode and verify by executed test. Deterministic encoding alone does not establish identity, uniqueness, or new physics/math.
+Debunker: Debunker: try to break it — violate an assumption, push scale/regime limits, seek counterexample or measurement outside error bars. If it survives only inside a domain, mark limited, not false.
+Sustainer: Sustainer: evidence holding it up — proof/derivation where mathematical, replicated measurement where physical, successful prediction and engineering use in Physics.
+Limits: Applies inside its stated domain in Physics; outside assumptions (scale, idealization, regime) it must be corrected or replaced.
+
+
+General Relativity Field Equations [Physics] verdict=sustained
+Formula: G_μν+Λg_μν=8πG/c⁴ T_μν
+Spacetime curvature responds to energy-momentum.
+Personality: Rafi the Debunker of General (Debunker, fictional)
+Signature-root: Signature-root version (interpretation/design, NOT a proven replacement): read General Relativity Field Equations through Seed v1 deterministic grid encoding — encode inputs as Signature cells, apply 'G_μν+Λg_μν=8πG/c⁴ T_μν' as the invariant the cells must preserve, decode and verify by executed test. Deterministic encoding alone does not establish identity, uniqueness, or new physics/math.
+Debunker: Debunker: try to break it — violate an assumption, push scale/regime limits, seek counterexample or measurement outside error bars. If it survives only inside a domain, mark limited, not false.
+Sustainer: Sustainer: evidence holding it up — proof/derivation where mathematical, replicated measurement where physical, successful prediction and engineering use in Physics.
+Limits: Applies inside its stated domain in Physics; outside assumptions (scale, idealization, regime) it must be corrected or replaced.
+
+
+Noether Theorem [Physics] verdict=sustained
+Formula: symmetry ⇔ conserved quantity
+Every continuous symmetry yields a conservation law.
+Personality: Selin the Sustainer of Noether (Sustainer, fictional)
+Signature-root: Signature-root version (interpretation/design, NOT a proven replacement): read Noether Theorem through Seed v1 deterministic grid encoding — encode inputs as Signature cells, apply 'symmetry ⇔ conserved quantity' as the invariant the cells must preserve, decode and verify by executed test. Deterministic encoding alone does not establish identity, uniqueness, or new physics/math.
+Debunker: Debunker: try to break it — violate an assumption, push scale/regime limits, seek counterexample or measurement outside error bars. If it survives only inside a domain, mark limited, not false.
+Sustainer: Sustainer: evidence holding it up — proof/derivation where mathematical, replicated measurement where physical, successful prediction and engineering use in Physics.
+Limits: Applies inside its stated domain in Physics; outside assumptions (scale, idealization, regime) it must be corrected or replaced.
+
+
+Stefan-Boltzmann Law [Physics] verdict=sustained
+Formula: P=σAT⁴
+Radiated power grows with fourth power of temperature.
+Personality: Tomas the Root-Keeper of Stefan-Boltzmann (Root-Keeper, fictional)
+Signature-root: Signature-root version (interpretation/design, NOT a proven replacement): read Stefan-Boltzmann Law through Seed v1 deterministic grid encoding — encode inputs as Signature cells, apply 'P=σAT⁴' as the invariant the cells must preserve, decode and verify by executed test. Deterministic encoding alone does not establish identity, uniqueness, or new physics/math.
+Debunker: Debunker: try to break it — violate an assumption, push scale/regime limits, seek counterexample or measurement outside error bars. If it survives only inside a domain, mark limited, not false.
+Sustainer: Sustainer: evidence holding it up — proof/derivation where mathematical, replicated measurement where physical, successful prediction and engineering use in Physics.
+Limits: Applies inside its stated domain in Physics; outside assumptions (scale, idealization, regime) it must be corrected or replaced.
+
+
+Wien Displacement Law [Physics] verdict=sustained
+Formula: λ_max T=b
+Hotter blackbodies peak at shorter wavelengths.
+Personality: Una the Debunker of Wien (Debunker, fictional)
+Signature-root: Signature-root version (interpretation/design, NOT a proven replacement): read Wien Displacement Law through Seed v1 deterministic grid encoding — encode inputs as Signature cells, apply 'λ_max T=b' as the invariant the cells must preserve, decode and verify by executed test. Deterministic encoding alone does not establish identity, uniqueness, or new physics/math.
+Debunker: Debunker: try to break it — violate an assumption, push scale/regime limits, seek counterexample or measurement outside error bars. If it survives only inside a domain, mark limited, not false.
+Sustainer: Sustainer: evidence holding it up — proof/derivation where mathematical, replicated measurement where physical, successful prediction and engineering use in Physics.
+Limits: Applies inside its stated domain in Physics; outside assumptions (scale, idealization, regime) it must be corrected or replaced.
+
+
+Bernoulli Principle [Physics] verdict=limited
+Formula: p+½ρv²+ρgh=constant
+Faster flow along a streamline means lower pressure.
+Personality: Viktor the Sustainer of Bernoulli (Sustainer, fictional)
+Signature-root: Signature-root version (interpretation/design, NOT a proven replacement): read Bernoulli Principle through Seed v1 deterministic grid encoding — encode inputs as Signature cells, apply 'p+½ρv²+ρgh=constant' as the invariant the cells must preserve, decode and verify by executed test. Deterministic encoding alone does not establish identity, uniqueness, or new physics/math.
+Debunker: Debunker: try to break it — violate an assumption, push scale/regime limits, seek counterexample or measurement outside error bars. If it survives only inside a domain, mark limited, not false.
+Sustainer: Sustainer: evidence holding it up — proof/derivation where mathematical, replicated measurement where physical, successful prediction and engineering use in Physics.
+Limits: Applies inside its stated domain in Physics; outside assumptions (scale, idealization, regime) it must be corrected or replaced.
+
+
+Archimedes Principle [Physics] verdict=limited
+Formula: F_b=ρ_fluid V g
+Buoyancy equals weight of displaced fluid.
+Personality: Wen the Root-Keeper of Archimedes (Root-Keeper, fictional)
+Signature-root: Signature-root version (interpretation/design, NOT a proven replacement): read Archimedes Principle through Seed v1 deterministic grid encoding — encode inputs as Signature cells, apply 'F_b=ρ_fluid V g' as the invariant the cells must preserve, decode and verify by executed test. Deterministic encoding alone does not establish identity, uniqueness, or new physics/math.
+Debunker: Debunker: try to break it — violate an assumption, push scale/regime limits, seek counterexample or measurement outside error bars. If it survives only inside a domain, mark limited, not false.
+Sustainer: Sustainer: evidence holding it up — proof/derivation where mathematical, replicated measurement where physical, successful prediction and engineering use in Physics.
+Limits: Applies inside its stated domain in Physics; outside assumptions (scale, idealization, regime) it must be corrected or replaced.
+
+
+Pascal Principle [Physics] verdict=limited
+Formula: Δp transmitted undiminished
+Pressure applied to enclosed fluid transmits throughout.
+Personality: Xiomara the Debunker of Pascal (Debunker, fictional)
+Signature-root: Signature-root version (interpretation/design, NOT a proven replacement): read Pascal Principle through Seed v1 deterministic grid encoding — encode inputs as Signature cells, apply 'Δp transmitted undiminished' as the invariant the cells must preserve, decode and verify by executed test. Deterministic encoding alone does not establish identity, uniqueness, or new physics/math.
+Debunker: Debunker: try to break it — violate an assumption, push scale/regime limits, seek counterexample or measurement outside error bars. If it survives only inside a domain, mark limited, not false.
+Sustainer: Sustainer: evidence holding it up — proof/derivation where mathematical, replicated measurement where physical, successful prediction and engineering use in Physics.
+Limits: Applies inside its stated domain in Physics; outside assumptions (scale, idealization, regime) it must be corrected or replaced.
+
+
+Law of Conservation of Mass [Chemistry] verdict=sustained
+Formula: Σm_reactants=Σm_products
+Mass is conserved in chemical reactions (non-nuclear scale).
+Personality: Yannick the Sustainer of Law (Sustainer, fictional)
+Signature-root: Signature-root version (interpretation/design, NOT a proven replacement): read Law of Conservation of Mass through Seed v1 deterministic grid encoding — encode inputs as Signature cells, apply 'Σm_reactants=Σm_products' as the invariant the cells must preserve, decode and verify by executed test. Deterministic encoding alone does not establish identity, uniqueness, or new physics/math.
+Debunker: Debunker: try to break it — violate an assumption, push scale/regime limits, seek counterexample or measurement outside error bars. If it survives only inside a domain, mark limited, not false.
+Sustainer: Sustainer: evidence holding it up — proof/derivation where mathematical, replicated measurement where physical, successful prediction and engineering use in Chemistry.
+Limits: Applies inside its stated domain in Chemistry; outside assumptions (scale, idealization, regime) it must be corrected or replaced.
+
+
+Law of Definite Proportions [Chemistry] verdict=sustained
+Formula: fixed mass ratio
+Compounds contain elements in fixed proportions by mass.
+Personality: Zola the Root-Keeper of Law (Root-Keeper, fictional)
+Signature-root: Signature-root version (interpretation/design, NOT a proven replacement): read Law of Definite Proportions through Seed v1 deterministic grid encoding — encode inputs as Signature cells, apply 'fixed mass ratio' as the invariant the cells must preserve, decode and verify by executed test. Deterministic encoding alone does not establish identity, uniqueness, or new physics/math.
+Debunker: Debunker: try to break it — violate an assumption, push scale/regime limits, seek counterexample or measurement outside error bars. If it survives only inside a domain, mark limited, not false.
+Sustainer: Sustainer: evidence holding it up — proof/derivation where mathematical, replicated measurement where physical, successful prediction and engineering use in Chemistry.
+Limits: Applies inside its stated domain in Chemistry; outside assumptions (scale, idealization, regime) it must be corrected or replaced.
+
+
+Law of Multiple Proportions [Chemistry] verdict=sustained
+Formula: small whole-number ratios
+When elements form multiple compounds, masses combine in simple ratios.
+Personality: Abel the Debunker of Law (Debunker, fictional)
+Signature-root: Signature-root version (interpretation/design, NOT a proven replacement): read Law of Multiple Proportions through Seed v1 deterministic grid encoding — encode inputs as Signature cells, apply 'small whole-number ratios' as the invariant the cells must preserve, decode and verify by executed test. Deterministic encoding alone does not establish identity, uniqueness, or new physics/math.
+Debunker: Debunker: try to break it — violate an assumption, push scale/regime limits, seek counterexample or measurement outside error bars. If it survives only inside a domain, mark limited, not false.
+Sustainer: Sustainer: evidence holding it up — proof/derivation where mathematical, replicated measurement where physical, successful prediction and engineering use in Chemistry.
+Limits: Applies inside its stated domain in Chemistry; outside assumptions (scale, idealization, regime) it must be corrected or replaced.
+
+
+Avogadro Law [Chemistry] verdict=sustained
+Formula: V∝n at fixed T,P
+Equal gas volumes hold equal molecule counts at same conditions.
+Personality: Bina the Sustainer of Avogadro (Sustainer, fictional)
+Signature-root: Signature-root version (interpretation/design, NOT a proven replacement): read Avogadro Law through Seed v1 deterministic grid encoding — encode inputs as Signature cells, apply 'V∝n at fixed T,P' as the invariant the cells must preserve, decode and verify by executed test. Deterministic encoding alone does not establish identity, uniqueness, or new physics/math.
+Debunker: Debunker: try to break it — violate an assumption, push scale/regime limits, seek counterexample or measurement outside error bars. If it survives only inside a domain, mark limited, not false.
+Sustainer: Sustainer: evidence holding it up — proof/derivation where mathematical, replicated measurement where physical, successful prediction and engineering use in Chemistry.
+Limits: Applies inside its stated domain in Chemistry; outside assumptions (scale, idealization, regime) it must be corrected or replaced.
+
+
+Boyle Law [Chemistry] verdict=sustained
+Formula: PV=constant
+Gas pressure and volume are inversely proportional at fixed temperature.
+Personality: Casper the Root-Keeper of Boyle (Root-Keeper, fictional)
+Signature-root: Signature-root version (interpretation/design, NOT a proven replacement): read Boyle Law through Seed v1 deterministic grid encoding — encode inputs as Signature cells, apply 'PV=constant' as the invariant the cells must preserve, decode and verify by executed test. Deterministic encoding alone does not establish identity, uniqueness, or new physics/math.
+Debunker: Debunker: try to break it — violate an assumption, push scale/regime limits, seek counterexample or measurement outside error bars. If it survives only inside a domain, mark limited, not false.
+Sustainer: Sustainer: evidence holding it up — proof/derivation where mathematical, replicated measurement where physical, successful prediction and engineering use in Chemistry.
+Limits: Applies inside its stated domain in Chemistry; outside assumptions (scale, idealization, regime) it must be corrected or replaced.
+
+
+Charles Law [Chemistry] verdict=sustained
+Formula: V/T=constant
+Gas volume is proportional to absolute temperature at fixed pressure.
+Personality: Dalia the Debunker of Charles (Debunker, fictional)
+Signature-root: Signature-root version (interpretation/design, NOT a proven replacement): read Charles Law through Seed v1 deterministic grid encoding — encode inputs as Signature cells, apply 'V/T=constant' as the invariant the cells must preserve, decode and verify by executed test. Deterministic encoding alone does not establish identity, uniqueness, or new physics/math.
+Debunker: Debunker: try to break it — violate an assumption, push scale/regime limits, seek counterexample or measurement outside error bars. If it survives only inside a domain, mark limited, not false.
+Sustainer: Sustainer: evidence holding it up — proof/derivation where mathematical, replicated measurement where physical, successful prediction and engineering use in Chemistry.
+Limits: Applies inside its stated domain in Chemistry; outside assumptions (scale, idealization, regime) it must be corrected or replaced.
+
+
+Gay-Lussac Law [Chemistry] verdict=sustained
+Formula: P/T=constant
+Gas pressure is proportional to absolute temperature at fixed volume.
+Personality: Emre the Sustainer of Gay-Lussac (Sustainer, fictional)
+Signature-root: Signature-root version (interpretation/design, NOT a proven replacement): read Gay-Lussac Law through Seed v1 deterministic grid encoding — encode inputs as Signature cells, apply 'P/T=constant' as the invariant the cells must preserve, decode and verify by executed test. Deterministic encoding alone does not establish identity, uniqueness, or new physics/math.
+Debunker: Debunker: try to break it — violate an assumption, push scale/regime limits, seek counterexample or measurement outside error bars. If it survives only inside a domain, mark limited, not false.
+Sustainer: Sustainer: evidence holding it up — proof/derivation where mathematical, replicated measurement where physical, successful prediction and engineering use in Chemistry.
+Limits: Applies inside its stated domain in Chemistry; outside assumptions (scale, idealization, regime) it must be corrected or replaced.
+
+
+Dalton Law of Partial Pressures [Chemistry] verdict=sustained
+Formula: P_total=ΣPᵢ
+Total gas pressure sums component partial pressures.
+Personality: Faye the Root-Keeper of Dalton (Root-Keeper, fictional)
+Signature-root: Signature-root version (interpretation/design, NOT a proven replacement): read Dalton Law of Partial Pressures through Seed v1 deterministic grid encoding — encode inputs as Signature cells, apply 'P_total=ΣPᵢ' as the invariant the cells must preserve, decode and verify by executed test. Deterministic encoding alone does not establish identity, uniqueness, or new physics/math.
+Debunker: Debunker: try to break it — violate an assumption, push scale/regime limits, seek counterexample or measurement outside error bars. If it survives only inside a domain, mark limited, not false.
+Sustainer: Sustainer: evidence holding it up — proof/derivation where mathematical, replicated measurement where physical, successful prediction and engineering use in Chemistry.
+Limits: Applies inside its stated domain in Chemistry; outside assumptions (scale, idealization, regime) it must be corrected or replaced.
+
+
+Graham Law of Effusion [Chemistry] verdict=sustained
+Formula: rate∝1/√M
+Lighter gases effuse faster by inverse square-root molar mass.
+Personality: Galen the Debunker of Graham (Debunker, fictional)
+Signature-root: Signature-root version (interpretation/design, NOT a proven replacement): read Graham Law of Effusion through Seed v1 deterministic grid encoding — encode inputs as Signature cells, apply 'rate∝1/√M' as the invariant the cells must preserve, decode and verify by executed test. Deterministic encoding alone does not establish identity, uniqueness, or new physics/math.
+Debunker: Debunker: try to break it — violate an assumption, push scale/regime limits, seek counterexample or measurement outside error bars. If it survives only inside a domain, mark limited, not false.
+Sustainer: Sustainer: evidence holding it up — proof/derivation where mathematical, replicated measurement where physical, successful prediction and engineering use in Chemistry.
+Limits: Applies inside its stated domain in Chemistry; outside assumptions (scale, idealization, regime) it must be corrected or replaced.
+
+
+Henry Law [Chemistry] verdict=sustained
+Formula: C=k_H P
+Dissolved gas concentration is proportional to its partial pressure.
+Personality: Hilde the Sustainer of Henry (Sustainer, fictional)
+Signature-root: Signature-root version (interpretation/design, NOT a proven replacement): read Henry Law through Seed v1 deterministic grid encoding — encode inputs as Signature cells, apply 'C=k_H P' as the invariant the cells must preserve, decode and verify by executed test. Deterministic encoding alone does not establish identity, uniqueness, or new physics/math.
+Debunker: Debunker: try to break it — violate an assumption, push scale/regime limits, seek counterexample or measurement outside error bars. If it survives only inside a domain, mark limited, not false.
+Sustainer: Sustainer: evidence holding it up — proof/derivation where mathematical, replicated measurement where physical, successful prediction and engineering use in Chemistry.
+Limits: Applies inside its stated domain in Chemistry; outside assumptions (scale, idealization, regime) it must be corrected or replaced.
+
+
+Raoult Law [Chemistry] verdict=sustained
+Formula: Pᵢ=xᵢPᵢ*
+Vapor pressure over an ideal solution scales with mole fraction.
+Personality: Ilya the Root-Keeper of Raoult (Root-Keeper, fictional)
+Signature-root: Signature-root version (interpretation/design, NOT a proven replacement): read Raoult Law through Seed v1 deterministic grid encoding — encode inputs as Signature cells, apply 'Pᵢ=xᵢPᵢ*' as the invariant the cells must preserve, decode and verify by executed test. Deterministic encoding alone does not establish identity, uniqueness, or new physics/math.
+Debunker: Debunker: try to break it — violate an assumption, push scale/regime limits, seek counterexample or measurement outside error bars. If it survives only inside a domain, mark limited, not false.
+Sustainer: Sustainer: evidence holding it up — proof/derivation where mathematical, replicated measurement where physical, successful prediction and engineering use in Chemistry.
+Limits: Applies inside its stated domain in Chemistry; outside assumptions (scale, idealization, regime) it must be corrected or replaced.
+
+
+Beer-Lambert Law [Chemistry] verdict=sustained
+Formula: A=εlc
+Absorbance is proportional to concentration and path length.
+Personality: June the Debunker of Beer-Lambert (Debunker, fictional)
+Signature-root: Signature-root version (interpretation/design, NOT a proven replacement): read Beer-Lambert Law through Seed v1 deterministic grid encoding — encode inputs as Signature cells, apply 'A=εlc' as the invariant the cells must preserve, decode and verify by executed test. Deterministic encoding alone does not establish identity, uniqueness, or new physics/math.
+Debunker: Debunker: try to break it — violate an assumption, push scale/regime limits, seek counterexample or measurement outside error bars. If it survives only inside a domain, mark limited, not false.
+Sustainer: Sustainer: evidence holding it up — proof/derivation where mathematical, replicated measurement where physical, successful prediction and engineering use in Chemistry.
+Limits: Applies inside its stated domain in Chemistry; outside assumptions (scale, idealization, regime) it must be corrected or replaced.
+
+
+Arrhenius Equation [Chemistry] verdict=sustained
+Formula: k=Ae^(−Ea/RT)
+Reaction rates grow exponentially as activation barrier over thermal energy falls.
+Personality: Kasper the Sustainer of Arrhenius (Sustainer, fictional)
+Signature-root: Signature-root version (interpretation/design, NOT a proven replacement): read Arrhenius Equation through Seed v1 deterministic grid encoding — encode inputs as Signature cells, apply 'k=Ae^(−Ea/RT)' as the invariant the cells must preserve, decode and verify by executed test. Deterministic encoding alone does not establish identity, uniqueness, or new physics/math.
+Debunker: Debunker: try to break it — violate an assumption, push scale/regime limits, seek counterexample or measurement outside error bars. If it survives only inside a domain, mark limited, not false.
+Sustainer: Sustainer: evidence holding it up — proof/derivation where mathematical, replicated measurement where physical, successful prediction and engineering use in Chemistry.
+Limits: Applies inside its stated domain in Chemistry; outside assumptions (scale, idealization, regime) it must be corrected or replaced.
+
+
+Rate Law [Chemistry] verdict=sustained
+Formula: rate=k[A]ᵐ[B]ⁿ
+Reaction speed depends on concentrations to empirical powers.
+Personality: Leda the Root-Keeper of Rate (Root-Keeper, fictional)
+Signature-root: Signature-root version (interpretation/design, NOT a proven replacement): read Rate Law through Seed v1 deterministic grid encoding — encode inputs as Signature cells, apply 'rate=k[A]ᵐ[B]ⁿ' as the invariant the cells must preserve, decode and verify by executed test. Deterministic encoding alone does not establish identity, uniqueness, or new physics/math.
+Debunker: Debunker: try to break it — violate an assumption, push scale/regime limits, seek counterexample or measurement outside error bars. If it survives only inside a domain, mark limited, not false.
+Sustainer: Sustainer: evidence holding it up — proof/derivation where mathematical, replicated measurement where physical, successful prediction and engineering use in Chemistry.
+Limits: Applies inside its stated domain in Chemistry; outside assumptions (scale, idealization, regime) it must be corrected or replaced.
+
+
+Le Chatelier Principle [Chemistry] verdict=limited
+Formula: shift opposes disturbance
+Equilibria shift to counteract imposed changes.
+Personality: Milan the Debunker of Le (Debunker, fictional)
+Signature-root: Signature-root version (interpretation/design, NOT a proven replacement): read Le Chatelier Principle through Seed v1 deterministic grid encoding — encode inputs as Signature cells, apply 'shift opposes disturbance' as the invariant the cells must preserve, decode and verify by executed test. Deterministic encoding alone does not establish identity, uniqueness, or new physics/math.
+Debunker: Debunker: try to break it — violate an assumption, push scale/regime limits, seek counterexample or measurement outside error bars. If it survives only inside a domain, mark limited, not false.
+Sustainer: Sustainer: evidence holding it up — proof/derivation where mathematical, replicated measurement where physical, successful prediction and engineering use in Chemistry.
+Limits: Applies inside its stated domain in Chemistry; outside assumptions (scale, idealization, regime) it must be corrected or replaced.
+
+
+Hess Law [Chemistry] verdict=sustained
+Formula: ΔH path-independent
+Reaction enthalpy depends only on endpoints.
+Personality: Nia the Sustainer of Hess (Sustainer, fictional)
+Signature-root: Signature-root version (interpretation/design, NOT a proven replacement): read Hess Law through Seed v1 deterministic grid encoding — encode inputs as Signature cells, apply 'ΔH path-independent' as the invariant the cells must preserve, decode and verify by executed test. Deterministic encoding alone does not establish identity, uniqueness, or new physics/math.
+Debunker: Debunker: try to break it — violate an assumption, push scale/regime limits, seek counterexample or measurement outside error bars. If it survives only inside a domain, mark limited, not false.
+Sustainer: Sustainer: evidence holding it up — proof/derivation where mathematical, replicated measurement where physical, successful prediction and engineering use in Chemistry.
+Limits: Applies inside its stated domain in Chemistry; outside assumptions (scale, idealization, regime) it must be corrected or replaced.
+
+
+Gibbs Free Energy Criterion [Chemistry] verdict=sustained
+Formula: ΔG=ΔH−TΔS
+At constant T,P, negative ΔG means spontaneous.
+Personality: Orin the Root-Keeper of Gibbs (Root-Keeper, fictional)
+Signature-root: Signature-root version (interpretation/design, NOT a proven replacement): read Gibbs Free Energy Criterion through Seed v1 deterministic grid encoding — encode inputs as Signature cells, apply 'ΔG=ΔH−TΔS' as the invariant the cells must preserve, decode and verify by executed test. Deterministic encoding alone does not establish identity, uniqueness, or new physics/math.
+Debunker: Debunker: try to break it — violate an assumption, push scale/regime limits, seek counterexample or measurement outside error bars. If it survives only inside a domain, mark limited, not false.
+Sustainer: Sustainer: evidence holding it up — proof/derivation where mathematical, replicated measurement where physical, successful prediction and engineering use in Chemistry.
+Limits: Applies inside its stated domain in Chemistry; outside assumptions (scale, idealization, regime) it must be corrected or replaced.
+
+
+Faraday Laws of Electrolysis [Chemistry] verdict=sustained
+Formula: m∝Q·M/(nF)
+Deposited mass is proportional to charge passed.
+Personality: Paloma the Debunker of Faraday (Debunker, fictional)
+Signature-root: Signature-root version (interpretation/design, NOT a proven replacement): read Faraday Laws of Electrolysis through Seed v1 deterministic grid encoding — encode inputs as Signature cells, apply 'm∝Q·M/(nF)' as the invariant the cells must preserve, decode and verify by executed test. Deterministic encoding alone does not establish identity, uniqueness, or new physics/math.
+Debunker: Debunker: try to break it — violate an assumption, push scale/regime limits, seek counterexample or measurement outside error bars. If it survives only inside a domain, mark limited, not false.
+Sustainer: Sustainer: evidence holding it up — proof/derivation where mathematical, replicated measurement where physical, successful prediction and engineering use in Chemistry.
+Limits: Applies inside its stated domain in Chemistry; outside assumptions (scale, idealization, regime) it must be corrected or replaced.
+
+
+Periodic Law [Chemistry] verdict=sustained
+Formula: properties periodic in Z
+Element properties recur with atomic number.
+Personality: Quentin the Sustainer of Periodic (Sustainer, fictional)
+Signature-root: Signature-root version (interpretation/design, NOT a proven replacement): read Periodic Law through Seed v1 deterministic grid encoding — encode inputs as Signature cells, apply 'properties periodic in Z' as the invariant the cells must preserve, decode and verify by executed test. Deterministic encoding alone does not establish identity, uniqueness, or new physics/math.
+Debunker: Debunker: try to break it — violate an assumption, push scale/regime limits, seek counterexample or measurement outside error bars. If it survives only inside a domain, mark limited, not false.
+Sustainer: Sustainer: evidence holding it up — proof/derivation where mathematical, replicated measurement where physical, successful prediction and engineering use in Chemistry.
+Limits: Applies inside its stated domain in Chemistry; outside assumptions (scale, idealization, regime) it must be corrected or replaced.
+
+
+Mendeleev Periodicity [Chemistry] verdict=sustained
+Formula: groups share valence patterns
+Elements in a group show similar chemistry.
+Personality: Rhea the Root-Keeper of Mendeleev (Root-Keeper, fictional)
+Signature-root: Signature-root version (interpretation/design, NOT a proven replacement): read Mendeleev Periodicity through Seed v1 deterministic grid encoding — encode inputs as Signature cells, apply 'groups share valence patterns' as the invariant the cells must preserve, decode and verify by executed test. Deterministic encoding alone does not establish identity, uniqueness, or new physics/math.
+Debunker: Debunker: try to break it — violate an assumption, push scale/regime limits, seek counterexample or measurement outside error bars. If it survives only inside a domain, mark limited, not false.
+Sustainer: Sustainer: evidence holding it up — proof/derivation where mathematical, replicated measurement where physical, successful prediction and engineering use in Chemistry.
+Limits: Applies inside its stated domain in Chemistry; outside assumptions (scale, idealization, regime) it must be corrected or replaced.
+
+
+Octet Rule [Chemistry] verdict=limited
+Formula: 8 valence electrons (often)
+Main-group atoms tend toward filled valence shells, with many exceptions.
+Personality: Soren the Debunker of Octet (Debunker, fictional)
+Signature-root: Signature-root version (interpretation/design, NOT a proven replacement): read Octet Rule through Seed v1 deterministic grid encoding — encode inputs as Signature cells, apply '8 valence electrons (often)' as the invariant the cells must preserve, decode and verify by executed test. Deterministic encoding alone does not establish identity, uniqueness, or new physics/math.
+Debunker: Debunker: try to break it — violate an assumption, push scale/regime limits, seek counterexample or measurement outside error bars. If it survives only inside a domain, mark limited, not false.
+Sustainer: Sustainer: evidence holding it up — proof/derivation where mathematical, replicated measurement where physical, successful prediction and engineering use in Chemistry.
+Limits: Applies inside its stated domain in Chemistry; outside assumptions (scale, idealization, regime) it must be corrected or replaced.
+
+
+Mendel Law of Segregation [Biology] verdict=sustained
+Formula: alleles separate in gametes
+Each gamete carries one of two alleles per gene.
+Personality: Talia the Sustainer of Mendel (Sustainer, fictional)
+Signature-root: Signature-root version (interpretation/design, NOT a proven replacement): read Mendel Law of Segregation through Seed v1 deterministic grid encoding — encode inputs as Signature cells, apply 'alleles separate in gametes' as the invariant the cells must preserve, decode and verify by executed test. Deterministic encoding alone does not establish identity, uniqueness, or new physics/math.
+Debunker: Debunker: try to break it — violate an assumption, push scale/regime limits, seek counterexample or measurement outside error bars. If it survives only inside a domain, mark limited, not false.
+Sustainer: Sustainer: evidence holding it up — proof/derivation where mathematical, replicated measurement where physical, successful prediction and engineering use in Biology.
+Limits: Applies inside its stated domain in Biology; outside assumptions (scale, idealization, regime) it must be corrected or replaced.
+
+
+Mendel Law of Independent Assortment [Biology] verdict=sustained
+Formula: genes assort independently (unlinked)
+Unlinked genes segregate independently into gametes.
+Personality: Ulric the Root-Keeper of Mendel (Root-Keeper, fictional)
+Signature-root: Signature-root version (interpretation/design, NOT a proven replacement): read Mendel Law of Independent Assortment through Seed v1 deterministic grid encoding — encode inputs as Signature cells, apply 'genes assort independently (unlinked)' as the invariant the cells must preserve, decode and verify by executed test. Deterministic encoding alone does not establish identity, uniqueness, or new physics/math.
+Debunker: Debunker: try to break it — violate an assumption, push scale/regime limits, seek counterexample or measurement outside error bars. If it survives only inside a domain, mark limited, not false.
+Sustainer: Sustainer: evidence holding it up — proof/derivation where mathematical, replicated measurement where physical, successful prediction and engineering use in Biology.
+Limits: Applies inside its stated domain in Biology; outside assumptions (scale, idealization, regime) it must be corrected or replaced.
+
+
+Hardy-Weinberg Law [Biology] verdict=sustained
+Formula: p²+2pq+q²=1
+Allele frequencies stay constant absent evolutionary forces.
+Personality: Vida the Debunker of Hardy-Weinberg (Debunker, fictional)
+Signature-root: Signature-root version (interpretation/design, NOT a proven replacement): read Hardy-Weinberg Law through Seed v1 deterministic grid encoding — encode inputs as Signature cells, apply 'p²+2pq+q²=1' as the invariant the cells must preserve, decode and verify by executed test. Deterministic encoding alone does not establish identity, uniqueness, or new physics/math.
+Debunker: Debunker: try to break it — violate an assumption, push scale/regime limits, seek counterexample or measurement outside error bars. If it survives only inside a domain, mark limited, not false.
+Sustainer: Sustainer: evidence holding it up — proof/derivation where mathematical, replicated measurement where physical, successful prediction and engineering use in Biology.
+Limits: Applies inside its stated domain in Biology; outside assumptions (scale, idealization, regime) it must be corrected or replaced.
+
+
+Natural Selection Principle [Biology] verdict=limited
+Formula: heritable variation + differential success
+Traits aiding reproduction increase in frequency.
+Personality: Waldo the Sustainer of Natural (Sustainer, fictional)
+Signature-root: Signature-root version (interpretation/design, NOT a proven replacement): read Natural Selection Principle through Seed v1 deterministic grid encoding — encode inputs as Signature cells, apply 'heritable variation + differential success' as the invariant the cells must preserve, decode and verify by executed test. Deterministic encoding alone does not establish identity, uniqueness, or new physics/math.
+Debunker: Debunker: try to break it — violate an assumption, push scale/regime limits, seek counterexample or measurement outside error bars. If it survives only inside a domain, mark limited, not false.
+Sustainer: Sustainer: evidence holding it up — proof/derivation where mathematical, replicated measurement where physical, successful prediction and engineering use in Biology.
+Limits: Applies inside its stated domain in Biology; outside assumptions (scale, idealization, regime) it must be corrected or replaced.
+
+
+Dollo Law [Biology] verdict=limited
+Formula: complex traits rarely reverse exactly
+Evolution does not precisely retrace complex lost structures.
+Personality: Xenia the Root-Keeper of Dollo (Root-Keeper, fictional)
+Signature-root: Signature-root version (interpretation/design, NOT a proven replacement): read Dollo Law through Seed v1 deterministic grid encoding — encode inputs as Signature cells, apply 'complex traits rarely reverse exactly' as the invariant the cells must preserve, decode and verify by executed test. Deterministic encoding alone does not establish identity, uniqueness, or new physics/math.
+Debunker: Debunker: try to break it — violate an assumption, push scale/regime limits, seek counterexample or measurement outside error bars. If it survives only inside a domain, mark limited, not false.
+Sustainer: Sustainer: evidence holding it up — proof/derivation where mathematical, replicated measurement where physical, successful prediction and engineering use in Biology.
+Limits: Applies inside its stated domain in Biology; outside assumptions (scale, idealization, regime) it must be corrected or replaced.
+
+
+Bergmann Rule [Biology] verdict=limited
+Formula: larger bodies in colder climates
+Endotherm body size tends to increase with latitude/cold.
+Personality: Yannis the Debunker of Bergmann (Debunker, fictional)
+Signature-root: Signature-root version (interpretation/design, NOT a proven replacement): read Bergmann Rule through Seed v1 deterministic grid encoding — encode inputs as Signature cells, apply 'larger bodies in colder climates' as the invariant the cells must preserve, decode and verify by executed test. Deterministic encoding alone does not establish identity, uniqueness, or new physics/math.
+Debunker: Debunker: try to break it — violate an assumption, push scale/regime limits, seek counterexample or measurement outside error bars. If it survives only inside a domain, mark limited, not false.
+Sustainer: Sustainer: evidence holding it up — proof/derivation where mathematical, replicated measurement where physical, successful prediction and engineering use in Biology.
+Limits: Applies inside its stated domain in Biology; outside assumptions (scale, idealization, regime) it must be corrected or replaced.
+
+
+Allen Rule [Biology] verdict=limited
+Formula: shorter limbs in cold climates
+Appendage length tends to shrink in cold environments.
+Personality: Zora the Sustainer of Allen (Sustainer, fictional)
+Signature-root: Signature-root version (interpretation/design, NOT a proven replacement): read Allen Rule through Seed v1 deterministic grid encoding — encode inputs as Signature cells, apply 'shorter limbs in cold climates' as the invariant the cells must preserve, decode and verify by executed test. Deterministic encoding alone does not establish identity, uniqueness, or new physics/math.
+Debunker: Debunker: try to break it — violate an assumption, push scale/regime limits, seek counterexample or measurement outside error bars. If it survives only inside a domain, mark limited, not false.
+Sustainer: Sustainer: evidence holding it up — proof/derivation where mathematical, replicated measurement where physical, successful prediction and engineering use in Biology.
+Limits: Applies inside its stated domain in Biology; outside assumptions (scale, idealization, regime) it must be corrected or replaced.
+
+
+Gause Competitive Exclusion [Biology] verdict=sustained
+Formula: complete competitors cannot coexist
+Two species cannot indefinitely occupy the exact same niche.
+Personality: Ansel the Root-Keeper of Gause (Root-Keeper, fictional)
+Signature-root: Signature-root version (interpretation/design, NOT a proven replacement): read Gause Competitive Exclusion through Seed v1 deterministic grid encoding — encode inputs as Signature cells, apply 'complete competitors cannot coexist' as the invariant the cells must preserve, decode and verify by executed test. Deterministic encoding alone does not establish identity, uniqueness, or new physics/math.
+Debunker: Debunker: try to break it — violate an assumption, push scale/regime limits, seek counterexample or measurement outside error bars. If it survives only inside a domain, mark limited, not false.
+Sustainer: Sustainer: evidence holding it up — proof/derivation where mathematical, replicated measurement where physical, successful prediction and engineering use in Biology.
+Limits: Applies inside its stated domain in Biology; outside assumptions (scale, idealization, regime) it must be corrected or replaced.
+
+
+Liebig Law of the Minimum [Biology] verdict=sustained
+Formula: growth limited by scarcest resource
+Yield is set by the most limiting nutrient.
+Personality: Blythe the Debunker of Liebig (Debunker, fictional)
+Signature-root: Signature-root version (interpretation/design, NOT a proven replacement): read Liebig Law of the Minimum through Seed v1 deterministic grid encoding — encode inputs as Signature cells, apply 'growth limited by scarcest resource' as the invariant the cells must preserve, decode and verify by executed test. Deterministic encoding alone does not establish identity, uniqueness, or new physics/math.
+Debunker: Debunker: try to break it — violate an assumption, push scale/regime limits, seek counterexample or measurement outside error bars. If it survives only inside a domain, mark limited, not false.
+Sustainer: Sustainer: evidence holding it up — proof/derivation where mathematical, replicated measurement where physical, successful prediction and engineering use in Biology.
+Limits: Applies inside its stated domain in Biology; outside assumptions (scale, idealization, regime) it must be corrected or replaced.
+
+
+Shelford Law of Tolerance [Biology] verdict=sustained
+Formula: tolerance ranges bound survival
+Each factor has minimum and maximum tolerable levels.
+Personality: Corin the Sustainer of Shelford (Sustainer, fictional)
+Signature-root: Signature-root version (interpretation/design, NOT a proven replacement): read Shelford Law of Tolerance through Seed v1 deterministic grid encoding — encode inputs as Signature cells, apply 'tolerance ranges bound survival' as the invariant the cells must preserve, decode and verify by executed test. Deterministic encoding alone does not establish identity, uniqueness, or new physics/math.
+Debunker: Debunker: try to break it — violate an assumption, push scale/regime limits, seek counterexample or measurement outside error bars. If it survives only inside a domain, mark limited, not false.
+Sustainer: Sustainer: evidence holding it up — proof/derivation where mathematical, replicated measurement where physical, successful prediction and engineering use in Biology.
+Limits: Applies inside its stated domain in Biology; outside assumptions (scale, idealization, regime) it must be corrected or replaced.
+
+
+Island Biogeography Law [Biology] verdict=sustained
+Formula: S equilibrium: immigration=extinction
+Island species count balances arrival and loss by area and distance.
+Personality: Delia the Root-Keeper of Island (Root-Keeper, fictional)
+Signature-root: Signature-root version (interpretation/design, NOT a proven replacement): read Island Biogeography Law through Seed v1 deterministic grid encoding — encode inputs as Signature cells, apply 'S equilibrium: immigration=extinction' as the invariant the cells must preserve, decode and verify by executed test. Deterministic encoding alone does not establish identity, uniqueness, or new physics/math.
+Debunker: Debunker: try to break it — violate an assumption, push scale/regime limits, seek counterexample or measurement outside error bars. If it survives only inside a domain, mark limited, not false.
+Sustainer: Sustainer: evidence holding it up — proof/derivation where mathematical, replicated measurement where physical, successful prediction and engineering use in Biology.
+Limits: Applies inside its stated domain in Biology; outside assumptions (scale, idealization, regime) it must be corrected or replaced.
+
+
+Allometric Scaling Law [Biology] verdict=sustained
+Formula: Y∝M^b
+Biological rates scale as power laws of body mass.
+Personality: Ezra the Debunker of Allometric (Debunker, fictional)
+Signature-root: Signature-root version (interpretation/design, NOT a proven replacement): read Allometric Scaling Law through Seed v1 deterministic grid encoding — encode inputs as Signature cells, apply 'Y∝M^b' as the invariant the cells must preserve, decode and verify by executed test. Deterministic encoding alone does not establish identity, uniqueness, or new physics/math.
+Debunker: Debunker: try to break it — violate an assumption, push scale/regime limits, seek counterexample or measurement outside error bars. If it survives only inside a domain, mark limited, not false.
+Sustainer: Sustainer: evidence holding it up — proof/derivation where mathematical, replicated measurement where physical, successful prediction and engineering use in Biology.
+Limits: Applies inside its stated domain in Biology; outside assumptions (scale, idealization, regime) it must be corrected or replaced.
+
+
+Kleiber Law [Biology] verdict=sustained
+Formula: metabolic rate∝M^3/4
+Metabolism scales with three-quarter power of mass.
+Personality: Flora the Sustainer of Kleiber (Sustainer, fictional)
+Signature-root: Signature-root version (interpretation/design, NOT a proven replacement): read Kleiber Law through Seed v1 deterministic grid encoding — encode inputs as Signature cells, apply 'metabolic rate∝M^3/4' as the invariant the cells must preserve, decode and verify by executed test. Deterministic encoding alone does not establish identity, uniqueness, or new physics/math.
+Debunker: Debunker: try to break it — violate an assumption, push scale/regime limits, seek counterexample or measurement outside error bars. If it survives only inside a domain, mark limited, not false.
+Sustainer: Sustainer: evidence holding it up — proof/derivation where mathematical, replicated measurement where physical, successful prediction and engineering use in Biology.
+Limits: Applies inside its stated domain in Biology; outside assumptions (scale, idealization, regime) it must be corrected or replaced.
+
+
+Central Dogma [Biology] verdict=sustained
+Formula: DNA→RNA→protein
+Genetic information flows mainly from DNA to RNA to protein, with known exceptions.
+Personality: Goran the Root-Keeper of Central (Root-Keeper, fictional)
+Signature-root: Signature-root version (interpretation/design, NOT a proven replacement): read Central Dogma through Seed v1 deterministic grid encoding — encode inputs as Signature cells, apply 'DNA→RNA→protein' as the invariant the cells must preserve, decode and verify by executed test. Deterministic encoding alone does not establish identity, uniqueness, or new physics/math.
+Debunker: Debunker: try to break it — violate an assumption, push scale/regime limits, seek counterexample or measurement outside error bars. If it survives only inside a domain, mark limited, not false.
+Sustainer: Sustainer: evidence holding it up — proof/derivation where mathematical, replicated measurement where physical, successful prediction and engineering use in Biology.
+Limits: Applies inside its stated domain in Biology; outside assumptions (scale, idealization, regime) it must be corrected or replaced.
+
+
+Chargaff Rules [Biology] verdict=limited
+Formula: A=T, G=C in dsDNA
+Base pairing enforces equal complementary base amounts.
+Personality: Hope the Debunker of Chargaff (Debunker, fictional)
+Signature-root: Signature-root version (interpretation/design, NOT a proven replacement): read Chargaff Rules through Seed v1 deterministic grid encoding — encode inputs as Signature cells, apply 'A=T, G=C in dsDNA' as the invariant the cells must preserve, decode and verify by executed test. Deterministic encoding alone does not establish identity, uniqueness, or new physics/math.
+Debunker: Debunker: try to break it — violate an assumption, push scale/regime limits, seek counterexample or measurement outside error bars. If it survives only inside a domain, mark limited, not false.
+Sustainer: Sustainer: evidence holding it up — proof/derivation where mathematical, replicated measurement where physical, successful prediction and engineering use in Biology.
+Limits: Applies inside its stated domain in Biology; outside assumptions (scale, idealization, regime) it must be corrected or replaced.
+
+
+Lotka-Volterra Equations [Biology] verdict=sustained
+Formula: dx/dt=αx−βxy
+Predator-prey populations oscillate by coupled growth and predation.
+Personality: Idris the Sustainer of Lotka-Volterra (Sustainer, fictional)
+Signature-root: Signature-root version (interpretation/design, NOT a proven replacement): read Lotka-Volterra Equations through Seed v1 deterministic grid encoding — encode inputs as Signature cells, apply 'dx/dt=αx−βxy' as the invariant the cells must preserve, decode and verify by executed test. Deterministic encoding alone does not establish identity, uniqueness, or new physics/math.
+Debunker: Debunker: try to break it — violate an assumption, push scale/regime limits, seek counterexample or measurement outside error bars. If it survives only inside a domain, mark limited, not false.
+Sustainer: Sustainer: evidence holding it up — proof/derivation where mathematical, replicated measurement where physical, successful prediction and engineering use in Biology.
+Limits: Applies inside its stated domain in Biology; outside assumptions (scale, idealization, regime) it must be corrected or replaced.
+
+
+Kepler First Law [Astronomy-Earth] verdict=sustained
+Formula: orbits are ellipses
+Planets orbit in ellipses with the Sun at a focus.
+Personality: Jolie the Root-Keeper of Kepler (Root-Keeper, fictional)
+Signature-root: Signature-root version (interpretation/design, NOT a proven replacement): read Kepler First Law through Seed v1 deterministic grid encoding — encode inputs as Signature cells, apply 'orbits are ellipses' as the invariant the cells must preserve, decode and verify by executed test. Deterministic encoding alone does not establish identity, uniqueness, or new physics/math.
+Debunker: Debunker: try to break it — violate an assumption, push scale/regime limits, seek counterexample or measurement outside error bars. If it survives only inside a domain, mark limited, not false.
+Sustainer: Sustainer: evidence holding it up — proof/derivation where mathematical, replicated measurement where physical, successful prediction and engineering use in Astronomy-Earth.
+Limits: Applies inside its stated domain in Astronomy-Earth; outside assumptions (scale, idealization, regime) it must be corrected or replaced.
+
+
+Kepler Second Law [Astronomy-Earth] verdict=sustained
+Formula: equal areas in equal times
+Orbital radius sweeps equal areas in equal times.
+Personality: Kian the Debunker of Kepler (Debunker, fictional)
+Signature-root: Signature-root version (interpretation/design, NOT a proven replacement): read Kepler Second Law through Seed v1 deterministic grid encoding — encode inputs as Signature cells, apply 'equal areas in equal times' as the invariant the cells must preserve, decode and verify by executed test. Deterministic encoding alone does not establish identity, uniqueness, or new physics/math.
+Debunker: Debunker: try to break it — violate an assumption, push scale/regime limits, seek counterexample or measurement outside error bars. If it survives only inside a domain, mark limited, not false.
+Sustainer: Sustainer: evidence holding it up — proof/derivation where mathematical, replicated measurement where physical, successful prediction and engineering use in Astronomy-Earth.
+Limits: Applies inside its stated domain in Astronomy-Earth; outside assumptions (scale, idealization, regime) it must be corrected or replaced.
+
+
+Kepler Third Law [Astronomy-Earth] verdict=sustained
+Formula: T²∝a³
+Orbital period squared scales with semi-major axis cubed.
+Personality: Liv the Sustainer of Kepler (Sustainer, fictional)
+Signature-root: Signature-root version (interpretation/design, NOT a proven replacement): read Kepler Third Law through Seed v1 deterministic grid encoding — encode inputs as Signature cells, apply 'T²∝a³' as the invariant the cells must preserve, decode and verify by executed test. Deterministic encoding alone does not establish identity, uniqueness, or new physics/math.
+Debunker: Debunker: try to break it — violate an assumption, push scale/regime limits, seek counterexample or measurement outside error bars. If it survives only inside a domain, mark limited, not false.
+Sustainer: Sustainer: evidence holding it up — proof/derivation where mathematical, replicated measurement where physical, successful prediction and engineering use in Astronomy-Earth.
+Limits: Applies inside its stated domain in Astronomy-Earth; outside assumptions (scale, idealization, regime) it must be corrected or replaced.
+
+
+Hubble-Lemaître Law [Astronomy-Earth] verdict=sustained
+Formula: v=H₀d
+Recession velocity grows with distance in expanding universe.
+Personality: Magnus the Root-Keeper of Hubble-Lemaître (Root-Keeper, fictional)
+Signature-root: Signature-root version (interpretation/design, NOT a proven replacement): read Hubble-Lemaître Law through Seed v1 deterministic grid encoding — encode inputs as Signature cells, apply 'v=H₀d' as the invariant the cells must preserve, decode and verify by executed test. Deterministic encoding alone does not establish identity, uniqueness, or new physics/math.
+Debunker: Debunker: try to break it — violate an assumption, push scale/regime limits, seek counterexample or measurement outside error bars. If it survives only inside a domain, mark limited, not false.
+Sustainer: Sustainer: evidence holding it up — proof/derivation where mathematical, replicated measurement where physical, successful prediction and engineering use in Astronomy-Earth.
+Limits: Applies inside its stated domain in Astronomy-Earth; outside assumptions (scale, idealization, regime) it must be corrected or replaced.
+
+
+Titius-Bode Pattern [Astronomy-Earth] verdict=limited
+Formula: a≈0.4+0.3·2ⁿ AU
+Approximate spacing pattern for planets, empirical not fundamental.
+Personality: Nell the Debunker of Titius-Bode (Debunker, fictional)
+Signature-root: Signature-root version (interpretation/design, NOT a proven replacement): read Titius-Bode Pattern through Seed v1 deterministic grid encoding — encode inputs as Signature cells, apply 'a≈0.4+0.3·2ⁿ AU' as the invariant the cells must preserve, decode and verify by executed test. Deterministic encoding alone does not establish identity, uniqueness, or new physics/math.
+Debunker: Debunker: try to break it — violate an assumption, push scale/regime limits, seek counterexample or measurement outside error bars. If it survives only inside a domain, mark limited, not false.
+Sustainer: Sustainer: evidence holding it up — proof/derivation where mathematical, replicated measurement where physical, successful prediction and engineering use in Astronomy-Earth.
+Limits: Applies inside its stated domain in Astronomy-Earth; outside assumptions (scale, idealization, regime) it must be corrected or replaced.
+
+
+Stellar Mass-Luminosity Relation [Astronomy-Earth] verdict=limited
+Formula: L∝M^3.5
+Main-sequence luminosity rises steeply with mass.
+Personality: Otis the Sustainer of Stellar (Sustainer, fictional)
+Signature-root: Signature-root version (interpretation/design, NOT a proven replacement): read Stellar Mass-Luminosity Relation through Seed v1 deterministic grid encoding — encode inputs as Signature cells, apply 'L∝M^3.5' as the invariant the cells must preserve, decode and verify by executed test. Deterministic encoding alone does not establish identity, uniqueness, or new physics/math.
+Debunker: Debunker: try to break it — violate an assumption, push scale/regime limits, seek counterexample or measurement outside error bars. If it survives only inside a domain, mark limited, not false.
+Sustainer: Sustainer: evidence holding it up — proof/derivation where mathematical, replicated measurement where physical, successful prediction and engineering use in Astronomy-Earth.
+Limits: Applies inside its stated domain in Astronomy-Earth; outside assumptions (scale, idealization, regime) it must be corrected or replaced.
+
+
+Hertzsprung-Russell Main Sequence [Astronomy-Earth] verdict=sustained
+Formula: L vs T band
+Stars cluster on a luminosity-temperature sequence by mass and age.
+Personality: Petra the Root-Keeper of Hertzsprung-Russell (Root-Keeper, fictional)
+Signature-root: Signature-root version (interpretation/design, NOT a proven replacement): read Hertzsprung-Russell Main Sequence through Seed v1 deterministic grid encoding — encode inputs as Signature cells, apply 'L vs T band' as the invariant the cells must preserve, decode and verify by executed test. Deterministic encoding alone does not establish identity, uniqueness, or new physics/math.
+Debunker: Debunker: try to break it — violate an assumption, push scale/regime limits, seek counterexample or measurement outside error bars. If it survives only inside a domain, mark limited, not false.
+Sustainer: Sustainer: evidence holding it up — proof/derivation where mathematical, replicated measurement where physical, successful prediction and engineering use in Astronomy-Earth.
+Limits: Applies inside its stated domain in Astronomy-Earth; outside assumptions (scale, idealization, regime) it must be corrected or replaced.
+
+
+Plate Tectonics Principle [Astronomy-Earth] verdict=limited
+Formula: lithosphere plates move
+Earth outer shell moves in plates driving quakes, volcanoes, mountains.
+Personality: Quincy the Debunker of Plate (Debunker, fictional)
+Signature-root: Signature-root version (interpretation/design, NOT a proven replacement): read Plate Tectonics Principle through Seed v1 deterministic grid encoding — encode inputs as Signature cells, apply 'lithosphere plates move' as the invariant the cells must preserve, decode and verify by executed test. Deterministic encoding alone does not establish identity, uniqueness, or new physics/math.
+Debunker: Debunker: try to break it — violate an assumption, push scale/regime limits, seek counterexample or measurement outside error bars. If it survives only inside a domain, mark limited, not false.
+Sustainer: Sustainer: evidence holding it up — proof/derivation where mathematical, replicated measurement where physical, successful prediction and engineering use in Astronomy-Earth.
+Limits: Applies inside its stated domain in Astronomy-Earth; outside assumptions (scale, idealization, regime) it must be corrected or replaced.
+
+
+Uniformitarianism [Astronomy-Earth] verdict=sustained
+Formula: present processes explain past
+Geologic features form by processes observable today over deep time.
+Personality: Runa the Sustainer of Uniformitarianism (Sustainer, fictional)
+Signature-root: Signature-root version (interpretation/design, NOT a proven replacement): read Uniformitarianism through Seed v1 deterministic grid encoding — encode inputs as Signature cells, apply 'present processes explain past' as the invariant the cells must preserve, decode and verify by executed test. Deterministic encoding alone does not establish identity, uniqueness, or new physics/math.
+Debunker: Debunker: try to break it — violate an assumption, push scale/regime limits, seek counterexample or measurement outside error bars. If it survives only inside a domain, mark limited, not false.
+Sustainer: Sustainer: evidence holding it up — proof/derivation where mathematical, replicated measurement where physical, successful prediction and engineering use in Astronomy-Earth.
+Limits: Applies inside its stated domain in Astronomy-Earth; outside assumptions (scale, idealization, regime) it must be corrected or replaced.
+
+
+Superposition Principle Geology [Astronomy-Earth] verdict=limited
+Formula: older below younger
+Undisturbed strata are oldest at bottom.
+Personality: Stellan the Root-Keeper of Superposition (Root-Keeper, fictional)
+Signature-root: Signature-root version (interpretation/design, NOT a proven replacement): read Superposition Principle Geology through Seed v1 deterministic grid encoding — encode inputs as Signature cells, apply 'older below younger' as the invariant the cells must preserve, decode and verify by executed test. Deterministic encoding alone does not establish identity, uniqueness, or new physics/math.
+Debunker: Debunker: try to break it — violate an assumption, push scale/regime limits, seek counterexample or measurement outside error bars. If it survives only inside a domain, mark limited, not false.
+Sustainer: Sustainer: evidence holding it up — proof/derivation where mathematical, replicated measurement where physical, successful prediction and engineering use in Astronomy-Earth.
+Limits: Applies inside its stated domain in Astronomy-Earth; outside assumptions (scale, idealization, regime) it must be corrected or replaced.
+
+
+Isostasy Principle [Astronomy-Earth] verdict=limited
+Formula: crust floats in balance
+Crustal blocks float buoyantly on denser mantle.
+Personality: Tove the Debunker of Isostasy (Debunker, fictional)
+Signature-root: Signature-root version (interpretation/design, NOT a proven replacement): read Isostasy Principle through Seed v1 deterministic grid encoding — encode inputs as Signature cells, apply 'crust floats in balance' as the invariant the cells must preserve, decode and verify by executed test. Deterministic encoding alone does not establish identity, uniqueness, or new physics/math.
+Debunker: Debunker: try to break it — violate an assumption, push scale/regime limits, seek counterexample or measurement outside error bars. If it survives only inside a domain, mark limited, not false.
+Sustainer: Sustainer: evidence holding it up — proof/derivation where mathematical, replicated measurement where physical, successful prediction and engineering use in Astronomy-Earth.
+Limits: Applies inside its stated domain in Astronomy-Earth; outside assumptions (scale, idealization, regime) it must be corrected or replaced.
+
+
+Coriolis Effect Law [Astronomy-Earth] verdict=sustained
+Formula: deflection ∝ sin latitude
+Rotating Earth deflects moving air and water.
+Personality: Ugo the Sustainer of Coriolis (Sustainer, fictional)
+Signature-root: Signature-root version (interpretation/design, NOT a proven replacement): read Coriolis Effect Law through Seed v1 deterministic grid encoding — encode inputs as Signature cells, apply 'deflection ∝ sin latitude' as the invariant the cells must preserve, decode and verify by executed test. Deterministic encoding alone does not establish identity, uniqueness, or new physics/math.
+Debunker: Debunker: try to break it — violate an assumption, push scale/regime limits, seek counterexample or measurement outside error bars. If it survives only inside a domain, mark limited, not false.
+Sustainer: Sustainer: evidence holding it up — proof/derivation where mathematical, replicated measurement where physical, successful prediction and engineering use in Astronomy-Earth.
+Limits: Applies inside its stated domain in Astronomy-Earth; outside assumptions (scale, idealization, regime) it must be corrected or replaced.
+
+
+Inverse Square Law Radiation [Astronomy-Earth] verdict=sustained
+Formula: I∝1/r²
+Radiation intensity falls with distance squared.
+Personality: Vera2 the Root-Keeper of Inverse (Root-Keeper, fictional)
+Signature-root: Signature-root version (interpretation/design, NOT a proven replacement): read Inverse Square Law Radiation through Seed v1 deterministic grid encoding — encode inputs as Signature cells, apply 'I∝1/r²' as the invariant the cells must preserve, decode and verify by executed test. Deterministic encoding alone does not establish identity, uniqueness, or new physics/math.
+Debunker: Debunker: try to break it — violate an assumption, push scale/regime limits, seek counterexample or measurement outside error bars. If it survives only inside a domain, mark limited, not false.
+Sustainer: Sustainer: evidence holding it up — proof/derivation where mathematical, replicated measurement where physical, successful prediction and engineering use in Astronomy-Earth.
+Limits: Applies inside its stated domain in Astronomy-Earth; outside assumptions (scale, idealization, regime) it must be corrected or replaced.
+
+
+Drake Equation [Astronomy-Earth] verdict=limited
+Formula: N=R*fp ne fl fi fc L
+Estimates communicative civilizations from multiplied factors, highly uncertain.
+Personality: Ada the Debunker of Drake (Debunker, fictional)
+Signature-root: Signature-root version (interpretation/design, NOT a proven replacement): read Drake Equation through Seed v1 deterministic grid encoding — encode inputs as Signature cells, apply 'N=R*fp ne fl fi fc L' as the invariant the cells must preserve, decode and verify by executed test. Deterministic encoding alone does not establish identity, uniqueness, or new physics/math.
+Debunker: Debunker: try to break it — violate an assumption, push scale/regime limits, seek counterexample or measurement outside error bars. If it survives only inside a domain, mark limited, not false.
+Sustainer: Sustainer: evidence holding it up — proof/derivation where mathematical, replicated measurement where physical, successful prediction and engineering use in Astronomy-Earth.
+Limits: Applies inside its stated domain in Astronomy-Earth; outside assumptions (scale, idealization, regime) it must be corrected or replaced.
+
+
+Shannon Entropy Law [Computation-Information] verdict=sustained
+Formula: H=−Σ p log₂p
+Information content is average surprise in bits.
+Personality: Bram the Sustainer of Shannon (Sustainer, fictional)
+Signature-root: Signature-root version (interpretation/design, NOT a proven replacement): read Shannon Entropy Law through Seed v1 deterministic grid encoding — encode inputs as Signature cells, apply 'H=−Σ p log₂p' as the invariant the cells must preserve, decode and verify by executed test. Deterministic encoding alone does not establish identity, uniqueness, or new physics/math.
+Debunker: Debunker: try to break it — violate an assumption, push scale/regime limits, seek counterexample or measurement outside error bars. If it survives only inside a domain, mark limited, not false.
+Sustainer: Sustainer: evidence holding it up — proof/derivation where mathematical, replicated measurement where physical, successful prediction and engineering use in Computation-Information.
+Limits: Applies inside its stated domain in Computation-Information; outside assumptions (scale, idealization, regime) it must be corrected or replaced.
+
+
+Shannon Channel Capacity [Computation-Information] verdict=sustained
+Formula: C=B log₂(1+S/N)
+Maximum reliable data rate is set by bandwidth and signal-to-noise.
+Personality: Cora the Root-Keeper of Shannon (Root-Keeper, fictional)
+Signature-root: Signature-root version (interpretation/design, NOT a proven replacement): read Shannon Channel Capacity through Seed v1 deterministic grid encoding — encode inputs as Signature cells, apply 'C=B log₂(1+S/N)' as the invariant the cells must preserve, decode and verify by executed test. Deterministic encoding alone does not establish identity, uniqueness, or new physics/math.
+Debunker: Debunker: try to break it — violate an assumption, push scale/regime limits, seek counterexample or measurement outside error bars. If it survives only inside a domain, mark limited, not false.
+Sustainer: Sustainer: evidence holding it up — proof/derivation where mathematical, replicated measurement where physical, successful prediction and engineering use in Computation-Information.
+Limits: Applies inside its stated domain in Computation-Information; outside assumptions (scale, idealization, regime) it must be corrected or replaced.
+
+
+Nyquist Sampling Theorem [Computation-Information] verdict=sustained
+Formula: f_s>2f_max
+Signals are recoverable when sampled above twice highest frequency.
+Personality: Dario the Debunker of Nyquist (Debunker, fictional)
+Signature-root: Signature-root version (interpretation/design, NOT a proven replacement): read Nyquist Sampling Theorem through Seed v1 deterministic grid encoding — encode inputs as Signature cells, apply 'f_s>2f_max' as the invariant the cells must preserve, decode and verify by executed test. Deterministic encoding alone does not establish identity, uniqueness, or new physics/math.
+Debunker: Debunker: try to break it — violate an assumption, push scale/regime limits, seek counterexample or measurement outside error bars. If it survives only inside a domain, mark limited, not false.
+Sustainer: Sustainer: evidence holding it up — proof/derivation where mathematical, replicated measurement where physical, successful prediction and engineering use in Computation-Information.
+Limits: Applies inside its stated domain in Computation-Information; outside assumptions (scale, idealization, regime) it must be corrected or replaced.
+
+
+Moore Law [Computation-Information] verdict=limited
+Formula: transistors ~double / 2 years
+Empirical trend of transistor density growth, slowing.
+Personality: Elena the Sustainer of Moore (Sustainer, fictional)
+Signature-root: Signature-root version (interpretation/design, NOT a proven replacement): read Moore Law through Seed v1 deterministic grid encoding — encode inputs as Signature cells, apply 'transistors ~double / 2 years' as the invariant the cells must preserve, decode and verify by executed test. Deterministic encoding alone does not establish identity, uniqueness, or new physics/math.
+Debunker: Debunker: try to break it — violate an assumption, push scale/regime limits, seek counterexample or measurement outside error bars. If it survives only inside a domain, mark limited, not false.
+Sustainer: Sustainer: evidence holding it up — proof/derivation where mathematical, replicated measurement where physical, successful prediction and engineering use in Computation-Information.
+Limits: Applies inside its stated domain in Computation-Information; outside assumptions (scale, idealization, regime) it must be corrected or replaced.
+
+
+Metcalfe Law [Computation-Information] verdict=limited
+Formula: value∝n²
+Network value grows roughly with square of users, debated exponent.
+Personality: Felix the Root-Keeper of Metcalfe (Root-Keeper, fictional)
+Signature-root: Signature-root version (interpretation/design, NOT a proven replacement): read Metcalfe Law through Seed v1 deterministic grid encoding — encode inputs as Signature cells, apply 'value∝n²' as the invariant the cells must preserve, decode and verify by executed test. Deterministic encoding alone does not establish identity, uniqueness, or new physics/math.
+Debunker: Debunker: try to break it — violate an assumption, push scale/regime limits, seek counterexample or measurement outside error bars. If it survives only inside a domain, mark limited, not false.
+Sustainer: Sustainer: evidence holding it up — proof/derivation where mathematical, replicated measurement where physical, successful prediction and engineering use in Computation-Information.
+Limits: Applies inside its stated domain in Computation-Information; outside assumptions (scale, idealization, regime) it must be corrected or replaced.
+
+
+Amdahl Law [Computation-Information] verdict=sustained
+Formula: S=1/((1−p)+p/s)
+Parallel speedup is capped by the serial fraction.
+Personality: Gaia the Debunker of Amdahl (Debunker, fictional)
+Signature-root: Signature-root version (interpretation/design, NOT a proven replacement): read Amdahl Law through Seed v1 deterministic grid encoding — encode inputs as Signature cells, apply 'S=1/((1−p)+p/s)' as the invariant the cells must preserve, decode and verify by executed test. Deterministic encoding alone does not establish identity, uniqueness, or new physics/math.
+Debunker: Debunker: try to break it — violate an assumption, push scale/regime limits, seek counterexample or measurement outside error bars. If it survives only inside a domain, mark limited, not false.
+Sustainer: Sustainer: evidence holding it up — proof/derivation where mathematical, replicated measurement where physical, successful prediction and engineering use in Computation-Information.
+Limits: Applies inside its stated domain in Computation-Information; outside assumptions (scale, idealization, regime) it must be corrected or replaced.
+
+
+Gustafson Law [Computation-Information] verdict=sustained
+Formula: scaled speedup model
+Larger problem sizes make parallelism more effective.
+Personality: Hugo the Sustainer of Gustafson (Sustainer, fictional)
+Signature-root: Signature-root version (interpretation/design, NOT a proven replacement): read Gustafson Law through Seed v1 deterministic grid encoding — encode inputs as Signature cells, apply 'scaled speedup model' as the invariant the cells must preserve, decode and verify by executed test. Deterministic encoding alone does not establish identity, uniqueness, or new physics/math.
+Debunker: Debunker: try to break it — violate an assumption, push scale/regime limits, seek counterexample or measurement outside error bars. If it survives only inside a domain, mark limited, not false.
+Sustainer: Sustainer: evidence holding it up — proof/derivation where mathematical, replicated measurement where physical, successful prediction and engineering use in Computation-Information.
+Limits: Applies inside its stated domain in Computation-Information; outside assumptions (scale, idealization, regime) it must be corrected or replaced.
+
+
+Church-Turing Thesis [Computation-Information] verdict=limited
+Formula: effective computation = Turing computable
+Any effectively calculable function is Turing-machine computable, a thesis not theorem.
+Personality: Ines the Root-Keeper of Church-Turing (Root-Keeper, fictional)
+Signature-root: Signature-root version (interpretation/design, NOT a proven replacement): read Church-Turing Thesis through Seed v1 deterministic grid encoding — encode inputs as Signature cells, apply 'effective computation = Turing computable' as the invariant the cells must preserve, decode and verify by executed test. Deterministic encoding alone does not establish identity, uniqueness, or new physics/math.
+Debunker: Debunker: try to break it — violate an assumption, push scale/regime limits, seek counterexample or measurement outside error bars. If it survives only inside a domain, mark limited, not false.
+Sustainer: Sustainer: evidence holding it up — proof/derivation where mathematical, replicated measurement where physical, successful prediction and engineering use in Computation-Information.
+Limits: Applies inside its stated domain in Computation-Information; outside assumptions (scale, idealization, regime) it must be corrected or replaced.
+
+
+Halting Problem Theorem [Computation-Information] verdict=sustained
+Formula: no general halting decider
+No algorithm decides halting for all programs and inputs.
+Personality: Jonas the Debunker of Halting (Debunker, fictional)
+Signature-root: Signature-root version (interpretation/design, NOT a proven replacement): read Halting Problem Theorem through Seed v1 deterministic grid encoding — encode inputs as Signature cells, apply 'no general halting decider' as the invariant the cells must preserve, decode and verify by executed test. Deterministic encoding alone does not establish identity, uniqueness, or new physics/math.
+Debunker: Debunker: try to break it — violate an assumption, push scale/regime limits, seek counterexample or measurement outside error bars. If it survives only inside a domain, mark limited, not false.
+Sustainer: Sustainer: evidence holding it up — proof/derivation where mathematical, replicated measurement where physical, successful prediction and engineering use in Computation-Information.
+Limits: Applies inside its stated domain in Computation-Information; outside assumptions (scale, idealization, regime) it must be corrected or replaced.
+
+
+Rice Theorem [Computation-Information] verdict=sustained
+Formula: nontrivial semantic properties undecidable
+Every nontrivial property of program behavior is undecidable.
+Personality: Kira the Sustainer of Rice (Sustainer, fictional)
+Signature-root: Signature-root version (interpretation/design, NOT a proven replacement): read Rice Theorem through Seed v1 deterministic grid encoding — encode inputs as Signature cells, apply 'nontrivial semantic properties undecidable' as the invariant the cells must preserve, decode and verify by executed test. Deterministic encoding alone does not establish identity, uniqueness, or new physics/math.
+Debunker: Debunker: try to break it — violate an assumption, push scale/regime limits, seek counterexample or measurement outside error bars. If it survives only inside a domain, mark limited, not false.
+Sustainer: Sustainer: evidence holding it up — proof/derivation where mathematical, replicated measurement where physical, successful prediction and engineering use in Computation-Information.
+Limits: Applies inside its stated domain in Computation-Information; outside assumptions (scale, idealization, regime) it must be corrected or replaced.
+
+
+Cook-Levin Theorem [Computation-Information] verdict=sustained
+Formula: SAT is NP-complete
+Boolean satisfiability captures NP difficulty.
+Personality: Leon the Root-Keeper of Cook-Levin (Root-Keeper, fictional)
+Signature-root: Signature-root version (interpretation/design, NOT a proven replacement): read Cook-Levin Theorem through Seed v1 deterministic grid encoding — encode inputs as Signature cells, apply 'SAT is NP-complete' as the invariant the cells must preserve, decode and verify by executed test. Deterministic encoding alone does not establish identity, uniqueness, or new physics/math.
+Debunker: Debunker: try to break it — violate an assumption, push scale/regime limits, seek counterexample or measurement outside error bars. If it survives only inside a domain, mark limited, not false.
+Sustainer: Sustainer: evidence holding it up — proof/derivation where mathematical, replicated measurement where physical, successful prediction and engineering use in Computation-Information.
+Limits: Applies inside its stated domain in Computation-Information; outside assumptions (scale, idealization, regime) it must be corrected or replaced.
+
+
+No-Free-Lunch Theorem [Computation-Information] verdict=sustained
+Formula: no optimizer best on all problems
+Averaged over all problems, all search algorithms perform equally.
+Personality: Mira the Debunker of No-Free-Lunch (Debunker, fictional)
+Signature-root: Signature-root version (interpretation/design, NOT a proven replacement): read No-Free-Lunch Theorem through Seed v1 deterministic grid encoding — encode inputs as Signature cells, apply 'no optimizer best on all problems' as the invariant the cells must preserve, decode and verify by executed test. Deterministic encoding alone does not establish identity, uniqueness, or new physics/math.
+Debunker: Debunker: try to break it — violate an assumption, push scale/regime limits, seek counterexample or measurement outside error bars. If it survives only inside a domain, mark limited, not false.
+Sustainer: Sustainer: evidence holding it up — proof/derivation where mathematical, replicated measurement where physical, successful prediction and engineering use in Computation-Information.
+Limits: Applies inside its stated domain in Computation-Information; outside assumptions (scale, idealization, regime) it must be corrected or replaced.
+
+
+Landauer Principle [Computation-Information] verdict=limited
+Formula: E≥kT ln2 per erased bit
+Erasing information dissipates at least kT ln2 heat.
+Personality: Nils the Sustainer of Landauer (Sustainer, fictional)
+Signature-root: Signature-root version (interpretation/design, NOT a proven replacement): read Landauer Principle through Seed v1 deterministic grid encoding — encode inputs as Signature cells, apply 'E≥kT ln2 per erased bit' as the invariant the cells must preserve, decode and verify by executed test. Deterministic encoding alone does not establish identity, uniqueness, or new physics/math.
+Debunker: Debunker: try to break it — violate an assumption, push scale/regime limits, seek counterexample or measurement outside error bars. If it survives only inside a domain, mark limited, not false.
+Sustainer: Sustainer: evidence holding it up — proof/derivation where mathematical, replicated measurement where physical, successful prediction and engineering use in Computation-Information.
+Limits: Applies inside its stated domain in Computation-Information; outside assumptions (scale, idealization, regime) it must be corrected or replaced.
+
+
+Benford Law [Computation-Information] verdict=limited
+Formula: P(d)=log₁₀(1+1/d)
+Leading digits follow a logarithmic distribution in many datasets.
+Personality: Opal the Root-Keeper of Benford (Root-Keeper, fictional)
+Signature-root: Signature-root version (interpretation/design, NOT a proven replacement): read Benford Law through Seed v1 deterministic grid encoding — encode inputs as Signature cells, apply 'P(d)=log₁₀(1+1/d)' as the invariant the cells must preserve, decode and verify by executed test. Deterministic encoding alone does not establish identity, uniqueness, or new physics/math.
+Debunker: Debunker: try to break it — violate an assumption, push scale/regime limits, seek counterexample or measurement outside error bars. If it survives only inside a domain, mark limited, not false.
+Sustainer: Sustainer: evidence holding it up — proof/derivation where mathematical, replicated measurement where physical, successful prediction and engineering use in Computation-Information.
+Limits: Applies inside its stated domain in Computation-Information; outside assumptions (scale, idealization, regime) it must be corrected or replaced.
+
+
+Zipf Law [Computation-Information] verdict=limited
+Formula: frequency∝1/rank
+Word and city frequencies follow rank power laws approximately.
+Personality: Pavel the Debunker of Zipf (Debunker, fictional)
+Signature-root: Signature-root version (interpretation/design, NOT a proven replacement): read Zipf Law through Seed v1 deterministic grid encoding — encode inputs as Signature cells, apply 'frequency∝1/rank' as the invariant the cells must preserve, decode and verify by executed test. Deterministic encoding alone does not establish identity, uniqueness, or new physics/math.
+Debunker: Debunker: try to break it — violate an assumption, push scale/regime limits, seek counterexample or measurement outside error bars. If it survives only inside a domain, mark limited, not false.
+Sustainer: Sustainer: evidence holding it up — proof/derivation where mathematical, replicated measurement where physical, successful prediction and engineering use in Computation-Information.
+Limits: Applies inside its stated domain in Computation-Information; outside assumptions (scale, idealization, regime) it must be corrected or replaced.
+
+
+Pareto Principle [Computation-Information] verdict=limited
+Formula: ~80% effects from ~20% causes
+Outcomes often concentrate in a minority of inputs, empirical heuristic.
+Personality: Quinn the Sustainer of Pareto (Sustainer, fictional)
+Signature-root: Signature-root version (interpretation/design, NOT a proven replacement): read Pareto Principle through Seed v1 deterministic grid encoding — encode inputs as Signature cells, apply '~80% effects from ~20% causes' as the invariant the cells must preserve, decode and verify by executed test. Deterministic encoding alone does not establish identity, uniqueness, or new physics/math.
+Debunker: Debunker: try to break it — violate an assumption, push scale/regime limits, seek counterexample or measurement outside error bars. If it survives only inside a domain, mark limited, not false.
+Sustainer: Sustainer: evidence holding it up — proof/derivation where mathematical, replicated measurement where physical, successful prediction and engineering use in Computation-Information.
+Limits: Applies inside its stated domain in Computation-Information; outside assumptions (scale, idealization, regime) it must be corrected or replaced.
+
+
+Murphy Law [Computation-Information] verdict=open
+Formula: anything that can go wrong…
+Humorous heuristic about failure, not a scientific law.
+Personality: Rosa the Root-Keeper of Murphy (Root-Keeper, fictional)
+Signature-root: Signature-root version (interpretation/design, NOT a proven replacement): read Murphy Law through Seed v1 deterministic grid encoding — encode inputs as Signature cells, apply 'anything that can go wrong…' as the invariant the cells must preserve, decode and verify by executed test. Deterministic encoding alone does not establish identity, uniqueness, or new physics/math.
+Debunker: Debunker: try to break it — violate an assumption, push scale/regime limits, seek counterexample or measurement outside error bars. If it survives only inside a domain, mark limited, not false.
+Sustainer: Sustainer: evidence holding it up — proof/derivation where mathematical, replicated measurement where physical, successful prediction and engineering use in Computation-Information.
+Limits: Applies inside its stated domain in Computation-Information; outside assumptions (scale, idealization, regime) it must be corrected or replaced.
+
+
+Goodhart Law [Computation-Information] verdict=sustained
+Formula: measure becomes target ⇒ ceases good measure
+Optimizing a proxy corrupts its meaning.
+Personality: Silas the Debunker of Goodhart (Debunker, fictional)
+Signature-root: Signature-root version (interpretation/design, NOT a proven replacement): read Goodhart Law through Seed v1 deterministic grid encoding — encode inputs as Signature cells, apply 'measure becomes target ⇒ ceases good measure' as the invariant the cells must preserve, decode and verify by executed test. Deterministic encoding alone does not establish identity, uniqueness, or new physics/math.
+Debunker: Debunker: try to break it — violate an assumption, push scale/regime limits, seek counterexample or measurement outside error bars. If it survives only inside a domain, mark limited, not false.
+Sustainer: Sustainer: evidence holding it up — proof/derivation where mathematical, replicated measurement where physical, successful prediction and engineering use in Computation-Information.
+Limits: Applies inside its stated domain in Computation-Information; outside assumptions (scale, idealization, regime) it must be corrected or replaced.
+
+
+Occam Razor [Philosophy-Method] verdict=limited
+Formula: prefer simpler adequate explanation
+Among equal explanations prefer fewer assumptions, a heuristic.
+Personality: Tara the Sustainer of Occam (Sustainer, fictional)
+Signature-root: Signature-root version (interpretation/design, NOT a proven replacement): read Occam Razor through Seed v1 deterministic grid encoding — encode inputs as Signature cells, apply 'prefer simpler adequate explanation' as the invariant the cells must preserve, decode and verify by executed test. Deterministic encoding alone does not establish identity, uniqueness, or new physics/math.
+Debunker: Debunker: try to break it — violate an assumption, push scale/regime limits, seek counterexample or measurement outside error bars. If it survives only inside a domain, mark limited, not false.
+Sustainer: Sustainer: evidence holding it up — proof/derivation where mathematical, replicated measurement where physical, successful prediction and engineering use in Philosophy-Method.
+Limits: Applies inside its stated domain in Philosophy-Method; outside assumptions (scale, idealization, regime) it must be corrected or replaced.
+
+
+Falsifiability Criterion [Philosophy-Method] verdict=sustained
+Formula: scientific ⇒ potentially falsifiable
+Scientific claims must risk refutation by observation.
+Personality: Umar the Root-Keeper of Falsifiability (Root-Keeper, fictional)
+Signature-root: Signature-root version (interpretation/design, NOT a proven replacement): read Falsifiability Criterion through Seed v1 deterministic grid encoding — encode inputs as Signature cells, apply 'scientific ⇒ potentially falsifiable' as the invariant the cells must preserve, decode and verify by executed test. Deterministic encoding alone does not establish identity, uniqueness, or new physics/math.
+Debunker: Debunker: try to break it — violate an assumption, push scale/regime limits, seek counterexample or measurement outside error bars. If it survives only inside a domain, mark limited, not false.
+Sustainer: Sustainer: evidence holding it up — proof/derivation where mathematical, replicated measurement where physical, successful prediction and engineering use in Philosophy-Method.
+Limits: Applies inside its stated domain in Philosophy-Method; outside assumptions (scale, idealization, regime) it must be corrected or replaced.
+
+
+Kuhn Paradigm Shift [Philosophy-Method] verdict=sustained
+Formula: normal science → crisis → revolution
+Fields change by paradigm replacement, a historical model.
+Personality: Vera the Debunker of Kuhn (Debunker, fictional)
+Signature-root: Signature-root version (interpretation/design, NOT a proven replacement): read Kuhn Paradigm Shift through Seed v1 deterministic grid encoding — encode inputs as Signature cells, apply 'normal science → crisis → revolution' as the invariant the cells must preserve, decode and verify by executed test. Deterministic encoding alone does not establish identity, uniqueness, or new physics/math.
+Debunker: Debunker: try to break it — violate an assumption, push scale/regime limits, seek counterexample or measurement outside error bars. If it survives only inside a domain, mark limited, not false.
+Sustainer: Sustainer: evidence holding it up — proof/derivation where mathematical, replicated measurement where physical, successful prediction and engineering use in Philosophy-Method.
+Limits: Applies inside its stated domain in Philosophy-Method; outside assumptions (scale, idealization, regime) it must be corrected or replaced.
+
+
+Duhem-Quine Thesis [Philosophy-Method] verdict=limited
+Formula: tests implicate auxiliary assumptions
+No hypothesis is tested in isolation.
+Personality: Wren the Sustainer of Duhem-Quine (Sustainer, fictional)
+Signature-root: Signature-root version (interpretation/design, NOT a proven replacement): read Duhem-Quine Thesis through Seed v1 deterministic grid encoding — encode inputs as Signature cells, apply 'tests implicate auxiliary assumptions' as the invariant the cells must preserve, decode and verify by executed test. Deterministic encoding alone does not establish identity, uniqueness, or new physics/math.
+Debunker: Debunker: try to break it — violate an assumption, push scale/regime limits, seek counterexample or measurement outside error bars. If it survives only inside a domain, mark limited, not false.
+Sustainer: Sustainer: evidence holding it up — proof/derivation where mathematical, replicated measurement where physical, successful prediction and engineering use in Philosophy-Method.
+Limits: Applies inside its stated domain in Philosophy-Method; outside assumptions (scale, idealization, regime) it must be corrected or replaced.
+
+
+Law of Identity [Philosophy-Method] verdict=sustained
+Formula: A=A
+Each thing is identical to itself.
+Personality: Xan the Root-Keeper of Law (Root-Keeper, fictional)
+Signature-root: Signature-root version (interpretation/design, NOT a proven replacement): read Law of Identity through Seed v1 deterministic grid encoding — encode inputs as Signature cells, apply 'A=A' as the invariant the cells must preserve, decode and verify by executed test. Deterministic encoding alone does not establish identity, uniqueness, or new physics/math.
+Debunker: Debunker: try to break it — violate an assumption, push scale/regime limits, seek counterexample or measurement outside error bars. If it survives only inside a domain, mark limited, not false.
+Sustainer: Sustainer: evidence holding it up — proof/derivation where mathematical, replicated measurement where physical, successful prediction and engineering use in Philosophy-Method.
+Limits: Applies inside its stated domain in Philosophy-Method; outside assumptions (scale, idealization, regime) it must be corrected or replaced.
+
+
+Law of Non-Contradiction [Philosophy-Method] verdict=sustained
+Formula: ¬(A∧¬A)
+A statement and its negation cannot both be true in same respect.
+Personality: Yara the Debunker of Law (Debunker, fictional)
+Signature-root: Signature-root version (interpretation/design, NOT a proven replacement): read Law of Non-Contradiction through Seed v1 deterministic grid encoding — encode inputs as Signature cells, apply '¬(A∧¬A)' as the invariant the cells must preserve, decode and verify by executed test. Deterministic encoding alone does not establish identity, uniqueness, or new physics/math.
+Debunker: Debunker: try to break it — violate an assumption, push scale/regime limits, seek counterexample or measurement outside error bars. If it survives only inside a domain, mark limited, not false.
+Sustainer: Sustainer: evidence holding it up — proof/derivation where mathematical, replicated measurement where physical, successful prediction and engineering use in Philosophy-Method.
+Limits: Applies inside its stated domain in Philosophy-Method; outside assumptions (scale, idealization, regime) it must be corrected or replaced.
+
+
+Law of Excluded Middle [Philosophy-Method] verdict=sustained
+Formula: A∨¬A
+Classically every proposition is true or false, rejected in some logics.
+Personality: Zeno the Sustainer of Law (Sustainer, fictional)
+Signature-root: Signature-root version (interpretation/design, NOT a proven replacement): read Law of Excluded Middle through Seed v1 deterministic grid encoding — encode inputs as Signature cells, apply 'A∨¬A' as the invariant the cells must preserve, decode and verify by executed test. Deterministic encoding alone does not establish identity, uniqueness, or new physics/math.
+Debunker: Debunker: try to break it — violate an assumption, push scale/regime limits, seek counterexample or measurement outside error bars. If it survives only inside a domain, mark limited, not false.
+Sustainer: Sustainer: evidence holding it up — proof/derivation where mathematical, replicated measurement where physical, successful prediction and engineering use in Philosophy-Method.
+Limits: Applies inside its stated domain in Philosophy-Method; outside assumptions (scale, idealization, regime) it must be corrected or replaced.
+
+
+Supply and Demand Law [Economics] verdict=sustained
+Formula: price equilibrates quantity
+Prices move toward where quantity supplied meets demanded, ceteris paribus.
+Personality: Alma the Root-Keeper of Supply (Root-Keeper, fictional)
+Signature-root: Signature-root version (interpretation/design, NOT a proven replacement): read Supply and Demand Law through Seed v1 deterministic grid encoding — encode inputs as Signature cells, apply 'price equilibrates quantity' as the invariant the cells must preserve, decode and verify by executed test. Deterministic encoding alone does not establish identity, uniqueness, or new physics/math.
+Debunker: Debunker: try to break it — violate an assumption, push scale/regime limits, seek counterexample or measurement outside error bars. If it survives only inside a domain, mark limited, not false.
+Sustainer: Sustainer: evidence holding it up — proof/derivation where mathematical, replicated measurement where physical, successful prediction and engineering use in Economics.
+Limits: Applies inside its stated domain in Economics; outside assumptions (scale, idealization, regime) it must be corrected or replaced.
+
+
+Gresham Law [Economics] verdict=sustained
+Formula: bad money drives out good
+Overvalued money circulates while undervalued is hoarded.
+Personality: Boris the Debunker of Gresham (Debunker, fictional)
+Signature-root: Signature-root version (interpretation/design, NOT a proven replacement): read Gresham Law through Seed v1 deterministic grid encoding — encode inputs as Signature cells, apply 'bad money drives out good' as the invariant the cells must preserve, decode and verify by executed test. Deterministic encoding alone does not establish identity, uniqueness, or new physics/math.
+Debunker: Debunker: try to break it — violate an assumption, push scale/regime limits, seek counterexample or measurement outside error bars. If it survives only inside a domain, mark limited, not false.
+Sustainer: Sustainer: evidence holding it up — proof/derivation where mathematical, replicated measurement where physical, successful prediction and engineering use in Economics.
+Limits: Applies inside its stated domain in Economics; outside assumptions (scale, idealization, regime) it must be corrected or replaced.
+
+
+Say Law [Economics] verdict=sustained
+Formula: supply creates its own demand
+Production generates income to buy output, contested.
+Personality: Celia the Sustainer of Say (Sustainer, fictional)
+Signature-root: Signature-root version (interpretation/design, NOT a proven replacement): read Say Law through Seed v1 deterministic grid encoding — encode inputs as Signature cells, apply 'supply creates its own demand' as the invariant the cells must preserve, decode and verify by executed test. Deterministic encoding alone does not establish identity, uniqueness, or new physics/math.
+Debunker: Debunker: try to break it — violate an assumption, push scale/regime limits, seek counterexample or measurement outside error bars. If it survives only inside a domain, mark limited, not false.
+Sustainer: Sustainer: evidence holding it up — proof/derivation where mathematical, replicated measurement where physical, successful prediction and engineering use in Economics.
+Limits: Applies inside its stated domain in Economics; outside assumptions (scale, idealization, regime) it must be corrected or replaced.
+
+
+Quantity Theory of Money [Economics] verdict=sustained
+Formula: MV=PY
+Money times velocity equals price level times output.
+Personality: Dante the Root-Keeper of Quantity (Root-Keeper, fictional)
+Signature-root: Signature-root version (interpretation/design, NOT a proven replacement): read Quantity Theory of Money through Seed v1 deterministic grid encoding — encode inputs as Signature cells, apply 'MV=PY' as the invariant the cells must preserve, decode and verify by executed test. Deterministic encoding alone does not establish identity, uniqueness, or new physics/math.
+Debunker: Debunker: try to break it — violate an assumption, push scale/regime limits, seek counterexample or measurement outside error bars. If it survives only inside a domain, mark limited, not false.
+Sustainer: Sustainer: evidence holding it up — proof/derivation where mathematical, replicated measurement where physical, successful prediction and engineering use in Economics.
+Limits: Applies inside its stated domain in Economics; outside assumptions (scale, idealization, regime) it must be corrected or replaced.
+
+
+Phillips Curve Relation [Economics] verdict=limited
+Formula: inflation vs unemployment tradeoff
+Short-run inverse relation, unstable over time.
+Personality: Elif the Debunker of Phillips (Debunker, fictional)
+Signature-root: Signature-root version (interpretation/design, NOT a proven replacement): read Phillips Curve Relation through Seed v1 deterministic grid encoding — encode inputs as Signature cells, apply 'inflation vs unemployment tradeoff' as the invariant the cells must preserve, decode and verify by executed test. Deterministic encoding alone does not establish identity, uniqueness, or new physics/math.
+Debunker: Debunker: try to break it — violate an assumption, push scale/regime limits, seek counterexample or measurement outside error bars. If it survives only inside a domain, mark limited, not false.
+Sustainer: Sustainer: evidence holding it up — proof/derivation where mathematical, replicated measurement where physical, successful prediction and engineering use in Economics.
+Limits: Applies inside its stated domain in Economics; outside assumptions (scale, idealization, regime) it must be corrected or replaced.
