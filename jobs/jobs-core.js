@@ -2033,6 +2033,135 @@
       fees:fees, trips:trips, hazardous:hazardous, toSort:toSort,
       canFinish:canFinish, flags:flags, text:L.join('\n'), csv:csv };
   }
+  /* Hourly 2026-12-29 00:12: estimate & invoice builder.
+     The shell could compare other people's written quotes
+     and track payments, but nothing built your OWN written
+     estimate or invoice. One line per charge (name | kind
+     labor/materials/other | qty | unit price | taxable
+     yes/no); subtotals by kind, discount %, tax on the
+     taxable share after discount, deposit/paid, balance
+     due, estimate-valid-until vs invoice-due wording, and
+     a ready-to-send gate (lines, from, client, document
+     number, sane dates). Your numbers only: nothing is
+     sent, filed, charged, or collected here, no rate or
+     tax rule is invented — verify tax treatment locally. */
+  function planEstimate(job, input){
+    input=input||{};
+    var kind=String(input.kind||'estimate').toLowerCase()==='invoice'?'invoice':'estimate';
+    var docNo=clip(input.docNo,60), fromName=clip(input.fromName,120),
+        clientName=clip(input.clientName,120), notes=clip(input.notes,600);
+    function dateOk(s){ s=clip(s,10);
+      if(!/^\d{4}-\d{2}-\d{2}$/.test(s)) return '';
+      var d=new Date(s+'T00:00:00Z');
+      return isNaN(d.getTime())?'':s; }
+    var issueDate=dateOk(input.issueDate), dueDate=dateOk(input.dueDate);
+    var taxPct=qnum(input.taxPct,100), discountPct=qnum(input.discountPct,100),
+        depositPct=qnum(input.depositPct,100), paid=qnum(input.paid);
+    var raw=String(input.lines==null?'':input.lines).split('\n');
+    var items=[], flags=[], seen={};
+    var subtotal=0, taxable=0, byKind={labor:0,materials:0,other:0};
+    raw.forEach(function(line){
+      line=line.trim(); if(!line) return;
+      var p=line.split('|').map(function(x){return x.trim();});
+      var name=clip(p[0]||'',120); if(!name) return;
+      var k=String(p[1]||'other').toLowerCase();
+      if(['labor','materials','other'].indexOf(k)<0){
+        flags.push('"'+name+'" kind "'+k+'" not known — treated as other (use labor, materials, or other)');
+        k='other';
+      }
+      var qty=qnum(p[2],1000000), unit=qnum(p[3]);
+      var taxFlag=String(p[4]||'yes').toLowerCase();
+      var isTaxable=['yes','y','true','taxable'].indexOf(taxFlag)>=0;
+      if(['yes','y','true','taxable','no','n','false','exempt'].indexOf(taxFlag)<0)
+        flags.push('"'+name+'" taxable value "'+taxFlag+'" not known — treated as not taxable (use yes or no)');
+      if(qty<=0) flags.push('"'+name+'" quantity is 0 or blank — enter how many/hours, or remove the line');
+      if(unit<=0) flags.push('"'+name+'" unit price is 0 or blank — a free line is fine if intended, otherwise enter your price');
+      var amount=num(qty*unit);
+      subtotal+=amount; byKind[k]+=amount;
+      if(isTaxable) taxable+=amount;
+      var key=name.toLowerCase();
+      if(seen[key]) flags.push('duplicate line "'+name+'" — merge or rename so it is not charged twice');
+      seen[key]=true;
+      items.push({ name:name, kind:k, qty:num(qty), unitPrice:num(unit),
+        amount:amount, taxable:isTaxable });
+    });
+    subtotal=num(subtotal); taxable=num(taxable);
+    ['labor','materials','other'].forEach(function(k){ byKind[k]=num(byKind[k]); });
+    var discount=num(subtotal*discountPct/100);
+    var taxableAfter=subtotal>0?num(taxable*(subtotal-discount)/subtotal):0;
+    var tax=num(taxableAfter*taxPct/100);
+    var total=num(subtotal-discount+tax);
+    var deposit=num(total*depositPct/100);
+    var balance=num(total-deposit-paid);
+    if(balance<0) flags.push('deposit + paid exceeds the total by '+num(-balance).toFixed(2)+' — check the numbers before sending');
+    if(taxPct>30) flags.push('tax percent '+taxPct+' looks high — verify the rate and what is taxable locally, none is assumed here');
+    if(discountPct>=50&&items.length) flags.push('discount is '+discountPct+'% — confirm that is intended before sending');
+    if(depositPct>50) flags.push('deposit is '+depositPct+'% of the total — a large up-front share; make sure the client agreed in writing');
+    if(!items.length) flags.push('no lines entered — one per line: name | kind labor/materials/other | qty | unit price | taxable yes/no');
+    if(!fromName) flags.push('no "from" name — the client needs to know who this '+(kind==='invoice'?'invoice':'estimate')+' is from');
+    if(!clientName) flags.push('no client name written yet');
+    if(!docNo) flags.push('no document number — number it (e.g. EST-001 / INV-001) so payments and changes can reference it');
+    if(!issueDate) flags.push('no valid issue date (YYYY-MM-DD)');
+    if(!dueDate) flags.push(kind==='invoice'?'no valid due date (YYYY-MM-DD) — state when payment is due':'no valid-until date (YYYY-MM-DD) — state how long this estimate holds');
+    if(issueDate&&dueDate&&dueDate<issueDate)
+      flags.push((kind==='invoice'?'due date':'valid-until date')+' is before the issue date — fix the dates');
+    var ready=items.length>0&&!!fromName&&!!clientName&&!!docNo&&!!issueDate&&!!dueDate&&dueDate>=issueDate&&balance>=0;
+    function money(n){ return n.toFixed(2); }
+    var title=kind==='invoice'?'INVOICE':'ESTIMATE';
+    var L=[job.title+' — '+title+(docNo?' '+docNo:'')+' (your entries, built on this device)',
+      'Free to use. No fake employees. Nothing is sent, filed,',
+      'charged, or collected here. Every price, the tax percent,',
+      'and what is taxable are yours to verify locally — no rate',
+      'or tax rule is invented. '+(kind==='invoice'?
+        'An invoice states what is owed for work agreed/done.':
+        'An estimate is not a final bill; agree changes in writing.'),'',
+      'FROM: '+(fromName||'not written yet'),
+      'CLIENT: '+(clientName||'not written yet'),
+      'ISSUED: '+(issueDate||'not written yet')+'   '+
+        (kind==='invoice'?'DUE: ':'VALID UNTIL: ')+(dueDate||'not written yet'),
+      'READY TO SEND: '+(ready?'yes — still read it once before sending':
+        'not yet — clear the flags below first')];
+    if(items.length){
+      L.push('','LINES');
+      items.forEach(function(i){
+        L.push('  '+i.name+' ('+i.kind+(i.taxable?', taxable':', not taxable')+') '+
+          i.qty+' x '+money(i.unitPrice)+' = '+money(i.amount));
+      });
+    } else {
+      L.push('','LINES (add one per line: name | labor/materials/other | qty | unit price | taxable yes/no)',
+        '  Labor — describe the work | labor |  |  | yes',
+        '  Materials — name them | materials |  |  | yes',
+        '  Permit / disposal / other fees | other | 1 |  | no');
+    }
+    L.push('','TOTALS (your numbers only)',
+      '  Labor '+money(byKind.labor)+' · Materials '+money(byKind.materials)+
+        ' · Other '+money(byKind.other),
+      '  Subtotal '+money(subtotal)+
+        (discount>0?' − discount '+discountPct+'% ('+money(discount)+')':'')+
+        ' + tax '+taxPct+'% on taxable '+money(taxableAfter)+' ('+money(tax)+')',
+      '  TOTAL '+money(total));
+    if(deposit>0) L.push('  Deposit due ('+depositPct+'%) '+money(deposit));
+    if(paid>0) L.push('  Already paid '+money(paid));
+    L.push('  BALANCE '+(kind==='invoice'?'DUE ':'AFTER DEPOSIT/PAID ')+money(balance));
+    if(notes) L.push('','NOTES / TERMS (yours)', '  '+notes);
+    L.push('','BEFORE YOU SEND',
+      '  [ ] '+safetyFor(job),
+      '  [ ] Scope, exclusions, and change-order rule in writing',
+      '  [ ] License/permit numbers included where your area requires them (verify officially)',
+      '  [ ] Keep a copy with the job tracker; reference '+(docNo||'the document number')+' on every payment','');
+    if(flags.length){ L.push('FLAGS'); flags.forEach(function(f){ L.push('  ! '+f); }); L.push(''); }
+    L.push('Next on this page: compare written quotes, job tracker',
+      '(payments/changes/final verify), saved cases. By Anonymous of Peace.');
+    function csvCell(s){ s=String(s); return /[",\n]/.test(s)?'"'+s.replace(/"/g,'""')+'"':s; }
+    var csv=['name,kind,qty,unit_price,amount,taxable'].concat(items.map(function(i){
+      return [i.name,i.kind,i.qty,i.unitPrice,i.amount,i.taxable?'yes':'no'].map(csvCell).join(',');
+    })).join('\n')+'\n';
+    return { kind:kind, docNo:docNo, fromName:fromName, clientName:clientName,
+      issueDate:issueDate, dueDate:dueDate, items:items, byKind:byKind,
+      subtotal:subtotal, taxable:taxable, discountPct:discountPct, discount:discount,
+      taxPct:taxPct, tax:tax, total:total, depositPct:depositPct, deposit:deposit,
+      paid:paid, balance:balance, ready:ready, flags:flags, text:L.join('\n'), csv:csv };
+  }
   var api = { expand: expand, byId: byId, search: search, CALCS: CALCS, calc: calc, money: money,
     hashId: hashId, checklist: checklist, orgPlan: orgPlan, specSheet: specSheet, makeNeed: makeNeed,
     serviceFor: serviceFor, safetyFor: safetyFor, symptomsFor: symptomsFor, guidedFix: guidedFix,
@@ -2046,7 +2175,7 @@
     normalizeQuote: normalizeQuote, compareQuotes: compareQuotes, trackJob: trackJob,
     planAftercare: planAftercare, resolveProblem: resolveProblem,
     RESOLUTION_STAGES: RESOLUTION_STAGES, assessReadiness: assessReadiness,
-    READINESS_STATES: READINESS_STATES, planSchedule: planSchedule, planParts: planParts, measureJob: measureJob, planTools: planTools, planPermits: planPermits, planCleanup: planCleanup };
+    READINESS_STATES: READINESS_STATES, planSchedule: planSchedule, planParts: planParts, measureJob: measureJob, planTools: planTools, planPermits: planPermits, planCleanup: planCleanup, planEstimate: planEstimate };
   g.JobsCore = api;
   if (typeof module !== 'undefined' && module.exports) module.exports = api;
 })(typeof window !== 'undefined' ? window : globalThis);

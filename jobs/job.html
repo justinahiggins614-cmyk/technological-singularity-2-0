@@ -266,6 +266,25 @@ job.tasks.map(function(t){return '<li>'+esc(t)+'</li>';}).join('')+'</ul>'+
 '<button id="clnCsv" class="alt" type="button" disabled>Download leftovers (.csv)</button>'+
 '<button id="clnCopy" class="alt" type="button" disabled>Copy plan</button></p>'+
 '<pre id="clnOut" hidden aria-live="polite"></pre></section>'+
+'<section class="card" aria-label="Estimate and invoice builder"><h2>Estimate &amp; invoice — your own written numbers</h2>'+
+'<p class="muted">Give: estimate or invoice, document number, from/client, dates, tax/discount/deposit percents, paid so far, and one charge per line (name | kind labor/materials/other | qty | unit price | taxable yes/no). Get: subtotals by kind, tax on the taxable share after discount, total, deposit, balance due, a ready-to-send gate, and a CSV. Your numbers only, on this device; nothing is sent, filed, charged, or collected, and no rate or tax rule is invented — verify tax treatment locally.</p>'+
+'<label>Document type<select id="estKind"><option value="estimate">Estimate</option><option value="invoice">Invoice</option></select></label>'+
+'<label>Document number<input id="estDocNo" placeholder="e.g. EST-001 or INV-001"></label>'+
+'<label>From (your name / business)<input id="estFrom" placeholder="Who this is from"></label>'+
+'<label>Client<input id="estClient" placeholder="Who this is for"></label>'+
+'<label>Issue date<input id="estIssue" type="date"></label>'+
+'<label>Due date (invoice) / valid until (estimate)<input id="estDue" type="date"></label>'+
+'<label>Tax % (verify locally)<input id="estTax" type="number" min="0" step="any" placeholder="e.g. 7.25"></label>'+
+'<label>Discount %<input id="estDiscount" type="number" min="0" step="any" placeholder="0"></label>'+
+'<label>Deposit %<input id="estDeposit" type="number" min="0" step="any" placeholder="0"></label>'+
+'<label>Already paid<input id="estPaid" type="number" min="0" step="any" placeholder="0"></label>'+
+'<label>Lines, one per line: name | kind | qty | unit price | taxable yes/no<textarea id="estLines" rows="6" placeholder="Replace water heater — labor | labor | 3 | 95 | yes\n50-gal water heater | materials | 1 | 685 | yes\nPermit fee | other | 1 | 75 | no"></textarea></label>'+
+'<label>Notes / terms<textarea id="estNotes" rows="3" placeholder="Scope, exclusions, change-order rule, payment terms — yours"></textarea></label>'+
+'<p><button id="estBtn" type="button">Build estimate / invoice</button>'+
+'<button id="estDownload" class="alt" type="button" disabled>Download document (.txt)</button>'+
+'<button id="estCsv" class="alt" type="button" disabled>Download lines (.csv)</button>'+
+'<button id="estCopy" class="alt" type="button" disabled>Copy document</button></p>'+
+'<pre id="estOut" hidden aria-live="polite"></pre></section>'+
 '<section class="card"><h2>'+esc(calc.label)+'</h2><p class="muted">Real math, your numbers. Nothing is sent anywhere.</p>'+
 '<div class="calcgrid">'+calc.fields.map(function(f){return '<label>'+esc(f[1])+'<input data-k="'+f[0]+'" type="number" step="any" value="'+f[2]+'"></label>';}).join('')+'</div>'+
 '<p><button id="calcBtn" type="button">Calculate</button></p><div id="calcOut" aria-live="polite"></div></section>'+
@@ -569,6 +588,21 @@ document.getElementById('clnBtn').onclick=function(){
 document.getElementById('clnDownload').onclick=function(){if(lastCln)download(job.id+'-cleanup.txt',lastCln.text);};
 document.getElementById('clnCsv').onclick=function(){if(lastCln)download(job.id+'-cleanup.csv',lastCln.csv);};
 document.getElementById('clnCopy').onclick=function(){if(lastCln)copyText(lastCln.text);};
+var lastEst=null;
+document.getElementById('estBtn').onclick=function(){
+ function v(id){return document.getElementById(id).value;}
+ lastEst=C.planEstimate(job,{ kind:v('estKind'), docNo:v('estDocNo'),
+  fromName:v('estFrom'), clientName:v('estClient'), issueDate:v('estIssue'),
+  dueDate:v('estDue'), taxPct:v('estTax'), discountPct:v('estDiscount'),
+  depositPct:v('estDeposit'), paid:v('estPaid'), lines:v('estLines'),
+  notes:v('estNotes') });
+ var o=document.getElementById('estOut');o.hidden=false;o.textContent=lastEst.text;
+ document.getElementById('estDownload').disabled=false;
+ document.getElementById('estCsv').disabled=false;
+ document.getElementById('estCopy').disabled=false;};
+document.getElementById('estDownload').onclick=function(){if(lastEst)download(job.id+'-'+lastEst.kind+'.txt',lastEst.text);};
+document.getElementById('estCsv').onclick=function(){if(lastEst)download(job.id+'-'+lastEst.kind+'.csv',lastEst.csv);};
+document.getElementById('estCopy').onclick=function(){if(lastEst)copyText(lastEst.text);};
 var lastSet=null;
 document.getElementById('setBtn').onclick=function(){lastSet=C.completeSet(D,job);
  var o=document.getElementById('setOut');o.hidden=false;o.textContent=lastSet.text;
