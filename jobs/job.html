@@ -424,6 +424,18 @@ job.tasks.map(function(t){return '<li>'+esc(t)+'</li>';}).join('')+'</ul>'+
 '<button id="rosCsv" class="alt" type="button" disabled>Download roster (.csv)</button>'+
 '<button id="rosCopy" class="alt" type="button" disabled>Copy plan</button></p>'+
 '<pre id="rosOut" hidden aria-live="polite"></pre></section>'+
+'<section class="card" aria-label="Warranty and guarantee tracker"><h2>Warranties &amp; guarantees — cover current, open claims first</h2>'+
+'<p class="muted">Give: the business, shop or place, an as-of date, your expiring-within window in days (blank = 30), and each warranty as item | provider | ref/serial | start YYYY-MM-DD | expires YYYY-MM-DD | coverage | covered value | claim status none/open/approved/denied/closed | critical yes/no. Get: open claims first, then expired, unknown, expiring-soon and active, covered value still active vs expiring vs expired vs under open claim at your values, a cover-current gate that stays closed while a critical warranty is expired or anything is unknown, and a warranties CSV. Your entries only, on this device; this does not file, chase or decide any claim and is not a determination that anything is covered — the warranty paper itself wins, so keep it and proof of purchase.</p>'+
+'<label>Business / shop / place<input id="warProject" placeholder="Whose warranties these are"></label>'+
+'<label>As-of date<input id="warAsOf" placeholder="YYYY-MM-DD"></label>'+
+'<label>Expiring-within window, days (blank = 30)<input id="warWindow" placeholder="e.g. 30"></label>'+
+'<label>Warranties, one per line<textarea id="warItems" rows="5" placeholder="Water heater | Acme Plumbing | WH-2210 | 2025-06-01 | 2031-06-01 | tank and labor | 1800 | none | yes"></textarea></label>'+
+'<label>Notes<textarea id="warNotes" rows="2" placeholder="Where the warranty paper and proof of purchase are kept"></textarea></label>'+
+'<p><button id="warBtn" type="button">Build warranty tracker</button>'+
+'<button id="warDownload" class="alt" type="button" disabled>Download plan (.txt)</button>'+
+'<button id="warCsv" class="alt" type="button" disabled>Download warranties (.csv)</button>'+
+'<button id="warCopy" class="alt" type="button" disabled>Copy plan</button></p>'+
+'<pre id="warOut" hidden aria-live="polite"></pre></section>'+
 '<section class="card" aria-label="Bills and payments due tracker"><h2>Bills &amp; payments due — who owes what, overdue first</h2>'+
 '<p class="muted">Give: the business, shop or place, an as-of date, your due-within window in days (blank = 7), and each payment as direction in (owed to you) / out (you owe) | who | ref | issued YYYY-MM-DD | due YYYY-MM-DD | amount | paid so far | status open/paid/disputed/written-off. Get: remaining per line, overdue first with 1-30 / 31-60 / 61-90 / 90+ day aging, then unknown, due-soon, disputed, open, paid and written-off, owed-to-you vs you-owe vs net at your amounts, a payments-on-track gate that stays closed while anything is overdue or unknown, and a payments CSV. Your entries only, on this device; this does not pay, collect, chase or message anyone, adds no interest, fees or tax, and is not accounting, tax or legal advice — check each bill or invoice itself and keep proof of every payment.</p>'+
 '<label>Business / shop / place<input id="payProject" placeholder="Whose bills and invoices these are"></label>'+
@@ -914,6 +926,18 @@ document.getElementById('rosBtn').onclick=function(){
 document.getElementById('rosDownload').onclick=function(){if(lastRos)download(job.id+'-roster-plan.txt',lastRos.text);};
 document.getElementById('rosCsv').onclick=function(){if(lastRos)download(job.id+'-roster.csv',lastRos.csv);};
 document.getElementById('rosCopy').onclick=function(){if(lastRos)copyText(lastRos.text);};
+var lastWar=null;
+document.getElementById('warBtn').onclick=function(){
+ function v(id){return document.getElementById(id).value;}
+ lastWar=C.planWarranties(job,{ project:v('warProject'), asOf:v('warAsOf'),
+  expiringWithin:v('warWindow'), items:v('warItems'), notes:v('warNotes') });
+ var o=document.getElementById('warOut');o.hidden=false;o.textContent=lastWar.text;
+ document.getElementById('warDownload').disabled=false;
+ document.getElementById('warCsv').disabled=false;
+ document.getElementById('warCopy').disabled=false;};
+document.getElementById('warDownload').onclick=function(){if(lastWar)download(job.id+'-warranties.txt',lastWar.text);};
+document.getElementById('warCsv').onclick=function(){if(lastWar)download(job.id+'-warranties.csv',lastWar.csv);};
+document.getElementById('warCopy').onclick=function(){if(lastWar)copyText(lastWar.text);};
 var lastPay=null;
 document.getElementById('payBtn').onclick=function(){
  function v(id){return document.getElementById(id).value;}

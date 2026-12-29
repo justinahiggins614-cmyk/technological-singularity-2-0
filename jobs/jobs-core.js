@@ -4107,6 +4107,190 @@
       score:score, ready:ready, flags:flags,
       text:L.join('\n'), csv:csv };
   }
+  /* Hourly 2026-12-29 17:12: warranty & guarantee tracker.
+     Aftercare covered one finished job and returns tracked
+     goods going back, but nothing aged every warranty you
+     hold or gave: each line item | provider | ref/serial |
+     start YYYY-MM-DD | expires YYYY-MM-DD | coverage |
+     covered value | claim status none/open/approved/denied/
+     closed | critical yes/no, judged against your as-of
+     date and expiring-within window (blank window = 30
+     days). Open claims first, then expired, unknown,
+     expiring-soon and active. A critical expired warranty
+     or any unknown line keeps the cover-current gate
+     closed. Your entries only, on this device: this does
+     not file, chase or decide any claim and is not a
+     determination that anything is covered — the warranty
+     paper itself wins, so keep it and proof of purchase. */
+  function planWarranties(job, input){
+    input=input||{};
+    var project=clip(input.project,160);
+    var notes=clip(input.notes,600);
+    function parseDate(v){
+      var m=/^(\d{4})-(\d{2})-(\d{2})$/.exec(String(v||'').trim());
+      if(!m) return null;
+      var t=Date.UTC(+m[1],+m[2]-1,+m[3]);
+      var d=new Date(t);
+      if(d.getUTCFullYear()!==+m[1]||d.getUTCMonth()!==+m[2]-1||d.getUTCDate()!==+m[3]) return null;
+      return t;
+    }
+    function num(v){
+      if(v==null||String(v).trim()==='') return null;
+      var n=Number(String(v).replace(/[$,]/g,''));
+      return isFinite(n)?n:null;
+    }
+    function money(n){ return '$'+n.toFixed(2); }
+    function r2(n){ return Math.round(n*100)/100; }
+    var asOf=clip(input.asOf,40), asOfT=parseDate(asOf);
+    var windowDays=num(input.expiringWithin);
+    if(windowDays==null) windowDays=30;
+    var flags=[];
+    var items=String(input.items==null?'':input.items).split('\n')
+      .map(function(s){return s.trim();}).filter(function(s){return !!s;})
+      .map(function(line){
+        var p=line.split('|').map(function(s){return s.trim();});
+        return { item:clip(p[0]||'',160), provider:clip(p[1]||'',160),
+          ref:clip(p[2]||'',80),
+          start:clip(p[3]||'',40), startT:parseDate(p[3]||''),
+          expires:clip(p[4]||'',40), expiresT:parseDate(p[4]||''),
+          coverage:clip(p[5]||'',200),
+          value:num(p[6]), valueRaw:clip(p[6]||'',40),
+          claimRaw:clip(p[7]||'',40).toLowerCase(),
+          criticalRaw:clip(p[8]||'',20).toLowerCase() };
+      });
+    if(!project) flags.push('business, shop or place not named — write whose warranties these are');
+    if(asOfT==null) flags.push('as-of date is not valid YYYY-MM-DD — expired warranties cannot be judged without it');
+    if(windowDays<0) flags.push('expiring-within window cannot be negative');
+    if(!items.length) flags.push('no warranties listed — one per line: item | provider | ref/serial | start YYYY-MM-DD | expires YYYY-MM-DD | coverage | covered value | claim none/open/approved/denied/closed | critical yes/no');
+    var seen={}, valid=true;
+    items.forEach(function(r){
+      var label='"'+(r.item||'?')+'"'+(r.ref?' ('+r.ref+')':'');
+      if(!r.item){ valid=false; flags.push('item is missing on a line — name what is covered'); }
+      if(!r.provider) flags.push('no provider written for: '+label+' — who honors this warranty?');
+      if(!r.ref) flags.push('no ref/serial written for: '+label+' — a ref is how a claim is matched');
+      var key=(r.item+'|'+r.ref).toLowerCase();
+      if(r.ref&&seen[key]) flags.push('duplicate item + ref listed twice: '+label);
+      seen[key]=true;
+      if(r.start&&r.startT==null){ valid=false; flags.push('start date is not valid YYYY-MM-DD for: '+label); }
+      if(r.expires&&r.expiresT==null){ valid=false; flags.push('expiry date is not valid YYYY-MM-DD for: '+label); }
+      if(r.startT!=null&&r.expiresT!=null&&r.expiresT<r.startT)
+        flags.push('expiry date is before the start date for: '+label);
+      if(r.startT!=null&&asOfT!=null&&r.startT>asOfT)
+        flags.push('start date is in the future for: '+label+' — check the date');
+      if(!r.coverage) flags.push('no coverage written for: '+label+' — parts, labor, replacement?');
+      if(r.valueRaw&&r.value==null){ valid=false; flags.push('covered value is not a number for: '+label); }
+      if(r.value!=null&&r.value<0){ valid=false; flags.push('covered value cannot be negative for: '+label); }
+      var claimKnown=/^(none|open|approved|denied|closed)$/.test(r.claimRaw);
+      if(!claimKnown) flags.push('claim status not written as none/open/approved/denied/closed for: '+label);
+      r.critical=(r.criticalRaw==='yes');
+      if(r.criticalRaw&&!/^(yes|no)$/.test(r.criticalRaw))
+        flags.push('critical not written as yes or no for: '+label);
+      r.daysLeft=(r.expiresT!=null&&asOfT!=null)?
+        Math.round((r.expiresT-asOfT)/86400000):null;
+      if(r.claimRaw==='open') r.status='claim-open';
+      else if(r.expiresT==null||!claimKnown||asOfT==null) r.status='unknown';
+      else if(r.daysLeft<0) r.status='expired';
+      else if(r.daysLeft<=windowDays) r.status='expiring-soon';
+      else r.status='active';
+      if(r.status==='claim-open') flags.push('CLAIM OPEN: '+label+
+        ' with '+(r.provider||'provider not named')+
+        (r.daysLeft!=null?(r.daysLeft<0?', warranty expired '+r.expires+
+          ' ('+(-r.daysLeft)+' day(s) ago) — check whether the claim was filed in time':
+          ', expires '+r.expires+' ('+r.daysLeft+' day(s) left)'):'')+
+        ' — keep every claim message and proof');
+      if(r.status==='expired') flags.push((r.critical?'CRITICAL EXPIRED: ':'EXPIRED: ')+
+        label+' — cover ended '+r.expires+', '+(-r.daysLeft)+
+        ' day(s) ago; renew, replace or accept the risk in writing');
+      if(r.status==='unknown') flags.push('UNKNOWN — no usable expiry date or claim status to judge: '+label);
+      if(r.status==='expiring-soon') flags.push('EXPIRING SOON: '+label+
+        ' — expires '+r.expires+' ('+r.daysLeft+' day(s) left)'+
+        (r.critical?', marked critical':'')+
+        '; claim known faults before it ends');
+      if(r.claimRaw==='denied') flags.push('CLAIM DENIED: '+label+
+        ' — keep the denial in writing and check the warranty paper and any appeal route');
+    });
+    var rank={'claim-open':0,expired:1,unknown:2,'expiring-soon':3,active:4};
+    var sorted=items.slice().sort(function(a,b){
+      return (rank[a.status]-rank[b.status])||
+        ((a.daysLeft==null?Infinity:a.daysLeft)-
+         (b.daysLeft==null?Infinity:b.daysLeft))||
+        a.item.localeCompare(b.item); });
+    function count(st){ return items.filter(function(r){return r.status===st;}).length; }
+    var claimOpen=count('claim-open'), expired=count('expired'),
+        unknown=count('unknown'), expiringSoon=count('expiring-soon'),
+        active=count('active');
+    var criticalExpired=items.filter(function(r){
+      return r.status==='expired'&&r.critical; }).length;
+    function sumVal(list){ return r2(list.reduce(function(s,r){
+      return s+(r.value||0);},0)); }
+    var activeValue=sumVal(items.filter(function(r){
+      return r.status==='active'||r.status==='expiring-soon'; }));
+    var expiringValue=sumVal(items.filter(function(r){
+      return r.status==='expiring-soon'; }));
+    var expiredValue=sumVal(items.filter(function(r){
+      return r.status==='expired'; }));
+    var claimValue=sumVal(items.filter(function(r){
+      return r.status==='claim-open'; }));
+    var gate=[!!project,items.length>0,valid&&items.length>0&&asOfT!=null,
+      criticalExpired===0&&items.length>0,unknown===0&&items.length>0];
+    var done=gate.filter(Boolean).length;
+    var score=Math.round(done/gate.length*100);
+    var ready=done===gate.length;
+    var L=[job.title+' — WARRANTY & GUARANTEE PLAN (your entries, built on this device)',
+      'Free to use. This does not file, chase or decide any',
+      'claim and is not a determination that anything is',
+      'covered — the warranty paper itself wins, so keep it',
+      'and proof of purchase.','',
+      'BUSINESS / SHOP / PLACE: '+(project||'not named yet')+
+        '  ·  AS OF: '+(asOfT==null?'not valid yet':asOf)+
+        '  ·  EXPIRING-WITHIN WINDOW: '+windowDays+' day(s)',
+      'COVER CURRENT: '+(ready?'yes — no critical warranty expired and nothing unknown':
+        'NOT CURRENT — clear the critical-expired/unknown flags below')+
+        '  ·  completeness '+score+'% ('+done+'/'+gate.length+')'+
+        '  ·  lines '+items.length+' · claim open '+claimOpen+
+        ' · expired '+expired+' (critical '+criticalExpired+')'+
+        ' · expiring soon '+expiringSoon+' · active '+active+
+        ' · unknown '+unknown,
+      'COVERED VALUE STILL ACTIVE: '+money(activeValue)+
+        '  ·  EXPIRING SOON: '+money(expiringValue)+
+        '  ·  EXPIRED: '+money(expiredValue)+
+        '  ·  UNDER OPEN CLAIM: '+money(claimValue),
+      '','WARRANTIES, OPEN CLAIMS FIRST'];
+    if(sorted.length) sorted.forEach(function(r){
+      L.push('  ['+r.status.toUpperCase()+'] '+(r.item||'?')+
+        (r.provider?' · '+r.provider:'')+
+        (r.ref?' · ref '+r.ref:'')+
+        (r.coverage?' · covers '+r.coverage:'')+
+        (r.value!=null?' · value '+money(r.value):'')+
+        (r.critical?' · critical':'')+
+        (r.claimRaw&&r.claimRaw!=='none'?' · claim '+r.claimRaw:'')+
+        (r.expires?' · expires '+r.expires+
+          (r.daysLeft!=null?' ('+(r.daysLeft<0?(-r.daysLeft)+' day(s) ago':
+            r.daysLeft+' day(s) left')+')':''):''));
+    });
+    else L.push('  (add one warranty per line: item | provider | ref | start | expires | coverage | value | claim | critical)');
+    L.push('','Safety: '+safetyFor(job));
+    if(notes) L.push('','NOTES (yours)','  '+notes);
+    L.push('');
+    if(flags.length){ L.push('FLAGS'); flags.forEach(function(f){ L.push('  ! '+f); }); L.push(''); }
+    L.push('Next on this page: aftercare planner, returns tracker,',
+      'maintenance due planner.',
+      'By Anonymous of Peace.');
+    function csvCell(s){ s=String(s==null?'':s); return /[",\n]/.test(s)?'"'+s.replace(/"/g,'""')+'"':s; }
+    var csv=['item,provider,ref,start,expires,coverage,covered_value,claim_status,critical,computed_status']
+      .concat(sorted.map(function(r){
+        return [r.item,r.provider,r.ref,r.start,r.expires,r.coverage,
+          r.value==null?'':r.value,r.claimRaw,r.critical?'yes':'no',r.status]
+          .map(csvCell).join(','); }))
+      .join('\n')+'\n';
+    return { project:project, items:items, claimOpen:claimOpen,
+      expired:expired, criticalExpired:criticalExpired,
+      expiringSoon:expiringSoon, active:active, unknown:unknown,
+      activeValue:activeValue, expiringValue:expiringValue,
+      expiredValue:expiredValue, claimValue:claimValue,
+      score:score, ready:ready, flags:flags,
+      text:L.join('\n'), csv:csv };
+  }
   var api = { expand: expand, byId: byId, search: search, CALCS: CALCS, calc: calc, money: money,
     hashId: hashId, checklist: checklist, orgPlan: orgPlan, specSheet: specSheet, makeNeed: makeNeed,
     serviceFor: serviceFor, safetyFor: safetyFor, symptomsFor: symptomsFor, guidedFix: guidedFix,
@@ -4120,7 +4304,7 @@
     normalizeQuote: normalizeQuote, compareQuotes: compareQuotes, trackJob: trackJob,
     planAftercare: planAftercare, resolveProblem: resolveProblem,
     RESOLUTION_STAGES: RESOLUTION_STAGES, assessReadiness: assessReadiness,
-    READINESS_STATES: READINESS_STATES, planSchedule: planSchedule, planParts: planParts, measureJob: measureJob, planTools: planTools, planPermits: planPermits, planCleanup: planCleanup, planEstimate: planEstimate, planWorkLog: planWorkLog, planIntake: planIntake, planHandover: planHandover, planRiskAssessment: planRiskAssessment, planQualityInspection: planQualityInspection, planTrainingTracker: planTrainingTracker, planIncidentReport: planIncidentReport, planInventory: planInventory, planRoster: planRoster, planMaintenance: planMaintenance, planSupplierOrders: planSupplierOrders, planReturns: planReturns, planPaymentsDue: planPaymentsDue };
+    READINESS_STATES: READINESS_STATES, planSchedule: planSchedule, planParts: planParts, measureJob: measureJob, planTools: planTools, planPermits: planPermits, planCleanup: planCleanup, planEstimate: planEstimate, planWorkLog: planWorkLog, planIntake: planIntake, planHandover: planHandover, planRiskAssessment: planRiskAssessment, planQualityInspection: planQualityInspection, planTrainingTracker: planTrainingTracker, planIncidentReport: planIncidentReport, planInventory: planInventory, planRoster: planRoster, planMaintenance: planMaintenance, planSupplierOrders: planSupplierOrders, planReturns: planReturns, planPaymentsDue: planPaymentsDue, planWarranties: planWarranties };
   g.JobsCore = api;
   if (typeof module !== 'undefined' && module.exports) module.exports = api;
 })(typeof window !== 'undefined' ? window : globalThis);
