@@ -3385,6 +3385,176 @@
       totalHours:totalHours, score:score, ready:ready,
       flags:flags, text:L.join('\n'), csv:csv };
   }
+  /* Hourly 2026-12-29 11:12: maintenance & inspection due planner.
+     Inventory said what is on the shelf and training said whose
+     certificate expires, but nothing said when each vehicle,
+     machine, tool or system is next due for service: each line
+     asset | task | last done YYYY-MM-DD | every days | last
+     meter | every meter units | current meter | critical
+     yes/no | estimated cost, judged against your as-of date and
+     due-within window (blank window = 30 days). Due by date or
+     by meter (miles, hours, cycles — your units), whichever
+     comes first. Overdue and unknown items keep the
+     maintenance-current gate closed. Your entries only, on this
+     device: intervals are the ones you typed from your manual
+     or records, not a manufacturer, warranty, inspection or
+     compliance determination — follow the official manual and
+     rules for the asset, and take unsafe equipment out of use. */
+  function planMaintenance(job, input){
+    input=input||{};
+    var place=clip(input.place,160);
+    var notes=clip(input.notes,600);
+    function parseDate(v){
+      var m=/^(\d{4})-(\d{2})-(\d{2})$/.exec(String(v||'').trim());
+      if(!m) return null;
+      var t=Date.UTC(+m[1],+m[2]-1,+m[3]);
+      var d=new Date(t);
+      if(d.getUTCFullYear()!==+m[1]||d.getUTCMonth()!==+m[2]-1||d.getUTCDate()!==+m[3]) return null;
+      return t;
+    }
+    function fmtDate(t){ return t==null?'':new Date(t).toISOString().slice(0,10); }
+    function num(v){
+      if(v==null||String(v).trim()==='') return null;
+      var n=Number(String(v).replace(/[$,]/g,''));
+      return isFinite(n)?n:null;
+    }
+    function money(n){ return '$'+n.toFixed(2); }
+    var asOf=clip(input.asOf,40), asOfT=parseDate(asOf);
+    var windowDays=num(input.dueWithin);
+    if(windowDays==null) windowDays=30;
+    var flags=[];
+    var items=String(input.items==null?'':input.items).split('\n')
+      .map(function(s){return s.trim();}).filter(function(s){return !!s;})
+      .map(function(line){
+        var p=line.split('|').map(function(s){return s.trim();});
+        var lastDone=clip(p[2]||'',40);
+        var critRaw=String(p[7]||'').trim().toLowerCase();
+        return { asset:clip(p[0]||'',120), task:clip(p[1]||'',160),
+          lastDone:lastDone, lastT:parseDate(lastDone),
+          everyDays:num(p[3]), lastMeter:num(p[4]), everyMeter:num(p[5]),
+          currentMeter:num(p[6]),
+          critical:/^(yes|y|true|critical)$/.test(critRaw),
+          critKnown:/^(yes|y|true|critical|no|n|false)$/.test(critRaw),
+          cost:num(p[8]), costRaw:clip(p[8]||'',40) };
+      });
+    if(!place) flags.push('place or fleet not named — write whose assets these are (shop, home, clinic, site, vehicles)');
+    if(asOfT==null) flags.push('as-of date is not valid YYYY-MM-DD — due dates cannot be judged without it');
+    if(windowDays<0) flags.push('due-within window cannot be negative');
+    if(!items.length) flags.push('no maintenance items listed — one per line: asset | task | last done YYYY-MM-DD | every days | last meter | every meter units | current meter | critical yes/no | estimated cost (leave meter fields blank for date-only items)');
+    var seen={}, valid=true;
+    items.forEach(function(r){
+      var label='"'+(r.asset||'?')+'" '+(r.task||'?');
+      if(!r.asset){ valid=false; flags.push('asset name missing on a line'); }
+      if(!r.task){ valid=false; flags.push('maintenance task missing for: '+label); }
+      var key=(r.asset+'|'+r.task).toLowerCase();
+      if(seen[key]) flags.push('duplicate asset + task listed twice: '+label);
+      seen[key]=true;
+      var hasDateBasis=r.lastT!=null&&r.everyDays!=null&&r.everyDays>0;
+      var hasMeterBasis=r.lastMeter!=null&&r.everyMeter!=null&&r.everyMeter>0&&r.currentMeter!=null;
+      if(r.lastDone&&r.lastT==null){ valid=false; flags.push('last done is not valid YYYY-MM-DD for: '+label); }
+      if(r.everyDays!=null&&r.everyDays<=0){ valid=false; flags.push('every-days interval must be more than zero for: '+label); }
+      if(r.everyMeter!=null&&r.everyMeter<=0){ valid=false; flags.push('every-meter interval must be more than zero for: '+label); }
+      if(r.lastT!=null&&asOfT!=null&&r.lastT>asOfT) flags.push('last done is in the future for: '+label+' — check the date');
+      if(r.lastMeter!=null&&r.currentMeter!=null&&r.currentMeter<r.lastMeter)
+        flags.push('current meter is below last meter for: '+label+' — check the readings');
+      if(!r.critKnown) flags.push('critical yes/no not written for: '+label);
+      if(r.costRaw&&r.cost==null){ valid=false; flags.push('estimated cost is not a number for: '+label); }
+      if(r.cost!=null&&r.cost<0){ valid=false; flags.push('estimated cost cannot be negative for: '+label); }
+      r.dueDateT=hasDateBasis?r.lastT+r.everyDays*86400000:null;
+      r.dueMeter=(r.lastMeter!=null&&r.everyMeter!=null&&r.everyMeter>0)?r.lastMeter+r.everyMeter:null;
+      r.daysLeft=(r.dueDateT!=null&&asOfT!=null)?Math.round((r.dueDateT-asOfT)/86400000):null;
+      r.meterLeft=(r.dueMeter!=null&&r.currentMeter!=null)?Math.round((r.dueMeter-r.currentMeter)*100)/100:null;
+      var dateOver=r.daysLeft!=null&&r.daysLeft<0;
+      var meterOver=r.meterLeft!=null&&r.meterLeft<=0;
+      var dateSoon=r.daysLeft!=null&&r.daysLeft>=0&&r.daysLeft<=windowDays;
+      var meterSoon=r.meterLeft!=null&&r.meterLeft>0&&r.everyMeter>0&&r.meterLeft<=r.everyMeter*0.1;
+      if(dateOver||meterOver) r.status='overdue';
+      else if(!hasDateBasis&&!hasMeterBasis) r.status='unknown';
+      else if(asOfT==null&&hasDateBasis&&!hasMeterBasis) r.status='unknown';
+      else if(dateSoon||meterSoon) r.status='due-soon';
+      else r.status='ok';
+      if(r.status==='overdue') flags.push('OVERDUE'+(r.critical?' (CRITICAL)':'')+': '+label+
+        (dateOver?' — due '+fmtDate(r.dueDateT)+', '+(-r.daysLeft)+' day(s) ago':'')+
+        (meterOver?' — meter due at '+r.dueMeter+', now '+r.currentMeter:''));
+      if(r.status==='unknown') flags.push('UNKNOWN — no usable date or meter interval to judge: '+label);
+      if(r.status==='due-soon') flags.push('DUE SOON'+(r.critical?' (CRITICAL)':'')+': '+label+
+        (r.daysLeft!=null?' — due '+fmtDate(r.dueDateT)+' ('+r.daysLeft+' day(s))':'')+
+        (r.meterLeft!=null?' — '+r.meterLeft+' meter unit(s) left':''));
+    });
+    var rank={overdue:0,unknown:1,'due-soon':2,ok:3};
+    var sorted=items.slice().sort(function(a,b){
+      return (rank[a.status]-rank[b.status])||
+        ((a.daysLeft==null?Infinity:a.daysLeft)-(b.daysLeft==null?Infinity:b.daysLeft))||
+        a.asset.localeCompare(b.asset)||a.task.localeCompare(b.task); });
+    function count(st){ return items.filter(function(r){return r.status===st;}).length; }
+    var overdue=count('overdue'), unknown=count('unknown'),
+        dueSoon=count('due-soon'), okCount=count('ok');
+    var critOverdue=items.filter(function(r){return r.status==='overdue'&&r.critical;}).length;
+    var upcomingCost=Math.round(items.filter(function(r){
+      return r.status==='overdue'||r.status==='due-soon'; })
+      .reduce(function(s,r){return s+(r.cost||0);},0)*100)/100;
+    var totalCost=Math.round(items.reduce(function(s,r){return s+(r.cost||0);},0)*100)/100;
+    var gate=[!!place,items.length>0,valid&&items.length>0&&asOfT!=null,
+      overdue===0&&items.length>0,unknown===0&&items.length>0];
+    var done=gate.filter(Boolean).length;
+    var score=Math.round(done/gate.length*100);
+    var ready=done===gate.length;
+    var L=[job.title+' — MAINTENANCE & INSPECTION DUE PLAN (your entries, built on this device)',
+      'Free to use. Intervals are the ones you typed from your',
+      'manual or records — not a manufacturer, warranty,',
+      'inspection or compliance determination. Follow the official',
+      'manual and rules for each asset; take unsafe equipment',
+      'out of use. Nothing is booked, ordered or filed.','',
+      'PLACE / FLEET: '+(place||'not named yet')+
+        '  ·  AS OF: '+(asOfT==null?'not valid yet':asOf)+
+        '  ·  DUE-WITHIN WINDOW: '+windowDays+' day(s)',
+      'MAINTENANCE CURRENT: '+(ready?'yes — nothing overdue and nothing unknown':
+        'NOT CURRENT — clear the overdue/unknown flags below')+
+        '  ·  completeness '+score+'% ('+done+'/'+gate.length+')'+
+        '  ·  items '+items.length+' · overdue '+overdue+
+        (critOverdue?' ('+critOverdue+' critical)':'')+
+        ' · due soon '+dueSoon+' · ok '+okCount+' · unknown '+unknown,
+      'ESTIMATED COST AT YOUR PRICES: overdue + due soon '+money(upcomingCost)+
+        ' · all listed items '+money(totalCost),
+      '','ITEMS, OVERDUE FIRST'];
+    if(sorted.length) sorted.forEach(function(r){
+      L.push('  ['+r.status.toUpperCase()+(r.critical?' · CRITICAL':'')+'] '+
+        (r.asset||'?')+' — '+(r.task||'?')+
+        (r.lastDone?' · last done '+r.lastDone:'')+
+        (r.dueDateT!=null?' · due '+fmtDate(r.dueDateT)+
+          (r.daysLeft!=null?' ('+(r.daysLeft<0?(-r.daysLeft)+' day(s) overdue':r.daysLeft+' day(s) left')+')':''):'')+
+        (r.dueMeter!=null?' · meter due at '+r.dueMeter+
+          (r.currentMeter!=null?', now '+r.currentMeter:''):'')+
+        (r.cost!=null?' · est. '+money(r.cost):''));
+    });
+    else L.push('  (add one item per line: asset | task | last done | every days | last meter | every meter | current meter | critical | est. cost)');
+    L.push('','Safety: '+safetyFor(job));
+    if(notes) L.push('','NOTES (yours)','  '+notes);
+    L.push('');
+    if(flags.length){ L.push('FLAGS'); flags.forEach(function(f){ L.push('  ! '+f); }); L.push(''); }
+    L.push('Next on this page: inventory & reorder planner,',
+      'training & certification tracker, saved cases.',
+      'By Anonymous of Peace.');
+    function csvCell(s){ s=String(s==null?'':s); return /[",\n]/.test(s)?'"'+s.replace(/"/g,'""')+'"':s; }
+    var csv=['asset,task,last_done,every_days,due_date,days_left,last_meter,every_meter,due_meter,current_meter,meter_left,critical,estimated_cost,status']
+      .concat(sorted.map(function(r){
+        return [r.asset,r.task,r.lastDone,
+          r.everyDays==null?'':r.everyDays,fmtDate(r.dueDateT),
+          r.daysLeft==null?'':r.daysLeft,
+          r.lastMeter==null?'':r.lastMeter,
+          r.everyMeter==null?'':r.everyMeter,
+          r.dueMeter==null?'':r.dueMeter,
+          r.currentMeter==null?'':r.currentMeter,
+          r.meterLeft==null?'':r.meterLeft,
+          r.critical?'yes':'no',r.cost==null?'':r.cost,r.status]
+          .map(csvCell).join(','); }))
+      .join('\n')+'\n';
+    return { place:place, items:items, overdue:overdue,
+      critOverdue:critOverdue, dueSoon:dueSoon, ok:okCount,
+      unknown:unknown, upcomingCost:upcomingCost, totalCost:totalCost,
+      score:score, ready:ready, flags:flags,
+      text:L.join('\n'), csv:csv };
+  }
   var api = { expand: expand, byId: byId, search: search, CALCS: CALCS, calc: calc, money: money,
     hashId: hashId, checklist: checklist, orgPlan: orgPlan, specSheet: specSheet, makeNeed: makeNeed,
     serviceFor: serviceFor, safetyFor: safetyFor, symptomsFor: symptomsFor, guidedFix: guidedFix,
@@ -3398,7 +3568,7 @@
     normalizeQuote: normalizeQuote, compareQuotes: compareQuotes, trackJob: trackJob,
     planAftercare: planAftercare, resolveProblem: resolveProblem,
     RESOLUTION_STAGES: RESOLUTION_STAGES, assessReadiness: assessReadiness,
-    READINESS_STATES: READINESS_STATES, planSchedule: planSchedule, planParts: planParts, measureJob: measureJob, planTools: planTools, planPermits: planPermits, planCleanup: planCleanup, planEstimate: planEstimate, planWorkLog: planWorkLog, planIntake: planIntake, planHandover: planHandover, planRiskAssessment: planRiskAssessment, planQualityInspection: planQualityInspection, planTrainingTracker: planTrainingTracker, planIncidentReport: planIncidentReport, planInventory: planInventory, planRoster: planRoster };
+    READINESS_STATES: READINESS_STATES, planSchedule: planSchedule, planParts: planParts, measureJob: measureJob, planTools: planTools, planPermits: planPermits, planCleanup: planCleanup, planEstimate: planEstimate, planWorkLog: planWorkLog, planIntake: planIntake, planHandover: planHandover, planRiskAssessment: planRiskAssessment, planQualityInspection: planQualityInspection, planTrainingTracker: planTrainingTracker, planIncidentReport: planIncidentReport, planInventory: planInventory, planRoster: planRoster, planMaintenance: planMaintenance };
   g.JobsCore = api;
   if (typeof module !== 'undefined' && module.exports) module.exports = api;
 })(typeof window !== 'undefined' ? window : globalThis);

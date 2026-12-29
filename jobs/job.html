@@ -424,6 +424,18 @@ job.tasks.map(function(t){return '<li>'+esc(t)+'</li>';}).join('')+'</ul>'+
 '<button id="rosCsv" class="alt" type="button" disabled>Download roster (.csv)</button>'+
 '<button id="rosCopy" class="alt" type="button" disabled>Copy plan</button></p>'+
 '<pre id="rosOut" hidden aria-live="polite"></pre></section>'+
+'<section class="card" aria-label="Maintenance and inspection due planner"><h2>Maintenance &amp; inspection due — what service is overdue</h2>'+
+'<p class="muted">Give: the place or fleet, an as-of date, your due-within window in days (blank = 30), and each item as asset | task | last done YYYY-MM-DD | every days | last meter | every meter units | current meter | critical yes/no | estimated cost (leave meter fields blank for date-only items; meter can be miles, hours or cycles). Get: due date and due meter, whichever comes first, overdue first then unknown, due-soon and ok, critical overdue called out, estimated cost of overdue + due-soon work at your prices, a maintenance-current gate that stays closed while anything is overdue or unknown, and an items CSV. Your entries only, on this device; intervals are the ones you typed from your manual or records, not a manufacturer, warranty, inspection or compliance determination — follow the official manual and rules for each asset and take unsafe equipment out of use. Nothing is booked, ordered or filed.</p>'+
+'<label>Place / fleet<input id="mntPlace" placeholder="Shop, home, clinic, site, vehicles"></label>'+
+'<label>As-of date<input id="mntAsOf" placeholder="YYYY-MM-DD"></label>'+
+'<label>Due-within window, days (blank = 30)<input id="mntWindow" placeholder="e.g. 30"></label>'+
+'<label>Maintenance items, one per line<textarea id="mntItems" rows="5" placeholder="Work van | oil change | 2026-09-01 | 180 | 48200 | 5000 | 52900 | yes | 90"></textarea></label>'+
+'<label>Notes<textarea id="mntNotes" rows="2" placeholder="Manual page, who services it, parts on hand"></textarea></label>'+
+'<p><button id="mntBtn" type="button">Build maintenance plan</button>'+
+'<button id="mntDownload" class="alt" type="button" disabled>Download plan (.txt)</button>'+
+'<button id="mntCsv" class="alt" type="button" disabled>Download items (.csv)</button>'+
+'<button id="mntCopy" class="alt" type="button" disabled>Copy plan</button></p>'+
+'<pre id="mntOut" hidden aria-live="polite"></pre></section>'+
 '<section class="card"><h2>'+esc(calc.label)+'</h2><p class="muted">Real math, your numbers. Nothing is sent anywhere.</p>'+
 '<div class="calcgrid">'+calc.fields.map(function(f){return '<label>'+esc(f[1])+'<input data-k="'+f[0]+'" type="number" step="any" value="'+f[2]+'"></label>';}).join('')+'</div>'+
 '<p><button id="calcBtn" type="button">Calculate</button></p><div id="calcOut" aria-live="polite"></div></section>'+
@@ -866,6 +878,18 @@ document.getElementById('rosBtn').onclick=function(){
 document.getElementById('rosDownload').onclick=function(){if(lastRos)download(job.id+'-roster-plan.txt',lastRos.text);};
 document.getElementById('rosCsv').onclick=function(){if(lastRos)download(job.id+'-roster.csv',lastRos.csv);};
 document.getElementById('rosCopy').onclick=function(){if(lastRos)copyText(lastRos.text);};
+var lastMnt=null;
+document.getElementById('mntBtn').onclick=function(){
+ function v(id){return document.getElementById(id).value;}
+ lastMnt=C.planMaintenance(job,{ place:v('mntPlace'), asOf:v('mntAsOf'),
+  dueWithin:v('mntWindow'), items:v('mntItems'), notes:v('mntNotes') });
+ var o=document.getElementById('mntOut');o.hidden=false;o.textContent=lastMnt.text;
+ document.getElementById('mntDownload').disabled=false;
+ document.getElementById('mntCsv').disabled=false;
+ document.getElementById('mntCopy').disabled=false;};
+document.getElementById('mntDownload').onclick=function(){if(lastMnt)download(job.id+'-maintenance-plan.txt',lastMnt.text);};
+document.getElementById('mntCsv').onclick=function(){if(lastMnt)download(job.id+'-maintenance.csv',lastMnt.csv);};
+document.getElementById('mntCopy').onclick=function(){if(lastMnt)copyText(lastMnt.text);};
 var lastSet=null;
 document.getElementById('setBtn').onclick=function(){lastSet=C.completeSet(D,job);
  var o=document.getElementById('setOut');o.hidden=false;o.textContent=lastSet.text;
