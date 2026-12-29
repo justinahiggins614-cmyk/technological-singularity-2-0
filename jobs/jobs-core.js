@@ -1629,6 +1629,154 @@
       totalArea:totalArea, totalVolume:totalVolume, totalLinear:totalLinear,
       totalCost:totalCost, flags:flags, text:L.join('\n'), csv:csv };
   }
+  /* Hourly 2026-12-28 21:12: tool & safety-gear readiness /
+     rental-vs-buy planner. Measure (20:12) and parts (19:12)
+     cover quantities and materials, but nothing decided the
+     tools and safety gear themselves: own/borrow/rent/buy/
+     missing per item, rent total vs buy price with break-even
+     days, refundable deposits kept separate from cost,
+     contingency + budget check, and a hard readiness gate —
+     missing/expired/replace safety gear means do not start.
+     User prices/rates only, on-device; nothing is rented,
+     bought, reserved, or booked here, and no rental-shop
+     availability or price is claimed. */
+  function planTools(job, input){
+    input=input||{};
+    var task=clip(input.task,300);
+    var budget=qnum(input.budget,100000000);
+    var contingencyPct=Math.min(100,qnum(input.contingencyPct,100));
+    var raw=String(input.lines==null?'':input.lines).split('\n');
+    var items=[], flags=[], seen={};
+    var chosenCost=0, deposits=0, readyNow=0, planned=0, blocked=0, safetyCount=0;
+    raw.forEach(function(line){
+      line=line.trim(); if(!line) return;
+      var p=line.split('|').map(function(x){return x.trim();});
+      var name=clip(p[0]||'',120); if(!name) return;
+      var kind=String(p[1]||'tool').toLowerCase();
+      if(['tool','safety','consumable'].indexOf(kind)<0){
+        flags.push('"'+name+'" kind "'+kind+'" not known — treated as tool (use tool, safety, or consumable)');
+        kind='tool';
+      }
+      var status=String(p[2]||'missing').toLowerCase();
+      if(['own','borrow','rent','buy','missing'].indexOf(status)<0){
+        flags.push('"'+name+'" status "'+status+'" not known — treated as missing (use own, borrow, rent, buy, or missing)');
+        status='missing';
+      }
+      var days=Math.round(qnum(p[3],3650));
+      var rentPerDay=qnum(p[4],1000000), buyPrice=qnum(p[5],1000000),
+          deposit=qnum(p[6],1000000);
+      var condition=String(p[7]||'ok').toLowerCase();
+      if(['ok','check','replace','expired'].indexOf(condition)<0){
+        flags.push('"'+name+'" condition "'+condition+'" not known — treated as check (use ok, check, replace, or expired)');
+        condition='check';
+      }
+      if(kind==='safety') safetyCount++;
+      var rentTotal=(days>0&&rentPerDay>0)?num(days*rentPerDay):0;
+      var breakEven=(rentPerDay>0&&buyPrice>0)?num(buyPrice/rentPerDay,1):null;
+      var cheaper=null;
+      if(rentTotal>0&&buyPrice>0) cheaper=rentTotal<buyPrice?'rent':(buyPrice<rentTotal?'buy':'either');
+      else if(rentTotal>0) cheaper='rent';
+      else if(buyPrice>0) cheaper='buy';
+      var cost=0, depositDue=0, state='';
+      if(status==='own'||status==='borrow'){
+        if(condition==='ok'){ state='ready'; readyNow++; }
+        else { state='blocked'; blocked++;
+          flags.push('"'+name+'" is on hand but condition is "'+condition+'" — '+
+            (kind==='safety'?'safety gear in that state means do not start until it is replaced':'repair/replace or plan a rental before starting')); }
+      } else if(status==='rent'){
+        state='planned'; planned++; cost=rentTotal; depositDue=deposit;
+        if(days<=0) flags.push('"'+name+'" marked rent but no days needed entered — rent total will be wrong');
+        if(rentPerDay<=0) flags.push('"'+name+'" marked rent but no rent-per-day entered — enter the rate you were quoted');
+        if(cheaper==='buy') flags.push('"'+name+'" renting '+days+' day(s) costs '+rentTotal+' vs buying at '+buyPrice+' — buying is cheaper on your numbers (break-even '+breakEven+' days)');
+      } else if(status==='buy'){
+        state='planned'; planned++; cost=buyPrice;
+        if(buyPrice<=0) flags.push('"'+name+'" marked buy but no buy price entered — total will be low');
+        if(cheaper==='rent') flags.push('"'+name+'" buying costs '+buyPrice+' vs renting '+days+' day(s) at '+rentTotal+' — renting is cheaper on your numbers (break-even '+breakEven+' days)');
+      } else { /* missing */
+        state='blocked'; blocked++;
+        if(cheaper==='rent'){ cost=rentTotal; depositDue=deposit; }
+        else if(cheaper==='buy'||cheaper==='either'){ cost=buyPrice; }
+        flags.push('"'+name+'" is missing — '+(cheaper?
+          'cheaper on your numbers: '+cheaper+' ('+(cheaper==='rent'?rentTotal:buyPrice)+'); decide and reserve/buy before the prep-by date':
+          'enter rent-per-day + days and/or a buy price to compare rent vs buy'));
+        if(kind==='safety') flags.push('SAFETY GATE: "'+name+'" is safety gear and missing — do not start without it; never improvise safety gear');
+      }
+      if(kind==='safety'&&(condition==='expired'||condition==='replace')&&status!=='own'&&status!=='borrow')
+        flags.push('SAFETY GATE: "'+name+'" condition is "'+condition+'" — only start with in-date, working safety gear in hand');
+      var key=name.toLowerCase();
+      if(seen[key]) flags.push('duplicate line "'+name+'" — merge or rename so costs are not double-counted');
+      seen[key]=true;
+      chosenCost+=cost; deposits+=depositDue;
+      items.push({ name:name, kind:kind, status:status, days:days,
+        rentPerDay:rentPerDay, buyPrice:buyPrice, deposit:deposit,
+        condition:condition, rentTotal:rentTotal, breakEvenDays:breakEven,
+        cheaper:cheaper, cost:num(cost), depositDue:num(depositDue), state:state });
+    });
+    chosenCost=num(chosenCost); deposits=num(deposits);
+    var contingency=num(chosenCost*contingencyPct/100);
+    var grandTotal=num(chosenCost+contingency);
+    var cashUpFront=num(grandTotal+deposits);
+    var overBudget=budget>0&&grandTotal>budget;
+    var readinessPct=items.length?Math.round((readyNow+planned)/items.length*100):0;
+    var canStart=items.length>0&&blocked===0;
+    if(!task) flags.push('no task written yet — name what these tools are for');
+    if(!items.length) flags.push('no lines entered — one per line: name | kind tool/safety/consumable | status own/borrow/rent/buy/missing | days | rent per day | buy price | deposit | condition ok/check/replace/expired');
+    if(items.length&&safetyCount===0) flags.push('no safety gear listed — add the safety items for this job (eye/ear/hand/respiratory/fall protection as the task needs) before starting');
+    if(overBudget) flags.push('over budget by '+num(grandTotal-budget)+' on your numbers — rent instead of buy, borrow, or raise the budget');
+    function money(n){ return n.toFixed(2); }
+    var L=[job.title+' — TOOL & SAFETY-GEAR PLANNER (your prices, built on this device)',
+      'Free to use. No fake employees. Nothing is rented, bought,',
+      'reserved, or booked here, and no shop availability or price',
+      'is claimed — rates are the ones you entered. Deposits are',
+      'refundable cash held, kept separate from cost below.','',
+      'TASK: '+(task||'not written yet'),
+      'READINESS: '+readinessPct+'% ('+readyNow+' ready now, '+planned+
+        ' planned rent/buy, '+blocked+' blocked of '+items.length+') — '+
+        (canStart?'every listed item is ready or planned; still inspect gear in hand before starting':
+          'NOT ready to start until blocked items are resolved')];
+    if(items.length){
+      L.push('','ITEMS');
+      items.forEach(function(i){
+        L.push('  ['+(i.state==='ready'?'x':i.state==='planned'?'~':' ')+'] '+i.name+
+          ' ('+i.kind+', '+i.status+(i.condition!=='ok'?', condition '+i.condition:'')+')'+
+          (i.rentTotal>0?' rent '+i.days+'d = '+money(i.rentTotal):'')+
+          (i.buyPrice>0?' buy '+money(i.buyPrice):'')+
+          (i.breakEvenDays!=null?' break-even '+i.breakEvenDays+'d':'')+
+          (i.cost>0?' → planned cost '+money(i.cost):'')+
+          (i.depositDue>0?' + refundable deposit '+money(i.depositDue):''));
+      });
+      L.push('','TOTALS (your numbers only)',
+        '  Planned rent/buy cost: '+money(chosenCost),
+        '  Contingency '+contingencyPct+'%: '+money(contingency),
+        '  Grand total cost: '+money(grandTotal)+
+          (budget>0?' (budget '+money(budget)+(overBudget?', OVER by '+money(grandTotal-budget):', within budget')+')':''),
+        '  Refundable deposits held: '+money(deposits),
+        '  Cash needed up front (total + deposits): '+money(cashUpFront));
+    } else if((job.tools||[]).length){
+      L.push('','START FROM THIS JOB\'S TOOL LIST (mark each own/borrow/rent/buy/missing)');
+      job.tools.forEach(function(t){ L.push('  [ ] '+t+' | tool | missing | 1 | 0 | 0 | 0 | ok'); });
+      L.push('  [ ] Safety gear for this task | safety | missing | 1 | 0 | 0 | 0 | ok');
+    }
+    L.push('','BEFORE YOU START','  [ ] '+safetyFor(job),
+      '  [ ] Inspect every tool and safety item in hand; check expiry dates',
+      '  [ ] Confirm rental pickup/return times against the schedule planner',
+      '  [ ] Photo the gear laid out — proves condition before and after rental','');
+    if(flags.length){ L.push('FLAGS'); flags.forEach(function(f){ L.push('  ! '+f); }); L.push(''); }
+    L.push('Next on this page: schedule planner (prep-by date), DIY-vs-pro',
+      'readiness, guided fix plan, parts & materials planner.',
+      'By Anonymous of Peace.');
+    function csvCell(s){ s=String(s); return /[",\n]/.test(s)?'"'+s.replace(/"/g,'""')+'"':s; }
+    var csv=['name,kind,status,condition,days,rent_per_day,rent_total,buy_price,break_even_days,cheaper,planned_cost,deposit_due,state'].concat(items.map(function(i){
+      return [i.name,i.kind,i.status,i.condition,i.days,i.rentPerDay,i.rentTotal,i.buyPrice,
+        i.breakEvenDays==null?'':i.breakEvenDays,i.cheaper||'',i.cost,i.depositDue,i.state].map(csvCell).join(',');
+    })).join('\n')+'\n';
+    return { task:task, items:items, readyNow:readyNow, planned:planned,
+      blocked:blocked, safetyCount:safetyCount, readinessPct:readinessPct,
+      canStart:canStart, chosenCost:chosenCost, contingencyPct:contingencyPct,
+      contingency:contingency, grandTotal:grandTotal, deposits:deposits,
+      cashUpFront:cashUpFront, budget:budget, overBudget:overBudget,
+      flags:flags, text:L.join('\n'), csv:csv };
+  }
   var api = { expand: expand, byId: byId, search: search, CALCS: CALCS, calc: calc, money: money,
     hashId: hashId, checklist: checklist, orgPlan: orgPlan, specSheet: specSheet, makeNeed: makeNeed,
     serviceFor: serviceFor, safetyFor: safetyFor, symptomsFor: symptomsFor, guidedFix: guidedFix,
@@ -1642,7 +1790,7 @@
     normalizeQuote: normalizeQuote, compareQuotes: compareQuotes, trackJob: trackJob,
     planAftercare: planAftercare, resolveProblem: resolveProblem,
     RESOLUTION_STAGES: RESOLUTION_STAGES, assessReadiness: assessReadiness,
-    READINESS_STATES: READINESS_STATES, planSchedule: planSchedule, planParts: planParts, measureJob: measureJob };
+    READINESS_STATES: READINESS_STATES, planSchedule: planSchedule, planParts: planParts, measureJob: measureJob, planTools: planTools };
   g.JobsCore = api;
   if (typeof module !== 'undefined' && module.exports) module.exports = api;
 })(typeof window !== 'undefined' ? window : globalThis);

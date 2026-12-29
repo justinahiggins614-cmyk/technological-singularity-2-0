@@ -232,6 +232,18 @@ job.tasks.map(function(t){return '<li>'+esc(t)+'</li>';}).join('')+'</ul>'+
 '<button id="prtCsv" class="alt" type="button" disabled>Download items (.csv)</button>'+
 '<button id="prtCopy" class="alt" type="button" disabled>Copy plan</button></p>'+
 '<pre id="prtOut" hidden aria-live="polite"></pre></section>'+
+'<section class="card" aria-label="Tool and safety gear planner"><h2>Tools &amp; safety gear — rent vs buy, ready to start?</h2>'+
+'<p class="muted">Give: one item per line (name | kind tool/safety/consumable | status own/borrow/rent/buy/missing | days | rent per day | buy price | deposit | condition ok/check/replace/expired), contingency and budget. Get: readiness gate (missing or expired safety gear = do not start), rent-vs-buy break-even per item, planned cost with refundable deposits kept separate, and a CSV. Your prices only, on this device; nothing is rented, bought, reserved, or booked for you.</p>'+
+'<label>Task<input id="tolTask" placeholder="e.g. Replace kitchen faucet"></label>'+
+'<label>Items, one per line: name | kind | status | days | rent/day | buy price | deposit | condition<textarea id="tolLines" rows="6" placeholder="Basin wrench | tool | rent | 2 | 8.00 | 24.99 | 20.00 | ok\nSafety glasses | safety | own | 0 | 0 | 0 | 0 | ok\nWork gloves | safety | buy | 0 | 0 | 9.99 | 0 | ok\nPipe cutter | tool | missing | 2 | 12.00 | 39.99 | 30.00 | ok"></textarea></label>'+
+'<div class="calcgrid">'+
+'<label>Contingency (%)<input id="tolContingency" type="number" min="0" max="100" step="any" value="10"></label>'+
+'<label>Budget (0 = none)<input id="tolBudget" type="number" min="0" step="any" value="0"></label></div>'+
+'<p><button id="tolBtn" type="button">Build tool plan</button>'+
+'<button id="tolDownload" class="alt" type="button" disabled>Download plan (.txt)</button>'+
+'<button id="tolCsv" class="alt" type="button" disabled>Download items (.csv)</button>'+
+'<button id="tolCopy" class="alt" type="button" disabled>Copy plan</button></p>'+
+'<pre id="tolOut" hidden aria-live="polite"></pre></section>'+
 '<section class="card"><h2>'+esc(calc.label)+'</h2><p class="muted">Real math, your numbers. Nothing is sent anywhere.</p>'+
 '<div class="calcgrid">'+calc.fields.map(function(f){return '<label>'+esc(f[1])+'<input data-k="'+f[0]+'" type="number" step="any" value="'+f[2]+'"></label>';}).join('')+'</div>'+
 '<p><button id="calcBtn" type="button">Calculate</button></p><div id="calcOut" aria-live="polite"></div></section>'+
@@ -499,6 +511,18 @@ document.getElementById('prtBtn').onclick=function(){
 document.getElementById('prtDownload').onclick=function(){if(lastPrt)download(job.id+'-parts.txt',lastPrt.text);};
 document.getElementById('prtCsv').onclick=function(){if(lastPrt)download(job.id+'-parts.csv',lastPrt.csv);};
 document.getElementById('prtCopy').onclick=function(){if(lastPrt)copyText(lastPrt.text);};
+var lastTol=null;
+document.getElementById('tolBtn').onclick=function(){
+ function v(id){return document.getElementById(id).value;}
+ lastTol=C.planTools(job,{ task:v('tolTask'), lines:v('tolLines'),
+  contingencyPct:v('tolContingency'), budget:v('tolBudget') });
+ var o=document.getElementById('tolOut');o.hidden=false;o.textContent=lastTol.text;
+ document.getElementById('tolDownload').disabled=false;
+ document.getElementById('tolCsv').disabled=false;
+ document.getElementById('tolCopy').disabled=false;};
+document.getElementById('tolDownload').onclick=function(){if(lastTol)download(job.id+'-tools.txt',lastTol.text);};
+document.getElementById('tolCsv').onclick=function(){if(lastTol)download(job.id+'-tools.csv',lastTol.csv);};
+document.getElementById('tolCopy').onclick=function(){if(lastTol)copyText(lastTol.text);};
 var lastSet=null;
 document.getElementById('setBtn').onclick=function(){lastSet=C.completeSet(D,job);
  var o=document.getElementById('setOut');o.hidden=false;o.textContent=lastSet.text;
