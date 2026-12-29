@@ -2162,6 +2162,139 @@
       taxPct:taxPct, tax:tax, total:total, depositPct:depositPct, deposit:deposit,
       paid:paid, balance:balance, ready:ready, flags:flags, text:L.join('\n'), csv:csv };
   }
+  /* Hourly 2026-12-29 01:12: time, mileage & expense log.
+     The shell could build an estimate/invoice, but nothing
+     recorded the hours, miles, and out-of-pocket costs that
+     feed it. One line per entry (date | kind
+     time/mileage/expense | description | qty hours-or-miles
+     | unit rate-or-cost | receipt yes/no | billable yes/no);
+     blank unit on time/mileage uses your entered hourly /
+     per-mile rate. Totals by kind, billable vs not, hours,
+     miles, missing-receipt and undated flags, records-ready
+     gate, CSV. Your entries and rates only: no mileage or
+     tax rate is invented, nothing is filed or claimed here,
+     not tax advice — keep receipts, verify rules officially. */
+  function planWorkLog(job, input){
+    input=input||{};
+    var clientName=clip(input.clientName,120), notes=clip(input.notes,600);
+    function dateOk(s){ s=clip(s,10);
+      if(!/^\d{4}-\d{2}-\d{2}$/.test(s)) return '';
+      var d=new Date(s+'T00:00:00Z');
+      return isNaN(d.getTime())?'':s; }
+    var today=dateOk(input.today);
+    var hourlyRate=qnum(input.hourlyRate), mileageRate=qnum(input.mileageRate,1000);
+    var raw=String(input.lines==null?'':input.lines).split('\n');
+    var items=[], flags=[], seen={};
+    var byKind={time:0,mileage:0,expense:0};
+    var billableTotal=0, total=0, hours=0, miles=0;
+    var missingReceipts=0, undated=0;
+    raw.forEach(function(line){
+      line=line.trim(); if(!line) return;
+      var p=line.split('|').map(function(x){return x.trim();});
+      var date=dateOk(p[0]||'');
+      var k=String(p[1]||'expense').toLowerCase();
+      var desc=clip(p[2]||'',160);
+      if(!desc && !date) return;
+      if(['time','mileage','expense'].indexOf(k)<0){
+        flags.push('"'+(desc||date)+'" kind "'+k+'" not known — treated as expense (use time, mileage, or expense)');
+        k='expense';
+      }
+      if(!date){ undated++;
+        flags.push('"'+(desc||k)+'" has no valid date (YYYY-MM-DD) — undated entries are hard to prove later'); }
+      else if(today && date>today)
+        flags.push('"'+desc+'" is dated '+date+', after today ('+today+') — future entries are a plan, not a record');
+      if(!desc) flags.push('entry on '+(date||'no date')+' has no description — say what it was for');
+      var qty=qnum(p[3],1000000);
+      var unitRaw=String(p[4]==null?'':p[4]).trim();
+      var unit=unitRaw===''? (k==='time'?hourlyRate : k==='mileage'?mileageRate : 0)
+                             : qnum(unitRaw);
+      if(k==='expense' && qty<=0) qty=1;
+      if(qty<=0) flags.push('"'+desc+'" quantity is 0 or blank — enter hours or miles');
+      if(unit<=0) flags.push('"'+desc+'" has no rate/cost — enter it on the line'+
+        (k==='expense'?'':' or set your '+(k==='time'?'hourly':'per-mile')+' rate above')+
+        ' (no rate is assumed here)');
+      if(k==='time' && qty>24) flags.push('"'+desc+'" is '+qty+' hours in one entry — split it by day so the record stays believable');
+      if(k==='mileage' && qty>2000) flags.push('"'+desc+'" is '+qty+' miles in one entry — check for a typo or split the trip');
+      var receiptFlag=String(p[5]||'').toLowerCase();
+      var hasReceipt=['yes','y','true'].indexOf(receiptFlag)>=0;
+      if(receiptFlag && ['yes','y','true','no','n','false'].indexOf(receiptFlag)<0)
+        flags.push('"'+desc+'" receipt value "'+receiptFlag+'" not known — treated as no receipt (use yes or no)');
+      if(k==='expense' && !hasReceipt){ missingReceipts++;
+        flags.push('"'+desc+'" expense has no receipt marked — keep the receipt/photo with this log'); }
+      var billFlag=String(p[6]||'yes').toLowerCase();
+      var billable=['yes','y','true','billable'].indexOf(billFlag)>=0;
+      if(['yes','y','true','billable','no','n','false'].indexOf(billFlag)<0)
+        flags.push('"'+desc+'" billable value "'+billFlag+'" not known — treated as not billable (use yes or no)');
+      var amount=num(qty*unit);
+      byKind[k]+=amount; total+=amount;
+      if(billable) billableTotal+=amount;
+      if(k==='time') hours+=qty;
+      if(k==='mileage') miles+=qty;
+      var key=(date+'|'+k+'|'+desc.toLowerCase()+'|'+qty+'|'+unit);
+      if(seen[key]) flags.push('possible duplicate entry "'+desc+'" on '+(date||'no date')+' — check it is not logged twice');
+      seen[key]=true;
+      items.push({ date:date, kind:k, description:desc, qty:num(qty),
+        unit:num(unit), amount:amount, receipt:hasReceipt, billable:billable });
+    });
+    items.sort(function(a,b){ return (a.date||'9999')<(b.date||'9999')?-1:1; });
+    total=num(total); billableTotal=num(billableTotal);
+    hours=num(hours); miles=num(miles);
+    ['time','mileage','expense'].forEach(function(k){ byKind[k]=num(byKind[k]); });
+    if(!items.length) flags.push('no entries yet — one per line: date | time/mileage/expense | description | qty | unit rate/cost | receipt yes/no | billable yes/no');
+    if(items.length && hourlyRate<=0 && byKind.time>0 && items.some(function(i){return i.kind==='time'&&i.unit>0;}))
+      flags.push('time priced per-line only — setting your hourly rate above makes future entries faster');
+    var ready=items.length>0 && undated===0 && missingReceipts===0 && total>0;
+    function money(n){ return n.toFixed(2); }
+    var L=[job.title+' — TIME, MILEAGE & EXPENSE LOG (your entries, built on this device)',
+      'Free to use. No fake employees. Nothing is filed, claimed,',
+      'sent, or charged here. Rates are yours — no mileage, hourly,',
+      'or tax rate is invented, and this is not tax advice. Keep',
+      'receipts with the log; verify any deduction/reimbursement',
+      'rule officially or with a qualified professional.','',
+      'CLIENT / PROJECT: '+(clientName||'not written yet'),
+      'YOUR RATES: hourly '+(hourlyRate>0?money(hourlyRate):'not set')+
+        ' · per mile '+(mileageRate>0?money(mileageRate):'not set'),
+      'RECORDS-READY: '+(ready?'yes — every entry dated, expenses receipted':
+        'not yet — clear the flags below first')];
+    if(items.length){
+      L.push('','ENTRIES (date order)');
+      items.forEach(function(i){
+        L.push('  '+(i.date||'no date')+' · '+i.kind+' · '+i.description+' — '+
+          i.qty+' x '+money(i.unit)+' = '+money(i.amount)+
+          (i.kind==='expense'?(i.receipt?' · receipt yes':' · NO RECEIPT'):'')+
+          (i.billable?' · billable':' · not billable'));
+      });
+    } else {
+      L.push('','ENTRIES (add one per line: date | kind | description | qty | unit | receipt | billable)',
+        '  2026-12-29 | time | On-site work | 3 |  | no | yes',
+        '  2026-12-29 | mileage | Trip to site and back | 24 |  | no | yes',
+        '  2026-12-29 | expense | Parts bought | 1 |  | yes | yes');
+    }
+    L.push('','TOTALS (your entries only)',
+      '  Time '+hours+' h = '+money(byKind.time)+
+        ' · Mileage '+miles+' mi = '+money(byKind.mileage)+
+        ' · Expenses '+money(byKind.expense),
+      '  TOTAL '+money(total)+' · billable '+money(billableTotal)+
+        ' · not billable '+money(num(total-billableTotal)));
+    if(notes) L.push('','NOTES (yours)', '  '+notes);
+    L.push('','KEEP WITH THIS LOG',
+      '  [ ] '+safetyFor(job),
+      '  [ ] Receipts/photos for every expense, named by date',
+      '  [ ] Odometer or trip note behind each mileage entry',
+      '  [ ] Copy the billable lines into the estimate/invoice builder above','');
+    if(flags.length){ L.push('FLAGS'); flags.forEach(function(f){ L.push('  ! '+f); }); L.push(''); }
+    L.push('Next on this page: estimate & invoice builder, job tracker',
+      '(payments/changes/final verify), saved cases. By Anonymous of Peace.');
+    function csvCell(s){ s=String(s); return /[",\n]/.test(s)?'"'+s.replace(/"/g,'""')+'"':s; }
+    var csv=['date,kind,description,qty,unit,amount,receipt,billable'].concat(items.map(function(i){
+      return [i.date,i.kind,i.description,i.qty,i.unit,i.amount,
+        i.receipt?'yes':'no',i.billable?'yes':'no'].map(csvCell).join(',');
+    })).join('\n')+'\n';
+    return { clientName:clientName, hourlyRate:hourlyRate, mileageRate:mileageRate,
+      items:items, byKind:byKind, hours:hours, miles:miles, total:total,
+      billableTotal:billableTotal, missingReceipts:missingReceipts,
+      undated:undated, ready:ready, flags:flags, text:L.join('\n'), csv:csv };
+  }
   var api = { expand: expand, byId: byId, search: search, CALCS: CALCS, calc: calc, money: money,
     hashId: hashId, checklist: checklist, orgPlan: orgPlan, specSheet: specSheet, makeNeed: makeNeed,
     serviceFor: serviceFor, safetyFor: safetyFor, symptomsFor: symptomsFor, guidedFix: guidedFix,
@@ -2175,7 +2308,7 @@
     normalizeQuote: normalizeQuote, compareQuotes: compareQuotes, trackJob: trackJob,
     planAftercare: planAftercare, resolveProblem: resolveProblem,
     RESOLUTION_STAGES: RESOLUTION_STAGES, assessReadiness: assessReadiness,
-    READINESS_STATES: READINESS_STATES, planSchedule: planSchedule, planParts: planParts, measureJob: measureJob, planTools: planTools, planPermits: planPermits, planCleanup: planCleanup, planEstimate: planEstimate };
+    READINESS_STATES: READINESS_STATES, planSchedule: planSchedule, planParts: planParts, measureJob: measureJob, planTools: planTools, planPermits: planPermits, planCleanup: planCleanup, planEstimate: planEstimate, planWorkLog: planWorkLog };
   g.JobsCore = api;
   if (typeof module !== 'undefined' && module.exports) module.exports = api;
 })(typeof window !== 'undefined' ? window : globalThis);

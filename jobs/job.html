@@ -285,6 +285,18 @@ job.tasks.map(function(t){return '<li>'+esc(t)+'</li>';}).join('')+'</ul>'+
 '<button id="estCsv" class="alt" type="button" disabled>Download lines (.csv)</button>'+
 '<button id="estCopy" class="alt" type="button" disabled>Copy document</button></p>'+
 '<pre id="estOut" hidden aria-live="polite"></pre></section>'+
+'<section class="card" aria-label="Time mileage and expense log"><h2>Time, mileage &amp; expense log — records behind the bill</h2>'+
+'<p class="muted">Give: client/project, your hourly and per-mile rates, and one entry per line (date | kind time/mileage/expense | description | qty hours-or-miles | unit rate/cost, blank uses your rate | receipt yes/no | billable yes/no). Get: date-ordered entries, totals by kind, billable vs not, missing-receipt and undated flags, a records-ready gate, and a CSV. Your entries and rates only, on this device; nothing is filed, claimed, or charged, no rate is invented, and this is not tax advice — keep receipts and verify rules officially.</p>'+
+'<label>Client / project<input id="wlClient" placeholder="Who / what this log is for"></label>'+
+'<label>Your hourly rate<input id="wlHourly" type="number" min="0" step="any" placeholder="e.g. 95"></label>'+
+'<label>Your per-mile rate<input id="wlMileage" type="number" min="0" step="any" placeholder="Your rate — none assumed"></label>'+
+'<label>Entries, one per line: date | kind | description | qty | unit | receipt | billable<textarea id="wlLines" rows="6" placeholder="2026-12-29 | time | On-site work | 3 |  | no | yes\n2026-12-29 | mileage | Trip to site and back | 24 |  | no | yes\n2026-12-29 | expense | Parts bought | 1 | 46.20 | yes | yes"></textarea></label>'+
+'<label>Notes<textarea id="wlNotes" rows="3" placeholder="Odometer readings, receipt locations, anything to remember"></textarea></label>'+
+'<p><button id="wlBtn" type="button">Build log</button>'+
+'<button id="wlDownload" class="alt" type="button" disabled>Download log (.txt)</button>'+
+'<button id="wlCsv" class="alt" type="button" disabled>Download entries (.csv)</button>'+
+'<button id="wlCopy" class="alt" type="button" disabled>Copy log</button></p>'+
+'<pre id="wlOut" hidden aria-live="polite"></pre></section>'+
 '<section class="card"><h2>'+esc(calc.label)+'</h2><p class="muted">Real math, your numbers. Nothing is sent anywhere.</p>'+
 '<div class="calcgrid">'+calc.fields.map(function(f){return '<label>'+esc(f[1])+'<input data-k="'+f[0]+'" type="number" step="any" value="'+f[2]+'"></label>';}).join('')+'</div>'+
 '<p><button id="calcBtn" type="button">Calculate</button></p><div id="calcOut" aria-live="polite"></div></section>'+
@@ -603,6 +615,20 @@ document.getElementById('estBtn').onclick=function(){
 document.getElementById('estDownload').onclick=function(){if(lastEst)download(job.id+'-'+lastEst.kind+'.txt',lastEst.text);};
 document.getElementById('estCsv').onclick=function(){if(lastEst)download(job.id+'-'+lastEst.kind+'.csv',lastEst.csv);};
 document.getElementById('estCopy').onclick=function(){if(lastEst)copyText(lastEst.text);};
+var lastWl=null;
+document.getElementById('wlBtn').onclick=function(){
+ function v(id){return document.getElementById(id).value;}
+ var now=new Date(), pad=function(n){return (n<10?'0':'')+n;};
+ lastWl=C.planWorkLog(job,{ clientName:v('wlClient'), hourlyRate:v('wlHourly'),
+  mileageRate:v('wlMileage'), lines:v('wlLines'), notes:v('wlNotes'),
+  today:now.getFullYear()+'-'+pad(now.getMonth()+1)+'-'+pad(now.getDate()) });
+ var o=document.getElementById('wlOut');o.hidden=false;o.textContent=lastWl.text;
+ document.getElementById('wlDownload').disabled=false;
+ document.getElementById('wlCsv').disabled=false;
+ document.getElementById('wlCopy').disabled=false;};
+document.getElementById('wlDownload').onclick=function(){if(lastWl)download(job.id+'-work-log.txt',lastWl.text);};
+document.getElementById('wlCsv').onclick=function(){if(lastWl)download(job.id+'-work-log.csv',lastWl.csv);};
+document.getElementById('wlCopy').onclick=function(){if(lastWl)copyText(lastWl.text);};
 var lastSet=null;
 document.getElementById('setBtn').onclick=function(){lastSet=C.completeSet(D,job);
  var o=document.getElementById('setOut');o.hidden=false;o.textContent=lastSet.text;
