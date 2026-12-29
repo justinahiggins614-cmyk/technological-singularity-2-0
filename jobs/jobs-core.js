@@ -2391,6 +2391,109 @@
       contactMethod:contact, score:score, ready:ready, flags:flags,
       text:L.join('\n'), csv:csv };
   }
+  /* Hourly 2026-12-29 03:12: handover, punch-list & sign-off
+     packet. Intake opens the job and aftercare follows it, but
+     nothing closed it: what was completed, what is still open
+     (punch list with owner/due), documents/manuals handed over,
+     keys/access returned, demo shown, warranty and payment
+     status. Sign-off-ready gate + punch CSV. Your entries only,
+     on this device: NOT a legal release, waiver, or contract,
+     nothing is sent or signed here; regulated work needs its
+     official sign-off/inspection records. */
+  function planHandover(job, input){
+    input=input||{};
+    var clientName=clip(input.clientName,120);
+    var completedBy=clip(input.completedBy,120);
+    var finishDate=clip(input.finishDate,40);
+    var keysReturned=clip(input.keysReturned,300);
+    var warranty=clip(input.warranty,400);
+    var paymentStatus=clip(input.paymentStatus,300);
+    var notes=clip(input.notes,600);
+    function linesOf(x){ return String(x==null?'':x).split('\n')
+      .map(function(s){return clip(s.trim(),240);})
+      .filter(function(s){return !!s;}); }
+    var completed=linesOf(input.completedWork);
+    var documents=linesOf(input.documents);
+    var demo=String(input.demoShown||'not-yet').toLowerCase();
+    if(['yes','no','not-yet','not-applicable'].indexOf(demo)<0) demo='not-yet';
+    var punch=linesOf(input.punchList).map(function(line){
+      var p=line.split('|').map(function(s){return s.trim();});
+      var status=String(p[1]||'open').toLowerCase();
+      if(['open','done','deferred'].indexOf(status)<0) status='open';
+      return { item:p[0]||line, status:status,
+        owner:clip(p[2]||'',80), due:clip(p[3]||'',40) };
+    });
+    var open=punch.filter(function(x){return x.status==='open';});
+    var deferred=punch.filter(function(x){return x.status==='deferred';});
+    var flags=[];
+    if(!clientName) flags.push('client/project name is blank — write who receives the handover');
+    if(!completedBy) flags.push('nobody named as completing the work — write who did it');
+    if(!finishDate) flags.push('no finish date written — warranty and aftercare count from it');
+    if(!completed.length) flags.push('nothing listed as completed — list what was done, one item per line, against the intake scope');
+    open.forEach(function(x){
+      if(!x.owner) flags.push('open punch item has no owner: "'+x.item+'" — name who finishes it');
+      if(!x.due) flags.push('open punch item has no due date: "'+x.item+'"');
+    });
+    deferred.forEach(function(x){
+      if(!x.owner||!x.due) flags.push('deferred item needs an owner and a date or it is forgotten: "'+x.item+'"');
+    });
+    if(!documents.length) flags.push('no documents/manuals listed as handed over — manuals, warranties, permits, photos, or write "none"');
+    if(!keysReturned) flags.push('keys/access return not noted — keys, remotes, codes changed back, or "none held"');
+    if(demo==='not-yet') flags.push('finished work not shown/demoed to the client yet — walk it together before sign-off');
+    if(demo==='no') flags.push('demo marked NO — note why in notes and offer a walkthrough in writing');
+    if(!warranty) flags.push('warranty terms not noted — point to the warranty paper; aftercare planner tracks it');
+    if(!paymentStatus) flags.push('payment status not noted — paid in full, balance due, or per invoice; never guess');
+    var checks=[!!clientName,!!completedBy,!!finishDate,completed.length>0,
+      open.length===0,documents.length>0,!!keysReturned,
+      demo==='yes'||demo==='not-applicable',!!warranty,!!paymentStatus];
+    var done=checks.filter(Boolean).length;
+    var score=Math.round(done/checks.length*100);
+    var ready=!!clientName && completed.length>0 && open.length===0 &&
+      (demo==='yes'||demo==='not-applicable');
+    var L=[job.title+' — HANDOVER, PUNCH LIST & SIGN-OFF PACKET (your entries, built on this device)',
+      'Free to use. No fake employees. This is a handover record,',
+      'NOT a legal release, waiver, or contract, and not legal',
+      'advice. Regulated work needs its official inspection and',
+      'sign-off records. Nothing is sent or signed here; print or',
+      'copy it and walk it with the client directly.','',
+      'CLIENT / PROJECT: '+(clientName||'not written yet'),
+      'COMPLETED BY: '+(completedBy||'not named yet'),
+      'FINISH DATE: '+(finishDate||'not written yet'),
+      'READY FOR SIGN-OFF: '+(ready?'yes — completed work listed, no open punch items, walkthrough done':
+        'not yet — clear the flags / open punch items below first')+
+        '  ·  handover completeness '+score+'% ('+done+'/'+checks.length+')',
+      '','COMPLETED WORK'];
+    if(completed.length) completed.forEach(function(s){ L.push('  [x] '+s); });
+    else L.push('  (add one completed item per line)');
+    L.push('','PUNCH LIST ('+open.length+' open, '+deferred.length+' deferred, '+
+      punch.filter(function(x){return x.status==='done';}).length+' done)');
+    if(punch.length) punch.forEach(function(x){
+      L.push('  ['+(x.status==='done'?'x':' ')+'] '+x.item+' — '+x.status+
+        (x.owner?' · owner: '+x.owner:'')+(x.due?' · due: '+x.due:'')); });
+    else L.push('  (none — write any remaining item as: item | open/done/deferred | owner | due)');
+    L.push('','HANDED OVER',
+      '  Documents/manuals: '+(documents.length?documents.join('; '):'not listed yet'),
+      '  Keys/access: '+(keysReturned||'not noted yet'),
+      '  Walkthrough/demo shown: '+demo,
+      '  Warranty: '+(warranty||'not noted yet'),
+      '  Payment status: '+(paymentStatus||'not noted yet'),
+      '  Safety: '+safetyFor(job));
+    if(notes) L.push('','NOTES (yours)','  '+notes);
+    L.push('','SIGN-OFF (by hand, if both sides want it in writing)',
+      '  Client seen completed work and punch list above: __________  Date: ______',
+      '  Completed by: __________  Date: ______','');
+    if(flags.length){ L.push('FLAGS'); flags.forEach(function(f){ L.push('  ! '+f); }); L.push(''); }
+    L.push('Next on this page: aftercare planner, cleanup planner,',
+      'estimate & invoice builder, saved cases. By Anonymous of Peace.');
+    function csvCell(s){ s=String(s); return /[",\n]/.test(s)?'"'+s.replace(/"/g,'""')+'"':s; }
+    var csv=['item,status,owner,due'].concat(punch.map(function(x){
+      return [x.item,x.status,x.owner,x.due].map(csvCell).join(','); })
+    ).join('\n')+'\n';
+    return { clientName:clientName, completed:completed, punch:punch,
+      openCount:open.length, deferredCount:deferred.length,
+      demoShown:demo, score:score, ready:ready, flags:flags,
+      text:L.join('\n'), csv:csv };
+  }
   var api = { expand: expand, byId: byId, search: search, CALCS: CALCS, calc: calc, money: money,
     hashId: hashId, checklist: checklist, orgPlan: orgPlan, specSheet: specSheet, makeNeed: makeNeed,
     serviceFor: serviceFor, safetyFor: safetyFor, symptomsFor: symptomsFor, guidedFix: guidedFix,
@@ -2404,7 +2507,7 @@
     normalizeQuote: normalizeQuote, compareQuotes: compareQuotes, trackJob: trackJob,
     planAftercare: planAftercare, resolveProblem: resolveProblem,
     RESOLUTION_STAGES: RESOLUTION_STAGES, assessReadiness: assessReadiness,
-    READINESS_STATES: READINESS_STATES, planSchedule: planSchedule, planParts: planParts, measureJob: measureJob, planTools: planTools, planPermits: planPermits, planCleanup: planCleanup, planEstimate: planEstimate, planWorkLog: planWorkLog, planIntake: planIntake };
+    READINESS_STATES: READINESS_STATES, planSchedule: planSchedule, planParts: planParts, measureJob: measureJob, planTools: planTools, planPermits: planPermits, planCleanup: planCleanup, planEstimate: planEstimate, planWorkLog: planWorkLog, planIntake: planIntake, planHandover: planHandover };
   g.JobsCore = api;
   if (typeof module !== 'undefined' && module.exports) module.exports = api;
 })(typeof window !== 'undefined' ? window : globalThis);

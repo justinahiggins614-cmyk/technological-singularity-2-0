@@ -317,6 +317,24 @@ job.tasks.map(function(t){return '<li>'+esc(t)+'</li>';}).join('')+'</ul>'+
 '<button id="ikCsv" class="alt" type="button" disabled>Download scope (.csv)</button>'+
 '<button id="ikCopy" class="alt" type="button" disabled>Copy checklist</button></p>'+
 '<pre id="ikOut" hidden aria-live="polite"></pre></section>'+
+'<section class="card" aria-label="Handover punch list and sign-off packet"><h2>Handover, punch list &amp; sign-off — close the job clean</h2>'+
+'<p class="muted">Give: who receives it, who completed it, finish date, completed work (one item per line), punch items as item | open/done/deferred | owner | due, documents handed over, keys/access returned, walkthrough shown, warranty and payment status. Get: a sign-off-ready gate, completeness score, flags, and a punch-list CSV. Your entries only, on this device; this is not a legal release or contract, regulated work needs its official sign-off records, and nothing is sent or signed here.</p>'+
+'<label>Client / project<input id="hoClient" placeholder="Who receives the handover"></label>'+
+'<label>Completed by<input id="hoBy" placeholder="Who did the work"></label>'+
+'<label>Finish date<input id="hoDate" placeholder="e.g. 2026-12-29"></label>'+
+'<label>Completed work, one item per line<textarea id="hoDone" rows="4" placeholder="Replaced the failed part&#10;Tested and showed it working"></textarea></label>'+
+'<label>Punch list: item | open/done/deferred | owner | due<textarea id="hoPunch" rows="3" placeholder="Touch up paint | open | Sam | 2027-01-05"></textarea></label>'+
+'<label>Documents / manuals handed over, one per line<textarea id="hoDocs" rows="2" placeholder="Manual, warranty paper, permit copy — or none"></textarea></label>'+
+'<label>Keys / access returned<input id="hoKeys" placeholder="Keys returned, codes changed back — or none held"></label>'+
+'<label>Walkthrough / demo shown<select id="hoDemo"><option value="not-yet">Not yet</option><option value="yes">Yes — walked it together</option><option value="no">No</option><option value="not-applicable">Not applicable</option></select></label>'+
+'<label>Warranty<input id="hoWarranty" placeholder="Point to the warranty paper and its length"></label>'+
+'<label>Payment status<input id="hoPay" placeholder="Paid in full / balance due / per invoice"></label>'+
+'<label>Notes<textarea id="hoNotes" rows="2" placeholder="Anything else agreed at handover"></textarea></label>'+
+'<p><button id="hoBtn" type="button">Build handover packet</button>'+
+'<button id="hoDownload" class="alt" type="button" disabled>Download packet (.txt)</button>'+
+'<button id="hoCsv" class="alt" type="button" disabled>Download punch list (.csv)</button>'+
+'<button id="hoCopy" class="alt" type="button" disabled>Copy packet</button></p>'+
+'<pre id="hoOut" hidden aria-live="polite"></pre></section>'+
 '<section class="card"><h2>'+esc(calc.label)+'</h2><p class="muted">Real math, your numbers. Nothing is sent anywhere.</p>'+
 '<div class="calcgrid">'+calc.fields.map(function(f){return '<label>'+esc(f[1])+'<input data-k="'+f[0]+'" type="number" step="any" value="'+f[2]+'"></label>';}).join('')+'</div>'+
 '<p><button id="calcBtn" type="button">Calculate</button></p><div id="calcOut" aria-live="polite"></div></section>'+
@@ -664,6 +682,20 @@ document.getElementById('ikBtn').onclick=function(){
 document.getElementById('ikDownload').onclick=function(){if(lastIk)download(job.id+'-intake-checklist.txt',lastIk.text);};
 document.getElementById('ikCsv').onclick=function(){if(lastIk)download(job.id+'-scope.csv',lastIk.csv);};
 document.getElementById('ikCopy').onclick=function(){if(lastIk)copyText(lastIk.text);};
+var lastHo=null;
+document.getElementById('hoBtn').onclick=function(){
+ function v(id){return document.getElementById(id).value;}
+ lastHo=C.planHandover(job,{ clientName:v('hoClient'), completedBy:v('hoBy'),
+  finishDate:v('hoDate'), completedWork:v('hoDone'), punchList:v('hoPunch'),
+  documents:v('hoDocs'), keysReturned:v('hoKeys'), demoShown:v('hoDemo'),
+  warranty:v('hoWarranty'), paymentStatus:v('hoPay'), notes:v('hoNotes') });
+ var o=document.getElementById('hoOut');o.hidden=false;o.textContent=lastHo.text;
+ document.getElementById('hoDownload').disabled=false;
+ document.getElementById('hoCsv').disabled=false;
+ document.getElementById('hoCopy').disabled=false;};
+document.getElementById('hoDownload').onclick=function(){if(lastHo)download(job.id+'-handover-packet.txt',lastHo.text);};
+document.getElementById('hoCsv').onclick=function(){if(lastHo)download(job.id+'-punch-list.csv',lastHo.csv);};
+document.getElementById('hoCopy').onclick=function(){if(lastHo)copyText(lastHo.text);};
 var lastSet=null;
 document.getElementById('setBtn').onclick=function(){lastSet=C.completeSet(D,job);
  var o=document.getElementById('setOut');o.hidden=false;o.textContent=lastSet.text;
