@@ -31,7 +31,7 @@ document.getElementById('list').innerHTML=D.systems.map(s=>'<p><b>'+s.name+'</b>
 document.getElementById('sci').innerHTML=D.sci.map(s=>'<p><b>'+s.concept+'</b>: '+s.definition+'<br><i>'+s.implementation+'</i></p>').join('');
 function ask(){const q=document.getElementById('q').value.toLowerCase();let a='';
 if(q.includes('live'))a=D.systems.filter(s=>s.status.startsWith('live')).map(s=>s.name).join('; ');
-else if(q.includes('limit')||q.includes('gap'))a='Gaps: '+D.systems.filter(s=>s.health=='gap').map(s=>s.name).join('; ')+'. Cloud backend not deployed; hosted agents not deployed; static pages cannot carry a cloud model.';
+else if(q.includes('limit')||q.includes('gap'))a='Gaps: '+D.systems.filter(s=>s.health=='gap').map(s=>s.name).join('; ')+'. cloud backend DEPLOYED 2026-12-29; hosted agents not deployed; static pages cannot carry a cloud model.';
 else if(q.includes('who')||q.includes('identity'))a='Signature/Singularity self-model v1.0.0, 2026-12-28. Introspection, not consciousness.';
 else a='I can answer: live, limits, gaps, identity, counts. Counts: '+JSON.stringify(D.counts);
 document.getElementById('a').textContent=a}
@@ -39,3 +39,4 @@ const AX={subject:['cat','cup','chip','city','star','nothing','void','agent','le
 function gen(){let o={};for(const k in AX)o[k]=AX[k][Math.floor(Math.random()*AX[k].length)];
 document.getElementById('g').textContent='GENERATED (not stored): '+JSON.stringify(o)}
 </script></html>
+Works by Anonymous of Peace. Free to use, no payment needed. Facial recognition/identification: NOT BUILT.

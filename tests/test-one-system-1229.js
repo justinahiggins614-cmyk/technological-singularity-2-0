@@ -1,0 +1,10 @@
+const fs=require('fs'),assert=require('assert');
+const counts=JSON.parse(fs.readFileSync(__dirname+'/../one-system/counts.json','utf8'));
+const reg=JSON.parse(fs.readFileSync(__dirname+'/../one-system/registry.json','utf8'));
+const router=require(__dirname+'/../one-system/router.js');
+assert.strictEqual(reg.entries.length,counts.patch_entries_total);
+assert.strictEqual(counts.registry_capabilities,counts.registry_capabilities_before+counts.patch_entries_newly_applied);
+assert.strictEqual(counts.maker_website_types,513);assert.strictEqual(counts.maker_skills_sets,3782);
+assert.ok(router.search(reg.entries,'youtube comb',1).length);
+assert.ok(counts.cloud.state.includes('deployed'));
+console.log('one-system ok',counts.registry_capabilities);

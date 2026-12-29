@@ -101,27 +101,27 @@
  },
  "scenarios": [
   {
-   "name": "1 Signature seed → generator conversions",
+   "name": "1 Signature seed \u2192 generator conversions",
    "pass": true,
    "evidence": "3 runs identical checksum a8baa037"
   },
   {
-   "name": "2 Generator → database record validate/retrieve",
+   "name": "2 Generator \u2192 database record validate/retrieve",
    "pass": true,
    "evidence": "local record stored+retrieved proof-rec-1"
   },
   {
-   "name": "3 Database → AI cite",
+   "name": "3 Database \u2192 AI cite",
    "pass": true,
    "evidence": "answer cites record proof-rec-1 checksum 3d75cf26"
   },
   {
-   "name": "4 AI → calculator execute",
+   "name": "4 AI \u2192 calculator execute",
    "pass": true,
-   "evidence": "17% of 240 = 240 × 0.17 = 40.800000000000004"
+   "evidence": "17% of 240 = 240 \u00d7 0.17 = 40.800000000000004"
   },
   {
-   "name": "5 AI → generator execute",
+   "name": "5 AI \u2192 generator execute",
    "pass": true,
    "evidence": "hex 00000000000001c3d8220440000000000000"
   },
@@ -131,24 +131,24 @@
    "evidence": "local package manifest 3 files; full Maker at signature-anything-maker-2-0"
   },
   {
-   "name": "7 Registry → Container/Mall discover",
+   "name": "7 Registry \u2192 Container/Mall discover",
    "pass": true,
    "evidence": "{\"id\":\"proof-center\",\"name\":\"Proof Center\",\"version\":\"2.0\",\"status\":\"live\",\"inputs\":[\"text\"],\"outputs\":[\"answer\"],\"dependencies\":[],\"permissions\":[],\"offline\":true,\"execution\":\"browser\",\"test_report\":\"UNVERIFIED\",\"url\":\"proof/\"}"
   },
   {
    "name": "8 Reuse component",
    "pass": true,
-   "evidence": "component reused twice: 21→42→84"
+   "evidence": "component reused twice: 21\u219242\u219284"
   },
   {
    "name": "9 Failure recovery demo",
    "pass": true,
-   "evidence": "dependency unavailable — named, fallback local; then restored"
+   "evidence": "dependency unavailable \u2014 named, fallback local; then restored"
   },
   {
    "name": "10 Offline claim check",
    "pass": true,
-   "evidence": "Node/no SW — offline claim PENDING phone test, not faked"
+   "evidence": "Node/no SW \u2014 offline claim PENDING phone test, not faked"
   }
  ],
  "checklist": [
@@ -294,5 +294,91 @@
   "Resource",
   "Innovation"
  ],
- "cloud": "NOT deployed"
+ "cloud": "NOT deployed",
+ "one_system": {
+  "counts": {
+   "updated": "2026-12-29",
+   "author": "Anonymous of Peace",
+   "free": "Free to use, no payment needed.",
+   "registry_capabilities_before": 995,
+   "patch_entries_total": 6729,
+   "patch_entries_newly_applied": 6715,
+   "patch_entries_already_present": 14,
+   "registry_capabilities": 7710,
+   "singularity_databases": 5191,
+   "singularity_databases_scope": "Singularity 2.0 section + per-service databases; separate scopes below not summed into it",
+   "merge_shard_databases": 6544,
+   "merge_shards": "01-10",
+   "grand_list_daily_2026_12_29_items": 163,
+   "links_registry_total": 917,
+   "links_registry_live": 909,
+   "links_registry_status": {
+    "LIVE": 909,
+    "SHARD-PENDING": 7,
+    "MISSING": 1
+   },
+   "links_pattern_library_unique": 4577377,
+   "links_pattern_library_curated": 174568,
+   "links_pattern_scope": "pattern-variant library, UNVERIFIED variants, separate from curated registry",
+   "maker_website_types": 513,
+   "maker_skills_sets": 3782,
+   "maker_skills_databases_scope": 15128,
+   "maker_entries": 453,
+   "jobs_occupations": 1858,
+   "jobs_pages": 1860,
+   "jobs_note": "1,860 pages = 1,858 occupations + computer-chip-maker + nothing-maker",
+   "profession_elfs": 72,
+   "elf_fields": 18,
+   "elf_lanes_new": 4,
+   "cloud": {
+    "state": "deployed 2026-12-29",
+    "health": "https://signature-singularity-ai.justinahiggins614.workers.dev/api/health",
+    "model": "llama-3.1-8b",
+    "quota": "10,000 neurons/day, 30/user/day",
+    "fallback": "local brain fallback with daily-limit message"
+   },
+   "snapshot_dec20_21_separate": {
+    "databases": 88336,
+    "websites": 92247,
+    "records": 15215211,
+    "label": "Dec 20-21 verified snapshot, labeled separate, not current total"
+   },
+   "facial_recognition": "NOT BUILT - no facial recognition/identification, no private tracking",
+   "percent_show_work_example": "17% of 240 = 240 x 0.17 = 40.8",
+   "jobs_invoice_example": "Plumber job page: estimate (labor + parts + tax) -> invoice with line items, total, due date; planners intake/handover/safety/quality/training/incident/schedule/parts",
+   "per_source_patch_entries": {
+    "jah-databases-merge-shard-01": 724,
+    "jah-databases-merge-shard-02": 1890,
+    "jah-databases-merge-shard-03": 1414,
+    "jah-databases-merge-shard-04": 1656,
+    "jah-databases-merge-shard-05": 318,
+    "jah-databases-merge-shard-06": 84,
+    "jah-databases-merge-shard-07": 108,
+    "jah-databases-merge-shard-08": 108,
+    "jah-databases-merge-shard-09": 100,
+    "signature-anything-maker-2-0": 5,
+    "signature-binary-computation-amid": 1,
+    "signature-chemistry": 1,
+    "signature-cosmic-genesis": 1,
+    "signature-grand-list-daily-2026-12-29": 163,
+    "signature-light-bots": 1,
+    "signature-nanoplasma": 1,
+    "signature-portals": 1,
+    "signature-satellites": 1,
+    "signature-solar-star-satellite-system": 1,
+    "signature-solar-star-satellites": 1,
+    "signature-solar-star-satellites/solar-star-satellite-system": 1,
+    "signature-solar-star-satellites/solar-star": 1,
+    "signature-solar-star-satellites/universal-mixed-system": 1,
+    "signature-solar-star-satellites/void-bots": 1,
+    "signature-solar-star": 1,
+    "signature-universal-mixed-system": 1,
+    "signature-void-bots": 1,
+    "signature-youtube-comb": 1,
+    "jah-databases-merge-shard-10": 142
+   }
+  },
+  "summary": "One system, 2026-12-29. Registry capabilities 7,710 (995 before + 6,715 newly applied patch entries; 14 already present; 6,729 patch entries total from merge shards 01-10, grand-list-daily 163, YouTube Comb, chemistry and separate gauntlets). Singularity databases 5,191 (section + per-service scope); merge-shard databases 6,544 separate scope, not summed. Links registry 917 total / 909 LIVE; pattern library 4,577,377 unique / 174,568 curated, UNVERIFIED variants, separate scope. Maker website types 513, skills 3,782 sets. Jobs 1,858 occupations / 1,860 pages. Profession ELFs 72 across 18 fields, 4 new ELF lanes; ELF and Maker are separate, linked not same. Cloud backend DEPLOYED 2026-12-29 (Workers AI llama-3.1-8b, 10,000 neurons/day, 30/user/day, local fallback): https://signature-singularity-ai.justinahiggins614.workers.dev/api/health Percent show-work: 17% of 240 = 240 x 0.17 = 40.8. Jobs invoice: estimate (labor + parts + tax) -> invoice line items, total, due date. Facial recognition/identification: NOT BUILT. No claim of consciousness or self-awareness is made. Works by Anonymous of Peace. Free to use, no payment needed. Dec 20-21 snapshot labeled separate: 88,336 databases / 92,247 websites / 15,215,211 records (not current total).",
+  "cloud": "deployed 2026-12-29"
+ }
 }
