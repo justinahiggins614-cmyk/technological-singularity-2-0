@@ -80,10 +80,10 @@
   "note": "Curated all-links registry (txt/json/csv synced, LIVE only 200-verified, never delete). Harvest 4,577,377 unique / 174,568 curated unchanged; pattern variants UNVERIFIED, miss-none NOT claimed."
  },
  "registry_sync": {
-  "total": 917,
+  "total": 941,
   "live": 909,
   "status": {
-   "LIVE": 909,
+   "LIVE": 933,
    "SHARD-PENDING": 7,
    "MISSING": 1
   },
