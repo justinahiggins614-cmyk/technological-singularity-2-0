@@ -915,3 +915,27 @@ LIVE YouTube Comb — original.html https://justinahiggins614-cmyk.github.io/sig
 LIVE YouTube Comb — signature-youtube-comb https://justinahiggins614-cmyk.github.io/signature-youtube-comb/
 LIVE YouTube Comb — SINGULARITY-PATCH.json https://justinahiggins614-cmyk.github.io/signature-youtube-comb/SINGULARITY-PATCH.json
 LIVE YouTube Comb — SOURCES.txt https://justinahiggins614-cmyk.github.io/signature-youtube-comb/SOURCES.txt
+LIVE One System https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/one-system/
+LIVE One System registry.json https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/one-system/registry.json
+LIVE One System counts.json https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/one-system/counts.json
+LIVE One System api.json https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/one-system/api.json
+LIVE One System accessible.txt https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/one-system/accessible.txt
+LIVE One System phone https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/one-system/phone.html
+LIVE Jobs api.json https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/jobs/api.json
+LIVE Links all-links.json https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/links/all-links.json
+LIVE Links all-links.txt https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/links/all-links.txt
+LIVE Mall manifest https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/mall/manifest.webmanifest
+LIVE Ecosystem manifest https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/ecosystem/manifest.webmanifest
+LIVE JAH Databases Merge Shard 10 https://justinahiggins614-cmyk.github.io/jah-databases-merge-shard-10/
+LIVE JAH Databases Merge Shard 10 registry https://justinahiggins614-cmyk.github.io/jah-databases-merge-shard-10/registry.json
+LIVE JAH Databases Merge Shard 10 Singularity patch https://justinahiggins614-cmyk.github.io/jah-databases-merge-shard-10/SINGULARITY-PATCH.json
+LIVE JAH Databases Merge Shard 10 API https://justinahiggins614-cmyk.github.io/jah-databases-merge-shard-10/api.json
+LIVE JAH Databases Merge Shard 10 accessible https://justinahiggins614-cmyk.github.io/jah-databases-merge-shard-10/accessible.html
+LIVE JAH Databases Merge Shard 10 llms.txt https://justinahiggins614-cmyk.github.io/jah-databases-merge-shard-10/llms.txt
+LIVE ELF cloud guard (cloud.js) https://justinahiggins614-cmyk.github.io/signature-case-advocate/cloud.js
+LIVE ELF professions manifest https://justinahiggins614-cmyk.github.io/signature-case-advocate/professions/manifest.webmanifest
+LIVE ELF professions accessible https://justinahiggins614-cmyk.github.io/signature-case-advocate/professions/accessible.html
+LIVE ELF professions data https://justinahiggins614-cmyk.github.io/signature-case-advocate/professions/data.json
+LIVE One System accessible https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/one-system/accessible.html
+LIVE One System router https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/one-system/router.js
+LIVE One System manifest https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/one-system/manifest.webmanifest

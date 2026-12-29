@@ -1,0 +1,6 @@
+One-system links sync preserve 2026-12-29
+Previous live registry: 917 total / 909 LIVE at commit fc8d20aaa5753b6a810c7f343c2a7ddb70b4209b
+New registry: 941 total / 933 LIVE (shard-10 +6, ELF +4, one-system +3, plus 11 previously local-only one-system/jobs/mall/ecosystem links)
+Previous all-links.json/txt preserved in git history at fc8d20aaa5753b6a810c7f343c2a7ddb70b4209b and locally ~/workspace/hidden_files/one-system-2026-12-29/preserve-links-2026-12-29-checker/ (928/920 pre-append) plus live copies verified by checker.
+Rollback: revert this commit (git revert) - restores 917/909 live links files.
+Works by Anonymous of Peace. Free to use, no payment needed.
