@@ -2295,6 +2295,102 @@
       billableTotal:billableTotal, missingReceipts:missingReceipts,
       undated:undated, ready:ready, flags:flags, text:L.join('\n'), csv:csv };
   }
+  /* Hourly 2026-12-29 02:12: client intake, scope & consent
+     checklist. The shell could diagnose, estimate, schedule,
+     track, and log, but nothing recorded who authorized the
+     work, what is in/out of scope, site access and hazards,
+     photo/video permission, and the change/payment rules
+     agreed before starting. Ready-to-start gate + score,
+     scope CSV. Your entries only, on this device: this is
+     NOT a contract, medical/legal consent form, or legal
+     advice — regulated work needs its official forms, and
+     nothing is sent, signed, or booked here. */
+  function planIntake(job, input){
+    input=input||{};
+    var clientName=clip(input.clientName,120);
+    var authorizedBy=clip(input.authorizedBy,120);
+    var need=clip(input.need,600);
+    var access=clip(input.access,400), hazards=clip(input.hazards,400);
+    var startWindow=clip(input.startWindow,200);
+    var changeRule=clip(input.changeRule,400);
+    var paymentTerms=clip(input.paymentTerms,400);
+    var notes=clip(input.notes,600);
+    function linesOf(x){ return String(x==null?'':x).split('\n')
+      .map(function(s){return clip(s.trim(),200);})
+      .filter(function(s){return !!s;}); }
+    var scopeIn=linesOf(input.scopeIn), scopeOut=linesOf(input.scopeOut);
+    var photo=String(input.photoConsent||'not-asked').toLowerCase();
+    if(['yes','no','not-asked'].indexOf(photo)<0) photo='not-asked';
+    var contact=String(input.contactMethod||'unknown').toLowerCase();
+    if(['text','call','email','in-person','unknown'].indexOf(contact)<0) contact='unknown';
+    var flags=[];
+    if(!clientName) flags.push('client/project name is blank — write who this work is for');
+    if(!authorizedBy) flags.push('nobody named as authorizing the work — do not start on a guess; get the authorizer in writing');
+    if(!need) flags.push('the need/problem is not described — write it in plain words before scoping');
+    if(!scopeIn.length) flags.push('nothing listed in scope — list what IS included, one item per line');
+    if(!scopeOut.length) flags.push('nothing listed out of scope — naming exclusions now prevents the commonest dispute later');
+    if(!access) flags.push('site access not noted — entry, parking, keys/codes handling, pets, who will be there (never store alarm codes in a shared copy)');
+    if(!hazards) flags.push('hazards not noted — ask and write them, or write "none known after asking"');
+    if(photo==='not-asked') flags.push('photo/video permission not asked yet — ask before taking or sharing any photo or video');
+    if(photo==='no') flags.push('photo/video permission is NO — take none for sharing; written notes only unless they change their mind in writing');
+    if(contact==='unknown') flags.push('preferred contact method not chosen — text/call/email/in-person, so updates reach them');
+    if(!startWindow) flags.push('no start window written — even "week of ..." beats assuming');
+    if(!changeRule) flags.push('no change rule agreed — e.g. "no extra work without written OK and price first"');
+    if(!paymentTerms) flags.push('no payment terms noted — point to the estimate/invoice and when payment is due');
+    var checks=[!!clientName,!!authorizedBy,!!need,scopeIn.length>0,
+      scopeOut.length>0,!!access,!!hazards,photo!=='not-asked',
+      contact!=='unknown',!!startWindow,!!changeRule,!!paymentTerms];
+    var done=checks.filter(Boolean).length;
+    var score=Math.round(done/checks.length*100);
+    var ready=!!clientName && !!authorizedBy && !!need &&
+      scopeIn.length>0 && photo!=='not-asked';
+    var L=[job.title+' — CLIENT INTAKE, SCOPE & CONSENT CHECKLIST (your entries, built on this device)',
+      'Free to use. No fake employees. This is a planning checklist,',
+      'NOT a contract, NOT a medical or legal consent form, and not',
+      'legal advice. Regulated work needs its official forms and',
+      'licensed professionals. Nothing is sent, signed, or booked',
+      'here; print or copy it and agree it with the client directly.','',
+      'CLIENT / PROJECT: '+(clientName||'not written yet'),
+      'AUTHORIZED BY: '+(authorizedBy||'NOT NAMED — do not start yet'),
+      'NEED / PROBLEM: '+(need||'not described yet'),
+      'READY TO START: '+(ready?'yes — authorizer, need, scope, and photo answer recorded':
+        'not yet — clear the flags below first')+'  ·  intake completeness '+score+'% ('+done+'/'+checks.length+')',
+      '','IN SCOPE'];
+    if(scopeIn.length) scopeIn.forEach(function(s){ L.push('  [ ] '+s); });
+    else L.push('  (add one included item per line)');
+    L.push('','OUT OF SCOPE (not included unless agreed in writing)');
+    if(scopeOut.length) scopeOut.forEach(function(s){ L.push('  - '+s); });
+    else L.push('  (add one excluded item per line)');
+    L.push('','SITE & PEOPLE',
+      '  Access: '+(access||'not noted'),
+      '  Hazards: '+(hazards||'not noted — ask first'),
+      '  Photo/video permission: '+(photo==='yes'?'YES — may take/share as agreed':
+        photo==='no'?'NO — do not take/share':'NOT ASKED YET'),
+      '  Preferred contact: '+contact,
+      '  Start window: '+(startWindow||'not written'),
+      '','AGREED RULES',
+      '  Changes: '+(changeRule||'not agreed yet'),
+      '  Payment: '+(paymentTerms||'not noted yet'),
+      '  Safety: '+safetyFor(job));
+    if(notes) L.push('','NOTES (yours)','  '+notes);
+    L.push('','BEFORE STARTING',
+      '  [ ] Client has seen this scope and the estimate',
+      '  [ ] Permits/licenses checked (permit planner on this page)',
+      '  [ ] Photo/video answer honored exactly as written above',
+      '  [ ] Signed/dated by hand if either side wants it in writing: __________  Date: ______','');
+    if(flags.length){ L.push('FLAGS'); flags.forEach(function(f){ L.push('  ! '+f); }); L.push(''); }
+    L.push('Next on this page: guided fix, estimate & invoice builder,',
+      'schedule planner, saved cases. By Anonymous of Peace.');
+    function csvCell(s){ s=String(s); return /[",\n]/.test(s)?'"'+s.replace(/"/g,'""')+'"':s; }
+    var csv=['scope,item'].concat(
+      scopeIn.map(function(s){return ['in',s].map(csvCell).join(',');}),
+      scopeOut.map(function(s){return ['out',s].map(csvCell).join(',');})
+    ).join('\n')+'\n';
+    return { clientName:clientName, authorizedBy:authorizedBy, need:need,
+      scopeIn:scopeIn, scopeOut:scopeOut, photoConsent:photo,
+      contactMethod:contact, score:score, ready:ready, flags:flags,
+      text:L.join('\n'), csv:csv };
+  }
   var api = { expand: expand, byId: byId, search: search, CALCS: CALCS, calc: calc, money: money,
     hashId: hashId, checklist: checklist, orgPlan: orgPlan, specSheet: specSheet, makeNeed: makeNeed,
     serviceFor: serviceFor, safetyFor: safetyFor, symptomsFor: symptomsFor, guidedFix: guidedFix,
@@ -2308,7 +2404,7 @@
     normalizeQuote: normalizeQuote, compareQuotes: compareQuotes, trackJob: trackJob,
     planAftercare: planAftercare, resolveProblem: resolveProblem,
     RESOLUTION_STAGES: RESOLUTION_STAGES, assessReadiness: assessReadiness,
-    READINESS_STATES: READINESS_STATES, planSchedule: planSchedule, planParts: planParts, measureJob: measureJob, planTools: planTools, planPermits: planPermits, planCleanup: planCleanup, planEstimate: planEstimate, planWorkLog: planWorkLog };
+    READINESS_STATES: READINESS_STATES, planSchedule: planSchedule, planParts: planParts, measureJob: measureJob, planTools: planTools, planPermits: planPermits, planCleanup: planCleanup, planEstimate: planEstimate, planWorkLog: planWorkLog, planIntake: planIntake };
   g.JobsCore = api;
   if (typeof module !== 'undefined' && module.exports) module.exports = api;
 })(typeof window !== 'undefined' ? window : globalThis);

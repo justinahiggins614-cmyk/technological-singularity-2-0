@@ -297,6 +297,26 @@ job.tasks.map(function(t){return '<li>'+esc(t)+'</li>';}).join('')+'</ul>'+
 '<button id="wlCsv" class="alt" type="button" disabled>Download entries (.csv)</button>'+
 '<button id="wlCopy" class="alt" type="button" disabled>Copy log</button></p>'+
 '<pre id="wlOut" hidden aria-live="polite"></pre></section>'+
+'<section class="card" aria-label="Client intake scope and consent checklist"><h2>Client intake, scope &amp; consent checklist — agree it before starting</h2>'+
+'<p class="muted">Give: who the work is for, who authorized it, the need, what is in and out of scope (one item per line), site access and hazards, photo/video permission, contact method, start window, and the change and payment rules. Get: a ready-to-start gate, completeness score, flags, and a scope CSV. Your entries only, on this device; this is not a contract or a medical/legal consent form, regulated work needs its official forms, and nothing is sent, signed, or booked here.</p>'+
+'<label>Client / project<input id="ikClient" placeholder="Who this work is for"></label>'+
+'<label>Authorized by<input id="ikAuth" placeholder="Name of the person authorizing the work"></label>'+
+'<label>Need / problem<textarea id="ikNeed" rows="3" placeholder="In plain words: what needs doing and why"></textarea></label>'+
+'<label>In scope, one item per line<textarea id="ikIn" rows="4" placeholder="Replace the failed part\nTest and show it working"></textarea></label>'+
+'<label>Out of scope, one item per line<textarea id="ikOut" rows="3" placeholder="Anything not included unless agreed in writing"></textarea></label>'+
+'<label>Site access<textarea id="ikAccess" rows="2" placeholder="Entry, parking, pets, who will be there (no alarm codes in shared copies)"></textarea></label>'+
+'<label>Hazards<textarea id="ikHazards" rows="2" placeholder="Known hazards, or: none known after asking"></textarea></label>'+
+'<label>Photo/video permission<select id="ikPhoto"><option value="not-asked">Not asked yet</option><option value="yes">Yes — may take/share as agreed</option><option value="no">No — do not take/share</option></select></label>'+
+'<label>Preferred contact<select id="ikContact"><option value="unknown">Not chosen</option><option value="text">Text</option><option value="call">Call</option><option value="email">Email</option><option value="in-person">In person</option></select></label>'+
+'<label>Start window<input id="ikStart" placeholder="e.g. week of Dec 29, mornings"></label>'+
+'<label>Change rule<input id="ikChange" placeholder="e.g. no extra work without written OK and price first"></label>'+
+'<label>Payment terms<input id="ikPay" placeholder="e.g. per estimate, due on completion"></label>'+
+'<label>Notes<textarea id="ikNotes" rows="2" placeholder="Anything else agreed"></textarea></label>'+
+'<p><button id="ikBtn" type="button">Build intake checklist</button>'+
+'<button id="ikDownload" class="alt" type="button" disabled>Download checklist (.txt)</button>'+
+'<button id="ikCsv" class="alt" type="button" disabled>Download scope (.csv)</button>'+
+'<button id="ikCopy" class="alt" type="button" disabled>Copy checklist</button></p>'+
+'<pre id="ikOut" hidden aria-live="polite"></pre></section>'+
 '<section class="card"><h2>'+esc(calc.label)+'</h2><p class="muted">Real math, your numbers. Nothing is sent anywhere.</p>'+
 '<div class="calcgrid">'+calc.fields.map(function(f){return '<label>'+esc(f[1])+'<input data-k="'+f[0]+'" type="number" step="any" value="'+f[2]+'"></label>';}).join('')+'</div>'+
 '<p><button id="calcBtn" type="button">Calculate</button></p><div id="calcOut" aria-live="polite"></div></section>'+
@@ -629,6 +649,21 @@ document.getElementById('wlBtn').onclick=function(){
 document.getElementById('wlDownload').onclick=function(){if(lastWl)download(job.id+'-work-log.txt',lastWl.text);};
 document.getElementById('wlCsv').onclick=function(){if(lastWl)download(job.id+'-work-log.csv',lastWl.csv);};
 document.getElementById('wlCopy').onclick=function(){if(lastWl)copyText(lastWl.text);};
+var lastIk=null;
+document.getElementById('ikBtn').onclick=function(){
+ function v(id){return document.getElementById(id).value;}
+ lastIk=C.planIntake(job,{ clientName:v('ikClient'), authorizedBy:v('ikAuth'),
+  need:v('ikNeed'), scopeIn:v('ikIn'), scopeOut:v('ikOut'), access:v('ikAccess'),
+  hazards:v('ikHazards'), photoConsent:v('ikPhoto'), contactMethod:v('ikContact'),
+  startWindow:v('ikStart'), changeRule:v('ikChange'), paymentTerms:v('ikPay'),
+  notes:v('ikNotes') });
+ var o=document.getElementById('ikOut');o.hidden=false;o.textContent=lastIk.text;
+ document.getElementById('ikDownload').disabled=false;
+ document.getElementById('ikCsv').disabled=false;
+ document.getElementById('ikCopy').disabled=false;};
+document.getElementById('ikDownload').onclick=function(){if(lastIk)download(job.id+'-intake-checklist.txt',lastIk.text);};
+document.getElementById('ikCsv').onclick=function(){if(lastIk)download(job.id+'-scope.csv',lastIk.csv);};
+document.getElementById('ikCopy').onclick=function(){if(lastIk)copyText(lastIk.text);};
 var lastSet=null;
 document.getElementById('setBtn').onclick=function(){lastSet=C.completeSet(D,job);
  var o=document.getElementById('setOut');o.hidden=false;o.textContent=lastSet.text;
