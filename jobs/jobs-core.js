@@ -1777,6 +1777,142 @@
       cashUpFront:cashUpFront, budget:budget, overBudget:overBudget,
       flags:flags, text:L.join('\n'), csv:csv };
   }
+  /* Hourly 2026-12-28 22:12: permit, inspection & sign-off
+     planner. Readiness (17:12) asks whether a permit/license
+     may be needed, but nothing tracked the actual approvals:
+     one line per permit/inspection/license/approval/document
+     with status, user-entered fee, due date and authority,
+     a do-not-start gate on to-check/failed/expired items,
+     overdue + due-soon flags, fee totals and a CSV. Rules
+     vary by place and change: this never decides whether a
+     permit is required, never files/books anything, and is
+     not legal advice — verify with the authority named. */
+  function planPermits(job, input){
+    input=input||{};
+    var task=clip(input.task,300), place=clip(input.place,200);
+    function day(s){ s=String(s||'').trim();
+      var m=/^(\d{4})-(\d{2})-(\d{2})$/.exec(s); if(!m) return null;
+      var d=new Date(Date.UTC(+m[1],+m[2]-1,+m[3]));
+      return (d.getUTCFullYear()===+m[1]&&d.getUTCMonth()===+m[2]-1&&
+        d.getUTCDate()===+m[3])?d:null; }
+    function isoOf(d){ return d?d.toISOString().slice(0,10):''; }
+    var today=day(input.today)||day(isoOf(new Date()));
+    var start=day(input.startDate);
+    var raw=String(input.lines==null?'':input.lines).split('\n');
+    var items=[], flags=[], seen={};
+    var fees=0, cleared=0, pending=0, blocked=0, notNeeded=0;
+    raw.forEach(function(line){
+      line=line.trim(); if(!line) return;
+      var p=line.split('|').map(function(x){return x.trim();});
+      var name=clip(p[0]||'',120); if(!name) return;
+      var kind=String(p[1]||'permit').toLowerCase();
+      if(['permit','inspection','license','approval','document'].indexOf(kind)<0){
+        flags.push('"'+name+'" kind "'+kind+'" not known — treated as permit (use permit, inspection, license, approval, or document)');
+        kind='permit';
+      }
+      var status=String(p[2]||'to-check').toLowerCase();
+      if(['not-needed','to-check','applied','approved','scheduled','passed','failed','expired'].indexOf(status)<0){
+        flags.push('"'+name+'" status "'+status+'" not known — treated as to-check (use not-needed, to-check, applied, approved, scheduled, passed, failed, or expired)');
+        status='to-check';
+      }
+      var fee=qnum(p[3],1000000);
+      var dueRaw=String(p[4]||'').trim(), due=day(dueRaw);
+      if(dueRaw&&!due) flags.push('"'+name+'" due date "'+dueRaw+'" is not a real YYYY-MM-DD date — ignored');
+      var authority=clip(p[5]||'',160);
+      var state='';
+      if(status==='not-needed'){ state='not-needed'; notNeeded++;
+        if(!authority) flags.push('"'+name+'" marked not-needed with no authority/source noted — write who or what confirmed that, rules vary by place');
+      } else if(status==='approved'||status==='passed'){ state='cleared'; cleared++; fees+=fee;
+      } else if(status==='applied'||status==='scheduled'){ state='pending'; pending++; fees+=fee;
+        if(!due) flags.push('"'+name+'" is '+status+' but has no due/expected date — add one so it cannot silently slip');
+      } else { state='blocked'; blocked++; fees+=fee;
+        flags.push('DO NOT START on work needing "'+name+'" while it is '+status+
+          (status==='to-check'?' — confirm with the authority whether it is required first':
+           status==='failed'?' — fix the cited items and re-inspect/re-apply':
+           ' — renew it before starting'));
+      }
+      var daysLeft=due?Math.round((due-today)/86400000):null;
+      if(due&&state!=='cleared'&&state!=='not-needed'){
+        if(daysLeft<0) flags.push('"'+name+'" was due '+isoOf(due)+' ('+(-daysLeft)+' day(s) ago) and is still '+status+' — overdue');
+        else if(daysLeft<=14) flags.push('"'+name+'" is due '+isoOf(due)+' in '+daysLeft+' day(s) — due soon');
+      }
+      if(start&&due&&due>start&&state==='blocked')
+        flags.push('"'+name+'" due '+isoOf(due)+' is after the planned start '+isoOf(start)+' but still '+status+' — move the start or clear it first');
+      if(fee>0&&status==='not-needed')
+        flags.push('"'+name+'" has a fee entered but is marked not-needed — fee left out of totals');
+      var key=name.toLowerCase();
+      if(seen[key]) flags.push('duplicate line "'+name+'" — merge or rename so fees are not double-counted');
+      seen[key]=true;
+      items.push({ name:name, kind:kind, status:status, fee:num(fee),
+        due:isoOf(due), daysLeft:daysLeft, authority:authority, state:state });
+    });
+    items.sort(function(a,b){
+      var rank={blocked:0,pending:1,cleared:2,'not-needed':3};
+      if(rank[a.state]!==rank[b.state]) return rank[a.state]-rank[b.state];
+      if(a.due&&b.due) return a.due<b.due?-1:1;
+      return a.due?-1:(b.due?1:0); });
+    fees=num(fees);
+    var applicable=items.length-notNeeded;
+    var readinessPct=applicable?Math.round(cleared/applicable*100):(items.length?100:0);
+    var canStart=items.length>0&&blocked===0&&pending===0;
+    if(!task) flags.push('no task written yet — name what these approvals are for');
+    if(!place) flags.push('no place/jurisdiction written — permit and license rules are local; name the city/county/state you checked');
+    if(!items.length) flags.push('no lines entered — one per line: name | kind permit/inspection/license/approval/document | status not-needed/to-check/applied/approved/scheduled/passed/failed/expired | fee | due YYYY-MM-DD | authority or source');
+    if(items.length&&applicable===0) flags.push('every line is marked not-needed — keep the authority/source for each; this planner cannot confirm that for you');
+    function money(n){ return n.toFixed(2); }
+    var L=[job.title+' — PERMIT, INSPECTION & SIGN-OFF PLANNER (your entries, built on this device)',
+      'Free to use. No fake employees. Nothing is filed, booked,',
+      'paid, or sent here, and this is not legal advice. Whether',
+      'a permit or license is required depends on the place and',
+      'the exact work — verify every line with the authority',
+      'named, officially, before starting.','',
+      'TASK: '+(task||'not written yet'),
+      'PLACE / JURISDICTION: '+(place||'not written yet'),
+      'PLANNED START: '+(start?isoOf(start):'not entered'),
+      'CLEARANCE: '+readinessPct+'% cleared ('+cleared+' approved/passed, '+
+        pending+' applied/scheduled, '+blocked+' blocked, '+notNeeded+
+        ' not-needed of '+items.length+') — '+
+        (canStart?'no blocked or pending approvals on your list; still verify officially before starting':
+          'NOT clear to start on work needing blocked/pending items')];
+    if(items.length){
+      L.push('','APPROVALS (blocked first, then by due date)');
+      items.forEach(function(i){
+        L.push('  ['+(i.state==='cleared'?'x':i.state==='pending'?'~':
+            i.state==='not-needed'?'-':' ')+'] '+i.name+' ('+i.kind+', '+i.status+')'+
+          (i.fee>0&&i.state!=='not-needed'?' fee '+money(i.fee):'')+
+          (i.due?' due '+i.due+(i.daysLeft!=null&&i.state!=='cleared'&&i.state!=='not-needed'?
+            ' ('+(i.daysLeft<0?(-i.daysLeft)+'d overdue':'in '+i.daysLeft+'d')+')':''):'')+
+          (i.authority?' — '+i.authority:''));
+      });
+      L.push('','FEES (your numbers only, not-needed lines excluded)',
+        '  Total entered fees: '+money(fees));
+    } else {
+      L.push('','START BY CHECKING (mark each not-needed/to-check/applied/approved/scheduled/passed/failed/expired)',
+        '  [ ] Building/trade permit for this exact work | permit | to-check | 0 |  | local building department',
+        '  [ ] Licensed-pro requirement for this work | license | to-check | 0 |  | state/local licensing board',
+        '  [ ] Rough-in / mid-work inspection (if any) | inspection | to-check | 0 |  | inspector / authority',
+        '  [ ] Final inspection / sign-off | inspection | to-check | 0 |  | inspector / authority',
+        '  [ ] HOA / landlord / owner approval (if any) | approval | to-check | 0 |  | approver',
+        '  [ ] Plans, photos and product documents on file | document | to-check | 0 |  | where filed');
+    }
+    L.push('','BEFORE YOU START','  [ ] '+safetyFor(job),
+      '  [ ] Verify each requirement with the named authority, officially — not a forum or a guess',
+      '  [ ] Keep permit/license numbers and inspection cards with the job tracker',
+      '  [ ] Photo every approval and inspection sign-off; export a backup','');
+    if(flags.length){ L.push('FLAGS'); flags.forEach(function(f){ L.push('  ! '+f); }); L.push(''); }
+    L.push('Next on this page: DIY-vs-pro readiness, schedule planner,',
+      'guided fix plan, job tracker (final verify), aftercare planner.',
+      'By Anonymous of Peace.');
+    function csvCell(s){ s=String(s); return /[",\n]/.test(s)?'"'+s.replace(/"/g,'""')+'"':s; }
+    var csv=['name,kind,status,fee,due,days_left,authority,state'].concat(items.map(function(i){
+      return [i.name,i.kind,i.status,i.fee,i.due,i.daysLeft==null?'':i.daysLeft,
+        i.authority,i.state].map(csvCell).join(',');
+    })).join('\n')+'\n';
+    return { task:task, place:place, startDate:isoOf(start), items:items,
+      cleared:cleared, pending:pending, blocked:blocked, notNeeded:notNeeded,
+      readinessPct:readinessPct, canStart:canStart, fees:fees,
+      flags:flags, text:L.join('\n'), csv:csv };
+  }
   var api = { expand: expand, byId: byId, search: search, CALCS: CALCS, calc: calc, money: money,
     hashId: hashId, checklist: checklist, orgPlan: orgPlan, specSheet: specSheet, makeNeed: makeNeed,
     serviceFor: serviceFor, safetyFor: safetyFor, symptomsFor: symptomsFor, guidedFix: guidedFix,
@@ -1790,7 +1926,7 @@
     normalizeQuote: normalizeQuote, compareQuotes: compareQuotes, trackJob: trackJob,
     planAftercare: planAftercare, resolveProblem: resolveProblem,
     RESOLUTION_STAGES: RESOLUTION_STAGES, assessReadiness: assessReadiness,
-    READINESS_STATES: READINESS_STATES, planSchedule: planSchedule, planParts: planParts, measureJob: measureJob, planTools: planTools };
+    READINESS_STATES: READINESS_STATES, planSchedule: planSchedule, planParts: planParts, measureJob: measureJob, planTools: planTools, planPermits: planPermits };
   g.JobsCore = api;
   if (typeof module !== 'undefined' && module.exports) module.exports = api;
 })(typeof window !== 'undefined' ? window : globalThis);

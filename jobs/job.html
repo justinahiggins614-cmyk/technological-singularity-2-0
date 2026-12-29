@@ -244,6 +244,17 @@ job.tasks.map(function(t){return '<li>'+esc(t)+'</li>';}).join('')+'</ul>'+
 '<button id="tolCsv" class="alt" type="button" disabled>Download items (.csv)</button>'+
 '<button id="tolCopy" class="alt" type="button" disabled>Copy plan</button></p>'+
 '<pre id="tolOut" hidden aria-live="polite"></pre></section>'+
+'<section class="card" aria-label="Permit inspection and sign-off planner"><h2>Permits, inspections &amp; sign-off — clear to start?</h2>'+
+'<p class="muted">Give: task, place/jurisdiction, planned start, and one approval per line (name | kind permit/inspection/license/approval/document | status not-needed/to-check/applied/approved/scheduled/passed/failed/expired | fee | due YYYY-MM-DD | authority or source). Get: a do-not-start gate on to-check, failed or expired items, overdue and due-soon flags, fee total, and a CSV. Your entries only, on this device; nothing is filed, booked, paid, or sent, this is not legal advice, and whether a permit or license is required must be verified with the authority named, officially.</p>'+
+'<label>Task<input id="prmTask" placeholder="e.g. Replace water heater"></label>'+
+'<label>Place / jurisdiction<input id="prmPlace" placeholder="e.g. Charlotte, NC"></label>'+
+'<label>Planned start date<input id="prmStart" type="date"></label>'+
+'<label>Approvals, one per line: name | kind | status | fee | due YYYY-MM-DD | authority<textarea id="prmLines" rows="6" placeholder="Plumbing permit | permit | applied | 85.00 | 2027-01-05 | City building department\nFinal inspection | inspection | to-check | 0 |  | City inspector\nHOA approval | approval | not-needed | 0 |  | No HOA per deed checked 2026-12-28"></textarea></label>'+
+'<p><button id="prmBtn" type="button">Build permit plan</button>'+
+'<button id="prmDownload" class="alt" type="button" disabled>Download plan (.txt)</button>'+
+'<button id="prmCsv" class="alt" type="button" disabled>Download approvals (.csv)</button>'+
+'<button id="prmCopy" class="alt" type="button" disabled>Copy plan</button></p>'+
+'<pre id="prmOut" hidden aria-live="polite"></pre></section>'+
 '<section class="card"><h2>'+esc(calc.label)+'</h2><p class="muted">Real math, your numbers. Nothing is sent anywhere.</p>'+
 '<div class="calcgrid">'+calc.fields.map(function(f){return '<label>'+esc(f[1])+'<input data-k="'+f[0]+'" type="number" step="any" value="'+f[2]+'"></label>';}).join('')+'</div>'+
 '<p><button id="calcBtn" type="button">Calculate</button></p><div id="calcOut" aria-live="polite"></div></section>'+
@@ -523,6 +534,18 @@ document.getElementById('tolBtn').onclick=function(){
 document.getElementById('tolDownload').onclick=function(){if(lastTol)download(job.id+'-tools.txt',lastTol.text);};
 document.getElementById('tolCsv').onclick=function(){if(lastTol)download(job.id+'-tools.csv',lastTol.csv);};
 document.getElementById('tolCopy').onclick=function(){if(lastTol)copyText(lastTol.text);};
+var lastPrm=null;
+document.getElementById('prmBtn').onclick=function(){
+ function v(id){return document.getElementById(id).value;}
+ lastPrm=C.planPermits(job,{ task:v('prmTask'), place:v('prmPlace'),
+  startDate:v('prmStart'), lines:v('prmLines') });
+ var o=document.getElementById('prmOut');o.hidden=false;o.textContent=lastPrm.text;
+ document.getElementById('prmDownload').disabled=false;
+ document.getElementById('prmCsv').disabled=false;
+ document.getElementById('prmCopy').disabled=false;};
+document.getElementById('prmDownload').onclick=function(){if(lastPrm)download(job.id+'-permits.txt',lastPrm.text);};
+document.getElementById('prmCsv').onclick=function(){if(lastPrm)download(job.id+'-permits.csv',lastPrm.csv);};
+document.getElementById('prmCopy').onclick=function(){if(lastPrm)copyText(lastPrm.text);};
 var lastSet=null;
 document.getElementById('setBtn').onclick=function(){lastSet=C.completeSet(D,job);
  var o=document.getElementById('setOut');o.hidden=false;o.textContent=lastSet.text;
