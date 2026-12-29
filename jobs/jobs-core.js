@@ -2494,6 +2494,133 @@
       demoShown:demo, score:score, ready:ready, flags:flags,
       text:L.join('\n'), csv:csv };
   }
+  /* Hourly 2026-12-29 04:12: job safety analysis / risk
+     assessment. DIY-vs-pro decides who should do the work and
+     permits/tools gate the start, but nothing listed the hazards
+     themselves: what can hurt whom, how likely and how bad
+     (1-5 x 1-5), the control and where it sits in the hierarchy
+     (elimination > substitution > engineering > administrative >
+     PPE), and the residual risk left after the control.
+     Do-not-start gate while any residual risk is high/extreme.
+     Your entries only, on this device: a planning aid, NOT an
+     official safety assessment or a compliance determination;
+     follow employer/site rules and official regulations, and
+     get a qualified safety professional for high-risk work. */
+  function planRiskAssessment(job, input){
+    input=input||{};
+    var taskName=clip(input.taskName,160);
+    var location=clip(input.location,160);
+    var assessedBy=clip(input.assessedBy,120);
+    var date=clip(input.date,40);
+    var people=clip(input.people,300);
+    var emergencyPlan=clip(input.emergencyPlan,500);
+    var stopWork=clip(input.stopWork,300);
+    var notes=clip(input.notes,600);
+    var TYPES=['elimination','substitution','engineering','administrative','ppe','none'];
+    function band(score){ return score>=17?'extreme':score>=10?'high':score>=5?'medium':'low'; }
+    function rating(v){ var n=parseInt(v,10);
+      if(!isFinite(n)) return { value:0, valid:false };
+      return { value:Math.min(5,Math.max(1,n)), valid:n>=1&&n<=5 }; }
+    var flags=[];
+    var hazards=String(input.hazards==null?'':input.hazards).split('\n')
+      .map(function(s){return s.trim();}).filter(function(s){return !!s;})
+      .map(function(line){
+        var p=line.split('|').map(function(s){return s.trim();});
+        var like=rating(p[2]), sev=rating(p[3]);
+        var control=clip(p[4]||'',300);
+        var type=String(p[5]||'none').toLowerCase();
+        if(TYPES.indexOf(type)<0) type='none';
+        var hasResid=!!(p[6]||p[7]);
+        var rLike=hasResid?rating(p[6]):like, rSev=hasResid?rating(p[7]):sev;
+        var initial=like.value*sev.value, residual=rLike.value*rSev.value;
+        return { hazard:clip(p[0]||line,240), exposed:clip(p[1]||'',160),
+          likelihood:like.value, severity:sev.value, control:control,
+          controlType:type, residualLikelihood:rLike.value,
+          residualSeverity:rSev.value, initial:initial, residual:residual,
+          initialBand:band(initial), residualBand:band(residual),
+          ratingsValid:like.valid&&sev.valid&&rLike.valid&&rSev.valid,
+          residualEntered:hasResid };
+      });
+    if(!taskName) flags.push('task not named — write the exact task being assessed');
+    if(!assessedBy) flags.push('nobody named as assessing — write who walked the task');
+    if(!date) flags.push('no assessment date written — conditions change, date it');
+    if(!people) flags.push('people doing/near the work not listed — include bystanders and the public');
+    if(!hazards.length) flags.push('no hazards listed — one per line: hazard | who is exposed | likelihood 1-5 | severity 1-5 | control | control type | residual likelihood | residual severity');
+    hazards.forEach(function(h){
+      if(!h.exposed) flags.push('hazard has nobody exposed named: "'+h.hazard+'"');
+      if(!h.ratingsValid) flags.push('likelihood/severity must each be 1-5 for: "'+h.hazard+'"');
+      if((h.initialBand==='high'||h.initialBand==='extreme')&&(!h.control||h.controlType==='none'))
+        flags.push(h.initialBand+' risk with no control: "'+h.hazard+'" — add a control before starting');
+      if((h.initialBand==='high'||h.initialBand==='extreme')&&h.controlType==='ppe')
+        flags.push('PPE is the only control for '+h.initialBand+' risk: "'+h.hazard+'" — PPE is the last line; look for elimination, substitution, or engineering first');
+      if(h.control&&h.controlType!=='none'&&!h.residualEntered)
+        flags.push('control entered but residual risk not re-rated: "'+h.hazard+'" — rate likelihood/severity again after the control');
+      if(h.residual>h.initial)
+        flags.push('residual risk is HIGHER than before the control: "'+h.hazard+'" — check the numbers or the control');
+      if(h.residualBand==='high'||h.residualBand==='extreme')
+        flags.push('residual risk still '+h.residualBand+' ('+h.residual+'): "'+h.hazard+'" — do not start until a stronger control brings it down');
+    });
+    if(!emergencyPlan) flags.push('no emergency plan written — who calls local emergency services, first aid, nearest exit/hospital, shutoffs');
+    if(!stopWork) flags.push('stop-work rule not written — name who can stop the job and for what');
+    var maxInitial=hazards.reduce(function(m,h){return Math.max(m,h.initial);},0);
+    var maxResidual=hazards.reduce(function(m,h){return Math.max(m,h.residual);},0);
+    var controlled=hazards.length>0&&hazards.every(function(h){
+      return (h.initialBand!=='high'&&h.initialBand!=='extreme')||(!!h.control&&h.controlType!=='none'); });
+    var checks=[!!taskName,!!assessedBy,!!date,!!people,hazards.length>0,
+      controlled,!!emergencyPlan,!!stopWork];
+    var done=checks.filter(Boolean).length;
+    var score=Math.round(done/checks.length*100);
+    var ready=!!taskName&&hazards.length>0&&controlled&&
+      maxResidual<10&&!!emergencyPlan&&!!stopWork;
+    var sorted=hazards.slice().sort(function(a,b){return b.residual-a.residual;});
+    var L=[job.title+' — JOB SAFETY ANALYSIS / RISK ASSESSMENT (your entries, built on this device)',
+      'Free to use. No fake employees. This is a planning aid,',
+      'NOT an official safety assessment and not a compliance',
+      'determination. Follow employer and site rules and official',
+      'regulations; high-risk work needs a qualified safety',
+      'professional. If it is not safe, stop — no schedule beats',
+      'an injury. In an emergency call local emergency services.','',
+      'TASK: '+(taskName||'not named yet'),
+      'LOCATION: '+(location||'not written yet'),
+      'ASSESSED BY: '+(assessedBy||'not named yet')+'  ·  DATE: '+(date||'not written yet'),
+      'PEOPLE DOING / NEAR THE WORK: '+(people||'not listed yet'),
+      'CLEAR TO START: '+(ready?'yes — every high/extreme hazard has a control and residual risk is below high':
+        'NO — clear the flags below first')+
+        '  ·  assessment completeness '+score+'% ('+done+'/'+checks.length+')'+
+        '  ·  highest risk before controls '+maxInitial+' ('+band(maxInitial)+
+        '), after controls '+maxResidual+' ('+band(maxResidual)+')',
+      '','HAZARDS, HIGHEST RESIDUAL RISK FIRST'];
+    if(sorted.length) sorted.forEach(function(h){
+      L.push('  ['+h.residualBand.toUpperCase()+' '+h.residual+'] '+h.hazard+
+        ' — exposed: '+(h.exposed||'not named')+
+        ' · before '+h.likelihood+'x'+h.severity+'='+h.initial+' ('+h.initialBand+')'+
+        ' · control ('+h.controlType+'): '+(h.control||'none entered')+
+        ' · after '+h.residualLikelihood+'x'+h.residualSeverity+'='+h.residual); });
+    else L.push('  (add one hazard per line: hazard | who is exposed | likelihood 1-5 | severity 1-5 | control | elimination/substitution/engineering/administrative/ppe/none | residual likelihood | residual severity)');
+    L.push('','CONTROL HIERARCHY, STRONGEST FIRST',
+      '  elimination (remove it) > substitution (safer way) >',
+      '  engineering (guard/ventilate/isolate) > administrative',
+      '  (procedure/training/signs) > PPE (last line, worn right)',
+      '','EMERGENCY PLAN: '+(emergencyPlan||'not written yet'),
+      'STOP-WORK RULE: '+(stopWork||'not written yet'),
+      'Safety: '+safetyFor(job));
+    if(notes) L.push('','NOTES (yours)','  '+notes);
+    L.push('');
+    if(flags.length){ L.push('FLAGS'); flags.forEach(function(f){ L.push('  ! '+f); }); L.push(''); }
+    L.push('Next on this page: DIY-or-pro check, permits planner,',
+      'tools & safety-gear planner, schedule planner, saved cases.',
+      'By Anonymous of Peace.');
+    function csvCell(s){ s=String(s); return /[",\n]/.test(s)?'"'+s.replace(/"/g,'""')+'"':s; }
+    var csv=['hazard,exposed,likelihood,severity,initial_risk,control,control_type,residual_likelihood,residual_severity,residual_risk']
+      .concat(hazards.map(function(h){
+        return [h.hazard,h.exposed,h.likelihood,h.severity,h.initial,h.control,
+          h.controlType,h.residualLikelihood,h.residualSeverity,h.residual]
+          .map(csvCell).join(','); })
+      ).join('\n')+'\n';
+    return { taskName:taskName, hazards:hazards, maxInitial:maxInitial,
+      maxResidual:maxResidual, score:score, ready:ready, flags:flags,
+      text:L.join('\n'), csv:csv };
+  }
   var api = { expand: expand, byId: byId, search: search, CALCS: CALCS, calc: calc, money: money,
     hashId: hashId, checklist: checklist, orgPlan: orgPlan, specSheet: specSheet, makeNeed: makeNeed,
     serviceFor: serviceFor, safetyFor: safetyFor, symptomsFor: symptomsFor, guidedFix: guidedFix,
@@ -2507,7 +2634,7 @@
     normalizeQuote: normalizeQuote, compareQuotes: compareQuotes, trackJob: trackJob,
     planAftercare: planAftercare, resolveProblem: resolveProblem,
     RESOLUTION_STAGES: RESOLUTION_STAGES, assessReadiness: assessReadiness,
-    READINESS_STATES: READINESS_STATES, planSchedule: planSchedule, planParts: planParts, measureJob: measureJob, planTools: planTools, planPermits: planPermits, planCleanup: planCleanup, planEstimate: planEstimate, planWorkLog: planWorkLog, planIntake: planIntake, planHandover: planHandover };
+    READINESS_STATES: READINESS_STATES, planSchedule: planSchedule, planParts: planParts, measureJob: measureJob, planTools: planTools, planPermits: planPermits, planCleanup: planCleanup, planEstimate: planEstimate, planWorkLog: planWorkLog, planIntake: planIntake, planHandover: planHandover, planRiskAssessment: planRiskAssessment };
   g.JobsCore = api;
   if (typeof module !== 'undefined' && module.exports) module.exports = api;
 })(typeof window !== 'undefined' ? window : globalThis);

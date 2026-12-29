@@ -335,6 +335,22 @@ job.tasks.map(function(t){return '<li>'+esc(t)+'</li>';}).join('')+'</ul>'+
 '<button id="hoCsv" class="alt" type="button" disabled>Download punch list (.csv)</button>'+
 '<button id="hoCopy" class="alt" type="button" disabled>Copy packet</button></p>'+
 '<pre id="hoOut" hidden aria-live="polite"></pre></section>'+
+'<section class="card" aria-label="Job safety analysis and risk assessment"><h2>Job safety analysis &amp; risk assessment — hazards before hands</h2>'+
+'<p class="muted">Give: the task, who assessed it, who is doing or near the work, each hazard as hazard | who is exposed | likelihood 1–5 | severity 1–5 | control | control type (elimination, substitution, engineering, administrative, ppe, none) | residual likelihood | residual severity, plus your emergency plan and stop-work rule. Get: risk scores before and after controls, a do-not-start gate while any residual risk is high or extreme, flags, and a hazard CSV. Your entries only, on this device; this is a planning aid, not an official safety assessment or compliance determination — follow employer/site rules and official regulations, and get a qualified safety professional for high-risk work.</p>'+
+'<label>Task<input id="raTask" placeholder="Exact task being assessed"></label>'+
+'<label>Location<input id="raLoc" placeholder="Where the work happens"></label>'+
+'<label>Assessed by<input id="raBy" placeholder="Who walked the task"></label>'+
+'<label>Date<input id="raDate" placeholder="e.g. 2026-12-29"></label>'+
+'<label>People doing / near the work<input id="raPeople" placeholder="Crew, bystanders, public"></label>'+
+'<label>Hazards, one per line<textarea id="raHazards" rows="5" placeholder="Live wires in wall | electrician | 3 | 5 | breaker off and locked, tested dead | engineering | 1 | 5"></textarea></label>'+
+'<label>Emergency plan<textarea id="raEmergency" rows="2" placeholder="Who calls local emergency services, first aid, exit, shutoffs"></textarea></label>'+
+'<label>Stop-work rule<input id="raStop" placeholder="Who can stop the job, and for what"></label>'+
+'<label>Notes<textarea id="raNotes" rows="2" placeholder="Anything else about conditions"></textarea></label>'+
+'<p><button id="raBtn" type="button">Build risk assessment</button>'+
+'<button id="raDownload" class="alt" type="button" disabled>Download assessment (.txt)</button>'+
+'<button id="raCsv" class="alt" type="button" disabled>Download hazards (.csv)</button>'+
+'<button id="raCopy" class="alt" type="button" disabled>Copy assessment</button></p>'+
+'<pre id="raOut" hidden aria-live="polite"></pre></section>'+
 '<section class="card"><h2>'+esc(calc.label)+'</h2><p class="muted">Real math, your numbers. Nothing is sent anywhere.</p>'+
 '<div class="calcgrid">'+calc.fields.map(function(f){return '<label>'+esc(f[1])+'<input data-k="'+f[0]+'" type="number" step="any" value="'+f[2]+'"></label>';}).join('')+'</div>'+
 '<p><button id="calcBtn" type="button">Calculate</button></p><div id="calcOut" aria-live="polite"></div></section>'+
@@ -696,6 +712,20 @@ document.getElementById('hoBtn').onclick=function(){
 document.getElementById('hoDownload').onclick=function(){if(lastHo)download(job.id+'-handover-packet.txt',lastHo.text);};
 document.getElementById('hoCsv').onclick=function(){if(lastHo)download(job.id+'-punch-list.csv',lastHo.csv);};
 document.getElementById('hoCopy').onclick=function(){if(lastHo)copyText(lastHo.text);};
+var lastRa=null;
+document.getElementById('raBtn').onclick=function(){
+ function v(id){return document.getElementById(id).value;}
+ lastRa=C.planRiskAssessment(job,{ taskName:v('raTask'), location:v('raLoc'),
+  assessedBy:v('raBy'), date:v('raDate'), people:v('raPeople'),
+  hazards:v('raHazards'), emergencyPlan:v('raEmergency'),
+  stopWork:v('raStop'), notes:v('raNotes') });
+ var o=document.getElementById('raOut');o.hidden=false;o.textContent=lastRa.text;
+ document.getElementById('raDownload').disabled=false;
+ document.getElementById('raCsv').disabled=false;
+ document.getElementById('raCopy').disabled=false;};
+document.getElementById('raDownload').onclick=function(){if(lastRa)download(job.id+'-risk-assessment.txt',lastRa.text);};
+document.getElementById('raCsv').onclick=function(){if(lastRa)download(job.id+'-hazards.csv',lastRa.csv);};
+document.getElementById('raCopy').onclick=function(){if(lastRa)copyText(lastRa.text);};
 var lastSet=null;
 document.getElementById('setBtn').onclick=function(){lastSet=C.completeSet(D,job);
  var o=document.getElementById('setOut');o.hidden=false;o.textContent=lastSet.text;
