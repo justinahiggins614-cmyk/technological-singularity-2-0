@@ -364,6 +364,18 @@ job.tasks.map(function(t){return '<li>'+esc(t)+'</li>';}).join('')+'</ul>'+
 '<button id="qiCsv" class="alt" type="button" disabled>Download checks (.csv)</button>'+
 '<button id="qiCopy" class="alt" type="button" disabled>Copy inspection</button></p>'+
 '<pre id="qiOut" hidden aria-live="polite"></pre></section>'+
+'<section class="card" aria-label="Training competency and certification tracker"><h2>Training, competency &amp; certification tracker — who is current</h2>'+
+'<p class="muted">Give: the person or team, an as-of date, a renew-within window in days, and each record as skill/certification | holder | training/certification/license/competency | issued YYYY-MM-DD | expires YYYY-MM-DD | required yes/no | evidence (certificate number or file) | provider. Get: expired, due-soon, current, no-expiry and unknown counts, expired first, a ready gate that stays closed while any required record is expired, unknown, or missing evidence, flags, and a records CSV. Your entries only, on this device; this is not a credential, license, or compliance determination — verify status with the issuing authority and never work beyond what your actual credentials allow.</p>'+
+'<label>Person / team<input id="trPerson" placeholder="Whose training this tracks"></label>'+
+'<label>As-of date<input id="trAsOf" placeholder="e.g. 2026-12-29"></label>'+
+'<label>Renew-within window (days)<input id="trWindow" placeholder="90"></label>'+
+'<label>Records, one per line<textarea id="trRecords" rows="5" placeholder="First aid | Sam | certification | 2025-01-15 | 2027-01-15 | yes | cert 12345 | Red Cross"></textarea></label>'+
+'<label>Notes<textarea id="trNotes" rows="2" placeholder="Renewal bookings, refresher hours, where certificates are filed"></textarea></label>'+
+'<p><button id="trBtn" type="button">Build tracker</button>'+
+'<button id="trDownload" class="alt" type="button" disabled>Download tracker (.txt)</button>'+
+'<button id="trCsv" class="alt" type="button" disabled>Download records (.csv)</button>'+
+'<button id="trCopy" class="alt" type="button" disabled>Copy tracker</button></p>'+
+'<pre id="trOut" hidden aria-live="polite"></pre></section>'+
 '<section class="card"><h2>'+esc(calc.label)+'</h2><p class="muted">Real math, your numbers. Nothing is sent anywhere.</p>'+
 '<div class="calcgrid">'+calc.fields.map(function(f){return '<label>'+esc(f[1])+'<input data-k="'+f[0]+'" type="number" step="any" value="'+f[2]+'"></label>';}).join('')+'</div>'+
 '<p><button id="calcBtn" type="button">Calculate</button></p><div id="calcOut" aria-live="polite"></div></section>'+
@@ -752,6 +764,18 @@ document.getElementById('qiBtn').onclick=function(){
 document.getElementById('qiDownload').onclick=function(){if(lastQi)download(job.id+'-quality-inspection.txt',lastQi.text);};
 document.getElementById('qiCsv').onclick=function(){if(lastQi)download(job.id+'-inspection-checks.csv',lastQi.csv);};
 document.getElementById('qiCopy').onclick=function(){if(lastQi)copyText(lastQi.text);};
+var lastTr=null;
+document.getElementById('trBtn').onclick=function(){
+ function v(id){return document.getElementById(id).value;}
+ lastTr=C.planTrainingTracker(job,{ person:v('trPerson'), asOf:v('trAsOf'),
+  renewWithinDays:v('trWindow'), records:v('trRecords'), notes:v('trNotes') });
+ var o=document.getElementById('trOut');o.hidden=false;o.textContent=lastTr.text;
+ document.getElementById('trDownload').disabled=false;
+ document.getElementById('trCsv').disabled=false;
+ document.getElementById('trCopy').disabled=false;};
+document.getElementById('trDownload').onclick=function(){if(lastTr)download(job.id+'-training-tracker.txt',lastTr.text);};
+document.getElementById('trCsv').onclick=function(){if(lastTr)download(job.id+'-training-records.csv',lastTr.csv);};
+document.getElementById('trCopy').onclick=function(){if(lastTr)copyText(lastTr.text);};
 var lastSet=null;
 document.getElementById('setBtn').onclick=function(){lastSet=C.completeSet(D,job);
  var o=document.getElementById('setOut');o.hidden=false;o.textContent=lastSet.text;

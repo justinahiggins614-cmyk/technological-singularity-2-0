@@ -2758,6 +2758,142 @@
       unchecked:unchecked, critical:critical, passRate:passRate,
       score:score, ready:ready, flags:flags, text:L.join('\n'), csv:csv };
   }
+  /* Hourly 2026-12-29 06:12: training, competency &
+     certification expiry tracker. Quality checked the work and
+     risk checked the hazards, but nothing tracked whether the
+     people are currently trained/qualified: each record skill/
+     certification | holder | kind | issued | expires | required
+     | evidence | provider, judged against an as-of date with a
+     renew-within window. Expired required records block the
+     ready gate. Your entries only, on this device: NOT a
+     credential, license, or compliance determination; verify
+     status with the issuing authority, and never work beyond
+     what your actual credentials allow. */
+  function planTrainingTracker(job, input){
+    input=input||{};
+    var person=clip(input.person,160);
+    var asOf=clip(input.asOf,40);
+    var notes=clip(input.notes,600);
+    var renewDays=parseInt(input.renewWithinDays,10);
+    if(!isFinite(renewDays)||renewDays<0) renewDays=90;
+    if(renewDays>3650) renewDays=3650;
+    var KINDS=['training','certification','license','competency'];
+    function parseDate(v){
+      var m=/^(\d{4})-(\d{2})-(\d{2})$/.exec(String(v||'').trim());
+      if(!m) return null;
+      var t=Date.UTC(+m[1],+m[2]-1,+m[3]);
+      var d=new Date(t);
+      if(d.getUTCFullYear()!==+m[1]||d.getUTCMonth()!==+m[2]-1||d.getUTCDate()!==+m[3]) return null;
+      return t;
+    }
+    var asOfT=parseDate(asOf);
+    var flags=[];
+    var seen={};
+    var records=String(input.records==null?'':input.records).split('\n')
+      .map(function(s){return s.trim();}).filter(function(s){return !!s;})
+      .map(function(line){
+        var p=line.split('|').map(function(s){return s.trim();});
+        var kind=String(p[2]||'').toLowerCase();
+        var issued=clip(p[3]||'',40), expires=clip(p[4]||'',40);
+        var issuedT=parseDate(issued), expiresT=parseDate(expires);
+        var reqRaw=String(p[5]||'').toLowerCase();
+        var required=(reqRaw==='yes'||reqRaw==='required'||reqRaw==='true');
+        var daysLeft=(asOfT!=null&&expiresT!=null)?Math.round((expiresT-asOfT)/86400000):null;
+        var status;
+        if(!expires) status='no-expiry';
+        else if(expiresT==null||asOfT==null) status='unknown';
+        else if(daysLeft<0) status='expired';
+        else if(daysLeft<=renewDays) status='due-soon';
+        else status='current';
+        return { name:clip(p[0]||line,240), holder:clip(p[1]||'',120),
+          kind:KINDS.indexOf(kind)>=0?kind:'', kindRaw:kind,
+          issued:issued, expires:expires, issuedT:issuedT, expiresT:expiresT,
+          required:required, reqRaw:reqRaw, evidence:clip(p[6]||'',240),
+          provider:clip(p[7]||'',160), daysLeft:daysLeft, status:status };
+      });
+    if(!person) flags.push('person/team not named — write whose training this tracks');
+    if(!asOf) flags.push('no as-of date written — expiry cannot be judged without it (YYYY-MM-DD)');
+    else if(asOfT==null) flags.push('as-of date is not a valid YYYY-MM-DD date: "'+asOf+'"');
+    if(!records.length) flags.push('no records listed — one per line: skill/certification | holder | training/certification/license/competency | issued YYYY-MM-DD | expires YYYY-MM-DD | required yes/no | evidence (certificate no./file) | provider');
+    records.forEach(function(r){
+      var key=(r.name+'|'+r.holder).toLowerCase();
+      if(seen[key]) flags.push('duplicate record for the same skill and holder: "'+r.name+'" / "'+r.holder+'"');
+      seen[key]=true;
+      if(!r.holder) flags.push('record has no holder named: "'+r.name+'"');
+      if(!r.kind) flags.push('kind must be training, certification, license, or competency for: "'+r.name+'"');
+      if(r.issued&&r.issuedT==null) flags.push('issued date is not valid YYYY-MM-DD for: "'+r.name+'"');
+      if(r.expires&&r.expiresT==null) flags.push('expiry date is not valid YYYY-MM-DD for: "'+r.name+'"');
+      if(r.issuedT!=null&&r.expiresT!=null&&r.expiresT<r.issuedT)
+        flags.push('expiry is before issued date for: "'+r.name+'" — check the dates');
+      if(r.reqRaw&&['yes','no','required','optional','true','false'].indexOf(r.reqRaw)<0)
+        flags.push('required must be yes or no for: "'+r.name+'"');
+      if(r.status==='expired')
+        flags.push((r.required?'REQUIRED record EXPIRED ':'expired ')+Math.abs(r.daysLeft)+' day(s) ago: "'+r.name+'"'+(r.holder?' ('+r.holder+')':'')+' — renew before relying on it');
+      if(r.status==='due-soon')
+        flags.push('expires in '+r.daysLeft+' day(s), inside your '+renewDays+'-day window: "'+r.name+'" — book the renewal');
+      if(r.required&&!r.expires)
+        flags.push('required record has no expiry date written: "'+r.name+'" — if it truly never expires, keep the evidence; otherwise add the date');
+      if(r.required&&!r.evidence)
+        flags.push('required record has no evidence written (certificate number / file): "'+r.name+'"');
+      if(r.issuedT!=null&&asOfT!=null&&r.issuedT>asOfT)
+        flags.push('issued date is after the as-of date for: "'+r.name+'" — not yet in effect on that date');
+    });
+    function count(st){ return records.filter(function(r){return r.status===st;}).length; }
+    var expired=count('expired'), dueSoon=count('due-soon'), current=count('current');
+    var noExpiry=count('no-expiry'), unknown=count('unknown');
+    var requiredRecs=records.filter(function(r){return r.required;});
+    var requiredExpired=requiredRecs.filter(function(r){return r.status==='expired';}).length;
+    var requiredOk=requiredRecs.length>0&&requiredRecs.every(function(r){
+      return r.status==='current'||r.status==='due-soon'||r.status==='no-expiry'; });
+    var evidenceOk=requiredRecs.every(function(r){return !!r.evidence;});
+    var gate=[!!person,asOfT!=null,records.length>0,requiredRecs.length>0,requiredOk,evidenceOk&&requiredRecs.length>0,unknown===0&&records.length>0];
+    var done=gate.filter(Boolean).length;
+    var score=Math.round(done/gate.length*100);
+    var ready=!!person&&asOfT!=null&&records.length>0&&requiredOk&&evidenceOk&&unknown===0;
+    var rank={expired:0,'due-soon':1,unknown:2,current:3,'no-expiry':4};
+    var sorted=records.slice().sort(function(a,b){
+      return (rank[a.status]-rank[b.status])||
+        ((a.daysLeft==null?1e9:a.daysLeft)-(b.daysLeft==null?1e9:b.daysLeft)); });
+    var L=[job.title+' — TRAINING, COMPETENCY & CERTIFICATION TRACKER (your entries, built on this device)',
+      'Free to use. No fake employees. This tracks YOUR records;',
+      'it is NOT a credential, license, or compliance determination.',
+      'Verify status with the issuing authority, and never work',
+      'beyond what your actual credentials allow.','',
+      'PERSON / TEAM: '+(person||'not named yet')+'  ·  AS OF: '+(asOf||'not written yet')+
+        '  ·  renew-within window: '+renewDays+' day(s)',
+      'READY: '+(ready?'yes — every required record is current (or due-soon) with evidence written':
+        'NOT READY — clear the expired/unknown/evidence flags below')+
+        '  ·  tracker completeness '+score+'% ('+done+'/'+gate.length+')'+
+        '  ·  records '+records.length+' · expired '+expired+' ('+requiredExpired+' required)'+
+        ' · due soon '+dueSoon+' · current '+current+' · no expiry written '+noExpiry+' · unknown '+unknown,
+      '','RECORDS, EXPIRED FIRST THEN DUE SOON'];
+    if(sorted.length) sorted.forEach(function(r){
+      L.push('  ['+r.status.toUpperCase()+(r.required?' · REQUIRED':'')+'] '+r.name+
+        (r.holder?' — '+r.holder:'')+(r.kind?' · '+r.kind:'')+
+        (r.issued?' · issued '+r.issued:'')+
+        (r.expires?' · expires '+r.expires+(r.daysLeft!=null?' ('+(r.daysLeft<0?Math.abs(r.daysLeft)+' day(s) ago':r.daysLeft+' day(s) left')+')':''):' · no expiry written')+
+        (r.evidence?' · evidence: '+r.evidence:'')+
+        (r.provider?' · provider: '+r.provider:''));
+    });
+    else L.push('  (add one record per line: skill/certification | holder | kind | issued | expires | required yes/no | evidence | provider)');
+    L.push('','Safety: '+safetyFor(job));
+    if(notes) L.push('','NOTES (yours)','  '+notes);
+    L.push('');
+    if(flags.length){ L.push('FLAGS'); flags.forEach(function(f){ L.push('  ! '+f); }); L.push(''); }
+    L.push('Next on this page: job safety analysis, quality inspection,',
+      'permit planner, saved cases. By Anonymous of Peace.');
+    function csvCell(s){ s=String(s==null?'':s); return /[",\n]/.test(s)?'"'+s.replace(/"/g,'""')+'"':s; }
+    var csv=['skill_or_certification,holder,kind,issued,expires,required,status,days_left,evidence,provider']
+      .concat(records.map(function(r){
+        return [r.name,r.holder,r.kind,r.issued,r.expires,r.required?'yes':'no',
+          r.status,r.daysLeft==null?'':r.daysLeft,r.evidence,r.provider]
+          .map(csvCell).join(','); }))
+      .join('\n')+'\n';
+    return { person:person, records:records, expired:expired, dueSoon:dueSoon,
+      current:current, noExpiry:noExpiry, unknown:unknown,
+      requiredExpired:requiredExpired, score:score, ready:ready,
+      flags:flags, text:L.join('\n'), csv:csv };
+  }
   var api = { expand: expand, byId: byId, search: search, CALCS: CALCS, calc: calc, money: money,
     hashId: hashId, checklist: checklist, orgPlan: orgPlan, specSheet: specSheet, makeNeed: makeNeed,
     serviceFor: serviceFor, safetyFor: safetyFor, symptomsFor: symptomsFor, guidedFix: guidedFix,
@@ -2771,7 +2907,7 @@
     normalizeQuote: normalizeQuote, compareQuotes: compareQuotes, trackJob: trackJob,
     planAftercare: planAftercare, resolveProblem: resolveProblem,
     RESOLUTION_STAGES: RESOLUTION_STAGES, assessReadiness: assessReadiness,
-    READINESS_STATES: READINESS_STATES, planSchedule: planSchedule, planParts: planParts, measureJob: measureJob, planTools: planTools, planPermits: planPermits, planCleanup: planCleanup, planEstimate: planEstimate, planWorkLog: planWorkLog, planIntake: planIntake, planHandover: planHandover, planRiskAssessment: planRiskAssessment, planQualityInspection: planQualityInspection };
+    READINESS_STATES: READINESS_STATES, planSchedule: planSchedule, planParts: planParts, measureJob: measureJob, planTools: planTools, planPermits: planPermits, planCleanup: planCleanup, planEstimate: planEstimate, planWorkLog: planWorkLog, planIntake: planIntake, planHandover: planHandover, planRiskAssessment: planRiskAssessment, planQualityInspection: planQualityInspection, planTrainingTracker: planTrainingTracker };
   g.JobsCore = api;
   if (typeof module !== 'undefined' && module.exports) module.exports = api;
 })(typeof window !== 'undefined' ? window : globalThis);
