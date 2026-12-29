@@ -1514,6 +1514,121 @@
       subtotal:subtotal, tax:tax, total:total, haveValue:haveValue,
       overBudget:overBudget, flags:flags, text:L.join('\n'), csv:csv };
   }
+  /* Hourly 2026-12-28 20:12: measurement & quantity worksheet.
+     Parts planner (19:12) needs quantities, but nothing turned
+     actual dimensions into those quantities. This closes the
+     measure stage before it: user lines (name | shape | a | b |
+     c | openings | coverage per unit | unit cost) in the user's
+     own unit (ft/m/in/cm) -> gross/net area, volume, linear run,
+     circle area/circumference, units to buy with waste allowance,
+     cost, metric conversion, and paste-ready lines for the parts
+     planner. User measurements only, on-device; coverage figures
+     come off the user's product label, never invented here —
+     measure twice, verify fit/coverage before buying. */
+  function measureJob(job, input){
+    input=input||{};
+    var task=clip(input.task,300);
+    var unit=['ft','m','in','cm'].indexOf(input.unit)>=0?input.unit:'ft';
+    var toM={ft:0.3048,m:1,in:0.0254,cm:0.01}[unit];
+    var wastePct=Math.min(100,qnum(input.wastePct,100));
+    var raw=String(input.lines==null?'':input.lines).split('\n');
+    var items=[], flags=[], seen={};
+    var totalArea=0,totalVolume=0,totalLinear=0,totalCost=0;
+    raw.forEach(function(line){
+      line=line.trim(); if(!line) return;
+      var p=line.split('|').map(function(x){return x.trim();});
+      var name=clip(p[0]||'',120); if(!name) return;
+      var shape=String(p[1]||'rect').toLowerCase();
+      if(['rect','wall','volume','linear','circle'].indexOf(shape)<0){
+        flags.push('"'+name+'" shape "'+shape+'" not known — treated as rect (use rect, wall, volume, linear, or circle)');
+        shape='rect';
+      }
+      var a=qnum(p[2],1000000), b=qnum(p[3],1000000), c=qnum(p[4],1000000),
+          openings=qnum(p[5],1000000), coverage=qnum(p[6],1000000),
+          unitCost=qnum(p[7],1000000);
+      var gross=0, net=0, kind='area', extra='';
+      if(shape==='rect'||shape==='wall'){ gross=a*b; kind='area'; }
+      else if(shape==='volume'){ gross=a*b*c; kind='volume'; }
+      else if(shape==='linear'){ gross=a*Math.max(1,Math.round(b||1)); kind='linear'; }
+      else if(shape==='circle'){ gross=Math.PI*Math.pow(a/2,2); kind='area';
+        extra='circumference '+num(Math.PI*a)+' '+unit; }
+      net=gross;
+      if(kind==='area'&&openings>0){
+        net=Math.max(0,gross-openings);
+        if(openings>=gross&&gross>0) flags.push('"'+name+'" openings ('+num(openings)+') meet or exceed the whole surface ('+num(gross)+') — re-measure');
+      }
+      if(a<=0||((shape==='rect'||shape==='wall'||shape==='volume')&&b<=0)||(shape==='volume'&&c<=0))
+        flags.push('"'+name+'" is missing a dimension — quantity will be wrong until all sides are measured');
+      var key=name.toLowerCase();
+      if(seen[key]) flags.push('duplicate line "'+name+'" — merge or rename so quantities are not double-counted');
+      seen[key]=true;
+      var units=0;
+      if(coverage>0&&net>0) units=Math.ceil(net*(1+wastePct/100)/coverage-1e-9);
+      else if(net>0) flags.push('"'+name+'" has no coverage-per-unit — enter the figure from the product label to get units to buy');
+      var cost=num(units*unitCost);
+      if(units>0&&unitCost<=0) flags.push('"'+name+'" needs '+units+' unit(s) but has no unit cost — total will be low');
+      if(kind==='area') totalArea+=net;
+      else if(kind==='volume') totalVolume+=net;
+      else totalLinear+=net;
+      totalCost+=cost;
+      items.push({ name:name, shape:shape, a:a, b:b, c:c, openings:openings,
+        coverage:coverage, unitCost:unitCost, kind:kind, extra:extra,
+        gross:num(gross), net:num(net), units:units, cost:cost });
+    });
+    totalArea=num(totalArea); totalVolume=num(totalVolume);
+    totalLinear=num(totalLinear); totalCost=num(totalCost);
+    if(!task) flags.push('no task written yet — name what you are measuring for');
+    if(!items.length) flags.push('no lines entered — one per line: name | shape | a | b | c | openings | coverage per unit | unit cost');
+    if(wastePct===0&&items.length) flags.push('no waste allowance — cuts, spills, and mistakes happen; 10% is a common planning cushion, your call');
+    function money(n){ return n.toFixed(2); }
+    var sq='sq '+unit, cu='cu '+unit;
+    var L=[job.title+' — MEASUREMENT & QUANTITY WORKSHEET (your measurements, built on this device)',
+      'Free to use. No fake employees. Coverage figures come from the',
+      'product label you enter — none are invented here. Measure twice,',
+      'verify size, fit, and coverage against the actual job before buying.','',
+      'TASK: '+(task||'not written yet'),
+      'UNIT: '+unit+' · WASTE ALLOWANCE: '+wastePct+'%'];
+    if(items.length){
+      L.push('','MEASURED LINES');
+      items.forEach(function(i){
+        var dims=i.shape==='circle'?('diameter '+i.a+' '+unit):
+          i.shape==='linear'?('run '+i.a+' '+unit+' × '+Math.max(1,Math.round(i.b||1))):
+          (i.a+' × '+i.b+(i.shape==='volume'?' × '+i.c:'')+' '+unit);
+        var q=i.kind==='area'?sq:i.kind==='volume'?cu:unit;
+        L.push('  '+i.name+' ('+i.shape+', '+dims+'): gross '+i.gross+' '+q+
+          (i.openings>0&&i.kind==='area'?', openings −'+i.openings+', net '+i.net+' '+q:'')+
+          (i.extra?', '+i.extra:'')+
+          (i.units>0?' → buy '+i.units+' unit(s)'+(i.unitCost>0?' @ '+money(i.unitCost)+' = '+money(i.cost):' (no price entered)'):''));
+      });
+      L.push('','TOTALS (net, after openings)');
+      if(totalArea>0) L.push('  Area: '+totalArea+' '+sq+' = '+num(totalArea*toM*toM)+' sq m');
+      if(totalVolume>0) L.push('  Volume: '+totalVolume+' '+cu+' = '+num(totalVolume*Math.pow(toM,3)*1000)+' litres');
+      if(totalLinear>0) L.push('  Linear: '+totalLinear+' '+unit+' = '+num(totalLinear*toM)+' m');
+      L.push('  Estimated material cost (units × your prices): '+money(totalCost));
+      var paste=items.filter(function(i){return i.units>0;});
+      if(paste.length){
+        L.push('','PASTE INTO THE PARTS PLANNER BELOW (name | needed | have | unit cost | unit)');
+        paste.forEach(function(i){
+          L.push('  '+i.name+' material | '+i.units+' | 0 | '+money(i.unitCost)+' | unit');
+        });
+      }
+    }
+    L.push('','MEASURE RIGHT','  [ ] '+safetyFor(job),
+      '  [ ] Measure the actual job twice; photo with a tape/ruler in frame helps',
+      '  [ ] Subtract doors/windows/openings from wall area, not from floor area',
+      '  [ ] Read coverage off the real product label — surfaces and coats change it','');
+    if(flags.length){ L.push('FLAGS'); flags.forEach(function(f){ L.push('  ! '+f); }); L.push(''); }
+    L.push('Next on this page: parts & materials planner (paste the lines',
+      'above), schedule planner, guided fix plan, quote comparator.',
+      'By Anonymous of Peace.');
+    function csvCell(s){ s=String(s); return /[",\n]/.test(s)?'"'+s.replace(/"/g,'""')+'"':s; }
+    var csv=['name,shape,kind,gross,openings,net,unit,coverage_per_unit,units_to_buy,unit_cost,cost'].concat(items.map(function(i){
+      return [i.name,i.shape,i.kind,i.gross,i.openings,i.net,unit,i.coverage,i.units,i.unitCost,i.cost].map(csvCell).join(',');
+    })).join('\n')+'\n';
+    return { task:task, unit:unit, wastePct:wastePct, items:items,
+      totalArea:totalArea, totalVolume:totalVolume, totalLinear:totalLinear,
+      totalCost:totalCost, flags:flags, text:L.join('\n'), csv:csv };
+  }
   var api = { expand: expand, byId: byId, search: search, CALCS: CALCS, calc: calc, money: money,
     hashId: hashId, checklist: checklist, orgPlan: orgPlan, specSheet: specSheet, makeNeed: makeNeed,
     serviceFor: serviceFor, safetyFor: safetyFor, symptomsFor: symptomsFor, guidedFix: guidedFix,
@@ -1527,7 +1642,7 @@
     normalizeQuote: normalizeQuote, compareQuotes: compareQuotes, trackJob: trackJob,
     planAftercare: planAftercare, resolveProblem: resolveProblem,
     RESOLUTION_STAGES: RESOLUTION_STAGES, assessReadiness: assessReadiness,
-    READINESS_STATES: READINESS_STATES, planSchedule: planSchedule, planParts: planParts };
+    READINESS_STATES: READINESS_STATES, planSchedule: planSchedule, planParts: planParts, measureJob: measureJob };
   g.JobsCore = api;
   if (typeof module !== 'undefined' && module.exports) module.exports = api;
 })(typeof window !== 'undefined' ? window : globalThis);

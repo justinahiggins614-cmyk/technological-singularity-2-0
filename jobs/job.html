@@ -207,6 +207,18 @@ job.tasks.map(function(t){return '<li>'+esc(t)+'</li>';}).join('')+'</ul>'+
 '<button id="schIcs" class="alt" type="button" disabled>Download calendar (.ics)</button>'+
 '<button id="schCopy" class="alt" type="button" disabled>Copy plan</button></p>'+
 '<pre id="schOut" hidden aria-live="polite"></pre></section>'+
+'<section class="card" aria-label="Measurement and quantity worksheet"><h2>Measure &amp; quantity — dimensions to buy amounts</h2>'+
+'<p class="muted">Give: one line per surface/run (name | shape rect/wall/volume/linear/circle | a | b | c | openings | coverage per unit | unit cost), your unit and waste allowance. Get: net area/volume/linear totals with metric conversion, units to buy, cost, and paste-ready lines for the parts planner. Your measurements only, on this device; coverage comes from the product label you enter — none is invented here.</p>'+
+'<label>Task<input id="msrTask" placeholder="e.g. Paint bedroom walls"></label>'+
+'<label>Lines, one per line: name | shape | a | b | c | openings | coverage per unit | unit cost<textarea id="msrLines" rows="6" placeholder="Bedroom walls | wall | 12 | 8 | 0 | 21 | 350 | 32.99\nFloor | rect | 12 | 10 | 0 | 0 | 20 | 45.00\nTrim run | linear | 44 | 1 | 0 | 0 | 0 | 0"></textarea></label>'+
+'<div class="calcgrid">'+
+'<label>Unit<select id="msrUnit"><option value="ft">feet (ft)</option><option value="m">metres (m)</option><option value="in">inches (in)</option><option value="cm">centimetres (cm)</option></select></label>'+
+'<label>Waste allowance (%)<input id="msrWaste" type="number" min="0" max="100" step="any" value="10"></label></div>'+
+'<p><button id="msrBtn" type="button">Build worksheet</button>'+
+'<button id="msrDownload" class="alt" type="button" disabled>Download worksheet (.txt)</button>'+
+'<button id="msrCsv" class="alt" type="button" disabled>Download lines (.csv)</button>'+
+'<button id="msrCopy" class="alt" type="button" disabled>Copy worksheet</button></p>'+
+'<pre id="msrOut" hidden aria-live="polite"></pre></section>'+
 '<section class="card" aria-label="Parts and materials planner"><h2>Parts &amp; materials — one-trip buy list</h2>'+
 '<p class="muted">Give: one item per line (name | needed | have | unit cost | unit), waste allowance, tax and budget. Get: buy quantities, have-vs-buy split, totals, over-budget flag and a shopping list + CSV. Your numbers only, on this device; no prices are looked up and nothing is ordered for you.</p>'+
 '<label>Task<input id="prtTask" placeholder="e.g. Replace kitchen faucet"></label>'+
@@ -463,6 +475,18 @@ document.getElementById('schBtn').onclick=function(){
 document.getElementById('schDownload').onclick=function(){if(lastSch)download(job.id+'-schedule.txt',lastSch.text);};
 document.getElementById('schIcs').onclick=function(){if(lastSch)download(job.id+'-schedule.ics',lastSch.ics);};
 document.getElementById('schCopy').onclick=function(){if(lastSch)copyText(lastSch.text);};
+var lastMsr=null;
+document.getElementById('msrBtn').onclick=function(){
+ function v(id){return document.getElementById(id).value;}
+ lastMsr=C.measureJob(job,{ task:v('msrTask'), lines:v('msrLines'),
+  unit:v('msrUnit'), wastePct:v('msrWaste') });
+ var o=document.getElementById('msrOut');o.hidden=false;o.textContent=lastMsr.text;
+ document.getElementById('msrDownload').disabled=false;
+ document.getElementById('msrCsv').disabled=false;
+ document.getElementById('msrCopy').disabled=false;};
+document.getElementById('msrDownload').onclick=function(){if(lastMsr)download(job.id+'-measure.txt',lastMsr.text);};
+document.getElementById('msrCsv').onclick=function(){if(lastMsr)download(job.id+'-measure.csv',lastMsr.csv);};
+document.getElementById('msrCopy').onclick=function(){if(lastMsr)copyText(lastMsr.text);};
 var lastPrt=null;
 document.getElementById('prtBtn').onclick=function(){
  function v(id){return document.getElementById(id).value;}
