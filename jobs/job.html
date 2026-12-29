@@ -351,6 +351,19 @@ job.tasks.map(function(t){return '<li>'+esc(t)+'</li>';}).join('')+'</ul>'+
 '<button id="raCsv" class="alt" type="button" disabled>Download hazards (.csv)</button>'+
 '<button id="raCopy" class="alt" type="button" disabled>Copy assessment</button></p>'+
 '<pre id="raOut" hidden aria-live="polite"></pre></section>'+
+'<section class="card" aria-label="Quality inspection and acceptance check"><h2>Quality inspection &amp; acceptance check — measured against spec</h2>'+
+'<p class="muted">Give: the work, who inspected it, the spec/standard you are checking against, and each check as check | spec/expected | measured/observed | low | high | pass/fail/na (leave blank and a numeric measurement is judged against low/high automatically) | critical/major/minor | rework owner | due. Get: pass/fail/na/unchecked counts, pass rate, failures first with rework owners, an acceptance gate that stays closed while anything fails or is unchecked, flags, and a check CSV. Your spec and measurements only, on this device; this is not an official inspection, certification, or code-compliance determination — regulated work needs a qualified inspector and the authority having jurisdiction.</p>'+
+'<label>Work inspected<input id="qiWork" placeholder="Exactly what is being checked"></label>'+
+'<label>Inspected by<input id="qiBy" placeholder="Who checked it"></label>'+
+'<label>Date<input id="qiDate" placeholder="e.g. 2026-12-29"></label>'+
+'<label>Spec / standard checked against<input id="qiStandard" placeholder="Plan, contract, manual, code section"></label>'+
+'<label>Checks, one per line<textarea id="qiChecks" rows="5" placeholder="Water pressure | 40-80 psi per manual | 62 | 40 | 80 | | major | Sam | 2026-12-30"></textarea></label>'+
+'<label>Notes<textarea id="qiNotes" rows="2" placeholder="Photos taken, instruments used, conditions"></textarea></label>'+
+'<p><button id="qiBtn" type="button">Build inspection</button>'+
+'<button id="qiDownload" class="alt" type="button" disabled>Download inspection (.txt)</button>'+
+'<button id="qiCsv" class="alt" type="button" disabled>Download checks (.csv)</button>'+
+'<button id="qiCopy" class="alt" type="button" disabled>Copy inspection</button></p>'+
+'<pre id="qiOut" hidden aria-live="polite"></pre></section>'+
 '<section class="card"><h2>'+esc(calc.label)+'</h2><p class="muted">Real math, your numbers. Nothing is sent anywhere.</p>'+
 '<div class="calcgrid">'+calc.fields.map(function(f){return '<label>'+esc(f[1])+'<input data-k="'+f[0]+'" type="number" step="any" value="'+f[2]+'"></label>';}).join('')+'</div>'+
 '<p><button id="calcBtn" type="button">Calculate</button></p><div id="calcOut" aria-live="polite"></div></section>'+
@@ -726,6 +739,19 @@ document.getElementById('raBtn').onclick=function(){
 document.getElementById('raDownload').onclick=function(){if(lastRa)download(job.id+'-risk-assessment.txt',lastRa.text);};
 document.getElementById('raCsv').onclick=function(){if(lastRa)download(job.id+'-hazards.csv',lastRa.csv);};
 document.getElementById('raCopy').onclick=function(){if(lastRa)copyText(lastRa.text);};
+var lastQi=null;
+document.getElementById('qiBtn').onclick=function(){
+ function v(id){return document.getElementById(id).value;}
+ lastQi=C.planQualityInspection(job,{ work:v('qiWork'), inspector:v('qiBy'),
+  date:v('qiDate'), standard:v('qiStandard'), checks:v('qiChecks'),
+  notes:v('qiNotes') });
+ var o=document.getElementById('qiOut');o.hidden=false;o.textContent=lastQi.text;
+ document.getElementById('qiDownload').disabled=false;
+ document.getElementById('qiCsv').disabled=false;
+ document.getElementById('qiCopy').disabled=false;};
+document.getElementById('qiDownload').onclick=function(){if(lastQi)download(job.id+'-quality-inspection.txt',lastQi.text);};
+document.getElementById('qiCsv').onclick=function(){if(lastQi)download(job.id+'-inspection-checks.csv',lastQi.csv);};
+document.getElementById('qiCopy').onclick=function(){if(lastQi)copyText(lastQi.text);};
 var lastSet=null;
 document.getElementById('setBtn').onclick=function(){lastSet=C.completeSet(D,job);
  var o=document.getElementById('setOut');o.hidden=false;o.textContent=lastSet.text;

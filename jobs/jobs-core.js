@@ -2621,6 +2621,143 @@
       maxResidual:maxResidual, score:score, ready:ready, flags:flags,
       text:L.join('\n'), csv:csv };
   }
+  /* Hourly 2026-12-29 05:12: quality inspection / acceptance
+     check. Handover lists punch items, but nothing checked the
+     work against its spec before sign-off: each check with the
+     expected spec, what was actually measured/observed, numeric
+     low/high tolerance (auto pass/fail when measured is a
+     number), a manual pass/fail/na result, defect severity and
+     a rework owner + due date for every failure. Acceptance
+     gate: no unchecked items and no failures. Your spec and
+     measurements only, on this device: NOT an official
+     inspection, certification, or code-compliance determination;
+     regulated work needs a qualified inspector / the authority
+     having jurisdiction. */
+  function planQualityInspection(job, input){
+    input=input||{};
+    var work=clip(input.work,200);
+    var inspector=clip(input.inspector,120);
+    var date=clip(input.date,40);
+    var standard=clip(input.standard,300);
+    var notes=clip(input.notes,600);
+    var SEV=['critical','major','minor'];
+    function normResult(v){
+      v=String(v||'').toLowerCase().trim();
+      if(['pass','passed','ok','yes'].indexOf(v)>=0) return 'pass';
+      if(['fail','failed','no'].indexOf(v)>=0) return 'fail';
+      if(['na','n/a','not applicable'].indexOf(v)>=0) return 'na';
+      return v?'unknown':'';
+    }
+    function numOrNull(v){
+      if(v==null||String(v).trim()==='') return null;
+      var n=parseFloat(v); return isFinite(n)?n:null;
+    }
+    var flags=[];
+    var checks=String(input.checks==null?'':input.checks).split('\n')
+      .map(function(s){return s.trim();}).filter(function(s){return !!s;})
+      .map(function(line){
+        var p=line.split('|').map(function(s){return s.trim();});
+        var measured=clip(p[2]||'',160);
+        var low=numOrNull(p[3]), high=numOrNull(p[4]);
+        var mNum=numOrNull(measured);
+        var manual=normResult(p[5]);
+        var auto='';
+        if(mNum!=null&&(low!=null||high!=null))
+          auto=((low==null||mNum>=low)&&(high==null||mNum<=high))?'pass':'fail';
+        var result=(manual==='pass'||manual==='fail'||manual==='na')?manual:(auto||'unchecked');
+        var severity=String(p[6]||'').toLowerCase();
+        if(SEV.indexOf(severity)<0) severity='';
+        return { name:clip(p[0]||line,240), spec:clip(p[1]||'',300),
+          measured:measured, measuredNum:mNum, low:low, high:high,
+          manual:manual, auto:auto, result:result,
+          severity:severity||'minor', severityEntered:!!severity,
+          owner:clip(p[7]||'',120), due:clip(p[8]||'',40),
+          conflict:(manual==='pass'||manual==='fail')&&!!auto&&manual!==auto };
+      });
+    if(!work) flags.push('work not named — write exactly what is being inspected');
+    if(!inspector) flags.push('nobody named as inspecting — write who checked it (not only who did it)');
+    if(!date) flags.push('no inspection date written — date it, conditions and work change');
+    if(!standard) flags.push('no spec/standard source written — plan, contract, manual, code section you are checking against');
+    if(!checks.length) flags.push('no checks listed — one per line: check | spec/expected | measured/observed | low | high | pass/fail/na (blank = auto from numbers) | critical/major/minor | rework owner | due');
+    checks.forEach(function(c){
+      if(!c.spec) flags.push('check has no spec/expected written: "'+c.name+'"');
+      if(c.low!=null&&c.high!=null&&c.low>c.high)
+        flags.push('low limit is above high limit for: "'+c.name+'" — check the tolerance');
+      if((c.low!=null||c.high!=null)&&c.measured&&c.measuredNum==null)
+        flags.push('measured value is not a number but numeric limits are set: "'+c.name+'" — auto pass/fail cannot run');
+      if(c.manual==='unknown')
+        flags.push('result must be pass, fail, or na for: "'+c.name+'"');
+      if(c.conflict)
+        flags.push('manual result ('+c.manual+') disagrees with measured-vs-tolerance ('+c.auto+'): "'+c.name+'" — re-measure or fix the entry');
+      if(c.result==='unchecked')
+        flags.push('not checked yet: "'+c.name+'" — enter measured/observed and a result');
+      if(c.result==='na'&&!c.spec)
+        flags.push('marked na with no reason in the spec field: "'+c.name+'"');
+      if(c.result==='fail'){
+        if(!c.severityEntered)
+          flags.push('failure has no severity (critical/major/minor): "'+c.name+'"');
+        if(!c.owner) flags.push('failure has no rework owner: "'+c.name+'"');
+        if(!c.due) flags.push('failure has no rework due date: "'+c.name+'"');
+      }
+    });
+    var pass=checks.filter(function(c){return c.result==='pass';}).length;
+    var fail=checks.filter(function(c){return c.result==='fail';}).length;
+    var na=checks.filter(function(c){return c.result==='na';}).length;
+    var unchecked=checks.filter(function(c){return c.result==='unchecked';}).length;
+    var critical=checks.filter(function(c){return c.result==='fail'&&c.severity==='critical';}).length;
+    var applicable=pass+fail;
+    var passRate=applicable?Math.round(pass/applicable*100):0;
+    var allChecked=checks.length>0&&unchecked===0;
+    var gate=[!!work,!!inspector,!!date,!!standard,checks.length>0,allChecked,checks.length>0&&fail===0];
+    var done=gate.filter(Boolean).length;
+    var score=Math.round(done/gate.length*100);
+    var ready=!!work&&!!inspector&&checks.length>0&&allChecked&&fail===0&&applicable>0;
+    var rank={fail:0,unchecked:1,pass:2,na:3};
+    var sevRank={critical:0,major:1,minor:2};
+    var sorted=checks.slice().sort(function(a,b){
+      return (rank[a.result]-rank[b.result])||(sevRank[a.severity]-sevRank[b.severity]); });
+    var L=[job.title+' — QUALITY INSPECTION / ACCEPTANCE CHECK (your entries, built on this device)',
+      'Free to use. No fake employees. This records YOUR spec and',
+      'YOUR measurements; it is NOT an official inspection,',
+      'certification, or code-compliance determination. Regulated',
+      'work needs a qualified inspector and the authority having',
+      'jurisdiction. Do not sign off failed or unchecked work.','',
+      'WORK INSPECTED: '+(work||'not named yet'),
+      'INSPECTED BY: '+(inspector||'not named yet')+'  ·  DATE: '+(date||'not written yet'),
+      'SPEC / STANDARD CHECKED AGAINST: '+(standard||'not written yet'),
+      'ACCEPTANCE: '+(ready?'ready — every applicable check passes, nothing unchecked':
+        'NOT READY — clear the failures/unchecked items and flags below')+
+        '  ·  inspection completeness '+score+'% ('+done+'/'+gate.length+')'+
+        '  ·  pass '+pass+' · fail '+fail+' ('+critical+' critical) · na '+na+
+        ' · unchecked '+unchecked+'  ·  pass rate '+passRate+'% of applicable checks',
+      '','CHECKS, FAILURES FIRST (critical, then major, then minor)'];
+    if(sorted.length) sorted.forEach(function(c){
+      L.push('  ['+c.result.toUpperCase()+(c.result==='fail'?' · '+c.severity:'')+'] '+c.name+
+        ' — spec: '+(c.spec||'not written')+
+        ' · measured/observed: '+(c.measured||'not entered')+
+        ((c.low!=null||c.high!=null)?' · tolerance '+(c.low==null?'-inf':c.low)+' to '+(c.high==null?'+inf':c.high):'')+
+        (c.auto?' · auto from numbers: '+c.auto:'')+
+        (c.result==='fail'?' · rework: '+(c.owner||'no owner')+', due '+(c.due||'no date'):''));
+    });
+    else L.push('  (add one check per line: check | spec/expected | measured/observed | low | high | pass/fail/na | critical/major/minor | rework owner | due)');
+    L.push('','Safety: '+safetyFor(job));
+    if(notes) L.push('','NOTES (yours)','  '+notes);
+    L.push('');
+    if(flags.length){ L.push('FLAGS'); flags.forEach(function(f){ L.push('  ! '+f); }); L.push(''); }
+    L.push('Next on this page: handover & punch-list packet,',
+      'aftercare planner, problem-resolution packet, saved cases.',
+      'By Anonymous of Peace.');
+    function csvCell(s){ s=String(s==null?'':s); return /[",\n]/.test(s)?'"'+s.replace(/"/g,'""')+'"':s; }
+    var csv=['check,spec,measured,low,high,result,severity,rework_owner,due']
+      .concat(checks.map(function(c){
+        return [c.name,c.spec,c.measured,c.low==null?'':c.low,c.high==null?'':c.high,
+          c.result,c.result==='fail'?c.severity:'',c.owner,c.due]
+          .map(csvCell).join(','); })
+      ).join('\n')+'\n';
+    return { work:work, checks:checks, pass:pass, fail:fail, na:na,
+      unchecked:unchecked, critical:critical, passRate:passRate,
+      score:score, ready:ready, flags:flags, text:L.join('\n'), csv:csv };
+  }
   var api = { expand: expand, byId: byId, search: search, CALCS: CALCS, calc: calc, money: money,
     hashId: hashId, checklist: checklist, orgPlan: orgPlan, specSheet: specSheet, makeNeed: makeNeed,
     serviceFor: serviceFor, safetyFor: safetyFor, symptomsFor: symptomsFor, guidedFix: guidedFix,
@@ -2634,7 +2771,7 @@
     normalizeQuote: normalizeQuote, compareQuotes: compareQuotes, trackJob: trackJob,
     planAftercare: planAftercare, resolveProblem: resolveProblem,
     RESOLUTION_STAGES: RESOLUTION_STAGES, assessReadiness: assessReadiness,
-    READINESS_STATES: READINESS_STATES, planSchedule: planSchedule, planParts: planParts, measureJob: measureJob, planTools: planTools, planPermits: planPermits, planCleanup: planCleanup, planEstimate: planEstimate, planWorkLog: planWorkLog, planIntake: planIntake, planHandover: planHandover, planRiskAssessment: planRiskAssessment };
+    READINESS_STATES: READINESS_STATES, planSchedule: planSchedule, planParts: planParts, measureJob: measureJob, planTools: planTools, planPermits: planPermits, planCleanup: planCleanup, planEstimate: planEstimate, planWorkLog: planWorkLog, planIntake: planIntake, planHandover: planHandover, planRiskAssessment: planRiskAssessment, planQualityInspection: planQualityInspection };
   g.JobsCore = api;
   if (typeof module !== 'undefined' && module.exports) module.exports = api;
 })(typeof window !== 'undefined' ? window : globalThis);
