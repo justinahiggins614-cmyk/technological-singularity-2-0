@@ -1913,6 +1913,126 @@
       readinessPct:readinessPct, canStart:canStart, fees:fees,
       flags:flags, text:L.join('\n'), csv:csv };
   }
+  /* Hourly 2026-12-28 23:12: cleanup, disposal & recycling
+     planner. The shell planned the work and tracked it to
+     done, but nothing closed the site out: leftover parts,
+     packaging, offcuts and old material had no sorted plan.
+     One line per leftover with category (reuse/recycle/
+     donate/hazardous/landfill/to-sort), quantity, unit
+     weight, user-entered fee and destination; diversion
+     share by weight, fee total, haul trips from a user-
+     entered vehicle payload, and a not-done gate while
+     anything is to-sort or hazardous has no destination.
+     Disposal rules and fees are local and change: this
+     never decides what is hazardous or where it may go,
+     never books a haul, and invents no fee or rule —
+     verify with the local program named. */
+  function planCleanup(job, input){
+    input=input||{};
+    var task=clip(input.task,300), place=clip(input.place,200);
+    var payload=qnum(input.payloadLb,1000000);
+    var raw=String(input.lines==null?'':input.lines).split('\n');
+    var items=[], flags=[], seen={};
+    var fees=0, totalLb=0, divertedLb=0, hazardous=0, toSort=0, hazNoDest=0;
+    var byCat={};
+    raw.forEach(function(line){
+      line=line.trim(); if(!line) return;
+      var p=line.split('|').map(function(x){return x.trim();});
+      var name=clip(p[0]||'',120); if(!name) return;
+      var cat=String(p[1]||'to-sort').toLowerCase();
+      if(['reuse','recycle','donate','hazardous','landfill','to-sort'].indexOf(cat)<0){
+        flags.push('"'+name+'" category "'+cat+'" not known — treated as to-sort (use reuse, recycle, donate, hazardous, landfill, or to-sort)');
+        cat='to-sort';
+      }
+      var qty=qnum(p[2],1000000), unitLb=qnum(p[3],1000000), feeEach=qnum(p[4],1000000);
+      var dest=clip(p[5]||'',160);
+      if(qty<=0) flags.push('"'+name+'" quantity is 0 or blank — enter how many, or remove the line');
+      if(unitLb<=0) flags.push('"'+name+'" has no unit weight — diversion % and trips cannot count it until weighed or estimated by you');
+      var lb=num(qty*unitLb), fee=num(qty*feeEach);
+      totalLb+=lb; fees+=fee;
+      if(cat==='reuse'||cat==='recycle'||cat==='donate') divertedLb+=lb;
+      if(cat==='hazardous'){ hazardous++;
+        if(!dest){ hazNoDest++;
+          flags.push('DO NOT BIN "'+name+'" with general trash — it is marked hazardous and has no destination; name the local hazardous-waste program/drop-off you verified, keep it separate and labeled meanwhile');
+        } else flags.push('"'+name+'" is marked hazardous — keep separate, labeled, and verify handling/drop-off rules with "'+dest+'" before moving it');
+      }
+      if(cat==='to-sort'){ toSort++;
+        flags.push('"'+name+'" is still to-sort — decide reuse/recycle/donate/hazardous/landfill before calling the job done');
+      }
+      if((cat==='recycle'||cat==='donate'||cat==='landfill')&&!dest)
+        flags.push('"'+name+'" ('+cat+') has no destination — name where it actually goes, rules and acceptance vary by place');
+      if(feeEach>0&&cat==='reuse')
+        flags.push('"'+name+'" is reuse but has a fee entered — check that fee is real before paying anyone');
+      var key=name.toLowerCase();
+      if(seen[key]) flags.push('duplicate line "'+name+'" — merge or rename so weight/fees are not double-counted');
+      seen[key]=true;
+      byCat[cat]=(byCat[cat]||0)+lb;
+      items.push({ name:name, category:cat, qty:num(qty), unitLb:num(unitLb),
+        lb:lb, feeEach:num(feeEach), fee:fee, destination:dest });
+    });
+    items.sort(function(a,b){
+      var rank={hazardous:0,'to-sort':1,landfill:2,recycle:3,donate:4,reuse:5};
+      if(rank[a.category]!==rank[b.category]) return rank[a.category]-rank[b.category];
+      return b.lb-a.lb; });
+    totalLb=num(totalLb); divertedLb=num(divertedLb); fees=num(fees);
+    var diversionPct=totalLb>0?Math.round(divertedLb/totalLb*100):0;
+    var trips=(payload>0&&totalLb>0)?Math.ceil(totalLb/payload):0;
+    if(payload>0&&totalLb>payload)
+      flags.push('total entered weight '+totalLb+' lb exceeds one load at your '+payload+' lb payload — plan '+trips+' trips or a bigger vehicle, and never overload past the vehicle rating');
+    if(!payload&&items.length)
+      flags.push('no vehicle payload entered — add payload lb (from the vehicle rating, not a guess) to get a trip count');
+    var canFinish=items.length>0&&toSort===0&&hazNoDest===0;
+    if(!task) flags.push('no task written yet — name what job this cleanup closes out');
+    if(!place) flags.push('no place written — disposal/recycling rules are local; name the city/county you checked');
+    if(!items.length) flags.push('no lines entered — one per line: name | category reuse/recycle/donate/hazardous/landfill/to-sort | qty | unit weight lb | fee each | destination');
+    function money(n){ return n.toFixed(2); }
+    var L=[job.title+' — CLEANUP, DISPOSAL & RECYCLING PLANNER (your entries, built on this device)',
+      'Free to use. No fake employees. Nothing is hauled, booked,',
+      'paid, or sent here. What counts as hazardous, what a',
+      'recycler or landfill accepts, and every fee are local and',
+      'change — verify each line with the destination named',
+      'before moving anything. Never put hazardous material in',
+      'general trash.','',
+      'TASK: '+(task||'not written yet'),
+      'PLACE: '+(place||'not written yet'),
+      'CLOSE-OUT: '+(canFinish?'sorted, with a destination for hazardous items — still verify acceptance locally before hauling':
+        'NOT done — sort every to-sort line and name a verified destination for hazardous items first'),
+      'TOTALS (your numbers only): '+totalLb+' lb total, '+divertedLb+
+        ' lb reuse/recycle/donate ('+diversionPct+'% diverted by entered weight), fees '+money(fees)+
+        (trips?', about '+trips+' trip(s) at '+payload+' lb payload':'')];
+    if(items.length){
+      L.push('','LEFTOVERS (hazardous first, then to-sort, then heaviest)');
+      items.forEach(function(i){
+        L.push('  ['+(i.category==='to-sort'?' ':'x')+'] '+i.name+' ('+i.category+') qty '+i.qty+
+          ' x '+i.unitLb+' lb = '+i.lb+' lb'+
+          (i.fee>0?' fee '+money(i.fee):'')+
+          (i.destination?' -> '+i.destination:' -> destination not named'));
+      });
+    } else {
+      L.push('','SORT THESE FIRST (mark each reuse/recycle/donate/hazardous/landfill/to-sort)',
+        '  [ ] Packaging and cardboard | recycle |  |  | 0 | local recycling',
+        '  [ ] Offcuts and scrap material | to-sort |  |  | 0 | ',
+        '  [ ] Old parts / removed fixtures | to-sort |  |  | 0 | ',
+        '  [ ] Paint, solvents, chemicals, batteries, lamps | hazardous |  |  | 0 | local hazardous-waste program (verify)',
+        '  [ ] Usable leftovers worth keeping | reuse |  |  | 0 | where stored, labeled',
+        '  [ ] General debris | landfill |  |  | 0 | transfer station / landfill (verify fees)');
+    }
+    L.push('','BEFORE YOU CALL IT DONE','  [ ] '+safetyFor(job),
+      '  [ ] Photo the cleared area and every labeled hazardous container',
+      '  [ ] Keep disposal receipts with the job tracker / aftercare packet',
+      '  [ ] Sweep, check for nails/sharps, leave the site as found or better','');
+    if(flags.length){ L.push('FLAGS'); flags.forEach(function(f){ L.push('  ! '+f); }); L.push(''); }
+    L.push('Next on this page: job tracker (final verify), aftercare',
+      'planner, saved cases (export the record). By Anonymous of Peace.');
+    function csvCell(s){ s=String(s); return /[",\n]/.test(s)?'"'+s.replace(/"/g,'""')+'"':s; }
+    var csv=['name,category,qty,unit_lb,total_lb,fee_each,fee,destination'].concat(items.map(function(i){
+      return [i.name,i.category,i.qty,i.unitLb,i.lb,i.feeEach,i.fee,i.destination].map(csvCell).join(',');
+    })).join('\n')+'\n';
+    return { task:task, place:place, payloadLb:payload, items:items,
+      totalLb:totalLb, divertedLb:divertedLb, diversionPct:diversionPct,
+      fees:fees, trips:trips, hazardous:hazardous, toSort:toSort,
+      canFinish:canFinish, flags:flags, text:L.join('\n'), csv:csv };
+  }
   var api = { expand: expand, byId: byId, search: search, CALCS: CALCS, calc: calc, money: money,
     hashId: hashId, checklist: checklist, orgPlan: orgPlan, specSheet: specSheet, makeNeed: makeNeed,
     serviceFor: serviceFor, safetyFor: safetyFor, symptomsFor: symptomsFor, guidedFix: guidedFix,
@@ -1926,7 +2046,7 @@
     normalizeQuote: normalizeQuote, compareQuotes: compareQuotes, trackJob: trackJob,
     planAftercare: planAftercare, resolveProblem: resolveProblem,
     RESOLUTION_STAGES: RESOLUTION_STAGES, assessReadiness: assessReadiness,
-    READINESS_STATES: READINESS_STATES, planSchedule: planSchedule, planParts: planParts, measureJob: measureJob, planTools: planTools, planPermits: planPermits };
+    READINESS_STATES: READINESS_STATES, planSchedule: planSchedule, planParts: planParts, measureJob: measureJob, planTools: planTools, planPermits: planPermits, planCleanup: planCleanup };
   g.JobsCore = api;
   if (typeof module !== 'undefined' && module.exports) module.exports = api;
 })(typeof window !== 'undefined' ? window : globalThis);

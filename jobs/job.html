@@ -255,6 +255,17 @@ job.tasks.map(function(t){return '<li>'+esc(t)+'</li>';}).join('')+'</ul>'+
 '<button id="prmCsv" class="alt" type="button" disabled>Download approvals (.csv)</button>'+
 '<button id="prmCopy" class="alt" type="button" disabled>Copy plan</button></p>'+
 '<pre id="prmOut" hidden aria-live="polite"></pre></section>'+
+'<section class="card" aria-label="Cleanup disposal and recycling planner"><h2>Cleanup &amp; disposal — sort it, divert it, close the site</h2>'+
+'<p class="muted">Give: task, place, vehicle payload in lb, and one leftover per line (name | category reuse/recycle/donate/hazardous/landfill/to-sort | qty | unit weight lb | fee each | destination). Get: a not-done gate while anything is to-sort or hazardous has no destination, diversion % by weight, fee total, haul-trip count, and a CSV. Your entries only, on this device; nothing is hauled, booked, or paid, disposal rules and fees are local — verify acceptance with the destination named, and never put hazardous material in general trash.</p>'+
+'<label>Task<input id="clnTask" placeholder="e.g. Replace water heater"></label>'+
+'<label>Place<input id="clnPlace" placeholder="e.g. Charlotte, NC"></label>'+
+'<label>Vehicle payload (lb, from its rating)<input id="clnPayload" type="number" min="0" placeholder="e.g. 1500"></label>'+
+'<label>Leftovers, one per line: name | category | qty | unit weight lb | fee each | destination<textarea id="clnLines" rows="6" placeholder="Old water heater | recycle | 1 | 120 | 0 | Scrap metal yard\nCardboard packaging | recycle | 1 | 8 | 0 | Curbside recycling\nLeftover pipe offcuts | to-sort | 6 | 2 | 0 | "></textarea></label>'+
+'<p><button id="clnBtn" type="button">Build cleanup plan</button>'+
+'<button id="clnDownload" class="alt" type="button" disabled>Download plan (.txt)</button>'+
+'<button id="clnCsv" class="alt" type="button" disabled>Download leftovers (.csv)</button>'+
+'<button id="clnCopy" class="alt" type="button" disabled>Copy plan</button></p>'+
+'<pre id="clnOut" hidden aria-live="polite"></pre></section>'+
 '<section class="card"><h2>'+esc(calc.label)+'</h2><p class="muted">Real math, your numbers. Nothing is sent anywhere.</p>'+
 '<div class="calcgrid">'+calc.fields.map(function(f){return '<label>'+esc(f[1])+'<input data-k="'+f[0]+'" type="number" step="any" value="'+f[2]+'"></label>';}).join('')+'</div>'+
 '<p><button id="calcBtn" type="button">Calculate</button></p><div id="calcOut" aria-live="polite"></div></section>'+
@@ -546,6 +557,18 @@ document.getElementById('prmBtn').onclick=function(){
 document.getElementById('prmDownload').onclick=function(){if(lastPrm)download(job.id+'-permits.txt',lastPrm.text);};
 document.getElementById('prmCsv').onclick=function(){if(lastPrm)download(job.id+'-permits.csv',lastPrm.csv);};
 document.getElementById('prmCopy').onclick=function(){if(lastPrm)copyText(lastPrm.text);};
+var lastCln=null;
+document.getElementById('clnBtn').onclick=function(){
+ function v(id){return document.getElementById(id).value;}
+ lastCln=C.planCleanup(job,{ task:v('clnTask'), place:v('clnPlace'),
+  payloadLb:v('clnPayload'), lines:v('clnLines') });
+ var o=document.getElementById('clnOut');o.hidden=false;o.textContent=lastCln.text;
+ document.getElementById('clnDownload').disabled=false;
+ document.getElementById('clnCsv').disabled=false;
+ document.getElementById('clnCopy').disabled=false;};
+document.getElementById('clnDownload').onclick=function(){if(lastCln)download(job.id+'-cleanup.txt',lastCln.text);};
+document.getElementById('clnCsv').onclick=function(){if(lastCln)download(job.id+'-cleanup.csv',lastCln.csv);};
+document.getElementById('clnCopy').onclick=function(){if(lastCln)copyText(lastCln.text);};
 var lastSet=null;
 document.getElementById('setBtn').onclick=function(){lastSet=C.completeSet(D,job);
  var o=document.getElementById('setOut');o.hidden=false;o.textContent=lastSet.text;
