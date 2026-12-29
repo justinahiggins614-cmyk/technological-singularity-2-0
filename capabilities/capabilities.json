@@ -19267,6 +19267,367 @@
    "upgrade": "Cloud image/3D/upscale ready-for-tap NOT deployed.",
    "version": "maker-image-3d-2026-12-28",
    "provenance": "Builder G Maker commit 3e91954; separate product networked to master Singularity instance; Maker-scope databases not summed"
+  },
+  {
+   "id": "signature-chemistry",
+   "name": "Signature Chemistry Database + Simulator",
+   "category": "science",
+   "description": "Separate archive: 5182 chemistry-system records total, 20732 logical databases, normal+2.0+phone+accessible, normal public+Signature + 2.0 pair, DB AI, independent linked generator, safe simulator. Educational only, hazardous NOT BUILT, boundless atoms speculative. Networked master Singularity.",
+   "inputs": "text",
+   "outputs": "answer/artifact",
+   "invocation": {
+    "type": "link",
+    "url": "https://justinahiggins614-cmyk.github.io/signature-chemistry/"
+   },
+   "dependencies": [],
+   "test": "live 108/108 URLs 200 2026-12-28",
+   "status": "live",
+   "runtime": "static",
+   "upgrade": "Cloud vision/LLM ready-for-tap NOT deployed.",
+   "version": "chemistry-2026-12-28",
+   "provenance": "Justin 2026-12-28 chemistry/atoms/molecules/compounds/forces/energies/relations/other archives orders"
+  },
+  {
+   "id": "chemistry-atoms-archive",
+   "name": "Atoms Archive",
+   "category": "science",
+   "description": "Separate archive: 5182 chemistry-system records total, 20732 logical databases, normal+2.0+phone+accessible, normal public+Signature + 2.0 pair, DB AI, independent linked generator, safe simulator. Educational only, hazardous NOT BUILT, boundless atoms speculative. Networked master Singularity.",
+   "inputs": "text",
+   "outputs": "answer/artifact",
+   "invocation": {
+    "type": "link",
+    "url": "https://justinahiggins614-cmyk.github.io/signature-chemistry/atoms/"
+   },
+   "dependencies": [],
+   "test": "live 108/108 URLs 200 2026-12-28",
+   "status": "live",
+   "runtime": "static",
+   "upgrade": "Cloud vision/LLM ready-for-tap NOT deployed.",
+   "version": "chemistry-2026-12-28",
+   "provenance": "Justin 2026-12-28 chemistry/atoms/molecules/compounds/forces/energies/relations/other archives orders"
+  },
+  {
+   "id": "chemistry-molecules-archive",
+   "name": "Molecules Archive",
+   "category": "science",
+   "description": "Separate archive: 5182 chemistry-system records total, 20732 logical databases, normal+2.0+phone+accessible, normal public+Signature + 2.0 pair, DB AI, independent linked generator, safe simulator. Educational only, hazardous NOT BUILT, boundless atoms speculative. Networked master Singularity.",
+   "inputs": "text",
+   "outputs": "answer/artifact",
+   "invocation": {
+    "type": "link",
+    "url": "https://justinahiggins614-cmyk.github.io/signature-chemistry/molecules/"
+   },
+   "dependencies": [],
+   "test": "live 108/108 URLs 200 2026-12-28",
+   "status": "live",
+   "runtime": "static",
+   "upgrade": "Cloud vision/LLM ready-for-tap NOT deployed.",
+   "version": "chemistry-2026-12-28",
+   "provenance": "Justin 2026-12-28 chemistry/atoms/molecules/compounds/forces/energies/relations/other archives orders"
+  },
+  {
+   "id": "chemistry-compounds-archive",
+   "name": "Compounds Archive",
+   "category": "science",
+   "description": "Separate archive: 5182 chemistry-system records total, 20732 logical databases, normal+2.0+phone+accessible, normal public+Signature + 2.0 pair, DB AI, independent linked generator, safe simulator. Educational only, hazardous NOT BUILT, boundless atoms speculative. Networked master Singularity.",
+   "inputs": "text",
+   "outputs": "answer/artifact",
+   "invocation": {
+    "type": "link",
+    "url": "https://justinahiggins614-cmyk.github.io/signature-chemistry/compounds/"
+   },
+   "dependencies": [],
+   "test": "live 108/108 URLs 200 2026-12-28",
+   "status": "live",
+   "runtime": "static",
+   "upgrade": "Cloud vision/LLM ready-for-tap NOT deployed.",
+   "version": "chemistry-2026-12-28",
+   "provenance": "Justin 2026-12-28 chemistry/atoms/molecules/compounds/forces/energies/relations/other archives orders"
+  },
+  {
+   "id": "chemistry-forces-archive",
+   "name": "Forces Archive",
+   "category": "science",
+   "description": "Separate archive: 5182 chemistry-system records total, 20732 logical databases, normal+2.0+phone+accessible, normal public+Signature + 2.0 pair, DB AI, independent linked generator, safe simulator. Educational only, hazardous NOT BUILT, boundless atoms speculative. Networked master Singularity.",
+   "inputs": "text",
+   "outputs": "answer/artifact",
+   "invocation": {
+    "type": "link",
+    "url": "https://justinahiggins614-cmyk.github.io/signature-chemistry/forces/"
+   },
+   "dependencies": [],
+   "test": "live 108/108 URLs 200 2026-12-28",
+   "status": "live",
+   "runtime": "static",
+   "upgrade": "Cloud vision/LLM ready-for-tap NOT deployed.",
+   "version": "chemistry-2026-12-28",
+   "provenance": "Justin 2026-12-28 chemistry/atoms/molecules/compounds/forces/energies/relations/other archives orders"
+  },
+  {
+   "id": "chemistry-energies-archive",
+   "name": "Energies Archive",
+   "category": "science",
+   "description": "Separate archive: 5182 chemistry-system records total, 20732 logical databases, normal+2.0+phone+accessible, normal public+Signature + 2.0 pair, DB AI, independent linked generator, safe simulator. Educational only, hazardous NOT BUILT, boundless atoms speculative. Networked master Singularity.",
+   "inputs": "text",
+   "outputs": "answer/artifact",
+   "invocation": {
+    "type": "link",
+    "url": "https://justinahiggins614-cmyk.github.io/signature-chemistry/energies/"
+   },
+   "dependencies": [],
+   "test": "live 108/108 URLs 200 2026-12-28",
+   "status": "live",
+   "runtime": "static",
+   "upgrade": "Cloud vision/LLM ready-for-tap NOT deployed.",
+   "version": "chemistry-2026-12-28",
+   "provenance": "Justin 2026-12-28 chemistry/atoms/molecules/compounds/forces/energies/relations/other archives orders"
+  },
+  {
+   "id": "chemistry-relations-archive",
+   "name": "Relations-Between-All Archive",
+   "category": "science",
+   "description": "Separate archive: 5182 chemistry-system records total, 20732 logical databases, normal+2.0+phone+accessible, normal public+Signature + 2.0 pair, DB AI, independent linked generator, safe simulator. Educational only, hazardous NOT BUILT, boundless atoms speculative. Networked master Singularity.",
+   "inputs": "text",
+   "outputs": "answer/artifact",
+   "invocation": {
+    "type": "link",
+    "url": "https://justinahiggins614-cmyk.github.io/signature-chemistry/relations/"
+   },
+   "dependencies": [],
+   "test": "live 108/108 URLs 200 2026-12-28",
+   "status": "live",
+   "runtime": "static",
+   "upgrade": "Cloud vision/LLM ready-for-tap NOT deployed.",
+   "version": "chemistry-2026-12-28",
+   "provenance": "Justin 2026-12-28 chemistry/atoms/molecules/compounds/forces/energies/relations/other archives orders"
+  },
+  {
+   "id": "chemistry-particles-archive",
+   "name": "Particles Archive",
+   "category": "science",
+   "description": "Separate archive: 5182 chemistry-system records total, 20732 logical databases, normal+2.0+phone+accessible, normal public+Signature + 2.0 pair, DB AI, independent linked generator, safe simulator. Educational only, hazardous NOT BUILT, boundless atoms speculative. Networked master Singularity.",
+   "inputs": "text",
+   "outputs": "answer/artifact",
+   "invocation": {
+    "type": "link",
+    "url": "https://justinahiggins614-cmyk.github.io/signature-chemistry/particles/"
+   },
+   "dependencies": [],
+   "test": "live 108/108 URLs 200 2026-12-28",
+   "status": "live",
+   "runtime": "static",
+   "upgrade": "Cloud vision/LLM ready-for-tap NOT deployed.",
+   "version": "chemistry-2026-12-28",
+   "provenance": "Justin 2026-12-28 chemistry/atoms/molecules/compounds/forces/energies/relations/other archives orders"
+  },
+  {
+   "id": "chemistry-waves-archive",
+   "name": "Waves Archive",
+   "category": "science",
+   "description": "Separate archive: 5182 chemistry-system records total, 20732 logical databases, normal+2.0+phone+accessible, normal public+Signature + 2.0 pair, DB AI, independent linked generator, safe simulator. Educational only, hazardous NOT BUILT, boundless atoms speculative. Networked master Singularity.",
+   "inputs": "text",
+   "outputs": "answer/artifact",
+   "invocation": {
+    "type": "link",
+    "url": "https://justinahiggins614-cmyk.github.io/signature-chemistry/waves/"
+   },
+   "dependencies": [],
+   "test": "live 108/108 URLs 200 2026-12-28",
+   "status": "live",
+   "runtime": "static",
+   "upgrade": "Cloud vision/LLM ready-for-tap NOT deployed.",
+   "version": "chemistry-2026-12-28",
+   "provenance": "Justin 2026-12-28 chemistry/atoms/molecules/compounds/forces/energies/relations/other archives orders"
+  },
+  {
+   "id": "chemistry-fields-archive",
+   "name": "Fields Archive",
+   "category": "science",
+   "description": "Separate archive: 5182 chemistry-system records total, 20732 logical databases, normal+2.0+phone+accessible, normal public+Signature + 2.0 pair, DB AI, independent linked generator, safe simulator. Educational only, hazardous NOT BUILT, boundless atoms speculative. Networked master Singularity.",
+   "inputs": "text",
+   "outputs": "answer/artifact",
+   "invocation": {
+    "type": "link",
+    "url": "https://justinahiggins614-cmyk.github.io/signature-chemistry/fields/"
+   },
+   "dependencies": [],
+   "test": "live 108/108 URLs 200 2026-12-28",
+   "status": "live",
+   "runtime": "static",
+   "upgrade": "Cloud vision/LLM ready-for-tap NOT deployed.",
+   "version": "chemistry-2026-12-28",
+   "provenance": "Justin 2026-12-28 chemistry/atoms/molecules/compounds/forces/energies/relations/other archives orders"
+  },
+  {
+   "id": "chemistry-matter-states-archive",
+   "name": "Matter States Archive",
+   "category": "science",
+   "description": "Separate archive: 5182 chemistry-system records total, 20732 logical databases, normal+2.0+phone+accessible, normal public+Signature + 2.0 pair, DB AI, independent linked generator, safe simulator. Educational only, hazardous NOT BUILT, boundless atoms speculative. Networked master Singularity.",
+   "inputs": "text",
+   "outputs": "answer/artifact",
+   "invocation": {
+    "type": "link",
+    "url": "https://justinahiggins614-cmyk.github.io/signature-chemistry/matter-states/"
+   },
+   "dependencies": [],
+   "test": "live 108/108 URLs 200 2026-12-28",
+   "status": "live",
+   "runtime": "static",
+   "upgrade": "Cloud vision/LLM ready-for-tap NOT deployed.",
+   "version": "chemistry-2026-12-28",
+   "provenance": "Justin 2026-12-28 chemistry/atoms/molecules/compounds/forces/energies/relations/other archives orders"
+  },
+  {
+   "id": "chemistry-materials-archive",
+   "name": "Materials Archive",
+   "category": "science",
+   "description": "Separate archive: 5182 chemistry-system records total, 20732 logical databases, normal+2.0+phone+accessible, normal public+Signature + 2.0 pair, DB AI, independent linked generator, safe simulator. Educational only, hazardous NOT BUILT, boundless atoms speculative. Networked master Singularity.",
+   "inputs": "text",
+   "outputs": "answer/artifact",
+   "invocation": {
+    "type": "link",
+    "url": "https://justinahiggins614-cmyk.github.io/signature-chemistry/materials/"
+   },
+   "dependencies": [],
+   "test": "live 108/108 URLs 200 2026-12-28",
+   "status": "live",
+   "runtime": "static",
+   "upgrade": "Cloud vision/LLM ready-for-tap NOT deployed.",
+   "version": "chemistry-2026-12-28",
+   "provenance": "Justin 2026-12-28 chemistry/atoms/molecules/compounds/forces/energies/relations/other archives orders"
+  },
+  {
+   "id": "chemistry-life-biochem-archive",
+   "name": "Life Biochem Archive",
+   "category": "science",
+   "description": "Separate archive: 5182 chemistry-system records total, 20732 logical databases, normal+2.0+phone+accessible, normal public+Signature + 2.0 pair, DB AI, independent linked generator, safe simulator. Educational only, hazardous NOT BUILT, boundless atoms speculative. Networked master Singularity.",
+   "inputs": "text",
+   "outputs": "answer/artifact",
+   "invocation": {
+    "type": "link",
+    "url": "https://justinahiggins614-cmyk.github.io/signature-chemistry/life-biochem/"
+   },
+   "dependencies": [],
+   "test": "live 108/108 URLs 200 2026-12-28",
+   "status": "live",
+   "runtime": "static",
+   "upgrade": "Cloud vision/LLM ready-for-tap NOT deployed.",
+   "version": "chemistry-2026-12-28",
+   "provenance": "Justin 2026-12-28 chemistry/atoms/molecules/compounds/forces/energies/relations/other archives orders"
+  },
+  {
+   "id": "chemistry-earth-archive",
+   "name": "Earth Archive",
+   "category": "science",
+   "description": "Separate archive: 5182 chemistry-system records total, 20732 logical databases, normal+2.0+phone+accessible, normal public+Signature + 2.0 pair, DB AI, independent linked generator, safe simulator. Educational only, hazardous NOT BUILT, boundless atoms speculative. Networked master Singularity.",
+   "inputs": "text",
+   "outputs": "answer/artifact",
+   "invocation": {
+    "type": "link",
+    "url": "https://justinahiggins614-cmyk.github.io/signature-chemistry/earth/"
+   },
+   "dependencies": [],
+   "test": "live 108/108 URLs 200 2026-12-28",
+   "status": "live",
+   "runtime": "static",
+   "upgrade": "Cloud vision/LLM ready-for-tap NOT deployed.",
+   "version": "chemistry-2026-12-28",
+   "provenance": "Justin 2026-12-28 chemistry/atoms/molecules/compounds/forces/energies/relations/other archives orders"
+  },
+  {
+   "id": "chemistry-space-archive",
+   "name": "Space Archive",
+   "category": "science",
+   "description": "Separate archive: 5182 chemistry-system records total, 20732 logical databases, normal+2.0+phone+accessible, normal public+Signature + 2.0 pair, DB AI, independent linked generator, safe simulator. Educational only, hazardous NOT BUILT, boundless atoms speculative. Networked master Singularity.",
+   "inputs": "text",
+   "outputs": "answer/artifact",
+   "invocation": {
+    "type": "link",
+    "url": "https://justinahiggins614-cmyk.github.io/signature-chemistry/space/"
+   },
+   "dependencies": [],
+   "test": "live 108/108 URLs 200 2026-12-28",
+   "status": "live",
+   "runtime": "static",
+   "upgrade": "Cloud vision/LLM ready-for-tap NOT deployed.",
+   "version": "chemistry-2026-12-28",
+   "provenance": "Justin 2026-12-28 chemistry/atoms/molecules/compounds/forces/energies/relations/other archives orders"
+  },
+  {
+   "id": "chemistry-mathematics-archive",
+   "name": "Mathematics Archive",
+   "category": "science",
+   "description": "Separate archive: 5182 chemistry-system records total, 20732 logical databases, normal+2.0+phone+accessible, normal public+Signature + 2.0 pair, DB AI, independent linked generator, safe simulator. Educational only, hazardous NOT BUILT, boundless atoms speculative. Networked master Singularity.",
+   "inputs": "text",
+   "outputs": "answer/artifact",
+   "invocation": {
+    "type": "link",
+    "url": "https://justinahiggins614-cmyk.github.io/signature-chemistry/mathematics/"
+   },
+   "dependencies": [],
+   "test": "live 108/108 URLs 200 2026-12-28",
+   "status": "live",
+   "runtime": "static",
+   "upgrade": "Cloud vision/LLM ready-for-tap NOT deployed.",
+   "version": "chemistry-2026-12-28",
+   "provenance": "Justin 2026-12-28 chemistry/atoms/molecules/compounds/forces/energies/relations/other archives orders"
+  },
+  {
+   "id": "chemistry-information-archive",
+   "name": "Information Archive",
+   "category": "science",
+   "description": "Separate archive: 5182 chemistry-system records total, 20732 logical databases, normal+2.0+phone+accessible, normal public+Signature + 2.0 pair, DB AI, independent linked generator, safe simulator. Educational only, hazardous NOT BUILT, boundless atoms speculative. Networked master Singularity.",
+   "inputs": "text",
+   "outputs": "answer/artifact",
+   "invocation": {
+    "type": "link",
+    "url": "https://justinahiggins614-cmyk.github.io/signature-chemistry/information/"
+   },
+   "dependencies": [],
+   "test": "live 108/108 URLs 200 2026-12-28",
+   "status": "live",
+   "runtime": "static",
+   "upgrade": "Cloud vision/LLM ready-for-tap NOT deployed.",
+   "version": "chemistry-2026-12-28",
+   "provenance": "Justin 2026-12-28 chemistry/atoms/molecules/compounds/forces/energies/relations/other archives orders"
+  },
+  {
+   "id": "chemistry-measurement-units-archive",
+   "name": "Measurement Units Archive",
+   "category": "science",
+   "description": "Separate archive: 5182 chemistry-system records total, 20732 logical databases, normal+2.0+phone+accessible, normal public+Signature + 2.0 pair, DB AI, independent linked generator, safe simulator. Educational only, hazardous NOT BUILT, boundless atoms speculative. Networked master Singularity.",
+   "inputs": "text",
+   "outputs": "answer/artifact",
+   "invocation": {
+    "type": "link",
+    "url": "https://justinahiggins614-cmyk.github.io/signature-chemistry/measurement-units/"
+   },
+   "dependencies": [],
+   "test": "live 108/108 URLs 200 2026-12-28",
+   "status": "live",
+   "runtime": "static",
+   "upgrade": "Cloud vision/LLM ready-for-tap NOT deployed.",
+   "version": "chemistry-2026-12-28",
+   "provenance": "Justin 2026-12-28 chemistry/atoms/molecules/compounds/forces/energies/relations/other archives orders"
+  },
+  {
+   "id": "chemistry-systems-archive",
+   "name": "Systems Archive",
+   "category": "science",
+   "description": "Separate archive: 5182 chemistry-system records total, 20732 logical databases, normal+2.0+phone+accessible, normal public+Signature + 2.0 pair, DB AI, independent linked generator, safe simulator. Educational only, hazardous NOT BUILT, boundless atoms speculative. Networked master Singularity.",
+   "inputs": "text",
+   "outputs": "answer/artifact",
+   "invocation": {
+    "type": "link",
+    "url": "https://justinahiggins614-cmyk.github.io/signature-chemistry/systems/"
+   },
+   "dependencies": [],
+   "test": "live 108/108 URLs 200 2026-12-28",
+   "status": "live",
+   "runtime": "static",
+   "upgrade": "Cloud vision/LLM ready-for-tap NOT deployed.",
+   "version": "chemistry-2026-12-28",
+   "provenance": "Justin 2026-12-28 chemistry/atoms/molecules/compounds/forces/energies/relations/other archives orders"
   }
  ]
 }
