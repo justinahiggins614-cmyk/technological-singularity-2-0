@@ -3899,6 +3899,214 @@
       completedAmt:completedAmt, score:score, ready:ready, flags:flags,
       text:L.join('\n'), csv:csv };
   }
+  /* Hourly 2026-12-29 16:12: bills & payments-due tracker.
+     Estimate/invoice built the document and the job tracker
+     tracked one contract, but nothing aged every amount owed
+     both ways: each line direction in (owed to you) / out
+     (you owe) | who | ref | issued YYYY-MM-DD | due
+     YYYY-MM-DD | amount | paid so far | status open/paid/
+     disputed/written-off, judged against your as-of date and
+     due-within window (blank window = 7 days). Remaining =
+     amount - paid so far; overdue remaining is aged 1-30 /
+     31-60 / 61-90 / 90+ days. Overdue and unknown lines keep
+     the payments-on-track gate closed. Your entries only, on
+     this device: this does not pay, collect, chase or message
+     anyone, adds no interest, fees or tax, and is not
+     accounting, tax or legal advice — check each bill or
+     invoice itself and keep proof of every payment. */
+  function planPaymentsDue(job, input){
+    input=input||{};
+    var project=clip(input.project,160);
+    var notes=clip(input.notes,600);
+    function parseDate(v){
+      var m=/^(\d{4})-(\d{2})-(\d{2})$/.exec(String(v||'').trim());
+      if(!m) return null;
+      var t=Date.UTC(+m[1],+m[2]-1,+m[3]);
+      var d=new Date(t);
+      if(d.getUTCFullYear()!==+m[1]||d.getUTCMonth()!==+m[2]-1||d.getUTCDate()!==+m[3]) return null;
+      return t;
+    }
+    function num(v){
+      if(v==null||String(v).trim()==='') return null;
+      var n=Number(String(v).replace(/[$,]/g,''));
+      return isFinite(n)?n:null;
+    }
+    function money(n){ return '$'+n.toFixed(2); }
+    function r2(n){ return Math.round(n*100)/100; }
+    var asOf=clip(input.asOf,40), asOfT=parseDate(asOf);
+    var windowDays=num(input.dueWithin);
+    if(windowDays==null) windowDays=7;
+    var flags=[];
+    var items=String(input.items==null?'':input.items).split('\n')
+      .map(function(s){return s.trim();}).filter(function(s){return !!s;})
+      .map(function(line){
+        var p=line.split('|').map(function(s){return s.trim();});
+        return { direction:clip(p[0]||'',20).toLowerCase(),
+          who:clip(p[1]||'',160), ref:clip(p[2]||'',80),
+          issued:clip(p[3]||'',40), issuedT:parseDate(p[3]||''),
+          due:clip(p[4]||'',40), dueT:parseDate(p[4]||''),
+          amount:num(p[5]), amountRaw:clip(p[5]||'',40),
+          paid:num(p[6]), paidRaw:clip(p[6]||'',40),
+          statusRaw:clip(p[7]||'',40).toLowerCase() };
+      });
+    if(!project) flags.push('business, shop or place not named — write whose bills and invoices these are');
+    if(asOfT==null) flags.push('as-of date is not valid YYYY-MM-DD — overdue payments cannot be judged without it');
+    if(windowDays<0) flags.push('due-within window cannot be negative');
+    if(!items.length) flags.push('no payments listed — one per line: direction in/out | who | ref | issued YYYY-MM-DD | due YYYY-MM-DD | amount | paid so far | status open/paid/disputed/written-off');
+    var seen={}, valid=true;
+    items.forEach(function(r){
+      var label='"'+(r.who||'?')+'"'+(r.ref?' ('+r.ref+')':'');
+      var dirKnown=/^(in|out)$/.test(r.direction);
+      if(!dirKnown){ valid=false; flags.push('direction not written as in (owed to you) or out (you owe) for: '+label); }
+      if(!r.who){ valid=false; flags.push('who is missing on a line — name who owes or is owed'); }
+      if(!r.ref) flags.push('no ref written for: '+label+' — a ref is how you match a payment to its bill or invoice');
+      var key=(r.direction+'|'+r.who+'|'+r.ref).toLowerCase();
+      if(r.ref&&seen[key]) flags.push('duplicate direction + who + ref listed twice: '+label);
+      seen[key]=true;
+      if(r.issued&&r.issuedT==null){ valid=false; flags.push('issued date is not valid YYYY-MM-DD for: '+label); }
+      if(r.due&&r.dueT==null){ valid=false; flags.push('due date is not valid YYYY-MM-DD for: '+label); }
+      if(r.issuedT!=null&&r.dueT!=null&&r.dueT<r.issuedT)
+        flags.push('due date is before the issued date for: '+label);
+      if(r.issuedT!=null&&asOfT!=null&&r.issuedT>asOfT)
+        flags.push('issued date is in the future for: '+label+' — check the date');
+      if(r.amountRaw&&r.amount==null){ valid=false; flags.push('amount is not a number for: '+label); }
+      if(r.amount==null&&!r.amountRaw) flags.push('no amount written for: '+label);
+      if(r.amount!=null&&r.amount<0){ valid=false; flags.push('amount cannot be negative for: '+label); }
+      if(r.paidRaw&&r.paid==null){ valid=false; flags.push('paid so far is not a number for: '+label); }
+      if(r.paid!=null&&r.paid<0){ valid=false; flags.push('paid so far cannot be negative for: '+label); }
+      if(r.paid==null) r.paid=0;
+      if(r.amount!=null&&r.paid>r.amount)
+        flags.push('paid so far is more than the amount for: '+label+' — overpaid by '+money(r2(r.paid-r.amount))+', check for a duplicate payment');
+      r.remaining=(r.amount==null)?null:r2(Math.max(0,r.amount-r.paid));
+      var stKnown=/^(open|paid|disputed|written-off)$/.test(r.statusRaw);
+      if(!stKnown) flags.push('status not written as open/paid/disputed/written-off for: '+label);
+      if(r.statusRaw==='paid'&&r.remaining!=null&&r.remaining>0)
+        flags.push('status says paid but '+money(r.remaining)+' is still remaining for: '+label+' — make them agree');
+      if(r.statusRaw==='open'&&r.remaining===0&&r.amount!=null&&r.amount>0)
+        flags.push('nothing remaining but status still says open for: '+label+' — mark it paid if it is settled');
+      r.partial=(r.paid>0&&r.remaining!=null&&r.remaining>0);
+      r.daysToDue=(r.dueT!=null&&asOfT!=null)?
+        Math.round((r.dueT-asOfT)/86400000):null;
+      if(r.statusRaw==='paid'||r.remaining===0&&r.amount!=null) r.status='paid';
+      else if(r.statusRaw==='written-off') r.status='written-off';
+      else if(r.dueT==null||!stKnown||!dirKnown||r.amount==null||asOfT==null) r.status='unknown';
+      else if(r.daysToDue<0) r.status='overdue';
+      else if(r.daysToDue<=windowDays) r.status='due-soon';
+      else if(r.statusRaw==='disputed') r.status='disputed';
+      else r.status='open';
+      if(r.status==='overdue') flags.push('OVERDUE: '+label+' — '+
+        (r.direction==='in'?'owed to you':'you owe')+' '+
+        money(r.remaining||0)+' remaining, due '+r.due+', '+
+        (-r.daysToDue)+' day(s) ago'+
+        (r.statusRaw==='disputed'?', and marked disputed':''));
+      if(r.status==='unknown') flags.push('UNKNOWN — no usable direction, amount, due date or status to judge: '+label);
+      if(r.status==='due-soon') flags.push('DUE SOON: '+label+
+        ' — '+(r.direction==='in'?'owed to you':'you owe')+' '+
+        money(r.remaining||0)+' remaining, due '+r.due+
+        ' ('+r.daysToDue+' day(s))');
+      if(r.status==='disputed') flags.push('DISPUTED: '+label+
+        ' — keep the written record of what is disputed and why');
+    });
+    var rank={overdue:0,unknown:1,'due-soon':2,disputed:3,open:4,paid:5,'written-off':6};
+    var sorted=items.slice().sort(function(a,b){
+      return (rank[a.status]-rank[b.status])||
+        ((a.daysToDue==null?Infinity:a.daysToDue)-
+         (b.daysToDue==null?Infinity:b.daysToDue))||
+        a.who.localeCompare(b.who); });
+    function count(st){ return items.filter(function(r){return r.status===st;}).length; }
+    var overdue=count('overdue'), unknown=count('unknown'),
+        dueSoon=count('due-soon'), disputed=count('disputed'),
+        open=count('open'), paid=count('paid'),
+        writtenOff=count('written-off');
+    function sumRem(list){ return r2(list.reduce(function(s,r){
+      return s+(r.remaining||0);},0)); }
+    function live(r){ return r.status!=='paid'&&r.status!=='written-off'; }
+    var owedToYou=sumRem(items.filter(function(r){return live(r)&&r.direction==='in';}));
+    var youOwe=sumRem(items.filter(function(r){return live(r)&&r.direction==='out';}));
+    var overdueIn=sumRem(items.filter(function(r){return r.status==='overdue'&&r.direction==='in';}));
+    var overdueOut=sumRem(items.filter(function(r){return r.status==='overdue'&&r.direction==='out';}));
+    var dueSoonAmt=sumRem(items.filter(function(r){return r.status==='due-soon';}));
+    var paidTotal=r2(items.reduce(function(s,r){return s+(r.paid||0);},0));
+    var buckets={'1-30':0,'31-60':0,'61-90':0,'90+':0};
+    items.forEach(function(r){
+      if(r.status!=='overdue') return;
+      var d=-r.daysToDue;
+      var k=d<=30?'1-30':d<=60?'31-60':d<=90?'61-90':'90+';
+      buckets[k]=r2(buckets[k]+(r.remaining||0));
+    });
+    var gate=[!!project,items.length>0,valid&&items.length>0&&asOfT!=null,
+      overdue===0&&items.length>0,unknown===0&&items.length>0];
+    var done=gate.filter(Boolean).length;
+    var score=Math.round(done/gate.length*100);
+    var ready=done===gate.length;
+    var L=[job.title+' — BILLS & PAYMENTS-DUE PLAN (your entries, built on this device)',
+      'Free to use. This does not pay, collect, chase or',
+      'message anyone, adds no interest, fees or tax, and is',
+      'not accounting, tax or legal advice — check each bill',
+      'or invoice itself and keep proof of every payment.','',
+      'BUSINESS / SHOP / PLACE: '+(project||'not named yet')+
+        '  ·  AS OF: '+(asOfT==null?'not valid yet':asOf)+
+        '  ·  DUE-WITHIN WINDOW: '+windowDays+' day(s)',
+      'PAYMENTS ON TRACK: '+(ready?'yes — nothing overdue and nothing unknown':
+        'NOT ON TRACK — clear the overdue/unknown flags below')+
+        '  ·  completeness '+score+'% ('+done+'/'+gate.length+')'+
+        '  ·  lines '+items.length+' · overdue '+overdue+
+        ' · due soon '+dueSoon+' · disputed '+disputed+
+        ' · open '+open+' · paid '+paid+
+        ' · written off '+writtenOff+' · unknown '+unknown,
+      'OWED TO YOU: '+money(owedToYou)+' remaining'+
+        '  ·  YOU OWE: '+money(youOwe)+' remaining'+
+        '  ·  NET (in minus out): '+money(r2(owedToYou-youOwe)),
+      'OVERDUE: '+money(overdueIn)+' owed to you, '+
+        money(overdueOut)+' you owe'+
+        '  ·  DUE SOON: '+money(dueSoonAmt)+' remaining'+
+        '  ·  PAID SO FAR (all lines): '+money(paidTotal),
+      'OVERDUE AGING (remaining): 1-30 days '+money(buckets['1-30'])+
+        ' · 31-60 '+money(buckets['31-60'])+
+        ' · 61-90 '+money(buckets['61-90'])+
+        ' · 90+ '+money(buckets['90+']),
+      '','PAYMENTS, OVERDUE FIRST'];
+    if(sorted.length) sorted.forEach(function(r){
+      L.push('  ['+r.status.toUpperCase()+'] '+
+        (r.direction==='in'?'owed to you by ':
+         r.direction==='out'?'you owe ':'direction? ')+
+        (r.who||'?')+
+        (r.ref?' · ref '+r.ref:'')+
+        (r.amount!=null?' · amount '+money(r.amount):'')+
+        (r.paid?' · paid so far '+money(r.paid):'')+
+        (r.remaining!=null?' · remaining '+money(r.remaining):'')+
+        (r.partial?' · part-paid':'')+
+        (r.due?' · due '+r.due+
+          (r.daysToDue!=null&&live(r)?
+            ' ('+(r.daysToDue<0?(-r.daysToDue)+' day(s) overdue':
+              r.daysToDue+' day(s) away')+')':''):''));
+    });
+    else L.push('  (add one payment per line: in/out | who | ref | issued | due | amount | paid so far | status)');
+    L.push('','Safety: '+safetyFor(job));
+    if(notes) L.push('','NOTES (yours)','  '+notes);
+    L.push('');
+    if(flags.length){ L.push('FLAGS'); flags.forEach(function(f){ L.push('  ! '+f); }); L.push(''); }
+    L.push('Next on this page: estimate & invoice builder,',
+      'returns tracker, problem-resolution packet.',
+      'By Anonymous of Peace.');
+    function csvCell(s){ s=String(s==null?'':s); return /[",\n]/.test(s)?'"'+s.replace(/"/g,'""')+'"':s; }
+    var csv=['direction,who,ref,issued,due,amount,paid_so_far,remaining,status,computed_status']
+      .concat(sorted.map(function(r){
+        return [r.direction,r.who,r.ref,r.issued,r.due,
+          r.amount==null?'':r.amount,r.paid,
+          r.remaining==null?'':r.remaining,r.statusRaw,r.status]
+          .map(csvCell).join(','); }))
+      .join('\n')+'\n';
+    return { project:project, items:items, overdue:overdue,
+      dueSoon:dueSoon, disputed:disputed, open:open, paid:paid,
+      writtenOff:writtenOff, unknown:unknown,
+      owedToYou:owedToYou, youOwe:youOwe,
+      net:r2(owedToYou-youOwe), overdueIn:overdueIn,
+      overdueOut:overdueOut, dueSoonAmt:dueSoonAmt,
+      paidTotal:paidTotal, buckets:buckets,
+      score:score, ready:ready, flags:flags,
+      text:L.join('\n'), csv:csv };
+  }
   var api = { expand: expand, byId: byId, search: search, CALCS: CALCS, calc: calc, money: money,
     hashId: hashId, checklist: checklist, orgPlan: orgPlan, specSheet: specSheet, makeNeed: makeNeed,
     serviceFor: serviceFor, safetyFor: safetyFor, symptomsFor: symptomsFor, guidedFix: guidedFix,
@@ -3912,7 +4120,7 @@
     normalizeQuote: normalizeQuote, compareQuotes: compareQuotes, trackJob: trackJob,
     planAftercare: planAftercare, resolveProblem: resolveProblem,
     RESOLUTION_STAGES: RESOLUTION_STAGES, assessReadiness: assessReadiness,
-    READINESS_STATES: READINESS_STATES, planSchedule: planSchedule, planParts: planParts, measureJob: measureJob, planTools: planTools, planPermits: planPermits, planCleanup: planCleanup, planEstimate: planEstimate, planWorkLog: planWorkLog, planIntake: planIntake, planHandover: planHandover, planRiskAssessment: planRiskAssessment, planQualityInspection: planQualityInspection, planTrainingTracker: planTrainingTracker, planIncidentReport: planIncidentReport, planInventory: planInventory, planRoster: planRoster, planMaintenance: planMaintenance, planSupplierOrders: planSupplierOrders, planReturns: planReturns };
+    READINESS_STATES: READINESS_STATES, planSchedule: planSchedule, planParts: planParts, measureJob: measureJob, planTools: planTools, planPermits: planPermits, planCleanup: planCleanup, planEstimate: planEstimate, planWorkLog: planWorkLog, planIntake: planIntake, planHandover: planHandover, planRiskAssessment: planRiskAssessment, planQualityInspection: planQualityInspection, planTrainingTracker: planTrainingTracker, planIncidentReport: planIncidentReport, planInventory: planInventory, planRoster: planRoster, planMaintenance: planMaintenance, planSupplierOrders: planSupplierOrders, planReturns: planReturns, planPaymentsDue: planPaymentsDue };
   g.JobsCore = api;
   if (typeof module !== 'undefined' && module.exports) module.exports = api;
 })(typeof window !== 'undefined' ? window : globalThis);

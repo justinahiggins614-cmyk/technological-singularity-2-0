@@ -424,6 +424,18 @@ job.tasks.map(function(t){return '<li>'+esc(t)+'</li>';}).join('')+'</ul>'+
 '<button id="rosCsv" class="alt" type="button" disabled>Download roster (.csv)</button>'+
 '<button id="rosCopy" class="alt" type="button" disabled>Copy plan</button></p>'+
 '<pre id="rosOut" hidden aria-live="polite"></pre></section>'+
+'<section class="card" aria-label="Bills and payments due tracker"><h2>Bills &amp; payments due — who owes what, overdue first</h2>'+
+'<p class="muted">Give: the business, shop or place, an as-of date, your due-within window in days (blank = 7), and each payment as direction in (owed to you) / out (you owe) | who | ref | issued YYYY-MM-DD | due YYYY-MM-DD | amount | paid so far | status open/paid/disputed/written-off. Get: remaining per line, overdue first with 1-30 / 31-60 / 61-90 / 90+ day aging, then unknown, due-soon, disputed, open, paid and written-off, owed-to-you vs you-owe vs net at your amounts, a payments-on-track gate that stays closed while anything is overdue or unknown, and a payments CSV. Your entries only, on this device; this does not pay, collect, chase or message anyone, adds no interest, fees or tax, and is not accounting, tax or legal advice — check each bill or invoice itself and keep proof of every payment.</p>'+
+'<label>Business / shop / place<input id="payProject" placeholder="Whose bills and invoices these are"></label>'+
+'<label>As-of date<input id="payAsOf" placeholder="YYYY-MM-DD"></label>'+
+'<label>Due-within window, days (blank = 7)<input id="payWindow" placeholder="e.g. 7"></label>'+
+'<label>Payments, one per line<textarea id="payItems" rows="5" placeholder="in | Smith kitchen job | INV-104 | 2026-12-15 | 2027-01-14 | 1200 | 400 | open"></textarea></label>'+
+'<label>Notes<textarea id="payNotes" rows="2" placeholder="Terms agreed, proof kept, who was told what"></textarea></label>'+
+'<p><button id="payBtn" type="button">Build payments-due tracker</button>'+
+'<button id="payDownload" class="alt" type="button" disabled>Download plan (.txt)</button>'+
+'<button id="payCsv" class="alt" type="button" disabled>Download payments (.csv)</button>'+
+'<button id="payCopy" class="alt" type="button" disabled>Copy plan</button></p>'+
+'<pre id="payOut" hidden aria-live="polite"></pre></section>'+
 '<section class="card" aria-label="Returns refunds and exchanges tracker"><h2>Returns, refunds &amp; exchanges — what is overdue, due soon or still open</h2>'+
 '<p class="muted">Give: the shop, business or place, an as-of date, your due-within window in days (blank = 7), and each return as item | customer or order ref | purchased YYYY-MM-DD | requested YYYY-MM-DD | reason | condition | resolution refund/exchange/repair/credit/declined | amount | status open/approved/completed/declined | promised-by YYYY-MM-DD. Get: overdue first, then unknown, due-soon, open, completed and declined, pending and completed value at your amounts, a returns-on-track gate that stays closed while anything is overdue or unknown, and a returns CSV. Your entries only, on this device; this does not refund, exchange, repair or message anyone and is not consumer-law advice — follow your stated policy and the law where you trade, and keep proof of what was handed back and what was paid.</p>'+
 '<label>Shop / business / place<input id="retProject" placeholder="Whose returns these are"></label>'+
@@ -902,6 +914,18 @@ document.getElementById('rosBtn').onclick=function(){
 document.getElementById('rosDownload').onclick=function(){if(lastRos)download(job.id+'-roster-plan.txt',lastRos.text);};
 document.getElementById('rosCsv').onclick=function(){if(lastRos)download(job.id+'-roster.csv',lastRos.csv);};
 document.getElementById('rosCopy').onclick=function(){if(lastRos)copyText(lastRos.text);};
+var lastPay=null;
+document.getElementById('payBtn').onclick=function(){
+ function v(id){return document.getElementById(id).value;}
+ lastPay=C.planPaymentsDue(job,{ project:v('payProject'), asOf:v('payAsOf'),
+  dueWithin:v('payWindow'), items:v('payItems'), notes:v('payNotes') });
+ var o=document.getElementById('payOut');o.hidden=false;o.textContent=lastPay.text;
+ document.getElementById('payDownload').disabled=false;
+ document.getElementById('payCsv').disabled=false;
+ document.getElementById('payCopy').disabled=false;};
+document.getElementById('payDownload').onclick=function(){if(lastPay)download(job.id+'-payments-due.txt',lastPay.text);};
+document.getElementById('payCsv').onclick=function(){if(lastPay)download(job.id+'-payments-due.csv',lastPay.csv);};
+document.getElementById('payCopy').onclick=function(){if(lastPay)copyText(lastPay.text);};
 var lastRet=null;
 document.getElementById('retBtn').onclick=function(){
  function v(id){return document.getElementById(id).value;}
