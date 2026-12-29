@@ -1,7 +1,7 @@
 # Signature Singularity 2.0
 By Anonymous of Peace. Free to use.
 Chat-first secretary AI: You ask. It builds. Direct order builds immediately; asks first only for AI-suggested extras.
-Subject focus: general builder and ecosystem coordinator. All-in-one solver first + LLM-able (cloud adapter code-ready not deployed; WebLLM on-device on explicit enable; Ollama local; deterministic fallback labelled, no fake LLM claim) (checked files -> pulled data -> looked online -> reorganized -> delivered), subject-focused per site; off-subject routes to ecosystem specialist.
+Subject focus: general builder and ecosystem coordinator. All-in-one solver first + LLM-able (cloud backend DEPLOYED 2026-12-29 https://signature-singularity-ai.justinahiggins614.workers.dev (Workers AI @cf/meta/llama-3.1-8b-instruct, 10,000 neurons/day + 30/user/day, local fallback, health https://signature-singularity-ai.justinahiggins614.workers.dev/api/health); WebLLM on-device on explicit enable; Ollama local; deterministic fallback labelled, no fake LLM claim) (checked files -> pulled data -> looked online -> reorganized -> delivered), subject-focused per site; off-subject routes to ecosystem specialist.
 Honest labels: LLM only where a model actually responded; cloud queued (Cloudflare, encrypted server-side key, owner token tap pending). Signature Math — deterministic, proven by executed tests. It either works or it doesn't. Test it. No claim of consciousness or self-awareness is made.
 Privacy: questions stay on device; only public lookups with topic keywords leave it. No analytics. Other users cannot see your questions.
 
@@ -37,7 +37,7 @@ Singularity Q&A: https://justinahiggins614-cmyk.github.io/technological-singular
 ELF Q&A (plain text): https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/qa/elf.txt
 Snapshot (verified 2026-12-21): 88,336 databases (main and live-shell match), 92,247 websites (main), 15,215,211 records (main).
 
-Required Fixes phases1-4 wired: required-fixes-core.js identical Singularity2+Signature AI, research citations, tool registry, builder Node honest, cloud not deployed.
+Required Fixes phases1-4 wired: required-fixes-core.js identical Singularity2+Signature AI, research citations, tool registry, builder Node honest, cloud deployed 2026-12-29.
 
 LLM engine (identical Signature core): llm-engine.js — cloud SSE / WebLLM WebGPU / Ollama NDJSON streaming, context scrubbed, solver fallback.
 
@@ -91,7 +91,7 @@ official_singularity_mall: https://justinahiggins614-cmyk.github.io/technologica
 
 master_links: https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/links/master.html (45 unique checked, 41 present, missed accessible variants added)
 
-Proof Center: https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/proof/ (9/21 checklist PASS honest, cloud NOT deployed)
+Proof Center: https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/proof/ (9/21 checklist PASS honest, cloud deployed 2026-12-29, phone verdict owed)
 Link Health: https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/links/health.html
 Capability API: https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/capabilities/api.json
 Upgrade Proposals: https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/upgrades/proposals/

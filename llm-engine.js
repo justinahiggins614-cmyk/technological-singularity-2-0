@@ -1,9 +1,9 @@
 /* Signature LLM Engine — identical core in Singularity 2.0 and Signature AI.
    By Anonymous of Peace. Free to use.
    LLM-ABLE, HONEST: three real model routes + deterministic solver fallback.
-   1) Cloud backend (Workers AI) — adapter ready; only used when a backendUrl
-      is configured AND /api/health answers. Deploy pending owner token tap.
-      No key ever in this page; key is an encrypted server-side secret.
+   1) Cloud backend (Workers AI) — DEPLOYED 2026-12-29 at
+      signature-singularity-ai.justinahiggins614.workers.dev (free plan,
+      daily limit, local fallback). No key ever in this page.
    2) WebLLM on-device — real LLM in browser via WebGPU, loaded ONLY after
       the user explicitly enables it (model download is large). CDN module
       import; nothing downloads on page load.
@@ -13,7 +13,8 @@
    No fake LLM claim: a layer is labelled LLM only after that model actually
    returns text. Questions never rewrite Singularity (answers-only rule).
    Privacy: context sent to a model is scrubbed (SSN/card/password patterns
-   removed); cloud sends only after deploy + user mode choice; WebLLM and
+   removed); cloud sends the scrubbed question in auto/cloud/hybrid mode
+   (local mode never sends); WebLLM and
    Ollama never leave the device/machine. */
 (function (root) {
   'use strict';
@@ -25,7 +26,7 @@
     'or self-awareness. Signature Math — deterministic, proven by executed ' +
     'tests. It either works or it doesn\'t. Test it.';
   var DEFAULTS = {
-    backendUrl: null, /* set after Cloudflare deploy; null = not deployed */
+    backendUrl: 'https://signature-singularity-ai.justinahiggins614.workers.dev', /* deployed 2026-12-29, health-verified */
     ollamaUrl: 'http://localhost:11434',
     ollamaModel: 'llama3.1',
     webllmModel: 'Llama-3.2-1B-Instruct-q4f16_1-MLC',
@@ -191,7 +192,7 @@
       var text = await streamBody(r, parseSSEChunk, onToken);
       if (!text) throw new Error('cloud returned no text');
       state.cloud = 'live'; state.lastLayer = 'cloud-llm';
-      return { text: text, layer: 'cloud-llm', llm: true, model: 'workers-ai (backend configured)' };
+      return { text: text, layer: 'cloud-llm', llm: true, model: '@cf/meta/llama-3.1-8b-instruct (Workers AI cloud)' };
     }
     async function ollamaChat(messages, onToken) {
       var r = await withTimeout(fetchFn(cfg.ollamaUrl.replace(/\/$/, '') + '/api/chat', {
@@ -237,22 +238,23 @@
       var messages = buildMessages(opts.history, prompt, opts.system);
       var order = mode === 'cloud' ? ['cloud'] : mode === 'webllm' ? ['webllm']
         : mode === 'ollama' ? ['ollama'] : ['cloud', 'webllm', 'ollama'];
-      var errors = [];
+      var errors = [], cloudLimit = null;
       for (var i = 0; i < order.length; i++) {
         try {
           var res = order[i] === 'cloud' ? await cloudChat(messages, opts.onToken)
             : order[i] === 'webllm' ? await webllmChat(messages, opts.onToken)
             : (state.ollama === 'live' || mode === 'ollama') ? await ollamaChat(messages, opts.onToken) : null;
           if (res && res.llm) return Object.assign({}, res, { route: kind });
-          if (res && res.layer === 'cloud-daily-limit') errors.push(res.text);
+          if (res && res.layer === 'cloud-daily-limit') { cloudLimit = res.text; errors.push(res.text); }
         } catch (e) { errors.push(order[i] + ': ' + (e.message || e)); }
       }
       var fb2 = fallback ? await fallback(prompt, kind) : { text: 'No LLM route is live yet and no solver fallback was supplied.' };
       state.lastLayer = 'deterministic-solver';
       return Object.assign({}, fb2, {
         layer: (fb2 && fb2.layer) || 'deterministic-solver', llm: false, route: kind,
+        cloudLimit: cloudLimit,
         llmNote: 'No live LLM answered (' + (errors.length ? errors.join('; ') :
-          'cloud not deployed, WebLLM not enabled, Ollama not checked/live') +
+          'cloud unreachable, WebLLM not enabled, Ollama not checked/live') +
           ') — deterministic solver answered, labelled honestly.'
       });
     }

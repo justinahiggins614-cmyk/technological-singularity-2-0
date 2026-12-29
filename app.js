@@ -1,10 +1,11 @@
 /* Singularity 2.0 app wiring — chat, workspaces, pipeline, directory,
    command palette, orbit canvas, online/offline, local history.
-   Privacy: questions/answers stay on this device (localStorage in this
-   browser only), never sent to a server, no analytics/tracking, other
-   users cannot see them. ONLY outbound: public lookup with topic
-   keywords only (database index, api counts, ecosystem registry,
-   Wikipedia). By Anonymous of Peace.
+   Privacy: history stays on this device (localStorage only), no
+   analytics/tracking, other users cannot see your questions. In
+   auto/cloud/hybrid mode an open-ended question (secret-scrubbed) is
+   sent to the deployed Cloudflare backend for the cloud answer;
+   exact/local work and Local mode never leave the device. Public
+   lookup sends topic keywords only. By Anonymous of Peace.
    ANSWERS-ONLY RULE (Justin 2026-12-22): a user question never
    rewrites Singularity code, Q&A, or registry. It only gets an
    answer/artifact. Self-changes happen only in hourly checked
@@ -26,15 +27,15 @@
   var workMode = 'chat', sendToken = 0, lastUserText = '';
   /* MasterAI: identical engine in Singularity + Signature AI (subject via
      config only). Tool/build intents execute locally; existing brain/Q&A
-     keep everything else. Cloud/WebGPU/Ollama code-ready, not deployed. */
+     keep everything else. Cloud backend DEPLOYED 2026-12-29. */
   var masterAI = window.MasterAI ? window.MasterAI.createMasterAI({ name: 'Singularity Master AI', subject: 'ecosystem', seed: 'signature-seed-v1' }) : null;
   var fixesCore = window.SignatureCore ? new window.SignatureCore.Brain({}) : null; window.__fixesCore = fixesCore;
-  /* LLM engine (identical Signature core): cloud adapter ready (backendUrl
-     null until Cloudflare deploy), WebLLM on-device on explicit enable,
+  /* LLM engine (identical Signature core): cloud backend deployed
+     2026-12-29 (Workers AI, daily limit, local fallback), WebLLM on-device on explicit enable,
      Ollama local on explicit check, deterministic solver fallback.
      No LLM label until a model actually responds. */
   var abilities = window.SingularityAbilities ? window.SingularityAbilities.createRouter({}) : null;
-  var llmCfg = window.SINGULARITY_LLM_CONFIG || { backendUrl: null };
+  var llmCfg = window.SINGULARITY_LLM_CONFIG || { backendUrl: 'https://signature-singularity-ai.justinahiggins614.workers.dev' };
   var llm = window.SignatureLLM ? window.SignatureLLM.createEngine(llmCfg) : null;
   window.__llm = llm;
   function llmMode() { var el = $('modelSelect'); return el ? el.value : 'auto'; }
@@ -62,9 +63,9 @@
       /\b(webgpu|ollama)\b/.test(t) || /my favou?rite \w+ is/.test(t) || /what is my favou?rite/.test(t);
   }
   function masterReply(v) {
-    if (fixesCore && /\b(research|investigate|sources?|cite|evidence)\b/i.test(v)) { return fixesCore.answer(v).then(function(r){return {text:r.text,kind:r.kind||'research',artifact:null,engineLabel:'Engine: Required-Fixes core (identical Signature) — research citations, layer labelled; cloud not deployed'};}); }
+    if (fixesCore && /\b(research|investigate|sources?|cite|evidence)\b/i.test(v)) { return fixesCore.answer(v).then(function(r){return {text:r.text,kind:r.kind||'research',artifact:null,engineLabel:'Engine: Required-Fixes core (identical Signature) — research citations, layer labelled; local exact work'};}); }
     var r = masterAI.reply(v);
-    var res = { text: r.text, kind: r.kind, artifact: null, engineLabel: 'Engine: MasterAI local tools (identical Signature engine) — executed on this device; cloud/WebGPU/Ollama code-ready, not deployed' };
+    var res = { text: r.text, kind: r.kind, artifact: null, engineLabel: 'Engine: MasterAI local tools (identical Signature engine) — executed on this device (exact work stays local; cloud answers open-ended)' };
     if (r.artifact) res.artifact = { title: r.artifact.title, need: r.artifact.title,
       text: r.artifact.files.map(function (f) { return '--- ' + f.name + ' ---\n' + f.content; }).join('\n\n') };
     return res;
@@ -393,9 +394,9 @@
           kind: 'qa', artifact: null })
       : (adapter ? adapter.reply(v, localPath) : localPath())); }); };
     var mode0 = llmMode();
-    var viaAdapter = (llm && mode0 !== 'local' && mode0 !== 'hybrid' &&
+    var viaAdapter = (llm && mode0 !== 'local' &&
         window.SignatureLLM.routeKind(v) === 'llm' && !masterIntent(v) && !qaPreHit && !(window.SingularityAbilities && window.SingularityAbilities.intent(v)))
-      ? llm.answer(v, { mode: mode0 === 'auto' ? 'auto' : mode0,
+      ? llm.answer(v, { mode: (mode0 === 'auto' || mode0 === 'hybrid') ? 'auto' : mode0,
           history: loadHistory().map(function (x) {
             return { role: x.role === 'user' ? 'user' : 'assistant', content: scrubHist(x.text) }; }),
           onToken: function (delta, full) { working.textContent = full;
@@ -407,6 +408,7 @@
             engineLabel: 'Engine: ' + r.layer + ' (' + (r.model || 'model') +
               ') · Verification: PARTIAL — real LLM response, check facts' };
           if (r.llmNote) log(r.llmNote);
+          if (r.cloudLimit && r.text) r.text = r.cloudLimit + '\n\nLocal brain answer:\n' + r.text;
           return r;
         })
       : solverPath();
@@ -506,19 +508,19 @@
     if (llm && mode === 'cloud') llm.probeCloud().then(renderLlmStatus);
     renderLlmStatus();
     log('model mode: ' + mode + (mode === 'cloud'
-      ? ' — cloud backend NOT deployed; you will get the honest not-deployed message plus local rule brain answer'
-      : mode === 'hybrid' ? ' — hybrid: local rule brain now, cloud only after owner deploy (daily limit, resets tomorrow)'
+      ? ' — cloud backend deployed 2026-12-29 (Workers AI llama-3.1-8b, daily limit, local fallback)'
+      : mode === 'hybrid' ? ' — hybrid: exact work local, open-ended cloud (daily limit, resets tomorrow, local fallback)'
       : ' — local rule brain on this device (not a cloud LLM)'));
     addMsg('bot', mode === 'auto'
-      ? 'Auto: exact solver first for spec/math/build/research; a real LLM (cloud when deployed, WebLLM if you enable it, Ollama if running locally) answers open-ended questions. If no LLM is live, the solver answers and says so — never a fake LLM claim.'
+      ? 'Auto: exact solver first for spec/math/build/research; the deployed cloud LLM (Workers AI, daily limit) answers open-ended questions, local brain fallback on limit/error. Every answer is labelled cloud or local — never a fake LLM claim.'
       : mode === 'webllm'
       ? 'WebLLM mode: tap “Enable on-device LLM” to download the model into this browser (large, needs WebGPU). Until it loads and answers, the solver fallback answers, labelled.'
       : mode === 'ollama'
       ? 'Ollama mode: checking localhost:11434 on your machine. If Ollama is running with a model, it answers locally; otherwise the solver fallback answers, labelled.'
       : mode === 'cloud'
-      ? 'Cloud mode selected. Honest label: the cloud backend is code-ready, not deployed — owner deploy is the remaining tap. Until then I answer with the local rule brain and say so.'
+      ? 'Cloud mode selected. The cloud backend is deployed (Workers AI llama-3.1-8b-instruct, free daily limit). If the limit is reached or cloud errors, the local brain answers and says so.'
       : mode === 'hybrid'
-      ? 'Hybrid mode: local rule brain answers now; cloud joins only after the owner deploy, with a daily limit that resets tomorrow.'
+      ? 'Hybrid mode: exact work stays on the local brain; open-ended questions go to the deployed cloud, daily limit resets tomorrow, local fallback always.'
       : 'Local mode: the on-device rule brain answers everything. It is not a cloud language model.');
   });
   on('themeBtn', 'click', function () { log('theme: ' + window.SingularityTheme.toggle()); });
@@ -651,7 +653,7 @@
     ['Technological singularity','hypothesis','public'],['Technological singularity — Signature edition','design','Signature'],
     ['Garden planner package','generator','Signature'],['Tip calculator','calculator','Signature'],
     ['Packing checklist','tool','Signature'],['Neural network','concept','public'],
-    ['Local brain 2.0','AI model','Signature'],['Cloud backend (code-ready, not deployed)','AI model','Signature'],
+    ['Local brain 2.0','AI model','Signature'],['Cloud backend (deployed 2026-12-29, Workers AI)','AI model','Signature'],
     ['Command palette','interface','public'],['Bento layout','interface','public']
   ];
   function renderDb(q) { if (!$('dbBody')) return;
@@ -700,7 +702,7 @@
     ['Design system','Tokens, components, preview','design-preview.html','Developer'],
     ['PWA install','Manifest + service worker, v2 scope','#top','App'],
     ['Local brain 2.0','On-device conversational engine','index.html#chat','AI'],
-    ['Cloud backend','Code-ready, NOT deployed','#status','AI']
+    ['Cloud backend','Deployed 2026-12-29 — Workers AI, daily limit, local fallback','#status','AI']
   ];
   function renderTools(q) { if (!$('toolGrid')) return;
     var rows = TOOLS.filter(function (r) { return !q || r.join(' ').toLowerCase().indexOf(q.toLowerCase()) !== -1; });

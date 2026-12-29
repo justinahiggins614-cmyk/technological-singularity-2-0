@@ -8,7 +8,7 @@
  "llms": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/llms.txt",
  "subject_profile": {
   "subject": "general builder and ecosystem coordinator",
-  "rule": "All-in-one solver first + LLM-able: exact solver for spec/math/build/research; real LLM (cloud adapter not deployed / WebLLM on-device enable / Ollama local) for open-ended when live, else deterministic fallback labelled",
+  "rule": "All-in-one solver first + LLM-able: exact solver for spec/math/build/research; real LLM (cloud backend deployed 2026-12-29 / WebLLM on-device enable / Ollama local) for open-ended when live, else deterministic fallback labelled",
   "brain": "LLM-able engine wired; no cloud model deployed yet"
  },
  "privacy": "questions on device only; public keyword lookups only; no analytics",
@@ -59,7 +59,7 @@
   "file": "llm-engine.js",
   "identical_signature_backup": "llm-engine-signature-backup.js",
   "routes": {
-   "cloud": "adapter ready, backendUrl null = NOT deployed (owner Cloudflare token tap pending); SSE streaming; 429 daily-limit message; key server-side only",
+   "cloud": "DEPLOYED 2026-12-29 https://signature-singularity-ai.justinahiggins614.workers.dev (Workers AI @cf/meta/llama-3.1-8b-instruct, SSE streaming, 429 daily-limit message, local fallback, no key in page, health https://signature-singularity-ai.justinahiggins614.workers.dev/api/health, phone verdict owed)",
    "webllm": "on-device LLM via WebGPU, explicit user enable + model download (Llama-3.2-1B-Instruct-q4f16_1-MLC default), streaming",
    "ollama": "local LLM localhost:11434, explicit check, NDJSON streaming",
    "solver": "deterministic brain/tools/Q&A/research fallback, exact work first"
@@ -485,7 +485,7 @@
   "count": 24,
   "live": 24,
   "verified": "2026-12-28",
-  "honest_state": "Honest state: local brains work now on your device. The cloud brain is code-ready, not deployed, and will run on a daily limit that resets tomorrow with the local brain meanwhile. Signature Math \u2014 deterministic, proven by executed tests. It either works or it doesn't. Test it. No claim of consciousness or self-awareness is made.",
+  "honest_state": "Honest state: local brains work now on your device. The cloud brain is deployed (2026-12-29, Workers AI) on a daily limit that resets tomorrow with the local brain meanwhile. Signature Math \u2014 deterministic, proven by executed tests. It either works or it doesn't. Test it. No claim of consciousness or self-awareness is made.",
   "items": [
    {
     "name": "1. Singularity 2.0 \u2014 All-in-One Solver",
@@ -704,7 +704,7 @@
   "link_health": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/links/health.html",
   "capability_api": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/capabilities/api.json",
   "proposals": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/upgrades/proposals/",
-  "cloud": "NOT deployed",
+  "cloud": "DEPLOYED 2026-12-29 https://signature-singularity-ai.justinahiggins614.workers.dev",
   "scope_note": "Container 150 compartment scope; Ecosystem 43 member scope; registry 925 capability scope"
  },
  "live_wave_2026_12_28": {

@@ -2,7 +2,7 @@
  "name": "Universal Capability API \u2014 Singularity 2.0",
  "author": "Anonymous of Peace",
  "free": true,
- "updated": "2026-12-28",
+ "updated": "2026-12-29",
  "schema": {
   "id": "string",
   "name": "string",
@@ -18,13 +18,14 @@
   "offline": "boolean"
  },
  "counts": {
-  "registry_total": 925,
+  "registry_total": 995,
   "live": 823,
   "package": 100,
   "pending": 2,
   "scope_note": "Registry 949->959 (+future 3, Maker B 4, merge shard C 3). Singularity databases 4,855->5,167 (+312). Maker 15,128 + shard 724 separate scopes not summed. Builder H: registry 962->966 (+4 Maker Image+3D hub/products); Singularity databases unchanged 5,191, Maker 16 db/292 records separate scope NOT summed.",
   "capabilities": 966,
-  "databases": 5191
+  "databases": 5191,
+  "cloud_backend": "deployed 2026-12-29 https://signature-singularity-ai.justinahiggins614.workers.dev"
  },
  "capabilities": [
   {

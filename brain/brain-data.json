@@ -1,6 +1,6 @@
 {
  "name": "Brain data \u2014 generated from registries, weekly refresh source",
- "generated": "2026-12-28",
+ "generated": "2026-12-29",
  "author": "Anonymous of Peace",
  "counts": {
   "capabilities": 995,
@@ -32,7 +32,8 @@
   "weekly_pulse": "2026-12-28",
   "backup_records": 24,
   "checker_bots": 9,
-  "jobs_occupations": 1858
+  "jobs_occupations": 1858,
+  "cloud_backend": "deployed 2026-12-29"
  },
  "meta": {
   "jobs_total": 1860,
@@ -101,6 +102,10 @@
   "maker_image_3d_databases_maker_scope": 16
  },
  "recent_activity": [
+  {
+   "date": "2026-12-29",
+   "what": "Cloud backend DEPLOYED via phone-browser Cloudflare dashboard: Worker signature-singularity-ai (Workers AI llama-3.1-8b + D1), health verified, wired into Singularity 2.0 chat with local fallback + daily-limit message. Gate 20 deployed, phone verdict owed. Connector was read-only; do not re-ask connect taps."
+  },
   {
    "date": "2026-12-28",
    "what": "Separate gauntlets live: Solar Star, Satellites, Solar Star Satellite System, Nanoplasma, Light Bots, Void Bots, Binary Computation Amid, Portals, Cosmic Genesis + Universal Mixed System \u2014 each own site/database/AI/generator, 199 records, 836 databases, registry ->995, 140/140 URLs 200. Combined preserved linked not same. Four interim-hosted under combined repo pending GitHub repo-creation cooldown."

@@ -15,10 +15,11 @@ again. It only asks first when the extra idea is its own, not your order.
 HONEST LABELS
 - Signature Math — deterministic, proven by executed tests. It either works or it doesn't. Test it. No claim of consciousness or self-awareness is made.
   The technological singularity is a hypothesis, not a proven event.
-- Right now the brain is local, on your device. It is not a cloud language
-  model and does not claim to be conscious.
-- The cloud backend is code-ready, NOT deployed. When connected, the
-  provider key stays as an encrypted server-side secret, never in the page.
+- Exact work runs on the local brain on your device. Open-ended
+  questions in auto/cloud/hybrid mode go to the deployed cloud backend
+  (Workers AI, daily limit, local fallback). No consciousness claim.
+- Cloud deployed 2026-12-29: https://signature-singularity-ai.justinahiggins614.workers.dev
+  Health: https://signature-singularity-ai.justinahiggins614.workers.dev/api/health — no key in the page, free plan.
 - Response, artifact, tested, and deployed are separate states. Built does
   not mean deployed until published and verified live.
 - No "solve anything" claim: it does real local work and says so plainly

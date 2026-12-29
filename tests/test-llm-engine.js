@@ -34,7 +34,7 @@ function streamRes(chunks) {
     assert.deepStrictEqual(LLM.parseNDJSONChunk('{"message":{"content":"Yo"}}\n{"message":{"content":"!"}}\n').events, ['Yo', '!']);
   });
   await t('no backend: honest solver fallback, llm=false', async () => {
-    const e = LLM.createEngine({}, { fetch: async () => { throw new Error('down'); } });
+    const e = LLM.createEngine({ backendUrl: null }, { fetch: async () => { throw new Error('down'); } }); /* explicit null: default is deployed backend since 2026-12-29 */
     assert.strictEqual(e.status().cloud, 'not-deployed');
     assert.strictEqual(e.status().llmLive, false);
     const r = await e.answer('write an essay about oceans',
