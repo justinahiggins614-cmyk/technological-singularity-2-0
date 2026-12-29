@@ -19633,19 +19633,19 @@
    "id": "signature-solar-star",
    "name": "Solar Star \u2014 Own Gauntlet",
    "category": "science",
-   "description": "Separate own gauntlet (linked not same): 26 records, 108 databases, normal+2.0+phone+accessible, normal public+Signature + 2.0 pair, DB AI, database website, independent linked generator, calculator/spec NOT FILED/lesson, simulator honestly labeled. Networked master Singularity. Combined archive preserved. Interim own site under combined repo; own repo migration pending GitHub creation cooldown.",
+   "description": "Separate own gauntlet (linked not same): 26 records, 108 databases, normal+2.0+phone+accessible, normal public+Signature + 2.0 pair, DB AI, database website, independent linked generator, calculator/spec NOT FILED/lesson, simulator honestly labeled. Networked master Singularity. Combined archive preserved. Own repo live 2026-12-29; interim preserved and linked, not deleted.",
    "inputs": "text",
    "outputs": "answer/artifact",
    "invocation": {
     "type": "link",
-    "url": "https://justinahiggins614-cmyk.github.io/signature-solar-star-satellites/solar-star/"
+    "url": "https://justinahiggins614-cmyk.github.io/signature-solar-star/"
    },
    "dependencies": [],
-   "test": "live 14/14 URLs 200 2026-12-28",
+   "test": "live 18/18 URLs 200 own repo 2026-12-29",
    "status": "live",
    "runtime": "static",
-   "upgrade": "Own-repo migration next wave.",
-   "version": "separate-gauntlets-2026-12-28",
+   "upgrade": "Deepen records waves.",
+   "version": "gauntlet-migration-2026-12-29",
    "provenance": "Justin correction 2026-12-28 each own gauntlet separate + universal mixed"
   },
   {
@@ -19671,19 +19671,19 @@
    "id": "signature-solar-star-satellite-system",
    "name": "Solar Star Satellite System \u2014 Own Gauntlet",
    "category": "science",
-   "description": "Separate own gauntlet (linked not same): 23 records, 96 databases, normal+2.0+phone+accessible, normal public+Signature + 2.0 pair, DB AI, database website, independent linked generator, calculator/spec NOT FILED/lesson, simulator honestly labeled. Networked master Singularity. Combined archive preserved. Interim own site under combined repo; own repo migration pending GitHub creation cooldown.",
+   "description": "Separate own gauntlet (linked not same): 23 records, 96 databases, normal+2.0+phone+accessible, normal public+Signature + 2.0 pair, DB AI, database website, independent linked generator, calculator/spec NOT FILED/lesson, simulator honestly labeled. Networked master Singularity. Combined archive preserved. Own repo live 2026-12-29; interim preserved and linked, not deleted.",
    "inputs": "text",
    "outputs": "answer/artifact",
    "invocation": {
     "type": "link",
-    "url": "https://justinahiggins614-cmyk.github.io/signature-solar-star-satellites/solar-star-satellite-system/"
+    "url": "https://justinahiggins614-cmyk.github.io/signature-solar-star-satellite-system/"
    },
    "dependencies": [],
-   "test": "live 14/14 URLs 200 2026-12-28",
+   "test": "live 18/18 URLs 200 own repo 2026-12-29",
    "status": "live",
    "runtime": "static",
-   "upgrade": "Own-repo migration next wave.",
-   "version": "separate-gauntlets-2026-12-28",
+   "upgrade": "Deepen records waves.",
+   "version": "gauntlet-migration-2026-12-29",
    "provenance": "Justin correction 2026-12-28 each own gauntlet separate + universal mixed"
   },
   {
@@ -19728,19 +19728,19 @@
    "id": "signature-void-bots",
    "name": "Void Bots \u2014 Own Gauntlet",
    "category": "science",
-   "description": "Separate own gauntlet (linked not same): 15 records, 64 databases, normal+2.0+phone+accessible, normal public+Signature + 2.0 pair, DB AI, database website, independent linked generator, calculator/spec NOT FILED/lesson, simulator honestly labeled. Networked master Singularity. Combined archive preserved. Interim own site under combined repo; own repo migration pending GitHub creation cooldown.",
+   "description": "Separate own gauntlet (linked not same): 15 records, 64 databases, normal+2.0+phone+accessible, normal public+Signature + 2.0 pair, DB AI, database website, independent linked generator, calculator/spec NOT FILED/lesson, simulator honestly labeled. Networked master Singularity. Combined archive preserved. Own repo live 2026-12-29; interim preserved and linked, not deleted.",
    "inputs": "text",
    "outputs": "answer/artifact",
    "invocation": {
     "type": "link",
-    "url": "https://justinahiggins614-cmyk.github.io/signature-solar-star-satellites/void-bots/"
+    "url": "https://justinahiggins614-cmyk.github.io/signature-void-bots/"
    },
    "dependencies": [],
-   "test": "live 14/14 URLs 200 2026-12-28",
+   "test": "live 18/18 URLs 200 own repo 2026-12-29",
    "status": "live",
    "runtime": "static",
-   "upgrade": "Own-repo migration next wave.",
-   "version": "separate-gauntlets-2026-12-28",
+   "upgrade": "Deepen records waves.",
+   "version": "gauntlet-migration-2026-12-29",
    "provenance": "Justin correction 2026-12-28 each own gauntlet separate + universal mixed"
   },
   {
@@ -19804,19 +19804,19 @@
    "id": "signature-universal-mixed-system",
    "name": "Universal Mixed System \u2014 Own Gauntlet",
    "category": "science",
-   "description": "Separate own gauntlet (linked not same): 20 records, 84 databases, normal+2.0+phone+accessible, normal public+Signature + 2.0 pair, DB AI, database website, independent linked generator, calculator/spec NOT FILED/lesson, simulator honestly labeled. Networked master Singularity. Combined archive preserved. Interim own site under combined repo; own repo migration pending GitHub creation cooldown.",
+   "description": "Separate own gauntlet (linked not same): 20 records, 84 databases, normal+2.0+phone+accessible, normal public+Signature + 2.0 pair, DB AI, database website, independent linked generator, calculator/spec NOT FILED/lesson, simulator honestly labeled. Networked master Singularity. Combined archive preserved. Own repo live 2026-12-29; interim preserved and linked, not deleted.",
    "inputs": "text",
    "outputs": "answer/artifact",
    "invocation": {
     "type": "link",
-    "url": "https://justinahiggins614-cmyk.github.io/signature-solar-star-satellites/universal-mixed-system/"
+    "url": "https://justinahiggins614-cmyk.github.io/signature-universal-mixed-system/"
    },
    "dependencies": [],
-   "test": "live 14/14 URLs 200 2026-12-28",
+   "test": "live 18/18 URLs 200 own repo 2026-12-29",
    "status": "live",
    "runtime": "static",
-   "upgrade": "Own-repo migration next wave.",
-   "version": "separate-gauntlets-2026-12-28",
+   "upgrade": "Deepen records waves.",
+   "version": "gauntlet-migration-2026-12-29",
    "provenance": "Justin correction 2026-12-28 each own gauntlet separate + universal mixed"
   }
  ]
