@@ -1423,6 +1423,97 @@
       finishDate:finish?fmtDay(finish):null, text:L.join('\n'),
       ics:icsLines.join('\r\n')+'\r\n' };
   }
+  /* Hourly 2026-12-28 19:12: parts & materials planner. Readiness
+     (17:12) decides, schedule (18:12) dates it, guided fix does it —
+     but nothing turned "tools/parts on hand by prep-by" into an
+     actual buy list. This closes the prep stage: user item lines
+     (name | needed | have | unit cost | unit) + waste allowance +
+     tax + budget -> buy quantities, have-vs-buy split, totals,
+     over-budget flag, one-trip shopping list + CSV. User numbers
+     only, on-device; no prices are looked up, nothing is ordered,
+     no store is recommended — verify sizes/fit before buying. */
+  function planParts(job, input){
+    input=input||{};
+    var task=clip(input.task,300);
+    var wastePct=Math.min(100,qnum(input.wastePct,100));
+    var taxPct=Math.min(50,qnum(input.taxPct,50));
+    var budget=qnum(input.budget,100000000);
+    var raw=String(input.items==null?'':input.items).split('\n');
+    var items=[], flags=[], seen={};
+    raw.forEach(function(line){
+      line=line.trim(); if(!line) return;
+      var p=line.split('|').map(function(x){return x.trim();});
+      var name=clip(p[0]||'',120); if(!name) return;
+      var needed=qnum(p[1],1000000), have=qnum(p[2],1000000),
+          unitCost=qnum(p[3],1000000), unit=clip(p[4]||'',20);
+      var spares=Math.round(needed*wastePct/100);
+      var withWaste=needed+spares;
+      var buy=Math.max(0,Math.ceil(withWaste-have-1e-9));
+      var key=name.toLowerCase();
+      if(seen[key]) flags.push('duplicate item "'+name+'" — merge the lines so quantities are not double-counted');
+      seen[key]=true;
+      if(needed<=0) flags.push('"'+name+'" has no needed quantity — check the line');
+      if(buy>0&&unitCost<=0) flags.push('"'+name+'" needs buying but has no unit cost — total will be low');
+      items.push({ name:name, needed:needed, have:have, unitCost:unitCost,
+        unit:unit, buy:buy, lineCost:num(buy*unitCost),
+        haveValue:num(Math.min(have,withWaste)*unitCost),
+        covered:buy===0&&needed>0 });
+    });
+    var buyCount=items.filter(function(i){return i.buy>0;}).length;
+    var coveredCount=items.filter(function(i){return i.covered;}).length;
+    var subtotal=num(items.reduce(function(a,i){return a+i.lineCost;},0));
+    var tax=num(subtotal*taxPct/100), total=num(subtotal+tax);
+    var haveValue=num(items.reduce(function(a,i){return a+i.haveValue;},0));
+    var overBudget=budget>0&&total>budget;
+    if(!task) flags.push('no task written yet — name what these parts are for');
+    if(!items.length) flags.push('no items entered — one per line: name | needed | have | unit cost | unit');
+    if(items.length&&buyCount===0) flags.push('everything is already on hand — double-check sizes/fit before the start date, not during');
+    if(overBudget) flags.push('over budget by '+num(total-budget)+' — trim quantities, reuse what you have, or raise the budget honestly');
+    if(wastePct===0&&items.length) flags.push('no waste/spare allowance — one cut wrong or one dropped screw means another trip; 10% is a common planning cushion, your call');
+    function money(n){ return n.toFixed(2); }
+    var L=[job.title+' — PARTS & MATERIALS PLAN (your numbers, built on this device)',
+      'Free to use. No fake employees. No prices are looked up and nothing',
+      'is ordered for you — enter real store prices, verify sizes and fit',
+      'against the actual job before buying, and keep receipts for returns.','',
+      'TASK: '+(task||'not written yet'),
+      'WASTE/SPARE ALLOWANCE: '+wastePct+'% · TAX: '+taxPct+'%'+(budget>0?' · BUDGET: '+money(budget):'')];
+    if(items.length){
+      L.push('','ONE-TRIP SHOPPING LIST (buy these)');
+      var any=false;
+      items.forEach(function(i){ if(i.buy>0){ any=true;
+        L.push('  [ ] '+i.buy+(i.unit?' '+i.unit:'')+' × '+i.name+
+          (i.unitCost>0?' @ '+money(i.unitCost)+' = '+money(i.lineCost):' (no price entered)')); } });
+      if(!any) L.push('  (nothing to buy — all covered)');
+      L.push('','ALREADY ON HAND (check size/fit, do not re-buy)');
+      any=false;
+      items.forEach(function(i){ if(i.have>0){ any=true;
+        L.push('  [ ] '+i.have+(i.unit?' '+i.unit:'')+' × '+i.name+(i.covered?' — covered':' — still short, see list above')); } });
+      if(!any) L.push('  (nothing on hand yet)');
+      L.push('','TOTALS',
+        '  Items: '+items.length+' ('+buyCount+' to buy, '+coveredCount+' fully covered)',
+        '  Subtotal to buy: '+money(subtotal),
+        '  Tax ('+taxPct+'%): '+money(tax),
+        '  TOTAL TO BUY: '+money(total),
+        '  Value already on hand: '+money(haveValue));
+      if(budget>0) L.push('  Budget: '+money(budget)+' — '+(overBudget?'OVER by '+money(total-budget):'under by '+money(budget-total)));
+    }
+    L.push('','BEFORE YOU BUY','  [ ] '+safetyFor(job),
+      '  [ ] Measure the actual job (photo with a tape/ruler in frame helps)',
+      '  [ ] Check what you already own before the trip, not after',
+      '  [ ] Keep unopened spares + receipts until the job verifies done','');
+    if(flags.length){ L.push('FLAGS'); flags.forEach(function(f){ L.push('  ! '+f); }); L.push(''); }
+    L.push('Next on this page: schedule planner (prep-by date), guided fix',
+      'plan (how), quote comparator, job tracker, aftercare planner.',
+      'By Anonymous of Peace.');
+    function csvCell(s){ s=String(s); return /[",\n]/.test(s)?'"'+s.replace(/"/g,'""')+'"':s; }
+    var csv=['name,needed,have,buy,unit,unit_cost,line_cost'].concat(items.map(function(i){
+      return [i.name,i.needed,i.have,i.buy,i.unit,i.unitCost,i.lineCost].map(csvCell).join(',');
+    })).join('\n')+'\n';
+    return { task:task, wastePct:wastePct, taxPct:taxPct, budget:budget,
+      items:items, buyCount:buyCount, coveredCount:coveredCount,
+      subtotal:subtotal, tax:tax, total:total, haveValue:haveValue,
+      overBudget:overBudget, flags:flags, text:L.join('\n'), csv:csv };
+  }
   var api = { expand: expand, byId: byId, search: search, CALCS: CALCS, calc: calc, money: money,
     hashId: hashId, checklist: checklist, orgPlan: orgPlan, specSheet: specSheet, makeNeed: makeNeed,
     serviceFor: serviceFor, safetyFor: safetyFor, symptomsFor: symptomsFor, guidedFix: guidedFix,
@@ -1436,7 +1527,7 @@
     normalizeQuote: normalizeQuote, compareQuotes: compareQuotes, trackJob: trackJob,
     planAftercare: planAftercare, resolveProblem: resolveProblem,
     RESOLUTION_STAGES: RESOLUTION_STAGES, assessReadiness: assessReadiness,
-    READINESS_STATES: READINESS_STATES, planSchedule: planSchedule };
+    READINESS_STATES: READINESS_STATES, planSchedule: planSchedule, planParts: planParts };
   g.JobsCore = api;
   if (typeof module !== 'undefined' && module.exports) module.exports = api;
 })(typeof window !== 'undefined' ? window : globalThis);

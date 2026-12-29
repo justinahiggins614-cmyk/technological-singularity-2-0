@@ -207,6 +207,19 @@ job.tasks.map(function(t){return '<li>'+esc(t)+'</li>';}).join('')+'</ul>'+
 '<button id="schIcs" class="alt" type="button" disabled>Download calendar (.ics)</button>'+
 '<button id="schCopy" class="alt" type="button" disabled>Copy plan</button></p>'+
 '<pre id="schOut" hidden aria-live="polite"></pre></section>'+
+'<section class="card" aria-label="Parts and materials planner"><h2>Parts &amp; materials — one-trip buy list</h2>'+
+'<p class="muted">Give: one item per line (name | needed | have | unit cost | unit), waste allowance, tax and budget. Get: buy quantities, have-vs-buy split, totals, over-budget flag and a shopping list + CSV. Your numbers only, on this device; no prices are looked up and nothing is ordered for you.</p>'+
+'<label>Task<input id="prtTask" placeholder="e.g. Replace kitchen faucet"></label>'+
+'<label>Items, one per line: name | needed | have | unit cost | unit<textarea id="prtItems" rows="6" placeholder="Faucet | 1 | 0 | 89.99 | each\nSupply line | 2 | 1 | 12.50 | each\nPlumber tape | 1 | 1 | 2.00 | roll"></textarea></label>'+
+'<div class="calcgrid">'+
+'<label>Waste/spare allowance (%)<input id="prtWaste" type="number" min="0" max="100" step="any" value="10"></label>'+
+'<label>Tax (%)<input id="prtTax" type="number" min="0" max="50" step="any" value="0"></label>'+
+'<label>Budget (0 = none)<input id="prtBudget" type="number" min="0" step="any" value="0"></label></div>'+
+'<p><button id="prtBtn" type="button">Build buy list</button>'+
+'<button id="prtDownload" class="alt" type="button" disabled>Download plan (.txt)</button>'+
+'<button id="prtCsv" class="alt" type="button" disabled>Download items (.csv)</button>'+
+'<button id="prtCopy" class="alt" type="button" disabled>Copy plan</button></p>'+
+'<pre id="prtOut" hidden aria-live="polite"></pre></section>'+
 '<section class="card"><h2>'+esc(calc.label)+'</h2><p class="muted">Real math, your numbers. Nothing is sent anywhere.</p>'+
 '<div class="calcgrid">'+calc.fields.map(function(f){return '<label>'+esc(f[1])+'<input data-k="'+f[0]+'" type="number" step="any" value="'+f[2]+'"></label>';}).join('')+'</div>'+
 '<p><button id="calcBtn" type="button">Calculate</button></p><div id="calcOut" aria-live="polite"></div></section>'+
@@ -450,6 +463,18 @@ document.getElementById('schBtn').onclick=function(){
 document.getElementById('schDownload').onclick=function(){if(lastSch)download(job.id+'-schedule.txt',lastSch.text);};
 document.getElementById('schIcs').onclick=function(){if(lastSch)download(job.id+'-schedule.ics',lastSch.ics);};
 document.getElementById('schCopy').onclick=function(){if(lastSch)copyText(lastSch.text);};
+var lastPrt=null;
+document.getElementById('prtBtn').onclick=function(){
+ function v(id){return document.getElementById(id).value;}
+ lastPrt=C.planParts(job,{ task:v('prtTask'), items:v('prtItems'),
+  wastePct:v('prtWaste'), taxPct:v('prtTax'), budget:v('prtBudget') });
+ var o=document.getElementById('prtOut');o.hidden=false;o.textContent=lastPrt.text;
+ document.getElementById('prtDownload').disabled=false;
+ document.getElementById('prtCsv').disabled=false;
+ document.getElementById('prtCopy').disabled=false;};
+document.getElementById('prtDownload').onclick=function(){if(lastPrt)download(job.id+'-parts.txt',lastPrt.text);};
+document.getElementById('prtCsv').onclick=function(){if(lastPrt)download(job.id+'-parts.csv',lastPrt.csv);};
+document.getElementById('prtCopy').onclick=function(){if(lastPrt)copyText(lastPrt.text);};
 var lastSet=null;
 document.getElementById('setBtn').onclick=function(){lastSet=C.completeSet(D,job);
  var o=document.getElementById('setOut');o.hidden=false;o.textContent=lastSet.text;
