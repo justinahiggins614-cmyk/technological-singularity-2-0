@@ -424,6 +424,18 @@ job.tasks.map(function(t){return '<li>'+esc(t)+'</li>';}).join('')+'</ul>'+
 '<button id="rosCsv" class="alt" type="button" disabled>Download roster (.csv)</button>'+
 '<button id="rosCopy" class="alt" type="button" disabled>Copy plan</button></p>'+
 '<pre id="rosOut" hidden aria-live="polite"></pre></section>'+
+'<section class="card" aria-label="Returns refunds and exchanges tracker"><h2>Returns, refunds &amp; exchanges — what is overdue, due soon or still open</h2>'+
+'<p class="muted">Give: the shop, business or place, an as-of date, your due-within window in days (blank = 7), and each return as item | customer or order ref | purchased YYYY-MM-DD | requested YYYY-MM-DD | reason | condition | resolution refund/exchange/repair/credit/declined | amount | status open/approved/completed/declined | promised-by YYYY-MM-DD. Get: overdue first, then unknown, due-soon, open, completed and declined, pending and completed value at your amounts, a returns-on-track gate that stays closed while anything is overdue or unknown, and a returns CSV. Your entries only, on this device; this does not refund, exchange, repair or message anyone and is not consumer-law advice — follow your stated policy and the law where you trade, and keep proof of what was handed back and what was paid.</p>'+
+'<label>Shop / business / place<input id="retProject" placeholder="Whose returns these are"></label>'+
+'<label>As-of date<input id="retAsOf" placeholder="YYYY-MM-DD"></label>'+
+'<label>Due-within window, days (blank = 7)<input id="retWindow" placeholder="e.g. 7"></label>'+
+'<label>Returns, one per line<textarea id="retItems" rows="5" placeholder="Cordless drill | ORD-2214 | 2026-12-10 | 2026-12-27 | chuck wobbles | used, boxed | refund | 89.00 | approved | 2027-01-03"></textarea></label>'+
+'<label>Notes<textarea id="retNotes" rows="2" placeholder="Policy wording, proof kept, who was told what"></textarea></label>'+
+'<p><button id="retBtn" type="button">Build returns tracker</button>'+
+'<button id="retDownload" class="alt" type="button" disabled>Download plan (.txt)</button>'+
+'<button id="retCsv" class="alt" type="button" disabled>Download returns (.csv)</button>'+
+'<button id="retCopy" class="alt" type="button" disabled>Copy plan</button></p>'+
+'<pre id="retOut" hidden aria-live="polite"></pre></section>'+
 '<section class="card" aria-label="Supplier order and delivery tracker"><h2>Supplier orders &amp; deliveries — what is late, partial or still owed</h2>'+
 '<p class="muted">Give: the project or place, an as-of date, your due-within window in days (blank = 7), and each order as supplier | item | order ref | ordered YYYY-MM-DD | expected YYYY-MM-DD | qty ordered | qty received | unit cost | critical yes/no. Get: late first, then unknown, partial, due-soon, on-order and received, critical late called out, partial and over-received flags, outstanding quantity and cost at your prices, an orders-on-track gate that stays closed while anything is late or unknown, and an orders CSV. Your entries only, on this device; this does not place, confirm, chase or pay for any order and is not proof of delivery — check goods against the delivery note and your order terms, and chase late orders with the supplier using the ref.</p>'+
 '<label>Project / place<input id="ordProject" placeholder="Job, shop, clinic, site these orders are for"></label>'+
@@ -890,6 +902,18 @@ document.getElementById('rosBtn').onclick=function(){
 document.getElementById('rosDownload').onclick=function(){if(lastRos)download(job.id+'-roster-plan.txt',lastRos.text);};
 document.getElementById('rosCsv').onclick=function(){if(lastRos)download(job.id+'-roster.csv',lastRos.csv);};
 document.getElementById('rosCopy').onclick=function(){if(lastRos)copyText(lastRos.text);};
+var lastRet=null;
+document.getElementById('retBtn').onclick=function(){
+ function v(id){return document.getElementById(id).value;}
+ lastRet=C.planReturns(job,{ project:v('retProject'), asOf:v('retAsOf'),
+  dueWithin:v('retWindow'), items:v('retItems'), notes:v('retNotes') });
+ var o=document.getElementById('retOut');o.hidden=false;o.textContent=lastRet.text;
+ document.getElementById('retDownload').disabled=false;
+ document.getElementById('retCsv').disabled=false;
+ document.getElementById('retCopy').disabled=false;};
+document.getElementById('retDownload').onclick=function(){if(lastRet)download(job.id+'-returns.txt',lastRet.text);};
+document.getElementById('retCsv').onclick=function(){if(lastRet)download(job.id+'-returns.csv',lastRet.csv);};
+document.getElementById('retCopy').onclick=function(){if(lastRet)copyText(lastRet.text);};
 var lastOrd=null;
 document.getElementById('ordBtn').onclick=function(){
  function v(id){return document.getElementById(id).value;}

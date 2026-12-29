@@ -3729,6 +3729,176 @@
       score:score, ready:ready, flags:flags,
       text:L.join('\n'), csv:csv };
   }
+  /* Hourly 2026-12-29 15:12: returns, refunds & exchanges tracker.
+     Orders tracked what arrives from suppliers and the job
+     tracker tracked contract money, but nothing tracked what
+     customers bring back: each line item | customer or order
+     ref | purchased YYYY-MM-DD | requested YYYY-MM-DD | reason
+     | condition | resolution refund/exchange/repair/credit/
+     declined | amount | status open/approved/completed/
+     declined | promised-by YYYY-MM-DD, judged against your
+     as-of date and due-within window (blank window = 7 days).
+     Overdue and unknown returns keep the returns-on-track gate
+     closed; pending refund/credit value is totalled at your
+     amounts. Your entries only, on this device: this does not
+     refund, exchange, repair or message anyone, and it is not
+     consumer-law advice — follow your stated policy and the
+     law where you trade, and keep proof of what was handed
+     back and what was paid. */
+  function planReturns(job, input){
+    input=input||{};
+    var project=clip(input.project,160);
+    var notes=clip(input.notes,600);
+    function parseDate(v){
+      var m=/^(\d{4})-(\d{2})-(\d{2})$/.exec(String(v||'').trim());
+      if(!m) return null;
+      var t=Date.UTC(+m[1],+m[2]-1,+m[3]);
+      var d=new Date(t);
+      if(d.getUTCFullYear()!==+m[1]||d.getUTCMonth()!==+m[2]-1||d.getUTCDate()!==+m[3]) return null;
+      return t;
+    }
+    function num(v){
+      if(v==null||String(v).trim()==='') return null;
+      var n=Number(String(v).replace(/[$,]/g,''));
+      return isFinite(n)?n:null;
+    }
+    function money(n){ return '$'+n.toFixed(2); }
+    var asOf=clip(input.asOf,40), asOfT=parseDate(asOf);
+    var windowDays=num(input.dueWithin);
+    if(windowDays==null) windowDays=7;
+    var flags=[];
+    var items=String(input.items==null?'':input.items).split('\n')
+      .map(function(s){return s.trim();}).filter(function(s){return !!s;})
+      .map(function(line){
+        var p=line.split('|').map(function(s){return s.trim();});
+        return { item:clip(p[0]||'',160), ref:clip(p[1]||'',80),
+          purchased:clip(p[2]||'',40), purchasedT:parseDate(p[2]||''),
+          requested:clip(p[3]||'',40), requestedT:parseDate(p[3]||''),
+          reason:clip(p[4]||'',160), condition:clip(p[5]||'',120),
+          resolution:clip(p[6]||'',40).toLowerCase(),
+          amount:num(p[7]), amountRaw:clip(p[7]||'',40),
+          statusRaw:clip(p[8]||'',40).toLowerCase(),
+          promised:clip(p[9]||'',40), promisedT:parseDate(p[9]||'') };
+      });
+    if(!project) flags.push('shop, business or place not named — write whose returns these are');
+    if(asOfT==null) flags.push('as-of date is not valid YYYY-MM-DD — overdue returns cannot be judged without it');
+    if(windowDays<0) flags.push('due-within window cannot be negative');
+    if(!items.length) flags.push('no returns listed — one per line: item | customer or order ref | purchased YYYY-MM-DD | requested YYYY-MM-DD | reason | condition | resolution refund/exchange/repair/credit/declined | amount | status open/approved/completed/declined | promised-by YYYY-MM-DD');
+    var seen={}, valid=true;
+    items.forEach(function(r){
+      var label='"'+(r.item||'?')+'"'+(r.ref?' ('+r.ref+')':'');
+      if(!r.item){ valid=false; flags.push('item missing on a line'); }
+      if(!r.ref) flags.push('no customer or order ref written for: '+label+' — a ref is how you find the original sale');
+      var key=(r.item+'|'+r.ref).toLowerCase();
+      if(r.ref&&seen[key]) flags.push('duplicate item + ref listed twice: '+label);
+      seen[key]=true;
+      if(r.purchased&&r.purchasedT==null){ valid=false; flags.push('purchased date is not valid YYYY-MM-DD for: '+label); }
+      if(r.requested&&r.requestedT==null){ valid=false; flags.push('requested date is not valid YYYY-MM-DD for: '+label); }
+      if(r.promised&&r.promisedT==null){ valid=false; flags.push('promised-by date is not valid YYYY-MM-DD for: '+label); }
+      if(r.purchasedT!=null&&r.requestedT!=null&&r.requestedT<r.purchasedT)
+        flags.push('requested date is before the purchased date for: '+label);
+      if(r.requestedT!=null&&asOfT!=null&&r.requestedT>asOfT)
+        flags.push('requested date is in the future for: '+label+' — check the date');
+      if(!r.reason) flags.push('no reason written for: '+label);
+      if(!r.condition) flags.push('condition not written for: '+label+' — note what came back before deciding');
+      var resKnown=/^(refund|exchange|repair|credit|declined)$/.test(r.resolution);
+      if(!resKnown) flags.push('resolution not written as refund/exchange/repair/credit/declined for: '+label);
+      var stKnown=/^(open|approved|completed|declined)$/.test(r.statusRaw);
+      if(!stKnown) flags.push('status not written as open/approved/completed/declined for: '+label);
+      if(r.amountRaw&&r.amount==null){ valid=false; flags.push('amount is not a number for: '+label); }
+      if(r.amount!=null&&r.amount<0){ valid=false; flags.push('amount cannot be negative for: '+label); }
+      if((r.resolution==='refund'||r.resolution==='credit')&&r.amount==null)
+        flags.push('no amount written for the '+r.resolution+' on: '+label);
+      if(r.statusRaw==='declined'&&r.resolution!=='declined')
+        flags.push('status is declined but resolution says '+(r.resolution||'nothing')+' for: '+label+' — make them agree and tell the customer why');
+      r.daysToPromised=(r.promisedT!=null&&asOfT!=null)?
+        Math.round((r.promisedT-asOfT)/86400000):null;
+      r.daysSinceRequest=(r.requestedT!=null&&asOfT!=null)?
+        Math.round((asOfT-r.requestedT)/86400000):null;
+      if(r.statusRaw==='completed') r.status='completed';
+      else if(r.statusRaw==='declined') r.status='declined';
+      else if(r.daysToPromised!=null&&r.daysToPromised<0) r.status='overdue';
+      else if(r.promisedT==null||!stKnown||asOfT==null) r.status='unknown';
+      else if(r.daysToPromised<=windowDays) r.status='due-soon';
+      else r.status='open';
+      if(r.status==='overdue') flags.push('OVERDUE: '+label+' — promised by '+
+        r.promised+', '+(-r.daysToPromised)+' day(s) ago'+
+        (r.daysSinceRequest!=null?', waiting '+r.daysSinceRequest+' day(s) since requested':''));
+      if(r.status==='unknown') flags.push('UNKNOWN — no usable promised-by date or status to judge: '+label);
+      if(r.status==='due-soon') flags.push('DUE SOON: '+label+
+        ' — promised by '+r.promised+' ('+r.daysToPromised+' day(s))');
+    });
+    var rank={overdue:0,unknown:1,'due-soon':2,open:3,completed:4,declined:5};
+    var sorted=items.slice().sort(function(a,b){
+      return (rank[a.status]-rank[b.status])||
+        ((a.daysToPromised==null?Infinity:a.daysToPromised)-
+         (b.daysToPromised==null?Infinity:b.daysToPromised))||
+        a.item.localeCompare(b.item); });
+    function count(st){ return items.filter(function(r){return r.status===st;}).length; }
+    var overdue=count('overdue'), unknown=count('unknown'),
+        dueSoon=count('due-soon'), open=count('open'),
+        completed=count('completed'), declined=count('declined');
+    function sumAmt(list){ return Math.round(list.reduce(function(s,r){
+      return s+(r.amount||0);},0)*100)/100; }
+    var pendingAmt=sumAmt(items.filter(function(r){
+      return r.status==='overdue'||r.status==='unknown'||
+             r.status==='due-soon'||r.status==='open'; }));
+    var completedAmt=sumAmt(items.filter(function(r){return r.status==='completed';}));
+    var gate=[!!project,items.length>0,valid&&items.length>0&&asOfT!=null,
+      overdue===0&&items.length>0,unknown===0&&items.length>0];
+    var done=gate.filter(Boolean).length;
+    var score=Math.round(done/gate.length*100);
+    var ready=done===gate.length;
+    var L=[job.title+' — RETURNS, REFUNDS & EXCHANGES PLAN (your entries, built on this device)',
+      'Free to use. This does not refund, exchange, repair or',
+      'message anyone, and it is not consumer-law advice —',
+      'follow your stated policy and the law where you trade,',
+      'and keep proof of what was handed back and what was paid.','',
+      'SHOP / BUSINESS / PLACE: '+(project||'not named yet')+
+        '  ·  AS OF: '+(asOfT==null?'not valid yet':asOf)+
+        '  ·  DUE-WITHIN WINDOW: '+windowDays+' day(s)',
+      'RETURNS ON TRACK: '+(ready?'yes — nothing overdue and nothing unknown':
+        'NOT ON TRACK — clear the overdue/unknown flags below')+
+        '  ·  completeness '+score+'% ('+done+'/'+gate.length+')'+
+        '  ·  returns '+items.length+' · overdue '+overdue+
+        ' · due soon '+dueSoon+' · open '+open+
+        ' · completed '+completed+' · declined '+declined+' · unknown '+unknown,
+      'PENDING VALUE: '+money(pendingAmt)+' at your amounts'+
+        '  ·  COMPLETED VALUE: '+money(completedAmt),
+      '','RETURNS, OVERDUE FIRST'];
+    if(sorted.length) sorted.forEach(function(r){
+      L.push('  ['+r.status.toUpperCase()+'] '+(r.item||'?')+
+        (r.ref?' · ref '+r.ref:'')+
+        (r.reason?' · '+r.reason:'')+
+        (r.condition?' · condition: '+r.condition:'')+
+        (r.resolution?' · '+r.resolution:'')+
+        (r.amount!=null?' '+money(r.amount):'')+
+        (r.promised?' · promised by '+r.promised+
+          (r.daysToPromised!=null&&r.status!=='completed'&&r.status!=='declined'?
+            ' ('+(r.daysToPromised<0?(-r.daysToPromised)+' day(s) overdue':
+              r.daysToPromised+' day(s) away')+')':''):''));
+    });
+    else L.push('  (add one return per line: item | ref | purchased | requested | reason | condition | resolution | amount | status | promised-by)');
+    L.push('','Safety: '+safetyFor(job));
+    if(notes) L.push('','NOTES (yours)','  '+notes);
+    L.push('');
+    if(flags.length){ L.push('FLAGS'); flags.forEach(function(f){ L.push('  ! '+f); }); L.push(''); }
+    L.push('Next on this page: supplier order & delivery tracker,',
+      'estimate & invoice builder, problem-resolution packet.',
+      'By Anonymous of Peace.');
+    function csvCell(s){ s=String(s==null?'':s); return /[",\n]/.test(s)?'"'+s.replace(/"/g,'""')+'"':s; }
+    var csv=['item,ref,purchased,requested,reason,condition,resolution,amount,status,promised_by,computed_status']
+      .concat(sorted.map(function(r){
+        return [r.item,r.ref,r.purchased,r.requested,r.reason,r.condition,
+          r.resolution,r.amount==null?'':r.amount,r.statusRaw,r.promised,r.status]
+          .map(csvCell).join(','); }))
+      .join('\n')+'\n';
+    return { project:project, items:items, overdue:overdue,
+      dueSoon:dueSoon, open:open, completed:completed,
+      declined:declined, unknown:unknown, pendingAmt:pendingAmt,
+      completedAmt:completedAmt, score:score, ready:ready, flags:flags,
+      text:L.join('\n'), csv:csv };
+  }
   var api = { expand: expand, byId: byId, search: search, CALCS: CALCS, calc: calc, money: money,
     hashId: hashId, checklist: checklist, orgPlan: orgPlan, specSheet: specSheet, makeNeed: makeNeed,
     serviceFor: serviceFor, safetyFor: safetyFor, symptomsFor: symptomsFor, guidedFix: guidedFix,
@@ -3742,7 +3912,7 @@
     normalizeQuote: normalizeQuote, compareQuotes: compareQuotes, trackJob: trackJob,
     planAftercare: planAftercare, resolveProblem: resolveProblem,
     RESOLUTION_STAGES: RESOLUTION_STAGES, assessReadiness: assessReadiness,
-    READINESS_STATES: READINESS_STATES, planSchedule: planSchedule, planParts: planParts, measureJob: measureJob, planTools: planTools, planPermits: planPermits, planCleanup: planCleanup, planEstimate: planEstimate, planWorkLog: planWorkLog, planIntake: planIntake, planHandover: planHandover, planRiskAssessment: planRiskAssessment, planQualityInspection: planQualityInspection, planTrainingTracker: planTrainingTracker, planIncidentReport: planIncidentReport, planInventory: planInventory, planRoster: planRoster, planMaintenance: planMaintenance, planSupplierOrders: planSupplierOrders };
+    READINESS_STATES: READINESS_STATES, planSchedule: planSchedule, planParts: planParts, measureJob: measureJob, planTools: planTools, planPermits: planPermits, planCleanup: planCleanup, planEstimate: planEstimate, planWorkLog: planWorkLog, planIntake: planIntake, planHandover: planHandover, planRiskAssessment: planRiskAssessment, planQualityInspection: planQualityInspection, planTrainingTracker: planTrainingTracker, planIncidentReport: planIncidentReport, planInventory: planInventory, planRoster: planRoster, planMaintenance: planMaintenance, planSupplierOrders: planSupplierOrders, planReturns: planReturns };
   g.JobsCore = api;
   if (typeof module !== 'undefined' && module.exports) module.exports = api;
 })(typeof window !== 'undefined' ? window : globalThis);
