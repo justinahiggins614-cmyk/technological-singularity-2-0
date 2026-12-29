@@ -3555,6 +3555,180 @@
       score:score, ready:ready, flags:flags,
       text:L.join('\n'), csv:csv };
   }
+  /* Hourly 2026-12-29 12:12: supplier order & delivery tracker.
+     Inventory said what is on the shelf and parts said what to
+     buy, but nothing tracked what was ordered, when it is due,
+     and whether it actually arrived: each line supplier | item
+     | order ref | ordered YYYY-MM-DD | expected YYYY-MM-DD |
+     qty ordered | qty received | unit cost | critical yes/no,
+     judged against your as-of date and due-within window
+     (blank window = 7 days). Late and unknown orders keep the
+     orders-on-track gate closed; partial deliveries and
+     over-receipts are flagged, and outstanding quantity and
+     cost are computed at your prices. Your entries only, on
+     this device: this does not place, confirm, chase or pay
+     for any order, and it is not proof of delivery — check
+     goods against the delivery note and your order terms. */
+  function planSupplierOrders(job, input){
+    input=input||{};
+    var project=clip(input.project,160);
+    var notes=clip(input.notes,600);
+    function parseDate(v){
+      var m=/^(\d{4})-(\d{2})-(\d{2})$/.exec(String(v||'').trim());
+      if(!m) return null;
+      var t=Date.UTC(+m[1],+m[2]-1,+m[3]);
+      var d=new Date(t);
+      if(d.getUTCFullYear()!==+m[1]||d.getUTCMonth()!==+m[2]-1||d.getUTCDate()!==+m[3]) return null;
+      return t;
+    }
+    function num(v){
+      if(v==null||String(v).trim()==='') return null;
+      var n=Number(String(v).replace(/[$,]/g,''));
+      return isFinite(n)?n:null;
+    }
+    function money(n){ return '$'+n.toFixed(2); }
+    var asOf=clip(input.asOf,40), asOfT=parseDate(asOf);
+    var windowDays=num(input.dueWithin);
+    if(windowDays==null) windowDays=7;
+    var flags=[];
+    var items=String(input.items==null?'':input.items).split('\n')
+      .map(function(s){return s.trim();}).filter(function(s){return !!s;})
+      .map(function(line){
+        var p=line.split('|').map(function(s){return s.trim();});
+        var critRaw=String(p[8]||'').trim().toLowerCase();
+        return { supplier:clip(p[0]||'',120), item:clip(p[1]||'',160),
+          ref:clip(p[2]||'',80),
+          ordered:clip(p[3]||'',40), orderedT:parseDate(p[3]||''),
+          expected:clip(p[4]||'',40), expectedT:parseDate(p[4]||''),
+          qtyOrdered:num(p[5]), qtyReceived:num(p[6]),
+          unitCost:num(p[7]), costRaw:clip(p[7]||'',40),
+          critical:/^(yes|y|true|critical)$/.test(critRaw),
+          critKnown:/^(yes|y|true|critical|no|n|false)$/.test(critRaw) };
+      });
+    if(!project) flags.push('project or place not named — write what these orders are for');
+    if(asOfT==null) flags.push('as-of date is not valid YYYY-MM-DD — late deliveries cannot be judged without it');
+    if(windowDays<0) flags.push('due-within window cannot be negative');
+    if(!items.length) flags.push('no orders listed — one per line: supplier | item | order ref | ordered YYYY-MM-DD | expected YYYY-MM-DD | qty ordered | qty received | unit cost | critical yes/no');
+    var seen={}, valid=true;
+    items.forEach(function(r){
+      var label='"'+(r.item||'?')+'" from '+(r.supplier||'?');
+      if(!r.supplier){ valid=false; flags.push('supplier missing on a line'); }
+      if(!r.item){ valid=false; flags.push('item missing for: '+label); }
+      if(!r.ref) flags.push('no order ref written for: '+label+' — a ref is what you chase with');
+      var key=(r.supplier+'|'+r.item+'|'+r.ref).toLowerCase();
+      if(r.ref&&seen[key]) flags.push('duplicate supplier + item + order ref listed twice: '+label+' ('+r.ref+')');
+      seen[key]=true;
+      if(r.ordered&&r.orderedT==null){ valid=false; flags.push('ordered date is not valid YYYY-MM-DD for: '+label); }
+      if(r.expected&&r.expectedT==null){ valid=false; flags.push('expected date is not valid YYYY-MM-DD for: '+label); }
+      if(r.orderedT!=null&&asOfT!=null&&r.orderedT>asOfT) flags.push('ordered date is in the future for: '+label+' — check the date');
+      if(r.orderedT!=null&&r.expectedT!=null&&r.expectedT<r.orderedT) flags.push('expected date is before the ordered date for: '+label);
+      if(r.qtyOrdered==null) flags.push('qty ordered not written for: '+label);
+      else if(r.qtyOrdered<=0){ valid=false; flags.push('qty ordered must be more than zero for: '+label); }
+      if(r.qtyReceived==null) r.qtyReceived=0;
+      if(r.qtyReceived<0){ valid=false; flags.push('qty received cannot be negative for: '+label); }
+      if(r.qtyOrdered!=null&&r.qtyReceived>r.qtyOrdered)
+        flags.push('OVER-RECEIVED: '+label+' — received '+r.qtyReceived+' of '+r.qtyOrdered+' ordered; check the delivery note before paying for the extra');
+      if(!r.critKnown) flags.push('critical yes/no not written for: '+label);
+      if(r.costRaw&&r.unitCost==null){ valid=false; flags.push('unit cost is not a number for: '+label); }
+      if(r.unitCost!=null&&r.unitCost<0){ valid=false; flags.push('unit cost cannot be negative for: '+label); }
+      r.qtyOutstanding=(r.qtyOrdered==null)?null:Math.max(r.qtyOrdered-r.qtyReceived,0);
+      r.outstandingCost=(r.qtyOutstanding==null||r.unitCost==null)?null:
+        Math.round(r.qtyOutstanding*r.unitCost*100)/100;
+      r.daysToExpected=(r.expectedT!=null&&asOfT!=null)?
+        Math.round((r.expectedT-asOfT)/86400000):null;
+      var complete=r.qtyOrdered!=null&&r.qtyOrdered>0&&r.qtyReceived>=r.qtyOrdered;
+      if(complete) r.status='received';
+      else if(r.daysToExpected!=null&&r.daysToExpected<0) r.status='late';
+      else if(r.expectedT==null||r.qtyOrdered==null||asOfT==null) r.status='unknown';
+      else if(r.qtyReceived>0) r.status='partial';
+      else if(r.daysToExpected<=windowDays) r.status='due-soon';
+      else r.status='on-order';
+      if(r.status==='late') flags.push('LATE'+(r.critical?' (CRITICAL)':'')+': '+label+
+        ' — expected '+r.expected+', '+(-r.daysToExpected)+' day(s) ago, '+
+        r.qtyReceived+' of '+r.qtyOrdered+' received');
+      if(r.status==='unknown') flags.push('UNKNOWN — no usable expected date or quantity to judge: '+label);
+      if(r.qtyReceived>0&&!complete) flags.push('PARTIAL: '+label+' — '+
+        r.qtyReceived+' of '+r.qtyOrdered+' received, '+r.qtyOutstanding+' still outstanding');
+      if(r.status==='due-soon') flags.push('DUE SOON'+(r.critical?' (CRITICAL)':'')+': '+label+
+        ' — expected '+r.expected+' ('+r.daysToExpected+' day(s))');
+    });
+    var rank={late:0,unknown:1,partial:2,'due-soon':3,'on-order':4,received:5};
+    var sorted=items.slice().sort(function(a,b){
+      return (rank[a.status]-rank[b.status])||
+        ((a.daysToExpected==null?Infinity:a.daysToExpected)-
+         (b.daysToExpected==null?Infinity:b.daysToExpected))||
+        a.supplier.localeCompare(b.supplier)||a.item.localeCompare(b.item); });
+    function count(st){ return items.filter(function(r){return r.status===st;}).length; }
+    var late=count('late'), unknown=count('unknown'), partial=count('partial'),
+        dueSoon=count('due-soon'), onOrder=count('on-order'), received=count('received');
+    var critLate=items.filter(function(r){return r.status==='late'&&r.critical;}).length;
+    var outstandingQty=items.reduce(function(s,r){return s+(r.qtyOutstanding||0);},0);
+    var outstandingCost=Math.round(items.reduce(function(s,r){
+      return s+(r.outstandingCost||0);},0)*100)/100;
+    var totalCost=Math.round(items.reduce(function(s,r){
+      return s+((r.qtyOrdered||0)*(r.unitCost||0));},0)*100)/100;
+    var gate=[!!project,items.length>0,valid&&items.length>0&&asOfT!=null,
+      late===0&&items.length>0,unknown===0&&items.length>0];
+    var done=gate.filter(Boolean).length;
+    var score=Math.round(done/gate.length*100);
+    var ready=done===gate.length;
+    var L=[job.title+' — SUPPLIER ORDER & DELIVERY PLAN (your entries, built on this device)',
+      'Free to use. This does not place, confirm, chase or pay',
+      'for any order, and it is not proof of delivery — check',
+      'goods against the delivery note and your order terms,',
+      'and chase late orders with the supplier using the ref.','',
+      'PROJECT / PLACE: '+(project||'not named yet')+
+        '  ·  AS OF: '+(asOfT==null?'not valid yet':asOf)+
+        '  ·  DUE-WITHIN WINDOW: '+windowDays+' day(s)',
+      'ORDERS ON TRACK: '+(ready?'yes — nothing late and nothing unknown':
+        'NOT ON TRACK — clear the late/unknown flags below')+
+        '  ·  completeness '+score+'% ('+done+'/'+gate.length+')'+
+        '  ·  orders '+items.length+' · late '+late+
+        (critLate?' ('+critLate+' critical)':'')+
+        ' · partial '+partial+' · due soon '+dueSoon+
+        ' · on order '+onOrder+' · received '+received+' · unknown '+unknown,
+      'OUTSTANDING: '+outstandingQty+' unit(s), '+money(outstandingCost)+
+        ' at your prices  ·  ALL LISTED ORDERS: '+money(totalCost),
+      '','ORDERS, LATE FIRST'];
+    if(sorted.length) sorted.forEach(function(r){
+      L.push('  ['+r.status.toUpperCase()+(r.critical?' · CRITICAL':'')+'] '+
+        (r.item||'?')+' — '+(r.supplier||'?')+
+        (r.ref?' · ref '+r.ref:'')+
+        (r.ordered?' · ordered '+r.ordered:'')+
+        (r.expected?' · expected '+r.expected+
+          (r.daysToExpected!=null&&r.status!=='received'?
+            ' ('+(r.daysToExpected<0?(-r.daysToExpected)+' day(s) late':
+              r.daysToExpected+' day(s) away')+')':''):'')+
+        ' · received '+r.qtyReceived+' of '+(r.qtyOrdered==null?'?':r.qtyOrdered)+
+        (r.outstandingCost!=null&&r.qtyOutstanding>0?
+          ' · outstanding '+money(r.outstandingCost):''));
+    });
+    else L.push('  (add one order per line: supplier | item | order ref | ordered | expected | qty ordered | qty received | unit cost | critical)');
+    L.push('','Safety: '+safetyFor(job));
+    if(notes) L.push('','NOTES (yours)','  '+notes);
+    L.push('');
+    if(flags.length){ L.push('FLAGS'); flags.forEach(function(f){ L.push('  ! '+f); }); L.push(''); }
+    L.push('Next on this page: inventory & reorder planner,',
+      'parts & materials planner, maintenance due planner.',
+      'By Anonymous of Peace.');
+    function csvCell(s){ s=String(s==null?'':s); return /[",\n]/.test(s)?'"'+s.replace(/"/g,'""')+'"':s; }
+    var csv=['supplier,item,order_ref,ordered,expected,qty_ordered,qty_received,qty_outstanding,unit_cost,outstanding_cost,critical,status']
+      .concat(sorted.map(function(r){
+        return [r.supplier,r.item,r.ref,r.ordered,r.expected,
+          r.qtyOrdered==null?'':r.qtyOrdered,r.qtyReceived,
+          r.qtyOutstanding==null?'':r.qtyOutstanding,
+          r.unitCost==null?'':r.unitCost,
+          r.outstandingCost==null?'':r.outstandingCost,
+          r.critical?'yes':'no',r.status]
+          .map(csvCell).join(','); }))
+      .join('\n')+'\n';
+    return { project:project, items:items, late:late, critLate:critLate,
+      partial:partial, dueSoon:dueSoon, onOrder:onOrder, received:received,
+      unknown:unknown, outstandingQty:outstandingQty,
+      outstandingCost:outstandingCost, totalCost:totalCost,
+      score:score, ready:ready, flags:flags,
+      text:L.join('\n'), csv:csv };
+  }
   var api = { expand: expand, byId: byId, search: search, CALCS: CALCS, calc: calc, money: money,
     hashId: hashId, checklist: checklist, orgPlan: orgPlan, specSheet: specSheet, makeNeed: makeNeed,
     serviceFor: serviceFor, safetyFor: safetyFor, symptomsFor: symptomsFor, guidedFix: guidedFix,
@@ -3568,7 +3742,7 @@
     normalizeQuote: normalizeQuote, compareQuotes: compareQuotes, trackJob: trackJob,
     planAftercare: planAftercare, resolveProblem: resolveProblem,
     RESOLUTION_STAGES: RESOLUTION_STAGES, assessReadiness: assessReadiness,
-    READINESS_STATES: READINESS_STATES, planSchedule: planSchedule, planParts: planParts, measureJob: measureJob, planTools: planTools, planPermits: planPermits, planCleanup: planCleanup, planEstimate: planEstimate, planWorkLog: planWorkLog, planIntake: planIntake, planHandover: planHandover, planRiskAssessment: planRiskAssessment, planQualityInspection: planQualityInspection, planTrainingTracker: planTrainingTracker, planIncidentReport: planIncidentReport, planInventory: planInventory, planRoster: planRoster, planMaintenance: planMaintenance };
+    READINESS_STATES: READINESS_STATES, planSchedule: planSchedule, planParts: planParts, measureJob: measureJob, planTools: planTools, planPermits: planPermits, planCleanup: planCleanup, planEstimate: planEstimate, planWorkLog: planWorkLog, planIntake: planIntake, planHandover: planHandover, planRiskAssessment: planRiskAssessment, planQualityInspection: planQualityInspection, planTrainingTracker: planTrainingTracker, planIncidentReport: planIncidentReport, planInventory: planInventory, planRoster: planRoster, planMaintenance: planMaintenance, planSupplierOrders: planSupplierOrders };
   g.JobsCore = api;
   if (typeof module !== 'undefined' && module.exports) module.exports = api;
 })(typeof window !== 'undefined' ? window : globalThis);

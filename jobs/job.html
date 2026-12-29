@@ -424,6 +424,18 @@ job.tasks.map(function(t){return '<li>'+esc(t)+'</li>';}).join('')+'</ul>'+
 '<button id="rosCsv" class="alt" type="button" disabled>Download roster (.csv)</button>'+
 '<button id="rosCopy" class="alt" type="button" disabled>Copy plan</button></p>'+
 '<pre id="rosOut" hidden aria-live="polite"></pre></section>'+
+'<section class="card" aria-label="Supplier order and delivery tracker"><h2>Supplier orders &amp; deliveries — what is late, partial or still owed</h2>'+
+'<p class="muted">Give: the project or place, an as-of date, your due-within window in days (blank = 7), and each order as supplier | item | order ref | ordered YYYY-MM-DD | expected YYYY-MM-DD | qty ordered | qty received | unit cost | critical yes/no. Get: late first, then unknown, partial, due-soon, on-order and received, critical late called out, partial and over-received flags, outstanding quantity and cost at your prices, an orders-on-track gate that stays closed while anything is late or unknown, and an orders CSV. Your entries only, on this device; this does not place, confirm, chase or pay for any order and is not proof of delivery — check goods against the delivery note and your order terms, and chase late orders with the supplier using the ref.</p>'+
+'<label>Project / place<input id="ordProject" placeholder="Job, shop, clinic, site these orders are for"></label>'+
+'<label>As-of date<input id="ordAsOf" placeholder="YYYY-MM-DD"></label>'+
+'<label>Due-within window, days (blank = 7)<input id="ordWindow" placeholder="e.g. 7"></label>'+
+'<label>Orders, one per line<textarea id="ordItems" rows="5" placeholder="Supply Co | 15mm copper pipe 3m | PO-1042 | 2026-12-20 | 2026-12-30 | 20 | 0 | 8.50 | yes"></textarea></label>'+
+'<label>Notes<textarea id="ordNotes" rows="2" placeholder="Who confirmed it, delivery address, chase history"></textarea></label>'+
+'<p><button id="ordBtn" type="button">Build order tracker</button>'+
+'<button id="ordDownload" class="alt" type="button" disabled>Download plan (.txt)</button>'+
+'<button id="ordCsv" class="alt" type="button" disabled>Download orders (.csv)</button>'+
+'<button id="ordCopy" class="alt" type="button" disabled>Copy plan</button></p>'+
+'<pre id="ordOut" hidden aria-live="polite"></pre></section>'+
 '<section class="card" aria-label="Maintenance and inspection due planner"><h2>Maintenance &amp; inspection due — what service is overdue</h2>'+
 '<p class="muted">Give: the place or fleet, an as-of date, your due-within window in days (blank = 30), and each item as asset | task | last done YYYY-MM-DD | every days | last meter | every meter units | current meter | critical yes/no | estimated cost (leave meter fields blank for date-only items; meter can be miles, hours or cycles). Get: due date and due meter, whichever comes first, overdue first then unknown, due-soon and ok, critical overdue called out, estimated cost of overdue + due-soon work at your prices, a maintenance-current gate that stays closed while anything is overdue or unknown, and an items CSV. Your entries only, on this device; intervals are the ones you typed from your manual or records, not a manufacturer, warranty, inspection or compliance determination — follow the official manual and rules for each asset and take unsafe equipment out of use. Nothing is booked, ordered or filed.</p>'+
 '<label>Place / fleet<input id="mntPlace" placeholder="Shop, home, clinic, site, vehicles"></label>'+
@@ -878,6 +890,18 @@ document.getElementById('rosBtn').onclick=function(){
 document.getElementById('rosDownload').onclick=function(){if(lastRos)download(job.id+'-roster-plan.txt',lastRos.text);};
 document.getElementById('rosCsv').onclick=function(){if(lastRos)download(job.id+'-roster.csv',lastRos.csv);};
 document.getElementById('rosCopy').onclick=function(){if(lastRos)copyText(lastRos.text);};
+var lastOrd=null;
+document.getElementById('ordBtn').onclick=function(){
+ function v(id){return document.getElementById(id).value;}
+ lastOrd=C.planSupplierOrders(job,{ project:v('ordProject'), asOf:v('ordAsOf'),
+  dueWithin:v('ordWindow'), items:v('ordItems'), notes:v('ordNotes') });
+ var o=document.getElementById('ordOut');o.hidden=false;o.textContent=lastOrd.text;
+ document.getElementById('ordDownload').disabled=false;
+ document.getElementById('ordCsv').disabled=false;
+ document.getElementById('ordCopy').disabled=false;};
+document.getElementById('ordDownload').onclick=function(){if(lastOrd)download(job.id+'-supplier-orders.txt',lastOrd.text);};
+document.getElementById('ordCsv').onclick=function(){if(lastOrd)download(job.id+'-supplier-orders.csv',lastOrd.csv);};
+document.getElementById('ordCopy').onclick=function(){if(lastOrd)copyText(lastOrd.text);};
 var lastMnt=null;
 document.getElementById('mntBtn').onclick=function(){
  function v(id){return document.getElementById(id).value;}
