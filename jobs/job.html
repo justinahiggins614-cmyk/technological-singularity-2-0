@@ -411,6 +411,19 @@ job.tasks.map(function(t){return '<li>'+esc(t)+'</li>';}).join('')+'</ul>'+
 '<button id="invCsv" class="alt" type="button" disabled>Download items (.csv)</button>'+
 '<button id="invCopy" class="alt" type="button" disabled>Copy plan</button></p>'+
 '<pre id="invOut" hidden aria-live="polite"></pre></section>'+
+'<section class="card" aria-label="Crew roster and shift coverage planner"><h2>Crew roster &amp; shift coverage — who works which shift</h2>'+
+'<p class="muted">Give: the team or place, the required headcount per shift slot, your optional max hours per person and minimum rest between shifts, and each shift as person | date YYYY-MM-DD | shift | start HH:MM | end HH:MM | role (write OPEN for an unfilled slot; an end before the start rolls overnight). Get: coverage per date-and-shift slot, open and understaffed slots, double-booked overlaps, short-rest and over-your-max flags, hours per person, a roster-ready gate that stays closed until every slot is covered with nobody double-booked, and a roster CSV. Your entries only, on this device; nobody is booked or notified and this is not payroll or labor-law advice — confirm with the people named and check official rules and any contract that applies.</p>'+
+'<label>Team / place<input id="rosPlace" placeholder="Crew, shop, clinic, site"></label>'+
+'<label>Required headcount per slot<input id="rosRequired" placeholder="e.g. 2"></label>'+
+'<label>Your max hours per person (optional)<input id="rosMax" placeholder="e.g. 40"></label>'+
+'<label>Your minimum rest hours between shifts (optional)<input id="rosRest" placeholder="e.g. 8"></label>'+
+'<label>Shifts, one per line<textarea id="rosShifts" rows="5" placeholder="Alex | 2026-12-30 | day | 08:00 | 16:00 | lead"></textarea></label>'+
+'<label>Notes<textarea id="rosNotes" rows="2" placeholder="Swap rules, on-call, who confirms"></textarea></label>'+
+'<p><button id="rosBtn" type="button">Build roster plan</button>'+
+'<button id="rosDownload" class="alt" type="button" disabled>Download plan (.txt)</button>'+
+'<button id="rosCsv" class="alt" type="button" disabled>Download roster (.csv)</button>'+
+'<button id="rosCopy" class="alt" type="button" disabled>Copy plan</button></p>'+
+'<pre id="rosOut" hidden aria-live="polite"></pre></section>'+
 '<section class="card"><h2>'+esc(calc.label)+'</h2><p class="muted">Real math, your numbers. Nothing is sent anywhere.</p>'+
 '<div class="calcgrid">'+calc.fields.map(function(f){return '<label>'+esc(f[1])+'<input data-k="'+f[0]+'" type="number" step="any" value="'+f[2]+'"></label>';}).join('')+'</div>'+
 '<p><button id="calcBtn" type="button">Calculate</button></p><div id="calcOut" aria-live="polite"></div></section>'+
@@ -840,6 +853,19 @@ document.getElementById('invBtn').onclick=function(){
 document.getElementById('invDownload').onclick=function(){if(lastInv)download(job.id+'-inventory-plan.txt',lastInv.text);};
 document.getElementById('invCsv').onclick=function(){if(lastInv)download(job.id+'-inventory-items.csv',lastInv.csv);};
 document.getElementById('invCopy').onclick=function(){if(lastInv)copyText(lastInv.text);};
+var lastRos=null;
+document.getElementById('rosBtn').onclick=function(){
+ function v(id){return document.getElementById(id).value;}
+ lastRos=C.planRoster(job,{ place:v('rosPlace'), required:v('rosRequired'),
+  maxHours:v('rosMax'), minRest:v('rosRest'),
+  shifts:v('rosShifts'), notes:v('rosNotes') });
+ var o=document.getElementById('rosOut');o.hidden=false;o.textContent=lastRos.text;
+ document.getElementById('rosDownload').disabled=false;
+ document.getElementById('rosCsv').disabled=false;
+ document.getElementById('rosCopy').disabled=false;};
+document.getElementById('rosDownload').onclick=function(){if(lastRos)download(job.id+'-roster-plan.txt',lastRos.text);};
+document.getElementById('rosCsv').onclick=function(){if(lastRos)download(job.id+'-roster.csv',lastRos.csv);};
+document.getElementById('rosCopy').onclick=function(){if(lastRos)copyText(lastRos.text);};
 var lastSet=null;
 document.getElementById('setBtn').onclick=function(){lastSet=C.completeSet(D,job);
  var o=document.getElementById('setOut');o.hidden=false;o.textContent=lastSet.text;

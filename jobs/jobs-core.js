@@ -3204,6 +3204,187 @@
       reorderCost:Math.round(reorderCost*100)/100, orderUnits:orderUnits,
       score:score, stocked:stocked, flags:flags, text:L.join('\n'), csv:csv };
   }
+  /* Hourly 2026-12-29 10:12: crew roster & shift coverage planner.
+     Training said who is qualified and the schedule planner dated
+     the job, but nothing assigned people to shifts: each line
+     person | date | shift | start HH:MM | end HH:MM | role, with
+     a required headcount per date+shift slot, an optional max
+     hours per person for the period and an optional minimum rest
+     between shifts, both set by you. Overnight shifts (end before
+     start) roll to the next day. Open slots, understaffed slots,
+     double-booked overlaps, short rest and over-max hours keep
+     the roster-ready gate closed. Your entries only, on this
+     device: not payroll, not labor-law advice, nobody is booked
+     or notified — confirm with the people named and check
+     official rules and any contract that applies. */
+  function planRoster(job, input){
+    input=input||{};
+    var place=clip(input.place,160);
+    var notes=clip(input.notes,600);
+    function parseDate(v){
+      var m=/^(\d{4})-(\d{2})-(\d{2})$/.exec(String(v||'').trim());
+      if(!m) return null;
+      var t=Date.UTC(+m[1],+m[2]-1,+m[3]);
+      var d=new Date(t);
+      if(d.getUTCFullYear()!==+m[1]||d.getUTCMonth()!==+m[2]-1||d.getUTCDate()!==+m[3]) return null;
+      return t;
+    }
+    function parseTime(v){
+      var m=/^(\d{1,2}):(\d{2})$/.exec(String(v||'').trim());
+      if(!m) return null;
+      var h=+m[1], mi=+m[2];
+      if(h>23||mi>59) return null;
+      return h*60+mi;
+    }
+    function num(v){
+      if(v==null||String(v).trim()==='') return null;
+      var n=Number(String(v).replace(/[$,]/g,''));
+      return isFinite(n)?n:null;
+    }
+    var required=num(input.required);
+    var maxHours=num(input.maxHours);
+    var minRest=num(input.minRest);
+    var flags=[];
+    var shifts=String(input.shifts==null?'':input.shifts).split('\n')
+      .map(function(s){return s.trim();}).filter(function(s){return !!s;})
+      .map(function(line){
+        var p=line.split('|').map(function(s){return s.trim();});
+        var person=clip(p[0]||'',120);
+        var open=(!person||/^(open|unassigned|tbd|vacant)$/i.test(person));
+        var date=clip(p[1]||'',40), dateT=parseDate(date);
+        var shift=clip(p[2]||'',80);
+        var start=clip(p[3]||'',20), end=clip(p[4]||'',20);
+        var startMin=parseTime(start), endMin=parseTime(end);
+        var durMin=null, overnight=false;
+        if(startMin!=null&&endMin!=null&&endMin!==startMin){
+          durMin=endMin-startMin;
+          if(durMin<0){ durMin+=1440; overnight=true; }
+        }
+        var startAbs=(dateT!=null&&startMin!=null)?dateT+startMin*60000:null;
+        var endAbs=(startAbs!=null&&durMin!=null)?startAbs+durMin*60000:null;
+        return { person:open?'OPEN':person, open:open, date:date, dateT:dateT,
+          shift:shift, start:start, end:end, startMin:startMin, endMin:endMin,
+          durMin:durMin, hours:durMin==null?null:Math.round(durMin/60*100)/100,
+          overnight:overnight, startAbs:startAbs, endAbs:endAbs,
+          role:clip(p[5]||'',120) };
+      });
+    if(!place) flags.push('team or place not named — write whose roster this is (crew, shop, clinic, site)');
+    if(required==null) flags.push('required headcount per shift slot not written — coverage cannot be judged without it');
+    else if(required<1||Math.floor(required)!==required) flags.push('required headcount must be a whole number of 1 or more');
+    if(maxHours!=null&&maxHours<=0) flags.push('max hours per person must be more than zero, or leave it blank');
+    if(minRest!=null&&minRest<0) flags.push('minimum rest hours cannot be negative, or leave it blank');
+    if(!shifts.length) flags.push('no shifts listed — one per line: person | date YYYY-MM-DD | shift | start HH:MM | end HH:MM | role (write OPEN for an unfilled slot)');
+    var slots={}, slotOrder=[], people={}, seenAssign={};
+    var valid=true;
+    shifts.forEach(function(r){
+      var label='"'+r.person+'" '+(r.date||'?')+' '+(r.shift||'?');
+      if(r.open) flags.push('OPEN slot not filled: '+(r.date||'?')+' '+(r.shift||'?')+' '+(r.start||'?')+'-'+(r.end||'?'));
+      if(r.dateT==null){ valid=false; flags.push('date is not valid YYYY-MM-DD for: '+label); }
+      if(!r.shift){ valid=false; flags.push('shift name missing for: '+label); }
+      if(r.startMin==null){ valid=false; flags.push('start time is not valid HH:MM (00:00-23:59) for: '+label); }
+      if(r.endMin==null){ valid=false; flags.push('end time is not valid HH:MM (00:00-23:59) for: '+label); }
+      if(r.startMin!=null&&r.endMin!=null&&r.durMin==null){ valid=false;
+        flags.push('start and end are the same time for: '+label+' — a zero-length or 24-hour shift cannot be told apart; split it or fix the times'); }
+      if(r.hours!=null&&r.hours>16) flags.push('very long shift ('+r.hours+' h) for: '+label+' — check it is right and safe');
+      if(!r.role) flags.push('role not written for: '+label);
+      var key=(r.date+'|'+r.shift).toLowerCase();
+      if(!slots[key]){ slots[key]={date:r.date,shift:r.shift,assigned:0,open:0}; slotOrder.push(key); }
+      if(r.open) slots[key].open++; else slots[key].assigned++;
+      if(!r.open){
+        var pk=r.person.toLowerCase();
+        if(!people[pk]) people[pk]={name:r.person,hours:0,count:0,list:[]};
+        people[pk].count++; people[pk].list.push(r);
+        if(r.hours!=null) people[pk].hours+=r.hours;
+        var ak=pk+'|'+key;
+        if(seenAssign[ak]) flags.push('same person assigned twice to the same slot: '+label);
+        seenAssign[ak]=true;
+      }
+    });
+    var understaffed=[];
+    slotOrder.forEach(function(k){
+      var s=slots[k];
+      if(required!=null&&required>=1&&s.assigned<required){
+        understaffed.push(s);
+        flags.push('UNDERSTAFFED '+s.date+' '+s.shift+': '+s.assigned+' assigned, '+required+' required — '+(required-s.assigned)+' more needed');
+      }
+    });
+    var overlaps=0, shortRest=0, overMax=[];
+    Object.keys(people).forEach(function(pk){
+      var person=people[pk];
+      person.hours=Math.round(person.hours*100)/100;
+      var list=person.list.filter(function(r){return r.startAbs!=null&&r.endAbs!=null;})
+        .sort(function(a,b){return a.startAbs-b.startAbs;});
+      for(var i=1;i<list.length;i++){
+        var prev=list[i-1], cur=list[i];
+        if(cur.startAbs<prev.endAbs){ overlaps++;
+          flags.push('DOUBLE-BOOKED "'+person.name+'": '+cur.date+' '+cur.shift+' starts before the '+prev.date+' '+prev.shift+' shift ends'); }
+        else if(minRest!=null&&minRest>0){
+          var gap=Math.round((cur.startAbs-prev.endAbs)/360000)/10;
+          if(gap<minRest){ shortRest++;
+            flags.push('SHORT REST "'+person.name+'": only '+gap+' h between '+prev.date+' '+prev.shift+' and '+cur.date+' '+cur.shift+' (your minimum is '+minRest+' h)'); }
+        }
+      }
+      if(maxHours!=null&&maxHours>0&&person.hours>maxHours){ overMax.push(person);
+        flags.push('OVER YOUR MAX "'+person.name+'": '+person.hours+' h rostered, your max is '+maxHours+' h'); }
+    });
+    var openCount=shifts.filter(function(r){return r.open;}).length;
+    var peopleList=Object.keys(people).map(function(k){return people[k];})
+      .sort(function(a,b){return b.hours-a.hours;});
+    var totalHours=Math.round(peopleList.reduce(function(s,p){return s+p.hours;},0)*100)/100;
+    var coverageOk=required!=null&&required>=1&&slotOrder.length>0&&understaffed.length===0;
+    var gate=[!!place,shifts.length>0,valid&&shifts.length>0,coverageOk,
+      openCount===0&&shifts.length>0,
+      overlaps===0&&shortRest===0&&overMax.length===0&&shifts.length>0];
+    var done=gate.filter(Boolean).length;
+    var score=Math.round(done/gate.length*100);
+    var ready=done===gate.length;
+    var sorted=shifts.slice().sort(function(a,b){
+      return ((a.startAbs==null?Infinity:a.startAbs)-(b.startAbs==null?Infinity:b.startAbs))||
+        a.shift.localeCompare(b.shift)||a.person.localeCompare(b.person); });
+    var L=[job.title+' — CREW ROSTER & SHIFT COVERAGE PLAN (your entries, built on this device)',
+      'Free to use. No fake employees — every name here is one you',
+      'typed. Your entries only; nobody is booked or notified and',
+      'this is not payroll or labor-law advice. Confirm with the',
+      'people named and check official rules and any contract.','',
+      'TEAM / PLACE: '+(place||'not named yet')+
+        '  ·  REQUIRED PER SLOT: '+(required==null?'not written yet':required)+
+        (maxHours!=null?'  ·  YOUR MAX HOURS/PERSON: '+maxHours:'')+
+        (minRest!=null?'  ·  YOUR MIN REST: '+minRest+' h':''),
+      'ROSTER READY: '+(ready?'yes — every slot covered, nobody double-booked, rest and hours inside your limits':
+        'NOT READY — clear the open/understaffed/overlap/rest/hours flags below')+
+        '  ·  roster completeness '+score+'% ('+done+'/'+gate.length+')'+
+        '  ·  shifts '+shifts.length+' · slots '+slotOrder.length+
+        ' · people '+peopleList.length+' · open '+openCount+
+        ' · understaffed slots '+understaffed.length+' · total rostered '+totalHours+' h',
+      '','SHIFTS, EARLIEST FIRST'];
+    if(sorted.length) sorted.forEach(function(r){
+      L.push('  '+(r.date||'?')+' '+(r.shift||'?')+' '+(r.start||'?')+'-'+(r.end||'?')+
+        (r.overnight?' (overnight)':'')+' — '+r.person+
+        (r.role?' · '+r.role:'')+(r.hours!=null?' · '+r.hours+' h':''));
+    });
+    else L.push('  (add one shift per line: person | date | shift | start | end | role)');
+    if(peopleList.length){ L.push('','HOURS PER PERSON');
+      peopleList.forEach(function(p){ L.push('  '+p.name+': '+p.hours+' h across '+p.count+' shift(s)'); }); }
+    L.push('','Safety: '+safetyFor(job));
+    if(notes) L.push('','NOTES (yours)','  '+notes);
+    L.push('');
+    if(flags.length){ L.push('FLAGS'); flags.forEach(function(f){ L.push('  ! '+f); }); L.push(''); }
+    L.push('Next on this page: training & certification tracker,',
+      'schedule planner, saved cases. By Anonymous of Peace.');
+    function csvCell(s){ s=String(s==null?'':s); return /[",\n]/.test(s)?'"'+s.replace(/"/g,'""')+'"':s; }
+    var csv=['person,date,shift,start,end,hours,role,status']
+      .concat(sorted.map(function(r){
+        return [r.person,r.date,r.shift,r.start,r.end,
+          r.hours==null?'':r.hours,r.role,r.open?'open':'assigned']
+          .map(csvCell).join(','); }))
+      .join('\n')+'\n';
+    return { place:place, shifts:shifts, slots:slotOrder.length,
+      people:peopleList.length, open:openCount,
+      understaffed:understaffed.length, overlaps:overlaps,
+      shortRest:shortRest, overMax:overMax.length,
+      totalHours:totalHours, score:score, ready:ready,
+      flags:flags, text:L.join('\n'), csv:csv };
+  }
   var api = { expand: expand, byId: byId, search: search, CALCS: CALCS, calc: calc, money: money,
     hashId: hashId, checklist: checklist, orgPlan: orgPlan, specSheet: specSheet, makeNeed: makeNeed,
     serviceFor: serviceFor, safetyFor: safetyFor, symptomsFor: symptomsFor, guidedFix: guidedFix,
@@ -3217,7 +3398,7 @@
     normalizeQuote: normalizeQuote, compareQuotes: compareQuotes, trackJob: trackJob,
     planAftercare: planAftercare, resolveProblem: resolveProblem,
     RESOLUTION_STAGES: RESOLUTION_STAGES, assessReadiness: assessReadiness,
-    READINESS_STATES: READINESS_STATES, planSchedule: planSchedule, planParts: planParts, measureJob: measureJob, planTools: planTools, planPermits: planPermits, planCleanup: planCleanup, planEstimate: planEstimate, planWorkLog: planWorkLog, planIntake: planIntake, planHandover: planHandover, planRiskAssessment: planRiskAssessment, planQualityInspection: planQualityInspection, planTrainingTracker: planTrainingTracker, planIncidentReport: planIncidentReport, planInventory: planInventory };
+    READINESS_STATES: READINESS_STATES, planSchedule: planSchedule, planParts: planParts, measureJob: measureJob, planTools: planTools, planPermits: planPermits, planCleanup: planCleanup, planEstimate: planEstimate, planWorkLog: planWorkLog, planIntake: planIntake, planHandover: planHandover, planRiskAssessment: planRiskAssessment, planQualityInspection: planQualityInspection, planTrainingTracker: planTrainingTracker, planIncidentReport: planIncidentReport, planInventory: planInventory, planRoster: planRoster };
   g.JobsCore = api;
   if (typeof module !== 'undefined' && module.exports) module.exports = api;
 })(typeof window !== 'undefined' ? window : globalThis);
