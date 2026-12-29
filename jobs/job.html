@@ -376,6 +376,30 @@ job.tasks.map(function(t){return '<li>'+esc(t)+'</li>';}).join('')+'</ul>'+
 '<button id="trCsv" class="alt" type="button" disabled>Download records (.csv)</button>'+
 '<button id="trCopy" class="alt" type="button" disabled>Copy tracker</button></p>'+
 '<pre id="trOut" hidden aria-live="polite"></pre></section>'+
+'<section class="card" aria-label="Incident and near-miss report packet"><h2>Incident &amp; near-miss report packet — what happened, what changes</h2>'+
+'<p class="muted">Give: a factual title, kind (near-miss/injury/illness/property-damage/environmental/security/other), date and time, location, what happened in order, people and witnesses, immediate action, harm or damage observed, evidence by name, contributing factors, who it was reported to, and corrective actions as action | owner | due YYYY-MM-DD | open/in-progress/done | verified by. Get: packet completeness, open/in-progress/done/overdue counts with overdue first, a report-ready gate, flags, and a corrective-actions CSV. If anyone is hurt or danger is ongoing, get emergency/medical help first. Your entries only, on this device; this is not an official incident report and not medical or legal advice, nothing is filed or sent — verify reporting duties and deadlines with your employer, insurer, and the authority having jurisdiction, officially. Facts, not blame or diagnosis.</p>'+
+'<label>Incident title<input id="irTitle" placeholder="Short factual title"></label>'+
+'<label>Kind<input id="irKind" placeholder="near-miss / injury / illness / property-damage / environmental / security / other"></label>'+
+'<label>Date<input id="irDate" placeholder="e.g. 2026-12-29"></label>'+
+'<label>Time (24-hour)<input id="irTime" placeholder="e.g. 14:30"></label>'+
+'<label>As-of date for overdue check<input id="irAsOf" placeholder="e.g. 2026-12-29"></label>'+
+'<label>Location<input id="irLoc" placeholder="Where exactly it happened"></label>'+
+'<label>Reported by<input id="irBy" placeholder="Who is writing this packet"></label>'+
+'<label>What happened<textarea id="irDesc" rows="4" placeholder="Facts in order — no blame, no diagnosis"></textarea></label>'+
+'<label>People involved<input id="irPeople" placeholder="Names/roles, or none"></label>'+
+'<label>Witnesses<input id="irWitnesses" placeholder="Names/roles, or none"></label>'+
+'<label>Immediate action taken<textarea id="irImmediate" rows="2" placeholder="What was done first to make it safe"></textarea></label>'+
+'<label>Harm or damage observed<input id="irHarm" placeholder="What you observed — no diagnosis"></label>'+
+'<label>Evidence by name<input id="irEvidence" placeholder="Photo/video/file names, or none taken — files stay on your device"></label>'+
+'<label>Contributing factors observed<textarea id="irFactors" rows="2" placeholder="Conditions, equipment, procedure, training gaps"></textarea></label>'+
+'<label>Reported to<input id="irReportedTo" placeholder="Employer, insurer, authority — who and when"></label>'+
+'<label>Corrective actions, one per line<textarea id="irActions" rows="4" placeholder="Replace damaged guard | Sam | 2027-01-05 | open | "></textarea></label>'+
+'<label>Notes<textarea id="irNotes" rows="2" placeholder="Follow-ups, claim or case numbers you were given"></textarea></label>'+
+'<p><button id="irBtn" type="button">Build report packet</button>'+
+'<button id="irDownload" class="alt" type="button" disabled>Download packet (.txt)</button>'+
+'<button id="irCsv" class="alt" type="button" disabled>Download actions (.csv)</button>'+
+'<button id="irCopy" class="alt" type="button" disabled>Copy packet</button></p>'+
+'<pre id="irOut" hidden aria-live="polite"></pre></section>'+
 '<section class="card"><h2>'+esc(calc.label)+'</h2><p class="muted">Real math, your numbers. Nothing is sent anywhere.</p>'+
 '<div class="calcgrid">'+calc.fields.map(function(f){return '<label>'+esc(f[1])+'<input data-k="'+f[0]+'" type="number" step="any" value="'+f[2]+'"></label>';}).join('')+'</div>'+
 '<p><button id="calcBtn" type="button">Calculate</button></p><div id="calcOut" aria-live="polite"></div></section>'+
@@ -776,6 +800,23 @@ document.getElementById('trBtn').onclick=function(){
 document.getElementById('trDownload').onclick=function(){if(lastTr)download(job.id+'-training-tracker.txt',lastTr.text);};
 document.getElementById('trCsv').onclick=function(){if(lastTr)download(job.id+'-training-records.csv',lastTr.csv);};
 document.getElementById('trCopy').onclick=function(){if(lastTr)copyText(lastTr.text);};
+var lastIr=null;
+document.getElementById('irBtn').onclick=function(){
+ function v(id){return document.getElementById(id).value;}
+ lastIr=C.planIncidentReport(job,{ title:v('irTitle'), kind:v('irKind'),
+  date:v('irDate'), time:v('irTime'), asOf:v('irAsOf'), location:v('irLoc'),
+  reportedBy:v('irBy'), description:v('irDesc'), people:v('irPeople'),
+  witnesses:v('irWitnesses'), immediateAction:v('irImmediate'),
+  harmOrDamage:v('irHarm'), evidence:v('irEvidence'),
+  contributingFactors:v('irFactors'), reportedTo:v('irReportedTo'),
+  correctiveActions:v('irActions'), notes:v('irNotes') });
+ var o=document.getElementById('irOut');o.hidden=false;o.textContent=lastIr.text;
+ document.getElementById('irDownload').disabled=false;
+ document.getElementById('irCsv').disabled=false;
+ document.getElementById('irCopy').disabled=false;};
+document.getElementById('irDownload').onclick=function(){if(lastIr)download(job.id+'-incident-report.txt',lastIr.text);};
+document.getElementById('irCsv').onclick=function(){if(lastIr)download(job.id+'-corrective-actions.csv',lastIr.csv);};
+document.getElementById('irCopy').onclick=function(){if(lastIr)copyText(lastIr.text);};
 var lastSet=null;
 document.getElementById('setBtn').onclick=function(){lastSet=C.completeSet(D,job);
  var o=document.getElementById('setOut');o.hidden=false;o.textContent=lastSet.text;

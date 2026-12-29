@@ -2894,6 +2894,164 @@
       requiredExpired:requiredExpired, score:score, ready:ready,
       flags:flags, text:L.join('\n'), csv:csv };
   }
+
+  /* Hourly 2026-12-29 07:12: incident & near-miss report packet.
+     Risk assessed hazards before work and training tracked who
+     is current, but nothing recorded what actually happened when
+     something went wrong or nearly did: facts, people, witnesses,
+     immediate action, evidence list, contributing factors, who it
+     was reported to, and corrective actions (action | owner |
+     due | open/in-progress/done | verified by) judged against an
+     as-of date, overdue first. Your entries only, on this device:
+     NOT an official incident report and not medical or legal
+     advice; nothing is filed or sent. Emergency help first if
+     anyone is hurt or danger is ongoing; verify reporting duties
+     and deadlines with your employer, insurer, and the authority
+     having jurisdiction, officially. Facts, not blame/diagnosis. */
+  function planIncidentReport(job, input){
+    input=input||{};
+    var title=clip(input.title,200);
+    var kindRaw=String(input.kind||'').trim().toLowerCase().replace(/[\s_]+/g,'-');
+    var KINDS=['near-miss','injury','illness','property-damage','environmental','security','other'];
+    var kind=KINDS.indexOf(kindRaw)>=0?kindRaw:'';
+    var date=clip(input.date,40), time=clip(input.time,20);
+    var asOf=clip(input.asOf,40)||date;
+    var location=clip(input.location,200);
+    var reportedBy=clip(input.reportedBy,120);
+    var description=clip(input.description,1200);
+    var people=clip(input.people,400);
+    var witnesses=clip(input.witnesses,400);
+    var immediate=clip(input.immediateAction,800);
+    var harm=clip(input.harmOrDamage,600);
+    var evidence=clip(input.evidence,600);
+    var factors=clip(input.contributingFactors,800);
+    var reportedTo=clip(input.reportedTo,300);
+    var notes=clip(input.notes,600);
+    function parseDate(v){
+      var m=/^(\d{4})-(\d{2})-(\d{2})$/.exec(String(v||'').trim());
+      if(!m) return null;
+      var t=Date.UTC(+m[1],+m[2]-1,+m[3]);
+      var d=new Date(t);
+      if(d.getUTCFullYear()!==+m[1]||d.getUTCMonth()!==+m[2]-1||d.getUTCDate()!==+m[3]) return null;
+      return t;
+    }
+    var dateT=parseDate(date), asOfT=parseDate(asOf);
+    var flags=[];
+    var seen={};
+    var STATUSES=['open','in-progress','done'];
+    var actions=String(input.correctiveActions==null?'':input.correctiveActions).split('\n')
+      .map(function(x){return x.trim();}).filter(function(x){return !!x;})
+      .map(function(line){
+        var p=line.split('|').map(function(x){return x.trim();});
+        var due=clip(p[2]||'',40), dueT=parseDate(due);
+        var statusRaw=String(p[3]||'').toLowerCase().replace(/[\s_]+/g,'-');
+        var status=STATUSES.indexOf(statusRaw)>=0?statusRaw:'';
+        var overdue=!!(status&&status!=='done'&&dueT!=null&&asOfT!=null&&dueT<asOfT);
+        var daysOver=overdue?Math.round((asOfT-dueT)/86400000):0;
+        return { name:clip(p[0]||line,300), owner:clip(p[1]||'',120),
+          due:due, dueT:dueT, status:status, statusRaw:statusRaw,
+          verifiedBy:clip(p[4]||'',120), overdue:overdue, daysOver:daysOver };
+      });
+    if(!title) flags.push('incident not titled — write a short factual title');
+    if(!kind) flags.push('kind must be near-miss, injury, illness, property-damage, environmental, security, or other');
+    if(!date) flags.push('no incident date written (YYYY-MM-DD)');
+    else if(dateT==null) flags.push('incident date is not a valid YYYY-MM-DD date: "'+date+'"');
+    if(time&&!/^([01]\d|2[0-3]):[0-5]\d$/.test(time))
+      flags.push('time should be 24-hour HH:MM, got: "'+time+'"');
+    if(asOf&&asOfT==null) flags.push('as-of date is not a valid YYYY-MM-DD date: "'+asOf+'"');
+    if(dateT!=null&&asOfT!=null&&dateT>asOfT)
+      flags.push('incident date is after the as-of date — check the dates');
+    if(!location) flags.push('location not written — where exactly did it happen');
+    if(!reportedBy) flags.push('reported by not named — who is writing this packet');
+    if(!description) flags.push('what happened not written — facts in order, no blame and no diagnosis');
+    if(!people) flags.push('people involved not written — write "none" if nobody was involved');
+    if(!witnesses) flags.push('witnesses not written — write "none" if nobody saw it');
+    if(!immediate) flags.push('immediate action not written — what was done first to make it safe');
+    if(!evidence) flags.push('evidence list empty — photos/video/files by name, or write "none taken"');
+    if(!factors) flags.push('contributing factors not written — conditions, equipment, procedure, training gaps you observed');
+    if((kind==='injury'||kind==='illness'||kind==='environmental'||kind==='security')&&!reportedTo)
+      flags.push('reported-to is blank for a '+kind+' incident — check your reporting duty and deadline with your employer/insurer/authority officially, now');
+    if(!actions.length) flags.push('no corrective actions listed — one per line: action | owner | due YYYY-MM-DD | open/in-progress/done | verified by');
+    actions.forEach(function(a){
+      var key=a.name.toLowerCase();
+      if(seen[key]) flags.push('duplicate corrective action: "'+a.name+'"');
+      seen[key]=true;
+      if(!a.owner) flags.push('corrective action has no owner: "'+a.name+'"');
+      if(!a.due) flags.push('corrective action has no due date: "'+a.name+'"');
+      else if(a.dueT==null) flags.push('due date is not valid YYYY-MM-DD for: "'+a.name+'"');
+      if(!a.status) flags.push('status must be open, in-progress, or done for: "'+a.name+'"');
+      if(a.dueT!=null&&dateT!=null&&a.dueT<dateT)
+        flags.push('due date is before the incident date for: "'+a.name+'" — check the dates');
+      if(a.overdue) flags.push('OVERDUE '+a.daysOver+' day(s): "'+a.name+'"'+(a.owner?' ('+a.owner+')':'')+' was due '+a.due);
+      if(a.status==='done'&&!a.verifiedBy)
+        flags.push('marked done but nobody verified it: "'+a.name+'" — write who checked');
+    });
+    function count(st){ return actions.filter(function(a){return a.status===st;}).length; }
+    var open=count('open'), inProgress=count('in-progress'), doneCount=count('done');
+    var overdue=actions.filter(function(a){return a.overdue;}).length;
+    var actionsOk=actions.length>0&&actions.every(function(a){
+      return !!a.owner&&a.dueT!=null&&!!a.status; });
+    var gate=[!!title,!!kind,dateT!=null,!!location,!!description,!!immediate,
+      !!people&&!!witnesses,actionsOk];
+    var doneGate=gate.filter(Boolean).length;
+    var score=Math.round(doneGate/gate.length*100);
+    var ready=gate.every(Boolean);
+    var closed=actions.length>0&&doneCount===actions.length;
+    var sorted=actions.slice().sort(function(a,b){
+      function rank(x){ return x.overdue?0:(x.status==='done'?3:(x.status?1:2)); }
+      return (rank(a)-rank(b))||
+        ((a.dueT==null?1e15:a.dueT)-(b.dueT==null?1e15:b.dueT)); });
+    var L=[job.title+' — INCIDENT & NEAR-MISS REPORT PACKET (your entries, built on this device)',
+      'Free to use. No fake employees. If anyone is hurt or danger',
+      'is ongoing, get emergency/medical help first — this packet',
+      'is NOT an official incident report and not medical or legal',
+      'advice, and nothing is filed or sent for you. Verify reporting',
+      'duties and deadlines with your employer, insurer, and the',
+      'authority having jurisdiction, officially. Facts, not blame.','',
+      'INCIDENT: '+(title||'not titled yet')+(kind?'  ·  kind: '+kind:''),
+      'WHEN: '+(date||'not written yet')+(time?' '+time:'')+
+        '  ·  WHERE: '+(location||'not written yet')+
+        '  ·  reported by: '+(reportedBy||'not named yet')+
+        '  ·  as of: '+(asOf||'not written yet'),
+      'REPORT PACKET: '+(ready?'ready — facts, people, immediate action and owned corrective actions written':
+        'NOT READY — clear the flags below')+
+        '  ·  packet completeness '+score+'% ('+doneGate+'/'+gate.length+')'+
+        '  ·  corrective actions '+actions.length+' · open '+open+
+        ' · in progress '+inProgress+' · done '+doneCount+
+        ' · overdue '+overdue+(closed?'  ·  all corrective actions done':''),
+      '','WHAT HAPPENED (your facts, in order)',
+      '  '+(description||'not written yet'),
+      '','PEOPLE INVOLVED: '+(people||'not written yet'),
+      'WITNESSES: '+(witnesses||'not written yet'),
+      'IMMEDIATE ACTION TAKEN: '+(immediate||'not written yet'),
+      'HARM OR DAMAGE (observed, no diagnosis): '+(harm||'not written yet'),
+      'EVIDENCE (photos/video/files by name; files stay on your device): '+(evidence||'not written yet'),
+      'CONTRIBUTING FACTORS YOU OBSERVED: '+(factors||'not written yet'),
+      'REPORTED TO: '+(reportedTo||'not written yet'),
+      '','CORRECTIVE ACTIONS, OVERDUE FIRST THEN BY DUE DATE'];
+    if(sorted.length) sorted.forEach(function(a){
+      L.push('  ['+(a.overdue?'OVERDUE '+a.daysOver+'d':(a.status||'status?').toUpperCase())+'] '+a.name+
+        ' — owner: '+(a.owner||'no owner')+' · due '+(a.due||'no date')+
+        (a.status==='done'?' · verified by: '+(a.verifiedBy||'nobody written'):''));
+    });
+    else L.push('  (add one corrective action per line: action | owner | due YYYY-MM-DD | open/in-progress/done | verified by)');
+    L.push('','Safety: '+safetyFor(job));
+    if(notes) L.push('','NOTES (yours)','  '+notes);
+    L.push('');
+    if(flags.length){ L.push('FLAGS'); flags.forEach(function(f){ L.push('  ! '+f); }); L.push(''); }
+    L.push('Next on this page: job safety analysis, training tracker,',
+      'problem-resolution packet, saved cases. By Anonymous of Peace.');
+    function csvCell(x){ x=String(x==null?'':x); return /[",\n]/.test(x)?'"'+x.replace(/"/g,'""')+'"':x; }
+    var csv=['corrective_action,owner,due,status,overdue_days,verified_by']
+      .concat(actions.map(function(a){
+        return [a.name,a.owner,a.due,a.status,a.overdue?a.daysOver:'',a.verifiedBy]
+          .map(csvCell).join(','); }))
+      .join('\n')+'\n';
+    return { title:title, kind:kind, actions:actions, open:open,
+      inProgress:inProgress, done:doneCount, overdue:overdue,
+      closed:closed, score:score, ready:ready, flags:flags,
+      text:L.join('\n'), csv:csv };
+  }
   var api = { expand: expand, byId: byId, search: search, CALCS: CALCS, calc: calc, money: money,
     hashId: hashId, checklist: checklist, orgPlan: orgPlan, specSheet: specSheet, makeNeed: makeNeed,
     serviceFor: serviceFor, safetyFor: safetyFor, symptomsFor: symptomsFor, guidedFix: guidedFix,
@@ -2907,7 +3065,7 @@
     normalizeQuote: normalizeQuote, compareQuotes: compareQuotes, trackJob: trackJob,
     planAftercare: planAftercare, resolveProblem: resolveProblem,
     RESOLUTION_STAGES: RESOLUTION_STAGES, assessReadiness: assessReadiness,
-    READINESS_STATES: READINESS_STATES, planSchedule: planSchedule, planParts: planParts, measureJob: measureJob, planTools: planTools, planPermits: planPermits, planCleanup: planCleanup, planEstimate: planEstimate, planWorkLog: planWorkLog, planIntake: planIntake, planHandover: planHandover, planRiskAssessment: planRiskAssessment, planQualityInspection: planQualityInspection, planTrainingTracker: planTrainingTracker };
+    READINESS_STATES: READINESS_STATES, planSchedule: planSchedule, planParts: planParts, measureJob: measureJob, planTools: planTools, planPermits: planPermits, planCleanup: planCleanup, planEstimate: planEstimate, planWorkLog: planWorkLog, planIntake: planIntake, planHandover: planHandover, planRiskAssessment: planRiskAssessment, planQualityInspection: planQualityInspection, planTrainingTracker: planTrainingTracker, planIncidentReport: planIncidentReport };
   g.JobsCore = api;
   if (typeof module !== 'undefined' && module.exports) module.exports = api;
 })(typeof window !== 'undefined' ? window : globalThis);
