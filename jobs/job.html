@@ -400,6 +400,17 @@ job.tasks.map(function(t){return '<li>'+esc(t)+'</li>';}).join('')+'</ul>'+
 '<button id="irCsv" class="alt" type="button" disabled>Download actions (.csv)</button>'+
 '<button id="irCopy" class="alt" type="button" disabled>Copy packet</button></p>'+
 '<pre id="irOut" hidden aria-live="polite"></pre></section>'+
+'<section class="card" aria-label="Inventory stock and reorder planner"><h2>Inventory, stock &amp; reorder planner — what is on hand</h2>'+
+'<p class="muted">Give: where stock is kept, an as-of date, and each item as item | on hand | reorder at | target stock | use per day | unit cost | expiry YYYY-MM-DD | critical yes/no. Get: out, low, ok and unknown counts with out first, days of stock left from your use rate, an order quantity up to target for low/out items, stock value and reorder cost at your prices, expiry flags, a stocked gate that stays closed while a critical item is out or low, anything is expired, or counts are unknown, and an items CSV. Your counts and prices only, on this device; nothing is ordered for you — count physically before relying on this and follow official storage/expiry rules for regulated or perishable stock.</p>'+
+'<label>Stock place<input id="invPlace" placeholder="Truck, shop, storeroom"></label>'+
+'<label>As-of date<input id="invAsOf" placeholder="e.g. 2026-12-29"></label>'+
+'<label>Items, one per line<textarea id="invItems" rows="5" placeholder="Pipe tape | 2 | 4 | 12 | 0.5 | 1.25 |  | yes"></textarea></label>'+
+'<label>Notes<textarea id="invNotes" rows="2" placeholder="Supplier, shelf locations, count date"></textarea></label>'+
+'<p><button id="invBtn" type="button">Build inventory plan</button>'+
+'<button id="invDownload" class="alt" type="button" disabled>Download plan (.txt)</button>'+
+'<button id="invCsv" class="alt" type="button" disabled>Download items (.csv)</button>'+
+'<button id="invCopy" class="alt" type="button" disabled>Copy plan</button></p>'+
+'<pre id="invOut" hidden aria-live="polite"></pre></section>'+
 '<section class="card"><h2>'+esc(calc.label)+'</h2><p class="muted">Real math, your numbers. Nothing is sent anywhere.</p>'+
 '<div class="calcgrid">'+calc.fields.map(function(f){return '<label>'+esc(f[1])+'<input data-k="'+f[0]+'" type="number" step="any" value="'+f[2]+'"></label>';}).join('')+'</div>'+
 '<p><button id="calcBtn" type="button">Calculate</button></p><div id="calcOut" aria-live="polite"></div></section>'+
@@ -817,6 +828,18 @@ document.getElementById('irBtn').onclick=function(){
 document.getElementById('irDownload').onclick=function(){if(lastIr)download(job.id+'-incident-report.txt',lastIr.text);};
 document.getElementById('irCsv').onclick=function(){if(lastIr)download(job.id+'-corrective-actions.csv',lastIr.csv);};
 document.getElementById('irCopy').onclick=function(){if(lastIr)copyText(lastIr.text);};
+var lastInv=null;
+document.getElementById('invBtn').onclick=function(){
+ function v(id){return document.getElementById(id).value;}
+ lastInv=C.planInventory(job,{ place:v('invPlace'), asOf:v('invAsOf'),
+  items:v('invItems'), notes:v('invNotes') });
+ var o=document.getElementById('invOut');o.hidden=false;o.textContent=lastInv.text;
+ document.getElementById('invDownload').disabled=false;
+ document.getElementById('invCsv').disabled=false;
+ document.getElementById('invCopy').disabled=false;};
+document.getElementById('invDownload').onclick=function(){if(lastInv)download(job.id+'-inventory-plan.txt',lastInv.text);};
+document.getElementById('invCsv').onclick=function(){if(lastInv)download(job.id+'-inventory-items.csv',lastInv.csv);};
+document.getElementById('invCopy').onclick=function(){if(lastInv)copyText(lastInv.text);};
 var lastSet=null;
 document.getElementById('setBtn').onclick=function(){lastSet=C.completeSet(D,job);
  var o=document.getElementById('setOut');o.hidden=false;o.textContent=lastSet.text;

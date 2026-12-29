@@ -3052,6 +3052,158 @@
       closed:closed, score:score, ready:ready, flags:flags,
       text:L.join('\n'), csv:csv };
   }
+  /* Hourly 2026-12-29 09:12: inventory, stock & reorder planner.
+     Parts planned one job's buy list, but nothing tracked what is
+     on hand day to day: each item name | on hand | reorder at |
+     target stock | use per day | unit cost | expiry | critical.
+     Out/low items get an order quantity up to target, days of
+     stock left from your use rate, stock value and reorder cost
+     from your prices, expiry judged against an as-of date, and a
+     stocked gate that stays closed while a critical item is out
+     or low, anything is expired, or counts are unknown. Your
+     counts and prices only, on this device: nothing is ordered,
+     count physically before relying on it, and follow official
+     storage/expiry rules for regulated or perishable stock. */
+  function planInventory(job, input){
+    input=input||{};
+    var place=clip(input.place,160);
+    var asOf=clip(input.asOf,40);
+    var notes=clip(input.notes,600);
+    function parseDate(v){
+      var m=/^(\d{4})-(\d{2})-(\d{2})$/.exec(String(v||'').trim());
+      if(!m) return null;
+      var t=Date.UTC(+m[1],+m[2]-1,+m[3]);
+      var d=new Date(t);
+      if(d.getUTCFullYear()!==+m[1]||d.getUTCMonth()!==+m[2]-1||d.getUTCDate()!==+m[3]) return null;
+      return t;
+    }
+    function num(v){
+      if(v==null||String(v).trim()==='') return null;
+      var n=Number(String(v).replace(/[$,]/g,''));
+      return isFinite(n)?n:null;
+    }
+    var asOfT=parseDate(asOf);
+    var flags=[]; var seen={};
+    var items=String(input.items==null?'':input.items).split('\n')
+      .map(function(s){return s.trim();}).filter(function(s){return !!s;})
+      .map(function(line){
+        var p=line.split('|').map(function(s){return s.trim();});
+        var onHand=num(p[1]), reorderAt=num(p[2]), target=num(p[3]);
+        var usePerDay=num(p[4]), unitCost=num(p[5]);
+        var expiry=clip(p[6]||'',40), expiryT=parseDate(expiry);
+        var critRaw=String(p[7]||'').toLowerCase();
+        var critical=(critRaw==='yes'||critRaw==='critical'||critRaw==='true');
+        var status;
+        if(onHand==null||reorderAt==null) status='unknown';
+        else if(onHand<=0) status='out';
+        else if(onHand<=reorderAt) status='low';
+        else status='ok';
+        var daysLeft=(onHand!=null&&usePerDay!=null&&usePerDay>0&&onHand>0)
+          ? Math.floor(onHand/usePerDay) : (status==='out'?0:null);
+        var orderQty=0;
+        if((status==='out'||status==='low')&&target!=null&&onHand!=null&&target>onHand)
+          orderQty=Math.ceil(target-onHand);
+        var expiryDays=(asOfT!=null&&expiryT!=null)?Math.round((expiryT-asOfT)/86400000):null;
+        return { name:clip(p[0]||line,240), onHand:onHand, reorderAt:reorderAt,
+          target:target, usePerDay:usePerDay, unitCost:unitCost,
+          expiry:expiry, expiryT:expiryT, expiryDays:expiryDays,
+          critical:critical, critRaw:critRaw, status:status,
+          daysLeft:daysLeft, orderQty:orderQty };
+      });
+    if(!place) flags.push('stock place not named — write where this stock is kept (truck, shop, storeroom)');
+    if(!asOf) flags.push('no as-of date written — expiry cannot be judged without it (YYYY-MM-DD)');
+    else if(asOfT==null) flags.push('as-of date is not a valid YYYY-MM-DD date: "'+asOf+'"');
+    if(!items.length) flags.push('no items listed — one per line: item | on hand | reorder at | target stock | use per day | unit cost | expiry YYYY-MM-DD | critical yes/no');
+    items.forEach(function(r){
+      var key=r.name.toLowerCase();
+      if(seen[key]) flags.push('duplicate item: "'+r.name+'" — combine the counts into one line');
+      seen[key]=true;
+      if(r.onHand==null) flags.push('on-hand count missing or not a number for: "'+r.name+'"');
+      else if(r.onHand<0) flags.push('on-hand count is negative for: "'+r.name+'" — recount');
+      if(r.reorderAt==null) flags.push('reorder-at level missing or not a number for: "'+r.name+'"');
+      else if(r.reorderAt<0) flags.push('reorder-at level is negative for: "'+r.name+'"');
+      if(r.target!=null&&r.reorderAt!=null&&r.target<r.reorderAt)
+        flags.push('target stock is below reorder-at for: "'+r.name+'" — an order would not clear the reorder point');
+      if((r.status==='out'||r.status==='low')&&r.target==null)
+        flags.push('no target stock written for low/out item: "'+r.name+'" — order quantity cannot be worked out');
+      if(r.usePerDay!=null&&r.usePerDay<0) flags.push('use per day is negative for: "'+r.name+'"');
+      if(r.unitCost!=null&&r.unitCost<0) flags.push('unit cost is negative for: "'+r.name+'"');
+      if(r.expiry&&r.expiryT==null) flags.push('expiry date is not valid YYYY-MM-DD for: "'+r.name+'"');
+      if(r.expiryDays!=null&&r.expiryDays<0)
+        flags.push('EXPIRED '+Math.abs(r.expiryDays)+' day(s) ago: "'+r.name+'" — do not use or sell it; follow official disposal rules');
+      else if(r.expiryDays!=null&&r.expiryDays<=30&&r.onHand>0)
+        flags.push('expires in '+r.expiryDays+' day(s): "'+r.name+'" — use oldest stock first');
+      if(r.critRaw&&['yes','no','critical','optional','true','false'].indexOf(r.critRaw)<0)
+        flags.push('critical must be yes or no for: "'+r.name+'"');
+      if(r.status==='out')
+        flags.push((r.critical?'CRITICAL item OUT of stock: ':'out of stock: ')+'"'+r.name+'"'+(r.orderQty?' — order '+r.orderQty+' to reach target':''));
+      else if(r.status==='low')
+        flags.push((r.critical?'CRITICAL item LOW: ':'low stock: ')+'"'+r.name+'" ('+r.onHand+' on hand, reorder at '+r.reorderAt+')'+(r.orderQty?' — order '+r.orderQty+' to reach target':''));
+    });
+    function count(st){ return items.filter(function(r){return r.status===st;}).length; }
+    var out=count('out'), low=count('low'), okCount=count('ok'), unknown=count('unknown');
+    var expired=items.filter(function(r){return r.expiryDays!=null&&r.expiryDays<0;}).length;
+    var criticalBad=items.filter(function(r){return r.critical&&(r.status==='out'||r.status==='low');}).length;
+    var stockValue=items.reduce(function(s,r){
+      return s+((r.onHand!=null&&r.onHand>0&&r.unitCost!=null&&r.unitCost>0)?r.onHand*r.unitCost:0); },0);
+    var reorderCost=items.reduce(function(s,r){
+      return s+((r.orderQty>0&&r.unitCost!=null&&r.unitCost>0)?r.orderQty*r.unitCost:0); },0);
+    var orderUnits=items.reduce(function(s,r){return s+r.orderQty;},0);
+    var gate=[!!place,asOfT!=null,items.length>0,unknown===0&&items.length>0,
+      criticalBad===0&&items.length>0,expired===0&&items.length>0];
+    var done=gate.filter(Boolean).length;
+    var score=Math.round(done/gate.length*100);
+    var stocked=!!place&&asOfT!=null&&items.length>0&&unknown===0&&criticalBad===0&&expired===0;
+    var rank={out:0,low:1,unknown:2,ok:3};
+    var sorted=items.slice().sort(function(a,b){
+      return (rank[a.status]-rank[b.status])||
+        ((b.critical?1:0)-(a.critical?1:0))||
+        ((a.daysLeft==null?1e9:a.daysLeft)-(b.daysLeft==null?1e9:b.daysLeft)); });
+    var L=[job.title+' — INVENTORY, STOCK & REORDER PLAN (your counts, built on this device)',
+      'Free to use. No fake employees. Your counts and prices only;',
+      'nothing is ordered for you. Count physically before relying',
+      'on this, and follow official storage/expiry rules for',
+      'regulated or perishable stock.','',
+      'STOCK PLACE: '+(place||'not named yet')+'  ·  AS OF: '+(asOf||'not written yet'),
+      'STOCKED: '+(stocked?'yes — no critical item out or low, nothing expired, every count known':
+        'NOT STOCKED — clear the out/low/expired/unknown flags below')+
+        '  ·  inventory completeness '+score+'% ('+done+'/'+gate.length+')'+
+        '  ·  items '+items.length+' · out '+out+' · low '+low+' · ok '+okCount+
+        ' · unknown '+unknown+' · expired '+expired,
+      'Stock value on hand '+money(stockValue)+'  ·  reorder '+orderUnits+
+        ' unit(s) costing '+money(reorderCost)+' at your unit costs',
+      '','ITEMS, OUT FIRST THEN LOW'];
+    if(sorted.length) sorted.forEach(function(r){
+      L.push('  ['+r.status.toUpperCase()+(r.critical?' · CRITICAL':'')+'] '+r.name+
+        ' — on hand '+(r.onHand==null?'?':r.onHand)+
+        ' · reorder at '+(r.reorderAt==null?'?':r.reorderAt)+
+        (r.target!=null?' · target '+r.target:'')+
+        (r.daysLeft!=null?' · about '+r.daysLeft+' day(s) of stock left':'')+
+        (r.orderQty?' · ORDER '+r.orderQty:'')+
+        (r.expiry?' · expires '+r.expiry+(r.expiryDays!=null?' ('+(r.expiryDays<0?Math.abs(r.expiryDays)+' day(s) ago':r.expiryDays+' day(s) left')+')':''):''));
+    });
+    else L.push('  (add one item per line: item | on hand | reorder at | target stock | use per day | unit cost | expiry | critical yes/no)');
+    L.push('','Safety: '+safetyFor(job));
+    if(notes) L.push('','NOTES (yours)','  '+notes);
+    L.push('');
+    if(flags.length){ L.push('FLAGS'); flags.forEach(function(f){ L.push('  ! '+f); }); L.push(''); }
+    L.push('Next on this page: parts & materials planner, estimate &',
+      'invoice builder, saved cases. By Anonymous of Peace.');
+    function csvCell(s){ s=String(s==null?'':s); return /[",\n]/.test(s)?'"'+s.replace(/"/g,'""')+'"':s; }
+    var csv=['item,on_hand,reorder_at,target_stock,use_per_day,unit_cost,expiry,critical,status,days_of_stock_left,order_qty']
+      .concat(items.map(function(r){
+        return [r.name,r.onHand==null?'':r.onHand,r.reorderAt==null?'':r.reorderAt,
+          r.target==null?'':r.target,r.usePerDay==null?'':r.usePerDay,
+          r.unitCost==null?'':r.unitCost,r.expiry,r.critical?'yes':'no',
+          r.status,r.daysLeft==null?'':r.daysLeft,r.orderQty]
+          .map(csvCell).join(','); }))
+      .join('\n')+'\n';
+    return { place:place, items:items, out:out, low:low, ok:okCount,
+      unknown:unknown, expired:expired, criticalBad:criticalBad,
+      stockValue:Math.round(stockValue*100)/100,
+      reorderCost:Math.round(reorderCost*100)/100, orderUnits:orderUnits,
+      score:score, stocked:stocked, flags:flags, text:L.join('\n'), csv:csv };
+  }
   var api = { expand: expand, byId: byId, search: search, CALCS: CALCS, calc: calc, money: money,
     hashId: hashId, checklist: checklist, orgPlan: orgPlan, specSheet: specSheet, makeNeed: makeNeed,
     serviceFor: serviceFor, safetyFor: safetyFor, symptomsFor: symptomsFor, guidedFix: guidedFix,
@@ -3065,7 +3217,7 @@
     normalizeQuote: normalizeQuote, compareQuotes: compareQuotes, trackJob: trackJob,
     planAftercare: planAftercare, resolveProblem: resolveProblem,
     RESOLUTION_STAGES: RESOLUTION_STAGES, assessReadiness: assessReadiness,
-    READINESS_STATES: READINESS_STATES, planSchedule: planSchedule, planParts: planParts, measureJob: measureJob, planTools: planTools, planPermits: planPermits, planCleanup: planCleanup, planEstimate: planEstimate, planWorkLog: planWorkLog, planIntake: planIntake, planHandover: planHandover, planRiskAssessment: planRiskAssessment, planQualityInspection: planQualityInspection, planTrainingTracker: planTrainingTracker, planIncidentReport: planIncidentReport };
+    READINESS_STATES: READINESS_STATES, planSchedule: planSchedule, planParts: planParts, measureJob: measureJob, planTools: planTools, planPermits: planPermits, planCleanup: planCleanup, planEstimate: planEstimate, planWorkLog: planWorkLog, planIntake: planIntake, planHandover: planHandover, planRiskAssessment: planRiskAssessment, planQualityInspection: planQualityInspection, planTrainingTracker: planTrainingTracker, planIncidentReport: planIncidentReport, planInventory: planInventory };
   g.JobsCore = api;
   if (typeof module !== 'undefined' && module.exports) module.exports = api;
 })(typeof window !== 'undefined' ? window : globalThis);
