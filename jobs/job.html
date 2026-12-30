@@ -424,6 +424,18 @@ job.tasks.map(function(t){return '<li>'+esc(t)+'</li>';}).join('')+'</ul>'+
 '<button id="rosCsv" class="alt" type="button" disabled>Download roster (.csv)</button>'+
 '<button id="rosCopy" class="alt" type="button" disabled>Copy plan</button></p>'+
 '<pre id="rosOut" hidden aria-live="polite"></pre></section>'+
+'<section class="card" aria-label="Insurance policy and renewal tracker"><h2>Insurance policy &amp; renewal tracker — cover that must not lapse</h2>'+
+'<p class="muted">Give: the business, shop or practice, an as-of date, your expiring-soon window in days (blank 45), and each policy as policy | provider | type | policy ref (last digits only) | what it covers | starts YYYY-MM-DD | expires YYYY-MM-DD | premium | premium cycle monthly/quarterly/yearly/one-time | deductible | coverage limit | claim status none/open/closed/denied | critical yes/no | renew-by YYYY-MM-DD (blank = expires date). Get: unknown first, then open claims, expired, renew-overdue, expiring soon and active, annualized premium from your cycle only (one-time premiums totaled separately, never annualized), coverage limits on live policies, average deductible, annual premium by type and provider, next expiry, a cover-current gate that stays closed while anything is expired, renew-overdue, or unknown/invalid, and a policies CSV — all at your amounts only. Your entries only, on this device — this buys, renews, cancels, claims and decides nothing and is not a coverage determination, so the policy paper wins and cover, exclusions and deadlines must be verified with the provider officially. Never type a full policy number, passwords or payment details here; last digits only.</p>'+
+'<label>Business / shop / practice<input id="insProject" placeholder="Whose cover this is"></label>'+
+'<label>As of<input id="insAsOf" placeholder="YYYY-MM-DD"></label>'+
+'<label>Expiring-soon window, days<input id="insWithin" placeholder="45"></label>'+
+'<label>Policies, one per line<textarea id="insItems" rows="5" placeholder="General liability | Provider Co | liability | 4821 | third-party injury and property | 2026-07-01 | 2027-07-01 | 145 | monthly | 1000 | 1000000 | none | yes | 2027-06-01"></textarea></label>'+
+'<label>Notes<textarea id="insNotes" rows="2" placeholder="Broker or agent, in your own words"></textarea></label>'+
+'<p><button id="insBtn" type="button">Build insurance tracker</button>'+
+'<button id="insDownload" class="alt" type="button" disabled>Download policies (.txt)</button>'+
+'<button id="insCsv" class="alt" type="button" disabled>Download policies (.csv)</button>'+
+'<button id="insCopy" class="alt" type="button" disabled>Copy policies</button></p>'+
+'<pre id="insOut" hidden aria-live="polite"></pre></section>'+
 '<section class="card" aria-label="Asset and equipment register"><h2>Asset &amp; equipment register — what you own, where it is</h2>'+
 '<p class="muted">Give: the business, shop or practice, an as-of date, and each asset as asset | tag/serial | category | location | assigned to / held by | acquired YYYY-MM-DD | purchase cost | current value (your estimate) | condition good/fair/poor/broken | status in-use/stored/loaned-out/repair/retired/lost | critical yes/no | next check / return YYYY-MM-DD. Get: unknown first, then lost, check/return overdue, broken, repair, loaned-out, in-use, stored and retired, purchase-cost vs current-value totals with value change, average age, most valuable asset, value by category and location, count by status, a register-current gate that stays closed while anything is lost, check-overdue, critical-and-broken, or unknown/invalid, and an assets CSV — all at your amounts only. Your entries only, on this device — this values, insures, tracks and recovers nothing and is not an appraisal or an insurance/tax record, so verify values and cover officially. Never type passwords, keys or safe combinations here; a tag/serial is fine.</p>'+
 '<label>Business / shop / practice<input id="astProject" placeholder="Whose assets these are"></label>'+
@@ -1021,6 +1033,18 @@ document.getElementById('rosBtn').onclick=function(){
 document.getElementById('rosDownload').onclick=function(){if(lastRos)download(job.id+'-roster-plan.txt',lastRos.text);};
 document.getElementById('rosCsv').onclick=function(){if(lastRos)download(job.id+'-roster.csv',lastRos.csv);};
 document.getElementById('rosCopy').onclick=function(){if(lastRos)copyText(lastRos.text);};
+var lastIns=null;
+document.getElementById('insBtn').onclick=function(){
+ function v(id){return document.getElementById(id).value;}
+ lastIns=C.planInsurance(job,{ project:v('insProject'), asOf:v('insAsOf'),
+  renewWithin:v('insWithin'), items:v('insItems'), notes:v('insNotes') });
+ var o=document.getElementById('insOut');o.hidden=false;o.textContent=lastIns.text;
+ document.getElementById('insDownload').disabled=false;
+ document.getElementById('insCsv').disabled=false;
+ document.getElementById('insCopy').disabled=false;};
+document.getElementById('insDownload').onclick=function(){if(lastIns)download(job.id+'-insurance-policies.txt',lastIns.text);};
+document.getElementById('insCsv').onclick=function(){if(lastIns)download(job.id+'-insurance-policies.csv',lastIns.csv);};
+document.getElementById('insCopy').onclick=function(){if(lastIns)copyText(lastIns.text);};
 var lastAst=null;
 document.getElementById('astBtn').onclick=function(){
  function v(id){return document.getElementById(id).value;}

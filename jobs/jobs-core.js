@@ -6051,9 +6051,9 @@
     if(notes) L.push('','NOTES (yours)','  '+notes);
     L.push('');
     if(flags.length){ L.push('FLAGS'); flags.forEach(function(f){ L.push('  ! '+f); }); L.push(''); }
-    L.push('Next on this page: expenses & receipts tracker,',
-      'referral & partner tracker, customer reviews &',
-      'feedback tracker. By Anonymous of Peace.');
+    L.push('Next on this page: insurance policy & renewal',
+      'tracker, expenses & receipts tracker, referral &',
+      'partner tracker. By Anonymous of Peace.');
     function csvCell(s){ s=String(s==null?'':s); return /[",\n]/.test(s)?'"'+s.replace(/"/g,'""')+'"':s; }
     var csv=['asset,tag_serial,category,location,assigned_to,acquired,purchase_cost,current_value,condition,status,critical,next_check_return,computed_status']
       .concat(sorted.map(function(r){
@@ -6071,6 +6071,257 @@
       score:score, ready:ready,
       flags:flags, text:L.join('\n'), csv:csv };
   }
+  /* Hourly 2026-12-30 04:12: insurance policy & renewal
+     tracker. Warranty held product guarantees and assets
+     held what you own, but nothing held insurance cover:
+     each line policy | provider | type | policy ref
+     (last digits only) | what it covers | starts
+     YYYY-MM-DD | expires YYYY-MM-DD | premium | premium
+     cycle monthly/quarterly/yearly/one-time | deductible
+     | coverage limit | claim status none/open/closed/
+     denied | critical yes/no | renew-by YYYY-MM-DD
+     (blank = expires date). Unknown first, then open
+     claims, expired, renew-overdue, expiring soon
+     (your window, blank 45 days), active. Annualized
+     premium from your cycle only; one-time premiums are
+     totaled separately, never annualized. Cover-current
+     gate stays closed while anything is expired,
+     renew-overdue, or unknown/invalid. Your entries
+     only: this buys, renews, cancels, claims and decides
+     nothing and is not a coverage determination — the
+     policy paper wins, verify cover, exclusions and
+     deadlines with the provider officially. Never type
+     a full policy number, passwords or payment details
+     here; last digits only. */
+  function planInsurance(job, input){
+    input=input||{};
+    var project=clip(input.project,160);
+    var notes=clip(input.notes,600);
+    function r2(n){ return Math.round(n*100)/100; }
+    function money(n){ return '$'+r2(n).toLocaleString('en-US',
+      {minimumFractionDigits:2,maximumFractionDigits:2}); }
+    function parseDate(v){
+      var m=/^(\d{4})-(\d{2})-(\d{2})$/.exec(String(v||'').trim());
+      if(!m) return null;
+      var t=Date.UTC(+m[1],+m[2]-1,+m[3]); var d=new Date(t);
+      if(d.getUTCFullYear()!==+m[1]||d.getUTCMonth()!==+m[2]-1||d.getUTCDate()!==+m[3]) return null;
+      return t;
+    }
+    function parseMoney(v){
+      var s=String(v||'').trim().replace(/^\$/,'').replace(/,/g,'');
+      if(!s) return null; var n=Number(s);
+      return isFinite(n)?n:NaN;
+    }
+    var asOf=clip(input.asOf,40), asOfT=parseDate(asOf);
+    var withinRaw=clip(input.renewWithin,40);
+    var within=withinRaw===''?45:Number(withinRaw);
+    var withinBad=!(isFinite(within)&&within>=0&&Math.floor(within)===within);
+    if(withinBad) within=45;
+    var flags=[];
+    var items=String(input.items==null?'':input.items).split('\n')
+      .map(function(s){return s.trim();}).filter(function(s){return !!s;})
+      .map(function(line){
+        var p=line.split('|').map(function(s){return s.trim();});
+        return { policy:clip(p[0]||'',160), provider:clip(p[1]||'',160),
+          type:clip(p[2]||'',80), ref:clip(p[3]||'',80),
+          covers:clip(p[4]||'',200), starts:clip(p[5]||'',40),
+          expires:clip(p[6]||'',40), premiumRaw:clip(p[7]||'',40),
+          cycleRaw:clip(p[8]||'',40).toLowerCase(),
+          deductibleRaw:clip(p[9]||'',40), limitRaw:clip(p[10]||'',40),
+          claimRaw:clip(p[11]||'',40).toLowerCase(),
+          criticalRaw:clip(p[12]||'',20).toLowerCase(),
+          renewBy:clip(p[13]||'',40) };
+      });
+    if(!project) flags.push('business, shop or practice not named — write whose cover this is');
+    if(asOfT==null) flags.push('no usable as-of date (YYYY-MM-DD) — expiry cannot be judged');
+    if(withinBad) flags.push('expiring-soon window is not a whole number of days — 45 used; write your own window');
+    if(!items.length) flags.push('no policies listed — one per line: policy | provider | type | policy ref (last digits only) | what it covers | starts YYYY-MM-DD | expires YYYY-MM-DD | premium | premium cycle monthly/quarterly/yearly/one-time | deductible | coverage limit | claim status none/open/closed/denied | critical yes/no | renew-by YYYY-MM-DD (blank = expires date)');
+    var seenRef={}, valid=true;
+    items.forEach(function(r){
+      var label='"'+(r.policy||'?')+(r.provider?' ('+r.provider+')':'')+'"';
+      r.label=label;
+      if(!r.policy) flags.push('policy name is missing on a line — write which cover it is');
+      if(!r.provider) flags.push('no provider written for: '+label);
+      if(!r.type) flags.push('no type written for: '+label+' — liability, property, vehicle, professional, health or your own word');
+      if(!r.ref) flags.push('no policy ref written for: '+label+' — last digits only, never the full number');
+      if(r.ref.replace(/[^0-9a-z]/gi,'').length>10)
+        flags.push('policy ref looks long for: '+label+' — keep only the last digits here, never a full policy number');
+      if(!r.covers) flags.push('nothing written for what it covers for: '+label+' — exclusions live in the policy paper, not here');
+      r.startsT=parseDate(r.starts); r.expiresT=parseDate(r.expires);
+      if(r.startsT==null) flags.push('starts date is not a real YYYY-MM-DD date for: '+label);
+      if(r.expiresT==null) flags.push('expires date is not a real YYYY-MM-DD date for: '+label);
+      if(r.startsT!=null&&r.expiresT!=null&&r.startsT>r.expiresT){ valid=false;
+        flags.push('starts date is after the expires date for: '+label+' — check the dates'); }
+      if(r.startsT!=null&&asOfT!=null&&r.startsT>asOfT)
+        flags.push('cover has not started yet as of '+asOf+' for: '+label);
+      r.premium=parseMoney(r.premiumRaw); r.premiumBad=false;
+      if(r.premium==null||!isFinite(r.premium)||r.premium<0){ r.premiumBad=true; valid=false;
+        flags.push('premium is not a usable amount for: '+label); r.premium=null; }
+      r.cycleKnown=/^(monthly|quarterly|yearly|one-time)$/.test(r.cycleRaw);
+      if(!r.cycleKnown) flags.push('premium cycle not written as monthly/quarterly/yearly/one-time for: '+label);
+      r.deductible=parseMoney(r.deductibleRaw); r.deductibleBad=false;
+      if(r.deductible==null||!isFinite(r.deductible)||r.deductible<0){ r.deductibleBad=true; valid=false;
+        flags.push('deductible is not a usable amount for: '+label+' — write 0 if there is none'); r.deductible=null; }
+      r.limit=parseMoney(r.limitRaw); r.limitBad=false;
+      if(r.limit==null||!isFinite(r.limit)||r.limit<0){ r.limitBad=true; valid=false;
+        flags.push('coverage limit is not a usable amount for: '+label); r.limit=null; }
+      if(r.deductible!=null&&r.limit!=null&&r.limit>0&&r.deductible>=r.limit)
+        flags.push('deductible is at or above the coverage limit for: '+label+' — check the numbers against the policy paper');
+      r.claimKnown=/^(none|open|closed|denied)$/.test(r.claimRaw);
+      if(!r.claimKnown) flags.push('claim status not written as none/open/closed/denied for: '+label);
+      r.criticalKnown=/^(yes|no)$/.test(r.criticalRaw);
+      if(!r.criticalKnown) flags.push('critical not written as yes/no for: '+label);
+      r.critical=r.criticalRaw==='yes';
+      r.renewT=r.renewBy?parseDate(r.renewBy):r.expiresT;
+      if(r.renewBy&&r.renewT==null){ valid=false;
+        flags.push('renew-by date is not a real YYYY-MM-DD date for: '+label); }
+      if(r.renewT!=null&&r.expiresT!=null&&r.renewT>r.expiresT)
+        flags.push('renew-by is after the expires date for: '+label+' — renewing then would leave a gap; check the dates');
+      var rk=(r.provider+'|'+r.ref).toLowerCase();
+      if(r.ref&&seenRef[rk]) flags.push('same provider and policy ref listed twice: '+label);
+      if(r.ref) seenRef[rk]=true;
+      r.annual=r.premium==null||!r.cycleKnown?null:
+        r.cycleRaw==='monthly'?r2(r.premium*12):
+        r.cycleRaw==='quarterly'?r2(r.premium*4):
+        r.cycleRaw==='yearly'?r2(r.premium):null;
+      r.usable=!!r.policy&&r.startsT!=null&&r.expiresT!=null&&
+        !r.premiumBad&&r.cycleKnown&&!r.deductibleBad&&!r.limitBad&&
+        r.claimKnown&&r.criticalKnown;
+      r.expired=r.usable&&asOfT!=null&&r.expiresT<asOfT;
+      r.claimOpen=r.usable&&r.claimRaw==='open';
+      r.renewOverdue=r.usable&&!r.expired&&asOfT!=null&&r.renewT!=null&&r.renewT<asOfT;
+      r.expiringSoon=r.usable&&!r.expired&&!r.renewOverdue&&asOfT!=null&&
+        r.expiresT<=asOfT+within*86400000;
+      r.daysLeft=(asOfT!=null&&r.expiresT!=null)?Math.round((r.expiresT-asOfT)/86400000):null;
+    });
+    items.forEach(function(r){
+      if(!r.usable) r.status='unknown';
+      else if(r.claimOpen) r.status='claim-open';
+      else if(r.expired) r.status='expired';
+      else if(r.renewOverdue) r.status='renew-overdue';
+      else if(r.expiringSoon) r.status='expiring-soon';
+      else r.status='active';
+      if(r.status==='unknown') flags.push('UNKNOWN — no usable policy, dates, premium, cycle, deductible, limit, claim status or critical flag to judge: '+r.label);
+      if(r.claimOpen) flags.push('CLAIM OPEN: '+r.label+
+        ' — chase it yourself with the provider and keep every letter; this page files and decides nothing');
+      if(r.claimRaw==='denied'&&r.usable) flags.push('claim denied: '+r.label+
+        ' — read the denial letter and your appeal rights officially; this page is not advice on it');
+      if(r.expired) flags.push('EXPIRED'+(r.critical?' AND CRITICAL':'')+' on '+r.expires+': '+r.label+
+        ' — if this cover is still needed, renew or replace it yourself now; a gap can leave you uncovered');
+      if(r.renewOverdue) flags.push('RENEW-BY PASSED ('+(r.renewBy||r.expires)+') but cover runs to '+r.expires+': '+r.label+
+        ' — renew yourself before it lapses; this page renews nothing');
+      if(r.expiringSoon) flags.push('expiring soon ('+r.daysLeft+' day(s) left, expires '+r.expires+'): '+r.label+
+        ' — line up renewal yourself; do not let critical cover lapse');
+    });
+    var rank={unknown:0,'claim-open':1,expired:2,'renew-overdue':3,
+      'expiring-soon':4,active:5};
+    var sorted=items.slice().sort(function(x,y){
+      return (rank[x.status]-rank[y.status])||
+        ((x.expiresT==null?9e15:x.expiresT)-(y.expiresT==null?9e15:y.expiresT))||
+        x.policy.localeCompare(y.policy); });
+    function count(st){ return items.filter(function(r){return r.status===st;}).length; }
+    function sum(list,f){ return r2(list.reduce(function(s,r){return s+(f(r)||0);},0)); }
+    var unknown=count('unknown'), claimOpen=count('claim-open'),
+        expired=items.filter(function(r){return r.expired;}).length,
+        renewOverdue=items.filter(function(r){return r.renewOverdue;}).length,
+        expiringSoon=items.filter(function(r){return r.expiringSoon;}).length,
+        criticalExpired=items.filter(function(r){return r.expired&&r.critical;}).length;
+    var live=items.filter(function(r){return r.usable&&!r.expired;});
+    var annualTotal=sum(live,function(r){return r.annual;});
+    var oneTimeTotal=sum(live.filter(function(r){return r.cycleRaw==='one-time';}),
+      function(r){return r.premium;});
+    var limitTotal=sum(live,function(r){return r.limit;});
+    var avgDeductible=live.length?r2(sum(live,function(r){return r.deductible;})/live.length):null;
+    var byType={}, byProvider={}, byClaim={};
+    live.forEach(function(r){
+      if(r.annual!=null){
+        var t=r.type||'(no type)';
+        byType[t]=r2((byType[t]||0)+r.annual);
+        var pv=r.provider||'(no provider)';
+        byProvider[pv]=r2((byProvider[pv]||0)+r.annual);
+      }
+      byClaim[r.claimRaw]=(byClaim[r.claimRaw]||0)+1;
+    });
+    function topOf(map,limit){
+      return Object.keys(map).sort(function(a,b){
+        return (map[b]-map[a])||a.localeCompare(b); })
+        .slice(0,limit).map(function(k){return k+' '+money(map[k])+'/yr';})
+        .join(' · ')||'none yet';
+    }
+    var nextExpiry=live.slice().sort(function(a,b){return a.expiresT-b.expiresT;})[0]||null;
+    var gate=[!!project,asOfT!=null,items.length>0&&valid,
+      unknown===0&&items.length>0,
+      expired===0&&renewOverdue===0&&items.length>0];
+    var done=gate.filter(Boolean).length;
+    var score=Math.round(done/gate.length*100);
+    var ready=done===gate.length;
+    var L=[job.title+' — INSURANCE POLICY & RENEWAL TRACKER (your entries, built on this device)',
+      'Free to use. This buys, renews, cancels, claims and',
+      'decides nothing, and is not a coverage determination',
+      '— the policy paper wins. Verify cover, exclusions',
+      'and deadlines with the provider officially. Never',
+      'type a full policy number, passwords or payment',
+      'details here; last digits only.','',
+      'BUSINESS / SHOP / PRACTICE: '+(project||'not named yet')+
+        '  ·  AS OF: '+(asOf||'not dated yet')+
+        '  ·  EXPIRING-SOON WINDOW: '+within+' day(s)',
+      'COVER-CURRENT: '+(ready?'yes — nothing expired or renew-overdue, nothing unknown':
+        'NOT CURRENT — clear the flags below')+
+        '  ·  completeness '+score+'% ('+done+'/'+gate.length+')'+
+        '  ·  policies '+items.length+' · unknown '+unknown+
+        ' · claim-open '+claimOpen+' · expired '+expired+
+        ' · renew-overdue '+renewOverdue+' · expiring-soon '+expiringSoon+
+        ' · critical-expired '+criticalExpired+' · live '+live.length,
+      'PREMIUMS (your amounts only, expired/unknown excluded): annualized '+
+        money(annualTotal)+'/yr ('+live.filter(function(r){return r.annual!=null;}).length+
+        ' recurring polic(ies)) · one-time '+money(oneTimeTotal)+
+        ' (never annualized) · coverage limits on live policies '+money(limitTotal)+
+        ' · average deductible '+(avgDeductible!=null?money(avgDeductible):'none yet'),
+      'ANNUAL PREMIUM BY TYPE: '+topOf(byType,8),
+      'ANNUAL PREMIUM BY PROVIDER: '+topOf(byProvider,8),
+      'NEXT EXPIRY: '+(nextExpiry?nextExpiry.expires+' '+nextExpiry.label+
+        ' ('+nextExpiry.daysLeft+' day(s) left)':'none yet')+
+        '  ·  CLAIM STATUS ON LIVE POLICIES: '+(Object.keys(byClaim).sort().map(function(k){
+          return k+' '+byClaim[k]; }).join(' · ')||'none yet'),
+      '','POLICIES, PROBLEMS FIRST THEN SETTLED'];
+    if(sorted.length) sorted.forEach(function(r){
+      L.push('  ['+r.status.toUpperCase()+'] '+(r.policy||'?')+
+        (r.provider?' · '+r.provider:'')+(r.type?' · '+r.type:'')+
+        (r.ref?' · ref …'+r.ref:'')+(r.covers?' · covers '+r.covers:'')+
+        ' · '+(r.starts||'?')+' to '+(r.expires||'?')+
+        (r.premium!=null?' · premium '+money(r.premium)+' '+r.cycleRaw:'')+
+        (r.annual!=null?' ('+money(r.annual)+'/yr)':'')+
+        (r.deductible!=null?' · deductible '+money(r.deductible):'')+
+        (r.limit!=null?' · limit '+money(r.limit):'')+
+        ' · claim '+(r.claimRaw||'?')+(r.critical?' · critical':'')+
+        (r.renewBy?' · renew by '+r.renewBy:''));
+    });
+    else L.push('  (add one line per policy: policy | provider | type | policy ref (last digits only) | what it covers | starts YYYY-MM-DD | expires YYYY-MM-DD | premium | premium cycle monthly/quarterly/yearly/one-time | deductible | coverage limit | claim status none/open/closed/denied | critical yes/no | renew-by YYYY-MM-DD)');
+    L.push('','Safety: '+safetyFor(job));
+    if(notes) L.push('','NOTES (yours)','  '+notes);
+    L.push('');
+    if(flags.length){ L.push('FLAGS'); flags.forEach(function(f){ L.push('  ! '+f); }); L.push(''); }
+    L.push('Next on this page: asset & equipment register,',
+      'expenses & receipts tracker, referral & partner',
+      'tracker. By Anonymous of Peace.');
+    function csvCell(s){ s=String(s==null?'':s); return /[",\n]/.test(s)?'"'+s.replace(/"/g,'""')+'"':s; }
+    var csv=['policy,provider,type,policy_ref_last_digits,covers,starts,expires,premium,premium_cycle,annualized_premium,deductible,coverage_limit,claim_status,critical,renew_by,computed_status']
+      .concat(sorted.map(function(r){
+        return [r.policy,r.provider,r.type,r.ref,r.covers,r.starts,
+          r.expires,r.premium==null?'':r.premium,r.cycleRaw,
+          r.annual==null?'':r.annual,
+          r.deductible==null?'':r.deductible,r.limit==null?'':r.limit,
+          r.claimRaw,r.criticalRaw,r.renewBy,r.status].map(csvCell).join(','); }))
+      .join('\n')+'\n';
+    return { project:project, items:items, unknown:unknown,
+      claimOpen:claimOpen, expired:expired, renewOverdue:renewOverdue,
+      expiringSoon:expiringSoon, criticalExpired:criticalExpired,
+      annualTotal:annualTotal, oneTimeTotal:oneTimeTotal,
+      limitTotal:limitTotal, avgDeductible:avgDeductible,
+      byType:byType, byProvider:byProvider, byClaim:byClaim,
+      score:score, ready:ready,
+      flags:flags, text:L.join('\n'), csv:csv };
+  }
   var api = { expand: expand, byId: byId, search: search, CALCS: CALCS, calc: calc, money: money,
     hashId: hashId, checklist: checklist, orgPlan: orgPlan, specSheet: specSheet, makeNeed: makeNeed,
     serviceFor: serviceFor, safetyFor: safetyFor, symptomsFor: symptomsFor, guidedFix: guidedFix,
@@ -6084,7 +6335,7 @@
     normalizeQuote: normalizeQuote, compareQuotes: compareQuotes, trackJob: trackJob,
     planAftercare: planAftercare, resolveProblem: resolveProblem,
     RESOLUTION_STAGES: RESOLUTION_STAGES, assessReadiness: assessReadiness,
-    READINESS_STATES: READINESS_STATES, planSchedule: planSchedule, planParts: planParts, measureJob: measureJob, planTools: planTools, planPermits: planPermits, planCleanup: planCleanup, planEstimate: planEstimate, planWorkLog: planWorkLog, planIntake: planIntake, planHandover: planHandover, planRiskAssessment: planRiskAssessment, planQualityInspection: planQualityInspection, planTrainingTracker: planTrainingTracker, planIncidentReport: planIncidentReport, planInventory: planInventory, planRoster: planRoster, planMaintenance: planMaintenance, planSupplierOrders: planSupplierOrders, planReturns: planReturns, planPaymentsDue: planPaymentsDue, planWarranties: planWarranties, planLeads: planLeads, planContracts: planContracts, planServiceMenu: planServiceMenu, planAppointments: planAppointments, planReviews: planReviews, planReferrals: planReferrals, planExpenses: planExpenses, planAssets: planAssets };
+    READINESS_STATES: READINESS_STATES, planSchedule: planSchedule, planParts: planParts, measureJob: measureJob, planTools: planTools, planPermits: planPermits, planCleanup: planCleanup, planEstimate: planEstimate, planWorkLog: planWorkLog, planIntake: planIntake, planHandover: planHandover, planRiskAssessment: planRiskAssessment, planQualityInspection: planQualityInspection, planTrainingTracker: planTrainingTracker, planIncidentReport: planIncidentReport, planInventory: planInventory, planRoster: planRoster, planMaintenance: planMaintenance, planSupplierOrders: planSupplierOrders, planReturns: planReturns, planPaymentsDue: planPaymentsDue, planWarranties: planWarranties, planLeads: planLeads, planContracts: planContracts, planServiceMenu: planServiceMenu, planAppointments: planAppointments, planReviews: planReviews, planReferrals: planReferrals, planExpenses: planExpenses, planAssets: planAssets, planInsurance: planInsurance };
   g.JobsCore = api;
   if (typeof module !== 'undefined' && module.exports) module.exports = api;
 })(typeof window !== 'undefined' ? window : globalThis);
