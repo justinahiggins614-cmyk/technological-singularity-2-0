@@ -424,6 +424,18 @@ job.tasks.map(function(t){return '<li>'+esc(t)+'</li>';}).join('')+'</ul>'+
 '<button id="rosCsv" class="alt" type="button" disabled>Download roster (.csv)</button>'+
 '<button id="rosCopy" class="alt" type="button" disabled>Copy plan</button></p>'+
 '<pre id="rosOut" hidden aria-live="polite"></pre></section>'+
+'<section class="card" aria-label="Customer leads and follow-up pipeline"><h2>Customer leads &amp; follow-ups — overdue first, hot first</h2>'+
+'<p class="muted">Give: the business, shop or place, an as-of date, your due-within window in days (blank = 3), and each lead as name | contact how | source | service wanted | estimated value | stage new/contacted/quoted/won/lost | received YYYY-MM-DD | next follow-up YYYY-MM-DD | hot yes/no. Get: overdue follow-ups first (hot ones first), then unknown, due-soon, scheduled, won and lost, open pipeline vs quoted vs overdue vs won vs lost value at your estimates, a follow-ups-current gate that stays closed while anything is overdue or unknown, and a leads CSV. Your entries only, on this device — contact details you type stay here and in downloads you make, so guard them; this does not message, call, book or quote anyone, invents no win probability, and is not a promise any lead will buy.</p>'+
+'<label>Business / shop / place<input id="leadProject" placeholder="Whose leads these are"></label>'+
+'<label>As-of date<input id="leadAsOf" placeholder="YYYY-MM-DD"></label>'+
+'<label>Due-within window, days (blank = 3)<input id="leadWindow" placeholder="e.g. 3"></label>'+
+'<label>Leads, one per line<textarea id="leadItems" rows="5" placeholder="Sam Rivera | text | referral | water heater quote | 1800 | quoted | 2026-12-27 | 2026-12-30 | yes"></textarea></label>'+
+'<label>Notes<textarea id="leadNotes" rows="2" placeholder="What you promised each lead, in your own words"></textarea></label>'+
+'<p><button id="leadBtn" type="button">Build leads pipeline</button>'+
+'<button id="leadDownload" class="alt" type="button" disabled>Download plan (.txt)</button>'+
+'<button id="leadCsv" class="alt" type="button" disabled>Download leads (.csv)</button>'+
+'<button id="leadCopy" class="alt" type="button" disabled>Copy plan</button></p>'+
+'<pre id="leadOut" hidden aria-live="polite"></pre></section>'+
 '<section class="card" aria-label="Warranty and guarantee tracker"><h2>Warranties &amp; guarantees — cover current, open claims first</h2>'+
 '<p class="muted">Give: the business, shop or place, an as-of date, your expiring-within window in days (blank = 30), and each warranty as item | provider | ref/serial | start YYYY-MM-DD | expires YYYY-MM-DD | coverage | covered value | claim status none/open/approved/denied/closed | critical yes/no. Get: open claims first, then expired, unknown, expiring-soon and active, covered value still active vs expiring vs expired vs under open claim at your values, a cover-current gate that stays closed while a critical warranty is expired or anything is unknown, and a warranties CSV. Your entries only, on this device; this does not file, chase or decide any claim and is not a determination that anything is covered — the warranty paper itself wins, so keep it and proof of purchase.</p>'+
 '<label>Business / shop / place<input id="warProject" placeholder="Whose warranties these are"></label>'+
@@ -926,6 +938,18 @@ document.getElementById('rosBtn').onclick=function(){
 document.getElementById('rosDownload').onclick=function(){if(lastRos)download(job.id+'-roster-plan.txt',lastRos.text);};
 document.getElementById('rosCsv').onclick=function(){if(lastRos)download(job.id+'-roster.csv',lastRos.csv);};
 document.getElementById('rosCopy').onclick=function(){if(lastRos)copyText(lastRos.text);};
+var lastLead=null;
+document.getElementById('leadBtn').onclick=function(){
+ function v(id){return document.getElementById(id).value;}
+ lastLead=C.planLeads(job,{ project:v('leadProject'), asOf:v('leadAsOf'),
+  dueWithin:v('leadWindow'), items:v('leadItems'), notes:v('leadNotes') });
+ var o=document.getElementById('leadOut');o.hidden=false;o.textContent=lastLead.text;
+ document.getElementById('leadDownload').disabled=false;
+ document.getElementById('leadCsv').disabled=false;
+ document.getElementById('leadCopy').disabled=false;};
+document.getElementById('leadDownload').onclick=function(){if(lastLead)download(job.id+'-leads.txt',lastLead.text);};
+document.getElementById('leadCsv').onclick=function(){if(lastLead)download(job.id+'-leads.csv',lastLead.csv);};
+document.getElementById('leadCopy').onclick=function(){if(lastLead)copyText(lastLead.text);};
 var lastWar=null;
 document.getElementById('warBtn').onclick=function(){
  function v(id){return document.getElementById(id).value;}

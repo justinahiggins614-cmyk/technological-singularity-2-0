@@ -4291,6 +4291,195 @@
       score:score, ready:ready, flags:flags,
       text:L.join('\n'), csv:csv };
   }
+  /* Hourly 2026-12-29 20:12: customer leads & follow-up
+     pipeline. Intake covered one client starting work, but
+     nothing aged every enquiry before it becomes a job:
+     each line name | contact how | source | service wanted |
+     estimated value | stage new/contacted/quoted/won/lost |
+     received YYYY-MM-DD | next follow-up YYYY-MM-DD | hot
+     yes/no, judged against your as-of date and due-within
+     window (blank window = 3 days). Overdue follow-ups
+     first (hot ones first), then unknown, due-soon,
+     scheduled, won and lost. Any overdue or unknown open
+     lead keeps the follow-ups-current gate closed. Your
+     entries only, on this device: contact details you type
+     stay here and in downloads you make — this does not
+     message, call, book or quote anyone, invents no win
+     probability, and is not a promise any lead will buy. */
+  function planLeads(job, input){
+    input=input||{};
+    var project=clip(input.project,160);
+    var notes=clip(input.notes,600);
+    function parseDate(v){
+      var m=/^(\d{4})-(\d{2})-(\d{2})$/.exec(String(v||'').trim());
+      if(!m) return null;
+      var t=Date.UTC(+m[1],+m[2]-1,+m[3]);
+      var d=new Date(t);
+      if(d.getUTCFullYear()!==+m[1]||d.getUTCMonth()!==+m[2]-1||d.getUTCDate()!==+m[3]) return null;
+      return t;
+    }
+    function num(v){
+      if(v==null||String(v).trim()==='') return null;
+      var n=Number(String(v).replace(/[$,]/g,''));
+      return isFinite(n)?n:null;
+    }
+    function money(n){ return '$'+n.toFixed(2); }
+    function r2(n){ return Math.round(n*100)/100; }
+    var asOf=clip(input.asOf,40), asOfT=parseDate(asOf);
+    var windowDays=num(input.dueWithin);
+    if(windowDays==null) windowDays=3;
+    var flags=[];
+    var items=String(input.items==null?'':input.items).split('\n')
+      .map(function(s){return s.trim();}).filter(function(s){return !!s;})
+      .map(function(line){
+        var p=line.split('|').map(function(s){return s.trim();});
+        return { name:clip(p[0]||'',160), contact:clip(p[1]||'',160),
+          source:clip(p[2]||'',120), service:clip(p[3]||'',200),
+          value:num(p[4]), valueRaw:clip(p[4]||'',40),
+          stageRaw:clip(p[5]||'',40).toLowerCase(),
+          received:clip(p[6]||'',40), receivedT:parseDate(p[6]||''),
+          next:clip(p[7]||'',40), nextT:parseDate(p[7]||''),
+          hotRaw:clip(p[8]||'',20).toLowerCase() };
+      });
+    if(!project) flags.push('business, shop or place not named — write whose leads these are');
+    if(asOfT==null) flags.push('as-of date is not valid YYYY-MM-DD — overdue follow-ups cannot be judged without it');
+    if(windowDays<0) flags.push('due-within window cannot be negative');
+    if(!items.length) flags.push('no leads listed — one per line: name | contact how | source | service wanted | estimated value | stage new/contacted/quoted/won/lost | received YYYY-MM-DD | next follow-up YYYY-MM-DD | hot yes/no');
+    var seen={}, valid=true;
+    items.forEach(function(r){
+      var label='"'+(r.name||'?')+'"'+(r.service?' ('+r.service+')':'');
+      if(!r.name){ valid=false; flags.push('name is missing on a line — name the lead'); }
+      if(!r.contact) flags.push('no contact how written for: '+label+' — how do you reach them?');
+      if(!r.source) flags.push('no source written for: '+label+' — where did this lead come from?');
+      if(!r.service) flags.push('no service wanted written for: '+label);
+      var key=(r.name+'|'+r.service).toLowerCase();
+      if(r.name&&seen[key]) flags.push('duplicate name + service listed twice: '+label);
+      seen[key]=true;
+      if(r.valueRaw&&r.value==null){ valid=false; flags.push('estimated value is not a number for: '+label); }
+      if(r.value!=null&&r.value<0){ valid=false; flags.push('estimated value cannot be negative for: '+label); }
+      var stageKnown=/^(new|contacted|quoted|won|lost)$/.test(r.stageRaw);
+      if(!stageKnown) flags.push('stage not written as new/contacted/quoted/won/lost for: '+label);
+      r.open=stageKnown&&r.stageRaw!=='won'&&r.stageRaw!=='lost';
+      if(r.received&&r.receivedT==null){ valid=false; flags.push('received date is not valid YYYY-MM-DD for: '+label); }
+      if(r.next&&r.nextT==null){ valid=false; flags.push('next follow-up date is not valid YYYY-MM-DD for: '+label); }
+      if(r.receivedT!=null&&asOfT!=null&&r.receivedT>asOfT)
+        flags.push('received date is in the future for: '+label+' — check the date');
+      if(r.receivedT!=null&&r.nextT!=null&&r.nextT<r.receivedT)
+        flags.push('next follow-up is before the received date for: '+label);
+      r.hot=(r.hotRaw==='yes');
+      if(r.hotRaw&&!/^(yes|no)$/.test(r.hotRaw))
+        flags.push('hot not written as yes or no for: '+label);
+      r.daysToNext=(r.nextT!=null&&asOfT!=null)?
+        Math.round((r.nextT-asOfT)/86400000):null;
+      r.waitingDays=(r.receivedT!=null&&asOfT!=null)?
+        Math.round((asOfT-r.receivedT)/86400000):null;
+      if(r.stageRaw==='won') r.status='won';
+      else if(r.stageRaw==='lost') r.status='lost';
+      else if(!stageKnown||r.nextT==null||asOfT==null) r.status='unknown';
+      else if(r.daysToNext<0) r.status='overdue';
+      else if(r.daysToNext<=windowDays) r.status='due-soon';
+      else r.status='scheduled';
+      if(r.status==='overdue') flags.push((r.hot?'HOT OVERDUE FOLLOW-UP: ':'OVERDUE FOLLOW-UP: ')+
+        label+' — due '+r.next+', '+(-r.daysToNext)+
+        ' day(s) ago, stage '+r.stageRaw+
+        (r.waitingDays!=null?', waiting '+r.waitingDays+' day(s) since received':'')+
+        '; contact them or mark won/lost honestly');
+      if(r.status==='unknown') flags.push('UNKNOWN — no usable stage or next follow-up date to judge: '+label);
+      if(r.status==='due-soon') flags.push('FOLLOW UP SOON: '+label+
+        ' — due '+r.next+' ('+r.daysToNext+' day(s) from as-of)'+
+        (r.hot?', marked hot':''));
+      if(r.open&&r.stageRaw==='new'&&r.waitingDays!=null&&r.waitingDays>=2)
+        flags.push('STILL NEW after '+r.waitingDays+' day(s): '+label+
+          ' — first contact has not happened yet on your own record');
+    });
+    var rank={overdue:0,unknown:1,'due-soon':2,scheduled:3,won:4,lost:5};
+    var sorted=items.slice().sort(function(a,b){
+      return (rank[a.status]-rank[b.status])||
+        ((b.hot?1:0)-(a.hot?1:0))||
+        ((a.daysToNext==null?Infinity:a.daysToNext)-
+         (b.daysToNext==null?Infinity:b.daysToNext))||
+        a.name.localeCompare(b.name); });
+    function count(st){ return items.filter(function(r){return r.status===st;}).length; }
+    var overdue=count('overdue'), unknown=count('unknown'),
+        dueSoon=count('due-soon'), scheduled=count('scheduled'),
+        won=count('won'), lost=count('lost');
+    var hotOverdue=items.filter(function(r){
+      return r.status==='overdue'&&r.hot; }).length;
+    function sumVal(list){ return r2(list.reduce(function(s,r){
+      return s+(r.value||0);},0)); }
+    var openValue=sumVal(items.filter(function(r){return r.open;}));
+    var quotedValue=sumVal(items.filter(function(r){
+      return r.stageRaw==='quoted'; }));
+    var overdueValue=sumVal(items.filter(function(r){
+      return r.status==='overdue'; }));
+    var wonValue=sumVal(items.filter(function(r){
+      return r.stageRaw==='won'; }));
+    var lostValue=sumVal(items.filter(function(r){
+      return r.stageRaw==='lost'; }));
+    var gate=[!!project,items.length>0,valid&&items.length>0&&asOfT!=null,
+      overdue===0&&items.length>0,unknown===0&&items.length>0];
+    var done=gate.filter(Boolean).length;
+    var score=Math.round(done/gate.length*100);
+    var ready=done===gate.length;
+    var L=[job.title+' — CUSTOMER LEADS & FOLLOW-UP PLAN (your entries, built on this device)',
+      'Free to use. This does not message, call, book or quote',
+      'anyone, invents no win probability, and is not a promise',
+      'any lead will buy. Contact details you typed stay on',
+      'this device and in downloads you make — guard them.','',
+      'BUSINESS / SHOP / PLACE: '+(project||'not named yet')+
+        '  ·  AS OF: '+(asOfT==null?'not valid yet':asOf)+
+        '  ·  DUE-WITHIN WINDOW: '+windowDays+' day(s)',
+      'FOLLOW-UPS CURRENT: '+(ready?'yes — nothing overdue and nothing unknown':
+        'NOT CURRENT — clear the overdue/unknown flags below')+
+        '  ·  completeness '+score+'% ('+done+'/'+gate.length+')'+
+        '  ·  leads '+items.length+' · overdue '+overdue+
+        ' (hot '+hotOverdue+') · due soon '+dueSoon+
+        ' · scheduled '+scheduled+' · won '+won+' · lost '+lost+
+        ' · unknown '+unknown,
+      'OPEN PIPELINE VALUE (your estimates): '+money(openValue)+
+        '  ·  QUOTED: '+money(quotedValue)+
+        '  ·  OVERDUE: '+money(overdueValue)+
+        '  ·  WON: '+money(wonValue)+
+        '  ·  LOST: '+money(lostValue),
+      '','LEADS, OVERDUE FOLLOW-UPS FIRST (HOT FIRST)'];
+    if(sorted.length) sorted.forEach(function(r){
+      L.push('  ['+r.status.toUpperCase()+'] '+(r.name||'?')+
+        (r.service?' · wants '+r.service:'')+
+        (r.stageRaw?' · stage '+r.stageRaw:'')+
+        (r.value!=null?' · est. '+money(r.value):'')+
+        (r.hot?' · hot':'')+
+        (r.source?' · via '+r.source:'')+
+        (r.received?' · received '+r.received+
+          (r.waitingDays!=null?' ('+r.waitingDays+' day(s) ago)':''):'')+
+        (r.next?' · next follow-up '+r.next+
+          (r.daysToNext!=null&&r.open?' ('+(r.daysToNext<0?(-r.daysToNext)+' day(s) overdue':
+            r.daysToNext+' day(s) from as-of')+')':''):''));
+    });
+    else L.push('  (add one lead per line: name | contact how | source | service | value | stage | received | next follow-up | hot)');
+    L.push('','Safety: '+safetyFor(job));
+    if(notes) L.push('','NOTES (yours)','  '+notes);
+    L.push('');
+    if(flags.length){ L.push('FLAGS'); flags.forEach(function(f){ L.push('  ! '+f); }); L.push(''); }
+    L.push('Next on this page: client intake checklist, estimate &',
+      'invoice builder, job tracker.',
+      'By Anonymous of Peace.');
+    function csvCell(s){ s=String(s==null?'':s); return /[",\n]/.test(s)?'"'+s.replace(/"/g,'""')+'"':s; }
+    var csv=['name,contact_how,source,service_wanted,estimated_value,stage,received,next_follow_up,hot,computed_status']
+      .concat(sorted.map(function(r){
+        return [r.name,r.contact,r.source,r.service,
+          r.value==null?'':r.value,r.stageRaw,r.received,r.next,
+          r.hot?'yes':'no',r.status]
+          .map(csvCell).join(','); }))
+      .join('\n')+'\n';
+    return { project:project, items:items, overdue:overdue,
+      hotOverdue:hotOverdue, dueSoon:dueSoon, scheduled:scheduled,
+      won:won, lost:lost, unknown:unknown,
+      openValue:openValue, quotedValue:quotedValue,
+      overdueValue:overdueValue, wonValue:wonValue,
+      lostValue:lostValue,
+      score:score, ready:ready, flags:flags,
+      text:L.join('\n'), csv:csv };
+  }
   var api = { expand: expand, byId: byId, search: search, CALCS: CALCS, calc: calc, money: money,
     hashId: hashId, checklist: checklist, orgPlan: orgPlan, specSheet: specSheet, makeNeed: makeNeed,
     serviceFor: serviceFor, safetyFor: safetyFor, symptomsFor: symptomsFor, guidedFix: guidedFix,
@@ -4304,7 +4493,7 @@
     normalizeQuote: normalizeQuote, compareQuotes: compareQuotes, trackJob: trackJob,
     planAftercare: planAftercare, resolveProblem: resolveProblem,
     RESOLUTION_STAGES: RESOLUTION_STAGES, assessReadiness: assessReadiness,
-    READINESS_STATES: READINESS_STATES, planSchedule: planSchedule, planParts: planParts, measureJob: measureJob, planTools: planTools, planPermits: planPermits, planCleanup: planCleanup, planEstimate: planEstimate, planWorkLog: planWorkLog, planIntake: planIntake, planHandover: planHandover, planRiskAssessment: planRiskAssessment, planQualityInspection: planQualityInspection, planTrainingTracker: planTrainingTracker, planIncidentReport: planIncidentReport, planInventory: planInventory, planRoster: planRoster, planMaintenance: planMaintenance, planSupplierOrders: planSupplierOrders, planReturns: planReturns, planPaymentsDue: planPaymentsDue, planWarranties: planWarranties };
+    READINESS_STATES: READINESS_STATES, planSchedule: planSchedule, planParts: planParts, measureJob: measureJob, planTools: planTools, planPermits: planPermits, planCleanup: planCleanup, planEstimate: planEstimate, planWorkLog: planWorkLog, planIntake: planIntake, planHandover: planHandover, planRiskAssessment: planRiskAssessment, planQualityInspection: planQualityInspection, planTrainingTracker: planTrainingTracker, planIncidentReport: planIncidentReport, planInventory: planInventory, planRoster: planRoster, planMaintenance: planMaintenance, planSupplierOrders: planSupplierOrders, planReturns: planReturns, planPaymentsDue: planPaymentsDue, planWarranties: planWarranties, planLeads: planLeads };
   g.JobsCore = api;
   if (typeof module !== 'undefined' && module.exports) module.exports = api;
 })(typeof window !== 'undefined' ? window : globalThis);
