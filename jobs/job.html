@@ -424,6 +424,18 @@ job.tasks.map(function(t){return '<li>'+esc(t)+'</li>';}).join('')+'</ul>'+
 '<button id="rosCsv" class="alt" type="button" disabled>Download roster (.csv)</button>'+
 '<button id="rosCopy" class="alt" type="button" disabled>Copy plan</button></p>'+
 '<pre id="rosOut" hidden aria-live="polite"></pre></section>'+
+'<section class="card" aria-label="Referral and partner tracker"><h2>Referral &amp; partner tracker — thank, follow up, settle fees</h2>'+
+'<p class="muted">Give: the business, shop or practice, an as-of date, your act-within window in days (blank means 7), and each referral as direction in/out (in = sent to you, out = you sent them) | partner/referrer | contact-how | client/job ref | service | date referred YYYY-MM-DD | status new/contacted/quoted/won/lost | job value | referral fee amount | fee status owed/paid/waived/none | thanked yes/no | next follow-up YYYY-MM-DD. Get: unknown first, then follow-up overdue (open past its follow-up date, or still new past your window), won but unthanked past your window, fee still owed, open and won/lost settled, direction and status counts, won-in, won-out and open pipeline value and fees owed vs paid at your amounts only, conversion of decided referrals, top partners by lines entered, a referrals-current gate that stays closed while any follow-up is overdue, any won referral is unthanked past your window, or anything is unknown/invalid, and a referrals CSV. Your entries only, on this device — this messages, thanks and pays nobody, and contact details you type stay on your device and in downloads you make, so guard them. Disclose referral fees where law or platform rules require it; some fields ban kickbacks, so verify officially.</p>'+
+'<label>Business / shop / practice<input id="refProject" placeholder="Whose referrals these are"></label>'+
+'<label>As of<input id="refAsOf" placeholder="YYYY-MM-DD"></label>'+
+'<label>Act within (days, blank = 7)<input id="refWindow" placeholder="7"></label>'+
+'<label>Referrals, one per line<textarea id="refItems" rows="5" placeholder="in | Ada at City Realty | text | Lopez kitchen | leak repair | 2026-12-20 | won | 850 | 50 | owed | yes | "></textarea></label>'+
+'<label>Notes<textarea id="refNotes" rows="2" placeholder="Partner terms, in your own words"></textarea></label>'+
+'<p><button id="refBtn" type="button">Build referral tracker</button>'+
+'<button id="refDownload" class="alt" type="button" disabled>Download referrals (.txt)</button>'+
+'<button id="refCsv" class="alt" type="button" disabled>Download referrals (.csv)</button>'+
+'<button id="refCopy" class="alt" type="button" disabled>Copy referrals</button></p>'+
+'<pre id="refOut" hidden aria-live="polite"></pre></section>'+
 '<section class="card" aria-label="Customer reviews and feedback tracker"><h2>Customer reviews &amp; feedback tracker — answer the unhappy first</h2>'+
 '<p class="muted">Give: the business, shop or place, an as-of date, your respond-within window in days (blank means 3), and each review as source/platform | reviewer name/handle | date YYYY-MM-DD | rating 1-5 or blank | service/job ref | text summary | sentiment positive/neutral/negative or blank (blank derives from rating: 4-5 positive, 3 neutral, 1-2 negative) | status new/responded/resolved/escalated/flagged | response date | follow-up owner. Get: unknown first, then unresponded negative oldest first with overdue past your window called out, unresponded, escalated/flagged and responded/resolved, counts by status, sentiment and source, average rating and 1-5 distribution from entered ratings only, response rate, average days to respond, a reviews-current gate that stays closed while any negative review is unresponded overdue, anything is escalated/flagged unresolved, or anything is unknown/invalid, and a reviews CSV. Your entries only, on this device — this posts, replies, messages and removes nothing and fetches no platform rating, and reviewer details you type stay on your device and in downloads you make, so guard them. Never post or solicit fake reviews: follow platform rules and consumer law, and verify officially.</p>'+
 '<label>Business / shop / place<input id="revProject" placeholder="Whose reviews these are"></label>'+
@@ -985,6 +997,18 @@ document.getElementById('rosBtn').onclick=function(){
 document.getElementById('rosDownload').onclick=function(){if(lastRos)download(job.id+'-roster-plan.txt',lastRos.text);};
 document.getElementById('rosCsv').onclick=function(){if(lastRos)download(job.id+'-roster.csv',lastRos.csv);};
 document.getElementById('rosCopy').onclick=function(){if(lastRos)copyText(lastRos.text);};
+var lastRef=null;
+document.getElementById('refBtn').onclick=function(){
+ function v(id){return document.getElementById(id).value;}
+ lastRef=C.planReferrals(job,{ project:v('refProject'), asOf:v('refAsOf'),
+  windowDays:v('refWindow'), items:v('refItems'), notes:v('refNotes') });
+ var o=document.getElementById('refOut');o.hidden=false;o.textContent=lastRef.text;
+ document.getElementById('refDownload').disabled=false;
+ document.getElementById('refCsv').disabled=false;
+ document.getElementById('refCopy').disabled=false;};
+document.getElementById('refDownload').onclick=function(){if(lastRef)download(job.id+'-referral-tracker.txt',lastRef.text);};
+document.getElementById('refCsv').onclick=function(){if(lastRef)download(job.id+'-referral-tracker.csv',lastRef.csv);};
+document.getElementById('refCopy').onclick=function(){if(lastRef)copyText(lastRef.text);};
 var lastRev=null;
 document.getElementById('revBtn').onclick=function(){
  function v(id){return document.getElementById(id).value;}

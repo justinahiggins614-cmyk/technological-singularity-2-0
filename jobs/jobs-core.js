@@ -5348,6 +5348,249 @@
       score:score, ready:ready,
       flags:flags, text:L.join('\n'), csv:csv };
   }
+  /* Hourly 2026-12-30 01:12: referral & partner tracker.
+     Leads hold prospects and reviews hold judgement, but
+     nothing held the people who send work either way:
+     each line direction in/out | partner/referrer |
+     contact-how | client/job ref | service | date
+     referred | status new/contacted/quoted/won/lost |
+     job value | referral fee amount | fee status
+     owed/paid/waived/none | thanked yes/no | next
+     follow-up date. Unknown first, then follow-up
+     overdue (open past its follow-up date, or still new
+     past your window), unthanked won past your window,
+     fee still owed, open, then won/lost settled.
+     Referrals-current gate stays closed while any
+     follow-up is overdue, any won referral is unthanked
+     past your window, or anything is unknown/invalid.
+     Your entries only: this messages, thanks and pays
+     nobody, and contact details stay on device. Disclose
+     referral fees where law or platform rules require it;
+     some fields ban kickbacks — verify officially. */
+  function planReferrals(job, input){
+    input=input||{};
+    var project=clip(input.project,160);
+    var notes=clip(input.notes,600);
+    function r1(n){ return Math.round(n*10)/10; }
+    function r2(n){ return Math.round(n*100)/100; }
+    function money(n){ return '$'+r2(n).toLocaleString('en-US',
+      {minimumFractionDigits:2,maximumFractionDigits:2}); }
+    function parseDate(v){
+      var m=/^(\d{4})-(\d{2})-(\d{2})$/.exec(String(v||'').trim());
+      if(!m) return null;
+      var t=Date.UTC(+m[1],+m[2]-1,+m[3]);
+      var d=new Date(t);
+      if(d.getUTCFullYear()!==+m[1]||d.getUTCMonth()!==+m[2]-1||d.getUTCDate()!==+m[3]) return null;
+      return t;
+    }
+    function parseMoney(v){
+      var s=String(v||'').trim().replace(/^\$/,'').replace(/,/g,'');
+      if(!s) return null;
+      var n=Number(s);
+      return isFinite(n)?n:NaN;
+    }
+    var asOf=clip(input.asOf,40), asOfT=parseDate(asOf);
+    var win=parseInt(input.windowDays,10);
+    if(!isFinite(win)||win<0) win=7;
+    if(win>365) win=365;
+    var flags=[];
+    var items=String(input.items==null?'':input.items).split('\n')
+      .map(function(s){return s.trim();}).filter(function(s){return !!s;})
+      .map(function(line){
+        var p=line.split('|').map(function(s){return s.trim();});
+        return { directionRaw:clip(p[0]||'',20).toLowerCase(),
+          partner:clip(p[1]||'',120), contact:clip(p[2]||'',160),
+          client:clip(p[3]||'',160), service:clip(p[4]||'',160),
+          date:clip(p[5]||'',40), statusRaw:clip(p[6]||'',40).toLowerCase(),
+          valueRaw:clip(p[7]||'',40), feeRaw:clip(p[8]||'',40),
+          feeStatusRaw:clip(p[9]||'',40).toLowerCase(),
+          thankedRaw:clip(p[10]||'',20).toLowerCase(),
+          followUp:clip(p[11]||'',40) };
+      });
+    if(!project) flags.push('business, shop or practice not named — write whose referrals these are');
+    if(asOfT==null) flags.push('no usable as-of date (YYYY-MM-DD) — overdue cannot be judged');
+    if(!items.length) flags.push('no referrals listed — one per line: direction in/out | partner/referrer | contact-how | client/job ref | service | date referred YYYY-MM-DD | status new/contacted/quoted/won/lost | job value | referral fee amount | fee status owed/paid/waived/none | thanked yes/no | next follow-up YYYY-MM-DD');
+    var seen={}, valid=true;
+    items.forEach(function(r){
+      var label='"'+(r.partner||'?')+(r.client?' for '+r.client:'')+'"';
+      r.label=label;
+      r.directionKnown=/^(in|out)$/.test(r.directionRaw);
+      if(!r.directionKnown) flags.push('direction not written as in/out for: '+label+' — in = sent to you, out = you sent them');
+      if(!r.partner) flags.push('partner/referrer name is missing on a line — write who sent or received it');
+      if(!r.contact) flags.push('no contact-how written for: '+label);
+      if(!r.client) flags.push('no client/job ref written for: '+label);
+      if(!r.service) flags.push('no service written for: '+label);
+      r.dateT=parseDate(r.date);
+      if(r.dateT==null) flags.push('date referred is not a real YYYY-MM-DD date for: '+label);
+      r.statusKnown=/^(new|contacted|quoted|won|lost)$/.test(r.statusRaw);
+      if(!r.statusKnown) flags.push('status not written as new/contacted/quoted/won/lost for: '+label);
+      r.value=parseMoney(r.valueRaw); r.valueBad=false;
+      if(r.valueRaw&&(!isFinite(r.value)||r.value<0)){ r.valueBad=true; valid=false;
+        flags.push('job value is not a usable amount for: '+label); r.value=null; }
+      r.fee=parseMoney(r.feeRaw); r.feeBad=false;
+      if(r.feeRaw&&(!isFinite(r.fee)||r.fee<0)){ r.feeBad=true; valid=false;
+        flags.push('referral fee is not a usable amount for: '+label); r.fee=null; }
+      r.feeStatusKnown=/^(owed|paid|waived|none)$/.test(r.feeStatusRaw);
+      if(!r.feeStatusKnown) flags.push('fee status not written as owed/paid/waived/none for: '+label);
+      if(r.fee!=null&&r.fee>0&&r.feeStatusRaw==='none')
+        flags.push('fee amount written but fee status is none for: '+label+' — owed, paid or waived?');
+      if((r.feeStatusRaw==='owed'||r.feeStatusRaw==='paid')&&!(r.fee>0))
+        flags.push('fee status is '+r.feeStatusRaw+' but no fee amount written for: '+label);
+      r.thankedKnown=/^(yes|no)$/.test(r.thankedRaw);
+      if(!r.thankedKnown) flags.push('thanked not written as yes/no for: '+label);
+      r.followT=r.followUp?parseDate(r.followUp):null;
+      if(r.followUp&&r.followT==null){ valid=false;
+        flags.push('next follow-up is not a real YYYY-MM-DD date for: '+label); }
+      if(r.followT!=null&&r.dateT!=null&&r.followT<r.dateT){ valid=false;
+        flags.push('next follow-up is before the date referred for: '+label+' — check the dates'); }
+      var key=(r.directionRaw+'|'+r.partner+'|'+r.client+'|'+r.date).toLowerCase();
+      if(r.partner&&seen[key]) flags.push('same direction, partner, client and date listed twice: '+label);
+      seen[key]=true;
+      r.ageDays=(asOfT!=null&&r.dateT!=null)?
+        Math.round((asOfT-r.dateT)/86400000):null;
+      if(r.ageDays!=null&&r.ageDays<0)
+        flags.push('date referred is after the as-of date for: '+label+' — check the dates');
+      r.open=/^(new|contacted|quoted)$/.test(r.statusRaw);
+      r.usable=r.directionKnown&&r.statusKnown&&r.dateT!=null&&
+        r.feeStatusKnown&&r.thankedKnown&&!r.valueBad&&!r.feeBad;
+      r.followOverdue=r.usable&&r.open&&asOfT!=null&&
+        ((r.followT!=null&&r.followT<asOfT)||
+         (r.statusRaw==='new'&&r.followT==null&&r.ageDays!=null&&r.ageDays>win));
+      r.unthanked=r.usable&&r.statusRaw==='won'&&r.thankedRaw==='no';
+      r.unthankedOverdue=r.unthanked&&r.ageDays!=null&&r.ageDays>win;
+      r.feeOwed=r.usable&&r.feeStatusRaw==='owed';
+    });
+    items.forEach(function(r){
+      if(!r.usable) r.status='unknown';
+      else if(r.followOverdue) r.status='follow-up-overdue';
+      else if(r.unthankedOverdue) r.status='unthanked-overdue';
+      else if(r.feeOwed) r.status='fee-owed';
+      else if(r.open) r.status='open-'+r.statusRaw;
+      else r.status=r.statusRaw;
+      if(r.status==='unknown') flags.push('UNKNOWN — no usable direction, date, status, fee status or thanked to judge: '+r.label);
+      if(r.status==='follow-up-overdue') flags.push(
+        'FOLLOW-UP OVERDUE ('+r.ageDays+' day(s) since referred'+
+        (r.followUp?', follow-up was '+r.followUp:', still new past your '+win+'-day window')+
+        '): '+r.label+' — follow up yourself; this page messages nobody');
+      if(r.status==='unthanked-overdue') flags.push(
+        'WON BUT UNTHANKED OVERDUE ('+r.ageDays+' day(s) since referred, past your '+
+        win+'-day window): '+r.label+' — thank them yourself; this page thanks nobody');
+      else if(r.unthanked&&r.status!=='unknown') flags.push(
+        'won but not thanked yet: '+r.label);
+      if(r.feeOwed) flags.push('REFERRAL FEE STILL OWED ('+
+        money(r.fee||0)+'): '+r.label+
+        ' — pay it yourself if it is truly owed; this page pays nobody');
+    });
+    var rank={unknown:0,'follow-up-overdue':1,'unthanked-overdue':2,
+      'fee-owed':3,'open-new':4,'open-contacted':5,'open-quoted':6,
+      won:7,lost:8};
+    var sorted=items.slice().sort(function(x,y){
+      return (rank[x.status]-rank[y.status])||
+        ((x.dateT==null?9e15:x.dateT)-(y.dateT==null?9e15:y.dateT))||
+        x.partner.localeCompare(y.partner); });
+    function count(st){ return items.filter(function(r){return r.status===st;}).length; }
+    function sum(list,f){ return r2(list.reduce(function(s,r){return s+(f(r)||0);},0)); }
+    var unknown=count('unknown'),
+        followOverdue=count('follow-up-overdue'),
+        unthankedOverdue=count('unthanked-overdue'),
+        unthanked=items.filter(function(r){return r.unthanked;}).length,
+        feeOwedCount=items.filter(function(r){return r.feeOwed;}).length;
+    var byDirection={ 'in':0, out:0 };
+    var byStatus={ 'new':0, contacted:0, quoted:0, won:0, lost:0 };
+    var byPartner={};
+    items.forEach(function(r){
+      if(r.directionKnown) byDirection[r.directionRaw]++;
+      if(r.statusKnown) byStatus[r.statusRaw]++;
+      var p=r.partner||'(no partner)';
+      byPartner[p]=(byPartner[p]||0)+1;
+    });
+    var wonIn=items.filter(function(r){return r.statusRaw==='won'&&r.directionRaw==='in';});
+    var wonOut=items.filter(function(r){return r.statusRaw==='won'&&r.directionRaw==='out';});
+    var openItems=items.filter(function(r){return r.open&&r.usable;});
+    var decided=byStatus.won+byStatus.lost;
+    var conversion=decided?r1(byStatus.won/decided*100):null;
+    var feesOwed=sum(items.filter(function(r){return r.feeOwed;}),
+      function(r){return r.fee;});
+    var feesPaid=sum(items.filter(function(r){return r.feeStatusRaw==='paid';}),
+      function(r){return r.fee;});
+    var topPartners=Object.keys(byPartner).sort(function(a,b){
+      return (byPartner[b]-byPartner[a])||a.localeCompare(b); })
+      .slice(0,5).map(function(k){return k+' '+byPartner[k];}).join(' · ')||'none yet';
+    var gate=[!!project,asOfT!=null,items.length>0&&valid,
+      unknown===0&&items.length>0,
+      followOverdue===0&&unthankedOverdue===0&&items.length>0];
+    var done=gate.filter(Boolean).length;
+    var score=Math.round(done/gate.length*100);
+    var ready=done===gate.length;
+    var L=[job.title+' — REFERRAL & PARTNER TRACKER (your entries, built on this device)',
+      'Free to use. This messages, thanks and pays nobody —',
+      'every entry is yours, and contact details you type stay',
+      'on this device and in downloads you make, so guard them.',
+      'Disclose referral fees where law or platform rules',
+      'require it; some fields ban kickbacks — verify officially.','',
+      'BUSINESS / SHOP / PRACTICE: '+(project||'not named yet')+
+        '  ·  AS OF: '+(asOf||'not dated yet')+
+        '  ·  ACT WITHIN: '+win+' day(s)',
+      'REFERRALS-CURRENT: '+(ready?'yes — no follow-up overdue, no won referral unthanked past your window, nothing unknown':
+        'NOT CURRENT — clear the flags below')+
+        '  ·  completeness '+score+'% ('+done+'/'+gate.length+')'+
+        '  ·  referrals '+items.length+' · unknown '+unknown+
+        ' · follow-up-overdue '+followOverdue+
+        ' · unthanked-overdue '+unthankedOverdue+
+        ' · unthanked '+unthanked+
+        ' · fee-owed lines '+feeOwedCount,
+      'DIRECTION: in to you '+byDirection['in']+' · out from you '+byDirection.out+
+        '  ·  BY STATUS (yours): new '+byStatus['new']+
+        ' · contacted '+byStatus.contacted+' · quoted '+byStatus.quoted+
+        ' · won '+byStatus.won+' · lost '+byStatus.lost,
+      'VALUE (your amounts only): won in '+money(sum(wonIn,function(r){return r.value;}))+
+        ' ('+wonIn.length+') · won out '+money(sum(wonOut,function(r){return r.value;}))+
+        ' ('+wonOut.length+') · open pipeline '+
+        money(sum(openItems,function(r){return r.value;}))+
+        ' ('+openItems.length+')',
+      'FEES (your amounts only): still owed '+money(feesOwed)+
+        ' · paid '+money(feesPaid)+
+        '  ·  CONVERSION: '+(conversion==null?'no won/lost decided yet':
+          conversion+'% won of '+decided+' decided'),
+      'TOP PARTNERS (by lines entered): '+topPartners,
+      '','REFERRALS, PROBLEMS FIRST THEN SETTLED'];
+    if(sorted.length) sorted.forEach(function(r){
+      L.push('  ['+r.status.toUpperCase()+'] '+(r.date||'?')+
+        ' · '+(r.directionRaw||'?')+' · '+(r.partner||'?')+
+        (r.client?' · '+r.client:'')+(r.service?' · '+r.service:'')+
+        ' · '+(r.statusRaw||'?')+
+        (r.value!=null?' · value '+money(r.value):'')+
+        (r.fee!=null&&r.fee>0?' · fee '+money(r.fee)+' '+(r.feeStatusRaw||'?'):'')+
+        ' · thanked '+(r.thankedRaw||'?')+
+        (r.followUp?' · follow up '+r.followUp:''));
+    });
+    else L.push('  (add one line per referral: direction in/out | partner | contact-how | client/job ref | service | date referred | status new/contacted/quoted/won/lost | job value | referral fee | fee status owed/paid/waived/none | thanked yes/no | next follow-up)');
+    L.push('','Safety: '+safetyFor(job));
+    if(notes) L.push('','NOTES (yours)','  '+notes);
+    L.push('');
+    if(flags.length){ L.push('FLAGS'); flags.forEach(function(f){ L.push('  ! '+f); }); L.push(''); }
+    L.push('Next on this page: customer reviews & feedback',
+      'tracker, appointment & booking diary, customer leads &',
+      'follow-up pipeline. By Anonymous of Peace.');
+    function csvCell(s){ s=String(s==null?'':s); return /[",\n]/.test(s)?'"'+s.replace(/"/g,'""')+'"':s; }
+    var csv=['direction,partner,contact_how,client_ref,service,date_referred,status,job_value,referral_fee,fee_status,thanked,next_follow_up,computed_status']
+      .concat(sorted.map(function(r){
+        return [r.directionRaw,r.partner,r.contact,r.client,r.service,
+          r.date,r.statusRaw,r.value==null?'':r.value,
+          r.fee==null?'':r.fee,r.feeStatusRaw,r.thankedRaw,
+          r.followUp,r.status].map(csvCell).join(','); }))
+      .join('\n')+'\n';
+    return { project:project, items:items, unknown:unknown,
+      followOverdue:followOverdue, unthankedOverdue:unthankedOverdue,
+      unthanked:unthanked, feeOwedCount:feeOwedCount,
+      byDirection:byDirection, byStatus:byStatus, byPartner:byPartner,
+      wonInValue:sum(wonIn,function(r){return r.value;}),
+      wonOutValue:sum(wonOut,function(r){return r.value;}),
+      openValue:sum(openItems,function(r){return r.value;}),
+      feesOwed:feesOwed, feesPaid:feesPaid, conversion:conversion,
+      windowDays:win, score:score, ready:ready,
+      flags:flags, text:L.join('\n'), csv:csv };
+  }
   var api = { expand: expand, byId: byId, search: search, CALCS: CALCS, calc: calc, money: money,
     hashId: hashId, checklist: checklist, orgPlan: orgPlan, specSheet: specSheet, makeNeed: makeNeed,
     serviceFor: serviceFor, safetyFor: safetyFor, symptomsFor: symptomsFor, guidedFix: guidedFix,
@@ -5361,7 +5604,7 @@
     normalizeQuote: normalizeQuote, compareQuotes: compareQuotes, trackJob: trackJob,
     planAftercare: planAftercare, resolveProblem: resolveProblem,
     RESOLUTION_STAGES: RESOLUTION_STAGES, assessReadiness: assessReadiness,
-    READINESS_STATES: READINESS_STATES, planSchedule: planSchedule, planParts: planParts, measureJob: measureJob, planTools: planTools, planPermits: planPermits, planCleanup: planCleanup, planEstimate: planEstimate, planWorkLog: planWorkLog, planIntake: planIntake, planHandover: planHandover, planRiskAssessment: planRiskAssessment, planQualityInspection: planQualityInspection, planTrainingTracker: planTrainingTracker, planIncidentReport: planIncidentReport, planInventory: planInventory, planRoster: planRoster, planMaintenance: planMaintenance, planSupplierOrders: planSupplierOrders, planReturns: planReturns, planPaymentsDue: planPaymentsDue, planWarranties: planWarranties, planLeads: planLeads, planContracts: planContracts, planServiceMenu: planServiceMenu, planAppointments: planAppointments, planReviews: planReviews };
+    READINESS_STATES: READINESS_STATES, planSchedule: planSchedule, planParts: planParts, measureJob: measureJob, planTools: planTools, planPermits: planPermits, planCleanup: planCleanup, planEstimate: planEstimate, planWorkLog: planWorkLog, planIntake: planIntake, planHandover: planHandover, planRiskAssessment: planRiskAssessment, planQualityInspection: planQualityInspection, planTrainingTracker: planTrainingTracker, planIncidentReport: planIncidentReport, planInventory: planInventory, planRoster: planRoster, planMaintenance: planMaintenance, planSupplierOrders: planSupplierOrders, planReturns: planReturns, planPaymentsDue: planPaymentsDue, planWarranties: planWarranties, planLeads: planLeads, planContracts: planContracts, planServiceMenu: planServiceMenu, planAppointments: planAppointments, planReviews: planReviews, planReferrals: planReferrals };
   g.JobsCore = api;
   if (typeof module !== 'undefined' && module.exports) module.exports = api;
 })(typeof window !== 'undefined' ? window : globalThis);
