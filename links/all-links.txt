@@ -982,3 +982,10 @@ LIVE	AI Assistant Upgrades database	https://justinahiggins614-cmyk.github.io/tec
 LIVE	AI Assistant Upgrades generator	https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/ai-upgrades/generator/	All AI assistant upgrades applied live 2026-12-30; 200-verified
 LIVE	AI Assistant Upgrades DB AI	https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/ai-upgrades/db-ai/	All AI assistant upgrades applied live 2026-12-30; 200-verified
 LIVE	AI Assistant Upgrades manifest	https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/ai-upgrades/manifest.webmanifest	All AI assistant upgrades applied live 2026-12-30; 200-verified
+LIVE	Universal Math (standalone scholarly page)	https://justinahiggins614-cmyk.github.io/universal-math/	Separated from Signature Math 2026-12-30; human-readable first; 200-verified
+LIVE	Universal Math 2.0	https://justinahiggins614-cmyk.github.io/universal-math/v2/	Separated from Signature Math 2026-12-30; human-readable first; 200-verified
+LIVE	Universal Math Phone App	https://justinahiggins614-cmyk.github.io/universal-math/phone/	Separated from Signature Math 2026-12-30; human-readable first; 200-verified
+LIVE	Universal Math Calculator	https://justinahiggins614-cmyk.github.io/universal-math/calculator/	Separated from Signature Math 2026-12-30; human-readable first; 200-verified
+LIVE	Universal Math Database + DB AI	https://justinahiggins614-cmyk.github.io/universal-math/database/	Separated from Signature Math 2026-12-30; human-readable first; 200-verified
+LIVE	Universal Math Generator	https://justinahiggins614-cmyk.github.io/universal-math/generator/	Separated from Signature Math 2026-12-30; human-readable first; 200-verified
+LIVE	Universal Math Plain Text	https://justinahiggins614-cmyk.github.io/universal-math/universal-math.txt	Separated from Signature Math 2026-12-30; human-readable first; 200-verified
