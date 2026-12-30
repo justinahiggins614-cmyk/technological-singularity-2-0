@@ -1,71 +1,16 @@
 {
  "created": "2026-12-23",
  "updated": "2026-12-30",
- "total": 972,
+ "total": 983,
  "status_counts": {
-  "LIVE": 964,
+  "LIVE": 975,
   "SHARD-PENDING": 7,
   "MISSING": 1
  },
  "category_counts": {
-  "'Merica-L Boundless Ecosystem activation": 17,
-  "6 Backend \u2014 Lists / Databases / Command": 17,
-  "master-links": 45,
-  "1 Center \u2014 Singularity": 56,
-  "official-singularity-mall": 26,
-  "5 Canonical 39 Stores (originals)": 39,
-  "wave-2026-12-28": 203,
-  "builder-f-future": 3,
-  "7 Machine-Readable / API / Accessible": 60,
-  "AI": 3,
-  "None": 17,
-  "4 Databases Generators": 19,
-  "3 Flagships \u2014 ELF / Law / Maker": 10,
-  "Database": 6,
-  "binary-computation-amid": 14,
-  "": 1,
-  "2 Seed \u2014 Signature Math": 36,
-  "wave-2026-12-29": 10,
-  "live-expansion-wave5": 10,
-  "Singularity": 13,
-  "4 Mall Wings \u2014 Ecosystem / Container / Q&A / Completion": 8,
-  "cosmic-genesis": 14,
-  "wave3-2026-12-28": 67,
-  "wave4-2026-12-28": 6,
-  "Databases": 24,
-  "10 Repositories": 1,
-  "10 Jobs Universe (live 2026-12-23)": 5,
-  "3 Laws legal": 6,
-  "light-bots": 14,
-  "Maker 2.0": 4,
-  "builder-b-skills": 7,
-  "8 Mall Gap Index Pages (2.0)": 9,
-  "wave2-2026-12-28": 6,
-  "builder-a-merge-shard-02": 6,
-  "builder-c-merge-shard": 4,
-  "nanoplasma": 14,
-  "5 Links": 2,
-  "Phone Apps": 2,
-  "Website 2.0 (Signature network)": 5,
-  "Website original (Signature network)": 4,
-  "portals": 14,
-  "Machine-readable / API": 2,
-  "satellites": 14,
-  "builder-g-image-3d": 33,
-  "Database (Signature network)": 2,
-  "youtube-comb": 121,
-  "grand-list-daily-2026-12-29": 9,
-  "solar-star": 28,
-  "solar-star-satellite-system": 28,
-  "solar-star-satellites": 14,
-  "9 Construction Engine (live 2026-12-23)": 2,
-  "universal-mixed-system": 28,
-  "void-bots": 28,
-  "One System 2026-12-29": 11,
-  "one-system-2026-12-29": 13,
-  "live-expansion-wave11": 6,
-  "physical-chemistry-2026-12-29": 19,
-  "live-expansion-wave12": 6
+  "": 968,
+  "proof": 4,
+  "ai-assistant-upgrades-2026-12-30": 11
  },
  "update_rule": "Append every new link same run; never delete history, mark RETIRED; LIVE only after live 200; keep txt/json/csv in sync; no private/account links.",
  "entries": [
@@ -12730,6 +12675,83 @@
    "last_verified": "2026-12-30",
    "version": "2.0",
    "description": "Plain-text index for AI readers, shard 12."
+  },
+  {
+   "name": "AI Assistant Upgrades hub",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/ai-upgrades/",
+   "status": "LIVE",
+   "category": "ai-assistant-upgrades-2026-12-30",
+   "description": "All AI assistant upgrades applied live 2026-12-30; 200-verified"
+  },
+  {
+   "name": "AI Assistant Upgrades v2",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/ai-upgrades/v2/",
+   "status": "LIVE",
+   "category": "ai-assistant-upgrades-2026-12-30",
+   "description": "All AI assistant upgrades applied live 2026-12-30; 200-verified"
+  },
+  {
+   "name": "AI Assistant Upgrades phone",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/ai-upgrades/phone/",
+   "status": "LIVE",
+   "category": "ai-assistant-upgrades-2026-12-30",
+   "description": "All AI assistant upgrades applied live 2026-12-30; 200-verified"
+  },
+  {
+   "name": "AI Assistant Upgrades accessible",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/ai-upgrades/accessible.html",
+   "status": "LIVE",
+   "category": "ai-assistant-upgrades-2026-12-30",
+   "description": "All AI assistant upgrades applied live 2026-12-30; 200-verified"
+  },
+  {
+   "name": "AI Assistant Upgrades plain text",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/ai-upgrades/accessible.txt",
+   "status": "LIVE",
+   "category": "ai-assistant-upgrades-2026-12-30",
+   "description": "All AI assistant upgrades applied live 2026-12-30; 200-verified"
+  },
+  {
+   "name": "AI Assistant Upgrades api",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/ai-upgrades/api.json",
+   "status": "LIVE",
+   "category": "ai-assistant-upgrades-2026-12-30",
+   "description": "All AI assistant upgrades applied live 2026-12-30; 200-verified"
+  },
+  {
+   "name": "AI Assistant Upgrades llms",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/ai-upgrades/llms.txt",
+   "status": "LIVE",
+   "category": "ai-assistant-upgrades-2026-12-30",
+   "description": "All AI assistant upgrades applied live 2026-12-30; 200-verified"
+  },
+  {
+   "name": "AI Assistant Upgrades database",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/ai-upgrades/database/",
+   "status": "LIVE",
+   "category": "ai-assistant-upgrades-2026-12-30",
+   "description": "All AI assistant upgrades applied live 2026-12-30; 200-verified"
+  },
+  {
+   "name": "AI Assistant Upgrades generator",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/ai-upgrades/generator/",
+   "status": "LIVE",
+   "category": "ai-assistant-upgrades-2026-12-30",
+   "description": "All AI assistant upgrades applied live 2026-12-30; 200-verified"
+  },
+  {
+   "name": "AI Assistant Upgrades DB AI",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/ai-upgrades/db-ai/",
+   "status": "LIVE",
+   "category": "ai-assistant-upgrades-2026-12-30",
+   "description": "All AI assistant upgrades applied live 2026-12-30; 200-verified"
+  },
+  {
+   "name": "AI Assistant Upgrades manifest",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/ai-upgrades/manifest.webmanifest",
+   "status": "LIVE",
+   "category": "ai-assistant-upgrades-2026-12-30",
+   "description": "All AI assistant upgrades applied live 2026-12-30; 200-verified"
   }
  ]
 }

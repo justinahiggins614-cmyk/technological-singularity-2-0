@@ -3294,6 +3294,6 @@
   }
  ],
  "note": "Dec 28 health subset (329 checked then), separate scope. Curated registry 972 total / 964 LIVE on 2026-12-30: all-links.json",
- "registry_total": 972,
- "registry_live": 964
+ "registry_total": 983,
+ "registry_live": 975
 }

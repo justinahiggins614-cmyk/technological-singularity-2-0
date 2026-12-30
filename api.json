@@ -766,7 +766,7 @@
    "Master Links List",
    "Master Links Plain Txt"
   ],
-  "registry_total": 329,
+  "registry_total": 983,
   "registry_live": 321,
   "updated": "2026-12-28"
  },
@@ -989,8 +989,8 @@
  "ai_assistant_upgrades_2026_12_30": {
   "registry_capabilities": 8287,
   "patch_entries_total": 7306,
-  "links_registry_total": 972,
-  "links_registry_live": 964,
+  "links_registry_total": 983,
+  "links_registry_live": 975,
   "merge_shard_databases": 7104,
   "merge_shards": "01-12",
   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/ai-upgrades/",

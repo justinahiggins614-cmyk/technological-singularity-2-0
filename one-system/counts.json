@@ -12,10 +12,10 @@
  "merge_shard_databases": 7104,
  "merge_shards": "01-12",
  "grand_list_daily_2026_12_29_items": 163,
- "links_registry_total": 972,
- "links_registry_live": 964,
+ "links_registry_total": 983,
+ "links_registry_live": 975,
  "links_registry_status": {
-  "LIVE": 964,
+  "LIVE": 975,
   "SHARD-PENDING": 7,
   "MISSING": 1
  },
