@@ -1,0 +1,71 @@
+<!DOCTYPE html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>AI Assistant Upgrades — Singularity AI</title><meta name="description" content="All AI assistant upgrades applied live 2026-12-30. By Anonymous of Peace, free to use.">
+<link rel="manifest" href="manifest.webmanifest"><link rel="alternate" type="text/plain" href="llms.txt"><link rel="alternate" type="application/json" href="api.json">
+<style>*{box-sizing:border-box}body{margin:0;font-family:system-ui,sans-serif;background:linear-gradient(160deg,#06142e,#0a2a5e 55%,#06142e);color:#eaf2ff;line-height:1.55}
+main{max-width:980px;margin:auto;padding:20px}h1{font-size:clamp(1.8rem,6vw,3rem)}h2{color:#ffd76a}.card{background:rgba(255,255,255,.08);border:1px solid rgba(255,215,106,.35);border-radius:18px;padding:18px;margin:16px 0;backdrop-filter:blur(8px)}
+a{color:#9fd0ff}button,input,textarea,select{font:inherit;border-radius:12px;padding:12px;min-height:48px}button{background:#ffd76a;color:#06142e;border:0;font-weight:700;cursor:pointer}input,textarea,select{width:100%;background:#fff;color:#111}
+.chip{display:inline-block;background:rgba(255,215,106,.18);border:1px solid #ffd76a;border-radius:999px;padding:2px 10px;margin:2px;font-size:.85em}
+.row{display:flex;gap:10px;flex-wrap:wrap}.row>*{flex:1 1 160px}img{max-width:100%;border-radius:12px}pre{white-space:pre-wrap;word-break:break-word}
+@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}</style></head><body><main>
+<p><a href="../">← Singularity 2.0</a> · <a href="">2.0</a> · <a href="v2/">v2</a> · <a href="phone/">phone</a> · <a href="accessible.html">accessible</a> · <a href="database/">database</a> · <a href="generator/">generator</a> · <a href="db-ai/">DB AI</a></p>
+<h1>AI Assistant Upgrades — applied live</h1>
+<p><span class="chip">form: 2.0</span><span class="chip">engine: cloud llama-3.1-8b + local fallback</span><span class="chip">registry capabilities 8,287</span><span class="chip">links 972 total / 964 LIVE</span></p>
+<p>Give all AI assistant upgrades (Justin, 2026-12-30): grand list, ai-additions, best-AI, mind-blowing and master-ai-upgrades wired into master Singularity. One input first; everything else behind it. Works by Anonymous of Peace. Free to use, no payment needed. No claim of consciousness or self-awareness is made. User questions are answers-only — they never rewrite Singularity.</p>
+<section class="card" id="chat"><h2>Ask — one input</h2><p id="regstat">Loading registry…</p>
+<div class="row"><input id="chatq" aria-label="Ask Singularity" placeholder="Ask anything…"><button onclick="ask()">Ask</button></div>
+<div class="row"><button onclick="voiceIn()">🎙 Voice in</button><button onclick="readAloud()">Read last answer aloud</button><button onclick="exportChat()">Export chat .txt</button><button onclick="branch=[];save();renderChat()">Clear saved chat</button></div>
+<p id="vstat"></p><div id="chatlog" aria-live="polite"></div>
+<p>Every answer carries status/provenance chips: engine (cloud / local router guard / local fallback) + source. Branch from any message; chat saves/resumes on this device only.</p></section>
+<section class="card" id="search"><h2>Hybrid search over the whole registry</h2>
+<p>Honest label: TF-IDF-style keyword + synonym scoring on device — not neural embeddings. Each result explains why it matched and links its generator/2.0 forms (tool-calling launcher).</p>
+<div class="row"><input id="q" aria-label="Search registry" placeholder="e.g. plumber invoice, chemistry, solar star"><button onclick="doSearch()">Search</button></div><div id="results"></div></section>
+<section class="card" id="tools"><h2>Tool-calling launcher</h2><p>Registry-driven: search above, then open the result's Generator / 2.0 / phone forms. Direct: <a href="../jobs/">Jobs calculators</a> · <a href="https://justinahiggins614-cmyk.github.io/signature-anything-maker-2-0/">Anything Maker 2.0</a> · <a href="https://justinahiggins614-cmyk.github.io/signature-case-advocate/">ELF legal (separate)</a> · <a href="../one-system/">One System router</a></p></section>
+<section class="card" id="prompts"><h2>Prompt library — utilized on create</h2><p>Tap a prompt to load it into the one input above.</p><div id="prompts" class="row"></div></section>
+<section class="card" id="voice"><h2>Voice</h2><p>Voice in (Web Speech, browser permitting) and read-aloud out are in the Ask card. Nothing is recorded by this page.</p></section>
+<section class="card" id="vision"><h2>Vision intake — honest</h2><input type="file" accept="image/*" aria-label="Upload image" onchange="vision(event)"><p><img id="vimg" alt="Your uploaded image preview"></p><pre id="vout">Upload stays on device: preview, size, average color, and OCR only where your browser has a built-in TextDetector. No cloud vision claimed.</pre></section>
+<section class="card" id="translate"><h2>Translation helper</h2><div class="row"><input id="tq" aria-label="Words to translate" placeholder="hello thank you help"><select id="lang" aria-label="Language"><option value="es">Spanish</option><option value="fr">French</option><option value="de">German</option></select><button onclick="translate()">Translate</button></div><pre id="tout"></pre></section>
+<section class="card" id="memory"><h2>Shared brain memory — local</h2><textarea id="mem" aria-label="Local memory notes" rows="4" placeholder="Notes saved on this device only…"></textarea><button onclick="memSave()">Save memory</button><p id="memstat"></p></section>
+<section class="card" id="evals"><h2>Evals / stress harness</h2><button onclick="runEvals()">Run router call-tests</button><pre id="evals">Not run yet.</pre></section>
+<section class="card" id="gap"><h2>Gap loop — honest remainder</h2><ul>
+<li>LIVE now: router intent guards (jobs/ELF/facial), shard-11+12 patch (560 databases), TF-IDF search, tool launcher, voice, vision intake, dictionary translation, prompt library, branching/save/export, local memory, evals, chips, count sync.</li>
+<li>READY-FOR-TAP / phone verdict owed: cloud chat quality + voice/vision on Justin's phone; ELF cloud opt-in (local default, scrubbed general legal-info only).</li>
+<li>PACKAGE / remainder: catalog 84,341 homes; pattern links UNVERIFIED (miss-none not claimed); gauntlet api/llms/phone gaps; neural embeddings + full machine translation need a backend model — not faked here.</li></ul></section>
+<section class="card" id="not-built"><h2>NOT BUILT — boundaries</h2><p>Facial recognition/identification: NOT BUILT. No facial templates, no private tracking. No defense-defeating, pathogen, toxin, explosive, ballistics or gene-drive content. Held item #1077 stays held.</p></section>
+<footer><p>Works by Anonymous of Peace. Free to use. <a href="accessible.txt">Plain text</a> · <a href="api.json">api.json</a> · <a href="llms.txt">llms.txt</a> · <a href="../links/">Links</a></p></footer>
+</main><script src="../one-system/router.js"></script><script>
+let REG=[];const $=id=>document.getElementById(id);
+function chip(t){return '<span class="chip">'+t+'</span>'}
+async function loadReg(){try{const r=await fetch('../one-system/registry.json');const j=await r.json();REG=j.entries;$('regstat').textContent='Registry loaded: '+REG.length+' patch entries, capabilities '+j.counts.registry_capabilities+' (engine: local TF-IDF, source: one-system/registry.json)';}catch(e){$('regstat').textContent='Registry load failed offline — cloud brain and links still work.'}}
+function doSearch(){const q=$('q').value;const res=window.OneSystemRouter?OneSystemRouter.search(REG,q,8):[];
+ $('results').innerHTML=res.length?res.map(r=>'<p>'+chip(r.guard?'intent guard':'TF-IDF score '+r.score)+chip('source: '+r.entry.source)+'<br><a href="'+r.entry.url+'">'+r.entry.name+'</a><br><small>Why: '+(r.why.join(', ')||'keyword match')+' · '+r.entry.url+'</small>'+(r.entry.forms&&r.entry.forms.url_generator?' <a href="'+r.entry.forms.url_generator+'">Generator</a>':'')+(r.entry.forms&&r.entry.forms.url_2_0?' <a href="'+r.entry.forms.url_2_0+'">2.0</a>':'')+'</p>').join(''):'<p>No match. Try fewer words, or ask the cloud brain below.</p>'}
+let branch=JSON.parse(localStorage.getItem('aiupg-branch')||'[]');
+function renderChat(){$('chatlog').innerHTML=branch.map((m,i)=>'<p>'+chip(m.engine)+chip(m.source)+'<br><b>'+m.role+':</b> '+m.text.replace(/</g,'&lt;')+' <button onclick="fork('+i+')">Branch from here</button></p>').join('')||'<p>No saved chat yet.</p>'}
+function fork(i){branch=branch.slice(0,i+1);save();renderChat()}
+function save(){localStorage.setItem('aiupg-branch',JSON.stringify(branch))}
+async function ask(){const q=$('chatq').value.trim();if(!q)return;branch.push({role:'You',text:q,engine:'input',source:'you'});
+ const top=REG.length?OneSystemRouter.search(REG,q,1)[0]:null;
+ if(top&&top.guard){branch.push({role:'Singularity',text:top.entry.name+' — open: '+top.entry.url,engine:'local router guard',source:top.entry.source});save();renderChat();return}
+ try{const r=await fetch('https://signature-singularity-ai.justinahiggins614.workers.dev/api/chat',{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify({message:q})});
+  if(!r.ok)throw new Error(r.status);const j=await r.json();branch.push({role:'Singularity',text:j.reply||j.answer||j.text||JSON.stringify(j).slice(0,800),engine:'cloud llama-3.1-8b',source:'Workers AI, 30/user/day'})}
+ catch(e){branch.push({role:'Singularity',text:top?('Cloud unavailable/limit — local fallback top match: '+top.entry.name+' '+top.entry.url):'Cloud unavailable/limit — local fallback: try search above.',engine:'local fallback',source:'registry TF-IDF'})}
+ save();renderChat()}
+function exportChat(){const t=branch.map(m=>m.role+' ['+m.engine+' | '+m.source+']: '+m.text).join('\n\n');const a=document.createElement('a');a.href=URL.createObjectURL(new Blob([t],{type:'text/plain'}));a.download='singularity-chat.txt';a.click()}
+const PROMPTS=['Make a speck for a solar water pump','17% of 240, show work','Plan a plumber invoice with labor, parts, tax','Explain quantum chemistry simply','Build a website for a bakery','Legal info: landlord tenant basics (routes to ELF)','Translate hello, thank you, help to Spanish','Make a lesson plan for fractions'];
+const DICT={hello:{es:'hola',fr:'bonjour',de:'hallo'},thank:{es:'gracias',fr:'merci',de:'danke'},help:{es:'ayuda',fr:'aide',de:'Hilfe'},yes:{es:'sí',fr:'oui',de:'ja'},no:{es:'no',fr:'non',de:'nein'},water:{es:'agua',fr:'eau',de:'Wasser'},house:{es:'casa',fr:'maison',de:'Haus'},job:{es:'trabajo',fr:'travail',de:'Arbeit'},free:{es:'gratis',fr:'gratuit',de:'kostenlos'},book:{es:'libro',fr:'livre',de:'Buch'}};
+function translate(){const lang=$('lang').value;const words=$('tq').value.toLowerCase().split(/\W+/).filter(Boolean);
+ $('tout').textContent=words.map(w=>w+' → '+((DICT[w]||{})[lang]||'(not in on-device dictionary — ask cloud brain)')).join('\n')+'\nHonest: small on-device dictionary, not full machine translation.'}
+function voiceIn(){const SR=window.SpeechRecognition||window.webkitSpeechRecognition;if(!SR){$('vstat').textContent='Voice input not supported in this browser — type instead.';return}
+ const r=new SR();r.onresult=e=>{$('chatq').value=e.results[0][0].transcript};r.onerror=()=>$('vstat').textContent='Voice input error/blocked.';r.start();$('vstat').textContent='Listening…'}
+function readAloud(){const t=branch.length?branch[branch.length-1].text:'Nothing to read yet.';speechSynthesis.speak(new SpeechSynthesisUtterance(t))}
+async function vision(ev){const f=ev.target.files[0];if(!f)return;$('vimg').src=URL.createObjectURL(f);
+ $('vout').textContent='File: '+f.name+' · '+f.type+' · '+Math.round(f.size/1024)+' KB. Preview on device only, nothing uploaded. No facial recognition/identification — NOT BUILT.';
+ const img=new Image();img.onload=()=>{const c=document.createElement('canvas');c.width=c.height=24;const x=c.getContext('2d');x.drawImage(img,0,0,24,24);const d=x.getImageData(0,0,24,24).data;let r=0,g=0,b=0;for(let i=0;i<d.length;i+=4){r+=d[i];g+=d[i+1];b+=d[i+2]}const n=d.length/4;$('vout').textContent+=' Size '+img.naturalWidth+'×'+img.naturalHeight+'. Average color rgb('+Math.round(r/n)+','+Math.round(g/n)+','+Math.round(b/n)+').';
+  if('TextDetector'in window){new TextDetector().detect(img).then(ts=>$('vout').textContent+=' OCR: '+(ts.map(t=>t.rawValue).join(' ')||'no text found')).catch(()=>$('vout').textContent+=' OCR failed in browser.')}
+  else $('vout').textContent+=' OCR: this browser has no built-in TextDetector — no fake OCR claimed.'};img.src=$('vimg').src}
+function runEvals(){const tests=[['plumber invoice estimate percent','jobs-universe'],['legal landlord tenant eviction ELF','elf-legal'],['facial recognition identification','facial-not-built'],['anything maker website builder skills','maker'],['solar star fusion core simulator','signature-solar-star'],['void bots','void-bots'],['gibberish zzzqqq',null]];
+ let pass=0;const lines=tests.map(t=>{const top=OneSystemRouter.search(REG,t[0],1)[0];const ok=t[1]===null?!top:(top&&(top.entry.id+top.entry.url+top.entry.source).includes(t[1]));if(ok)pass++;return (ok?'PASS':'FAIL')+' "'+t[0]+'" => '+(top?top.entry.name+' | '+top.entry.url:'NONE')});
+ $('evals').textContent=lines.join('\n')+'\n'+pass+'/'+tests.length+' pass (live in your browser, engine: local router)'}
+function memSave(){localStorage.setItem('aiupg-memory',$('mem').value);$('memstat').textContent='Saved on this device only. Never uploaded, never rewrites Singularity.'}
+window.addEventListener('DOMContentLoaded',()=>{loadReg();renderChat();$('mem').value=localStorage.getItem('aiupg-memory')||'';
+ $('prompts').innerHTML=PROMPTS.map(p=>'<button onclick="document.getElementById(\'chatq\').value=this.textContent">'+p+'</button>').join(' ')});
+</script></body></html>

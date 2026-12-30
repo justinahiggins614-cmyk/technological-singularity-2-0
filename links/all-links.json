@@ -1,9 +1,9 @@
 {
  "created": "2026-12-23",
- "updated": "2026-12-29",
- "total": 941,
+ "updated": "2026-12-30",
+ "total": 972,
  "status_counts": {
-  "LIVE": 933,
+  "LIVE": 964,
   "SHARD-PENDING": 7,
   "MISSING": 1
  },
@@ -18,7 +18,7 @@
   "builder-f-future": 3,
   "7 Machine-Readable / API / Accessible": 60,
   "AI": 3,
-  "None": 21,
+  "None": 17,
   "4 Databases Generators": 19,
   "3 Flagships \u2014 ELF / Law / Maker": 10,
   "Database": 6,
@@ -62,7 +62,10 @@
   "universal-mixed-system": 28,
   "void-bots": 28,
   "One System 2026-12-29": 11,
-  "one-system-2026-12-29": 13
+  "one-system-2026-12-29": 13,
+  "live-expansion-wave11": 6,
+  "physical-chemistry-2026-12-29": 19,
+  "live-expansion-wave12": 6
  },
  "update_rule": "Append every new link same run; never delete history, mark RETIRED; LIVE only after live 200; keep txt/json/csv in sync; no private/account links.",
  "entries": [
@@ -12324,6 +12327,409 @@
    "last_verified": "2026-12-29",
    "version": "2.0",
    "description": "One-system phone manifest."
+  },
+  {
+   "name": "JAH Databases Merge Shard 11",
+   "url": "https://justinahiggins614-cmyk.github.io/jah-databases-merge-shard-11/",
+   "categories": [
+    "live-expansion-wave11"
+   ],
+   "status": "LIVE",
+   "note": "curl 200 verified 2026-12-29 wave11 coordinator",
+   "first_recorded": "2026-12-29",
+   "last_verified": "2026-12-29",
+   "version": "2.0",
+   "description": "Merge shard 11 hub: 102 sets, 204 databases, 4,120 stored records, normal/2.0/phone/accessible, DB AI, independent linked generators. Held toxicology + #1077 excluded."
+  },
+  {
+   "name": "JAH Databases Merge Shard 11 registry",
+   "url": "https://justinahiggins614-cmyk.github.io/jah-databases-merge-shard-11/registry.json",
+   "categories": [
+    "live-expansion-wave11"
+   ],
+   "status": "LIVE",
+   "note": "curl 200 verified 2026-12-29 wave11 coordinator",
+   "first_recorded": "2026-12-29",
+   "last_verified": "2026-12-29",
+   "version": "2.0",
+   "description": "Registry of 204 live databases in shard 11."
+  },
+  {
+   "name": "JAH Databases Merge Shard 11 Singularity patch",
+   "url": "https://justinahiggins614-cmyk.github.io/jah-databases-merge-shard-11/SINGULARITY-PATCH.json",
+   "categories": [
+    "live-expansion-wave11"
+   ],
+   "status": "LIVE",
+   "note": "curl 200 verified 2026-12-29 wave11 coordinator",
+   "first_recorded": "2026-12-29",
+   "last_verified": "2026-12-29",
+   "version": "2.0",
+   "description": "Patch entries (204) pending application to main Singularity registry."
+  },
+  {
+   "name": "JAH Databases Merge Shard 11 API",
+   "url": "https://justinahiggins614-cmyk.github.io/jah-databases-merge-shard-11/api.json",
+   "categories": [
+    "live-expansion-wave11"
+   ],
+   "status": "LIVE",
+   "note": "curl 200 verified 2026-12-29 wave11 coordinator",
+   "first_recorded": "2026-12-29",
+   "last_verified": "2026-12-29",
+   "version": "2.0",
+   "description": "API index for shard 11: 102 sets / 204 databases."
+  },
+  {
+   "name": "JAH Databases Merge Shard 11 accessible",
+   "url": "https://justinahiggins614-cmyk.github.io/jah-databases-merge-shard-11/accessible.html",
+   "categories": [
+    "live-expansion-wave11"
+   ],
+   "status": "LIVE",
+   "note": "curl 200 verified 2026-12-29 wave11 coordinator",
+   "first_recorded": "2026-12-29",
+   "last_verified": "2026-12-29",
+   "version": "2.0",
+   "description": "Accessible listing of 102 shard-11 sets."
+  },
+  {
+   "name": "JAH Databases Merge Shard 11 llms.txt",
+   "url": "https://justinahiggins614-cmyk.github.io/jah-databases-merge-shard-11/llms.txt",
+   "categories": [
+    "live-expansion-wave11"
+   ],
+   "status": "LIVE",
+   "note": "curl 200 verified 2026-12-29 wave11 coordinator",
+   "first_recorded": "2026-12-29",
+   "last_verified": "2026-12-29",
+   "version": "2.0",
+   "description": "Plain-text index for AI readers, shard 11."
+  },
+  {
+   "name": "Signature Physical Chemistry",
+   "url": "https://justinahiggins614-cmyk.github.io/signature-physical-chemistry/",
+   "categories": [
+    "physical-chemistry-2026-12-29"
+   ],
+   "status": "LIVE",
+   "note": "curl 200 verified 2026-12-29 builder",
+   "first_recorded": "2026-12-29",
+   "last_verified": "2026-12-29",
+   "version": "original",
+   "description": "All physical chemistry: 142 stored public records, calculators, normal version"
+  },
+  {
+   "name": "Signature Physical Chemistry 2.0",
+   "url": "https://justinahiggins614-cmyk.github.io/signature-physical-chemistry/v2/",
+   "categories": [
+    "physical-chemistry-2026-12-29"
+   ],
+   "status": "LIVE",
+   "note": "curl 200 verified 2026-12-29 builder",
+   "first_recorded": "2026-12-29",
+   "last_verified": "2026-12-29",
+   "version": "2.0",
+   "description": "2.0 glass explorer, same stored records"
+  },
+  {
+   "name": "Signature Physical Chemistry Phone",
+   "url": "https://justinahiggins614-cmyk.github.io/signature-physical-chemistry/phone/",
+   "categories": [
+    "physical-chemistry-2026-12-29"
+   ],
+   "status": "LIVE",
+   "note": "curl 200 verified 2026-12-29 builder",
+   "first_recorded": "2026-12-29",
+   "last_verified": "2026-12-29",
+   "version": "original",
+   "description": "Phone version with calculators"
+  },
+  {
+   "name": "Signature Physical Chemistry Accessible",
+   "url": "https://justinahiggins614-cmyk.github.io/signature-physical-chemistry/accessible/",
+   "categories": [
+    "physical-chemistry-2026-12-29"
+   ],
+   "status": "LIVE",
+   "note": "curl 200 verified 2026-12-29 builder",
+   "first_recorded": "2026-12-29",
+   "last_verified": "2026-12-29",
+   "version": "original",
+   "description": "Accessible plain listing"
+  },
+  {
+   "name": "Signature Physical Chemistry Accessible txt",
+   "url": "https://justinahiggins614-cmyk.github.io/signature-physical-chemistry/accessible.txt",
+   "categories": [
+    "physical-chemistry-2026-12-29"
+   ],
+   "status": "LIVE",
+   "note": "curl 200 verified 2026-12-29 builder",
+   "first_recorded": "2026-12-29",
+   "last_verified": "2026-12-29",
+   "version": "original",
+   "description": "Plain-text copy"
+  },
+  {
+   "name": "Signature Physical Chemistry Database",
+   "url": "https://justinahiggins614-cmyk.github.io/signature-physical-chemistry/database/",
+   "categories": [
+    "physical-chemistry-2026-12-29"
+   ],
+   "status": "LIVE",
+   "note": "curl 200 verified 2026-12-29 builder",
+   "first_recorded": "2026-12-29",
+   "last_verified": "2026-12-29",
+   "version": "original",
+   "description": "Database website + local DB AI search"
+  },
+  {
+   "name": "Signature Physical Chemistry Database 2.0",
+   "url": "https://justinahiggins614-cmyk.github.io/signature-physical-chemistry/database/v2/",
+   "categories": [
+    "physical-chemistry-2026-12-29"
+   ],
+   "status": "LIVE",
+   "note": "curl 200 verified 2026-12-29 builder",
+   "first_recorded": "2026-12-29",
+   "last_verified": "2026-12-29",
+   "version": "2.0",
+   "description": "2.0 database website"
+  },
+  {
+   "name": "Signature Physical Chemistry Generator",
+   "url": "https://justinahiggins614-cmyk.github.io/signature-physical-chemistry/generator/",
+   "categories": [
+    "physical-chemistry-2026-12-29"
+   ],
+   "status": "LIVE",
+   "note": "curl 200 verified 2026-12-29 builder",
+   "first_recorded": "2026-12-29",
+   "last_verified": "2026-12-29",
+   "version": "original",
+   "description": "Independent generator, downloadable artifact on create"
+  },
+  {
+   "name": "Signature Physical Chemistry Generator 2.0",
+   "url": "https://justinahiggins614-cmyk.github.io/signature-physical-chemistry/generator/v2/",
+   "categories": [
+    "physical-chemistry-2026-12-29"
+   ],
+   "status": "LIVE",
+   "note": "curl 200 verified 2026-12-29 builder",
+   "first_recorded": "2026-12-29",
+   "last_verified": "2026-12-29",
+   "version": "2.0",
+   "description": "Generator 2.0"
+  },
+  {
+   "name": "Signature Physical Chemistry Generator Phone",
+   "url": "https://justinahiggins614-cmyk.github.io/signature-physical-chemistry/generator/phone/",
+   "categories": [
+    "physical-chemistry-2026-12-29"
+   ],
+   "status": "LIVE",
+   "note": "curl 200 verified 2026-12-29 builder",
+   "first_recorded": "2026-12-29",
+   "last_verified": "2026-12-29",
+   "version": "original",
+   "description": "Generator phone"
+  },
+  {
+   "name": "Signature Physical Chemistry Public Database JSON",
+   "url": "https://justinahiggins614-cmyk.github.io/signature-physical-chemistry/data/public.json",
+   "categories": [
+    "physical-chemistry-2026-12-29"
+   ],
+   "status": "LIVE",
+   "note": "curl 200 verified 2026-12-29 builder",
+   "first_recorded": "2026-12-29",
+   "last_verified": "2026-12-29",
+   "version": "original",
+   "description": "142 stored public records"
+  },
+  {
+   "name": "Signature Physical Chemistry Signature Database JSON",
+   "url": "https://justinahiggins614-cmyk.github.io/signature-physical-chemistry/data/signature.json",
+   "categories": [
+    "physical-chemistry-2026-12-29"
+   ],
+   "status": "LIVE",
+   "note": "curl 200 verified 2026-12-29 builder",
+   "first_recorded": "2026-12-29",
+   "last_verified": "2026-12-29",
+   "version": "original",
+   "description": "142 Signature speculative pair records, labeled"
+  },
+  {
+   "name": "Signature Physical Chemistry 2.0 Public JSON",
+   "url": "https://justinahiggins614-cmyk.github.io/signature-physical-chemistry/data/v2-public.json",
+   "categories": [
+    "physical-chemistry-2026-12-29"
+   ],
+   "status": "LIVE",
+   "note": "curl 200 verified 2026-12-29 builder",
+   "first_recorded": "2026-12-29",
+   "last_verified": "2026-12-29",
+   "version": "2.0",
+   "description": "2.0 public database"
+  },
+  {
+   "name": "Signature Physical Chemistry 2.0 Signature JSON",
+   "url": "https://justinahiggins614-cmyk.github.io/signature-physical-chemistry/data/v2-signature.json",
+   "categories": [
+    "physical-chemistry-2026-12-29"
+   ],
+   "status": "LIVE",
+   "note": "curl 200 verified 2026-12-29 builder",
+   "first_recorded": "2026-12-29",
+   "last_verified": "2026-12-29",
+   "version": "2.0",
+   "description": "2.0 Signature pair"
+  },
+  {
+   "name": "Signature Physical Chemistry Singularity Patch",
+   "url": "https://justinahiggins614-cmyk.github.io/signature-physical-chemistry/SINGULARITY-PATCH.json",
+   "categories": [
+    "physical-chemistry-2026-12-29"
+   ],
+   "status": "LIVE",
+   "note": "curl 200 verified 2026-12-29 builder",
+   "first_recorded": "2026-12-29",
+   "last_verified": "2026-12-29",
+   "version": "original",
+   "description": "Master Singularity patch descriptor, pending apply"
+  },
+  {
+   "name": "Signature Physical Chemistry API",
+   "url": "https://justinahiggins614-cmyk.github.io/signature-physical-chemistry/api.json",
+   "categories": [
+    "physical-chemistry-2026-12-29"
+   ],
+   "status": "LIVE",
+   "note": "curl 200 verified 2026-12-29 builder",
+   "first_recorded": "2026-12-29",
+   "last_verified": "2026-12-29",
+   "version": "original",
+   "description": "Machine-readable API index"
+  },
+  {
+   "name": "Signature Physical Chemistry llms.txt",
+   "url": "https://justinahiggins614-cmyk.github.io/signature-physical-chemistry/llms.txt",
+   "categories": [
+    "physical-chemistry-2026-12-29"
+   ],
+   "status": "LIVE",
+   "note": "curl 200 verified 2026-12-29 builder",
+   "first_recorded": "2026-12-29",
+   "last_verified": "2026-12-29",
+   "version": "original",
+   "description": "AI reader index"
+  },
+  {
+   "name": "Signature Physical Chemistry Spec",
+   "url": "https://justinahiggins614-cmyk.github.io/signature-physical-chemistry/SPEC.txt",
+   "categories": [
+    "physical-chemistry-2026-12-29"
+   ],
+   "status": "LIVE",
+   "note": "curl 200 verified 2026-12-29 builder",
+   "first_recorded": "2026-12-29",
+   "last_verified": "2026-12-29",
+   "version": "original",
+   "description": "Spec draft NOT FILED"
+  },
+  {
+   "name": "Signature Physical Chemistry Lesson",
+   "url": "https://justinahiggins614-cmyk.github.io/signature-physical-chemistry/LESSON.txt",
+   "categories": [
+    "physical-chemistry-2026-12-29"
+   ],
+   "status": "LIVE",
+   "note": "curl 200 verified 2026-12-29 builder",
+   "first_recorded": "2026-12-29",
+   "last_verified": "2026-12-29",
+   "version": "original",
+   "description": "Lesson plain text"
+  },
+  {
+   "name": "JAH Databases Merge Shard 12",
+   "url": "https://justinahiggins614-cmyk.github.io/jah-databases-merge-shard-12/",
+   "categories": [
+    "live-expansion-wave12"
+   ],
+   "status": "LIVE",
+   "note": "curl 200 verified 2026-12-30 wave12 builder",
+   "first_recorded": "2026-12-30",
+   "last_verified": "2026-12-30",
+   "version": "2.0",
+   "description": "Merge shard 12 hub: 178 sets, 356 databases, 7,248 stored records, normal/2.0/phone/accessible, DB AI, independent linked generators. Held toxicology + #1077 excluded."
+  },
+  {
+   "name": "JAH Databases Merge Shard 12 registry",
+   "url": "https://justinahiggins614-cmyk.github.io/jah-databases-merge-shard-12/registry.json",
+   "categories": [
+    "live-expansion-wave12"
+   ],
+   "status": "LIVE",
+   "note": "curl 200 verified 2026-12-30 wave12 builder",
+   "first_recorded": "2026-12-30",
+   "last_verified": "2026-12-30",
+   "version": "2.0",
+   "description": "Registry of 356 live databases in shard 12."
+  },
+  {
+   "name": "JAH Databases Merge Shard 12 Singularity patch",
+   "url": "https://justinahiggins614-cmyk.github.io/jah-databases-merge-shard-12/SINGULARITY-PATCH.json",
+   "categories": [
+    "live-expansion-wave12"
+   ],
+   "status": "LIVE",
+   "note": "curl 200 verified 2026-12-30 wave12 builder",
+   "first_recorded": "2026-12-30",
+   "last_verified": "2026-12-30",
+   "version": "2.0",
+   "description": "Patch entries (356) pending application to main Singularity registry."
+  },
+  {
+   "name": "JAH Databases Merge Shard 12 API",
+   "url": "https://justinahiggins614-cmyk.github.io/jah-databases-merge-shard-12/api.json",
+   "categories": [
+    "live-expansion-wave12"
+   ],
+   "status": "LIVE",
+   "note": "curl 200 verified 2026-12-30 wave12 builder",
+   "first_recorded": "2026-12-30",
+   "last_verified": "2026-12-30",
+   "version": "2.0",
+   "description": "API index for shard 12: 178 sets / 356 databases."
+  },
+  {
+   "name": "JAH Databases Merge Shard 12 accessible",
+   "url": "https://justinahiggins614-cmyk.github.io/jah-databases-merge-shard-12/accessible.html",
+   "categories": [
+    "live-expansion-wave12"
+   ],
+   "status": "LIVE",
+   "note": "curl 200 verified 2026-12-30 wave12 builder",
+   "first_recorded": "2026-12-30",
+   "last_verified": "2026-12-30",
+   "version": "2.0",
+   "description": "Accessible listing of 178 shard-12 sets."
+  },
+  {
+   "name": "JAH Databases Merge Shard 12 llms.txt",
+   "url": "https://justinahiggins614-cmyk.github.io/jah-databases-merge-shard-12/llms.txt",
+   "categories": [
+    "live-expansion-wave12"
+   ],
+   "status": "LIVE",
+   "note": "curl 200 verified 2026-12-30 wave12 builder",
+   "first_recorded": "2026-12-30",
+   "last_verified": "2026-12-30",
+   "version": "2.0",
+   "description": "Plain-text index for AI readers, shard 12."
   }
  ]
 }

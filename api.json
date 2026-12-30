@@ -16,7 +16,7 @@
  "mall": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/mall/",
  "free_label": "Free to use",
  "signature_math": "Signature Math \u2014 deterministic, proven by executed tests. It either works or it doesn't. Test it. No claim of consciousness or self-awareness is made.",
- "updated": "2026-12-29",
+ "updated": "2026-12-30",
  "snapshot": {
   "date": "2026-12-21",
   "databases_main": 88336,
@@ -985,5 +985,15 @@
  },
  "jobs_api": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/jobs/api.json",
  "percent_show_work": "17% of 240 = 240 x 0.17 = 40.8",
- "jobs_invoice": "Plumber job page: estimate (labor + parts + tax) -> invoice with line items, total, due date; planners intake/handover/safety/quality/training/incident/schedule/parts"
+ "jobs_invoice": "Plumber job page: estimate (labor + parts + tax) -> invoice with line items, total, due date; planners intake/handover/safety/quality/training/incident/schedule/parts",
+ "ai_assistant_upgrades_2026_12_30": {
+  "registry_capabilities": 8287,
+  "patch_entries_total": 7306,
+  "links_registry_total": 972,
+  "links_registry_live": 964,
+  "merge_shard_databases": 7104,
+  "merge_shards": "01-12",
+  "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/ai-upgrades/",
+  "note": "Authoritative current counts; older registry/databases numbers elsewhere in this file are dated section scopes (Dec 28), not current totals."
+ }
 }

@@ -1,0 +1,44 @@
+{
+ "name": "AI Assistant Upgrades 2026-12-30",
+ "author": "Anonymous of Peace",
+ "free": true,
+ "updated": "2026-12-30",
+ "registry_capabilities": 8287,
+ "patch_entries_total": 7306,
+ "links_registry_total": 972,
+ "links_registry_live": 964,
+ "cloud": {
+  "model": "llama-3.1-8b",
+  "health": "https://signature-singularity-ai.justinahiggins614.workers.dev/api/health",
+  "quota": "10,000 neurons/day, 30/user/day",
+  "fallback": "local"
+ },
+ "applied": [
+  "router intent guards",
+  "shard-11 patch 204",
+  "shard-12 patch 356",
+  "TF-IDF hybrid search",
+  "tool-calling launcher",
+  "voice in/out",
+  "vision intake honest OCR",
+  "dictionary translation",
+  "prompt library",
+  "branching save-resume",
+  "export chat",
+  "local shared memory",
+  "evals harness",
+  "gap loop",
+  "provenance chips",
+  "count single-source sync"
+ ],
+ "not_built": "Facial recognition/identification NOT BUILT; no private tracking",
+ "forms": {
+  "normal": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/ai-upgrades/",
+  "v2": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/ai-upgrades/v2/",
+  "phone": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/ai-upgrades/phone/",
+  "accessible": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/ai-upgrades/accessible.html",
+  "database": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/ai-upgrades/database/",
+  "generator": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/ai-upgrades/generator/",
+  "db_ai": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/ai-upgrades/db-ai/"
+ }
+}

@@ -1,0 +1,105 @@
+{
+ "name": "AI Assistant Upgrades Database (2.0 public)",
+ "author": "Anonymous of Peace",
+ "free": true,
+ "updated": "2026-12-30",
+ "kind": "2.0 public",
+ "records": [
+  {
+   "id": 1,
+   "upgrade": "router intent guards",
+   "status": "live",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/ai-upgrades/"
+  },
+  {
+   "id": 2,
+   "upgrade": "shard-11 patch 204",
+   "status": "live",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/ai-upgrades/"
+  },
+  {
+   "id": 3,
+   "upgrade": "shard-12 patch 356",
+   "status": "live",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/ai-upgrades/"
+  },
+  {
+   "id": 4,
+   "upgrade": "TF-IDF hybrid search",
+   "status": "live",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/ai-upgrades/"
+  },
+  {
+   "id": 5,
+   "upgrade": "tool-calling launcher",
+   "status": "live",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/ai-upgrades/"
+  },
+  {
+   "id": 6,
+   "upgrade": "voice in/out",
+   "status": "live",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/ai-upgrades/"
+  },
+  {
+   "id": 7,
+   "upgrade": "vision intake honest OCR",
+   "status": "live",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/ai-upgrades/"
+  },
+  {
+   "id": 8,
+   "upgrade": "dictionary translation",
+   "status": "live",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/ai-upgrades/"
+  },
+  {
+   "id": 9,
+   "upgrade": "prompt library",
+   "status": "live",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/ai-upgrades/"
+  },
+  {
+   "id": 10,
+   "upgrade": "branching save-resume",
+   "status": "live",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/ai-upgrades/"
+  },
+  {
+   "id": 11,
+   "upgrade": "export chat",
+   "status": "live",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/ai-upgrades/"
+  },
+  {
+   "id": 12,
+   "upgrade": "local shared memory",
+   "status": "live",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/ai-upgrades/"
+  },
+  {
+   "id": 13,
+   "upgrade": "evals harness",
+   "status": "live",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/ai-upgrades/"
+  },
+  {
+   "id": 14,
+   "upgrade": "gap loop",
+   "status": "live",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/ai-upgrades/"
+  },
+  {
+   "id": 15,
+   "upgrade": "provenance chips",
+   "status": "live",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/ai-upgrades/"
+  },
+  {
+   "id": 16,
+   "upgrade": "count single-source sync",
+   "status": "live",
+   "url": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/ai-upgrades/"
+  }
+ ]
+}

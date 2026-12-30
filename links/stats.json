@@ -80,8 +80,8 @@
   "note": "Curated all-links registry (txt/json/csv synced, LIVE only 200-verified, never delete). Harvest 4,577,377 unique / 174,568 curated unchanged; pattern variants UNVERIFIED, miss-none NOT claimed."
  },
  "registry_sync": {
-  "total": 941,
-  "live": 909,
+  "total": 972,
+  "live": 964,
   "status": {
    "LIVE": 933,
    "SHARD-PENDING": 7,
@@ -90,5 +90,8 @@
   "updated": "2026-12-29",
   "file": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/links/all-links.json"
  },
- "one_system": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/one-system/"
+ "one_system": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/one-system/",
+ "registry_updated": "2026-12-30",
+ "registry_total": 972,
+ "registry_live": 964
 }

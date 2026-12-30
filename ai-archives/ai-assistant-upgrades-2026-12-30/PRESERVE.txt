@@ -1,0 +1,5 @@
+Prior version preserved 2026-12-30 before AI assistant upgrades.
+Prior commit: aea5abe392ba8e947fad63b2bd56b4e124252d69
+Rollback: git revert <upgrade commit> (restores registry 7,710, links live 941/933, router keyword-only).
+Files changed: one-system/registry.json counts.json router.js api.json llms.txt accessible.txt index.html phone.html original.html accessible.html, index.html, llms.txt, api.json, accessible.txt, links/health.html links/stats.json links/all-links.json links/all-links.txt, sw.js, new ai-upgrades/ section.
+Works by Anonymous of Peace. Free to use.
