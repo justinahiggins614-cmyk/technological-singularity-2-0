@@ -424,6 +424,18 @@ job.tasks.map(function(t){return '<li>'+esc(t)+'</li>';}).join('')+'</ul>'+
 '<button id="rosCsv" class="alt" type="button" disabled>Download roster (.csv)</button>'+
 '<button id="rosCopy" class="alt" type="button" disabled>Copy plan</button></p>'+
 '<pre id="rosOut" hidden aria-live="polite"></pre></section>'+
+'<section class="card" aria-label="Appointment and booking diary"><h2>Appointment &amp; booking diary — double-booking check</h2>'+
+'<p class="muted">Give: the business, shop or place, an as-of date, your confirm-within window in days (blank means 2), and each appointment as client | service | date YYYY-MM-DD | start HH:MM (24-hour) | duration minutes | status booked/confirmed/completed/cancelled/no-show | price | deposit paid | where/how. Get: unknown first, then double-booked overlaps, still-open past appointments, unconfirmed within your window and upcoming, upcoming value, deposits held and balance due at your figures, completed value, no-show rate, a diary-ready gate that stays closed while anything is unknown, double-booked, past-due or unconfirmed-soon, and a diary CSV. Your entries only, on this device — this books, confirms, reminds and charges nobody, and client details you type stay on your device and in downloads you make, so guard them.</p>'+
+'<label>Business / shop / place<input id="apptProject" placeholder="Whose diary this is"></label>'+
+'<label>As of<input id="apptAsOf" placeholder="YYYY-MM-DD"></label>'+
+'<label>Confirm within (days, blank = 2)<input id="apptWindow" placeholder="2"></label>'+
+'<label>Appointments, one per line<textarea id="apptItems" rows="5" placeholder="Ada Lovelace | leak repair | 2026-12-30 | 09:00 | 60 | confirmed | 95 | 0 | 12 Oak St"></textarea></label>'+
+'<label>Notes<textarea id="apptNotes" rows="2" placeholder="Cancellation policy, in your own words"></textarea></label>'+
+'<p><button id="apptBtn" type="button">Build booking diary</button>'+
+'<button id="apptDownload" class="alt" type="button" disabled>Download diary (.txt)</button>'+
+'<button id="apptCsv" class="alt" type="button" disabled>Download diary (.csv)</button>'+
+'<button id="apptCopy" class="alt" type="button" disabled>Copy diary</button></p>'+
+'<pre id="apptOut" hidden aria-live="polite"></pre></section>'+
 '<section class="card" aria-label="Service menu and price list builder"><h2>Service menu &amp; price list — publish-ready check</h2>'+
 '<p class="muted">Give: the business, shop or place, the prices-as-of date, and each offering as name | kind service/product/package/add-on | category | price (or the word quote) | unit | duration minutes | what is included | status active/paused/draft/retired | featured yes/no. Get: problems first, then featured active lines and the rest of the menu by category, one-of-each, average and price range at your prices, listed active duration, a publish-ready gate that stays closed while any active line is incomplete or anything is unknown, and a menu CSV. Your entries only, on this device — this publishes nothing, takes no booking or payment, and invents no market price; tax, licensing and consumer rules where you trade still apply, so check them officially.</p>'+
 '<label>Business / shop / place<input id="menuProject" placeholder="Whose menu this is"></label>'+
@@ -961,6 +973,18 @@ document.getElementById('rosBtn').onclick=function(){
 document.getElementById('rosDownload').onclick=function(){if(lastRos)download(job.id+'-roster-plan.txt',lastRos.text);};
 document.getElementById('rosCsv').onclick=function(){if(lastRos)download(job.id+'-roster.csv',lastRos.csv);};
 document.getElementById('rosCopy').onclick=function(){if(lastRos)copyText(lastRos.text);};
+var lastAppt=null;
+document.getElementById('apptBtn').onclick=function(){
+ function v(id){return document.getElementById(id).value;}
+ lastAppt=C.planAppointments(job,{ project:v('apptProject'), asOf:v('apptAsOf'),
+  windowDays:v('apptWindow'), items:v('apptItems'), notes:v('apptNotes') });
+ var o=document.getElementById('apptOut');o.hidden=false;o.textContent=lastAppt.text;
+ document.getElementById('apptDownload').disabled=false;
+ document.getElementById('apptCsv').disabled=false;
+ document.getElementById('apptCopy').disabled=false;};
+document.getElementById('apptDownload').onclick=function(){if(lastAppt)download(job.id+'-booking-diary.txt',lastAppt.text);};
+document.getElementById('apptCsv').onclick=function(){if(lastAppt)download(job.id+'-booking-diary.csv',lastAppt.csv);};
+document.getElementById('apptCopy').onclick=function(){if(lastAppt)copyText(lastAppt.text);};
 var lastMenu=null;
 document.getElementById('menuBtn').onclick=function(){
  function v(id){return document.getElementById(id).value;}

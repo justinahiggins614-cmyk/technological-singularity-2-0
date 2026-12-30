@@ -4881,6 +4881,223 @@
       score:score, ready:ready, flags:flags,
       text:L.join('\n'), csv:csv };
   }
+  /* Hourly 2026-12-29 23:12: appointment & booking diary.
+     Schedule planner dated task sessions and roster covered
+     staff shifts, but nothing held the client bookings
+     every occupation service runs on: each line client |
+     service | date | start HH:MM | duration minutes |
+     status booked/confirmed/completed/cancelled/no-show |
+     price | deposit paid | where/how. Unknown first, then
+     double-booked overlaps, still-open past appointments,
+     unconfirmed within your window, upcoming, then closed.
+     Diary-ready gate stays closed while anything is
+     unknown, double-booked, past-due or unconfirmed-soon.
+     Your entries only: this books, confirms, reminds and
+     charges nobody, and contact details stay on device. */
+  function planAppointments(job, input){
+    input=input||{};
+    var project=clip(input.project,160);
+    var notes=clip(input.notes,600);
+    function num(v){
+      if(v==null||String(v).trim()==='') return null;
+      var n=Number(String(v).replace(/[$,]/g,''));
+      return isFinite(n)?n:null;
+    }
+    function money(n){ return '$'+n.toFixed(2); }
+    function r2(n){ return Math.round(n*100)/100; }
+    function parseDate(v){
+      var m=/^(\d{4})-(\d{2})-(\d{2})$/.exec(String(v||'').trim());
+      if(!m) return null;
+      var t=Date.UTC(+m[1],+m[2]-1,+m[3]);
+      var d=new Date(t);
+      if(d.getUTCFullYear()!==+m[1]||d.getUTCMonth()!==+m[2]-1||d.getUTCDate()!==+m[3]) return null;
+      return t;
+    }
+    function parseTime(v){
+      var m=/^([01]?\d|2[0-3]):([0-5]\d)$/.exec(String(v||'').trim());
+      return m?(+m[1])*60+(+m[2]):null;
+    }
+    function hhmm(mins){
+      mins=((mins%1440)+1440)%1440;
+      var h=Math.floor(mins/60), m=mins%60;
+      return (h<10?'0':'')+h+':'+(m<10?'0':'')+m;
+    }
+    var asOf=clip(input.asOf,40), asOfT=parseDate(asOf);
+    var win=parseInt(input.windowDays,10);
+    if(!isFinite(win)||win<0) win=2;
+    if(win>365) win=365;
+    var flags=[];
+    var items=String(input.items==null?'':input.items).split('\n')
+      .map(function(s){return s.trim();}).filter(function(s){return !!s;})
+      .map(function(line){
+        var p=line.split('|').map(function(s){return s.trim();});
+        return { client:clip(p[0]||'',120), service:clip(p[1]||'',160),
+          date:clip(p[2]||'',40), start:clip(p[3]||'',20),
+          durationRaw:clip(p[4]||'',40), duration:num(p[4]),
+          statusRaw:clip(p[5]||'',40).toLowerCase(),
+          price:num(p[6]), priceRaw:clip(p[6]||'',40),
+          deposit:num(p[7])||0, depositRaw:clip(p[7]||'',40),
+          where:clip(p[8]||'',160) };
+      });
+    if(!project) flags.push('business, shop or place not named — write whose diary this is');
+    if(asOfT==null) flags.push('no usable as-of date (YYYY-MM-DD) — past and unconfirmed-soon cannot be judged');
+    if(!items.length) flags.push('no appointments listed — one per line: client | service | date YYYY-MM-DD | start HH:MM | duration minutes | status booked/confirmed/completed/cancelled/no-show | price | deposit paid | where/how');
+    var seen={}, valid=true;
+    items.forEach(function(r){
+      var label='"'+(r.client||'?')+(r.service?' — '+r.service:'')+'"';
+      r.label=label;
+      if(!r.client){ valid=false; flags.push('client is missing on a line — name who the appointment is with'); }
+      if(!r.service) flags.push('no service written for: '+label);
+      r.dateT=parseDate(r.date);
+      if(r.dateT==null) flags.push('date is not a real YYYY-MM-DD date for: '+label);
+      r.startMin=parseTime(r.start);
+      if(r.startMin==null) flags.push('start is not a 24-hour HH:MM time for: '+label);
+      if(r.durationRaw&&r.duration==null){ valid=false;
+        flags.push('duration minutes is not a number for: '+label); }
+      if(r.duration!=null&&r.duration<=0){ valid=false;
+        flags.push('duration minutes must be more than zero for: '+label); }
+      if(!r.durationRaw) flags.push('no duration minutes written for: '+label+' — overlaps cannot be checked without it');
+      var statusKnown=/^(booked|confirmed|completed|cancelled|no-show)$/.test(r.statusRaw);
+      if(!statusKnown) flags.push('status not written as booked/confirmed/completed/cancelled/no-show for: '+label);
+      if(r.priceRaw&&r.price==null){ valid=false;
+        flags.push('price is not a number for: '+label); }
+      if(r.price!=null&&r.price<0){ valid=false;
+        flags.push('price cannot be negative for: '+label); }
+      if(r.depositRaw&&num(r.depositRaw)==null){ valid=false;
+        flags.push('deposit paid is not a number for: '+label); }
+      if(r.deposit<0){ valid=false;
+        flags.push('deposit paid cannot be negative for: '+label); }
+      if(r.price!=null&&r.deposit>r.price) flags.push(
+        'deposit paid is more than the price for: '+label+' — check the figures');
+      if(!r.where) flags.push('no where/how written for: '+label+' — place, phone or video?');
+      var key=(r.client+'|'+r.date+'|'+r.start).toLowerCase();
+      if(r.client&&seen[key]) flags.push('same client, date and start listed twice: '+label);
+      seen[key]=true;
+      r.active=(r.statusRaw==='booked'||r.statusRaw==='confirmed');
+      r.usable=statusKnown&&r.dateT!=null&&r.startMin!=null&&
+        r.duration!=null&&r.duration>0;
+      r.days=(asOfT!=null&&r.dateT!=null)?
+        Math.round((r.dateT-asOfT)/86400000):null;
+      r.endMin=(r.startMin!=null&&r.duration!=null)?r.startMin+r.duration:null;
+      r.overlap=false;
+    });
+    for(var i=0;i<items.length;i++) for(var j=i+1;j<items.length;j++){
+      var a=items[i], b=items[j];
+      if(a.usable&&b.usable&&a.active&&b.active&&a.dateT===b.dateT&&
+         a.startMin<b.endMin&&b.startMin<a.endMin){
+        a.overlap=b.overlap=true;
+        flags.push('DOUBLE-BOOKED overlap on '+a.date+': '+a.label+
+          ' '+hhmm(a.startMin)+'–'+hhmm(a.endMin)+' clashes with '+
+          b.label+' '+hhmm(b.startMin)+'–'+hhmm(b.endMin));
+      }
+    }
+    items.forEach(function(r){
+      if(!r.usable) r.status='unknown';
+      else if(!r.active) r.status=r.statusRaw;
+      else if(r.overlap) r.status='overlap';
+      else if(r.days!=null&&r.days<0) r.status='past-due';
+      else if(r.statusRaw==='booked'&&r.days!=null&&r.days<=win)
+        r.status='unconfirmed-soon';
+      else r.status='upcoming';
+      if(r.status==='unknown') flags.push('UNKNOWN — no usable date, start, duration or status to judge: '+r.label);
+      if(r.status==='past-due') flags.push(
+        'PAST-DUE still open ('+(-r.days)+' day(s) ago, never closed): '+r.label+
+        ' — mark completed, cancelled or no-show');
+      if(r.status==='unconfirmed-soon') flags.push(
+        'UNCONFIRMED within '+win+' day(s) ('+(r.days===0?'today':'in '+r.days+' day(s)')+'): '+r.label+
+        ' — confirm with the client yourself; this page messages nobody');
+      if(r.status==='no-show') flags.push('NO-SHOW recorded: '+r.label);
+      if(r.status==='cancelled'&&r.deposit>0) flags.push(
+        'CANCELLED with deposit held '+money(r.deposit)+': '+r.label+
+        ' — refund or rebook per your stated policy');
+    });
+    var rank={unknown:0,overlap:1,'past-due':2,'unconfirmed-soon':3,
+      upcoming:4,completed:5,'no-show':6,cancelled:7};
+    var sorted=items.slice().sort(function(x,y){
+      return (rank[x.status]-rank[y.status])||
+        ((x.dateT==null?9e15:x.dateT)-(y.dateT==null?9e15:y.dateT))||
+        ((x.startMin==null?9999:x.startMin)-(y.startMin==null?9999:y.startMin))||
+        x.client.localeCompare(y.client); });
+    function count(st){ return items.filter(function(r){return r.status===st;}).length; }
+    var unknown=count('unknown'), overlap=count('overlap'),
+        pastDue=count('past-due'), unconfirmed=count('unconfirmed-soon'),
+        upcoming=count('upcoming'), completed=count('completed'),
+        noShow=count('no-show'), cancelled=count('cancelled');
+    var today=items.filter(function(r){
+      return r.active&&r.usable&&r.days===0; }).length;
+    var future=items.filter(function(r){
+      return r.active&&r.usable&&r.days!=null&&r.days>=0; });
+    var upcomingValue=r2(future.reduce(function(s,r){return s+(r.price||0);},0));
+    var depositsHeld=r2(future.reduce(function(s,r){return s+r.deposit;},0));
+    var balanceDue=r2(upcomingValue-depositsHeld);
+    var upcomingMins=future.reduce(function(s,r){return s+r.duration;},0);
+    var completedValue=r2(items.filter(function(r){return r.status==='completed';})
+      .reduce(function(s,r){return s+(r.price||0);},0));
+    var closed=completed+noShow;
+    var noShowRate=closed?Math.round(noShow/closed*1000)/10:0;
+    var gate=[!!project,asOfT!=null,items.length>0&&valid,
+      unknown===0&&items.length>0,overlap===0&&pastDue===0&&unconfirmed===0&&items.length>0];
+    var done=gate.filter(Boolean).length;
+    var score=Math.round(done/gate.length*100);
+    var ready=done===gate.length;
+    var L=[job.title+' — APPOINTMENT & BOOKING DIARY (your entries, built on this device)',
+      'Free to use. This books, confirms, reminds and charges',
+      'nobody — every entry is yours, and client details you',
+      'type stay on this device and in downloads you make,',
+      'so guard them.','',
+      'BUSINESS / SHOP / PLACE: '+(project||'not named yet')+
+        '  ·  AS OF: '+(asOf||'not dated yet')+
+        '  ·  CONFIRM WITHIN: '+win+' day(s)',
+      'DIARY-READY: '+(ready?'yes — nothing unknown, double-booked, past-due or unconfirmed-soon':
+        'NOT READY — clear the flags below')+
+        '  ·  completeness '+score+'% ('+done+'/'+gate.length+')'+
+        '  ·  appointments '+items.length+' · today '+today+
+        ' · upcoming '+upcoming+' · unconfirmed-soon '+unconfirmed+
+        ' · overlap '+overlap+' · past-due '+pastDue+
+        ' · unknown '+unknown+' · completed '+completed+
+        ' · no-show '+noShow+' · cancelled '+cancelled,
+      'UPCOMING (today on, your figures): value '+money(upcomingValue)+
+        '  ·  deposits held '+money(depositsHeld)+
+        '  ·  balance due '+money(balanceDue)+
+        '  ·  booked time '+upcomingMins+' minute(s)',
+      'CLOSED: completed value '+money(completedValue)+
+        '  ·  no-show rate '+noShowRate+'% of completed + no-show ('+
+        noShow+'/'+closed+')',
+      '','DIARY, PROBLEMS FIRST THEN UPCOMING'];
+    if(sorted.length) sorted.forEach(function(r){
+      L.push('  ['+r.status.toUpperCase()+'] '+(r.date||'?')+
+        ' '+(r.startMin!=null?hhmm(r.startMin):'?')+
+        (r.endMin!=null?'–'+hhmm(r.endMin):'')+
+        ' · '+(r.client||'?')+(r.service?' — '+r.service:'')+
+        (r.price!=null?' · '+money(r.price):'')+
+        (r.deposit?' · deposit '+money(r.deposit):'')+
+        (r.where?' · '+r.where:''));
+    });
+    else L.push('  (add one line per appointment: client | service | date | start | duration minutes | status | price | deposit paid | where/how)');
+    L.push('','Safety: '+safetyFor(job));
+    if(notes) L.push('','NOTES (yours)','  '+notes);
+    L.push('');
+    if(flags.length){ L.push('FLAGS'); flags.forEach(function(f){ L.push('  ! '+f); }); L.push(''); }
+    L.push('Next on this page: service menu & price list builder,',
+      'customer leads & follow-up pipeline, crew roster and',
+      'shift coverage planner. By Anonymous of Peace.');
+    function csvCell(s){ s=String(s==null?'':s); return /[",\n]/.test(s)?'"'+s.replace(/"/g,'""')+'"':s; }
+    var csv=['client,service,date,start,duration_minutes,status,price,deposit_paid,where_how,computed_status']
+      .concat(sorted.map(function(r){
+        return [r.client,r.service,r.date,r.start,
+          r.duration==null?'':r.duration,r.statusRaw,
+          r.price==null?'':r.price,r.deposit,r.where,r.status]
+          .map(csvCell).join(','); }))
+      .join('\n')+'\n';
+    return { project:project, items:items, unknown:unknown,
+      overlap:overlap, pastDue:pastDue, unconfirmed:unconfirmed,
+      upcoming:upcoming, completed:completed, noShow:noShow,
+      cancelled:cancelled, today:today, upcomingValue:upcomingValue,
+      depositsHeld:depositsHeld, balanceDue:balanceDue,
+      upcomingMins:upcomingMins, completedValue:completedValue,
+      noShowRate:noShowRate, score:score, ready:ready,
+      flags:flags, text:L.join('\n'), csv:csv };
+  }
   var api = { expand: expand, byId: byId, search: search, CALCS: CALCS, calc: calc, money: money,
     hashId: hashId, checklist: checklist, orgPlan: orgPlan, specSheet: specSheet, makeNeed: makeNeed,
     serviceFor: serviceFor, safetyFor: safetyFor, symptomsFor: symptomsFor, guidedFix: guidedFix,
@@ -4894,7 +5111,7 @@
     normalizeQuote: normalizeQuote, compareQuotes: compareQuotes, trackJob: trackJob,
     planAftercare: planAftercare, resolveProblem: resolveProblem,
     RESOLUTION_STAGES: RESOLUTION_STAGES, assessReadiness: assessReadiness,
-    READINESS_STATES: READINESS_STATES, planSchedule: planSchedule, planParts: planParts, measureJob: measureJob, planTools: planTools, planPermits: planPermits, planCleanup: planCleanup, planEstimate: planEstimate, planWorkLog: planWorkLog, planIntake: planIntake, planHandover: planHandover, planRiskAssessment: planRiskAssessment, planQualityInspection: planQualityInspection, planTrainingTracker: planTrainingTracker, planIncidentReport: planIncidentReport, planInventory: planInventory, planRoster: planRoster, planMaintenance: planMaintenance, planSupplierOrders: planSupplierOrders, planReturns: planReturns, planPaymentsDue: planPaymentsDue, planWarranties: planWarranties, planLeads: planLeads, planContracts: planContracts, planServiceMenu: planServiceMenu };
+    READINESS_STATES: READINESS_STATES, planSchedule: planSchedule, planParts: planParts, measureJob: measureJob, planTools: planTools, planPermits: planPermits, planCleanup: planCleanup, planEstimate: planEstimate, planWorkLog: planWorkLog, planIntake: planIntake, planHandover: planHandover, planRiskAssessment: planRiskAssessment, planQualityInspection: planQualityInspection, planTrainingTracker: planTrainingTracker, planIncidentReport: planIncidentReport, planInventory: planInventory, planRoster: planRoster, planMaintenance: planMaintenance, planSupplierOrders: planSupplierOrders, planReturns: planReturns, planPaymentsDue: planPaymentsDue, planWarranties: planWarranties, planLeads: planLeads, planContracts: planContracts, planServiceMenu: planServiceMenu, planAppointments: planAppointments };
   g.JobsCore = api;
   if (typeof module !== 'undefined' && module.exports) module.exports = api;
 })(typeof window !== 'undefined' ? window : globalThis);
