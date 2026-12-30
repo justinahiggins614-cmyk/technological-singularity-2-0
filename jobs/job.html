@@ -424,6 +424,17 @@ job.tasks.map(function(t){return '<li>'+esc(t)+'</li>';}).join('')+'</ul>'+
 '<button id="rosCsv" class="alt" type="button" disabled>Download roster (.csv)</button>'+
 '<button id="rosCopy" class="alt" type="button" disabled>Copy plan</button></p>'+
 '<pre id="rosOut" hidden aria-live="polite"></pre></section>'+
+'<section class="card" aria-label="Service menu and price list builder"><h2>Service menu &amp; price list — publish-ready check</h2>'+
+'<p class="muted">Give: the business, shop or place, the prices-as-of date, and each offering as name | kind service/product/package/add-on | category | price (or the word quote) | unit | duration minutes | what is included | status active/paused/draft/retired | featured yes/no. Get: problems first, then featured active lines and the rest of the menu by category, one-of-each, average and price range at your prices, listed active duration, a publish-ready gate that stays closed while any active line is incomplete or anything is unknown, and a menu CSV. Your entries only, on this device — this publishes nothing, takes no booking or payment, and invents no market price; tax, licensing and consumer rules where you trade still apply, so check them officially.</p>'+
+'<label>Business / shop / place<input id="menuProject" placeholder="Whose menu this is"></label>'+
+'<label>Prices as of<input id="menuEffective" placeholder="YYYY-MM-DD"></label>'+
+'<label>Menu lines, one per line<textarea id="menuItems" rows="5" placeholder="Leak repair callout | service | repairs | 95 | visit | 60 | diagnosis and minor fix, parts extra | active | yes"></textarea></label>'+
+'<label>Notes<textarea id="menuNotes" rows="2" placeholder="Callout area, minimums, in your own words"></textarea></label>'+
+'<p><button id="menuBtn" type="button">Build service menu</button>'+
+'<button id="menuDownload" class="alt" type="button" disabled>Download menu (.txt)</button>'+
+'<button id="menuCsv" class="alt" type="button" disabled>Download menu (.csv)</button>'+
+'<button id="menuCopy" class="alt" type="button" disabled>Copy menu</button></p>'+
+'<pre id="menuOut" hidden aria-live="polite"></pre></section>'+
 '<section class="card" aria-label="Contracts and agreements tracker"><h2>Contracts &amp; agreements — notice deadlines first</h2>'+
 '<p class="muted">Give: the business, shop or place, an as-of date, your due-within window in days (blank = 30), and each agreement as party | title/type | ref | signed YYYY-MM-DD | starts YYYY-MM-DD | ends YYYY-MM-DD | notice days before end | auto-renew yes/no | value | status active/ended/cancelled/draft | critical yes/no. Get: notice deadline computed per line (ends minus your notice days), notice-overdue first with auto-renew risk called out, then expired, unknown, notice/end soon, active, draft, ended and cancelled, value under active agreements at your figures, a contracts-current gate that stays closed while any notice deadline has passed or anything is expired or unknown, and a contracts CSV. Your entries only, on this device — this does not send, sign, renew or cancel anything and is not legal advice; deadlines come only from the dates you typed and the signed paper wins, including how notice must be given.</p>'+
 '<label>Business / shop / place<input id="conProject" placeholder="Whose contracts these are"></label>'+
@@ -950,6 +961,18 @@ document.getElementById('rosBtn').onclick=function(){
 document.getElementById('rosDownload').onclick=function(){if(lastRos)download(job.id+'-roster-plan.txt',lastRos.text);};
 document.getElementById('rosCsv').onclick=function(){if(lastRos)download(job.id+'-roster.csv',lastRos.csv);};
 document.getElementById('rosCopy').onclick=function(){if(lastRos)copyText(lastRos.text);};
+var lastMenu=null;
+document.getElementById('menuBtn').onclick=function(){
+ function v(id){return document.getElementById(id).value;}
+ lastMenu=C.planServiceMenu(job,{ project:v('menuProject'), effective:v('menuEffective'),
+  items:v('menuItems'), notes:v('menuNotes') });
+ var o=document.getElementById('menuOut');o.hidden=false;o.textContent=lastMenu.text;
+ document.getElementById('menuDownload').disabled=false;
+ document.getElementById('menuCsv').disabled=false;
+ document.getElementById('menuCopy').disabled=false;};
+document.getElementById('menuDownload').onclick=function(){if(lastMenu)download(job.id+'-service-menu.txt',lastMenu.text);};
+document.getElementById('menuCsv').onclick=function(){if(lastMenu)download(job.id+'-service-menu.csv',lastMenu.csv);};
+document.getElementById('menuCopy').onclick=function(){if(lastMenu)copyText(lastMenu.text);};
 var lastCon=null;
 document.getElementById('conBtn').onclick=function(){
  function v(id){return document.getElementById(id).value;}

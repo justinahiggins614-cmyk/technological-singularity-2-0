@@ -4707,6 +4707,180 @@
       score:score, ready:ready, flags:flags,
       text:L.join('\n'), csv:csv };
   }
+  /* Hourly 2026-12-29 22:12: service menu & price list
+     builder. Estimate/invoice priced one job, but nothing
+     built the published menu every occupation/product
+     website needs: each line name | kind
+     service/product/package/add-on | category | price
+     (or the word quote) | unit | duration minutes |
+     what is included | status active/paused/draft/retired
+     | featured yes/no. Problems first, then featured
+     active, active by category, paused, draft, retired.
+     Publish-ready gate stays closed while any active line
+     is incomplete or anything is unknown. Your prices
+     only: this publishes nothing, takes no booking or
+     payment, invents no market price, and tax, licensing
+     and consumer rules where you trade still apply. */
+  function planServiceMenu(job, input){
+    input=input||{};
+    var project=clip(input.project,160);
+    var notes=clip(input.notes,600);
+    function num(v){
+      if(v==null||String(v).trim()==='') return null;
+      var n=Number(String(v).replace(/[$,]/g,''));
+      return isFinite(n)?n:null;
+    }
+    function money(n){ return '$'+n.toFixed(2); }
+    function r2(n){ return Math.round(n*100)/100; }
+    var effective=clip(input.effective,40);
+    var flags=[];
+    var items=String(input.items==null?'':input.items).split('\n')
+      .map(function(s){return s.trim();}).filter(function(s){return !!s;})
+      .map(function(line){
+        var p=line.split('|').map(function(s){return s.trim();});
+        return { name:clip(p[0]||'',160),
+          kindRaw:clip(p[1]||'',40).toLowerCase(),
+          category:clip(p[2]||'',80),
+          priceRaw:clip(p[3]||'',40),
+          unit:clip(p[4]||'',40),
+          durationRaw:clip(p[5]||'',40), duration:num(p[5]),
+          includes:clip(p[6]||'',300),
+          statusRaw:clip(p[7]||'',40).toLowerCase(),
+          featuredRaw:clip(p[8]||'',20).toLowerCase() };
+      });
+    if(!project) flags.push('business, shop or place not named — write whose menu this is');
+    if(!effective) flags.push('no effective / prices-as-of date written — date the menu so old prices are not mistaken for current ones');
+    if(!items.length) flags.push('no menu lines listed — one per line: name | kind service/product/package/add-on | category | price or quote | unit | duration minutes | what is included | status active/paused/draft/retired | featured yes/no');
+    var seen={}, valid=true;
+    items.forEach(function(r){
+      var label='"'+(r.name||'?')+'"';
+      if(!r.name){ valid=false; flags.push('name is missing on a line — name the service or product'); }
+      var kindKnown=/^(service|product|package|add-on)$/.test(r.kindRaw);
+      if(!kindKnown) flags.push('kind not written as service/product/package/add-on for: '+label);
+      r.kind=kindKnown?r.kindRaw:'unknown';
+      if(!r.category) flags.push('no category written for: '+label);
+      var key=(r.name+'|'+r.category).toLowerCase();
+      if(r.name&&seen[key]) flags.push('duplicate name + category listed twice: '+label);
+      seen[key]=true;
+      r.quoteOnly=/^quote$/i.test(r.priceRaw);
+      r.price=r.quoteOnly?null:num(r.priceRaw);
+      if(r.priceRaw&&!r.quoteOnly&&r.price==null){ valid=false;
+        flags.push('price is not a number or the word quote for: '+label); }
+      if(r.price!=null&&r.price<0){ valid=false;
+        flags.push('price cannot be negative for: '+label); }
+      if(r.price===0) flags.push('price is zero for: '+label+' — free on purpose, or a missing price?');
+      if(!r.unit) flags.push('no unit written for: '+label+' — per what: each, hour, day, job, session?');
+      if(r.durationRaw&&r.duration==null){ valid=false;
+        flags.push('duration minutes is not a number for: '+label); }
+      if(r.duration!=null&&r.duration<0){ valid=false;
+        flags.push('duration minutes cannot be negative for: '+label); }
+      if(!r.includes) flags.push('nothing written for what is included for: '+label);
+      var statusKnown=/^(active|paused|draft|retired)$/.test(r.statusRaw);
+      if(!statusKnown) flags.push('status not written as active/paused/draft/retired for: '+label);
+      r.featured=(r.featuredRaw==='yes');
+      if(r.featuredRaw&&!/^(yes|no)$/.test(r.featuredRaw))
+        flags.push('featured not written as yes or no for: '+label);
+      var incomplete=!r.name||!kindKnown||!r.category||!r.unit||!r.includes||
+        (!r.quoteOnly&&r.price==null);
+      if(!statusKnown) r.status='unknown';
+      else if(r.statusRaw==='active'&&incomplete) r.status='incomplete';
+      else r.status=r.statusRaw;
+      if(r.status==='unknown') flags.push('UNKNOWN — no usable status to judge: '+label);
+      if(r.status==='incomplete') flags.push(
+        'INCOMPLETE active line, not publish-ready: '+label+
+        ' — fill kind, category, price or quote, unit and what is included');
+      if(r.quoteOnly&&r.status==='active') flags.push(
+        'QUOTE-ONLY (no published price): '+label+
+        ' — say how a quote is got, in what is included');
+      if(r.featured&&r.status!=='active') flags.push(
+        'FEATURED but not active: '+label+' — featured only makes sense on a published line');
+      if(r.status==='draft') flags.push('DRAFT not published yet: '+label);
+      if(r.status==='paused') flags.push('PAUSED, not currently offered: '+label);
+    });
+    var rank={unknown:0,incomplete:1,active:2,paused:3,draft:4,retired:5};
+    var sorted=items.slice().sort(function(a,b){
+      return (rank[a.status]-rank[b.status])||
+        ((b.featured?1:0)-(a.featured?1:0))||
+        a.category.localeCompare(b.category)||
+        a.name.localeCompare(b.name); });
+    function count(st){ return items.filter(function(r){return r.status===st;}).length; }
+    var active=count('active'), paused=count('paused'), draft=count('draft'),
+        retired=count('retired'), unknown=count('unknown'),
+        incomplete=count('incomplete');
+    var featured=items.filter(function(r){
+      return r.status==='active'&&r.featured; }).length;
+    var quoteOnly=items.filter(function(r){
+      return r.status==='active'&&r.quoteOnly; }).length;
+    var priced=items.filter(function(r){
+      return r.status==='active'&&r.price!=null; });
+    var oneEach=r2(priced.reduce(function(s,r){return s+r.price;},0));
+    var avg=priced.length?r2(oneEach/priced.length):0;
+    var lo=priced.length?Math.min.apply(null,priced.map(function(r){return r.price;})):0;
+    var hi=priced.length?Math.max.apply(null,priced.map(function(r){return r.price;})):0;
+    var totalMins=items.filter(function(r){return r.status==='active';})
+      .reduce(function(s,r){return s+(r.duration||0);},0);
+    var cats={};
+    items.forEach(function(r){ if(r.category) cats[r.category.toLowerCase()]=1; });
+    var categories=Object.keys(cats).length;
+    var gate=[!!project,!!effective,items.length>0&&valid,
+      active>0,unknown===0&&incomplete===0&&items.length>0];
+    var done=gate.filter(Boolean).length;
+    var score=Math.round(done/gate.length*100);
+    var ready=done===gate.length;
+    var L=[job.title+' — SERVICE MENU & PRICE LIST (your entries, built on this device)',
+      'Free to use. This publishes nothing, takes no booking',
+      'or payment, and invents no market price — every price',
+      'is yours. Tax, licensing and consumer rules where you',
+      'trade still apply; check them officially.','',
+      'BUSINESS / SHOP / PLACE: '+(project||'not named yet')+
+        '  ·  PRICES AS OF: '+(effective||'not dated yet'),
+      'PUBLISH-READY: '+(ready?'yes — every active line is complete':
+        'NOT READY — clear the unknown/incomplete flags below')+
+        '  ·  completeness '+score+'% ('+done+'/'+gate.length+')'+
+        '  ·  lines '+items.length+' · active '+active+
+        ' (featured '+featured+', quote-only '+quoteOnly+')'+
+        ' · paused '+paused+' · draft '+draft+' · retired '+retired+
+        ' · incomplete '+incomplete+' · unknown '+unknown+
+        ' · categories '+categories,
+      'ACTIVE PRICES (yours): one of each priced line '+money(oneEach)+
+        '  ·  average '+money(avg)+'  ·  range '+money(lo)+'–'+money(hi)+
+        '  ·  listed duration, active lines: '+totalMins+' minute(s)',
+      '','MENU, PROBLEMS FIRST THEN FEATURED ACTIVE'];
+    if(sorted.length) sorted.forEach(function(r){
+      L.push('  ['+r.status.toUpperCase()+'] '+(r.name||'?')+
+        (r.featured&&r.status==='active'?' ★':'')+
+        (r.kind!=='unknown'?' · '+r.kind:'')+
+        (r.category?' · '+r.category:'')+
+        ' · '+(r.quoteOnly?'quote':(r.price!=null?money(r.price):'no price'))+
+        (r.unit?' / '+r.unit:'')+
+        (r.duration!=null?' · '+r.duration+' min':'')+
+        (r.includes?' · includes: '+r.includes:''));
+    });
+    else L.push('  (add one line per offering: name | kind | category | price or quote | unit | duration minutes | what is included | status | featured)');
+    L.push('','Safety: '+safetyFor(job));
+    if(notes) L.push('','NOTES (yours)','  '+notes);
+    L.push('');
+    if(flags.length){ L.push('FLAGS'); flags.forEach(function(f){ L.push('  ! '+f); }); L.push(''); }
+    L.push('Next on this page: estimate & invoice builder, customer',
+      'leads & follow-up pipeline, contracts & agreements tracker.',
+      'By Anonymous of Peace.');
+    function csvCell(s){ s=String(s==null?'':s); return /[",\n]/.test(s)?'"'+s.replace(/"/g,'""')+'"':s; }
+    var csv=['name,kind,category,price,unit,duration_minutes,includes,status,featured,computed_status']
+      .concat(sorted.map(function(r){
+        return [r.name,r.kind,r.category,
+          r.quoteOnly?'quote':(r.price==null?'':r.price),r.unit,
+          r.duration==null?'':r.duration,r.includes,r.statusRaw,
+          r.featured?'yes':'no',r.status]
+          .map(csvCell).join(','); }))
+      .join('\n')+'\n';
+    return { project:project, items:items, active:active,
+      paused:paused, draft:draft, retired:retired,
+      unknown:unknown, incomplete:incomplete, featured:featured,
+      quoteOnly:quoteOnly, categories:categories, oneEach:oneEach,
+      avg:avg, lo:lo, hi:hi, totalMins:totalMins,
+      score:score, ready:ready, flags:flags,
+      text:L.join('\n'), csv:csv };
+  }
   var api = { expand: expand, byId: byId, search: search, CALCS: CALCS, calc: calc, money: money,
     hashId: hashId, checklist: checklist, orgPlan: orgPlan, specSheet: specSheet, makeNeed: makeNeed,
     serviceFor: serviceFor, safetyFor: safetyFor, symptomsFor: symptomsFor, guidedFix: guidedFix,
@@ -4720,7 +4894,7 @@
     normalizeQuote: normalizeQuote, compareQuotes: compareQuotes, trackJob: trackJob,
     planAftercare: planAftercare, resolveProblem: resolveProblem,
     RESOLUTION_STAGES: RESOLUTION_STAGES, assessReadiness: assessReadiness,
-    READINESS_STATES: READINESS_STATES, planSchedule: planSchedule, planParts: planParts, measureJob: measureJob, planTools: planTools, planPermits: planPermits, planCleanup: planCleanup, planEstimate: planEstimate, planWorkLog: planWorkLog, planIntake: planIntake, planHandover: planHandover, planRiskAssessment: planRiskAssessment, planQualityInspection: planQualityInspection, planTrainingTracker: planTrainingTracker, planIncidentReport: planIncidentReport, planInventory: planInventory, planRoster: planRoster, planMaintenance: planMaintenance, planSupplierOrders: planSupplierOrders, planReturns: planReturns, planPaymentsDue: planPaymentsDue, planWarranties: planWarranties, planLeads: planLeads, planContracts: planContracts };
+    READINESS_STATES: READINESS_STATES, planSchedule: planSchedule, planParts: planParts, measureJob: measureJob, planTools: planTools, planPermits: planPermits, planCleanup: planCleanup, planEstimate: planEstimate, planWorkLog: planWorkLog, planIntake: planIntake, planHandover: planHandover, planRiskAssessment: planRiskAssessment, planQualityInspection: planQualityInspection, planTrainingTracker: planTrainingTracker, planIncidentReport: planIncidentReport, planInventory: planInventory, planRoster: planRoster, planMaintenance: planMaintenance, planSupplierOrders: planSupplierOrders, planReturns: planReturns, planPaymentsDue: planPaymentsDue, planWarranties: planWarranties, planLeads: planLeads, planContracts: planContracts, planServiceMenu: planServiceMenu };
   g.JobsCore = api;
   if (typeof module !== 'undefined' && module.exports) module.exports = api;
 })(typeof window !== 'undefined' ? window : globalThis);
