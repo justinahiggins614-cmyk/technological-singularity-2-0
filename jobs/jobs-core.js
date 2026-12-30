@@ -5591,6 +5591,255 @@
       windowDays:win, score:score, ready:ready,
       flags:flags, text:L.join('\n'), csv:csv };
   }
+  /* Hourly 2026-12-30 02:12: expenses & receipts tracker.
+     Payments due held bills and orders held buying, but
+     nothing held money already going out: each line
+     date | vendor/payee | what for | category | amount |
+     method cash/card/bank/check/other | receipt yes/no |
+     billable to client/job (blank = your own cost) |
+     reimbursed yes/no/na | status paid/due/void |
+     due date if due. Unknown first, then due past its
+     due date, receipt missing over your threshold
+     (blank $25), billable-but-unreimbursed past your
+     window (blank 30 days), due, paid, void. Expenses-
+     current gate stays closed while anything is due
+     overdue, a receipt over your threshold is missing,
+     or anything is unknown/invalid. Your entries only:
+     this pays, files and claims nothing, judges no tax
+     deductibility, and is not tax advice — keep your
+     receipts and verify tax rules officially. Never
+     type full card or bank account numbers here. */
+  function planExpenses(job, input){
+    input=input||{};
+    var project=clip(input.project,160);
+    var notes=clip(input.notes,600);
+    function r2(n){ return Math.round(n*100)/100; }
+    function money(n){ return '$'+r2(n).toLocaleString('en-US',
+      {minimumFractionDigits:2,maximumFractionDigits:2}); }
+    function parseDate(v){
+      var m=/^(\d{4})-(\d{2})-(\d{2})$/.exec(String(v||'').trim());
+      if(!m) return null;
+      var t=Date.UTC(+m[1],+m[2]-1,+m[3]);
+      var d=new Date(t);
+      if(d.getUTCFullYear()!==+m[1]||d.getUTCMonth()!==+m[2]-1||d.getUTCDate()!==+m[3]) return null;
+      return t;
+    }
+    function parseMoney(v){
+      var s=String(v||'').trim().replace(/^\$/,'').replace(/,/g,'');
+      if(!s) return null;
+      var n=Number(s);
+      return isFinite(n)?n:NaN;
+    }
+    var asOf=clip(input.asOf,40), asOfT=parseDate(asOf);
+    var receiptOver=parseMoney(input.receiptOver);
+    if(receiptOver==null||!isFinite(receiptOver)||receiptOver<0) receiptOver=25;
+    var win=parseInt(input.windowDays,10);
+    if(!isFinite(win)||win<0) win=30;
+    if(win>3650) win=3650;
+    var flags=[];
+    var items=String(input.items==null?'':input.items).split('\n')
+      .map(function(s){return s.trim();}).filter(function(s){return !!s;})
+      .map(function(line){
+        var p=line.split('|').map(function(s){return s.trim();});
+        return { date:clip(p[0]||'',40), vendor:clip(p[1]||'',120),
+          what:clip(p[2]||'',200), category:clip(p[3]||'',80),
+          amountRaw:clip(p[4]||'',40),
+          methodRaw:clip(p[5]||'',40).toLowerCase(),
+          receiptRaw:clip(p[6]||'',20).toLowerCase(),
+          billableTo:clip(p[7]||'',160),
+          reimbursedRaw:clip(p[8]||'',20).toLowerCase(),
+          statusRaw:clip(p[9]||'',40).toLowerCase(),
+          dueDate:clip(p[10]||'',40) };
+      });
+    if(!project) flags.push('business, shop or practice not named — write whose expenses these are');
+    if(asOfT==null) flags.push('no usable as-of date (YYYY-MM-DD) — overdue cannot be judged');
+    if(!items.length) flags.push('no expenses listed — one per line: date YYYY-MM-DD | vendor/payee | what for | category | amount | method cash/card/bank/check/other | receipt yes/no | billable to client/job or blank | reimbursed yes/no/na | status paid/due/void | due date YYYY-MM-DD if due');
+    var seen={}, valid=true;
+    items.forEach(function(r){
+      var label='"'+(r.vendor||'?')+(r.what?' — '+r.what:'')+'"';
+      r.label=label;
+      r.dateT=parseDate(r.date);
+      if(r.dateT==null) flags.push('date is not a real YYYY-MM-DD date for: '+label);
+      if(!r.vendor) flags.push('vendor/payee name is missing on a line — write who was paid');
+      if(!r.what) flags.push('no what-for written for: '+label);
+      if(!r.category) flags.push('no category written for: '+label);
+      r.amount=parseMoney(r.amountRaw); r.amountBad=false;
+      if(r.amount==null||!isFinite(r.amount)||r.amount<=0){ r.amountBad=true; valid=false;
+        flags.push('amount is not a usable amount above zero for: '+label); r.amount=null; }
+      r.methodKnown=/^(cash|card|bank|check|other)$/.test(r.methodRaw);
+      if(!r.methodKnown) flags.push('method not written as cash/card/bank/check/other for: '+label);
+      r.receiptKnown=/^(yes|no)$/.test(r.receiptRaw);
+      if(!r.receiptKnown) flags.push('receipt not written as yes/no for: '+label);
+      r.reimbursedKnown=/^(yes|no|na)$/.test(r.reimbursedRaw);
+      if(!r.reimbursedKnown) flags.push('reimbursed not written as yes/no/na for: '+label);
+      if(r.billableTo&&r.reimbursedRaw==='na')
+        flags.push('billable to '+r.billableTo+' but reimbursed is na for: '+label+' — yes or no?');
+      if(!r.billableTo&&(r.reimbursedRaw==='yes'||r.reimbursedRaw==='no'))
+        flags.push('reimbursed is '+r.reimbursedRaw+' but nobody is written as billable-to for: '+label+' — write who, or na');
+      r.statusKnown=/^(paid|due|void)$/.test(r.statusRaw);
+      if(!r.statusKnown) flags.push('status not written as paid/due/void for: '+label);
+      r.dueT=r.dueDate?parseDate(r.dueDate):null;
+      if(r.dueDate&&r.dueT==null){ valid=false;
+        flags.push('due date is not a real YYYY-MM-DD date for: '+label); }
+      if(r.dueT!=null&&r.dateT!=null&&r.dueT<r.dateT){ valid=false;
+        flags.push('due date is before the expense date for: '+label+' — check the dates'); }
+      if(r.statusRaw==='due'&&!r.dueDate)
+        flags.push('status is due but no due date written for: '+label+' — overdue cannot be judged');
+      var key=(r.date+'|'+r.vendor+'|'+r.what+'|'+r.amountRaw).toLowerCase();
+      if(r.vendor&&seen[key]) flags.push('same date, vendor, what-for and amount listed twice: '+label);
+      seen[key]=true;
+      r.ageDays=(asOfT!=null&&r.dateT!=null)?
+        Math.round((asOfT-r.dateT)/86400000):null;
+      if(r.ageDays!=null&&r.ageDays<0)
+        flags.push('expense date is after the as-of date for: '+label+' — check the dates');
+      r.usable=r.dateT!=null&&!r.amountBad&&r.methodKnown&&
+        r.receiptKnown&&r.reimbursedKnown&&r.statusKnown;
+      r.dueOverdue=r.usable&&r.statusRaw==='due'&&r.dueT!=null&&
+        asOfT!=null&&r.dueT<asOfT;
+      r.missingReceipt=r.usable&&r.statusRaw!=='void'&&r.receiptRaw==='no';
+      r.missingOver=r.missingReceipt&&r.amount>receiptOver;
+      r.unreimbursed=r.usable&&!!r.billableTo&&r.reimbursedRaw==='no'&&
+        r.statusRaw==='paid';
+      r.unreimbursedOverdue=r.unreimbursed&&r.ageDays!=null&&r.ageDays>win;
+    });
+    items.forEach(function(r){
+      if(!r.usable) r.status='unknown';
+      else if(r.dueOverdue) r.status='due-overdue';
+      else if(r.missingOver) r.status='missing-receipt';
+      else if(r.unreimbursedOverdue) r.status='unreimbursed-overdue';
+      else r.status=r.statusRaw;
+      if(r.status==='unknown') flags.push('UNKNOWN — no usable date, amount, method, receipt, reimbursed or status to judge: '+r.label);
+      if(r.dueOverdue) flags.push('DUE OVERDUE (due '+r.dueDate+', '+
+        money(r.amount)+'): '+r.label+
+        ' — pay it yourself if it is truly owed; this page pays nobody');
+      if(r.missingOver) flags.push('RECEIPT MISSING OVER YOUR '+money(receiptOver)+
+        ' THRESHOLD ('+money(r.amount)+'): '+r.label+
+        ' — find or request the receipt yourself; keep receipts for your records');
+      else if(r.missingReceipt) flags.push('no receipt kept ('+money(r.amount)+
+        ', at or under your threshold): '+r.label);
+      if(r.unreimbursedOverdue) flags.push('BILLABLE BUT UNREIMBURSED OVERDUE ('+
+        r.ageDays+' day(s) old, past your '+win+'-day window, '+money(r.amount)+
+        ' billable to '+r.billableTo+'): '+r.label+
+        ' — chase it yourself; this page messages and claims nothing');
+      else if(r.unreimbursed) flags.push('billable to '+r.billableTo+
+        ' and not reimbursed yet ('+money(r.amount)+'): '+r.label);
+    });
+    var rank={unknown:0,'due-overdue':1,'missing-receipt':2,
+      'unreimbursed-overdue':3,due:4,paid:5,void:6};
+    var sorted=items.slice().sort(function(x,y){
+      return (rank[x.status]-rank[y.status])||
+        ((x.dateT==null?9e15:x.dateT)-(y.dateT==null?9e15:y.dateT))||
+        x.vendor.localeCompare(y.vendor); });
+    function count(st){ return items.filter(function(r){return r.status===st;}).length; }
+    function sum(list,f){ return r2(list.reduce(function(s,r){return s+(f(r)||0);},0)); }
+    var unknown=count('unknown'),
+        dueOverdue=count('due-overdue'),
+        missingOver=items.filter(function(r){return r.missingOver;}).length,
+        missingReceipt=items.filter(function(r){return r.missingReceipt;}).length,
+        unreimbursedOverdue=items.filter(function(r){return r.unreimbursedOverdue;}).length;
+    var live=items.filter(function(r){return r.usable&&r.statusRaw!=='void';});
+    var paid=live.filter(function(r){return r.statusRaw==='paid';});
+    var due=live.filter(function(r){return r.statusRaw==='due';});
+    var voided=items.filter(function(r){return r.usable&&r.statusRaw==='void';});
+    var byCategory={}, byMethod={}, byMonth={};
+    live.forEach(function(r){
+      var c=r.category||'(no category)';
+      byCategory[c]=r2((byCategory[c]||0)+r.amount);
+      byMethod[r.methodRaw]=r2((byMethod[r.methodRaw]||0)+r.amount);
+      var m=r.date.slice(0,7);
+      byMonth[m]=r2((byMonth[m]||0)+r.amount);
+    });
+    function topOf(map,limit){
+      return Object.keys(map).sort(function(a,b){
+        return (map[b]-map[a])||a.localeCompare(b); })
+        .slice(0,limit).map(function(k){return k+' '+money(map[k]);})
+        .join(' · ')||'none yet';
+    }
+    var months=Object.keys(byMonth).sort().map(function(k){
+      return k+' '+money(byMonth[k]); }).join(' · ')||'none yet';
+    var largest=live.slice().sort(function(a,b){return b.amount-a.amount;})[0]||null;
+    var unreimbursedList=items.filter(function(r){return r.unreimbursed;});
+    var gate=[!!project,asOfT!=null,items.length>0&&valid,
+      unknown===0&&items.length>0,
+      dueOverdue===0&&missingOver===0&&items.length>0];
+    var done=gate.filter(Boolean).length;
+    var score=Math.round(done/gate.length*100);
+    var ready=done===gate.length;
+    var L=[job.title+' — EXPENSES & RECEIPTS TRACKER (your entries, built on this device)',
+      'Free to use. This pays, files and claims nothing, and',
+      'judges no tax deductibility — it is not tax advice.',
+      'Keep your receipts and verify tax rules officially.',
+      'Never type full card or bank account numbers here.','',
+      'BUSINESS / SHOP / PRACTICE: '+(project||'not named yet')+
+        '  ·  AS OF: '+(asOf||'not dated yet')+
+        '  ·  RECEIPT OVER: '+money(receiptOver)+
+        '  ·  REIMBURSE WITHIN: '+win+' day(s)',
+      'EXPENSES-CURRENT: '+(ready?'yes — nothing due overdue, no receipt over your threshold missing, nothing unknown':
+        'NOT CURRENT — clear the flags below')+
+        '  ·  completeness '+score+'% ('+done+'/'+gate.length+')'+
+        '  ·  expenses '+items.length+' · unknown '+unknown+
+        ' · due-overdue '+dueOverdue+
+        ' · missing-receipt-over-threshold '+missingOver+
+        ' · missing-receipt '+missingReceipt+
+        ' · unreimbursed-overdue '+unreimbursedOverdue,
+      'TOTALS (your amounts only, void excluded): all '+
+        money(sum(live,function(r){return r.amount;}))+' ('+live.length+')'+
+        ' · paid '+money(sum(paid,function(r){return r.amount;}))+
+        ' ('+paid.length+') · still due '+
+        money(sum(due,function(r){return r.amount;}))+' ('+due.length+')'+
+        ' · void '+money(sum(voided,function(r){return r.amount;}))+
+        ' ('+voided.length+')',
+      'AVERAGE EXPENSE: '+(live.length?
+        money(sum(live,function(r){return r.amount;})/live.length):'none yet')+
+        '  ·  LARGEST: '+(largest?money(largest.amount)+' '+largest.label:'none yet'),
+      'BY CATEGORY: '+topOf(byCategory,8),
+      'BY METHOD: '+topOf(byMethod,5),
+      'BY MONTH: '+months,
+      'BILLABLE UNREIMBURSED: '+
+        money(sum(unreimbursedList,function(r){return r.amount;}))+
+        ' ('+unreimbursedList.length+' line(s))',
+      '','EXPENSES, PROBLEMS FIRST THEN SETTLED'];
+    if(sorted.length) sorted.forEach(function(r){
+      L.push('  ['+r.status.toUpperCase()+'] '+(r.date||'?')+
+        ' · '+(r.vendor||'?')+(r.what?' · '+r.what:'')+
+        (r.category?' · '+r.category:'')+
+        (r.amount!=null?' · '+money(r.amount):'')+
+        ' · '+(r.methodRaw||'?')+' · receipt '+(r.receiptRaw||'?')+
+        (r.billableTo?' · billable to '+r.billableTo+
+          ' · reimbursed '+(r.reimbursedRaw||'?'):'')+
+        ' · '+(r.statusRaw||'?')+
+        (r.dueDate?' · due '+r.dueDate:''));
+    });
+    else L.push('  (add one line per expense: date | vendor/payee | what for | category | amount | method cash/card/bank/check/other | receipt yes/no | billable to or blank | reimbursed yes/no/na | status paid/due/void | due date if due)');
+    L.push('','Safety: '+safetyFor(job));
+    if(notes) L.push('','NOTES (yours)','  '+notes);
+    L.push('');
+    if(flags.length){ L.push('FLAGS'); flags.forEach(function(f){ L.push('  ! '+f); }); L.push(''); }
+    L.push('Next on this page: referral & partner tracker,',
+      'customer reviews & feedback tracker, appointment &',
+      'booking diary. By Anonymous of Peace.');
+    function csvCell(s){ s=String(s==null?'':s); return /[",\n]/.test(s)?'"'+s.replace(/"/g,'""')+'"':s; }
+    var csv=['date,vendor,what_for,category,amount,method,receipt,billable_to,reimbursed,status,due_date,computed_status']
+      .concat(sorted.map(function(r){
+        return [r.date,r.vendor,r.what,r.category,
+          r.amount==null?'':r.amount,r.methodRaw,r.receiptRaw,
+          r.billableTo,r.reimbursedRaw,r.statusRaw,r.dueDate,
+          r.status].map(csvCell).join(','); }))
+      .join('\n')+'\n';
+    return { project:project, items:items, unknown:unknown,
+      dueOverdue:dueOverdue, missingOver:missingOver,
+      missingReceipt:missingReceipt,
+      unreimbursedOverdue:unreimbursedOverdue,
+      total:sum(live,function(r){return r.amount;}),
+      paidTotal:sum(paid,function(r){return r.amount;}),
+      dueTotal:sum(due,function(r){return r.amount;}),
+      voidTotal:sum(voided,function(r){return r.amount;}),
+      unreimbursedTotal:sum(unreimbursedList,function(r){return r.amount;}),
+      byCategory:byCategory, byMethod:byMethod, byMonth:byMonth,
+      receiptOver:receiptOver, windowDays:win,
+      score:score, ready:ready,
+      flags:flags, text:L.join('\n'), csv:csv };
+  }
   var api = { expand: expand, byId: byId, search: search, CALCS: CALCS, calc: calc, money: money,
     hashId: hashId, checklist: checklist, orgPlan: orgPlan, specSheet: specSheet, makeNeed: makeNeed,
     serviceFor: serviceFor, safetyFor: safetyFor, symptomsFor: symptomsFor, guidedFix: guidedFix,
@@ -5604,7 +5853,7 @@
     normalizeQuote: normalizeQuote, compareQuotes: compareQuotes, trackJob: trackJob,
     planAftercare: planAftercare, resolveProblem: resolveProblem,
     RESOLUTION_STAGES: RESOLUTION_STAGES, assessReadiness: assessReadiness,
-    READINESS_STATES: READINESS_STATES, planSchedule: planSchedule, planParts: planParts, measureJob: measureJob, planTools: planTools, planPermits: planPermits, planCleanup: planCleanup, planEstimate: planEstimate, planWorkLog: planWorkLog, planIntake: planIntake, planHandover: planHandover, planRiskAssessment: planRiskAssessment, planQualityInspection: planQualityInspection, planTrainingTracker: planTrainingTracker, planIncidentReport: planIncidentReport, planInventory: planInventory, planRoster: planRoster, planMaintenance: planMaintenance, planSupplierOrders: planSupplierOrders, planReturns: planReturns, planPaymentsDue: planPaymentsDue, planWarranties: planWarranties, planLeads: planLeads, planContracts: planContracts, planServiceMenu: planServiceMenu, planAppointments: planAppointments, planReviews: planReviews, planReferrals: planReferrals };
+    READINESS_STATES: READINESS_STATES, planSchedule: planSchedule, planParts: planParts, measureJob: measureJob, planTools: planTools, planPermits: planPermits, planCleanup: planCleanup, planEstimate: planEstimate, planWorkLog: planWorkLog, planIntake: planIntake, planHandover: planHandover, planRiskAssessment: planRiskAssessment, planQualityInspection: planQualityInspection, planTrainingTracker: planTrainingTracker, planIncidentReport: planIncidentReport, planInventory: planInventory, planRoster: planRoster, planMaintenance: planMaintenance, planSupplierOrders: planSupplierOrders, planReturns: planReturns, planPaymentsDue: planPaymentsDue, planWarranties: planWarranties, planLeads: planLeads, planContracts: planContracts, planServiceMenu: planServiceMenu, planAppointments: planAppointments, planReviews: planReviews, planReferrals: planReferrals, planExpenses: planExpenses };
   g.JobsCore = api;
   if (typeof module !== 'undefined' && module.exports) module.exports = api;
 })(typeof window !== 'undefined' ? window : globalThis);

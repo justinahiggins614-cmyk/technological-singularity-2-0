@@ -424,6 +424,19 @@ job.tasks.map(function(t){return '<li>'+esc(t)+'</li>';}).join('')+'</ul>'+
 '<button id="rosCsv" class="alt" type="button" disabled>Download roster (.csv)</button>'+
 '<button id="rosCopy" class="alt" type="button" disabled>Copy plan</button></p>'+
 '<pre id="rosOut" hidden aria-live="polite"></pre></section>'+
+'<section class="card" aria-label="Expenses and receipts tracker"><h2>Expenses &amp; receipts tracker — money out, receipts kept</h2>'+
+'<p class="muted">Give: the business, shop or practice, an as-of date, your receipt-needed-over amount (blank means $25), your reimburse-within window in days (blank means 30), and each expense as date YYYY-MM-DD | vendor/payee | what for | category | amount | method cash/card/bank/check/other | receipt yes/no | billable to client/job or blank for your own cost | reimbursed yes/no/na | status paid/due/void | due date YYYY-MM-DD if due. Get: unknown first, then due past its due date, receipt missing over your threshold, billable but unreimbursed past your window, due, paid and void, totals paid vs still due vs void, average and largest expense, totals by category, method and month, billable-unreimbursed total, an expenses-current gate that stays closed while anything is due overdue, a receipt over your threshold is missing, or anything is unknown/invalid, and an expenses CSV — all at your amounts only. Your entries only, on this device — this pays, files and claims nothing, judges no tax deductibility and is not tax advice, so keep your receipts and verify tax rules officially. Never type full card or bank account numbers here.</p>'+
+'<label>Business / shop / practice<input id="expProject" placeholder="Whose expenses these are"></label>'+
+'<label>As of<input id="expAsOf" placeholder="YYYY-MM-DD"></label>'+
+'<label>Receipt needed over (blank = $25)<input id="expReceiptOver" placeholder="25"></label>'+
+'<label>Reimburse within (days, blank = 30)<input id="expWindow" placeholder="30"></label>'+
+'<label>Expenses, one per line<textarea id="expItems" rows="5" placeholder="2026-12-20 | City Supply | pipe and fittings | materials | 84.50 | card | yes | Lopez kitchen | no | paid | "></textarea></label>'+
+'<label>Notes<textarea id="expNotes" rows="2" placeholder="Receipt folder, in your own words"></textarea></label>'+
+'<p><button id="expBtn" type="button">Build expenses tracker</button>'+
+'<button id="expDownload" class="alt" type="button" disabled>Download expenses (.txt)</button>'+
+'<button id="expCsv" class="alt" type="button" disabled>Download expenses (.csv)</button>'+
+'<button id="expCopy" class="alt" type="button" disabled>Copy expenses</button></p>'+
+'<pre id="expOut" hidden aria-live="polite"></pre></section>'+
 '<section class="card" aria-label="Referral and partner tracker"><h2>Referral &amp; partner tracker — thank, follow up, settle fees</h2>'+
 '<p class="muted">Give: the business, shop or practice, an as-of date, your act-within window in days (blank means 7), and each referral as direction in/out (in = sent to you, out = you sent them) | partner/referrer | contact-how | client/job ref | service | date referred YYYY-MM-DD | status new/contacted/quoted/won/lost | job value | referral fee amount | fee status owed/paid/waived/none | thanked yes/no | next follow-up YYYY-MM-DD. Get: unknown first, then follow-up overdue (open past its follow-up date, or still new past your window), won but unthanked past your window, fee still owed, open and won/lost settled, direction and status counts, won-in, won-out and open pipeline value and fees owed vs paid at your amounts only, conversion of decided referrals, top partners by lines entered, a referrals-current gate that stays closed while any follow-up is overdue, any won referral is unthanked past your window, or anything is unknown/invalid, and a referrals CSV. Your entries only, on this device — this messages, thanks and pays nobody, and contact details you type stay on your device and in downloads you make, so guard them. Disclose referral fees where law or platform rules require it; some fields ban kickbacks, so verify officially.</p>'+
 '<label>Business / shop / practice<input id="refProject" placeholder="Whose referrals these are"></label>'+
@@ -997,6 +1010,19 @@ document.getElementById('rosBtn').onclick=function(){
 document.getElementById('rosDownload').onclick=function(){if(lastRos)download(job.id+'-roster-plan.txt',lastRos.text);};
 document.getElementById('rosCsv').onclick=function(){if(lastRos)download(job.id+'-roster.csv',lastRos.csv);};
 document.getElementById('rosCopy').onclick=function(){if(lastRos)copyText(lastRos.text);};
+var lastExp=null;
+document.getElementById('expBtn').onclick=function(){
+ function v(id){return document.getElementById(id).value;}
+ lastExp=C.planExpenses(job,{ project:v('expProject'), asOf:v('expAsOf'),
+  receiptOver:v('expReceiptOver'), windowDays:v('expWindow'),
+  items:v('expItems'), notes:v('expNotes') });
+ var o=document.getElementById('expOut');o.hidden=false;o.textContent=lastExp.text;
+ document.getElementById('expDownload').disabled=false;
+ document.getElementById('expCsv').disabled=false;
+ document.getElementById('expCopy').disabled=false;};
+document.getElementById('expDownload').onclick=function(){if(lastExp)download(job.id+'-expenses-tracker.txt',lastExp.text);};
+document.getElementById('expCsv').onclick=function(){if(lastExp)download(job.id+'-expenses-tracker.csv',lastExp.csv);};
+document.getElementById('expCopy').onclick=function(){if(lastExp)copyText(lastExp.text);};
 var lastRef=null;
 document.getElementById('refBtn').onclick=function(){
  function v(id){return document.getElementById(id).value;}
