@@ -424,6 +424,18 @@ job.tasks.map(function(t){return '<li>'+esc(t)+'</li>';}).join('')+'</ul>'+
 '<button id="rosCsv" class="alt" type="button" disabled>Download roster (.csv)</button>'+
 '<button id="rosCopy" class="alt" type="button" disabled>Copy plan</button></p>'+
 '<pre id="rosOut" hidden aria-live="polite"></pre></section>'+
+'<section class="card" aria-label="Contracts and agreements tracker"><h2>Contracts &amp; agreements — notice deadlines first</h2>'+
+'<p class="muted">Give: the business, shop or place, an as-of date, your due-within window in days (blank = 30), and each agreement as party | title/type | ref | signed YYYY-MM-DD | starts YYYY-MM-DD | ends YYYY-MM-DD | notice days before end | auto-renew yes/no | value | status active/ended/cancelled/draft | critical yes/no. Get: notice deadline computed per line (ends minus your notice days), notice-overdue first with auto-renew risk called out, then expired, unknown, notice/end soon, active, draft, ended and cancelled, value under active agreements at your figures, a contracts-current gate that stays closed while any notice deadline has passed or anything is expired or unknown, and a contracts CSV. Your entries only, on this device — this does not send, sign, renew or cancel anything and is not legal advice; deadlines come only from the dates you typed and the signed paper wins, including how notice must be given.</p>'+
+'<label>Business / shop / place<input id="conProject" placeholder="Whose contracts these are"></label>'+
+'<label>As-of date<input id="conAsOf" placeholder="YYYY-MM-DD"></label>'+
+'<label>Due-within window, days (blank = 30)<input id="conWindow" placeholder="e.g. 30"></label>'+
+'<label>Contracts, one per line<textarea id="conItems" rows="5" placeholder="Unit landlord | lease | L-104 | 2026-01-15 | 2026-02-01 | 2027-01-31 | 60 | yes | 24000 | active | yes"></textarea></label>'+
+'<label>Notes<textarea id="conNotes" rows="2" placeholder="Where the signed paper is filed, in your own words"></textarea></label>'+
+'<p><button id="conBtn" type="button">Build contracts plan</button>'+
+'<button id="conDownload" class="alt" type="button" disabled>Download plan (.txt)</button>'+
+'<button id="conCsv" class="alt" type="button" disabled>Download contracts (.csv)</button>'+
+'<button id="conCopy" class="alt" type="button" disabled>Copy plan</button></p>'+
+'<pre id="conOut" hidden aria-live="polite"></pre></section>'+
 '<section class="card" aria-label="Customer leads and follow-up pipeline"><h2>Customer leads &amp; follow-ups — overdue first, hot first</h2>'+
 '<p class="muted">Give: the business, shop or place, an as-of date, your due-within window in days (blank = 3), and each lead as name | contact how | source | service wanted | estimated value | stage new/contacted/quoted/won/lost | received YYYY-MM-DD | next follow-up YYYY-MM-DD | hot yes/no. Get: overdue follow-ups first (hot ones first), then unknown, due-soon, scheduled, won and lost, open pipeline vs quoted vs overdue vs won vs lost value at your estimates, a follow-ups-current gate that stays closed while anything is overdue or unknown, and a leads CSV. Your entries only, on this device — contact details you type stay here and in downloads you make, so guard them; this does not message, call, book or quote anyone, invents no win probability, and is not a promise any lead will buy.</p>'+
 '<label>Business / shop / place<input id="leadProject" placeholder="Whose leads these are"></label>'+
@@ -938,6 +950,18 @@ document.getElementById('rosBtn').onclick=function(){
 document.getElementById('rosDownload').onclick=function(){if(lastRos)download(job.id+'-roster-plan.txt',lastRos.text);};
 document.getElementById('rosCsv').onclick=function(){if(lastRos)download(job.id+'-roster.csv',lastRos.csv);};
 document.getElementById('rosCopy').onclick=function(){if(lastRos)copyText(lastRos.text);};
+var lastCon=null;
+document.getElementById('conBtn').onclick=function(){
+ function v(id){return document.getElementById(id).value;}
+ lastCon=C.planContracts(job,{ project:v('conProject'), asOf:v('conAsOf'),
+  dueWithin:v('conWindow'), items:v('conItems'), notes:v('conNotes') });
+ var o=document.getElementById('conOut');o.hidden=false;o.textContent=lastCon.text;
+ document.getElementById('conDownload').disabled=false;
+ document.getElementById('conCsv').disabled=false;
+ document.getElementById('conCopy').disabled=false;};
+document.getElementById('conDownload').onclick=function(){if(lastCon)download(job.id+'-contracts.txt',lastCon.text);};
+document.getElementById('conCsv').onclick=function(){if(lastCon)download(job.id+'-contracts.csv',lastCon.csv);};
+document.getElementById('conCopy').onclick=function(){if(lastCon)copyText(lastCon.text);};
 var lastLead=null;
 document.getElementById('leadBtn').onclick=function(){
  function v(id){return document.getElementById(id).value;}

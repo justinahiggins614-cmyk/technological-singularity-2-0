@@ -4480,6 +4480,233 @@
       score:score, ready:ready, flags:flags,
       text:L.join('\n'), csv:csv };
   }
+  /* Hourly 2026-12-29 21:12: contracts & agreements
+     tracker. Intake/handover covered one job's scope, but
+     nothing aged every signed agreement a business lives
+     under: each line party | title/type | ref | signed
+     YYYY-MM-DD | starts YYYY-MM-DD | ends YYYY-MM-DD |
+     notice days before end | auto-renew yes/no | value |
+     status active/ended/cancelled/draft | critical yes/no,
+     judged against your as-of date and due-within window
+     (blank window = 30 days). Notice deadline = ends minus
+     your notice days. Notice-overdue first, then expired,
+     unknown, notice-due-soon, active, draft, ended,
+     cancelled. Any notice-overdue, expired or unknown
+     active agreement keeps the contracts-current gate
+     closed. Your entries only: this does not send, sign,
+     renew or cancel anything, is not legal advice, and
+     the signed paper wins over every date typed here. */
+  function planContracts(job, input){
+    input=input||{};
+    var project=clip(input.project,160);
+    var notes=clip(input.notes,600);
+    function parseDate(v){
+      var m=/^(\d{4})-(\d{2})-(\d{2})$/.exec(String(v||'').trim());
+      if(!m) return null;
+      var t=Date.UTC(+m[1],+m[2]-1,+m[3]);
+      var d=new Date(t);
+      if(d.getUTCFullYear()!==+m[1]||d.getUTCMonth()!==+m[2]-1||d.getUTCDate()!==+m[3]) return null;
+      return t;
+    }
+    function fmtDate(t){
+      var d=new Date(t);
+      function p2(n){ return (n<10?'0':'')+n; }
+      return d.getUTCFullYear()+'-'+p2(d.getUTCMonth()+1)+'-'+p2(d.getUTCDate());
+    }
+    function num(v){
+      if(v==null||String(v).trim()==='') return null;
+      var n=Number(String(v).replace(/[$,]/g,''));
+      return isFinite(n)?n:null;
+    }
+    function money(n){ return '$'+n.toFixed(2); }
+    function r2(n){ return Math.round(n*100)/100; }
+    var asOf=clip(input.asOf,40), asOfT=parseDate(asOf);
+    var windowDays=num(input.dueWithin);
+    if(windowDays==null) windowDays=30;
+    var flags=[];
+    var items=String(input.items==null?'':input.items).split('\n')
+      .map(function(s){return s.trim();}).filter(function(s){return !!s;})
+      .map(function(line){
+        var p=line.split('|').map(function(s){return s.trim();});
+        return { party:clip(p[0]||'',160), title:clip(p[1]||'',200),
+          ref:clip(p[2]||'',80),
+          signed:clip(p[3]||'',40), signedT:parseDate(p[3]||''),
+          starts:clip(p[4]||'',40), startsT:parseDate(p[4]||''),
+          ends:clip(p[5]||'',40), endsT:parseDate(p[5]||''),
+          noticeDays:num(p[6]), noticeRaw:clip(p[6]||'',40),
+          autoRaw:clip(p[7]||'',20).toLowerCase(),
+          value:num(p[8]), valueRaw:clip(p[8]||'',40),
+          statusRaw:clip(p[9]||'',40).toLowerCase(),
+          criticalRaw:clip(p[10]||'',20).toLowerCase() };
+      });
+    if(!project) flags.push('business, shop or place not named — write whose contracts these are');
+    if(asOfT==null) flags.push('as-of date is not valid YYYY-MM-DD — notice deadlines cannot be judged without it');
+    if(windowDays<0) flags.push('due-within window cannot be negative');
+    if(!items.length) flags.push('no contracts listed — one per line: party | title/type | ref | signed YYYY-MM-DD | starts YYYY-MM-DD | ends YYYY-MM-DD | notice days before end | auto-renew yes/no | value | status active/ended/cancelled/draft | critical yes/no');
+    var seen={}, valid=true;
+    items.forEach(function(r){
+      var label='"'+(r.party||'?')+'"'+(r.title?' ('+r.title+')':'');
+      if(!r.party){ valid=false; flags.push('party is missing on a line — name the other party'); }
+      if(!r.title) flags.push('no title/type written for: '+label);
+      if(!r.ref) flags.push('no ref written for: '+label+' — where is the signed paper filed?');
+      var key=(r.party+'|'+r.title).toLowerCase();
+      if(r.party&&seen[key]) flags.push('duplicate party + title listed twice: '+label);
+      seen[key]=true;
+      [['signed',r.signed,r.signedT],['starts',r.starts,r.startsT],['ends',r.ends,r.endsT]]
+        .forEach(function(d){
+          if(d[1]&&d[2]==null){ valid=false;
+            flags.push(d[0]+' date is not valid YYYY-MM-DD for: '+label); } });
+      if(r.startsT!=null&&r.endsT!=null&&r.endsT<r.startsT)
+        flags.push('ends date is before the starts date for: '+label);
+      if(r.signedT!=null&&r.endsT!=null&&r.signedT>r.endsT)
+        flags.push('signed date is after the ends date for: '+label);
+      if(r.noticeRaw&&r.noticeDays==null){ valid=false;
+        flags.push('notice days is not a number for: '+label); }
+      if(r.noticeDays!=null&&r.noticeDays<0){ valid=false;
+        flags.push('notice days cannot be negative for: '+label); }
+      if(r.valueRaw&&r.value==null){ valid=false;
+        flags.push('value is not a number for: '+label); }
+      if(r.value!=null&&r.value<0){ valid=false;
+        flags.push('value cannot be negative for: '+label); }
+      r.autoRenew=(r.autoRaw==='yes');
+      if(r.autoRaw&&!/^(yes|no)$/.test(r.autoRaw))
+        flags.push('auto-renew not written as yes or no for: '+label);
+      r.critical=(r.criticalRaw==='yes');
+      if(r.criticalRaw&&!/^(yes|no)$/.test(r.criticalRaw))
+        flags.push('critical not written as yes or no for: '+label);
+      var statusKnown=/^(active|ended|cancelled|draft)$/.test(r.statusRaw);
+      if(!statusKnown) flags.push('status not written as active/ended/cancelled/draft for: '+label);
+      r.noticeT=(r.endsT!=null&&r.noticeDays!=null)?
+        r.endsT-Math.round(r.noticeDays)*86400000:null;
+      r.noticeDate=(r.noticeT!=null)?fmtDate(r.noticeT):'';
+      r.daysToNotice=(r.noticeT!=null&&asOfT!=null)?
+        Math.round((r.noticeT-asOfT)/86400000):null;
+      r.daysToEnd=(r.endsT!=null&&asOfT!=null)?
+        Math.round((r.endsT-asOfT)/86400000):null;
+      if(r.statusRaw==='ended') r.status='ended';
+      else if(r.statusRaw==='cancelled') r.status='cancelled';
+      else if(r.statusRaw==='draft') r.status='draft';
+      else if(!statusKnown||r.endsT==null||asOfT==null) r.status='unknown';
+      else if(r.daysToEnd<0) r.status='expired';
+      else if(r.daysToNotice!=null&&r.daysToNotice<0) r.status='notice-overdue';
+      else if((r.daysToNotice!=null&&r.daysToNotice<=windowDays)||
+              r.daysToEnd<=windowDays) r.status='notice-due-soon';
+      else r.status='active';
+      if(r.status==='notice-overdue') flags.push(
+        (r.autoRenew?'AUTO-RENEW RISK — NOTICE DEADLINE PASSED: ':'NOTICE DEADLINE PASSED: ')+
+        label+' — notice was due '+r.noticeDate+' ('+(-r.daysToNotice)+
+        ' day(s) ago), ends '+r.ends+
+        (r.autoRenew?'; on your own entry it auto-renews unless the paper says otherwise':
+          '; check the paper for what happens now'));
+      if(r.status==='expired') flags.push(
+        (r.critical?'CRITICAL EXPIRED: ':'EXPIRED but still marked active: ')+
+        label+' — ended '+r.ends+', '+(-r.daysToEnd)+
+        ' day(s) ago; renew, replace or mark ended honestly');
+      if(r.status==='unknown') flags.push(
+        'UNKNOWN — no usable status or ends date to judge: '+label);
+      if(r.status==='notice-due-soon') flags.push(
+        'NOTICE/END SOON: '+label+
+        (r.noticeDate?' — notice due '+r.noticeDate+
+          (r.daysToNotice!=null?' ('+r.daysToNotice+' day(s) from as-of)':''):'')+
+        ', ends '+r.ends+
+        (r.autoRenew?', auto-renews on your entry':'')+
+        (r.critical?', marked critical':''));
+      if(r.status==='draft') flags.push(
+        'DRAFT not signed yet on your record: '+label+
+        ' — do not rely on it until the paper is signed');
+    });
+    var rank={'notice-overdue':0,expired:1,unknown:2,'notice-due-soon':3,
+      active:4,draft:5,ended:6,cancelled:7};
+    var sorted=items.slice().sort(function(a,b){
+      return (rank[a.status]-rank[b.status])||
+        ((b.critical?1:0)-(a.critical?1:0))||
+        ((a.daysToNotice==null?Infinity:a.daysToNotice)-
+         (b.daysToNotice==null?Infinity:b.daysToNotice))||
+        a.party.localeCompare(b.party); });
+    function count(st){ return items.filter(function(r){return r.status===st;}).length; }
+    var noticeOverdue=count('notice-overdue'), expired=count('expired'),
+        unknown=count('unknown'), dueSoon=count('notice-due-soon'),
+        active=count('active'), draft=count('draft'),
+        ended=count('ended'), cancelled=count('cancelled');
+    var autoRisk=items.filter(function(r){
+      return r.status==='notice-overdue'&&r.autoRenew; }).length;
+    function sumVal(list){ return r2(list.reduce(function(s,r){
+      return s+(r.value||0);},0)); }
+    var activeValue=sumVal(items.filter(function(r){
+      return r.status==='active'||r.status==='notice-due-soon'||
+             r.status==='notice-overdue'; }));
+    var dueValue=sumVal(items.filter(function(r){
+      return r.status==='notice-due-soon'||r.status==='notice-overdue'; }));
+    var expiredValue=sumVal(items.filter(function(r){
+      return r.status==='expired'; }));
+    var gate=[!!project,items.length>0,valid&&items.length>0&&asOfT!=null,
+      noticeOverdue===0&&expired===0&&items.length>0,
+      unknown===0&&items.length>0];
+    var done=gate.filter(Boolean).length;
+    var score=Math.round(done/gate.length*100);
+    var ready=done===gate.length;
+    var L=[job.title+' — CONTRACTS & AGREEMENTS PLAN (your entries, built on this device)',
+      'Free to use. This does not send, sign, renew or cancel',
+      'anything and is not legal advice. Deadlines come only',
+      'from the dates and notice days you typed — the signed',
+      'paper wins, including how notice must be given.','',
+      'BUSINESS / SHOP / PLACE: '+(project||'not named yet')+
+        '  ·  AS OF: '+(asOfT==null?'not valid yet':asOf)+
+        '  ·  DUE-WITHIN WINDOW: '+windowDays+' day(s)',
+      'CONTRACTS CURRENT: '+(ready?'yes — no notice deadline passed, nothing expired or unknown':
+        'NOT CURRENT — clear the notice/expired/unknown flags below')+
+        '  ·  completeness '+score+'% ('+done+'/'+gate.length+')'+
+        '  ·  contracts '+items.length+' · notice overdue '+noticeOverdue+
+        ' (auto-renew risk '+autoRisk+') · expired '+expired+
+        ' · notice/end soon '+dueSoon+' · active '+active+
+        ' · draft '+draft+' · ended '+ended+' · cancelled '+cancelled+
+        ' · unknown '+unknown,
+      'VALUE UNDER ACTIVE AGREEMENTS (your figures): '+money(activeValue)+
+        '  ·  NOTICE DUE/OVERDUE: '+money(dueValue)+
+        '  ·  EXPIRED: '+money(expiredValue),
+      '','CONTRACTS, NOTICE DEADLINES FIRST (CRITICAL FIRST)'];
+    if(sorted.length) sorted.forEach(function(r){
+      L.push('  ['+r.status.toUpperCase()+'] '+(r.party||'?')+
+        (r.title?' · '+r.title:'')+
+        (r.ref?' · ref '+r.ref:'')+
+        (r.value!=null?' · '+money(r.value):'')+
+        (r.critical?' · critical':'')+
+        (r.autoRenew?' · auto-renews':'')+
+        (r.signed?' · signed '+r.signed:'')+
+        (r.starts?' · starts '+r.starts:'')+
+        (r.ends?' · ends '+r.ends+
+          (r.daysToEnd!=null&&(r.status==='active'||r.status==='notice-due-soon'||
+            r.status==='notice-overdue'||r.status==='expired')?
+            ' ('+(r.daysToEnd<0?(-r.daysToEnd)+' day(s) ago':
+              r.daysToEnd+' day(s) from as-of')+')':''):'')+
+        (r.noticeDate?' · notice due '+r.noticeDate:''));
+    });
+    else L.push('  (add one contract per line: party | title/type | ref | signed | starts | ends | notice days | auto-renew | value | status | critical)');
+    L.push('','Safety: '+safetyFor(job));
+    if(notes) L.push('','NOTES (yours)','  '+notes);
+    L.push('');
+    if(flags.length){ L.push('FLAGS'); flags.forEach(function(f){ L.push('  ! '+f); }); L.push(''); }
+    L.push('Next on this page: permits & licences tracker, warranty',
+      '& guarantee tracker, bills & payments-due tracker.',
+      'By Anonymous of Peace.');
+    function csvCell(s){ s=String(s==null?'':s); return /[",\n]/.test(s)?'"'+s.replace(/"/g,'""')+'"':s; }
+    var csv=['party,title,ref,signed,starts,ends,notice_days,notice_due,auto_renew,value,status,critical,computed_status']
+      .concat(sorted.map(function(r){
+        return [r.party,r.title,r.ref,r.signed,r.starts,r.ends,
+          r.noticeDays==null?'':r.noticeDays,r.noticeDate,
+          r.autoRenew?'yes':'no',r.value==null?'':r.value,
+          r.statusRaw,r.critical?'yes':'no',r.status]
+          .map(csvCell).join(','); }))
+      .join('\n')+'\n';
+    return { project:project, items:items,
+      noticeOverdue:noticeOverdue, autoRisk:autoRisk,
+      expired:expired, dueSoon:dueSoon, active:active,
+      draft:draft, ended:ended, cancelled:cancelled,
+      unknown:unknown, activeValue:activeValue,
+      dueValue:dueValue, expiredValue:expiredValue,
+      score:score, ready:ready, flags:flags,
+      text:L.join('\n'), csv:csv };
+  }
   var api = { expand: expand, byId: byId, search: search, CALCS: CALCS, calc: calc, money: money,
     hashId: hashId, checklist: checklist, orgPlan: orgPlan, specSheet: specSheet, makeNeed: makeNeed,
     serviceFor: serviceFor, safetyFor: safetyFor, symptomsFor: symptomsFor, guidedFix: guidedFix,
@@ -4493,7 +4720,7 @@
     normalizeQuote: normalizeQuote, compareQuotes: compareQuotes, trackJob: trackJob,
     planAftercare: planAftercare, resolveProblem: resolveProblem,
     RESOLUTION_STAGES: RESOLUTION_STAGES, assessReadiness: assessReadiness,
-    READINESS_STATES: READINESS_STATES, planSchedule: planSchedule, planParts: planParts, measureJob: measureJob, planTools: planTools, planPermits: planPermits, planCleanup: planCleanup, planEstimate: planEstimate, planWorkLog: planWorkLog, planIntake: planIntake, planHandover: planHandover, planRiskAssessment: planRiskAssessment, planQualityInspection: planQualityInspection, planTrainingTracker: planTrainingTracker, planIncidentReport: planIncidentReport, planInventory: planInventory, planRoster: planRoster, planMaintenance: planMaintenance, planSupplierOrders: planSupplierOrders, planReturns: planReturns, planPaymentsDue: planPaymentsDue, planWarranties: planWarranties, planLeads: planLeads };
+    READINESS_STATES: READINESS_STATES, planSchedule: planSchedule, planParts: planParts, measureJob: measureJob, planTools: planTools, planPermits: planPermits, planCleanup: planCleanup, planEstimate: planEstimate, planWorkLog: planWorkLog, planIntake: planIntake, planHandover: planHandover, planRiskAssessment: planRiskAssessment, planQualityInspection: planQualityInspection, planTrainingTracker: planTrainingTracker, planIncidentReport: planIncidentReport, planInventory: planInventory, planRoster: planRoster, planMaintenance: planMaintenance, planSupplierOrders: planSupplierOrders, planReturns: planReturns, planPaymentsDue: planPaymentsDue, planWarranties: planWarranties, planLeads: planLeads, planContracts: planContracts };
   g.JobsCore = api;
   if (typeof module !== 'undefined' && module.exports) module.exports = api;
 })(typeof window !== 'undefined' ? window : globalThis);
