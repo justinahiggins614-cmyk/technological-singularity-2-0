@@ -424,6 +424,18 @@ job.tasks.map(function(t){return '<li>'+esc(t)+'</li>';}).join('')+'</ul>'+
 '<button id="rosCsv" class="alt" type="button" disabled>Download roster (.csv)</button>'+
 '<button id="rosCopy" class="alt" type="button" disabled>Copy plan</button></p>'+
 '<pre id="rosOut" hidden aria-live="polite"></pre></section>'+
+'<section class="card" aria-label="Customer reviews and feedback tracker"><h2>Customer reviews &amp; feedback tracker — answer the unhappy first</h2>'+
+'<p class="muted">Give: the business, shop or place, an as-of date, your respond-within window in days (blank means 3), and each review as source/platform | reviewer name/handle | date YYYY-MM-DD | rating 1-5 or blank | service/job ref | text summary | sentiment positive/neutral/negative or blank (blank derives from rating: 4-5 positive, 3 neutral, 1-2 negative) | status new/responded/resolved/escalated/flagged | response date | follow-up owner. Get: unknown first, then unresponded negative oldest first with overdue past your window called out, unresponded, escalated/flagged and responded/resolved, counts by status, sentiment and source, average rating and 1-5 distribution from entered ratings only, response rate, average days to respond, a reviews-current gate that stays closed while any negative review is unresponded overdue, anything is escalated/flagged unresolved, or anything is unknown/invalid, and a reviews CSV. Your entries only, on this device — this posts, replies, messages and removes nothing and fetches no platform rating, and reviewer details you type stay on your device and in downloads you make, so guard them. Never post or solicit fake reviews: follow platform rules and consumer law, and verify officially.</p>'+
+'<label>Business / shop / place<input id="revProject" placeholder="Whose reviews these are"></label>'+
+'<label>As of<input id="revAsOf" placeholder="YYYY-MM-DD"></label>'+
+'<label>Respond within (days, blank = 3)<input id="revWindow" placeholder="3"></label>'+
+'<label>Reviews, one per line<textarea id="revItems" rows="5" placeholder="Google | Ada L. | 2026-12-28 | 5 | leak repair #104 | fast, tidy, fair price |  | responded | 2026-12-29 | Sam"></textarea></label>'+
+'<label>Notes<textarea id="revNotes" rows="2" placeholder="Reply tone, in your own words"></textarea></label>'+
+'<p><button id="revBtn" type="button">Build reviews tracker</button>'+
+'<button id="revDownload" class="alt" type="button" disabled>Download reviews (.txt)</button>'+
+'<button id="revCsv" class="alt" type="button" disabled>Download reviews (.csv)</button>'+
+'<button id="revCopy" class="alt" type="button" disabled>Copy reviews</button></p>'+
+'<pre id="revOut" hidden aria-live="polite"></pre></section>'+
 '<section class="card" aria-label="Appointment and booking diary"><h2>Appointment &amp; booking diary — double-booking check</h2>'+
 '<p class="muted">Give: the business, shop or place, an as-of date, your confirm-within window in days (blank means 2), and each appointment as client | service | date YYYY-MM-DD | start HH:MM (24-hour) | duration minutes | status booked/confirmed/completed/cancelled/no-show | price | deposit paid | where/how. Get: unknown first, then double-booked overlaps, still-open past appointments, unconfirmed within your window and upcoming, upcoming value, deposits held and balance due at your figures, completed value, no-show rate, a diary-ready gate that stays closed while anything is unknown, double-booked, past-due or unconfirmed-soon, and a diary CSV. Your entries only, on this device — this books, confirms, reminds and charges nobody, and client details you type stay on your device and in downloads you make, so guard them.</p>'+
 '<label>Business / shop / place<input id="apptProject" placeholder="Whose diary this is"></label>'+
@@ -973,6 +985,18 @@ document.getElementById('rosBtn').onclick=function(){
 document.getElementById('rosDownload').onclick=function(){if(lastRos)download(job.id+'-roster-plan.txt',lastRos.text);};
 document.getElementById('rosCsv').onclick=function(){if(lastRos)download(job.id+'-roster.csv',lastRos.csv);};
 document.getElementById('rosCopy').onclick=function(){if(lastRos)copyText(lastRos.text);};
+var lastRev=null;
+document.getElementById('revBtn').onclick=function(){
+ function v(id){return document.getElementById(id).value;}
+ lastRev=C.planReviews(job,{ project:v('revProject'), asOf:v('revAsOf'),
+  windowDays:v('revWindow'), items:v('revItems'), notes:v('revNotes') });
+ var o=document.getElementById('revOut');o.hidden=false;o.textContent=lastRev.text;
+ document.getElementById('revDownload').disabled=false;
+ document.getElementById('revCsv').disabled=false;
+ document.getElementById('revCopy').disabled=false;};
+document.getElementById('revDownload').onclick=function(){if(lastRev)download(job.id+'-reviews-tracker.txt',lastRev.text);};
+document.getElementById('revCsv').onclick=function(){if(lastRev)download(job.id+'-reviews-tracker.csv',lastRev.csv);};
+document.getElementById('revCopy').onclick=function(){if(lastRev)copyText(lastRev.text);};
 var lastAppt=null;
 document.getElementById('apptBtn').onclick=function(){
  function v(id){return document.getElementById(id).value;}

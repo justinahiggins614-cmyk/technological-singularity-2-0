@@ -5098,6 +5098,256 @@
       noShowRate:noShowRate, score:score, ready:ready,
       flags:flags, text:L.join('\n'), csv:csv };
   }
+  /* Hourly 2026-12-30 00:12: customer reviews & feedback
+     tracker. The diary holds bookings and leads hold
+     prospects, but nothing held the reviews every
+     occupation service is judged by: each line source |
+     reviewer | date | rating 1-5 or blank | service/job
+     ref | text summary | sentiment positive/neutral/
+     negative or blank (derived from rating) | status
+     new/responded/resolved/escalated/flagged | response
+     date | follow-up owner. Unknown first, then
+     unresponded negative oldest first with overdue past
+     your respond-within window called out, unresponded,
+     escalated/flagged, then responded/resolved.
+     Reviews-current gate stays closed while any negative
+     review is unresponded overdue, any escalated/flagged
+     review is unresolved, or anything is unknown/invalid.
+     Your entries only: this posts, replies, messages and
+     removes nothing, fetches no platform rating, and
+     reviewer details stay on device. Never fake reviews. */
+  function planReviews(job, input){
+    input=input||{};
+    var project=clip(input.project,160);
+    var notes=clip(input.notes,600);
+    function r1(n){ return Math.round(n*10)/10; }
+    function r2(n){ return Math.round(n*100)/100; }
+    function parseDate(v){
+      var m=/^(\d{4})-(\d{2})-(\d{2})$/.exec(String(v||'').trim());
+      if(!m) return null;
+      var t=Date.UTC(+m[1],+m[2]-1,+m[3]);
+      var d=new Date(t);
+      if(d.getUTCFullYear()!==+m[1]||d.getUTCMonth()!==+m[2]-1||d.getUTCDate()!==+m[3]) return null;
+      return t;
+    }
+    var asOf=clip(input.asOf,40), asOfT=parseDate(asOf);
+    var win=parseInt(input.windowDays,10);
+    if(!isFinite(win)||win<0) win=3;
+    if(win>365) win=365;
+    var flags=[];
+    var items=String(input.items==null?'':input.items).split('\n')
+      .map(function(s){return s.trim();}).filter(function(s){return !!s;})
+      .map(function(line){
+        var p=line.split('|').map(function(s){return s.trim();});
+        return { source:clip(p[0]||'',120), reviewer:clip(p[1]||'',120),
+          date:clip(p[2]||'',40), ratingRaw:clip(p[3]||'',20),
+          service:clip(p[4]||'',160), summary:clip(p[5]||'',300),
+          sentimentRaw:clip(p[6]||'',40).toLowerCase(),
+          statusRaw:clip(p[7]||'',40).toLowerCase(),
+          responseDate:clip(p[8]||'',40), owner:clip(p[9]||'',120) };
+      });
+    if(!project) flags.push('business, shop or place not named — write whose reviews these are');
+    if(asOfT==null) flags.push('no usable as-of date (YYYY-MM-DD) — overdue cannot be judged');
+    if(!items.length) flags.push('no reviews listed — one per line: source/platform | reviewer name/handle | date YYYY-MM-DD | rating 1-5 or blank | service/job ref | text summary | sentiment positive/neutral/negative or blank | status new/responded/resolved/escalated/flagged | response date | follow-up owner');
+    var seen={}, valid=true;
+    items.forEach(function(r){
+      var label='"'+(r.reviewer||'?')+(r.source?' on '+r.source:'')+'"';
+      r.label=label;
+      if(!r.source) flags.push('no source/platform written for: '+label);
+      if(!r.reviewer) flags.push('reviewer name/handle is missing on a line — write who left it, as shown');
+      r.dateT=parseDate(r.date);
+      if(r.dateT==null) flags.push('date is not a real YYYY-MM-DD date for: '+label);
+      r.rating=null; r.ratingBad=false;
+      if(r.ratingRaw){
+        var n=Number(r.ratingRaw);
+        if(!isFinite(n)||Math.floor(n)!==n||n<1||n>5){ r.ratingBad=true; valid=false;
+          flags.push('rating is not a whole number 1-5 for: '+label); }
+        else r.rating=n;
+      }
+      if(!r.service) flags.push('no service/job ref written for: '+label);
+      if(!r.summary) flags.push('no text summary written for: '+label+' — sum it up in your own words');
+      r.sentiment=''; r.sentimentBad=false; r.derived=false;
+      if(r.sentimentRaw){
+        if(/^(positive|neutral|negative)$/.test(r.sentimentRaw)) r.sentiment=r.sentimentRaw;
+        else { r.sentimentBad=true; valid=false;
+          flags.push('sentiment not written as positive/neutral/negative for: '+label); }
+      } else if(r.rating!=null){
+        r.sentiment=r.rating>=4?'positive':(r.rating===3?'neutral':'negative');
+        r.derived=true;
+      } else flags.push('no sentiment and no rating to derive it from for: '+label+' — classify it yourself');
+      var statusKnown=/^(new|responded|resolved|escalated|flagged)$/.test(r.statusRaw);
+      if(!statusKnown) flags.push('status not written as new/responded/resolved/escalated/flagged for: '+label);
+      r.responseT=r.responseDate?parseDate(r.responseDate):null;
+      if(r.responseDate&&r.responseT==null){ valid=false;
+        flags.push('response date is not a real YYYY-MM-DD date for: '+label); }
+      if(r.responseT!=null&&r.dateT!=null&&r.responseT<r.dateT){ valid=false;
+        flags.push('response date is before the review date for: '+label+' — check the dates'); }
+      if((r.statusRaw==='responded'||r.statusRaw==='resolved')&&!r.responseDate)
+        flags.push('marked '+r.statusRaw+' but no response date written for: '+label);
+      if(r.responseDate&&(r.statusRaw==='new'||r.statusRaw==='escalated'||r.statusRaw==='flagged'))
+        flags.push('response date written but status is still '+r.statusRaw+' for: '+label+' — update the status if you replied');
+      var key=(r.source+'|'+r.reviewer+'|'+r.date).toLowerCase();
+      if(r.reviewer&&seen[key]) flags.push('same source, reviewer and date listed twice: '+label);
+      seen[key]=true;
+      r.ageDays=(asOfT!=null&&r.dateT!=null)?
+        Math.round((asOfT-r.dateT)/86400000):null;
+      if(r.ageDays!=null&&r.ageDays<0)
+        flags.push('review date is after the as-of date for: '+label+' — check the dates');
+      r.responseDays=(r.responseT!=null&&r.dateT!=null&&r.responseT>=r.dateT)?
+        Math.round((r.responseT-r.dateT)/86400000):null;
+      r.usable=statusKnown&&r.dateT!=null&&!r.ratingBad&&
+        !r.sentimentBad&&!!r.sentiment;
+      r.overdue=r.usable&&r.statusRaw==='new'&&r.ageDays!=null&&r.ageDays>win;
+      if(!r.owner&&(r.statusRaw==='escalated'||r.statusRaw==='flagged'||
+          (r.statusRaw==='new'&&r.sentiment==='negative')))
+        flags.push('no follow-up owner written for: '+label+' — name who owns the reply');
+    });
+    items.forEach(function(r){
+      if(!r.usable) r.status='unknown';
+      else if(r.statusRaw==='new'&&r.sentiment==='negative')
+        r.status=r.overdue?'negative-overdue':'negative-unresponded';
+      else if(r.statusRaw==='new') r.status=r.overdue?'unresponded-overdue':'unresponded';
+      else r.status=r.statusRaw;
+      if(r.status==='unknown') flags.push('UNKNOWN — no usable date, rating, sentiment or status to judge: '+r.label);
+      if(r.status==='negative-overdue') flags.push(
+        'NEGATIVE UNRESPONDED OVERDUE ('+r.ageDays+' day(s) old, past your '+
+        win+'-day respond window): '+r.label+
+        ' — reply yourself on the platform; this page posts nothing');
+      else if(r.status==='negative-unresponded') flags.push(
+        'NEGATIVE UNRESPONDED ('+r.ageDays+' day(s) old): '+r.label+
+        ' — reply yourself on the platform; this page posts nothing');
+      if(r.status==='unresponded-overdue') flags.push(
+        'UNRESPONDED OVERDUE ('+r.ageDays+' day(s) old, past your '+
+        win+'-day respond window): '+r.label);
+      if(r.status==='escalated') flags.push('ESCALATED, still unresolved: '+r.label+
+        (r.owner?' — owner '+r.owner:''));
+      if(r.status==='flagged') flags.push('FLAGGED, still unresolved: '+r.label+
+        ' — report it through the platform yourself if it breaks their rules; never fake reviews in return');
+    });
+    var rank={unknown:0,'negative-overdue':1,'negative-unresponded':2,
+      'unresponded-overdue':3,unresponded:4,escalated:5,flagged:6,
+      responded:7,resolved:8};
+    var sorted=items.slice().sort(function(x,y){
+      return (rank[x.status]-rank[y.status])||
+        ((x.dateT==null?9e15:x.dateT)-(y.dateT==null?9e15:y.dateT))||
+        x.reviewer.localeCompare(y.reviewer); });
+    function count(st){ return items.filter(function(r){return r.status===st;}).length; }
+    function rawCount(st){ return items.filter(function(r){return r.statusRaw===st;}).length; }
+    var unknown=count('unknown'),
+        negativeOverdue=count('negative-overdue'),
+        negativeUnresponded=count('negative-unresponded'),
+        overdueUnresponded=items.filter(function(r){return r.overdue;}).length,
+        escalated=count('escalated'), flagged=count('flagged'),
+        responded=count('responded'), resolved=count('resolved');
+    var byStatus={ 'new':rawCount('new'), responded:rawCount('responded'),
+      resolved:rawCount('resolved'), escalated:rawCount('escalated'),
+      flagged:rawCount('flagged') };
+    var bySentiment={ positive:0, neutral:0, negative:0, unknown:0 };
+    var bySource={};
+    var distribution={ '1':0,'2':0,'3':0,'4':0,'5':0 };
+    var rated=items.filter(function(r){return r.rating!=null;});
+    items.forEach(function(r){
+      bySentiment[r.sentiment||'unknown']++;
+      var src=r.source||'(no source)';
+      bySource[src]=(bySource[src]||0)+1;
+      if(r.rating!=null) distribution[String(r.rating)]++;
+    });
+    var averageRating=rated.length?
+      r2(rated.reduce(function(s,r){return s+r.rating;},0)/rated.length):null;
+    var answered=responded+resolved;
+    var responseRate=items.length?r1(answered/items.length*100):0;
+    var timed=items.filter(function(r){return r.responseDays!=null;});
+    var avgResponseDays=timed.length?
+      r1(timed.reduce(function(s,r){return s+r.responseDays;},0)/timed.length):null;
+    var gate=[!!project,asOfT!=null,items.length>0&&valid,
+      unknown===0&&items.length>0,
+      negativeOverdue===0&&escalated===0&&flagged===0&&items.length>0];
+    var done=gate.filter(Boolean).length;
+    var score=Math.round(done/gate.length*100);
+    var ready=done===gate.length;
+    var srcLine=Object.keys(bySource).sort().map(function(k){
+      return k+' '+bySource[k]; }).join(' · ')||'none yet';
+    var L=[job.title+' — CUSTOMER REVIEWS & FEEDBACK TRACKER (your entries, built on this device)',
+      'Free to use. This posts, replies, messages and removes',
+      'nothing, and fetches no platform rating — every entry is',
+      'yours, and reviewer details you type stay on this device',
+      'and in downloads you make, so guard them. Never post or',
+      'solicit fake reviews: follow platform rules and consumer',
+      'law, and verify officially.','',
+      'BUSINESS / SHOP / PLACE: '+(project||'not named yet')+
+        '  ·  AS OF: '+(asOf||'not dated yet')+
+        '  ·  RESPOND WITHIN: '+win+' day(s)',
+      'REVIEWS-CURRENT: '+(ready?'yes — no negative review unresponded overdue, nothing escalated/flagged unresolved or unknown':
+        'NOT CURRENT — clear the flags below')+
+        '  ·  completeness '+score+'% ('+done+'/'+gate.length+')'+
+        '  ·  reviews '+items.length+' · unknown '+unknown+
+        ' · negative-overdue '+negativeOverdue+
+        ' · negative-unresponded '+negativeUnresponded+
+        ' · overdue-unresponded '+overdueUnresponded+
+        ' · escalated '+escalated+' · flagged '+flagged+
+        ' · responded '+responded+' · resolved '+resolved,
+      'BY STATUS (yours): new '+byStatus['new']+
+        ' · responded '+byStatus.responded+
+        ' · resolved '+byStatus.resolved+
+        ' · escalated '+byStatus.escalated+
+        ' · flagged '+byStatus.flagged,
+      'BY SENTIMENT: positive '+bySentiment.positive+
+        ' · neutral '+bySentiment.neutral+
+        ' · negative '+bySentiment.negative+
+        ' · unknown '+bySentiment.unknown+
+        '  (blank sentiment derived from rating: 4-5 positive, 3 neutral, 1-2 negative)',
+      'BY SOURCE: '+srcLine,
+      'RATING (entered ratings only, nothing fetched): average '+
+        (averageRating==null?'not rated yet':averageRating+' of 5')+
+        ' from '+rated.length+' rated review(s)'+
+        '  ·  distribution 5★ '+distribution['5']+
+        ' · 4★ '+distribution['4']+' · 3★ '+distribution['3']+
+        ' · 2★ '+distribution['2']+' · 1★ '+distribution['1'],
+      'RESPONSES: response rate '+responseRate+'% ('+answered+'/'+
+        items.length+' responded or resolved)'+
+        '  ·  average days to respond '+
+        (avgResponseDays==null?'not dated yet':avgResponseDays+' day(s)')+
+        ' from '+timed.length+' dated response(s)',
+      '','REVIEWS, PROBLEMS FIRST THEN ANSWERED'];
+    if(sorted.length) sorted.forEach(function(r){
+      L.push('  ['+r.status.toUpperCase()+'] '+(r.date||'?')+
+        ' · '+(r.reviewer||'?')+(r.source?' on '+r.source:'')+
+        (r.rating!=null?' · '+r.rating+'/5':' · unrated')+
+        (r.sentiment?' · '+r.sentiment+(r.derived?' (derived)':''):'')+
+        (r.service?' · '+r.service:'')+
+        (r.summary?' — '+r.summary:'')+
+        (r.responseDate?' · responded '+r.responseDate:'')+
+        (r.owner?' · owner '+r.owner:''));
+    });
+    else L.push('  (add one line per review: source/platform | reviewer | date | rating 1-5 or blank | service/job ref | text summary | sentiment or blank | status | response date | follow-up owner)');
+    L.push('','Safety: '+safetyFor(job));
+    if(notes) L.push('','NOTES (yours)','  '+notes);
+    L.push('');
+    if(flags.length){ L.push('FLAGS'); flags.forEach(function(f){ L.push('  ! '+f); }); L.push(''); }
+    L.push('Next on this page: appointment & booking diary,',
+      'service menu & price list builder, customer leads &',
+      'follow-up pipeline. By Anonymous of Peace.');
+    function csvCell(s){ s=String(s==null?'':s); return /[",\n]/.test(s)?'"'+s.replace(/"/g,'""')+'"':s; }
+    var csv=['source,reviewer,date,rating,service_ref,text_summary,sentiment,status,response_date,follow_up_owner,computed_status']
+      .concat(sorted.map(function(r){
+        return [r.source,r.reviewer,r.date,
+          r.rating==null?'':r.rating,r.service,r.summary,
+          r.sentiment,r.statusRaw,r.responseDate,r.owner,r.status]
+          .map(csvCell).join(','); }))
+      .join('\n')+'\n';
+    return { project:project, items:items, unknown:unknown,
+      negativeOverdue:negativeOverdue,
+      negativeUnresponded:negativeUnresponded,
+      overdueUnresponded:overdueUnresponded,
+      escalated:escalated, flagged:flagged,
+      responded:responded, resolved:resolved,
+      byStatus:byStatus, bySentiment:bySentiment, bySource:bySource,
+      distribution:distribution, averageRating:averageRating,
+      rated:rated.length, responseRate:responseRate,
+      avgResponseDays:avgResponseDays, windowDays:win,
+      score:score, ready:ready,
+      flags:flags, text:L.join('\n'), csv:csv };
+  }
   var api = { expand: expand, byId: byId, search: search, CALCS: CALCS, calc: calc, money: money,
     hashId: hashId, checklist: checklist, orgPlan: orgPlan, specSheet: specSheet, makeNeed: makeNeed,
     serviceFor: serviceFor, safetyFor: safetyFor, symptomsFor: symptomsFor, guidedFix: guidedFix,
@@ -5111,7 +5361,7 @@
     normalizeQuote: normalizeQuote, compareQuotes: compareQuotes, trackJob: trackJob,
     planAftercare: planAftercare, resolveProblem: resolveProblem,
     RESOLUTION_STAGES: RESOLUTION_STAGES, assessReadiness: assessReadiness,
-    READINESS_STATES: READINESS_STATES, planSchedule: planSchedule, planParts: planParts, measureJob: measureJob, planTools: planTools, planPermits: planPermits, planCleanup: planCleanup, planEstimate: planEstimate, planWorkLog: planWorkLog, planIntake: planIntake, planHandover: planHandover, planRiskAssessment: planRiskAssessment, planQualityInspection: planQualityInspection, planTrainingTracker: planTrainingTracker, planIncidentReport: planIncidentReport, planInventory: planInventory, planRoster: planRoster, planMaintenance: planMaintenance, planSupplierOrders: planSupplierOrders, planReturns: planReturns, planPaymentsDue: planPaymentsDue, planWarranties: planWarranties, planLeads: planLeads, planContracts: planContracts, planServiceMenu: planServiceMenu, planAppointments: planAppointments };
+    READINESS_STATES: READINESS_STATES, planSchedule: planSchedule, planParts: planParts, measureJob: measureJob, planTools: planTools, planPermits: planPermits, planCleanup: planCleanup, planEstimate: planEstimate, planWorkLog: planWorkLog, planIntake: planIntake, planHandover: planHandover, planRiskAssessment: planRiskAssessment, planQualityInspection: planQualityInspection, planTrainingTracker: planTrainingTracker, planIncidentReport: planIncidentReport, planInventory: planInventory, planRoster: planRoster, planMaintenance: planMaintenance, planSupplierOrders: planSupplierOrders, planReturns: planReturns, planPaymentsDue: planPaymentsDue, planWarranties: planWarranties, planLeads: planLeads, planContracts: planContracts, planServiceMenu: planServiceMenu, planAppointments: planAppointments, planReviews: planReviews };
   g.JobsCore = api;
   if (typeof module !== 'undefined' && module.exports) module.exports = api;
 })(typeof window !== 'undefined' ? window : globalThis);
