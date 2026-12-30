@@ -5840,6 +5840,237 @@
       score:score, ready:ready,
       flags:flags, text:L.join('\n'), csv:csv };
   }
+  /* Hourly 2026-12-30 03:12: asset & equipment register.
+     Inventory held stock counts and maintenance held
+     service due dates, but nothing held what you own:
+     each line asset | tag/serial | category | location |
+     assigned to / held by | acquired YYYY-MM-DD |
+     purchase cost | current value (your estimate) |
+     condition good/fair/poor/broken |
+     status in-use/stored/loaned-out/repair/retired/lost |
+     critical yes/no | next check / return YYYY-MM-DD.
+     Unknown first, then lost, check/return overdue,
+     broken, repair, loaned-out, in-use, stored, retired.
+     Register-current gate stays closed while anything
+     is lost, check-overdue, critical-and-broken, or
+     unknown/invalid. Your entries only: this values,
+     insures, tracks and recovers nothing, is not an
+     appraisal or insurance/tax record — verify values
+     and cover officially. Never type passwords, keys
+     or safe combinations here; a tag/serial is fine. */
+  function planAssets(job, input){
+    input=input||{};
+    var project=clip(input.project,160);
+    var notes=clip(input.notes,600);
+    function r2(n){ return Math.round(n*100)/100; }
+    function money(n){ return '$'+r2(n).toLocaleString('en-US',
+      {minimumFractionDigits:2,maximumFractionDigits:2}); }
+    function parseDate(v){
+      var m=/^(\d{4})-(\d{2})-(\d{2})$/.exec(String(v||'').trim());
+      if(!m) return null;
+      var t=Date.UTC(+m[1],+m[2]-1,+m[3]); var d=new Date(t);
+      if(d.getUTCFullYear()!==+m[1]||d.getUTCMonth()!==+m[2]-1||d.getUTCDate()!==+m[3]) return null;
+      return t;
+    }
+    function parseMoney(v){
+      var s=String(v||'').trim().replace(/^\$/,'').replace(/,/g,'');
+      if(!s) return null; var n=Number(s);
+      return isFinite(n)?n:NaN;
+    }
+    var asOf=clip(input.asOf,40), asOfT=parseDate(asOf);
+    var flags=[];
+    var items=String(input.items==null?'':input.items).split('\n')
+      .map(function(s){return s.trim();}).filter(function(s){return !!s;})
+      .map(function(line){
+        var p=line.split('|').map(function(s){return s.trim();});
+        return { asset:clip(p[0]||'',160), tag:clip(p[1]||'',80),
+          category:clip(p[2]||'',80), location:clip(p[3]||'',160),
+          assigned:clip(p[4]||'',160), acquired:clip(p[5]||'',40),
+          costRaw:clip(p[6]||'',40), valueRaw:clip(p[7]||'',40),
+          conditionRaw:clip(p[8]||'',40).toLowerCase(),
+          statusRaw:clip(p[9]||'',40).toLowerCase(),
+          criticalRaw:clip(p[10]||'',20).toLowerCase(),
+          nextCheck:clip(p[11]||'',40) };
+      });
+    if(!project) flags.push('business, shop or practice not named — write whose assets these are');
+    if(asOfT==null) flags.push('no usable as-of date (YYYY-MM-DD) — overdue cannot be judged');
+    if(!items.length) flags.push('no assets listed — one per line: asset | tag/serial | category | location | assigned to / held by | acquired YYYY-MM-DD | purchase cost | current value (your estimate) | condition good/fair/poor/broken | status in-use/stored/loaned-out/repair/retired/lost | critical yes/no | next check / return YYYY-MM-DD');
+    var seenTag={}, seenAsset={}, valid=true;
+    items.forEach(function(r){
+      var label='"'+(r.asset||'?')+(r.tag?' ('+r.tag+')':'')+'"';
+      r.label=label;
+      if(!r.asset) flags.push('asset name is missing on a line — write what it is');
+      if(!r.tag) flags.push('no tag/serial written for: '+label+' — a tag helps prove which one it is');
+      if(!r.category) flags.push('no category written for: '+label);
+      if(!r.location&&r.statusRaw!=='lost') flags.push('no location written for: '+label+' — where is it kept?');
+      if(r.statusRaw==='loaned-out'&&!r.assigned)
+        flags.push('loaned out but nobody is written as holding it for: '+label);
+      r.acquiredT=parseDate(r.acquired);
+      if(r.acquiredT==null) flags.push('acquired date is not a real YYYY-MM-DD date for: '+label);
+      if(r.acquiredT!=null&&asOfT!=null&&r.acquiredT>asOfT){ valid=false;
+        flags.push('acquired date is after the as-of date for: '+label+' — check the dates'); }
+      r.cost=parseMoney(r.costRaw); r.costBad=false;
+      if(r.cost==null||!isFinite(r.cost)||r.cost<0){ r.costBad=true; valid=false;
+        flags.push('purchase cost is not a usable amount for: '+label); r.cost=null; }
+      r.value=parseMoney(r.valueRaw); r.valueBad=false;
+      if(r.value==null||!isFinite(r.value)||r.value<0){ r.valueBad=true; valid=false;
+        flags.push('current value is not a usable amount for: '+label); r.value=null; }
+      if(r.cost!=null&&r.value!=null&&r.value>r.cost)
+        flags.push('current value is above purchase cost for: '+label+' — fine if it truly gained value, check the numbers');
+      r.conditionKnown=/^(good|fair|poor|broken)$/.test(r.conditionRaw);
+      if(!r.conditionKnown) flags.push('condition not written as good/fair/poor/broken for: '+label);
+      r.statusKnown=/^(in-use|stored|loaned-out|repair|retired|lost)$/.test(r.statusRaw);
+      if(!r.statusKnown) flags.push('status not written as in-use/stored/loaned-out/repair/retired/lost for: '+label);
+      r.criticalKnown=/^(yes|no)$/.test(r.criticalRaw);
+      if(!r.criticalKnown) flags.push('critical not written as yes/no for: '+label);
+      r.critical=r.criticalRaw==='yes';
+      if(r.conditionRaw==='broken'&&r.statusRaw==='in-use')
+        flags.push('broken but still marked in-use for: '+label+' — repair, store or retire it');
+      if(r.critical&&r.statusRaw==='retired')
+        flags.push('marked critical but retired for: '+label+' — is it still needed?');
+      r.nextT=r.nextCheck?parseDate(r.nextCheck):null;
+      if(r.nextCheck&&r.nextT==null){ valid=false;
+        flags.push('next check / return date is not a real YYYY-MM-DD date for: '+label); }
+      if((r.statusRaw==='loaned-out'||r.statusRaw==='repair')&&!r.nextCheck)
+        flags.push(r.statusRaw+' but no return/check date written for: '+label+' — overdue cannot be judged');
+      var tk=r.tag.toLowerCase();
+      if(r.tag&&seenTag[tk]) flags.push('same tag/serial listed twice: '+label);
+      if(r.tag) seenTag[tk]=true;
+      var ak=(r.asset+'|'+r.tag).toLowerCase();
+      if(r.asset&&seenAsset[ak]) flags.push('same asset and tag listed twice: '+label);
+      seenAsset[ak]=true;
+      r.ageDays=(asOfT!=null&&r.acquiredT!=null)?Math.round((asOfT-r.acquiredT)/86400000):null;
+      r.usable=!!r.asset&&r.acquiredT!=null&&!r.costBad&&!r.valueBad&&
+        r.conditionKnown&&r.statusKnown&&r.criticalKnown;
+      r.lost=r.usable&&r.statusRaw==='lost';
+      r.checkOverdue=r.usable&&r.nextT!=null&&asOfT!=null&&r.nextT<asOfT&&
+        /^(in-use|stored|loaned-out|repair)$/.test(r.statusRaw);
+      r.broken=r.usable&&r.conditionRaw==='broken'&&r.statusRaw!=='retired'&&!r.lost;
+      r.criticalBroken=r.broken&&r.critical;
+    });
+    items.forEach(function(r){
+      if(!r.usable) r.status='unknown';
+      else if(r.lost) r.status='lost';
+      else if(r.checkOverdue) r.status='check-overdue';
+      else if(r.broken&&r.statusRaw!=='repair') r.status='broken';
+      else r.status=r.statusRaw;
+      if(r.status==='unknown') flags.push('UNKNOWN — no usable asset, acquired date, cost, value, condition, status or critical flag to judge: '+r.label);
+      if(r.lost) flags.push('LOST'+(r.critical?' AND CRITICAL':'')+': '+r.label+
+        ' — search, ask who held it last, and report it yourself where needed; this page tracks and recovers nothing');
+      if(r.checkOverdue) flags.push('CHECK / RETURN OVERDUE (was due '+r.nextCheck+'): '+r.label+
+        (r.assigned?' — held by '+r.assigned:'')+' — check on it yourself; this page messages nobody');
+      if(r.broken&&r.statusRaw!=='repair') flags.push('BROKEN'+(r.critical?' AND CRITICAL':'')+': '+r.label+
+        ' — repair, replace or retire it yourself; a critical broken asset can stop the work');
+      else if(r.conditionRaw==='poor'&&r.usable&&r.statusRaw!=='retired')
+        flags.push('poor condition, plan ahead: '+r.label);
+      if(r.usable&&r.statusRaw==='loaned-out'&&!r.checkOverdue)
+        flags.push('loaned out'+(r.assigned?' to '+r.assigned:'')+
+          (r.nextCheck?', return due '+r.nextCheck:'')+': '+r.label);
+    });
+    var rank={unknown:0,lost:1,'check-overdue':2,broken:3,repair:4,
+      'loaned-out':5,'in-use':6,stored:7,retired:8};
+    var sorted=items.slice().sort(function(x,y){
+      return (rank[x.status]-rank[y.status])||
+        ((x.nextT==null?9e15:x.nextT)-(y.nextT==null?9e15:y.nextT))||
+        x.asset.localeCompare(y.asset); });
+    function count(st){ return items.filter(function(r){return r.status===st;}).length; }
+    function sum(list,f){ return r2(list.reduce(function(s,r){return s+(f(r)||0);},0)); }
+    var unknown=count('unknown'), lost=count('lost'),
+        checkOverdue=items.filter(function(r){return r.checkOverdue;}).length,
+        broken=items.filter(function(r){return r.broken;}).length,
+        criticalBroken=items.filter(function(r){return r.criticalBroken;}).length,
+        loanedOut=items.filter(function(r){return r.usable&&r.statusRaw==='loaned-out';}).length;
+    var live=items.filter(function(r){return r.usable&&r.statusRaw!=='retired'&&!r.lost;});
+    var retired=items.filter(function(r){return r.usable&&r.statusRaw==='retired';});
+    var byCategory={}, byLocation={}, byStatus={};
+    live.forEach(function(r){
+      var c=r.category||'(no category)';
+      byCategory[c]=r2((byCategory[c]||0)+r.value);
+      var l=r.location||'(no location)';
+      byLocation[l]=r2((byLocation[l]||0)+r.value);
+      byStatus[r.statusRaw]=(byStatus[r.statusRaw]||0)+1;
+    });
+    function topOf(map,limit){
+      return Object.keys(map).sort(function(a,b){
+        return (map[b]-map[a])||a.localeCompare(b); })
+        .slice(0,limit).map(function(k){return k+' '+money(map[k]);})
+        .join(' · ')||'none yet';
+    }
+    var costTotal=sum(live,function(r){return r.cost;}),
+        valueTotal=sum(live,function(r){return r.value;});
+    var aged=live.filter(function(r){return r.ageDays!=null&&r.ageDays>=0;});
+    var avgAgeYears=aged.length?r2(aged.reduce(function(s,r){return s+r.ageDays;},0)/aged.length/365.25):null;
+    var mostValuable=live.slice().sort(function(a,b){return b.value-a.value;})[0]||null;
+    var gate=[!!project,asOfT!=null,items.length>0&&valid,
+      unknown===0&&items.length>0,
+      lost===0&&checkOverdue===0&&criticalBroken===0&&items.length>0];
+    var done=gate.filter(Boolean).length;
+    var score=Math.round(done/gate.length*100);
+    var ready=done===gate.length;
+    var L=[job.title+' — ASSET & EQUIPMENT REGISTER (your entries, built on this device)',
+      'Free to use. This values, insures, tracks and',
+      'recovers nothing, and is not an appraisal or an',
+      'insurance/tax record — verify values and cover',
+      'officially. Never type passwords, keys or safe',
+      'combinations here; a tag/serial is fine.','',
+      'BUSINESS / SHOP / PRACTICE: '+(project||'not named yet')+
+        '  ·  AS OF: '+(asOf||'not dated yet'),
+      'REGISTER-CURRENT: '+(ready?'yes — nothing lost, check-overdue or critical-and-broken, nothing unknown':
+        'NOT CURRENT — clear the flags below')+
+        '  ·  completeness '+score+'% ('+done+'/'+gate.length+')'+
+        '  ·  assets '+items.length+' · unknown '+unknown+
+        ' · lost '+lost+' · check-overdue '+checkOverdue+
+        ' · broken '+broken+' · critical-broken '+criticalBroken+
+        ' · loaned-out '+loanedOut+' · retired '+retired.length,
+      'TOTALS (your amounts only, lost/retired excluded): purchase cost '+
+        money(costTotal)+' · current value '+money(valueTotal)+
+        ' ('+live.length+' asset(s))'+
+        (costTotal>0?' · value change '+money(valueTotal-costTotal)+
+          ' ('+r2((valueTotal-costTotal)/costTotal*100)+'%)':''),
+      'AVERAGE AGE: '+(avgAgeYears!=null?avgAgeYears+' year(s)':'none yet')+
+        '  ·  MOST VALUABLE: '+(mostValuable?money(mostValuable.value)+' '+mostValuable.label:'none yet'),
+      'VALUE BY CATEGORY: '+topOf(byCategory,8),
+      'VALUE BY LOCATION: '+topOf(byLocation,8),
+      'COUNT BY STATUS: '+(Object.keys(byStatus).sort().map(function(k){
+        return k+' '+byStatus[k]; }).join(' · ')||'none yet'),
+      '','ASSETS, PROBLEMS FIRST THEN SETTLED'];
+    if(sorted.length) sorted.forEach(function(r){
+      L.push('  ['+r.status.toUpperCase()+'] '+(r.asset||'?')+
+        (r.tag?' · '+r.tag:'')+(r.category?' · '+r.category:'')+
+        (r.location?' · '+r.location:'')+
+        (r.assigned?' · held by '+r.assigned:'')+
+        ' · acquired '+(r.acquired||'?')+
+        (r.cost!=null?' · cost '+money(r.cost):'')+
+        (r.value!=null?' · value '+money(r.value):'')+
+        ' · '+(r.conditionRaw||'?')+' · '+(r.statusRaw||'?')+
+        (r.critical?' · critical':'')+
+        (r.nextCheck?' · next check/return '+r.nextCheck:''));
+    });
+    else L.push('  (add one line per asset: asset | tag/serial | category | location | assigned to / held by | acquired YYYY-MM-DD | purchase cost | current value | condition good/fair/poor/broken | status in-use/stored/loaned-out/repair/retired/lost | critical yes/no | next check / return YYYY-MM-DD)');
+    L.push('','Safety: '+safetyFor(job));
+    if(notes) L.push('','NOTES (yours)','  '+notes);
+    L.push('');
+    if(flags.length){ L.push('FLAGS'); flags.forEach(function(f){ L.push('  ! '+f); }); L.push(''); }
+    L.push('Next on this page: expenses & receipts tracker,',
+      'referral & partner tracker, customer reviews &',
+      'feedback tracker. By Anonymous of Peace.');
+    function csvCell(s){ s=String(s==null?'':s); return /[",\n]/.test(s)?'"'+s.replace(/"/g,'""')+'"':s; }
+    var csv=['asset,tag_serial,category,location,assigned_to,acquired,purchase_cost,current_value,condition,status,critical,next_check_return,computed_status']
+      .concat(sorted.map(function(r){
+        return [r.asset,r.tag,r.category,r.location,r.assigned,
+          r.acquired,r.cost==null?'':r.cost,r.value==null?'':r.value,
+          r.conditionRaw,r.statusRaw,r.criticalRaw,r.nextCheck,
+          r.status].map(csvCell).join(','); }))
+      .join('\n')+'\n';
+    return { project:project, items:items, unknown:unknown,
+      lost:lost, checkOverdue:checkOverdue, broken:broken,
+      criticalBroken:criticalBroken, loanedOut:loanedOut,
+      costTotal:costTotal, valueTotal:valueTotal,
+      byCategory:byCategory, byLocation:byLocation, byStatus:byStatus,
+      avgAgeYears:avgAgeYears,
+      score:score, ready:ready,
+      flags:flags, text:L.join('\n'), csv:csv };
+  }
   var api = { expand: expand, byId: byId, search: search, CALCS: CALCS, calc: calc, money: money,
     hashId: hashId, checklist: checklist, orgPlan: orgPlan, specSheet: specSheet, makeNeed: makeNeed,
     serviceFor: serviceFor, safetyFor: safetyFor, symptomsFor: symptomsFor, guidedFix: guidedFix,
@@ -5853,7 +6084,7 @@
     normalizeQuote: normalizeQuote, compareQuotes: compareQuotes, trackJob: trackJob,
     planAftercare: planAftercare, resolveProblem: resolveProblem,
     RESOLUTION_STAGES: RESOLUTION_STAGES, assessReadiness: assessReadiness,
-    READINESS_STATES: READINESS_STATES, planSchedule: planSchedule, planParts: planParts, measureJob: measureJob, planTools: planTools, planPermits: planPermits, planCleanup: planCleanup, planEstimate: planEstimate, planWorkLog: planWorkLog, planIntake: planIntake, planHandover: planHandover, planRiskAssessment: planRiskAssessment, planQualityInspection: planQualityInspection, planTrainingTracker: planTrainingTracker, planIncidentReport: planIncidentReport, planInventory: planInventory, planRoster: planRoster, planMaintenance: planMaintenance, planSupplierOrders: planSupplierOrders, planReturns: planReturns, planPaymentsDue: planPaymentsDue, planWarranties: planWarranties, planLeads: planLeads, planContracts: planContracts, planServiceMenu: planServiceMenu, planAppointments: planAppointments, planReviews: planReviews, planReferrals: planReferrals, planExpenses: planExpenses };
+    READINESS_STATES: READINESS_STATES, planSchedule: planSchedule, planParts: planParts, measureJob: measureJob, planTools: planTools, planPermits: planPermits, planCleanup: planCleanup, planEstimate: planEstimate, planWorkLog: planWorkLog, planIntake: planIntake, planHandover: planHandover, planRiskAssessment: planRiskAssessment, planQualityInspection: planQualityInspection, planTrainingTracker: planTrainingTracker, planIncidentReport: planIncidentReport, planInventory: planInventory, planRoster: planRoster, planMaintenance: planMaintenance, planSupplierOrders: planSupplierOrders, planReturns: planReturns, planPaymentsDue: planPaymentsDue, planWarranties: planWarranties, planLeads: planLeads, planContracts: planContracts, planServiceMenu: planServiceMenu, planAppointments: planAppointments, planReviews: planReviews, planReferrals: planReferrals, planExpenses: planExpenses, planAssets: planAssets };
   g.JobsCore = api;
   if (typeof module !== 'undefined' && module.exports) module.exports = api;
 })(typeof window !== 'undefined' ? window : globalThis);

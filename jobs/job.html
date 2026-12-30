@@ -424,6 +424,17 @@ job.tasks.map(function(t){return '<li>'+esc(t)+'</li>';}).join('')+'</ul>'+
 '<button id="rosCsv" class="alt" type="button" disabled>Download roster (.csv)</button>'+
 '<button id="rosCopy" class="alt" type="button" disabled>Copy plan</button></p>'+
 '<pre id="rosOut" hidden aria-live="polite"></pre></section>'+
+'<section class="card" aria-label="Asset and equipment register"><h2>Asset &amp; equipment register — what you own, where it is</h2>'+
+'<p class="muted">Give: the business, shop or practice, an as-of date, and each asset as asset | tag/serial | category | location | assigned to / held by | acquired YYYY-MM-DD | purchase cost | current value (your estimate) | condition good/fair/poor/broken | status in-use/stored/loaned-out/repair/retired/lost | critical yes/no | next check / return YYYY-MM-DD. Get: unknown first, then lost, check/return overdue, broken, repair, loaned-out, in-use, stored and retired, purchase-cost vs current-value totals with value change, average age, most valuable asset, value by category and location, count by status, a register-current gate that stays closed while anything is lost, check-overdue, critical-and-broken, or unknown/invalid, and an assets CSV — all at your amounts only. Your entries only, on this device — this values, insures, tracks and recovers nothing and is not an appraisal or an insurance/tax record, so verify values and cover officially. Never type passwords, keys or safe combinations here; a tag/serial is fine.</p>'+
+'<label>Business / shop / practice<input id="astProject" placeholder="Whose assets these are"></label>'+
+'<label>As of<input id="astAsOf" placeholder="YYYY-MM-DD"></label>'+
+'<label>Assets, one per line<textarea id="astItems" rows="5" placeholder="Pipe threader | TAG-104 | tools | van 2 | Sam | 2024-03-01 | 650 | 420 | good | in-use | yes | 2027-03-01"></textarea></label>'+
+'<label>Notes<textarea id="astNotes" rows="2" placeholder="Insurance folder, in your own words"></textarea></label>'+
+'<p><button id="astBtn" type="button">Build asset register</button>'+
+'<button id="astDownload" class="alt" type="button" disabled>Download assets (.txt)</button>'+
+'<button id="astCsv" class="alt" type="button" disabled>Download assets (.csv)</button>'+
+'<button id="astCopy" class="alt" type="button" disabled>Copy assets</button></p>'+
+'<pre id="astOut" hidden aria-live="polite"></pre></section>'+
 '<section class="card" aria-label="Expenses and receipts tracker"><h2>Expenses &amp; receipts tracker — money out, receipts kept</h2>'+
 '<p class="muted">Give: the business, shop or practice, an as-of date, your receipt-needed-over amount (blank means $25), your reimburse-within window in days (blank means 30), and each expense as date YYYY-MM-DD | vendor/payee | what for | category | amount | method cash/card/bank/check/other | receipt yes/no | billable to client/job or blank for your own cost | reimbursed yes/no/na | status paid/due/void | due date YYYY-MM-DD if due. Get: unknown first, then due past its due date, receipt missing over your threshold, billable but unreimbursed past your window, due, paid and void, totals paid vs still due vs void, average and largest expense, totals by category, method and month, billable-unreimbursed total, an expenses-current gate that stays closed while anything is due overdue, a receipt over your threshold is missing, or anything is unknown/invalid, and an expenses CSV — all at your amounts only. Your entries only, on this device — this pays, files and claims nothing, judges no tax deductibility and is not tax advice, so keep your receipts and verify tax rules officially. Never type full card or bank account numbers here.</p>'+
 '<label>Business / shop / practice<input id="expProject" placeholder="Whose expenses these are"></label>'+
@@ -1010,6 +1021,18 @@ document.getElementById('rosBtn').onclick=function(){
 document.getElementById('rosDownload').onclick=function(){if(lastRos)download(job.id+'-roster-plan.txt',lastRos.text);};
 document.getElementById('rosCsv').onclick=function(){if(lastRos)download(job.id+'-roster.csv',lastRos.csv);};
 document.getElementById('rosCopy').onclick=function(){if(lastRos)copyText(lastRos.text);};
+var lastAst=null;
+document.getElementById('astBtn').onclick=function(){
+ function v(id){return document.getElementById(id).value;}
+ lastAst=C.planAssets(job,{ project:v('astProject'), asOf:v('astAsOf'),
+  items:v('astItems'), notes:v('astNotes') });
+ var o=document.getElementById('astOut');o.hidden=false;o.textContent=lastAst.text;
+ document.getElementById('astDownload').disabled=false;
+ document.getElementById('astCsv').disabled=false;
+ document.getElementById('astCopy').disabled=false;};
+document.getElementById('astDownload').onclick=function(){if(lastAst)download(job.id+'-asset-register.txt',lastAst.text);};
+document.getElementById('astCsv').onclick=function(){if(lastAst)download(job.id+'-asset-register.csv',lastAst.csv);};
+document.getElementById('astCopy').onclick=function(){if(lastAst)copyText(lastAst.text);};
 var lastExp=null;
 document.getElementById('expBtn').onclick=function(){
  function v(id){return document.getElementById(id).value;}
