@@ -1,4 +1,4 @@
-ALL LINKS REGISTRY total 983 status {'LIVE': 975, 'SHARD-PENDING': 7, 'MISSING': 1} updated 2026-12-30
+ALL LINKS REGISTRY total 1014 status {'LIVE': 1006, 'SHARD-PENDING': 7, 'MISSING': 1} updated 2026-12-30
 LIVE	'Merica-L Activation Links plain txt	https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/links/merica-l.txt	Plain-text copy of the 15 activation links
 LIVE	'Merica-L Boundless Ecosystem OS	https://justinahiggins614-cmyk.github.io/jah-databases/the-merica-l-boundless-ecosystem-os.html	
 LIVE	'Merica-L Boundless Ecosystem — Activation Links List	https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/links/merica-l.html	All 15 activation links, original/classic, linked not same; enter Signature then say GRID AND MAKE BINARY-1
@@ -989,3 +989,27 @@ LIVE	Universal Math Calculator	https://justinahiggins614-cmyk.github.io/universa
 LIVE	Universal Math Database + DB AI	https://justinahiggins614-cmyk.github.io/universal-math/database/	Separated from Signature Math 2026-12-30; human-readable first; 200-verified
 LIVE	Universal Math Generator	https://justinahiggins614-cmyk.github.io/universal-math/generator/	Separated from Signature Math 2026-12-30; human-readable first; 200-verified
 LIVE	Universal Math Plain Text	https://justinahiggins614-cmyk.github.io/universal-math/universal-math.txt	Separated from Signature Math 2026-12-30; human-readable first; 200-verified
+LIVE	Catalog 2.0 Shard 01 (homes 5001-6000 of 88,336)	https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-01/	Catalog shard-01 hub: 1,000 homes live, normal/2.0/phone/accessible, DB AI, independent generator; catalog records referenced not copied.
+LIVE	Catalog 2.0 Shard 01 accessible	https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-01/accessible.html	Accessible listing of 1,000 catalog shard-01 homes.
+LIVE	Catalog 2.0 Shard 01 API	https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-01/api.json	API index: 1,000 homes live in shard-01, catalog live 5,995 of 88,336.
+LIVE	Catalog 2.0 Shard 01 llms.txt	https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-01/llms.txt	Plain-text index for AI readers, catalog shard-01.
+LIVE	Catalog 2.0 Shard 01 phone	https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-01/phone.html	Phone/app form for catalog shard-01.
+LIVE	Catalog 2.0 Shard 01 registry (1,000 homes)	https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-01/registry.json	Registry of 1,000 live catalog homes, order 5001-6000.
+LIVE	JAH Databases Merge Shard 13	https://justinahiggins614-cmyk.github.io/jah-databases-merge-shard-13/	Merge shard 13 hub: 50 sets, 100 databases, 2,028 stored records, normal/2.0/phone/accessible, DB AI, independent linked generators. Held toxicology + #1077 excluded.
+LIVE	JAH Databases Merge Shard 13 accessible	https://justinahiggins614-cmyk.github.io/jah-databases-merge-shard-13/accessible.html	Accessible listing of 50 shard-13 sets.
+LIVE	JAH Databases Merge Shard 13 API	https://justinahiggins614-cmyk.github.io/jah-databases-merge-shard-13/api.json	API index for shard 13: 50 sets / 100 databases.
+LIVE	JAH Databases Merge Shard 13 llms.txt	https://justinahiggins614-cmyk.github.io/jah-databases-merge-shard-13/llms.txt	Plain-text index for AI readers, shard 13.
+LIVE	JAH Databases Merge Shard 13 registry	https://justinahiggins614-cmyk.github.io/jah-databases-merge-shard-13/registry.json	Registry of 100 live databases in shard 13.
+LIVE	JAH Databases Merge Shard 13 Singularity patch	https://justinahiggins614-cmyk.github.io/jah-databases-merge-shard-13/SINGULARITY-PATCH.json	Patch entries (100) for main Singularity registry.
+LIVE	JAH Databases Merge Shard 14	https://justinahiggins614-cmyk.github.io/jah-databases-merge-shard-14/	Merge shard 14 hub: 44 sets, 88 databases, 1,728 stored records, normal/2.0/phone/accessible, DB AI, independent linked generators. Held #1077/toxicology excluded.
+LIVE	JAH Databases Merge Shard 14 accessible	https://justinahiggins614-cmyk.github.io/jah-databases-merge-shard-14/accessible.html	Accessible listing of 44 shard-14 sets.
+LIVE	JAH Databases Merge Shard 14 API	https://justinahiggins614-cmyk.github.io/jah-databases-merge-shard-14/api.json	API index for shard 14: 44 sets / 88 databases.
+LIVE	JAH Databases Merge Shard 14 llms.txt	https://justinahiggins614-cmyk.github.io/jah-databases-merge-shard-14/llms.txt	Plain-text index for AI readers, shard 14.
+LIVE	JAH Databases Merge Shard 14 registry	https://justinahiggins614-cmyk.github.io/jah-databases-merge-shard-14/registry.json	Registry of 88 live databases in shard 14.
+LIVE	JAH Databases Merge Shard 14 Singularity patch	https://justinahiggins614-cmyk.github.io/jah-databases-merge-shard-14/SINGULARITY-PATCH.json	Patch entries (88) for main Singularity registry.
+LIVE	Universal Math Accessible	https://justinahiggins614-cmyk.github.io/universal-math/accessible.html	Accessible version; 200-verified
+LIVE	Universal Math API	https://justinahiggins614-cmyk.github.io/universal-math/api.json	API index; 200-verified
+LIVE	Universal Math Database 2.0	https://justinahiggins614-cmyk.github.io/universal-math/database/v2/	2.0 pair + DB AI; 200-verified
+LIVE	Universal Math Generator 2.0	https://justinahiggins614-cmyk.github.io/universal-math/generator/v2/	Generator 2.0; 200-verified
+LIVE	Universal Math Generator Phone	https://justinahiggins614-cmyk.github.io/universal-math/generator/phone/	Generator phone; 200-verified
+LIVE	Universal Math llms.txt	https://justinahiggins614-cmyk.github.io/universal-math/llms.txt	AI-readable index; 200-verified

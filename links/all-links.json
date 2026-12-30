@@ -1,16 +1,70 @@
 {
  "created": "2026-12-23",
  "updated": "2026-12-30",
- "total": 983,
+ "total": 1014,
  "status_counts": {
-  "LIVE": 975,
+  "LIVE": 1006,
   "SHARD-PENDING": 7,
   "MISSING": 1
  },
  "category_counts": {
-  "": 968,
-  "proof": 4,
-  "ai-assistant-upgrades-2026-12-30": 11
+  "'Merica-L Boundless Ecosystem activation": 2,
+  "6 Backend \u2014 Lists / Databases / Command": 16,
+  "1 Center \u2014 Singularity": 56,
+  "5 Canonical 39 Stores (originals)": 38,
+  "wave-2026-12-28": 78,
+  "builder-f-future": 3,
+  "7 Machine-Readable / API / Accessible": 60,
+  "master-links": 4,
+  "AI": 3,
+  "None": 17,
+  "4 Databases Generators": 19,
+  "3 Flagships \u2014 ELF / Law / Maker": 10,
+  "Database": 6,
+  "binary-computation-amid": 14,
+  "": 41,
+  "2 Seed \u2014 Signature Math": 36,
+  "wave-2026-12-29": 10,
+  "Singularity": 13,
+  "4 Mall Wings \u2014 Ecosystem / Container / Q&A / Completion": 8,
+  "cosmic-genesis": 14,
+  "wave3-2026-12-28": 67,
+  "wave4-2026-12-28": 6,
+  "Databases": 24,
+  "10 Repositories": 1,
+  "10 Jobs Universe (live 2026-12-23)": 5,
+  "3 Laws legal": 6,
+  "light-bots": 14,
+  "Maker 2.0": 4,
+  "builder-b-skills": 7,
+  "8 Mall Gap Index Pages (2.0)": 9,
+  "wave2-2026-12-28": 6,
+  "builder-c-merge-shard": 4,
+  "nanoplasma": 14,
+  "5 Links": 2,
+  "official-singularity-mall": 2,
+  "Phone Apps": 2,
+  "Website 2.0 (Signature network)": 5,
+  "Website original (Signature network)": 4,
+  "portals": 14,
+  "Machine-readable / API": 2,
+  "satellites": 14,
+  "builder-g-image-3d": 33,
+  "Database (Signature network)": 2,
+  "youtube-comb": 121,
+  "grand-list-daily-2026-12-29": 9,
+  "solar-star": 28,
+  "solar-star-satellite-system": 28,
+  "solar-star-satellites": 14,
+  "9 Construction Engine (live 2026-12-23)": 2,
+  "universal-mixed-system": 28,
+  "void-bots": 28,
+  "One System 2026-12-29": 11,
+  "one-system-2026-12-29": 13,
+  "live-expansion-wave11": 6,
+  "physical-chemistry-2026-12-29": 19,
+  "live-expansion-wave12": 6,
+  "live-expansion-wave13": 6
  },
  "update_rule": "Append every new link same run; never delete history, mark RETIRED; LIVE only after live 200; keep txt/json/csv in sync; no private/account links.",
  "entries": [
@@ -12752,6 +12806,259 @@
    "status": "LIVE",
    "category": "ai-assistant-upgrades-2026-12-30",
    "description": "All AI assistant upgrades applied live 2026-12-30; 200-verified"
+  },
+  {
+   "name": "Catalog 2.0 Shard 01 (homes 5001-6000 of 88,336)",
+   "url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-01/",
+   "categories": [],
+   "status": "LIVE",
+   "description": "Catalog shard-01 hub: 1,000 homes live, normal/2.0/phone/accessible, DB AI, independent generator; catalog records referenced not copied."
+  },
+  {
+   "name": "Catalog 2.0 Shard 01 accessible",
+   "url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-01/accessible.html",
+   "categories": [],
+   "status": "LIVE",
+   "description": "Accessible listing of 1,000 catalog shard-01 homes."
+  },
+  {
+   "name": "Catalog 2.0 Shard 01 API",
+   "url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-01/api.json",
+   "categories": [],
+   "status": "LIVE",
+   "description": "API index: 1,000 homes live in shard-01, catalog live 5,995 of 88,336."
+  },
+  {
+   "name": "Catalog 2.0 Shard 01 llms.txt",
+   "url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-01/llms.txt",
+   "categories": [],
+   "status": "LIVE",
+   "description": "Plain-text index for AI readers, catalog shard-01."
+  },
+  {
+   "name": "Catalog 2.0 Shard 01 phone",
+   "url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-01/phone.html",
+   "categories": [],
+   "status": "LIVE",
+   "description": "Phone/app form for catalog shard-01."
+  },
+  {
+   "name": "Catalog 2.0 Shard 01 registry (1,000 homes)",
+   "url": "https://justinahiggins614-cmyk.github.io/jah-catalog-2-0-shard-01/registry.json",
+   "categories": [],
+   "status": "LIVE",
+   "description": "Registry of 1,000 live catalog homes, order 5001-6000."
+  },
+  {
+   "name": "JAH Databases Merge Shard 13",
+   "url": "https://justinahiggins614-cmyk.github.io/jah-databases-merge-shard-13/",
+   "categories": [
+    "live-expansion-wave13"
+   ],
+   "status": "LIVE",
+   "note": "curl 200 verified 2026-12-30 wave13",
+   "first_recorded": "2026-12-30",
+   "last_verified": "2026-12-30",
+   "version": "2.0",
+   "description": "Merge shard 13 hub: 50 sets, 100 databases, 2,028 stored records, normal/2.0/phone/accessible, DB AI, independent linked generators. Held toxicology + #1077 excluded."
+  },
+  {
+   "name": "JAH Databases Merge Shard 13 accessible",
+   "url": "https://justinahiggins614-cmyk.github.io/jah-databases-merge-shard-13/accessible.html",
+   "categories": [
+    "live-expansion-wave13"
+   ],
+   "status": "LIVE",
+   "note": "curl 200 verified 2026-12-30 wave13",
+   "first_recorded": "2026-12-30",
+   "last_verified": "2026-12-30",
+   "version": "2.0",
+   "description": "Accessible listing of 50 shard-13 sets."
+  },
+  {
+   "name": "JAH Databases Merge Shard 13 API",
+   "url": "https://justinahiggins614-cmyk.github.io/jah-databases-merge-shard-13/api.json",
+   "categories": [
+    "live-expansion-wave13"
+   ],
+   "status": "LIVE",
+   "note": "curl 200 verified 2026-12-30 wave13",
+   "first_recorded": "2026-12-30",
+   "last_verified": "2026-12-30",
+   "version": "2.0",
+   "description": "API index for shard 13: 50 sets / 100 databases."
+  },
+  {
+   "name": "JAH Databases Merge Shard 13 llms.txt",
+   "url": "https://justinahiggins614-cmyk.github.io/jah-databases-merge-shard-13/llms.txt",
+   "categories": [
+    "live-expansion-wave13"
+   ],
+   "status": "LIVE",
+   "note": "curl 200 verified 2026-12-30 wave13",
+   "first_recorded": "2026-12-30",
+   "last_verified": "2026-12-30",
+   "version": "2.0",
+   "description": "Plain-text index for AI readers, shard 13."
+  },
+  {
+   "name": "JAH Databases Merge Shard 13 registry",
+   "url": "https://justinahiggins614-cmyk.github.io/jah-databases-merge-shard-13/registry.json",
+   "categories": [
+    "live-expansion-wave13"
+   ],
+   "status": "LIVE",
+   "note": "curl 200 verified 2026-12-30 wave13",
+   "first_recorded": "2026-12-30",
+   "last_verified": "2026-12-30",
+   "version": "2.0",
+   "description": "Registry of 100 live databases in shard 13."
+  },
+  {
+   "name": "JAH Databases Merge Shard 13 Singularity patch",
+   "url": "https://justinahiggins614-cmyk.github.io/jah-databases-merge-shard-13/SINGULARITY-PATCH.json",
+   "categories": [
+    "live-expansion-wave13"
+   ],
+   "status": "LIVE",
+   "note": "curl 200 verified 2026-12-30 wave13",
+   "first_recorded": "2026-12-30",
+   "last_verified": "2026-12-30",
+   "version": "2.0",
+   "description": "Patch entries (100) for main Singularity registry."
+  },
+  {
+   "name": "JAH Databases Merge Shard 14",
+   "url": "https://justinahiggins614-cmyk.github.io/jah-databases-merge-shard-14/",
+   "categories": [],
+   "status": "LIVE",
+   "description": "Merge shard 14 hub: 44 sets, 88 databases, 1,728 stored records, normal/2.0/phone/accessible, DB AI, independent linked generators. Held #1077/toxicology excluded."
+  },
+  {
+   "name": "JAH Databases Merge Shard 14 accessible",
+   "url": "https://justinahiggins614-cmyk.github.io/jah-databases-merge-shard-14/accessible.html",
+   "categories": [],
+   "status": "LIVE",
+   "description": "Accessible listing of 44 shard-14 sets."
+  },
+  {
+   "name": "JAH Databases Merge Shard 14 API",
+   "url": "https://justinahiggins614-cmyk.github.io/jah-databases-merge-shard-14/api.json",
+   "categories": [],
+   "status": "LIVE",
+   "description": "API index for shard 14: 44 sets / 88 databases."
+  },
+  {
+   "name": "JAH Databases Merge Shard 14 llms.txt",
+   "url": "https://justinahiggins614-cmyk.github.io/jah-databases-merge-shard-14/llms.txt",
+   "categories": [],
+   "status": "LIVE",
+   "description": "Plain-text index for AI readers, shard 14."
+  },
+  {
+   "name": "JAH Databases Merge Shard 14 registry",
+   "url": "https://justinahiggins614-cmyk.github.io/jah-databases-merge-shard-14/registry.json",
+   "categories": [],
+   "status": "LIVE",
+   "description": "Registry of 88 live databases in shard 14."
+  },
+  {
+   "name": "JAH Databases Merge Shard 14 Singularity patch",
+   "url": "https://justinahiggins614-cmyk.github.io/jah-databases-merge-shard-14/SINGULARITY-PATCH.json",
+   "categories": [],
+   "status": "LIVE",
+   "description": "Patch entries (88) for main Singularity registry."
+  },
+  {
+   "name": "Universal Math (standalone scholarly page)",
+   "url": "https://justinahiggins614-cmyk.github.io/universal-math/",
+   "status": "LIVE",
+   "category": "universal-math-separate-2026-12-30",
+   "description": "55 rules human-readable first, separated from Signature Math 2026-12-30, judged on merits; 200-verified"
+  },
+  {
+   "name": "Universal Math 2.0",
+   "url": "https://justinahiggins614-cmyk.github.io/universal-math/v2/",
+   "status": "LIVE",
+   "category": "universal-math-separate-2026-12-30",
+   "description": "Interactive 2.0, morph/move simulator, all 55 rules; 200-verified"
+  },
+  {
+   "name": "Universal Math Accessible",
+   "url": "https://justinahiggins614-cmyk.github.io/universal-math/accessible.html",
+   "status": "LIVE",
+   "category": "universal-math-separate-2026-12-30",
+   "description": "Accessible version; 200-verified"
+  },
+  {
+   "name": "Universal Math API",
+   "url": "https://justinahiggins614-cmyk.github.io/universal-math/api.json",
+   "status": "LIVE",
+   "category": "universal-math-separate-2026-12-30",
+   "description": "API index; 200-verified"
+  },
+  {
+   "name": "Universal Math Calculator",
+   "url": "https://justinahiggins614-cmyk.github.io/universal-math/calculator/",
+   "status": "LIVE",
+   "category": "universal-math-separate-2026-12-30",
+   "description": "Calculator/simulator per rule; 200-verified"
+  },
+  {
+   "name": "Universal Math Database + DB AI",
+   "url": "https://justinahiggins614-cmyk.github.io/universal-math/database/",
+   "status": "LIVE",
+   "category": "universal-math-separate-2026-12-30",
+   "description": "Public+Signature pair, local DB AI; 200-verified"
+  },
+  {
+   "name": "Universal Math Database 2.0",
+   "url": "https://justinahiggins614-cmyk.github.io/universal-math/database/v2/",
+   "status": "LIVE",
+   "category": "universal-math-separate-2026-12-30",
+   "description": "2.0 pair + DB AI; 200-verified"
+  },
+  {
+   "name": "Universal Math Generator",
+   "url": "https://justinahiggins614-cmyk.github.io/universal-math/generator/",
+   "status": "LIVE",
+   "category": "universal-math-separate-2026-12-30",
+   "description": "Independent linked generator, downloadable worksheet txt; 200-verified"
+  },
+  {
+   "name": "Universal Math Generator 2.0",
+   "url": "https://justinahiggins614-cmyk.github.io/universal-math/generator/v2/",
+   "status": "LIVE",
+   "category": "universal-math-separate-2026-12-30",
+   "description": "Generator 2.0; 200-verified"
+  },
+  {
+   "name": "Universal Math Generator Phone",
+   "url": "https://justinahiggins614-cmyk.github.io/universal-math/generator/phone/",
+   "status": "LIVE",
+   "category": "universal-math-separate-2026-12-30",
+   "description": "Generator phone; 200-verified"
+  },
+  {
+   "name": "Universal Math llms.txt",
+   "url": "https://justinahiggins614-cmyk.github.io/universal-math/llms.txt",
+   "status": "LIVE",
+   "category": "universal-math-separate-2026-12-30",
+   "description": "AI-readable index; 200-verified"
+  },
+  {
+   "name": "Universal Math Phone App",
+   "url": "https://justinahiggins614-cmyk.github.io/universal-math/phone/",
+   "status": "LIVE",
+   "category": "universal-math-separate-2026-12-30",
+   "description": "Separate phone app/PWA; 200-verified"
+  },
+  {
+   "name": "Universal Math Plain Text",
+   "url": "https://justinahiggins614-cmyk.github.io/universal-math/universal-math.txt",
+   "status": "LIVE",
+   "category": "universal-math-separate-2026-12-30",
+   "description": "Downloadable txt of all 55 rules; 200-verified"
   }
  ]
 }
