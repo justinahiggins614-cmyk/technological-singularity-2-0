@@ -6301,9 +6301,9 @@
     if(notes) L.push('','NOTES (yours)','  '+notes);
     L.push('');
     if(flags.length){ L.push('FLAGS'); flags.forEach(function(f){ L.push('  ! '+f); }); L.push(''); }
-    L.push('Next on this page: asset & equipment register,',
-      'expenses & receipts tracker, referral & partner',
-      'tracker. By Anonymous of Peace.');
+    L.push('Next on this page: documents & records',
+      'retention tracker, asset & equipment register,',
+      'expenses & receipts tracker. By Anonymous of Peace.');
     function csvCell(s){ s=String(s==null?'':s); return /[",\n]/.test(s)?'"'+s.replace(/"/g,'""')+'"':s; }
     var csv=['policy,provider,type,policy_ref_last_digits,covers,starts,expires,premium,premium_cycle,annualized_premium,deductible,coverage_limit,claim_status,critical,renew_by,computed_status']
       .concat(sorted.map(function(r){
@@ -6322,6 +6322,234 @@
       score:score, ready:ready,
       flags:flags, text:L.join('\n'), csv:csv };
   }
+  /* Hourly 2026-12-30 05:12: documents & records
+     retention tracker. Contracts, insurance, warranties
+     and training each held their own paper, but nothing
+     held the records themselves: each line document |
+     category | where kept (general place only) | owner /
+     responsible | issued/created YYYY-MM-DD | review
+     YYYY-MM-DD (blank = no review date set) | keep-until
+     YYYY-MM-DD (blank = keep indefinitely, your call) |
+     format paper/digital/both | backup copy yes/no |
+     status current/superseded/archived/destroyed/missing
+     | critical yes/no | ref (last digits / short code
+     only). Unknown first, then missing, review-overdue,
+     keep-until passed, critical with no backup copy,
+     review soon (your window, blank 30 days), then
+     current/archived/superseded/destroyed settled.
+     Records-current gate stays closed while anything is
+     missing, review-overdue, or unknown/invalid. Your
+     entries only: this stores, uploads, files, destroys
+     and decides nothing and is not legal retention
+     advice — retention duties come from law, contract
+     and your regulator, verify officially, and never
+     destroy a record on this page's say-so. Never type
+     passwords, full account numbers, government IDs or
+     safe combinations here; general place + short ref. */
+  function planDocuments(job, input){
+    input=input||{};
+    var project=clip(input.project,160);
+    var notes=clip(input.notes,600);
+    function parseDate(v){
+      var m=/^(\d{4})-(\d{2})-(\d{2})$/.exec(String(v||'').trim());
+      if(!m) return null;
+      var t=Date.UTC(+m[1],+m[2]-1,+m[3]); var d=new Date(t);
+      if(d.getUTCFullYear()!==+m[1]||d.getUTCMonth()!==+m[2]-1||d.getUTCDate()!==+m[3]) return null;
+      return t;
+    }
+    var asOf=clip(input.asOf,40), asOfT=parseDate(asOf);
+    var withinRaw=clip(input.reviewWithin,40);
+    var within=withinRaw===''?30:Number(withinRaw);
+    var withinBad=!(isFinite(within)&&within>=0&&Math.floor(within)===within);
+    if(withinBad) within=30;
+    var flags=[];
+    var items=String(input.items==null?'':input.items).split('\n')
+      .map(function(s){return s.trim();}).filter(function(s){return !!s;})
+      .map(function(line){
+        var p=line.split('|').map(function(s){return s.trim();});
+        return { doc:clip(p[0]||'',160), category:clip(p[1]||'',80),
+          where:clip(p[2]||'',160), owner:clip(p[3]||'',120),
+          issued:clip(p[4]||'',40), review:clip(p[5]||'',40),
+          keepUntil:clip(p[6]||'',40),
+          formatRaw:clip(p[7]||'',40).toLowerCase(),
+          backupRaw:clip(p[8]||'',20).toLowerCase(),
+          statusRaw:clip(p[9]||'',40).toLowerCase(),
+          criticalRaw:clip(p[10]||'',20).toLowerCase(),
+          ref:clip(p[11]||'',80) };
+      });
+    if(!project) flags.push('business, shop or practice not named — write whose records these are');
+    if(asOfT==null) flags.push('no usable as-of date (YYYY-MM-DD) — review dates cannot be judged');
+    if(withinBad) flags.push('review-soon window is not a whole number of days — 30 used; write your own window');
+    if(!items.length) flags.push('no documents listed — one per line: document | category | where kept (general place only) | owner/responsible | issued/created YYYY-MM-DD | review YYYY-MM-DD (blank = none set) | keep-until YYYY-MM-DD (blank = keep indefinitely) | format paper/digital/both | backup copy yes/no | status current/superseded/archived/destroyed/missing | critical yes/no | ref (short code only)');
+    var seen={}, valid=true;
+    items.forEach(function(r){
+      var label='"'+(r.doc||'?')+(r.category?' ('+r.category+')':'')+'"';
+      r.label=label;
+      if(!r.doc) flags.push('document name is missing on a line — write which record it is');
+      if(!r.category) flags.push('no category written for: '+label+' — tax, contract, license, client, safety or your own word');
+      if(!r.where) flags.push('no where-kept written for: '+label+' — general place only, never a safe combination or password');
+      if(!r.owner) flags.push('no owner/responsible written for: '+label);
+      r.issuedT=parseDate(r.issued);
+      if(r.issuedT==null) flags.push('issued/created date is not a real YYYY-MM-DD date for: '+label);
+      r.reviewT=r.review?parseDate(r.review):null;
+      if(r.review&&r.reviewT==null){ valid=false;
+        flags.push('review date is not a real YYYY-MM-DD date for: '+label); }
+      r.keepT=r.keepUntil?parseDate(r.keepUntil):null;
+      if(r.keepUntil&&r.keepT==null){ valid=false;
+        flags.push('keep-until date is not a real YYYY-MM-DD date for: '+label); }
+      if(r.issuedT!=null&&r.keepT!=null&&r.keepT<r.issuedT){ valid=false;
+        flags.push('keep-until is before the issued/created date for: '+label+' — check the dates'); }
+      if(r.reviewT!=null&&r.keepT!=null&&r.reviewT>r.keepT)
+        flags.push('review date is after keep-until for: '+label+' — review before any disposal decision; check the dates');
+      r.formatKnown=/^(paper|digital|both)$/.test(r.formatRaw);
+      if(!r.formatKnown) flags.push('format not written as paper/digital/both for: '+label);
+      r.backupKnown=/^(yes|no)$/.test(r.backupRaw);
+      if(!r.backupKnown) flags.push('backup copy not written as yes/no for: '+label);
+      r.statusKnown=/^(current|superseded|archived|destroyed|missing)$/.test(r.statusRaw);
+      if(!r.statusKnown) flags.push('status not written as current/superseded/archived/destroyed/missing for: '+label);
+      r.criticalKnown=/^(yes|no)$/.test(r.criticalRaw);
+      if(!r.criticalKnown) flags.push('critical not written as yes/no for: '+label);
+      r.critical=r.criticalRaw==='yes';
+      if(r.ref.replace(/[^0-9a-z]/gi,'').length>12)
+        flags.push('ref looks long for: '+label+' — keep only a short code or last digits here, never a full account or government ID number');
+      var rk=(r.doc+'|'+r.ref).toLowerCase();
+      if(r.ref&&seen[rk]) flags.push('same document and ref listed twice: '+label);
+      if(r.ref) seen[rk]=true;
+      r.usable=!!r.doc&&r.issuedT!=null&&r.formatKnown&&r.backupKnown&&
+        r.statusKnown&&r.criticalKnown&&(!r.review||r.reviewT!=null)&&
+        (!r.keepUntil||r.keepT!=null);
+      r.live=r.usable&&(r.statusRaw==='current'||r.statusRaw==='archived');
+      r.isMissing=r.usable&&r.statusRaw==='missing';
+      r.reviewOverdue=r.live&&asOfT!=null&&r.reviewT!=null&&r.reviewT<asOfT;
+      r.keepPassed=r.live&&!r.reviewOverdue&&asOfT!=null&&r.keepT!=null&&r.keepT<asOfT;
+      r.noBackup=r.live&&r.critical&&r.backupRaw==='no'&&!r.reviewOverdue&&!r.keepPassed;
+      r.reviewSoon=r.live&&!r.reviewOverdue&&!r.keepPassed&&!r.noBackup&&
+        asOfT!=null&&r.reviewT!=null&&r.reviewT<=asOfT+within*86400000;
+      r.ageDays=(asOfT!=null&&r.issuedT!=null)?Math.round((asOfT-r.issuedT)/86400000):null;
+    });
+    items.forEach(function(r){
+      if(!r.usable) r.status='unknown';
+      else if(r.isMissing) r.status='missing';
+      else if(r.reviewOverdue) r.status='review-overdue';
+      else if(r.keepPassed) r.status='keep-until-passed';
+      else if(r.noBackup) r.status='critical-no-backup';
+      else if(r.reviewSoon) r.status='review-soon';
+      else r.status=r.statusRaw;
+      if(r.status==='unknown') flags.push('UNKNOWN — no usable document, issued date, format, backup, status or critical flag to judge: '+r.label);
+      if(r.isMissing) flags.push('MISSING'+(r.critical?' AND CRITICAL':'')+': '+r.label+
+        ' — search where it was kept, ask the owner, and reconstruct from the issuer officially if needed; this page finds nothing');
+      if(r.reviewOverdue) flags.push('REVIEW OVERDUE (was due '+r.review+'): '+r.label+
+        ' — review it yourself and set the next date; this page reviews nothing');
+      if(r.keepPassed) flags.push('KEEP-UNTIL PASSED ('+r.keepUntil+'): '+r.label+
+        ' — that is a prompt to check law, contract and regulator duties officially before any disposal, never permission to destroy');
+      if(r.noBackup) flags.push('CRITICAL WITH NO BACKUP COPY: '+r.label+
+        ' — make a second copy yourself in a different place; one fire, flood or lost device should not erase it');
+      if(r.reviewSoon) flags.push('review soon ('+r.review+'): '+r.label);
+      if(r.usable&&r.statusRaw==='destroyed'&&r.critical)
+        flags.push('critical record marked destroyed: '+r.label+' — make sure that was lawful and intended; the entry here proves nothing');
+      if(r.live&&!r.review) flags.push('no review date set for: '+r.label+' — records without a review date drift');
+    });
+    var rank={unknown:0,missing:1,'review-overdue':2,'keep-until-passed':3,
+      'critical-no-backup':4,'review-soon':5,current:6,archived:7,
+      superseded:8,destroyed:9};
+    var sorted=items.slice().sort(function(x,y){
+      return (rank[x.status]-rank[y.status])||
+        ((x.reviewT==null?9e15:x.reviewT)-(y.reviewT==null?9e15:y.reviewT))||
+        x.doc.localeCompare(y.doc); });
+    function count(st){ return items.filter(function(r){return r.status===st;}).length; }
+    var unknown=count('unknown'), missing=count('missing'),
+        reviewOverdue=items.filter(function(r){return r.reviewOverdue;}).length,
+        keepPassed=items.filter(function(r){return r.keepPassed;}).length,
+        noBackup=items.filter(function(r){return r.noBackup;}).length,
+        reviewSoon=items.filter(function(r){return r.reviewSoon;}).length,
+        criticalMissing=items.filter(function(r){return r.isMissing&&r.critical;}).length;
+    var live=items.filter(function(r){return r.live;});
+    var withBackup=live.filter(function(r){return r.backupRaw==='yes';}).length;
+    var backupPct=live.length?Math.round(withBackup/live.length*100):null;
+    var byCategory={}, byFormat={}, byStatus={};
+    items.forEach(function(r){
+      if(r.usable){
+        var c=r.category||'(no category)';
+        byCategory[c]=(byCategory[c]||0)+1;
+        byFormat[r.formatRaw]=(byFormat[r.formatRaw]||0)+1;
+        byStatus[r.statusRaw]=(byStatus[r.statusRaw]||0)+1;
+      }
+    });
+    function topOf(map){
+      return Object.keys(map).sort(function(a,b){
+        return (map[b]-map[a])||a.localeCompare(b); })
+        .slice(0,8).map(function(k){return k+' '+map[k];})
+        .join(' · ')||'none yet';
+    }
+    var nextReview=live.filter(function(r){return r.reviewT!=null&&asOfT!=null&&r.reviewT>=asOfT;})
+      .sort(function(a,b){return a.reviewT-b.reviewT;})[0]||null;
+    var oldest=live.slice().sort(function(a,b){return a.issuedT-b.issuedT;})[0]||null;
+    var gate=[!!project,asOfT!=null,items.length>0&&valid,
+      unknown===0&&items.length>0,
+      missing===0&&reviewOverdue===0&&items.length>0];
+    var done=gate.filter(Boolean).length;
+    var score=Math.round(done/gate.length*100);
+    var ready=done===gate.length;
+    var L=[job.title+' — DOCUMENTS & RECORDS RETENTION TRACKER (your entries, built on this device)',
+      'Free to use. This stores, uploads, files, destroys',
+      'and decides nothing, and is not legal retention',
+      'advice — retention duties come from law, contract',
+      'and your regulator, verify officially, and never',
+      'destroy a record on this page\'s say-so. Never type',
+      'passwords, full account numbers, government IDs or',
+      'safe combinations here; general place + short ref.','',
+      'BUSINESS / SHOP / PRACTICE: '+(project||'not named yet')+
+        '  ·  AS OF: '+(asOf||'not dated yet')+
+        '  ·  REVIEW-SOON WINDOW: '+within+' day(s)',
+      'RECORDS-CURRENT: '+(ready?'yes — nothing missing or review-overdue, nothing unknown':
+        'NOT CURRENT — clear the flags below')+
+        '  ·  completeness '+score+'% ('+done+'/'+gate.length+')'+
+        '  ·  documents '+items.length+' · unknown '+unknown+
+        ' · missing '+missing+' (critical '+criticalMissing+')'+
+        ' · review-overdue '+reviewOverdue+' · keep-until-passed '+keepPassed+
+        ' · critical-no-backup '+noBackup+' · review-soon '+reviewSoon+
+        ' · live (current+archived) '+live.length,
+      'BACKUP: '+(backupPct!=null?withBackup+' of '+live.length+' live record(s) have a backup copy ('+backupPct+'%)':'no live records yet')+
+        '  ·  NEXT REVIEW: '+(nextReview?nextReview.review+' '+nextReview.label:'none dated ahead')+
+        '  ·  OLDEST LIVE: '+(oldest?oldest.issued+' '+oldest.label+
+          (oldest.ageDays!=null?' ('+oldest.ageDays+' day(s) old)':''):'none yet'),
+      'BY CATEGORY: '+topOf(byCategory),
+      'BY FORMAT: '+topOf(byFormat)+'  ·  BY STATUS: '+topOf(byStatus),
+      '','DOCUMENTS, PROBLEMS FIRST THEN SETTLED'];
+    if(sorted.length) sorted.forEach(function(r){
+      L.push('  ['+r.status.toUpperCase()+'] '+(r.doc||'?')+
+        (r.category?' · '+r.category:'')+(r.where?' · kept '+r.where:'')+
+        (r.owner?' · owner '+r.owner:'')+' · issued '+(r.issued||'?')+
+        (r.review?' · review '+r.review:' · no review date')+
+        (r.keepUntil?' · keep until '+r.keepUntil:' · keep indefinitely')+
+        ' · '+(r.formatRaw||'?')+' · backup '+(r.backupRaw||'?')+
+        ' · '+(r.statusRaw||'?')+(r.critical?' · critical':'')+
+        (r.ref?' · ref '+r.ref:''));
+    });
+    else L.push('  (add one line per document: document | category | where kept | owner/responsible | issued/created YYYY-MM-DD | review YYYY-MM-DD | keep-until YYYY-MM-DD | format paper/digital/both | backup copy yes/no | status current/superseded/archived/destroyed/missing | critical yes/no | ref)');
+    L.push('','Safety: '+safetyFor(job));
+    if(notes) L.push('','NOTES (yours)','  '+notes);
+    L.push('');
+    if(flags.length){ L.push('FLAGS'); flags.forEach(function(f){ L.push('  ! '+f); }); L.push(''); }
+    L.push('Next on this page: insurance policy & renewal',
+      'tracker, asset & equipment register, expenses &',
+      'receipts tracker. By Anonymous of Peace.');
+    function csvCell(s){ s=String(s==null?'':s); return /[",\n]/.test(s)?'"'+s.replace(/"/g,'""')+'"':s; }
+    var csv=['document,category,where_kept,owner,issued,review,keep_until,format,backup_copy,status,critical,ref,computed_status']
+      .concat(sorted.map(function(r){
+        return [r.doc,r.category,r.where,r.owner,r.issued,r.review,
+          r.keepUntil,r.formatRaw,r.backupRaw,r.statusRaw,
+          r.criticalRaw,r.ref,r.status].map(csvCell).join(','); }))
+      .join('\n')+'\n';
+    return { project:project, items:items, unknown:unknown,
+      missing:missing, criticalMissing:criticalMissing,
+      reviewOverdue:reviewOverdue, keepPassed:keepPassed,
+      noBackup:noBackup, reviewSoon:reviewSoon,
+      live:live.length, withBackup:withBackup, backupPct:backupPct,
+      byCategory:byCategory, byFormat:byFormat, byStatus:byStatus,
+      score:score, ready:ready,
+      flags:flags, text:L.join('\n'), csv:csv };
+  }
   var api = { expand: expand, byId: byId, search: search, CALCS: CALCS, calc: calc, money: money,
     hashId: hashId, checklist: checklist, orgPlan: orgPlan, specSheet: specSheet, makeNeed: makeNeed,
     serviceFor: serviceFor, safetyFor: safetyFor, symptomsFor: symptomsFor, guidedFix: guidedFix,
@@ -6335,7 +6563,7 @@
     normalizeQuote: normalizeQuote, compareQuotes: compareQuotes, trackJob: trackJob,
     planAftercare: planAftercare, resolveProblem: resolveProblem,
     RESOLUTION_STAGES: RESOLUTION_STAGES, assessReadiness: assessReadiness,
-    READINESS_STATES: READINESS_STATES, planSchedule: planSchedule, planParts: planParts, measureJob: measureJob, planTools: planTools, planPermits: planPermits, planCleanup: planCleanup, planEstimate: planEstimate, planWorkLog: planWorkLog, planIntake: planIntake, planHandover: planHandover, planRiskAssessment: planRiskAssessment, planQualityInspection: planQualityInspection, planTrainingTracker: planTrainingTracker, planIncidentReport: planIncidentReport, planInventory: planInventory, planRoster: planRoster, planMaintenance: planMaintenance, planSupplierOrders: planSupplierOrders, planReturns: planReturns, planPaymentsDue: planPaymentsDue, planWarranties: planWarranties, planLeads: planLeads, planContracts: planContracts, planServiceMenu: planServiceMenu, planAppointments: planAppointments, planReviews: planReviews, planReferrals: planReferrals, planExpenses: planExpenses, planAssets: planAssets, planInsurance: planInsurance };
+    READINESS_STATES: READINESS_STATES, planSchedule: planSchedule, planParts: planParts, measureJob: measureJob, planTools: planTools, planPermits: planPermits, planCleanup: planCleanup, planEstimate: planEstimate, planWorkLog: planWorkLog, planIntake: planIntake, planHandover: planHandover, planRiskAssessment: planRiskAssessment, planQualityInspection: planQualityInspection, planTrainingTracker: planTrainingTracker, planIncidentReport: planIncidentReport, planInventory: planInventory, planRoster: planRoster, planMaintenance: planMaintenance, planSupplierOrders: planSupplierOrders, planReturns: planReturns, planPaymentsDue: planPaymentsDue, planWarranties: planWarranties, planLeads: planLeads, planContracts: planContracts, planServiceMenu: planServiceMenu, planAppointments: planAppointments, planReviews: planReviews, planReferrals: planReferrals, planExpenses: planExpenses, planAssets: planAssets, planInsurance: planInsurance, planDocuments: planDocuments };
   g.JobsCore = api;
   if (typeof module !== 'undefined' && module.exports) module.exports = api;
 })(typeof window !== 'undefined' ? window : globalThis);

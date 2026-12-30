@@ -424,6 +424,18 @@ job.tasks.map(function(t){return '<li>'+esc(t)+'</li>';}).join('')+'</ul>'+
 '<button id="rosCsv" class="alt" type="button" disabled>Download roster (.csv)</button>'+
 '<button id="rosCopy" class="alt" type="button" disabled>Copy plan</button></p>'+
 '<pre id="rosOut" hidden aria-live="polite"></pre></section>'+
+'<section class="card" aria-label="Documents and records retention tracker"><h2>Documents &amp; records retention tracker — paper that must not vanish</h2>'+
+'<p class="muted">Give: the business, shop or practice, an as-of date, your review-soon window in days (blank 30), and each document as document | category | where kept (general place only) | owner/responsible | issued/created YYYY-MM-DD | review YYYY-MM-DD (blank = none set) | keep-until YYYY-MM-DD (blank = keep indefinitely) | format paper/digital/both | backup copy yes/no | status current/superseded/archived/destroyed/missing | critical yes/no | ref (short code only). Get: unknown first, then missing, review-overdue, keep-until passed, critical with no backup copy, review soon, then current/archived/superseded/destroyed settled, backup coverage of live records, next review, oldest live record, counts by category, format and status, a records-current gate that stays closed while anything is missing, review-overdue, or unknown/invalid, and a documents CSV. Your entries only, on this device — this stores, uploads, files, destroys and decides nothing and is not legal retention advice, so retention duties must be verified with law, contract and your regulator officially, and never destroy a record on this page\'s say-so. Never type passwords, full account numbers, government IDs or safe combinations here; general place and short ref only.</p>'+
+'<label>Business / shop / practice<input id="docProject" placeholder="Whose records these are"></label>'+
+'<label>As of<input id="docAsOf" placeholder="YYYY-MM-DD"></label>'+
+'<label>Review-soon window, days<input id="docWithin" placeholder="30"></label>'+
+'<label>Documents, one per line<textarea id="docItems" rows="5" placeholder="Business license | license | office file cabinet | Owner | 2026-01-15 | 2027-01-01 |  | both | yes | current | yes | LIC-26"></textarea></label>'+
+'<label>Notes<textarea id="docNotes" rows="2" placeholder="Where the backup copies live, in general words"></textarea></label>'+
+'<p><button id="docBtn" type="button">Build documents tracker</button>'+
+'<button id="docDownload" class="alt" type="button" disabled>Download documents (.txt)</button>'+
+'<button id="docCsv" class="alt" type="button" disabled>Download documents (.csv)</button>'+
+'<button id="docCopy" class="alt" type="button" disabled>Copy documents</button></p>'+
+'<pre id="docOut" hidden aria-live="polite"></pre></section>'+
 '<section class="card" aria-label="Insurance policy and renewal tracker"><h2>Insurance policy &amp; renewal tracker — cover that must not lapse</h2>'+
 '<p class="muted">Give: the business, shop or practice, an as-of date, your expiring-soon window in days (blank 45), and each policy as policy | provider | type | policy ref (last digits only) | what it covers | starts YYYY-MM-DD | expires YYYY-MM-DD | premium | premium cycle monthly/quarterly/yearly/one-time | deductible | coverage limit | claim status none/open/closed/denied | critical yes/no | renew-by YYYY-MM-DD (blank = expires date). Get: unknown first, then open claims, expired, renew-overdue, expiring soon and active, annualized premium from your cycle only (one-time premiums totaled separately, never annualized), coverage limits on live policies, average deductible, annual premium by type and provider, next expiry, a cover-current gate that stays closed while anything is expired, renew-overdue, or unknown/invalid, and a policies CSV — all at your amounts only. Your entries only, on this device — this buys, renews, cancels, claims and decides nothing and is not a coverage determination, so the policy paper wins and cover, exclusions and deadlines must be verified with the provider officially. Never type a full policy number, passwords or payment details here; last digits only.</p>'+
 '<label>Business / shop / practice<input id="insProject" placeholder="Whose cover this is"></label>'+
@@ -1033,6 +1045,18 @@ document.getElementById('rosBtn').onclick=function(){
 document.getElementById('rosDownload').onclick=function(){if(lastRos)download(job.id+'-roster-plan.txt',lastRos.text);};
 document.getElementById('rosCsv').onclick=function(){if(lastRos)download(job.id+'-roster.csv',lastRos.csv);};
 document.getElementById('rosCopy').onclick=function(){if(lastRos)copyText(lastRos.text);};
+var lastDoc=null;
+document.getElementById('docBtn').onclick=function(){
+ function v(id){return document.getElementById(id).value;}
+ lastDoc=C.planDocuments(job,{ project:v('docProject'), asOf:v('docAsOf'),
+  reviewWithin:v('docWithin'), items:v('docItems'), notes:v('docNotes') });
+ var o=document.getElementById('docOut');o.hidden=false;o.textContent=lastDoc.text;
+ document.getElementById('docDownload').disabled=false;
+ document.getElementById('docCsv').disabled=false;
+ document.getElementById('docCopy').disabled=false;};
+document.getElementById('docDownload').onclick=function(){if(lastDoc)download(job.id+'-documents-records.txt',lastDoc.text);};
+document.getElementById('docCsv').onclick=function(){if(lastDoc)download(job.id+'-documents-records.csv',lastDoc.csv);};
+document.getElementById('docCopy').onclick=function(){if(lastDoc)copyText(lastDoc.text);};
 var lastIns=null;
 document.getElementById('insBtn').onclick=function(){
  function v(id){return document.getElementById(id).value;}
